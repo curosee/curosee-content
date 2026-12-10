@@ -1,91 +1,118 @@
 ---
 translationKey: ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant
-title: Pantallas y desarrollo sensorimotor en el niño pequeño
-description: Hoy en día, con la proliferación de las pantallas, es prácticamente imposible impedir que los niños vean la televisión, el smartphone, la tableta, etc.
+title: "Jugar para crecer: ideas sin pantallas para menores de 5 años"
+description: Los bebés y niños pequeños desarrollan cuerpo y cerebro con el juego diario. Las pautas de la OMS sobre actividad por edad y 12 ideas de juego gratis.
 date: "2024-02-19"
+updated: "2026-12-10"
 author: curosee-team
-category: screen-exposure
+category: screen-time-alternatives
 image: /media/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/cover.webp
-imageAlt: Pantallas y desarrollo sensorimotor en el niño pequeño
+imageAlt: Un niño pequeño sentado en un suelo de madera bajo una silla, con un móvil en la mano
 imageCredit: Charlesdeluvio / Unsplash
-sourceLocale: fr
+faq:
+  - q: ¿Dibujar en una tableta es igual de bueno que con ceras?
+    a: No del todo. Las ceras, la tiza y la pintura piden a las manos pequeñas agarrar, presionar y controlar una herramienta, y les dan la sensación de materiales reales. Una tableta puede ser divertida en un momento corto y compartido, pero no fortalece la mano de la misma manera. Antes de los 5 años, ten ceras y papel de verdad a mano y ofrécelos primero.
+  - q: ¿Sigue haciendo falta el tiempo boca abajo cuando mi bebé ya se da la vuelta?
+    a: Sí, el tiempo en el suelo sigue siendo importante. La OMS (2019) recomienda que los bebés estén activos varias veces al día, sobre todo con juegos en el suelo. Para los bebés que aún no se desplazan, eso incluye al menos 30 minutos boca abajo repartidos a lo largo del día mientras están despiertos. Cuando gateen, déjalos explorar el suelo libremente.
+  - q: Mi hijo solo quiere pantallas. ¿Cómo consigo que juegue?
+    a: Empieza jugando con él en lugar de mandarlo a jugar. Siéntate en el suelo, empieza algo sencillo como una torre de cojines y deja que se sume. Guarda las pantallas fuera de la vista durante los ratos de juego para que no sean siempre una opción. Ratos de juego cortos y regulares cada día funcionan mejor que una sesión larga.
+sourceLocale: en
 translation:
   status: machine
-  sourceHash: 5dde7c4ee4f905a3
+  sourceHash: ddb624857b01cc25
 draft: false
 legacy:
   wpId: 863
   wpUrl: https://cms.curosee.com/articles/screen-exposure/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/
 ---
 
-Hoy en día, con la multiplicación de las pantallas, es casi imposible impedir que los niños miren la televisión, el smartphone, la tableta, etc. Esta sobreexposición tiene múltiples consecuencias. Esta constatación plantea múltiples interrogantes, especialmente en términos de impacto en su desarrollo sensoriomotor.
+Los bebés y los niños pequeños desarrollan un cuerpo y un cerebro fuertes con el juego diario: gatear, trepar, verter, apretar y jugar a imaginar. La OMS (2019) recomienda al menos 180 minutos de actividad física variada al día de 1 a 4 años, y mucho juego en el suelo para los bebés. No hacen falta juguetes ni una casa grande: bastan unos cojines, unas ollas y un poco de tiempo.[^1]
 
-## Comprender el desarrollo sensoriomotor en el niño pequeño
+## Lo esencial
 
-El desarrollo sensoriomotor se refiere al proceso por el cual los niños aprenden a usar conjuntamente sus sentidos (vista, oído, tacto, gusto y olfato) y sus capacidades motoras para explorar y comprender el mundo que les rodea. Este proceso es crucial en los primeros años de vida y generalmente se desarrolla en varias etapas, desde el nacimiento hasta los dos años. No obstante, este proceso continúa a lo largo de la infancia.
+- Los niños pequeños aprenden con el cuerpo y los sentidos. El movimiento y el juego con las manos apoyan el desarrollo físico y mental.
+- La OMS (2019) recomienda al menos 3 horas de actividad variada al día de 1 a 4 años, repartidas a lo largo del día.
+- Los bebés necesitan tiempo en el suelo cada día, incluido tiempo boca abajo mientras están despiertos.
+- Los objetos cotidianos son los mejores juguetes: cojines, cajas, cucharas de madera, agua y papel.
+- Jugar con un padre, una madre o un cuidador también desarrolla el lenguaje, el autocontrol y el vínculo.
 
-### Las etapas clave del desarrollo sensoriomotor
+## ¿Cuánto movimiento necesitan los menores de 5 años?
 
-El desarrollo sensoriomotor de los niños sigue una progresión natural, desde el descubrimiento sensorial hasta el dominio de movimientos complejos. Este período es fundamental para el desarrollo cognitivo y físico.
+La guía de la OMS de 2019 para menores de 5 años indica cuánta actividad necesitan los niños pequeños. También dice que no deberían estar sujetos sin moverse, por ejemplo en un carrito o una trona, más de una hora seguida.[^1]
 
-### La importancia de las interacciones físicas y sociales
+| Edad | La OMS (2019) recomienda |
+|---|---|
+| Menos de 1 año | Activo varias veces al día, sobre todo con juegos en el suelo. Para los bebés que aún no se desplazan, al menos 30 minutos boca abajo repartidos a lo largo del día mientras están despiertos. |
+| De 1 a 2 años | Al menos 180 minutos de actividad física variada al día, de cualquier intensidad, repartidos a lo largo del día. Más es mejor. |
+| De 3 a 4 años | Al menos 180 minutos al día, de los que al menos 60 sean de juego moderado a intenso (enérgico). Más es mejor. |
 
-Las interacciones con el entorno y con los demás desempeñan un papel fundamental en el desarrollo sensoriomotor. Fomentan la exploración, la curiosidad y el aprendizaje a través del juego.
+Tres horas parecen muchas, pero se suman rápido: ir andando a la tienda, bailar en la cocina, trepar por los cojines y jugar en el parque, todo cuenta. Cuando el niño está sentado, la OMS anima a leer y contar cuentos con un adulto.[^1]
 
-## ¿Cuáles son los efectos de las pantallas en el desarrollo sensoriomotor de los niños pequeños?
+## ¿Por qué importa tanto el juego con las manos y el cuerpo?
 
-### Las pantallas y su influencia en la atención de los niños
+Jugando, los niños pequeños practican todo a la vez: equilibrio, fuerza, control de la mano, palabras y emociones. El informe de la Academia Estadounidense de Pediatría (AAP) sobre el juego (2018) explica que jugar con adultos y otros niños desarrolla el lenguaje, el pensamiento y el autocontrol, y que el juego compartido ayuda a regular el estrés de los niños.[^2]
 
-Las pantallas afectan la capacidad de atención de los niños. Estas tecnologías reducen así su tiempo de interacción con el mundo real, necesario para el desarrollo de sus diferentes sentidos y de su motricidad. Esta reducción de las interacciones puede limitar las oportunidades de aprendizaje por la experiencia, esenciales para un crecimiento equilibrado. Un estudio realizado por [Sandra V García et Tatiana Dias de Carvalho (2022)](https://doi.org/10.5546/aap.2022.eng.340)[^1] subraya que el uso de pantallas en los lactantes y los niños en edad preescolar puede hacerse en detrimento de actividades que favorecen el desarrollo sensoriomotor y social.
+Las pantallas pueden ocupar el lugar de este tipo de juego y de la conversación, y los investigadores todavía estudian cómo afecta exactamente su uso al desarrollo temprano.[^3] Por eso la mayoría de los expertos se centran en que el juego, la conversación y el sueño vayan primero. Para pautas de pantallas por edad, consulta nuestra [calculadora de tiempo de pantalla](/tools/screen-time) y nuestro artículo sobre [pantallas y niños pequeños](/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants).
 
-### ¿Cómo afectan los intercambios sociales la exposición a las pantallas?
+## ¿Qué 12 ideas de juego sin pantallas hay para bebés, niños pequeños y preescolares?
 
-La exposición excesiva a los medios digitales limita las ocasiones de intercambios sociales directos, necesarios para el desarrollo del lenguaje y de las competencias sociales. Esto puede provocar una disminución de la empatía y de las habilidades para la resolución de conflictos en los más pequeños. Una investigación de [Dr. Aleem Ali et Ayesha Inam (2023)](https://doi.org/10.33422/ejbs.v6i3.1091)[^2] muestra un vínculo entre la duración de la exposición a pantallas y dificultades del lenguaje, del comportamiento y de la competencia social en los niños.
+Elige una idea de cada columna a lo largo de la semana. Cada una dura de 5 a 15 minutos.
 
-### El impacto educativo de las pantallas en el desarrollo sensoriomotor
+| Edad | Movimientos grandes | Manos pequeñas | Sentidos | Imaginar |
+|---|---|---|---|---|
+| 0-1 | Boca abajo sobre una manta, con un juguete justo fuera de su alcance | Sujetar y agitar una cuchara de madera o un trapo suave | Una cesta de texturas seguras: un pañuelo, una esponja, papel que cruje | Cucú-tras y copiar las caras del otro |
+| 1-2 | Gatear por encima y a través de un camino de cojines | Meter tapas grandes en una caja con una ranura | Pasar agua de un vaso a otro en la bañera | Dar de comer a un peluche con una cuchara |
+| 3-5 | Andar como animales: saltar como una rana, gatear como un oso, andar como un cangrejo | Hacer rulos y aplastar plastilina | Un paseo para recoger hojas, piedras y palos | Construir una cabaña y jugar a las casitas, a la tienda o a los médicos |
 
-Aunque algunos contenidos educativos son beneficiosos, nada reemplaza el aprendizaje activo y las interacciones físicas. El compromiso físico en actividades de aprendizaje estimula la memoria y la retención de la información de manera más eficaz. El tiempo dedicado a actividades exploratorias también se reduce. El papel de los padres en el uso de estas herramientas es fundamental para mitigar los efectos negativos sobre el desarrollo neurolingüístico, como lo demuestra [Guilherme Requião Radel Neto et al.](https://doi.org/10.5327/1516-3180.141s1.382)[^3].
+## ¿Y si vivimos en un piso pequeño o llueve?
 
-### Actividades alternativas que favorecen el desarrollo sensoriomotor
+No necesitas jardín ni un salón grande para moverte.
 
-Las actividades lúdicas y educativas sin pantalla, como los juegos de construcción, las actividades artísticas y las salidas a la naturaleza, estimulan los 5 sentidos y la motricidad. Estos pasatiempos también fomentan el desarrollo de la creatividad y la imaginación.
+- **Fiesta de baile:** pon música y quédense quietos como estatuas cuando pare.
+- **Islas de cojines:** pon cojines en el suelo y salta o pasa de uno a otro.
+- **Carreteras de cinta:** pega cinta de pintor en el suelo como carretera para los cochecitos o como línea para caminar.
+- **Escaleras y pasillos:** subir escaleras juntos o echar una carrera hasta el final del pasillo cuenta como actividad.
+- **Ayudante de cocina:** remover, verter y lavar verduras desarrolla la habilidad de las manos.
 
-## ¿Cómo afrontar los desafíos relacionados con el uso de pantallas por los niños pequeños?
+Para los niños mayores, nuestra lista de [actividades para aprender sin pantallas](/articles/10-screen-free-educational-apps-kids-will-actually-enjoy) tiene más ideas, y nuestro artículo sobre [las pausas de pantallas](/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents) explica por qué un poco de aburrimiento es útil.
 
-### Factores a tener en cuenta durante la exposición a pantallas
+## ¿Cómo jugar de forma segura?
 
-Es primordial limitar el tiempo frente a las pantallas. También es importante elegir contenidos adecuados a la edad y al desarrollo del niño. Establecer momentos sin estos dispositivos, especialmente durante las comidas y antes de acostarse, favorece interacciones familiares más ricas. Según una encuesta realizada por Toluna-Harris Interactive para la Asociación e-Enfance/3018, la edad media a la que los niños comienzan a usar internet es de 5 años y 10 meses, y navegan solos en la web a partir de los 6 años y 10 meses.
+- Mantén los objetos pequeños, monedas, pilas de botón, imanes y globos lejos de los menores de 3 años, porque pueden causar atragantamiento o lesiones graves.
+- Quédate siempre con el niño cerca del agua, aunque sean unos centímetros en un cuenco o en la bañera.
+- Pon al bebé boca abajo solo cuando esté despierto y lo estés vigilando.
+- Comprueba que los muebles por los que trepa son estables y que los cojines no resbalan en un suelo duro.
 
-### Las consecuencias de la exposición excesiva a las pantallas en los niños pequeños
+## Cuándo pedir ayuda
 
-Una sobreexposición puede provocar una disminución de las interacciones sociales. Por lo tanto, es necesario establecer un equilibrio entre el tiempo frente a las pantallas y las actividades físicas y sociales. Estudios, como el de [D. Hermawati et al. (2018)](https://doi.org/10.5582/irdr.2018.01007)[^4], asocian una exposición temprana y excesiva a las pantallas con síntomas autistas, retrasos del lenguaje y trastornos de la atención.
+Cada niño se desarrolla a su ritmo, y el rango normal es amplio. Habla con tu médico, la enfermera pediátrica o el pediatra si:
 
-### ¿Cuál es la relación entre las pantallas y el desarrollo psicomotor de los niños?
+- tu hijo pierde una habilidad que ya tenía, como sentarse, andar o decir palabras;
+- un lado del cuerpo parece mucho más débil o se usa mucho menos que el otro;
+- tu hijo parece muy rígido o muy blando;
+- te preocupa cómo se mueve tu hijo en comparación con otros niños de su edad.
 
-Los dispositivos conectados pueden perturbar el desarrollo psicomotor. De hecho, limitan las experiencias sensoriales y motrices diversificadas, esenciales para un crecimiento armonioso. La variedad de estímulos es crucial para estimular todos los aspectos del desarrollo del niño.
+Preguntar pronto nunca es una pérdida de tiempo. A menudo tranquiliza y, si hace falta apoyo, puede empezar antes.
 
-## ¿Qué nos enseñan las observaciones clínicas sobre el uso de pantallas en los niños pequeños?
+## Prueba esto sin pantallas
 
-### Los comportamientos observados en los niños expuestos a los medios digitales
+Monta un circuito de obstáculos con cojines de 15 minutos en el salón.
 
-Las observaciones clínicas revelan una correlación entre la exposición precoz e intensiva a dispositivos digitales y diversos problemas de desarrollo, como los trastornos del comportamiento. Estas constataciones subrayan la importancia de supervisar y moderar el uso de estas tecnologías desde la más temprana edad.
+1. Coloca cojines, una manta sobre dos sillas como túnel y una línea de cinta o cuerda en el suelo.
+2. Enseña el recorrido a tu hijo: trepar por los cojines, gatear por el túnel, caminar por la línea.
+3. Deja que lo intente, luego cronométralo para divertirse o añade un reto nuevo, como llevar un peluche.
+4. Cambien los papeles: tu hijo diseña el siguiente circuito para ti.
 
-### Los aprendizajes perturbados por un uso intensivo de pantallas
+**Tiempo:** 15 minutos. **Edades:** de 1 a 5 años (para un bebé basta con un cojín por el que gatear). **Necesitas:** cojines, una manta, dos sillas, cinta o cuerda.
 
-Un uso intensivo de dispositivos digitales a veces perturba los procesos de aprendizaje naturales. De hecho, priva a los pequeños de experiencias concretas e interactivas. El aprendizaje por la experiencia directa es insustituible para el desarrollo cognitivo y el bienestar de los niños.
+Imprime las tarjetas de actividades «3-5 años» para tener ideas en la nevera, desde nuestros [imprimibles](/printables).
 
-## En conclusión
+Este artículo ofrece información general y no sustituye el consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
-La exposición a pantallas en los niños pequeños requiere una atención particular por parte de los padres, educadores y profesionales de la salud. Es fundamental promover prácticas responsables y fomentar actividades enriquecedoras fuera de pantalla para apoyar un desarrollo sensoriomotor óptimo de los niños.
+## Fuentes
 
-**Descargo de responsabilidad**
+[^1]: Organización Mundial de la Salud (2019). Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age. https://www.who.int/publications/i/item/9789241550536. Resumen: https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
 
-Este artículo tiene como objetivo informar y sensibilizar sobre los efectos de la exposición a pantallas en los niños pequeños. Se basa en estudios científicos actuales, pero no sustituye el consejo de un profesional de la salud.
+[^2]: Yogman M, Garner A, Hutchinson J, Hirsh-Pasek K, Golinkoff RM, et al. (2018). The Power of Play: A Pediatric Role in Enhancing Development in Young Children. Pediatrics, 142(3). https://doi.org/10.1542/peds.2018-2058
 
-[^1]: García, S. V., & Dias de Carvalho, T. (2022). Screen use among toddlers and preschool children. [Enlace](https://doi.org/10.5546/aap.2022.eng.340)
-
-[^2]: Ali, A., & Inam, A. (2023). Screen Exposure and Child Development: A Contextual Analysis of Pandemic. [Enlace](https://doi.org/10.33422/ejbs.v6i3.1091)
-
-[^3]: Radel Neto, G. R., Nasser de Mello, N. F., da Silva, G. P., Rolim, T. A., & de Souza Pimenta, M. (n.d.). The impact of caregiver interaction with preschool children exposed inappropriately to screens on neurolinguistic development: a literature review. [Enlace](https://doi.org/10.5327/1516-3180.141s1.382)
-
-[^4]: Hermawati, D., Rahmadi, F. A., Sumekar, T. A., & Winarni, T. (2018). Early electronic screen exposure and autistic-like symptoms. [Enlace](https://doi.org/10.5582/irdr.2018.01007)
+[^3]: García SV, Dias de Carvalho T (2022). Screen use among toddlers and preschool children. Archivos Argentinos de Pediatría, 120(5). https://doi.org/10.5546/aap.2022.eng.340

@@ -1,90 +1,118 @@
 ---
 translationKey: ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant
-title: Écrans et développement sensori-moteur chez le jeune enfant
-description: De nos jours, avec la multiplication des écrans, il est quasiment impossible d’empêcher les enfants de regarder la télévision, le smartphone, la tablette, etc.
+title: "Jouer pour grandir : idées sans écran pour les moins de 5 ans"
+description: Les tout-petits construisent leur corps et leur cerveau en jouant au quotidien. Les repères de l'OMS sur l'activité par âge et 12 idées de jeux gratuites.
 date: "2024-02-19"
+updated: "2026-12-10"
 author: curosee-team
-category: screen-exposure
+category: screen-time-alternatives
 image: /media/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/cover.webp
-imageAlt: Écrans et développement sensori-moteur chez le jeune enfant
+imageAlt: Un tout-petit assis sur un parquet sous une chaise, un téléphone à la main
 imageCredit: Charlesdeluvio / Unsplash
-sourceLocale: fr
+faq:
+  - q: Dessiner sur une tablette, est-ce aussi bien qu'avec des crayons ?
+    a: Pas tout à fait. Les crayons, la craie et la peinture demandent aux petites mains de saisir, d'appuyer et de contrôler un outil, et font découvrir de vraies matières. Une tablette peut être amusante pour un court moment partagé, mais elle ne muscle pas la main de la même façon. Avant 5 ans, gardez de vrais crayons et du papier à portée de main et proposez-les en premier.
+  - q: Le temps sur le ventre est-il encore utile quand bébé sait se retourner ?
+    a: Oui, le temps au sol reste important. L'OMS (2019) recommande que les bébés soient actifs plusieurs fois par jour, surtout par des jeux au sol. Pour les bébés qui ne se déplacent pas encore, cela comprend au moins 30 minutes sur le ventre, réparties dans la journée, quand ils sont éveillés. Dès qu'ils rampent, laissez-les explorer le sol librement.
+  - q: Mon enfant ne veut que les écrans. Comment lui donner envie de jouer ?
+    a: Commencez par jouer avec lui plutôt que de l'envoyer jouer. Asseyez-vous par terre, lancez quelque chose de simple comme une tour de coussins, et laissez-le vous rejoindre. Rangez les écrans hors de vue pendant les moments de jeu pour qu'ils ne soient pas une option permanente. De courts moments de jeu réguliers chaque jour marchent mieux qu'une longue séance.
+sourceLocale: en
 translation:
-  status: source
+  status: machine
+  sourceHash: ddb624857b01cc25
 draft: false
 legacy:
   wpId: 863
   wpUrl: https://cms.curosee.com/articles/screen-exposure/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/
 ---
 
-De nos jours, avec la multiplication des écrans, il est quasiment impossible d’empêcher les enfants de regarder la télévision, le smartphone, la tablette, etc. Cette surexposition a des conséquences multiples. Ce constat suscite des interrogations multiples, notamment en termes d’impact sur leur développement sensori-moteur.
+Les bébés et les jeunes enfants construisent leur corps et leur cerveau en jouant au quotidien : ramper, grimper, verser, presser, faire semblant. L'OMS (2019) recommande au moins 180 minutes d'activité physique variée par jour de 1 à 4 ans, et beaucoup de jeux au sol pour les bébés. Pas besoin de jouets ni d'un grand logement : des coussins, des casseroles et un peu de temps suffisent.[^1]
 
-## Comprendre le développement sensori-moteur chez le jeune enfant
+## À retenir
 
-Le développement sensori-moteur désigne le processus par lequel les enfants apprennent à utiliser ensemble leurs sens (vue, ouïe, toucher, goût, et odorat) et leurs capacités motrices pour explorer et comprendre le monde qui les entoure. Celui-ci est capital dans les premières années de vie et se déroule généralement en plusieurs étapes, depuis la naissance jusqu’à l’âge de deux ans. Néanmoins, ce processus continue tout au long de l’enfance.
+- Les jeunes enfants apprennent avec leur corps et leurs sens. Le mouvement et la manipulation soutiennent le développement physique et mental.
+- L'OMS (2019) recommande au moins 3 heures d'activité variée par jour de 1 à 4 ans, réparties dans la journée.
+- Les bébés ont besoin de temps au sol chaque jour, y compris sur le ventre quand ils sont éveillés.
+- Les objets du quotidien font les meilleurs jouets : coussins, cartons, cuillères en bois, eau et papier.
+- Jouer avec un parent ou un adulte proche développe aussi le langage, la maîtrise de soi et le lien.
 
-### Les étapes clés du développement sensori-moteur
+## De combien de mouvement les moins de 5 ans ont-ils besoin ?
 
-Le développement sensori-moteur des enfants suit une progression naturelle, de la découverte sensorielle à la maîtrise de mouvements complexes. Cette période est fondamentale pour le développement cognitif et physique.
+Les lignes directrices de l'OMS de 2019 pour les moins de 5 ans précisent la quantité d'activité dont les jeunes enfants ont besoin. Elles indiquent aussi qu'un enfant ne devrait pas rester immobilisé, par exemple dans une poussette ou une chaise haute, plus d'une heure d'affilée.[^1]
 
-### L’importance des interactions physiques et sociales
+| Âge | Ce que recommande l'OMS (2019) |
+|---|---|
+| Moins de 1 an | Actif plusieurs fois par jour, surtout par des jeux au sol. Pour les bébés qui ne se déplacent pas encore, au moins 30 minutes sur le ventre, réparties dans la journée, en éveil. |
+| 1 à 2 ans | Au moins 180 minutes d'activité physique variée par jour, quelle que soit l'intensité, réparties dans la journée. Plus, c'est mieux. |
+| 3 à 4 ans | Au moins 180 minutes par jour, dont au moins 60 minutes de jeu d'intensité modérée à soutenue (énergique). Plus, c'est mieux. |
 
-Les interactions avec l’environnement et les autres jouent un rôle capital dans le développement sensori-moteur. Elles encouragent l’exploration, la curiosité et l’apprentissage par le jeu.
+Trois heures, cela paraît beaucoup, mais cela s'additionne vite : marcher jusqu'à la boulangerie, danser dans la cuisine, grimper sur des coussins et jouer au parc, tout compte. Quand l'enfant est assis, l'OMS encourage la lecture et les histoires racontées par un adulte.[^1]
 
-## Quels sont les effets des écrans sur le développement sensori-moteur des jeunes enfants ?
+## Pourquoi jouer avec ses mains et son corps compte-t-il autant ?
 
-### Les écrans et leur influence sur l’attention des enfants
+Le jeu permet aux jeunes enfants de tout pratiquer à la fois : l'équilibre, la force, le contrôle de la main, les mots et les émotions. Le rapport de l'Académie américaine de pédiatrie (AAP) sur le jeu (2018) explique que jouer avec des adultes et d'autres enfants développe le langage, la réflexion et la maîtrise de soi, et que le jeu partagé aide à réguler le stress de l'enfant.[^2]
 
-Les écrans affectent la capacité d’attention des enfants. Ces technologies réduisent ainsi leur temps d’interaction avec le monde réel, nécessaire à un développement de leurs différents et de leur motricité. Cette réduction des interactions peut limiter les opportunités d’apprentissage par l’expérience, essentielles à une croissance équilibrée. Une étude menée par [Sandra V García et Tatiana Dias de Carvalho (2022)](https://doi.org/10.5546/aap.2022.eng.340)[^1] souligne que l’utilisation des écrans chez les tout-petits et les enfants d’âge préscolaire peut se faire au détriment d’activités favorisant le développement sensori-moteur et social.
+Les écrans peuvent prendre la place de ce type de jeu et des échanges, et les chercheurs étudient encore précisément comment l'usage des écrans influence le développement précoce.[^3] C'est pourquoi la plupart des experts veillent d'abord à ce que le jeu, la parole et le sommeil passent en premier. Pour des repères d'écran par âge, voyez notre [calculateur de temps d'écran](/tools/screen-time) et notre article sur [les écrans et les tout-petits](/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants).
 
-### Comment les échanges sociaux sont-ils affectés par l’exposition aux écrans ?
+## Quelles sont 12 idées de jeux sans écran pour bébés, tout-petits et enfants d'âge préscolaire ?
 
-L’exposition excessive aux médias numériques limite les occasions d’échanges sociaux directs, nécessaires au développement du langage et des compétences sociales. Cela peut entraîner une diminution de l’empathie et des compétences de résolution de conflits chez les plus jeunes. Une recherche de [Dr. Aleem Ali et Ayesha Inam (2023)](https://doi.org/10.33422/ejbs.v6i3.1091)[^2] montre un lien entre durée d’exposition aux écrans et difficultés de langage, de comportement, et de compétence sociale chez les enfants.
+Choisissez une idée par colonne au fil de la semaine. Chacune prend de 5 à 15 minutes.
 
-### L’impact éducatif des écrans sur le développement sensori-moteur
+| Âge | Grands mouvements | Petites mains | Sens | Faire semblant |
+|---|---|---|---|---|
+| 0-1 | Sur le ventre sur une couverture, avec un jouet juste hors de portée | Tenir et secouer une cuillère en bois ou un tissu doux | Un panier de textures sans danger : un foulard, une éponge, du papier qui froisse | Coucou-caché et imiter les grimaces de l'autre |
+| 1-2 | Ramper sur et à travers un chemin de coussins | Glisser de grands couvercles dans une boîte avec une fente | Transvaser de l'eau d'un gobelet à l'autre pendant le bain | Donner à manger à un doudou avec une cuillère |
+| 3-5 | Marches d'animaux : sauter comme une grenouille, ramper comme un ours, marcher comme un crabe | Rouler et écraser de la pâte à modeler | Une promenade pour ramasser feuilles, cailloux et bâtons | Construire une cabane et jouer à la maison, à la marchande ou au docteur |
 
-Même si certains contenus éducatifs sont bénéfiques, rien ne remplace l’apprentissage actif et les interactions physiques. L’engagement physique dans des activités d’apprentissage stimule la mémoire et la rétention d’informations de manière plus efficace. Le temps consacré aux activités exploratoires est également réduit. Le rôle des parents dans l’utilisation de ces outils est capital pour atténuer les effets négatifs sur le développement neuro-linguistique, comme le démontre [Guilherme Requião Radel Neto et al.](https://doi.org/10.5327/1516-3180.141s1.382)[^3].
+## Et si on vit dans un petit appartement ou qu'il pleut ?
 
-### Activités alternatives favorisant le développement sensori-moteur
+Pas besoin de jardin ni de grand salon pour bouger.
 
-Les activités ludiques et éducatives sans écran, comme les jeux de construction, les activités artistiques et les sorties en nature, stimulent les 5 sens et la motricité. Ces loisirs encouragent également le développement de la créativité et de l’imagination.
+- **Boum dansante :** mettez de la musique et figez-vous quand elle s'arrête.
+- **Îles de coussins :** posez des coussins au sol et sautez ou marchez de l'un à l'autre.
+- **Routes en ruban adhésif :** collez du ruban de masquage au sol comme route pour les petites voitures ou comme ligne à suivre.
+- **Escaliers et couloirs :** monter les escaliers ensemble ou faire la course jusqu'au bout du couloir, c'est de l'activité.
+- **Petit commis en cuisine :** remuer, verser et laver les légumes développent l'habileté des mains.
 
-## Comment affronter les défis liés à l’utilisation des écrans par les jeunes enfants ?
+Pour les plus grands, notre liste d'[activités d'apprentissage sans écran](/articles/10-screen-free-educational-apps-kids-will-actually-enjoy) propose d'autres idées, et notre article sur [les pauses d'écran](/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents) explique pourquoi un peu d'ennui est utile.
 
-### Les facteurs à prendre en compte lors de l’exposition aux écrans
+## Comment jouer en sécurité ?
 
-Il est primordial de limiter le temps passé devant les écrans. Il est également important de choisir des contenus adaptés à l’âge et à l’épanouissement de l’enfant. Instaurer des moments sans ces dispositifs, notamment lors des repas et avant le coucher, favorise des interactions familiales plus riches. D’après une enquête réalisée par Toluna-Harris Interactive pour l’Association e-Enfance/3018, l’âge moyen auquel les enfants commencent à utiliser internet est de 5 ans et 10 mois, et ils naviguent seuls sur le web à partir de 6 ans et 10 mois.
+- Gardez les petits objets, pièces, piles bouton, aimants et ballons de baudruche hors de portée des moins de 3 ans : ils peuvent provoquer un étouffement ou des blessures graves.
+- Restez toujours avec un enfant près de l'eau, même quelques centimètres dans un saladier ou une baignoire.
+- Ne mettez bébé sur le ventre que lorsqu'il est éveillé et que vous le surveillez.
+- Vérifiez que les meubles sur lesquels il grimpe sont stables et que les coussins ne glissent pas sur un sol dur.
 
-### Les conséquences de l’exposition excessive aux écrans chez les jeunes enfants
+## Quand demander de l'aide
 
-Une surexposition peut entraîner une diminution des interactions sociales. Il est donc nécessaire d’établir un équilibre entre le temps passé devant les écrans et les activités physiques et sociales. Des études, comme celle de [D. Hermawati et al. (2018)](https://doi.org/10.5582/irdr.2018.01007)[^4], associent une exposition précoce et excessive aux écrans à des symptômes autistiques, des retards de langage, et des troubles de l’attention.
+Chaque enfant se développe à son rythme, et les écarts normaux sont larges. Parlez-en à votre médecin, à la PMI ou à un pédiatre si :
 
-### Quelle est la relation entre les écrans et le développement psychomoteur des enfants ?
+- votre enfant perd une compétence qu'il avait déjà, comme s'asseoir, marcher ou dire des mots ;
+- un côté du corps semble beaucoup plus faible ou beaucoup moins utilisé que l'autre ;
+- votre enfant semble très raide ou très mou ;
+- vous êtes inquiet de la façon dont votre enfant bouge par rapport aux enfants du même âge.
 
-Les outils connectés sont susceptibles de perturber le développement psychomoteur. En effet, ils limitent les expériences sensorielles et motrices diversifiées, essentielles à une croissance harmonieuse. La variété des stimuli est capitale pour stimuler tous les aspects de la croissance de l’enfant.
+Demander tôt n'est jamais une perte de temps. C'est souvent rassurant et, si un accompagnement est nécessaire, il peut commencer plus tôt.
 
-## Que nous enseignent les observations cliniques sur l’utilisation des écrans chez les jeunes enfants ?
+## À essayer hors écran
 
-### Les comportements observés chez les enfants exposés aux médias numériques
+Montez un parcours d'obstacles en coussins de 15 minutes dans votre salon.
 
-Les observations cliniques révèlent une corrélation entre l’exposition précoce et intensive aux dispositifs numériques et divers problèmes de développement, tels que les troubles comportementaux. Ces constats soulignent l’importance de surveiller et de modérer l’utilisation de ces technologies dès le plus jeune âge.
+1. Disposez des coussins, une couverture sur deux chaises en guise de tunnel, et une ligne de ruban adhésif ou de ficelle au sol.
+2. Montrez le parcours à votre enfant : passer par-dessus les coussins, ramper dans le tunnel, marcher sur la ligne.
+3. Laissez-le essayer, puis chronométrez-le pour rire, ou ajoutez un défi, comme porter un doudou.
+4. Échangez les rôles : votre enfant invente le prochain parcours pour vous.
 
-### Les apprentissages perturbés par une utilisation intensive des écrans
+**Durée :** 15 minutes. **Âges :** de 1 à 5 ans (pour un bébé, un seul coussin à franchir suffit). **Matériel :** des coussins, une couverture, deux chaises, du ruban adhésif ou de la ficelle.
 
-Une utilisation intensive des dispositifs numériques perturbe quelquefois les processus d’apprentissage naturels. En effet, elle prive les petits d’expériences concrètes et interactives. L’apprentissage par l’expérience directe est irremplaçable pour le développement cognitif et le bien être des petits.
+Imprimez les cartes d'activités « 3-5 ans » à garder sur le frigo, depuis nos [ressources à imprimer](/printables).
 
-## En conclusion
+Cet article donne des informations générales et ne remplace pas un avis médical. Si vous êtes inquiet pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
-L’exposition aux écrans chez les jeunes enfants nécessite une attention particulière de la part des parents, des éducateurs et des professionnels de la santé. Il est capital de promouvoir des pratiques responsables et d’encourager des activités enrichissantes hors écran pour soutenir le développement sensori-moteur optimal des enfants.
+## Sources
 
-**Disclaimer**
+[^1]: Organisation mondiale de la santé (2019). Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age. https://www.who.int/publications/i/item/9789241550536. Résumé : https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
 
-Cet article vise à informer et à sensibiliser sur les effets de l’exposition aux écrans chez les jeunes enfants. Il est basé sur des études scientifiques actuelles, mais ne remplace pas les conseils d’un professionnel de la santé.
+[^2]: Yogman M, Garner A, Hutchinson J, Hirsh-Pasek K, Golinkoff RM, et al. (2018). The Power of Play: A Pediatric Role in Enhancing Development in Young Children. Pediatrics, 142(3). https://doi.org/10.1542/peds.2018-2058
 
-[^1]: García, S. V., & Dias de Carvalho, T. (2022). Screen use among toddlers and preschool children. [Lien](https://doi.org/10.5546/aap.2022.eng.340)
-
-[^2]: Ali, A., & Inam, A. (2023). Screen Exposure and Child Development: A Contextual Analysis of Pandemic. [Lien](https://doi.org/10.33422/ejbs.v6i3.1091)
-
-[^3]: Radel Neto, G. R., Nasser de Mello, N. F., da Silva, G. P., Rolim, T. A., & de Souza Pimenta, M. (n.d.). The impact of caregiver interaction with preschool children exposed inappropriately to screens on neurolinguistic development: a literature review. [Lien](https://doi.org/10.5327/1516-3180.141s1.382)
-
-[^4]: Hermawati, D., Rahmadi, F. A., Sumekar, T. A., & Winarni, T. (2018). Early electronic screen exposure and autistic-like symptoms. [Lien](https://doi.org/10.5582/irdr.2018.01007)
+[^3]: García SV, Dias de Carvalho T (2022). Screen use among toddlers and preschool children. Archivos Argentinos de Pediatría, 120(5). https://doi.org/10.5546/aap.2022.eng.340
