@@ -1,0 +1,179 @@
+# CuroSee editor (Sveltia CMS on editor.curosee.com)
+
+Human editors change articles, pages, authors, pocket aids and offline activities in a web editor, [Sveltia CMS](https://sveltiacms.app/), served as a small static site at `https://editor.curosee.com` (decision-006). Every save becomes a pull request in this repository. Nothing reaches the website until the pull request is merged on GitHub, after `content:check` passes and a person reviews it.
+
+- Code: [`editor/`](../editor/). Configuration: [`editor/public/config.yml`](../editor/public/config.yml).
+- Owner setup: [section 3](#3-owner-setup-one-time). Editors: [section 5](#5-guide-for-editors). Maintainers: [section 6](#6-maintenance).
+
+## 1. How it fits together
+
+```text
+editor.curosee.com (static files: Sveltia CMS + config.yml, strict CSP)
+   │  1. "Sign In with GitHub" opens a popup
+   ▼
+cms-auth.curosee.com (sveltia-cms-auth, a Cloudflare Worker) ── GitHub App "CuroSee Editor"
+   │  2. returns a GitHub user token (8 hours, refreshed automatically), valid only for curosee/curosee-content
+   ▼
+api.github.com ── 3. the browser reads the repo and, on Save, pushes a branch cms/<collection>/<key> and opens a draft PR
+   ▼
+GitHub: content:check + Editor workflows run on the PR ── a reviewer merges ── the app rebuilds with the new content
+```
+
+## 2. Security model and choices
+
+| Topic | Choice | Why |
+| --- | --- | --- |
+| Origin | Own subdomain, never the app origin | Sveltia keeps the GitHub token in the browser's `localStorage`. A script on the same origin as the app (an XSS, a third-party tag) could read it. |
+| CMS code | `@sveltia/cms` pinned to an exact version in `editor/package.json`, installed with `npm ci` from the lockfile (sha512-verified) and bundled by Vite into `/assets/*` | No CDN at runtime: the CSP only allows scripts from the editor's own origin. |
+| Subresource Integrity | `index.html` loads the entry script with a `sha384` `integrity` attribute (Vite plugin in `vite.config.mjs`); `npm run check:dist` verifies it | Protects the entry point against tampering on the host or a cache. The lazy chunks come from the same origin and were built from the same verified packages. |
+| CSP | `default-src 'none'`; scripts `'self'` (+ `'wasm-unsafe-eval'` for the HEIC/PDF decoders); network only to `api.github.com`, `www.githubstatus.com` and the auth Worker; images only from the editor, `blob:`/`data:` and GitHub avatars; `frame-ancestors 'none'` | The editor cannot load or send anything elsewhere. Set in `editor/public/_headers` (Cloudflare Pages / Netlify), `editor/deploy/Caddyfile` (Docker image) and `editor/deploy/nginx.conf`; `npm run check` fails when the three differ or when the policy is loosened. |
+| Search engines | `X-Robots-Tag: noindex`, `<meta name="robots">`, `robots.txt` disallowing everything | The editor is a tool, not content. |
+| Sign-in | GitHub App + **sveltia-cms-auth** Worker | Recommended: see below. |
+| Publishing | `publish_mode: editorial_workflow` and `publish: false` on every collection | Every save is a pull request. Merging happens on GitHub, where `content:check` runs. |
+| Deleting | `delete: false` | Removing a published entry needs a redirect: do it by pull request. |
+| Preview pane | Off | It would not look like the site; the second pane shows another language instead. |
+| Stock photos, external media libraries, AI translation in the editor | Off | Each needs more origins in the CSP and sends content or keys to third parties. |
+
+**Sign-in options (researched December 2026, Sveltia CMS 5.7.0):**
+
+- **GitHub PKCE (no server): not possible.** Sveltia lists PKCE for GitHub as unimplemented, because GitHub does not support client-side PKCE for single-page apps. It only works for GitLab.
+- **sveltia-cms-auth Worker + GitHub App (recommended, used here).** Free Cloudflare Worker, one small service. The GitHub App is installed on `curosee/curosee-content` only, so tokens cannot touch other repositories, and user tokens expire after 8 hours (refreshed automatically for up to 6 months of inactivity). `ALLOWED_DOMAINS` limits it to `editor.curosee.com`.
+- **Sveltia CMS Additions.** A newer Worker with a Durable Object, user accounts and roles for editors without GitHub accounts. More moving parts than we need while editors have GitHub accounts.
+- **Access token sign-in.** Kept for the owner as a fallback (fine-grained token, this repository only, with an expiry). Turn it off by setting `auth_methods: [oauth]` in `config.yml`.
+
+## 3. Owner setup (one time)
+
+You need: admin on the `curosee` GitHub organisation, the Cloudflare account that holds the `curosee.com` zone, and the Coolify server. Allow about 45 minutes.
+
+### 3.1 Deploy the auth Worker
+
+1. Open <https://github.com/sveltia/sveltia-cms-auth> and click **Deploy to Cloudflare Workers** (or clone it and run `npx wrangler deploy`). Keep the name `sveltia-cms-auth`.
+2. In Cloudflare → **Workers & Pages** → `sveltia-cms-auth` → **Settings** → **Domains & Routes** → **Add** → **Custom domain**: `cms-auth.curosee.com`. Cloudflare creates the DNS record and the certificate.
+3. Leave the variables for step 3.3.
+
+### 3.2 Create the GitHub App
+
+1. Open <https://github.com/organizations/curosee/settings/apps/new>.
+2. Fill in:
+   - **GitHub App name:** `CuroSee Editor` (must be unique on GitHub; 34 characters at most).
+   - **Homepage URL:** `https://editor.curosee.com`
+   - **Callback URL:** `https://cms-auth.curosee.com/callback`
+   - **Expire user authorization tokens:** checked. **Request user authorization (OAuth) during installation:** unchecked. **Enable Device Flow:** unchecked.
+   - **Webhook:** uncheck **Active**.
+   - **Repository permissions:** Contents **Read and write**, Pull requests **Read and write**, Metadata **Read-only** (set automatically). Everything else **No access** (in particular Workflows and Administration).
+   - **Where can this GitHub App be installed?** Only on this account.
+3. **Create GitHub App**. Copy the **Client ID**. Under **Client secrets**, click **Generate a new client secret** and copy it (shown once; do not paste it anywhere else).
+4. In the app's sidebar, **Install App** → **Install** next to `curosee` → **Only select repositories** → `curosee/curosee-content` → **Install**.
+
+### 3.3 Configure the Worker
+
+Cloudflare → `sveltia-cms-auth` → **Settings** → **Variables and Secrets** → add:
+
+| Name | Value | Type |
+| --- | --- | --- |
+| `GITHUB_CLIENT_ID` | the Client ID | Text |
+| `GITHUB_CLIENT_SECRET` | the client secret | **Secret** |
+| `ALLOWED_DOMAINS` | `editor.curosee.com` | Text |
+
+**Deploy**. If you used another Worker URL than `https://cms-auth.curosee.com`, change `backend.base_url` in `editor/public/config.yml` and the `connect-src` origin in `editor/public/_headers`, `editor/deploy/Caddyfile` and `editor/deploy/nginx.conf` in one pull request (`npm --prefix editor run check` fails if they disagree).
+
+### 3.4 DNS for editor.curosee.com
+
+Cloudflare → `curosee.com` → **DNS** → **Add record**: type `A`, name `editor`, IPv4 = the Coolify server (add `AAAA` too if the server has IPv6), **Proxied**. TLS between Cloudflare and Coolify works as for the app (Full (strict), see the app's `docs/CUTOVER.md` §2).
+
+For this hostname, make sure Cloudflare does not inject scripts the CSP would block: no Rocket Loader, no automatic Web Analytics beacon, no Email Address Obfuscation (Rules → Configuration Rules, hostname `editor.curosee.com`, if any of these is on for the zone).
+
+### 3.5 Coolify service
+
+The repository is public, so no deploy key is needed.
+
+1. Coolify → your project → **New Resource** → **Public Repository** → `https://github.com/curosee/curosee-content`, branch `main`.
+2. **Build Pack:** `Dockerfile`. **Base Directory:** `/editor`. **Dockerfile Location:** `/Dockerfile`. **Ports Exposes:** `80`.
+3. **Domains:** `https://editor.curosee.com`.
+4. Save, **Deploy**. Enable automatic deployment on push (Coolify webhook, or the GitHub App integration), so a merged config change goes live by itself. Content changes do not need an editor redeploy: the editor reads content from GitHub.
+
+The image builds the site with `npm ci && npm run build` and serves `dist/` with Caddy and the headers from `deploy/Caddyfile`.
+
+Alternatives: Coolify's **Static** build pack (build command `npm ci && npm run build`, publish directory `dist`, base directory `/editor`, and paste `editor/deploy/nginx.conf` as the custom nginx configuration), or **Cloudflare Pages** (root directory `editor`, build command `npm ci && npm run build`, output `dist`; it applies `_headers` itself).
+
+### 3.6 Check the deployment
+
+```bash
+curl -sI https://editor.curosee.com/ | grep -iE 'content-security-policy|x-robots-tag|strict-transport'
+curl -s https://editor.curosee.com/robots.txt
+```
+
+Then open `https://editor.curosee.com`, click **Sign In with GitHub**, authorise **CuroSee Editor**, and check that the collections load. Open an article, change nothing, and close it.
+
+### 3.7 Protect `main` (recommended, free for public repositories)
+
+Branch protection is not available for private repositories on the free plan, but `curosee-content` is public, so rulesets are free. Settings → **Rules** → **Rulesets** → **New branch ruleset**: target `main`; enable **Restrict deletions**, **Block force pushes**, **Require a pull request before merging** (1 approval if you have a second reviewer, otherwise 0), **Require status checks to pass** (`content:check`, and `editor config, build and smoke test` once it has run once). Add yourself to the bypass list for emergencies. Without this, editors with Write access can push to `main` with git directly, outside the CMS.
+
+### 3.8 Invite editors
+
+Editors need a GitHub account (with two-factor authentication; you can require it in the organisation settings).
+
+1. `curosee/curosee-content` → **Settings** → **Collaborators and teams** → **Add people** → the editor's GitHub username → role **Write**. They become an outside collaborator of this repository only, with no access to `curosee/curosee.com` or other repositories.
+2. Send them `https://editor.curosee.com` and [section 5](#5-guide-for-editors). On first sign-in GitHub asks them to authorise the **CuroSee Editor** app.
+3. To remove someone: same page → **Remove**. Their token stops working for the repository at once. They can also revoke the app under GitHub → Settings → Applications → Authorized GitHub Apps.
+
+Read-only people cannot sign in (Sveltia needs Write). Reviewers who only comment on pull requests do not need the editor.
+
+## 4. What is configured
+
+| Collection | Files | Notes |
+| --- | --- | --- |
+| Articles | `content/articles/<key>/index.<locale>.md` | Create allowed, delete off. Per-entry media in `media/articles/<key>/`. Filters: drafts, published. Groups: category, author. |
+| Pages | `content/pages/<key>/index.<locale>.md` | Fixed set (About, legal pages): no create or delete in the CMS. |
+| Authors | `content/authors/<key>/index.<locale>.md` | Real people only, with their agreement. |
+| Pocket aids | `content/pocket-aids/<key>/index.<locale>.yml` | 6 fixed sets × 8 cards; key, code and card ids are read-only; cards cannot be added, removed or reordered. Mirrors `schema/pocket-aid-set.schema.json` (TASK-023). |
+| Offline activities | `content/activities/<key>/index.<locale>.md` | **Provisional**, modelled on the catalog spec until TASK-023 adds the activity schema. `npm run check` reports it as pending until then, and fails once that schema exists and differs, so whichever lands second aligns the two. |
+
+- **Languages:** `en` (default), `fr`, `es`, `ar`, `fa`, one file per language (`i18n.structure: multiple_files`). `ar` and `fa` panes render right to left. New entries start in English only (`initial_locales: [en]`); other languages are added from the language menu or by the translation agents.
+- **Per-field language rules:** text is per language (`i18n: true`); keys, dates, category, author, tags, cover image and aliases are shared (`sync`, editable in any pane and copied to all); pocket-aid codes, icons and age bands are `duplicate` (edited in English only). The WordPress origin (`legacy`) is shown read-only.
+- **Validation mirrors `scripts/lib/schema.mjs`:** required fields, lengths (title 200, description 300, SEO title 70, pocket-aid card front 120 / back 220), patterns (keys, `/media/` paths, https links, plain-text card lines), option lists (categories from `content/taxonomies/categories.yml`, translation status, locales, icons, age bands).
+- **Output:** empty optional fields are left out (`omit_empty_optional_fields`), because the schemas reject `null` and `""`. No `default` on optional fields: Sveltia would write it into existing entries on save.
+- **Media:** uploads are converted to WebP (quality 80, 2000 px at most), file names slugified to lowercase ASCII, 1 MB maximum for the converted file (a 10 MB PNG photo became a 0.5 MB WebP in testing), saved to `media/<collection>/<key>/` and referenced as `/media/<collection>/<key>/<file>.webp`. SVG cannot be chosen.
+- **Rich text:** bold, italic, links, headings 2-4, lists, quotes, tables and images. No H1, no code, no image captions or linked images (they would be written as HTML, which `content:check` rejects). Footnotes such as `[^1]` survive editing; to add new ones, switch the body to **Markdown** mode.
+- **Commits:** `content(<Collection label>): add|update <key>` (Sveltia uses the singular label, for example `content(Article): update screen-time-before-bed`, plus `+N` when it saves several language files) on branch `cms/<collection>/<key>`, opened as a draft pull request with Sveltia's workflow labels.
+
+## 5. Guide for editors
+
+1. Go to `https://editor.curosee.com` and click **Sign In with GitHub**.
+2. Pick a collection, open an entry. The left pane is English; the right pane shows another language (switch it with the language menu). Fields marked `*` are required. The counters show the length limits.
+3. **Save** creates or updates your pull request on GitHub. The status menu at the top shows *Draft*, *In review* or *Ready*. There is no Publish button: a reviewer merges the pull request on GitHub after the automatic checks pass. The site updates after the next build.
+4. **New article:** fill in the English version first (title, description, URL key, category, text). The URL key becomes the address and the folder name and never changes after the first save. The other four languages must exist before the pull request can pass `content:check`: the translation step adds them, or the reviewer lists them in `content/missing-locales.yml` with a reason.
+5. **Translations:** set *Translation status* honestly. Only a fluent person sets *checked*, and fills in *Checked by*. Read [human-review.md](human-review.md) and [editorial-policy.md](editorial-policy.md).
+6. **Hide a language version:** turn on *Draft* in that language and say why in *Why it is a draft*.
+7. **Images:** landscape, ours or freely licensed, no identifiable children. Always write the image description (alt text) in every language.
+8. **Pocket aids:** plain text only (no Markdown, links or line breaks), short enough for a printed card. All five languages must be ready, because a deck is printed as a whole.
+
+If something looks wrong, close the entry without saving. Nothing changes on the site until a reviewer merges.
+
+## 6. Maintenance
+
+```bash
+cd editor
+npm ci
+npm test               # unit tests of the checks
+npm run check          # config vs Sveltia schema, content schemas, content files, headers
+npm run build          # dist/
+npm run check:dist     # SRI and built files
+npx playwright install chromium   # once
+npm run smoke          # headless browser test against a mock of the GitHub API
+npm run preview        # http://localhost:4173 with the production headers
+```
+
+The **Editor** workflow (`.github/workflows/editor.yml`) runs all of this on pull requests that touch `editor/`, `content/`, `schema/` or `scripts/lib/`.
+
+- **Upgrading Sveltia:** `npm install --save-exact @sveltia/cms@<version>`, read the release notes, then `npm run check`, `npm run build`, `npm run check:dist` and `npm run smoke`. The check validates `config.yml` against the JSON schema shipped with the installed version; the smoke test signs in, opens an article, checks the right-to-left pane, edits and saves, and fails if the saved files change anything but the edit or if the CSP blocks something.
+- **Changing a content schema** (`scripts/lib/schema.mjs`, then `npm run schema:build`): change `editor/public/config.yml` in the same pull request. `npm run check` lists every difference (missing or unknown field, required flag, options, lengths, patterns) and every content key the config does not define.
+- **Local editing without the Worker:** on `npm run preview`, use **Sign In Using Access Token** with a fine-grained token (this repository only, Contents and Pull requests read/write, short expiry), or **Work with Local Repository** to edit your clone directly (Chromium browsers).
+- **Allowing in-editor AI translation:** add the provider's API origin (for example `https://api.anthropic.com`) to `connect-src` in the three header files and to `ALLOWED_CONNECT` in `editor/scripts/lib/policy.mjs`. Each editor then stores their own API key in the browser. Off by default.
+
+## 7. Known limits
+
+- **Not verified end to end:** the GitHub sign-in through the Worker and the GitHub App, and the Coolify deployment, need the owner's accounts. They were checked against Sveltia's and sveltia-cms-auth's documentation. Locally verified: the config loads in headless Chromium under the production CSP with no violations; with a mock of the GitHub API serving this repository, the collections list the real entries, an article opens with all languages, the Arabic pane renders right to left, a title edit and a body edit (footnotes included) save to a branch and a draft pull request without changing anything else, a new article is written in the schema's format, and an uploaded PNG is converted to a 2000 px WebP under `media/articles/<key>/`. `content:check` passes on the files the CMS wrote, apart from the expected missing-language errors for the new article.
+- **YAML formatting on first save:** Sveltia rewrites the frontmatter of every language file of an entry it saves. It writes dates unquoted (`date: 2024-02-22`) and quotes strings with `'` only where needed, while the migrated files use `"`. The data does not change (`content:check` and the app parse YAML with the core schema, where dates stay strings, see `scripts/lib/frontmatter.mjs`), but the first CMS save of an entry shows these formatting lines in the diff. A loader that resolves YAML timestamps would read such dates as `Date` objects: keep using the core schema.
+- **Features that need a CDN** (emoji picker, code-block syntax highlighting, map tiles) are blocked by the CSP. The configuration does not use them.
+- A token in `localStorage` is readable by any script running on `editor.curosee.com`: never add analytics, tag managers or other third-party scripts to the editor.
