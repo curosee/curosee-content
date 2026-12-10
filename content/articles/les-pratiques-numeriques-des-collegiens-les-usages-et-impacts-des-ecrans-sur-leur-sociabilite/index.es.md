@@ -1,127 +1,109 @@
 ---
 translationKey: les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite
-title: "Las prácticas digitales de los alumnos de secundaria: los usos e impactos de las pantallas en su sociabilidad"
-description: La era digital, con la omnipresencia de las pantallas, ha transformado de manera significativa la forma en que los adolescentes interactúan con el mundo.
+title: "Pantallas de los 10 a los 14 años: guía para padres"
+description: Cuando tu hijo ya tiene móvil, céntrate en normas para los grupos, deberes sin avisos, el móvil fuera del dormitorio por la noche y una actividad sin pantallas.
 date: "2024-02-08"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
-image: /media/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/cover.webp
-imageAlt: "Las prácticas digitales de los alumnos de secundaria: los usos e impactos de las pantallas en su sociabilidad"
-imageCredit: Glenn Carstens Peters / Unsplash
-sourceLocale: fr
+image: /media/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/boy-and-girl-outdoors.webp
+imageAlt: Un niño y una niña algo mayor están sentados al aire libre bajo los árboles, mirando a lo lejos.
+imageCredit: Izzy Park / Unsplash
+faq:
+  - q: Mi hijo recibe 200 mensajes cada noche. ¿Es un problema?
+    a: No por sí solo. Los grupos de chat muy activos son normales a esta edad. Se convierte en un problema si los mensajes le quitan el sueño, le distraen de los deberes o le generan ansiedad. Enséñale a silenciar un grupo o activar un modo concentración, acordad una hora para que el móvil vaya a su sitio de carga y recuérdale que nunca tiene que contestar al momento.
+  - q: Han dejado a mi hijo fuera de un grupo de chat. ¿Qué hago?
+    a: "Escucha primero y toma en serio su dolor: que te dejen fuera en internet puede doler tanto como en el patio. Evita contactar directamente con otros niños. Ayúdale a pensar con quién le gusta pasar tiempo y organiza un encuentro cara a cara. Si la exclusión es intencionada y repetida, o va con mensajes crueles, trátala como acoso y habla con el centro."
+  - q: ¿Debe mi hijo llevar el móvil al colegio o instituto?
+    a: Las normas varían según el país y el centro, y muchos piden ya que los móviles estén apagados o guardados durante la jornada. Apoya la norma del centro, para que tu hijo no quede atrapado entre dos tipos de expectativas. Si necesitas localizarle, acordad hacerlo a través de secretaría o al final del día.
+sourceLocale: en
 translation:
   status: machine
-  sourceHash: 53b4b60bf5bef57e
+  sourceHash: f1a9d9101e8161d1
 draft: false
 legacy:
   wpId: 769
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/
 ---
 
-La era digital con la omnipresencia de las pantallas ha transformado de manera significativa la forma en que los adolescentes interactúan con el mundo. Este artículo pone de relieve las prácticas digitales de los estudiantes de secundaria, los impactos de las pantallas en su sociabilidad y propone recomendaciones para un uso equilibrado de las tecnologías.
+Cuando tu hijo ya tiene móvil, la pregunta deja de ser "¿cuándo?" y pasa a ser "¿cómo?". Entre el final de primaria y los primeros años de secundaria, más o menos de los 10 a los 14 años, cuatro hábitos ayudan más: normas claras para los grupos de chat, deberes sin notificaciones, el móvil aparcado fuera del dormitorio por la noche y al menos una actividad sin pantallas. Hablar a menudo importa más que cualquier ajuste, porque los problemas en internet se arreglan mejor pronto.
 
-## ¿Cuáles son las prácticas digitales de los estudiantes de secundaria?
+## Lo esencial
 
-Los jóvenes de hoy navegan en un entorno ultra digitalizado. Un estudio de Bulut y Gokce (2023) reveló un aumento del tiempo frente a la pantalla entre los adolescentes, principalmente por las redes sociales y los juegos. Subraya así la importancia de comprender estas prácticas en el contexto de su bienestar[^1].
+- No hay una edad perfecta para el primer móvil; la madurez y las normas familiares importan más.
+- Los grupos de chat son hoy el centro de la vida social, así que acordad pronto unas normas.
+- Las notificaciones y el uso nocturno son las mayores amenazas para los deberes y el sueño.
+- Lo que tu hijo hace con el móvil importa más que el total de minutos.
+- Un club, un deporte o una afición sin pantallas da a las amistades un segundo hogar.
 
-### Sus usos principales de las pantallas
+## ¿Qué dicen las recomendaciones sobre el móvil a esta edad?
 
-Las pantallas se utilizan para la educación, el entretenimiento y la comunicación. Huang et al. (2022) mostraron que el impacto del uso de los teléfonos inteligentes en las relaciones sociales varía según el tipo de contenido. Esto indica una relación compleja entre el tiempo frente a la pantalla y la sociabilidad[^2].
+Las tres principales referencias coinciden en que no hay un número de horas diarias para esta edad, pero difieren sobre el móvil.
 
-### ¿Cómo medir las horas pasadas frente a las pantallas?
+| | Consejos para 10 a 14 años |
+|---|---|
+| **OMS (2020)** | Limitar las pantallas de ocio; no da cifras.[^1] |
+| **AAP (2026)** | No hay una edad segura única para el primer móvil; valora si tu hijo está preparado. Mantén el dormitorio y la hora antes de dormir sin pantallas, y vigila las apps diseñadas para seguir deslizando.[^2] |
+| **Comisión de expertos francesa sobre las pantallas (2024)** | Nada de móvil antes de los 11; desde los 11, un móvil sin internet; desde los 13, internet pero sin redes sociales; redes sociales desde los 15.[^3] |
 
-La medición del tiempo frente a la pantalla es indispensable para comprender su impacto. Las aplicaciones de seguimiento del número de horas diarias de conexión y los diarios auto-reportados ofrecen medios para cuantificar esta exposición.
+Difieren porque se fijan en preguntas distintas. La OMS se centra en la actividad física y el sueño, la AAP en el contexto y el diseño de las apps, y la comisión francesa adopta un enfoque prudente y por etapas. Cualquiera de ellas es un punto de partida razonable. Nuestro artículo sobre [la edad del primer móvil](/articles/la-france-veut-reguler-le-temps-decran-des-enfants) va más allá. Esta guía trata de la vida después de que llega el móvil.
 
-### ¿Cuáles son las prácticas culturales asociadas al uso de las pantallas?
+## ¿Qué normas de casa ayudan con los grupos de chat?
 
-Las pantallas facilitan el acceso a una diversidad de contenidos culturales. Los jóvenes y los adolescentes tienen así la oportunidad de formar parte de comunidades globales y locales. Tienen la posibilidad de descubrir y participar en diversas formas culturales.
+Los grupos pueden ser divertidos y de apoyo, pero también agobiantes y a veces crueles. Cuatro normas sencillas ayudan:
 
-### Las herramientas digitales más populares entre los estudiantes de secundaria
+1. **Escribe solo lo que dirías cara a cara.** Los mensajes se pueden capturar y compartir.
+2. **Pregunta antes de compartir una foto de otra persona.** Siempre.
+3. **No tienes que contestar al momento.** Silencia los grupos muy activos durante los deberes, las comidas y por la noche.
+4. **Si algo te hace sentir mal, haz una captura y cuéntaselo a un adulto.** Puedes salir de un grupo que se ha vuelto cruel.
 
-Plataformas como Instagram, Snapchat y TikTok son muy populares. Reflejan ciertos usos, como las preferencias de los jóvenes por las interacciones sociales y el contenido visual.
+Escribid las normas juntos y acordad qué pasa si se incumplen. Nuestro artículo sobre [control parental y ajustes de seguridad](/articles/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite) explica cómo configurar el silencio, los modos concentración y la privacidad.
 
-## ¿Cuáles son los impactos de las pantallas en la sociabilidad de los estudiantes de secundaria?
+## ¿Cómo puede hacer los deberes sin notificaciones constantes?
 
-Manwell et al. (2022) han discutido los riesgos de la exposición excesiva a las pantallas, incluida la posible aparición de la « demencia digital ». Señalan los efectos a largo plazo en la cognición y la sociabilidad[^3].
+Cada vibración roba atención, y volver a concentrarse lleva tiempo. A muchas familias les ayudan estos pasos:
 
-### Diferencias en las prácticas digitales entre chicos y chicas
+- Durante los deberes, el móvil se queda en otra habitación, o boca abajo con un modo concentración activado.
+- Tu hijo mira los mensajes en descansos planificados, por ejemplo cada 30 minutos.
+- Si los deberes necesitan pantalla, cierra antes las demás apps y pestañas.
 
-En los chicos, la tendencia son los videojuegos, mientras que las chicas utilizan más las redes sociales. Estos comportamientos distintos influyen de manera diferente en su sociabilidad. No obstante, un estudio revela que las disparidades en la duración de la exposición a las pantallas son mínimas. Se señaló una diferencia media de solo 10 minutos a la edad de cinco años y medio y prácticamente ninguna diferencia antes de esa edad.
+Nuestro [organizador familiar](/tools/family-scheduler) puede ayudarte a planificar deberes, actividades y momentos sin pantallas para toda la semana.
 
-### Los efectos de los videojuegos y la televisión en la sociabilidad de los adolescentes
+## ¿Dónde debe dormir el móvil?
 
-Algunos títulos fomentan la cooperación y la interacción. Dan lugar así a una nueva forma de sociabilidad digital. Sin embargo, es importante reconocer que, en algunos casos, el compromiso excesivo con los videojuegos puede conducir al aislamiento social. Esta dualidad subraya la necesidad de un enfoque equilibrado en su consumo. Paralelamente, demasiado tiempo frente a la televisión puede reducir las interacciones cara a cara. Esto limitará entonces el desarrollo de las habilidades sociales.
+Fuera del dormitorio. La Academia Estadounidense de Pediatría (AAP, 2026) aconseja mantener el dormitorio y la hora antes de dormir sin pantallas.[^2] Una revisión de 20 estudios relacionó usar el móvil o la tableta al acostarse con un sueño más corto y de peor calidad, y con más cansancio al día siguiente.[^4]
 
-### ¿Cuál es la importancia de las prácticas digitales transversales en la sociabilidad de los jóvenes?
+Elige un lugar de carga en la cocina o la entrada. Funciona mejor si los móviles de los padres también van allí.
 
-Los usos digitales transversales, como la utilización simultánea de varias plataformas, juegan un papel capital en la identidad social y en la capacidad para desenvolverse en entornos sociales complejos.
+## ¿Qué ayuda cuando las amistades se tuercen en internet?
 
-## ¿Cómo medir y gestionar los usos de las pantallas en los estudiantes de secundaria?
+Enfadarse con los amigos es parte de crecer, pero en internet puede ser público y difícil de evitar. Escucha primero, sin correr a quitarle el móvil. Ayuda a tu hijo a pensar opciones: hablar cara a cara con el amigo, tomarse un descanso del grupo o pedir ayuda a un profesor. Si se repite o es cruel, trátalo como acoso. Nuestra guía sobre [ciberacoso y riesgos en internet](/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants) explica qué hacer en las primeras 24 horas.
 
-La gestión equilibrada del uso de las pantallas es primordial. Los padres deben reconocer tanto las ventajas como los riesgos potenciales de esta exposición. Es necesario un seguimiento minucioso de las prácticas digitales de sus hijos.
+También ayuda saber qué dicen los estudios sobre el móvil y las amistades:
 
-### Recomendaciones sobre el tiempo frente a la pantalla para niños y adolescentes
+- **Lo que hacen importa más que los minutos.** Un estudio con más de 46 000 adolescentes en China encontró que la mayoría de los usos del móvil no se relacionaban con sus relaciones con padres, amigos o profesores. Los videojuegos tenían una pequeña relación negativa, y usar el móvil para aprender o informarse, pequeñas relaciones positivas.[^5]
+- **Los adolescentes más jóvenes podrían ser más sensibles a las redes sociales.** Un estudio británico estimó que un mayor uso de redes sociales predecía una satisfacción vital algo menor un año después a ciertas edades: hacia los 11 a 13 años en las chicas y los 14 a 15 en los chicos.[^6] Son estimaciones basadas en lo que los propios adolescentes declararon. Los efectos fueron pequeños y describen medias, no a cada niño.
 
-Los expertos recomiendan limitar el tiempo frente a la pantalla con fines de entretenimiento y educativos. La promoción de actividades fuera de la pantalla, como los pasatiempos, debe llevarse a cabo en paralelo.
+## ¿Por qué mantener un club o deporte sin pantallas?
 
-### Trampas a evitar en el uso de consolas de juego y herramientas digitales por parte de los jóvenes
+Un club, un deporte, un grupo de música o un grupo juvenil da a tu hijo amigos que le conocen en la vida real. Cuando un grupo de chat va mal, esas amistades siguen ahí. Las actividades regulares también dan confianza y estructuran la semana. Si el dinero escasea, busca opciones gratuitas en el colegio, la biblioteca o los centros cívicos.
 
-Es fundamental supervisar los contenidos y fomentar un uso moderado para evitar los impactos negativos en la sociabilidad y el bienestar de los niños y adolescentes. Además, debe evitarse la sustitución de las interacciones sociales reales por interacciones virtuales. De hecho, esto puede contribuir a una tendencia al aislamiento en algunos jóvenes.
+## Prueba esto sin pantallas
 
-### ¿Cuáles son las respuestas a las preguntas frecuentes sobre el uso de las pantallas entre los alumnos?
+**Planea un encuentro cara a cara** (10 minutos para planearlo, de 10 a 14 años, necesitas un calendario)
 
-Las preocupaciones incluyen los efectos en la salud mental, la concentración, el sueño y las dificultades escolares. Estos últimos resultan de una sobreexposición a las pantallas, en particular en la vida cotidiana de los más jóvenes. Esto requiere un enfoque equilibrado e informado.
+1. Pregunta a tu hijo a qué amigo le gustaría ver en persona esta semana.
+2. Elegid juntos un plan sencillo: un paseo, una vuelta en bici, hacer galletas o un juego en casa.
+3. Ayúdale con la parte práctica: un mensaje a los padres del amigo, una hora, quién lleva y trae.
+4. Después, pregúntale qué le gustó. Convertidlo en costumbre.
 
-### ¿Cómo gestionar de la mejor manera los usos de las pantallas en los adolescentes?
+Imprimible: pronto habrá entre los imprimibles de CuroSee un acuerdo familiar sobre el móvil, con espacio para vuestras normas de los grupos. Mientras tanto, una lista escrita a mano en la nevera sirve igual de bien esta noche.
 
-La puesta en marcha de reglas claras y el fomento de actividades alternativas son indispensables para un uso saludable de las pantallas. Además, es fundamental encuadrar específicamente el tiempo que pasan los adolescentes en los juegos en red. Períodos de juego limitados y la promoción de las interacciones sociales directas servirán para contrarrestar el tiempo en línea.
+Este artículo ofrece información general y no sustituye el consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
-### Los efectos de los dispositivos digitales en la concentración
-
-Aunque son fuente de distracción, los dispositivos digitales también ofrecen herramientas para mejorar la organización y la gestión del tiempo. No obstante, es esencial enseñar a los adolescentes estrategias de gestión de la atención para minimizar las interrupciones y favorecer una concentración sostenida durante el uso de estas tecnologías.
-
-## ¿Cuáles son las soluciones para promover prácticas digitales saludables entre los adolescentes?
-
-La educación mediática y el establecimiento de límites saludables son cruciales para fomentar un uso equilibrado de las pantallas. También es beneficioso implicar a los adolescentes en la creación de estos límites. Entonces se convierten en actores de su propia gestión digital.
-
-### Buenas prácticas a adoptar para limitar los abusos de las pantallas
-
-Crear espacios sin pantalla y definir momentos dedicados a la familia y a los amigos puede ayudar a limitar el uso excesivo. Fomentar también los pasatiempos creativos o físicos puede ofrecer alternativas enriquecedoras al tiempo frente a las pantallas.
-
-### ¿Cómo fomentar prácticas culturales equilibradas en los jóvenes frente a las pantallas?
-
-Promover la diversidad de experiencias culturales, tanto digitales como físicas, es esencial para un desarrollo equilibrado. Las actividades culturales como las visitas a museos o la participación en talleres artísticos contribuyen a enriquecer la experiencia cultural de los jóvenes más allá de lo digital.
-
-### ¿Qué programas educativos tienen como objetivo sensibilizar a los jóvenes sobre usos digitales responsables?
-
-Iniciativas como « Safer Internet Day » pretenden enseñar a los jóvenes las competencias necesarias para navegar de manera segura y responsable en el espacio digital. La inclusión de programas escolares que aborden la ciudadanía digital también puede influir en la educación de los jóvenes hacia un uso responsable de Internet.
-
-### ¿Cómo favorecer un uso equilibrado de las pantallas a la vez que se fomenta la sociabilidad de los jóvenes?
-
-Promover actividades que combinen el uso de las pantallas con interacciones sociales presenciales es clave para una sociabilidad equilibrada. Organizar eventos sociales donde la tecnología sirva como herramienta de conexión más que como distracción puede ayudar a mantener ese equilibrio.
-
-## ¿Cuáles son las tendencias emergentes en materia de prácticas digitales de los estudiantes de secundaria?
-
-La integración de tecnologías como la realidad aumentada está a punto de transformar las prácticas digitales. De hecho, este campo ofrece nuevas oportunidades para el aprendizaje y la sociabilidad. El auge de las plataformas educativas interactivas y de los juegos serios también muestra cómo el aprendizaje puede volverse más atractivo y adaptado a los intereses de los jóvenes.
-
-### ¿Cómo evolucionan las prácticas digitales de los jóvenes frente a las nuevas tendencias relacionadas con las pantallas?
-
-La aparición de la realidad aumentada y virtual, así como la popularidad creciente de las plataformas de streaming y de podcasting, generan una verdadera revolución. Estas tecnologías permiten a los adolescentes consumir y crear contenido acorde con sus intereses. Estas oportunidades refuerzan aún más su sentimiento de pertenencia y su identidad en comunidades en línea.
-
-### Nuevas prácticas digitales de uso de las pantallas observadas entre los estudiantes de secundaria y sus impactos en la sociabilidad
-
-Esta inmersión en lo digital facilita las comunicaciones en línea, pero a veces puede sustituir las interacciones cara a cara. Esta situación corre el riesgo de comprometer el desarrollo de habilidades sociales más matizadas. Además, algunos jóvenes se encuentran más conectados virtualmente que en la realidad.
-
-## En conclusión
-
-El uso de las pantallas entre los estudiantes de secundaria presenta limitaciones y oportunidades. Con un enfoque equilibrado, es posible desenvolverse en este entorno digital de manera sana y productiva. Entonces será posible maximizar las ventajas y minimizar los riesgos.
-
-**Disclaimer**
-
-Este artículo se proporciona únicamente con fines informativos y no constituye un consejo profesional, jurídico, médico ni de otra índole. La información contenida en este documento se basa en datos disponibles en el momento de su redacción y puede cambiar con el tiempo.
-
-[^1]: Bulut, G.Ç., & Gokce, S. (2023). Problematic social media use, digital gaming addiction and excessive screen time among Turkish adolescents during remote schooling: implications on mental and academic well-being. _Marmara Medical Journal_. [https://dx.doi.org/10.5472/marumj.1244628](https://doi.org/10.5472/marumj.1244628)
-
-[^2]: Huang, S., Lai, X., Zhao, X., Dai, X.-j., Yao, Y., Zhang, C., & Wang, Y. (2022). Beyond Screen Time: Exploring the Associations between Types of Smartphone Use Content and Adolescents’ Social Relationships. _International Journal of Environmental Research and Public Health_. [https://dx.doi.org/10.3390/ijerph19158940](https://doi.org/10.3390/ijerph19158940)
-
-[^3]: Manwell, L., Tadros, M., Ciccarelli, T., & Eikelboom, R. (2022). Digital dementia in the internet generation: excessive screen time during brain development will increase the risk of Alzheimer’s disease and related dementias in adulthood. _Journal of Integrative Neuroscience_. [https://dx.doi.org/10.31083/j.jin2101028](https://doi.org/10.31083/j.jin2101028)
+[^1]: World Health Organization (2020). *WHO guidelines on physical activity and sedentary behaviour*. https://www.who.int/publications/i/item/9789240015128
+[^2]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
+[^3]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). *Enfants et écrans. À la recherche du temps perdu* (Proposition 13). https://www.vie-publique.fr/rapport/293978-exposition-des-enfants-aux-ecrans-rapport-au-president-de-la-republique
+[^4]: Carter B, Rees P, Hale L, Bhattacharjee D, Paradkar MS (2016). Association Between Portable Screen-Based Media Device Access or Use and Sleep Outcomes: A Systematic Review and Meta-analysis. *JAMA Pediatrics*, 170(12), 1202-1208. https://doi.org/10.1001/jamapediatrics.2016.2341
+[^5]: Huang S, et al. (2022). Beyond Screen Time: Exploring the Associations between Types of Smartphone Use Content and Adolescents' Social Relationships. *International Journal of Environmental Research and Public Health*, 19(15), 8940. https://doi.org/10.3390/ijerph19158940
+[^6]: Orben A, Przybylski AK, Blakemore SJ, Kievit RA (2022). Windows of developmental sensitivity to social media. *Nature Communications*, 13, 1649. https://doi.org/10.1038/s41467-022-29296-3

@@ -1,126 +1,109 @@
 ---
 translationKey: les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite
-title: "Les pratiques numériques des collégiens : les usages et impacts des écrans sur leur sociabilité"
-description: L’ère numérique avec l’omniprésence des écrans a transformé de manière significative la façon dont les adolescents interagissent avec le monde.
+title: "Les écrans au collège\_: guide pour les parents (10-14 ans)"
+description: Le téléphone est arrivé ? Misez sur des règles pour les groupes, des devoirs sans alertes, pas de téléphone dans la chambre la nuit et une activité hors écran.
 date: "2024-02-08"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
-image: /media/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/cover.webp
-imageAlt: "Les pratiques numériques des collégiens : les usages et impacts des écrans sur leur sociabilité"
-imageCredit: Glenn Carstens Peters / Unsplash
-sourceLocale: fr
+image: /media/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/boy-and-girl-outdoors.webp
+imageAlt: Un garçon et une fille un peu plus âgée sont assis dehors sous les arbres et regardent au loin.
+imageCredit: Izzy Park / Unsplash
+faq:
+  - q: "Mon enfant reçoit 200 messages par soir. Est-ce un problème\_?"
+    a: Pas en soi. Les groupes de discussion très actifs sont normaux à cet âge. Cela devient un problème si les messages l'empêchent de dormir, le distraient de ses devoirs ou le rendent anxieux. Montrez-lui comment mettre un groupe en sourdine ou activer un mode concentration, fixez une heure où le téléphone va à son point de recharge, et rappelez-lui qu'il n'est jamais obligé de répondre tout de suite.
+  - q: "Mon enfant a été exclu d'un groupe de discussion. Que faire\_?"
+    a: "Écoutez d'abord et prenez sa peine au sérieux\_: être mis à l'écart en ligne peut faire aussi mal que dans la cour. Évitez de contacter directement les autres enfants. Aidez votre enfant à penser aux personnes avec qui il aime passer du temps, et organisez une rencontre en vrai. Si l'exclusion est volontaire et répétée, ou s'accompagne de messages méchants, traitez-la comme du harcèlement et parlez-en à l'établissement."
+  - q: "Mon enfant doit-il avoir son téléphone au collège\_?"
+    a: Les règles varient selon les pays et les établissements, et beaucoup d'écoles demandent désormais que les téléphones restent éteints ou rangés pendant la journée. Soutenez la règle de l'établissement, pour que votre enfant ne soit pas pris entre deux séries d'attentes. Si vous devez le joindre, convenez de passer par le secrétariat ou d'attendre la fin de la journée.
+sourceLocale: en
 translation:
-  status: source
+  status: machine
+  sourceHash: f1a9d9101e8161d1
 draft: false
 legacy:
   wpId: 769
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/
 ---
 
-L’ère numérique avec l’omniprésence des écrans a transformé de manière significative la façon dont les adolescents interagissent avec le monde. Cet article met en avant les pratiques numériques des collégiens, les impacts des écrans sur leur sociabilité et propose des recommandations pour un usage équilibré des technologies.
+Une fois que votre enfant a un téléphone, la question n'est plus « quand ? » mais « comment ? ». Entre la fin de l'école primaire et le collège, soit environ de 10 à 14 ans, quatre habitudes aident le plus : des règles claires pour les groupes de discussion, des devoirs sans notifications, le téléphone garé hors de la chambre la nuit, et au moins une activité hors écran. Parler souvent compte plus que n'importe quel réglage, car les problèmes en ligne se règlent plus facilement tôt.
 
-## Quelles sont les pratiques numériques des collégiens ?
+## À retenir
 
-Les jeunes d’aujourd’hui naviguent dans un environnement ultra numérisé. Une étude de Bulut et Gokce (2023) a révélé une augmentation du temps d’écran parmi les adolescents, principalement pour les médias sociaux et les jeux. Elle souligne alors l’importance de comprendre ces pratiques dans le contexte de leur bien-être[^1].
+- Aucun âge n'est idéal pour un premier téléphone ; la maturité et les règles familiales comptent davantage.
+- Les groupes de discussion sont devenus le cœur de la vie sociale : fixez quelques règles tôt.
+- Les notifications et l'usage nocturne sont les plus grandes menaces pour les devoirs et le sommeil.
+- Ce que votre enfant fait sur son téléphone compte plus que le nombre total de minutes.
+- Un club, un sport ou un loisir hors écran donne aux amitiés une deuxième maison.
 
-### Leurs usages principaux des écrans
+## Que disent les recommandations sur le téléphone à cet âge ?
 
-Les écrans sont utilisés pour l’éducation, le divertissement et la communication. Huang et al. (2022) ont montré que l’impact de l’utilisation des smartphones sur les relations sociales varie selon le type de contenu. Ce qui indique une relation complexe entre le temps d’écran et la sociabilité[^2].
+Les trois grandes références s'accordent : il n'existe pas de nombre d'heures par jour pour cet âge. Elles diffèrent en revanche sur le téléphone.
 
-### Comment mesurer les heures passées devant les écrans ?
+| | Conseils pour les 10-14 ans |
+|---|---|
+| **OMS (2020)** | Limiter les écrans de loisir ; aucun chiffre donné.[^1] |
+| **AAP (2026)** | Aucun âge sûr unique pour un premier téléphone ; jugez si votre enfant est prêt. Gardez la chambre et l'heure avant le coucher sans écran, et soyez attentif aux applis conçues pour faire défiler sans fin.[^2] |
+| **Commission d'experts sur l'exposition des jeunes aux écrans (2024)** | Pas de téléphone avant 11 ans ; à partir de 11 ans, un téléphone sans Internet ; à partir de 13 ans, Internet mais sans réseaux sociaux ; réseaux sociaux à partir de 15 ans.[^3] |
 
-La mesure du temps d’écran est indispensable pour comprendre son impact. Les applications de suivi du nombre d’heures par jour de connexion et les journaux auto-rapportés offrent des moyens de quantifier cette exposition.
+Elles diffèrent parce qu'elles regardent des questions différentes. L'OMS s'intéresse à l'activité physique et au sommeil, l'AAP au contexte et à la conception des applis, et la commission française adopte une approche prudente, par étapes. Chacune est un point de départ raisonnable. Notre article sur [l'âge du premier téléphone](/articles/la-france-veut-reguler-le-temps-decran-des-enfants) va plus loin. Ce guide porte sur la vie après l'arrivée du téléphone.
 
-### Quelles sont les pratiques culturelles associées à l’utilisation des écrans ?
+## Quelles règles maison pour les groupes de discussion ?
 
-Les écrans facilitent l’accès à une diversité de contenus culturels. Les jeunes et les adolescents ont ainsi l’opportunité de faire partie de communautés globales et locales. Ils ont alors la chance de découvrir et de participer à diverses formes culturelles.
+Les groupes peuvent être drôles et soutenants, mais aussi envahissants et parfois méchants. Quatre règles simples aident :
 
-### Les outils numériques les plus populaires parmi les collégiens
+1. **N'écris que ce que tu dirais en face.** Les messages peuvent être capturés et partagés.
+2. **Demande avant de partager la photo de quelqu'un d'autre.** À chaque fois.
+3. **Tu n'es pas obligé de répondre tout de suite.** Mets les groupes très actifs en sourdine pendant les devoirs, les repas et la nuit.
+4. **Si quelque chose te met mal à l'aise, fais une capture d'écran et parles-en à un adulte.** Tu as le droit de quitter un groupe devenu méchant.
 
-Les plateformes comme Instagram, Snapchat, et TikTok ont pignon sur rue. Ils reflètent certains usages, comme les préférences des jeunes pour les interactions sociales et le contenu visuel.
+Écrivez les règles ensemble, et décidez de ce qui se passe si elles ne sont pas respectées. Notre article sur [le contrôle parental et les réglages de sécurité](/articles/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite) montre comment activer la sourdine, les modes concentration et les options de confidentialité.
 
-## Quels sont les impacts des écrans sur la sociabilité des collégiens ?
+## Comment faire ses devoirs sans notifications en continu ?
 
-Manwell et al. (2022) ont discuté des risques de l’exposition excessive aux écrans, y compris le développement potentiel de la « démence numérique ». Ils soulignent les effets à long terme sur la cognition et la sociabilité[^3].
+Chaque vibration détourne l'attention, et il faut du temps pour se remettre au travail. Beaucoup de familles trouvent ces étapes utiles :
 
-### Les différences de pratiques numériques entre les garçons et les filles
+- Le téléphone reste dans une autre pièce, ou face cachée avec un mode concentration activé, pendant les devoirs.
+- Votre enfant consulte ses messages lors de pauses prévues, par exemple toutes les 30 minutes.
+- Si les devoirs se font sur écran, fermez d'abord les autres applis et onglets.
 
-Chez les garçons, la tendance est aux jeux vidéo, tandis que les filles utilisent davantage les réseaux sociaux. Ces différents comportements influencent différemment leur sociabilité. Néanmoins, une étude révèle que les disparités dans la durée d’exposition aux écrans eux sont minimes. Une différence moyenne de seulement 10 minutes à l’âge de cinq ans et demi et pratiquement aucune différence avant cet âge a été notée.
+Notre [planificateur familial](/tools/family-scheduler) peut vous aider à organiser les devoirs, les activités et les moments sans écran de toute la semaine.
 
-### Les effets des jeux vidéo et de la télévision sur la sociabilité des adolescents
+## Où le téléphone doit-il dormir ?
 
-Certains titres favorisent la coopération et l’interaction. Ils donnent ainsi lieu à une nouvelle forme de sociabilité numérique. Cependant, il est important de reconnaître que, dans certains cas, l’engagement excessif dans les jeux vidéo peut conduire à l’isolement social. Cette dualité souligne la nécessité d’une approche équilibrée dans leur consommation. Parallèlement à cela, trop de temps passé devant la télévision peut réduire les interactions face-à-face. Cela va alors limiter le développement des compétences sociales.
+Hors de la chambre. L'Académie américaine de pédiatrie (AAP, 2026) conseille de garder la chambre et l'heure avant le coucher sans écran.[^2] Une revue de 20 études a associé l'usage d'un téléphone ou d'une tablette au coucher à un sommeil plus court et de moins bonne qualité, et à plus de fatigue le lendemain.[^4]
 
-### Quelle est l’importance des pratiques numériques transversales dans la sociabilité des jeunes ?
+Choisissez un point de recharge dans la cuisine ou l'entrée. Cela marche mieux si les téléphones des parents y vont aussi.
 
-Les usages numériques transversales, comme l’utilisation simultanée de plusieurs plateformes, jouent un rôle capital dans l’identité sociale et la capacité à naviguer dans des environnements sociaux complexes.
+## Que faire quand les amitiés tournent mal en ligne ?
 
-## Comment mesurer et gérer les usages des écrans chez les collégiens ?
+Se fâcher avec des amis fait partie du fait de grandir, mais en ligne, cela peut être public et difficile à fuir. Écoutez d'abord, sans vous précipiter pour confisquer le téléphone. Aidez votre enfant à réfléchir aux options : parler à l'ami en face, faire une pause dans le groupe, ou demander l'aide d'un adulte de l'établissement. Si c'est répété ou cruel, traitez-le comme du harcèlement. Notre guide [cyberharcèlement et risques en ligne](/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants) explique quoi faire dans les 24 premières heures.
 
-La gestion équilibrée de l’utilisation des écrans est primordiale. Les parents doivent reconnaître à la fois les avantages et les risques potentiels de cette exposition. Un suivi minutieux des pratiques numériques de leurs enfants est nécessaire.
+Il est utile aussi de savoir ce que disent les études sur le téléphone et les amitiés :
 
-### Les recommandations concernant le temps passé devant un écran pour les enfants et les adolescents
+- **Ce qu'ils font compte plus que les minutes.** Une étude portant sur plus de 46 000 adolescents en Chine a montré que la plupart des usages du téléphone n'étaient pas liés à leurs relations avec leurs parents, leurs amis ou leurs enseignants. Les jeux vidéo avaient un petit lien négatif, et l'usage pour apprendre ou s'informer de petits liens positifs.[^5]
+- **Les jeunes adolescents pourraient être plus sensibles aux réseaux sociaux.** Une étude britannique a estimé qu'un usage plus intense des réseaux sociaux prédisait une satisfaction de vie un peu plus faible un an plus tard à certains âges : vers 11-13 ans pour les filles et 14-15 ans pour les garçons.[^6] Ce sont des estimations fondées sur ce que les adolescents déclarent eux-mêmes. Les effets étaient faibles et décrivent des moyennes, pas chaque enfant.
 
-Les experts recommandent de limiter le temps passé devant les écrans à des fins de divertissements et éducatives. La promotion des activités hors écran comme les loisirs, doit se faire en parallèle.
+## Pourquoi garder un club ou un sport hors écran ?
 
-### Les pièges à éviter dans l’utilisation des consoles de jeux et des outils numériques chez les jeunes
+Un club, un sport, un groupe de musique ou un mouvement de jeunesse donne à votre enfant des amis qui le connaissent dans la vraie vie. Quand un groupe de discussion tourne mal, ces amitiés sont toujours là. Les activités régulières renforcent aussi la confiance et structurent la semaine. Si le budget est serré, cherchez des options gratuites à l'école, à la médiathèque ou dans les centres sociaux.
 
-Il est fondamental de surveiller les contenus et d’encourager une utilisation modérée pour éviter les impacts négatifs sur la sociabilité et le bien-être des enfants et des adolescents. En outre, la substitution des interactions sociales réelles par des interactions virtuelles doit être empêchée. En effet, cela peut contribuer à unune tendance à l’isolement chez certains jeunes.
+## À essayer hors écran
 
-### Quelles sont les réponses aux questions fréquentes concernant l’usage des écrans chez les élèves ?
+**Organiser une rencontre en vrai** (10 minutes pour préparer, de 10 à 14 ans, il vous faut un calendrier)
 
-Les préoccupations incluent les effets sur la santé mentale, la concentration, le sommeil et les difficultés scolaires. Ces derniers résultent d’une surexposition aux écrans, en particulier dans le quotidien des plus jeunes. Cela nécessite une approche équilibrée et informée.
+1. Demandez à votre enfant quel ami il aimerait voir en vrai cette semaine.
+2. Ensemble, choisissez un plan simple : une balade, un tour à vélo, une pâtisserie ou un jeu à la maison.
+3. Aidez-le pour l'aspect pratique : un message aux parents de l'ami, une heure, un trajet.
+4. Ensuite, demandez-lui ce qui lui a plu. Faites-en une habitude.
 
-### Comment gérer au mieux les usages des écrans chez les adolescents?
+Fiche à imprimer : un contrat familial pour le téléphone, avec de la place pour vos règles de groupe, sera bientôt disponible dans les fiches à imprimer de CuroSee. Une liste écrite à la main sur le frigo fait très bien l'affaire dès ce soir.
 
-La mise en place de règles claires et l’encouragement à des activités alternatives sont indispensables pour un usage sain des écrans. En outre, il est fondamental d’encadrer spécifiquement le temps que passse les adolescents sur les jeux vidéo en réseau. Des périodes de jeu limitées et la promotion des interactions sociales directes serviront à contrebalancer le temps passé en ligne.
+Cet article donne des informations générales et ne remplace pas un avis médical. Si vous vous inquiétez pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
-### Les effets des dispositifs numériques sur la concentration
-
-Bien que distrayants, les dispositifs numériques offrent aussi des outils pour améliorer l’organisation et la gestion du temps. Il est toutefois essentiel d’enseigner aux adolescents des stratégies de gestion de l’attention pour minimiser les interruptions et favoriser une concentration soutenue lors de l’utilisation de ces technologies.
-
-## Quelles sont les solutions pour promouvoir des pratiques numériques saines chez les adolescents ?
-
-L’éducation aux médias et la mise en place de limites saines sont capitales pour encourager un usage équilibré des écrans. Il est également bénéfique d’impliquer les adolescents dans la création de ces limites. Ils deviennent alors les acteurs de leur propre gestion numérique.
-
-### Les bonnes pratiques à adopter pour limiter les abus d’écrans
-
-Créer des espaces sans écran et définir des moments dédiés à la famille et aux amis peuvent aider à limiter l’usage excessif. Encourager également les loisirs créatifs ou physiques peut offrir des alternatives enrichissantes au temps passé devant les écrans.
-
-### Comment encourager des pratiques culturelles équilibrées chez les jeunes face aux écrans ?
-
-Promouvoir la diversité des expériences culturelles, tant numériques que physiques, est essentiel pour un développement équilibré. Les activités culturelles comme les visites de musées ou la participation à des ateliers artistiques contribuent à enrichir l’expérience culturelle des jeunes au-delà du numérique.
-
-### Quels sont les programmes éducatifs qui visent à sensibiliser les jeunes aux usages numériques responsables ?
-
-Des initiatives comme « Safer Internet Day » visent à enseigner aux jeunes les compétences nécessaires pour naviguer de manière sûre et responsable dans l’espace numérique. L’ajout de programmes scolaires qui traitent de la citoyenneté numérique peut également influer dans l’éducation des jeunes à un usage responsable d’Internet.
-
-### Comment favoriser une utilisation équilibrée des écrans tout en encourageant la sociabilité des jeunes ?
-
-Promouvoir des activités qui combinent l’utilisation des écrans avec des interactions sociales en personne est clé pour une sociabilité équilibrée. L’organiser des événements sociaux où la technologie sert d’outil de connexion plutôt que de distraction peut aider à maintenir cet équilibre.
-
-## Quelles sont les tendances émergentes en matière de pratiques numériques des collégiens ?
-
-L’intégration de technologies comme la réalité augmentée est en passe de transformer les pratiques numériques. En effet, ce domaine propose de nouvelles opportunités pour l’apprentissage et la sociabilité. L’essor des plateformes éducatives interactives et des jeux sérieux montre également comment l’apprentissage peut devenir plus engageant et adapté aux intérêts des jeunes.
-
-### Comment les pratiques numériques des jeunes évoluent-elles face aux nouvelles tendances liées aux écrans ?
-
-L’émergence de la réalité augmentée et virtuelle ainsi que la popularité croissante des plateformes de streaming et de podcasting créent une véritable révolution. Ces technologies permettent aux adolescents de consommer et de créer du contenu adapté à leurs intérêts. Ces opportunités renforcent encore plus leur sentiment d’appartenance et leur identité dans des communautés en ligne.
-
-### Les nouvelles pratiques numériques d’usages des écrans observées chez les collégiens et leurs impacts sur la sociabilité
-
- Cette immersion dans le numérique facilite les communications en ligne, mais peut parfois substituer les interactions face-à-face. Cette situation risque de compromettre le développement de compétences sociales plus nuancées. En outre, certains jeunes se retrouvent plus connectés virtuellement qu’en réalité.
-
-## En conclusion
-
-L’usage des écrans chez les collégiens présente des contraintes et des opportunités. Avec une approche équilibrée, il est possible de naviguer dans cet environnement numérique de manière saine et productive. Il sera alors possible de maximiser les avantages tout en minimisant les risques.
-
-**Disclaimer**
-
-Cet article est fourni à titre informatif uniquement et ne constitue pas un conseil professionnel, juridique, médical ou autre. Les informations contenues dans ce document sont basées sur des données disponibles au moment de sa rédaction et peuvent changer avec le temps.
-
-[^1]: Bulut, G.Ç., & Gokce, S. (2023). Problematic social media use, digital gaming addiction and excessive screen time among Turkish adolescents during remote schooling: implications on mental and academic well-being. _Marmara Medical Journal_. [https://dx.doi.org/10.5472/marumj.1244628](https://doi.org/10.5472/marumj.1244628)
-
-[^2]: Huang, S., Lai, X., Zhao, X., Dai, X.-j., Yao, Y., Zhang, C., & Wang, Y. (2022). Beyond Screen Time: Exploring the Associations between Types of Smartphone Use Content and Adolescents’ Social Relationships. _International Journal of Environmental Research and Public Health_. [https://dx.doi.org/10.3390/ijerph19158940](https://doi.org/10.3390/ijerph19158940)
-
-[^3]: Manwell, L., Tadros, M., Ciccarelli, T., & Eikelboom, R. (2022). Digital dementia in the internet generation: excessive screen time during brain development will increase the risk of Alzheimer’s disease and related dementias in adulthood. _Journal of Integrative Neuroscience_. [https://dx.doi.org/10.31083/j.jin2101028](https://doi.org/10.31083/j.jin2101028)
+[^1]: World Health Organization (2020). *WHO guidelines on physical activity and sedentary behaviour*. https://www.who.int/publications/i/item/9789240015128
+[^2]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
+[^3]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). *Enfants et écrans. À la recherche du temps perdu* (Proposition 13). https://www.vie-publique.fr/rapport/293978-exposition-des-enfants-aux-ecrans-rapport-au-president-de-la-republique
+[^4]: Carter B, Rees P, Hale L, Bhattacharjee D, Paradkar MS (2016). Association Between Portable Screen-Based Media Device Access or Use and Sleep Outcomes: A Systematic Review and Meta-analysis. *JAMA Pediatrics*, 170(12), 1202-1208. https://doi.org/10.1001/jamapediatrics.2016.2341
+[^5]: Huang S, et al. (2022). Beyond Screen Time: Exploring the Associations between Types of Smartphone Use Content and Adolescents' Social Relationships. *International Journal of Environmental Research and Public Health*, 19(15), 8940. https://doi.org/10.3390/ijerph19158940
+[^6]: Orben A, Przybylski AK, Blakemore SJ, Kievit RA (2022). Windows of developmental sensitivity to social media. *Nature Communications*, 13, 1649. https://doi.org/10.1038/s41467-022-29296-3
