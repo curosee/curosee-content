@@ -1,114 +1,127 @@
 ---
 translationKey: guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse
-title: Guide ultime pour combattre la dépendance aux écrans, l’addiction aux jeux vidéo incluse
-description: Dans un monde de plus en plus numérisé, la dépendance aux écrans et aux jeux vidéo est devenue une préoccupation majeure.
+title: "Jeux vidéo\_: quand est-ce que ça devient un problème\_?"
+description: Le jeu vidéo devient un problème quand il envahit le quotidien, pas seulement quand les heures s'allongent. Les signes à surveiller et quand demander de l'aide.
 date: "2024-01-17"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse/cover.webp
-imageAlt: Guide ultime pour combattre la dépendance aux écrans, l’addiction aux jeux vidéo incluse
+imageAlt: Une adolescente assise, genoux repliés, regarde un téléphone
 imageCredit: Alexander Grey / Unsplash
-sourceLocale: fr
+faq:
+  - q: "Combien d'heures de jeu vidéo, c'est trop\_?"
+    a: Aucune autorité de santé ne fixe un nombre d'heures pour le jeu vidéo. Ce qui compte, c'est l'ensemble des habitudes. Un enfant qui joue beaucoup le week-end mais dort bien, fait ses devoirs et voit ses amis va généralement bien. Inquiétez-vous davantage si le jeu empiète sur le sommeil, l'école, les repas ou les amis, et si votre enfant n'arrive pas à s'arrêter même quand il le veut.
+  - q: "Faut-il interdire Fortnite ou Roblox\_?"
+    a: "Une interdiction règle rarement le problème et peut pousser à jouer en cachette. Commencez par comprendre le jeu\_: jouez une partie avec votre enfant, vérifiez la classification d'âge, les réglages de discussion et les options d'achat. Puis convenez de règles claires sur quand, où et avec qui il joue. Si un jeu précis pose sans cesse problème, une pause décidée ensemble marche mieux qu'une interdiction soudaine."
+  - q: "Mon enfant explose de colère quand il perd. Est-ce le signe d'un problème\_?"
+    a: La frustration après une défaite est fréquente, surtout dans les jeux en ligne compétitifs. C'est l'occasion d'apprendre à se calmer, rarement le signe d'un trouble. Convenez d'un plan à un moment calme, par exemple une courte pause après deux défaites d'affilée. Inquiétez-vous davantage si la colère est extrême, fréquente ou apparaît dès que le jeu est limité.
+sourceLocale: en
 translation:
-  status: source
-draft: false
+  status: machine
+  sourceHash: 90d6bd97e06fcdc1
+draft: true
+draftReason: Rewritten December 2026 (YMYL, gaming disorder); needs human review or owner approval of machine translations before publishing
 legacy:
   wpId: 676
   wpUrl: https://cms.curosee.com/articles/screen-exposure/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse/
 ---
 
-Dans un monde de plus en plus numérisé, la dépendance aux écrans et aux jeux vidéo est devenue une préoccupation majeure. Cet article analyse les impacts de cette addiction et propose des stratégies pour la combattre efficacement.
+Le jeu vidéo devient un problème quand il prend toute la place, pas quand les heures s'allongent. Pour l'OMS, le trouble du jeu vidéo, c'est perdre le contrôle, faire passer le jeu avant tout et continuer malgré les dégâts, en général pendant au moins 12 mois. Peu de joueurs sont concernés. Observez les habitudes et demandez de l'aide si le quotidien en souffre.[^1]
 
-## Les effets de la dépendance aux écrans et des jeux vidéo
+## À retenir
 
-### Impact sur la santé mentale et physique
+- La plupart des enfants qui jouent aux jeux vidéo, même beaucoup, n'ont pas de problème avec le jeu.
+- Le trouble du jeu vidéo est un diagnostic posé par un professionnel. Il concerne la perte de contrôle et les dégâts sur la vie quotidienne, pas seulement le nombre d'heures.
+- Les études estiment qu'environ 2 à 3 % des personnes étudiées remplissent les critères, mais les estimations varient beaucoup selon la façon de mesurer.
+- Les jeux peuvent apporter de vrais bénéfices : résolution de problèmes, persévérance, plaisir et amitié.
+- Les limites fonctionnent mieux quand elles suivent la structure des jeux, comme les parties et les niveaux, plutôt que les minutes.
 
-La dépendance aux écrans peut entraîner des troubles du sommeil, de l’anxiété et même des symptômes dépressifs, comme le souligne une étude menée par Shabina Mohammad et al.[^1]. La surexposition aux écrans affecte également la santé physique. Elle entraîne une sédentarité accrue et des troubles visuels.
+## Qu'apportent les jeux vidéo aux enfants ?
 
-### Les dangers pour les enfants et les adolescents
+Pour beaucoup d'enfants, les jeux sont une façon importante de se détendre, de créer et de rester proches de leurs amis. Une revue publiée en 2014 dans American Psychologist a trouvé des éléments montrant que les jeux peuvent soutenir les capacités de réflexion, la motivation, la gestion des émotions et les liens sociaux.[^2] Beaucoup de jeux se jouent à plusieurs, en ligne ou sur le canapé, et donnent aux enfants quelque chose à partager. Voyez notre article sur [les jeux vidéo, l'amitié et l'isolement](/articles/les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation).
 
-Les jeunes sont particulièrement vulnérables aux effets négatifs de l’addiction aux écrans, notamment en termes de développement cognitif et social. Les enfants exposés de manière excessive aux écrans peuvent rencontrer des difficultés dans leur développement émotionnel et leurs interactions sociales[^2].
+Partir de ce que votre enfant aime facilite toutes les autres conversations. Demandez-lui de vous montrer son jeu préféré et jouez une partie.
 
-### Les signes de dépendance aux écrans et jeux vidéo
+## Quand le jeu vidéo devient-il un problème ?
 
-La perte de contrôle, l’augmentation progressive du temps passé devant les écrans et l’incapacité à réduire cette consommation ou une préoccupation excessive pour les jeux vidéo sont des signes alarmants de dépendance pathologique[^3]. Il est important de reconnaître ces signes précoces.
+L'OMS a inscrit le trouble du jeu vidéo dans sa Classification internationale des maladies (CIM-11). Elle décrit un ensemble de comportements en trois parties :[^1]
 
-### La perte de contrôle et ses conséquences
+1. **Perte de contrôle :** avoir beaucoup de mal à arrêter ou à limiter le jeu.
+2. **Priorité croissante :** le jeu passe avant les autres centres d'intérêt et les activités quotidiennes.
+3. **Poursuite malgré les dégâts :** continuer ou jouer davantage même quand cela pose des problèmes.
 
-Les individus dépendants peuvent négliger d’autres aspects de leur vie, comme les relations sociales, les études ou le travail, au profit du temps passé devant les médias numériques. Cette perte de contrôle est également susceptible d’entraîner une diminution de l’activité physique et une détérioration de la santé mentale.
+Pour un diagnostic, ces comportements doivent causer des problèmes importants dans la vie familiale, les amitiés, l'école ou d'autres domaines essentiels, et être présents en général depuis au moins 12 mois.[^1] Seul un professionnel peut poser ce diagnostic.
 
-### Les troubles du sommeil liés à l’addiction
+Est-ce fréquent ? Une méta-analyse de 53 études menées dans 17 pays, publiée en 2021, estime qu'environ 3 % des personnes étudiées remplissaient les critères, et environ 2 % en ne retenant que les études les mieux conçues.[^3] Les auteurs préviennent que ces chiffres dépendent fortement du questionnaire utilisé et que certaines études surestiment le problème. Les taux étaient plus élevés chez les adolescents et chez les garçons.
 
-L’exposition excessive aux écrans, surtout avant le coucher, peut perturber les cycles de sommeil et conduire à l’insomnie. De plus, la dépendance pathologique aux médias numériques peut aggraver ces troubles. Elle rend le sommeil moins réparateur et contribue à une fatigue chronique et à une baisse de la vigilance durant la journée.
+Si vous vous inquiétez des écrans en général plutôt que du jeu vidéo, lisez notre article sur [l'usage des écrans difficile à contrôler](/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants).
 
-## Comprendre une addiction aux écrans et jeux vidéo
+## Quels signes les parents doivent-ils surveiller ?
 
-### Les causes de l’addiction aux écrans et jeux vidéo
+Observez les habitudes sur plusieurs semaines, pas un seul long week-end. Ces signes méritent votre attention :
 
-L’addiction aux écrans chez les jeunes adultes est souvent liée à des facteurs psychologiques et sociaux, comme le besoin d’évasion ou de gratification instantanée[^4]. Cette dépendance peut également être exacerbée par des facteurs environnementaux, tels que le stress ou l’isolement social.
+- jouer au lieu de dormir, ou jouer souvent tard dans la nuit ;
+- abandonner des activités ou des amis qu'il appréciait ;
+- des notes qui baissent, ou des devoirs souvent non faits ;
+- une forte colère, de l'anxiété ou un moral en baisse dès que le jeu est limité ;
+- cacher combien il joue, ou dépenser de l'argent sans permission ;
+- dire qu'il veut réduire sans y parvenir.
 
-### Impact de la dépendance aux écrans chez les adultes
+Un ou deux de ces signes isolés sont fréquents chez beaucoup d'ados. Plusieurs ensemble, pendant des mois, sont une raison d'en parler et, si besoin, de demander de l'aide.
 
-Les adultes ne sont pas à l’abri, avec des conséquences sur leur vie professionnelle et personnelle. Ce trouble risque d’affecter leur productivité et leurs relations.
+## Et les loot boxes et les achats dans les jeux ?
 
-### Le rôle du circuit de la récompense dans l’addiction
+Beaucoup de jeux vendent des bonus à l'intérieur du jeu. Les loot boxes (coffres à butin) sont des paquets payants au contenu aléatoire : votre enfant ne sait pas ce qu'il va obtenir avant de l'ouvrir. Cela peut rendre difficile d'arrêter d'acheter.
 
-Les jeux vidéo, en particulier, sont conçus pour stimuler le circuit de la récompense dans le cerveau. Cela va renforcer l’addiction. Cette stimulation constante peut créer un besoin compulsif de jouer, même en l’absence de plaisir ou de satisfaction réelle.
+- Activez l'approbation des achats ou un plafond de dépenses dans les réglages de la console, du téléphone ou de la boutique d'applis.
+- N'enregistrez pas de carte bancaire sur le compte. Utilisez une carte cadeau d'un montant fixe si vous acceptez des dépenses.
+- Expliquez comment fonctionnent les récompenses aléatoires, et comparez-les à des prix que votre enfant connaît déjà dans la vie réelle.
+- Fixez ensemble un budget mensuel et faites le point régulièrement.
 
-### Les facteurs de risque associés à l’addiction
+## Comment fixer des limites adaptées au fonctionnement des jeux ?
 
-Certains facteurs, tels que les antécédents familiaux, les troubles de l’humeur ou un environnement peu stimulant, favorisent le risque de développer une addiction aux écrans.
+S'arrêter au milieu d'une partie paraît injuste à un enfant et peut pénaliser ses coéquipiers. Les limites marchent mieux quand elles collent au jeu.
 
-### Les effets comportementaux de l’addiction aux écrans
+- **Comptez en parties, pas en minutes.** « Trois parties » est plus clair que « 40 minutes » dans un jeu où une partie n'a pas de durée fixe.
+- **Mettez-vous d'accord avant qu'il commence,** pas au moment où vous voulez qu'il arrête.
+- **Prévenez avant la dernière partie,** et laissez-le la finir.
+- **Gardez consoles et appareils hors des chambres la nuit,** et éteignez une heure avant le coucher.
+- **Prévoyez le temps de jeu** dans le calendrier, par exemple des sessions plus longues le week-end.
 
-L’addiction peut se manifester par une irritabilité accrue, un retrait social ou une baisse de performance dans les activités quotidiennes, professionnelles y compris.
+Ajoutez ces règles à votre plan familial avec notre [outil de plan média](/tools/media-plan). Si la colère après une défaite revient souvent, notre article sur [les écrans et l'agressivité](/articles/ecran-et-agressivite-chez-les-jeunes-enfants) propose des idées pour se calmer.
 
-## Comment prévenir et traiter un usage addictif des écrans et jeux vidéo
+## Quand demander de l'aide
 
-### Stratégies pour limiter le temps passé devant un écran
+Parlez-en à votre médecin traitant, à un pédiatre ou à un psychologue si :
 
-Il est essentiel de fixer des limites de temps d’écran, d’encourager des pauses régulières et de promouvoir des activités hors écran. Un recours aux outils de contrôle parental et d’applications de suivi du temps d’écran peut également aider à gérer et à réguler l’usage de ces appareils numériques.
+- le jeu cause depuis plusieurs mois de gros problèmes à l'école, pour le sommeil, en famille ou avec les amis ;
+- votre enfant ne voit plus ses amis ou ne va plus à l'école ;
+- votre enfant semble très triste, anxieux ou replié sur lui-même, ou dit qu'il ne veut plus vivre.
 
-### Les approches thérapeutiques pour la dépendance aux écrans
+Si quelqu'un est en danger immédiat, appelez tout de suite le numéro d'urgence local. Pour trouver une ligne d'écoute gratuite dans votre pays, consultez l'[annuaire Find A Helpline](https://findahelpline.com).
 
-Des thérapies comportementales et cognitives, ainsi que des programmes de désintoxication numérique, peuvent être efficaces. En complément, des interventions psychosociales et un soutien familial jouent un rôle important dans le processus de guérison.
+Si vous accompagnez un enfant ou un autre proche qui a du mal avec les écrans, notre parcours [Quelqu'un que j'aime est perdu dans les écrans](/courses/someone-i-love-lost-in-screens) propose un soutien pas à pas.
 
-### Actions à entreprendre dans l’entourage d’une personne dépendante
+## À essayer hors écran
 
-Il est salutaire de soutenir et d’encourager la personne dépendante dans sa démarche de réduction de l’usage des écrans. Une communication ouverte et sans jugement est essentielle pour aider la personne à reconnaître et à gérer sa dépendance.
+Inventez ensemble votre propre jeu de société, inspiré du jeu vidéo préféré de votre enfant.
 
-## Rétablir un équilibre sain dans l’utilisation des écrans et les jeux vidéo, chez les enfants et les adultes
+1. Demandez à votre enfant ce qui rend son jeu préféré amusant : les niveaux, les personnages, les récompenses ?
+2. Sur une grande feuille, dessinez un parcours avec un départ, une arrivée et des cases spéciales (pièges, bonus, pouvoirs).
+3. Fabriquez des cartes avec des défis ou des questions, et utilisez des pièces ou des boutons comme pions.
+4. Jouez une première partie, puis laissez votre enfant changer les règles pour l'améliorer.
 
-Il est profitable pour tous de trouver un équilibre entre l’utilisation des écrans et d’autres activités enrichissantes. Encourager des passe-temps hors média, comme le sport, la lecture ou les arts, contribue à un mode de vie plus équilibré et sain. Il facilite aussi la réduction de ce trouble.
+**Durée :** 30 à 40 minutes. **Âges :** dès 6 ans. **Matériel :** papier, feutres, un dé ou une roue en papier, des pièces ou des boutons.
 
-### Le rôle des parents dans la gestion de l’usage des écrans
+Imprimez un plateau de jeu vierge et des cartes à remplir depuis nos [ressources à imprimer](/printables).
 
-Les parents ont un rôle actif dans la supervision de l’utilisation des écrans par leurs enfants et établir des règles claires. Ils doivent également donner l’exemple en adoptant eux-mêmes les bons comportements.
+Cet article donne des informations générales et ne remplace pas un avis médical. Si vous êtes inquiet pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
-### Conseils pour un usage raisonné des écrans par les adolescents
+## Sources
 
-Il est capital d’éduquer les adolescents sur les risques liés à l’usage excessif des écrans et de leur apprendre, par exemple, à utiliser Internet de manière responsable.
+[^1]: Organisation mondiale de la santé. Gaming disorder (questions-réponses, CIM-11). https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder
 
-### Construire un environnement favorable à une utilisation modérée des écrans
+[^2]: Granic I, Lobel A, Engels RCME (2014). The benefits of playing video games. American Psychologist, 69(1). https://doi.org/10.1037/a0034857
 
-Créer un environnement familial où l’utilisation des écrans est équilibrée et régulée peut aider à prévenir l’addiction. Instaurer des ‘zones sans écran’ et des moments dédiés à la famille sans technologie peut également renforcer les liens.
-
-### Limiter les risques liés à l’addiction aux jeux vidéo
-
-Il est primordial de surveiller le type de jeux auxquels les enfants et les adolescents sont exposés et de limiter l’accès aux jeux addictifs. Encourager des titres qui favorisent l’apprentissage et l’interaction sociale sert aussi à atténuer les effets négatifs de ce type d’addiction.
-
-## En conclusion,
-
-La dépendance aux écrans et aux jeux vidéo est un défi contemporain qui nécessite une prise de conscience et une action proactive. En adoptant des stratégies de prévention et de traitement efficaces, il est possible de réduire les risques et de promouvoir un usage sain et équilibré des technologies numériques.
-
-**Disclaimer**
-
-Cet article est basé sur des recherches scientifiques et ne remplace pas les conseils d’un professionnel de la santé.
-
-[^1]: Mohammad, S., Jan, R. A., & Alsaedi, S. L. (2023). Symptoms, Mechanisms, and Treatments of Video Game Addiction. [Cureus](https://doi.org/10.7759/cureus.36957).
-
-[^2]: Rao, S., Saraf, P., Adarkar, S., et al. (2022). Knowledge and attitudes of parents, teachers, and doctors regarding screen overuse and its addiction in children, adolescents, and young adults. [Annals of Indian Psychiatry](https://doi.org/10.4103/aip.aip_1_22).
-
-[^3]: Ouertani, M., Ben Fredj, S., Ghammem, R., et al. (2022). Video game addiction among Tunisian adolescents in Sousse: A cross-sectional study in high schools. [European Journal of Public Health](https://doi.org/10.1093/eurpub/ckac129.520).
-
-[^4]: Shawalludin, S., Sanmugam, M., Mohamed, H., & Khlaif, Z. N. (2023). Examining the Relationship Between User Interface Preference and Screen Addiction in Video Games. [Asian Journal of Environment-Behaviour Studies](https://doi.org/10.21834/aje-bs.v8i24.421).
+[^3]: Stevens MWR, Dorstyn D, Delfabbro PH, King DL (2021). Global prevalence of gaming disorder: a systematic review and meta-analysis. Australian & New Zealand Journal of Psychiatry, 55(6). https://doi.org/10.1177/0004867420962851

@@ -1,115 +1,127 @@
 ---
 translationKey: guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse
-title: Guía definitiva para combatir la dependencia de las pantallas, incluida la adicción a los videojuegos
-description: En un mundo cada vez más digitalizado, la dependencia de las pantallas y de los videojuegos se ha convertido en una preocupación importante.
+title: ¿Cuándo se convierten los videojuegos en un problema?
+description: Los videojuegos son un problema cuando invaden el día a día, no solo cuando se juega mucho. Señales a vigilar, cómo poner límites y cuándo pedir ayuda.
 date: "2024-01-17"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse/cover.webp
-imageAlt: Guía definitiva para combatir la dependencia de las pantallas, incluida la adicción a los videojuegos
+imageAlt: Una adolescente sentada con las rodillas dobladas mira un móvil
 imageCredit: Alexander Grey / Unsplash
-sourceLocale: fr
+faq:
+  - q: ¿Cuántas horas de videojuegos son demasiadas?
+    a: Ningún organismo de salud fija un número de horas para los videojuegos. Lo que importa es el patrón. Un niño que juega mucho el fin de semana pero duerme bien, hace los deberes y ve a sus amigos suele estar bien. Preocúpate más si el juego desplaza el sueño, el colegio, las comidas o los amigos, y si tu hijo no puede parar aunque quiera.
+  - q: ¿Debo prohibir Fortnite o Roblox?
+    a: "Una prohibición rara vez soluciona el problema y puede llevar a jugar a escondidas. Primero entiende cómo funciona el juego: juega una partida con tu hijo y revisa la clasificación por edad, los ajustes del chat y las opciones de compra. Después acuerden normas claras sobre cuándo, dónde y con quién juega. Si un juego concreto da problemas una y otra vez, una pausa acordada funciona mejor que una prohibición repentina."
+  - q: Mi hijo se enfada muchísimo cuando pierde. ¿Es señal de un problema?
+    a: Frustrarse al perder es habitual, sobre todo en juegos en línea competitivos. Es una oportunidad para practicar cómo calmarse, no suele ser señal de un trastorno. Acuerden un plan en un momento tranquilo, como una pausa corta tras dos derrotas seguidas. Preocúpate más si el enfado es extremo, frecuente o aparece cada vez que se limita el juego.
+sourceLocale: en
 translation:
   status: machine
-  sourceHash: 994c12823238ee76
-draft: false
+  sourceHash: 90d6bd97e06fcdc1
+draft: true
+draftReason: Rewritten December 2026 (YMYL, gaming disorder); needs human review or owner approval of machine translations before publishing
 legacy:
   wpId: 676
   wpUrl: https://cms.curosee.com/articles/screen-exposure/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse/
 ---
 
-En un mundo cada vez más digitalizado, la dependencia de las pantallas y los videojuegos se ha convertido en una preocupación importante. Este artículo analiza los impactos de esta adicción y propone estrategias para combatirla eficazmente.
+Los videojuegos se convierten en un problema cuando lo ocupan todo, no solo cuando se juega muchas horas. La OMS describe el trastorno por videojuegos como perder el control del juego, anteponerlo a otras actividades y seguir pese al daño, normalmente durante al menos 12 meses. Afecta a pocos jugadores. Fíjate en el patrón y pide ayuda si la vida diaria se resiente.[^1]
 
-## Los efectos de la dependencia a las pantallas y los videojuegos
+## Lo esencial
 
-### Impacto en la salud mental y física
+- La mayoría de los niños que juegan a videojuegos, incluso mucho, no tienen un problema con el juego.
+- El trastorno por videojuegos es un diagnóstico que hace un profesional. Se trata de pérdida de control y de daño en la vida diaria, no solo de horas.
+- Los estudios estiman que alrededor del 2 al 3 % de las personas estudiadas cumple los criterios, pero las cifras varían mucho según cómo se mida.
+- Los juegos pueden aportar beneficios reales: resolver problemas, perseverar, divertirse y hacer amigos.
+- Los límites funcionan mejor cuando se ajustan a cómo están hechos los juegos, como partidas y niveles, en lugar de minutos.
 
-La dependencia de las pantallas puede provocar trastornos del sueño, ansiedad e incluso síntomas depresivos, como destaca un estudio realizado por Shabina Mohammad et al.[^1]. La sobreexposición a las pantallas también afecta la salud física. Provoca una mayor sedentariedad y problemas visuales.
+## ¿Qué aportan los videojuegos a los niños?
 
-### Los peligros para los niños y adolescentes
+Para muchos niños, los juegos son una forma importante de relajarse, crear y mantenerse cerca de sus amigos. Una revisión publicada en 2014 en American Psychologist encontró indicios de que los juegos pueden favorecer las habilidades de pensamiento, la motivación, la gestión de las emociones y las relaciones sociales.[^2] Muchos juegos se juegan con otros, en línea o en el sofá, y dan a los niños algo que compartir. Lee nuestro artículo sobre [videojuegos, amistad y aislamiento](/articles/les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation).
 
-Los jóvenes son particularmente vulnerables a los efectos negativos de la adicción a las pantallas, especialmente en términos de desarrollo cognitivo y social. Los niños expuestos de forma excesiva a las pantallas pueden presentar dificultades en su desarrollo emocional y en sus interacciones sociales[^2].
+Partir de lo que le gusta a tu hijo facilita todas las demás conversaciones. Pídele que te enseñe su juego favorito y juega una partida.
 
-### Los signos de adicción a las pantallas y videojuegos
+## ¿Cuándo se convierten los videojuegos en un problema?
 
-La pérdida de control, el aumento progresivo del tiempo dedicado frente a las pantallas y la incapacidad para reducir este consumo o una preocupación excesiva por los videojuegos son señales alarmantes de adicción patológica[^3]. Es importante reconocer estos signos tempranos.
+La OMS incluye el trastorno por videojuegos en su Clasificación Internacional de Enfermedades (CIE-11). Describe un patrón con tres partes:[^1]
 
-### La pérdida de control y sus consecuencias
+1. **Pérdida de control:** mucha dificultad para parar o limitar el juego.
+2. **Prioridad creciente:** el juego pasa por delante de otros intereses y actividades diarias.
+3. **Seguir pese al daño:** continuar o jugar más incluso cuando causa problemas.
 
-Las personas adictas pueden descuidar otros aspectos de su vida, como las relaciones sociales, los estudios o el trabajo, en favor del tiempo frente a los medios digitales. Esta pérdida de control también puede provocar una disminución de la actividad física y un deterioro de la salud mental.
+Para un diagnóstico, el patrón debe causar problemas importantes en la vida familiar, las amistades, los estudios u otras áreas importantes, y normalmente debe estar presente desde hace al menos 12 meses.[^1] Solo un profesional puede hacer este diagnóstico.
 
-### Los trastornos del sueño relacionados con la adicción
+¿Es frecuente? Un metaanálisis de 53 estudios de 17 países, publicado en 2021, estimó que alrededor del 3 % de las personas estudiadas cumplía los criterios, y cerca del 2 % si solo se contaban los estudios mejor diseñados.[^3] Los autores advierten de que las cifras dependen mucho del cuestionario utilizado y de que algunos estudios sobrestiman el problema. Las tasas eran más altas en muestras de adolescentes y en chicos.
 
-La exposición excesiva a las pantallas, sobre todo antes de acostarse, puede alterar los ciclos de sueño y conducir al insomnio. Además, la adicción patológica a los medios digitales puede agravar estos trastornos. Hace que el sueño sea menos reparador y contribuye a una fatiga crónica y a una disminución de la vigilancia durante el día.
+Si lo que te preocupa son las pantallas en general y no los videojuegos, lee nuestro artículo sobre [cuando el uso de pantallas cuesta controlarlo](/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants).
 
-## Comprender una adicción a las pantallas y videojuegos
+## ¿Qué señales deben vigilar los padres?
 
-### Las causas de la adicción a las pantallas y videojuegos
+Observa el patrón durante semanas, no un solo fin de semana largo. Estas señales merecen atención:
 
-La adicción a las pantallas en los jóvenes adultos suele estar relacionada con factores psicológicos y sociales, como la necesidad de evasión o de gratificación instantánea[^4]. Esta dependencia también puede verse exacerbada por factores ambientales, como el estrés o el aislamiento social.
+- jugar en lugar de dormir, o jugar a menudo hasta muy tarde;
+- abandonar actividades o amigos que antes disfrutaba;
+- notas que bajan, o deberes que a menudo no se hacen;
+- mucho enfado, ansiedad o desánimo cada vez que se limita el juego;
+- ocultar cuánto juega, o gastar dinero sin permiso;
+- decir que quiere jugar menos pero no conseguirlo.
 
-### Impacto de la dependencia a las pantallas en los adultos
+Una o dos de estas señales por separado son habituales en muchos adolescentes. Varias juntas, durante meses, son motivo para hablar y, si hace falta, pedir ayuda.
 
-Los adultos tampoco están a salvo, con consecuencias en su vida profesional y personal. Este trastorno puede afectar su productividad y sus relaciones.
+## ¿Y las cajas botín y las compras dentro del juego?
 
-### El papel del circuito de la recompensa en la adicción
+Muchos juegos venden extras dentro del propio juego. Las cajas botín (loot boxes) son paquetes de pago con contenido aleatorio: tu hijo no sabe qué le tocará hasta abrirlas. Esto puede hacer difícil dejar de comprar.
 
-Los videojuegos, en particular, están diseñados para estimular el circuito de la recompensa en el cerebro. Esto refuerza la adicción. Esta estimulación constante puede crear una necesidad compulsiva de jugar, incluso en ausencia de placer o satisfacción reales.
+- Activa la aprobación de compras o un límite de gasto en los ajustes de la consola, el móvil o la tienda de aplicaciones.
+- No guardes una tarjeta bancaria en la cuenta. Usa una tarjeta regalo de importe fijo si aceptas algún gasto.
+- Explica cómo funcionan las recompensas aleatorias y compáralas con premios de la vida real que tu hijo ya conoce.
+- Acuerden juntos un presupuesto mensual y revísenlo.
 
-### Los factores de riesgo asociados a la adicción
+## ¿Cómo poner límites que encajen con cómo funcionan los juegos?
 
-Algunos factores, como los antecedentes familiares, los trastornos del ánimo o un entorno poco estimulante, favorecen el riesgo de desarrollar una adicción a las pantallas.
+Parar en mitad de una partida le parece injusto a un niño y puede dejar tirados a sus compañeros de equipo. Los límites funcionan mejor cuando se adaptan al juego.
 
-### Los efectos comportamentales de la adicción a las pantallas
+- **Cuenta partidas, no minutos.** «Tres partidas» es más claro que «40 minutos» en un juego donde una partida no tiene duración fija.
+- **Acuérdenlo antes de empezar,** no cuando quieres que pare.
+- **Avisa antes de la última partida** y deja que la termine.
+- **Deja consolas y dispositivos fuera de los dormitorios por la noche** y apágalos una hora antes de dormir.
+- **Planifica el tiempo de juego** en el calendario, por ejemplo sesiones más largas el fin de semana.
 
-La adicción puede manifestarse por una mayor irritabilidad, un retraimiento social o una disminución del rendimiento en las actividades cotidianas, incluida la profesional.
+Añade estas normas a tu plan familiar con nuestra [herramienta de plan de medios](/tools/media-plan). Si el enfado al perder es frecuente, nuestro artículo sobre [pantallas y agresividad](/articles/ecran-et-agressivite-chez-les-jeunes-enfants) tiene ideas para calmarse.
 
-## Cómo prevenir y tratar un uso adictivo de las pantallas y videojuegos
+## Cuándo pedir ayuda
 
-### Estrategias para limitar el tiempo frente a una pantalla
+Habla con tu médico de familia, el pediatra o un psicólogo si:
 
-Es esencial fijar límites de tiempo de pantalla, fomentar pausas regulares y promover actividades fuera de la pantalla. El uso de herramientas de control parental y aplicaciones de seguimiento del tiempo de pantalla también puede ayudar a gestionar y regular el uso de estos dispositivos digitales.
+- el juego lleva varios meses causando problemas serios en los estudios, el sueño, la familia o con los amigos;
+- tu hijo ha dejado de ver a sus amigos o de ir a clase;
+- tu hijo parece muy triste, ansioso o retraído, o dice que no quiere vivir.
 
-### Los enfoques terapéuticos para la adicción a las pantallas
+Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país. Para encontrar una línea de ayuda gratuita en tu país, usa el [directorio Find A Helpline](https://findahelpline.com).
 
-Las terapias conductuales y cognitivas, así como los programas de desintoxicación digital, pueden ser eficaces. Complementariamente, las intervenciones psicosociales y el apoyo familiar juegan un papel importante en el proceso de recuperación.
+Si acompañas a un hijo o a otro ser querido al que le cuestan las pantallas, nuestro curso [Alguien a quien quiero está perdido en las pantallas](/courses/someone-i-love-lost-in-screens) ofrece apoyo paso a paso.
 
-### Acciones a emprender en el entorno de una persona dependiente
+## Prueba esto sin pantallas
 
-Es saludable apoyar y animar a la persona dependiente en su proceso de reducción del uso de pantallas. Una comunicación abierta y sin juicio es esencial para ayudar a la persona a reconocer y manejar su adicción.
+Diseñen juntos su propio juego de mesa, inspirado en el videojuego favorito de tu hijo.
 
-## Restablecer un equilibrio sano en el uso de las pantallas y los videojuegos, en niños y adultos
+1. Pregunta a tu hijo qué hace divertido su juego favorito: ¿los niveles, los personajes, las recompensas?
+2. En una hoja grande, dibujen un recorrido con salida, llegada y casillas especiales (trampas, bonus, poderes).
+3. Hagan tarjetas con retos o preguntas y usen monedas o botones como fichas.
+4. Jueguen una primera partida y luego deja que tu hijo cambie las reglas para mejorarlo.
 
-Es beneficioso para todos encontrar un equilibrio entre el uso de las pantallas y otras actividades enriquecedoras. Fomentar pasatiempos fuera de los medios, como el deporte, la lectura o las artes, contribuye a un estilo de vida más equilibrado y saludable. También facilita la reducción de este trastorno.
+**Tiempo:** de 30 a 40 minutos. **Edades:** a partir de 6 años. **Necesitas:** papel, rotuladores, un dado o una ruleta de papel, monedas o botones.
 
-### El papel de los padres en la gestión del uso de las pantallas
+Imprime un tablero en blanco y tarjetas para rellenar desde nuestros [imprimibles](/printables).
 
-Los padres tienen un papel activo en la supervisión del uso de las pantallas por parte de sus hijos y en establecer reglas claras. También deben predicar con el ejemplo adoptando ellos mismos los buenos comportamientos.
+Este artículo ofrece información general y no sustituye el consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
-### Consejos para un uso razonado de las pantallas por los adolescentes
+## Fuentes
 
-Es crucial educar a los adolescentes sobre los riesgos relacionados con el uso excesivo de las pantallas y enseñarles, por ejemplo, a usar Internet de manera responsable.
+[^1]: Organización Mundial de la Salud. Gaming disorder (preguntas y respuestas, CIE-11). https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder
 
-### Construir un entorno favorable a un uso moderado de las pantallas
+[^2]: Granic I, Lobel A, Engels RCME (2014). The benefits of playing video games. American Psychologist, 69(1). https://doi.org/10.1037/a0034857
 
-Crear un entorno familiar donde el uso de las pantallas sea equilibrado y regulado puede ayudar a prevenir la adicción. Establecer ‘zonas sin pantalla’ y momentos dedicados a la familia sin tecnología también puede fortalecer los lazos.
-
-### Limitar los riesgos relacionados con la adicción a los videojuegos
-
-Es primordial supervisar el tipo de juegos a los que están expuestos los niños y adolescentes y limitar el acceso a los juegos adictivos. Fomentar títulos que favorezcan el aprendizaje y la interacción social también ayuda a mitigar los efectos negativos de este tipo de adicción.
-
-## En conclusión,
-
-La dependencia de las pantallas y los videojuegos es un desafío contemporáneo que requiere concienciación y acción proactiva. Adoptando estrategias de prevención y tratamiento eficaces, es posible reducir los riesgos y promover un uso sano y equilibrado de las tecnologías digitales.
-
-**Descargo de responsabilidad**
-
-Este artículo se basa en investigaciones científicas y no sustituye los consejos de un profesional de la salud.
-
-[^1]: Mohammad, S., Jan, R. A., & Alsaedi, S. L. (2023). Symptoms, Mechanisms, and Treatments of Video Game Addiction. [Cureus](https://doi.org/10.7759/cureus.36957).
-
-[^2]: Rao, S., Saraf, P., Adarkar, S., et al. (2022). Knowledge and attitudes of parents, teachers, and doctors regarding screen overuse and its addiction in children, adolescents, and young adults. [Annals of Indian Psychiatry](https://doi.org/10.4103/aip.aip_1_22).
-
-[^3]: Ouertani, M., Ben Fredj, S., Ghammem, R., et al. (2022). Video game addiction among Tunisian adolescents in Sousse: A cross-sectional study in high schools. [European Journal of Public Health](https://doi.org/10.1093/eurpub/ckac129.520).
-
-[^4]: Shawalludin, S., Sanmugam, M., Mohamed, H., & Khlaif, Z. N. (2023). Examining the Relationship Between User Interface Preference and Screen Addiction in Video Games. [Asian Journal of Environment-Behaviour Studies](https://doi.org/10.21834/aje-bs.v8i24.421).
+[^3]: Stevens MWR, Dorstyn D, Delfabbro PH, King DL (2021). Global prevalence of gaming disorder: a systematic review and meta-analysis. Australian & New Zealand Journal of Psychiatry, 55(6). https://doi.org/10.1177/0004867420962851

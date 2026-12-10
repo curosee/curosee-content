@@ -1,90 +1,109 @@
 ---
 translationKey: quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication
-title: "When screens are invited to the table: effects on family bonds and communication"
-description: In a short time, digital technologies have entered our lives. Screens have even crept into our private lives, disrupting family routines.
+title: "Screens at the dinner table: how to bring back family meals"
+description: Screen-free family meals give children time to talk and to enjoy their food. Start with one meal a week and a simple table game that makes it fun.
 date: "2024-02-29"
+updated: "2026-12-10"
 author: curosee-team
-category: screen-exposure
+category: parental-education
 image: /media/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication/cover.webp
-imageAlt: "When screens are invited to the table: effects on family bonds and communication"
+imageAlt: A mother, father and daughter raising their glasses together over a shared meal
 imageCredit: Pablo Merchan Montes / Unsplash
-sourceLocale: fr
+faq:
+  - q: My child will only eat while watching cartoons. What can I do?
+    a: Change one small thing at a time. First keep the show but sit together, then switch to a shorter episode, then to music or an audio story, and finally to table talk. Serve small portions of familiar food, avoid pressure to finish, and let your child help set the table. Most children adjust within a few weeks.
+  - q: Is it OK to have the TV on in the background during meals?
+    a: It is better switched off. Background TV draws attention away from food and from each other, even when nobody is really watching. A review of 13 studies linked eating with the TV on to fewer fruits and vegetables and more sugary drinks. Quiet music is a good middle ground if silence feels strange.
+  - q: How can we have family meals when parents work shifts?
+    a: Any meal counts. Breakfast, a weekend lunch or an after-school snack with whoever is home works just as well as dinner. Research on family meals found similar links whether one parent or the whole family was there. Pick the meal that fits your week and protect it, even if it is only twice a week.
+sourceLocale: en
 translation:
-  status: machine
-  sourceHash: 432afc601e7d5f99
-draft: true
-draftReason: contains a fabricated-looking testimonial quote ("Claire Martin, mother of two") (content.md 7.A.5)
+  status: source
+draft: false
 legacy:
   wpId: 973
   wpUrl: https://cms.curosee.com/articles/screen-exposure/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication/
 ---
 
-In a short time, digital technologies have entered our lives. Screens have even embedded themselves into our privacy, disrupting family habits. This intrusion into intimate moments, such as family meals, obviously has multiple consequences, notably on the family fabric. Let’s see how this omnipresence can both enrich and hinder communication and family bonds.
+Screen-free family meals give children time to talk, to be listened to and to enjoy their food. Studies link frequent family meals with better diet quality, and eating in front of the TV with poorer food choices. You don't need perfect dinners every night: start with one screen-free meal a week and make it something everyone looks forward to.[^1][^2]
 
-## How can screens connect or distract within the family?
+## Key takeaways
 
-Screens have the potential to connect family members through shared experiences, such as watching a movie together or participating in video games that encourage interaction. However, their excessive use can also create a gap, as they divert attention from face-to-face conversations and reduce opportunities for genuine exchanges. According to a survey conducted by Kantar, 1/3 of French people use a screen at the table.
+- Family meals are a simple, daily chance to talk and connect, and children notice when phones are put away.
+- Research links more frequent family meals with better diet quality, at all ages and in many countries.
+- Eating in front of a screen makes it harder to pay attention to food, and is linked to poorer food choices.
+- Start small: one screen-free meal a week, with phones in a basket for everyone, adults included.
+- Breakfast, lunch or a snack together count as much as dinner.
 
-### Omnipresence of technologies in family life
+## What do shared meals give children?
 
-The increase in technology use during meals is notable, particularly since the start of the COVID-19 pandemic. Families sought refuge in the digital world for work, education, and entertainment, often simultaneously (Moktan & Karki, 2022)[^1]. This trend is explained by the easy access to digital devices and the need to stay connected with the outside world, whether for work, school, or leisure. This situation has even transformed meals into multitasking moments.
+Meals are one of the few times when the whole family sits in one place. Without screens, they become a time to share news, laugh and practise conversation.
 
-### Effects of screens on family communication
+The research is encouraging. A 2018 meta-analysis of 57 studies found that children who ate more often with their family had better overall diet quality.[^2] The link held for younger and older children, across countries and income levels, and whether one parent or the whole family was at the table.
 
-Shared attention, essential for quality family communication, is undermined by the constant presence of screens, reducing verbal interactions and the ability to interpret nonverbal signals, which are fundamental in human relationships (Smirnova & Klopotova, 2024)[^2]. Research shows that time spent in front of devices can decrease the quality of family interactions, affecting children’s social development and reducing family cohesion (Korhonen, 2021)[^3].
+Screens at the table seem to work the other way. A review of 13 studies found that eating while watching TV was linked to eating fewer fruits and vegetables and drinking more sugary drinks.[^1] Distraction also matters: when people eat while distracted, they tend to eat more, both at that meal and later, because they keep less track of what they have eaten.[^3]
 
-### Screens as a way to connect family members
+The AAP (2026) says mealtimes, together with bedrooms, are good places to start screen-free habits.[^4]
 
-When used wisely, connected devices can enrich family moments through shared learning and entertainment. However, it is important to find a balance so as not to encroach on precious direct communication time.
+## How do you start screen-free meals?
 
-### Risks of diverting attention to media during family interactions
+Begin with one meal a week and build from there. Small wins last longer than big rules.
 
-Unregulated use of screens at the table can hinder meaningful exchanges. Indeed, these exchanges are necessary for strengthening family bonds and for building healthy and open communication within the household.
+1. **Pick one meal** that is usually calm, such as Sunday lunch or Wednesday dinner.
+2. **Give phones a bed.** Put a basket or box on a shelf away from the table. Everyone's phone goes in, including the adults'.
+3. **Switch off the TV,** not just the sound. Background TV pulls attention away even when nobody is watching. Read more about [background TV and family life](/articles/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant).
+4. **Bring something to talk about,** like a question or a table game (see "Try this offline").
+5. **Keep it short and warm.** Fifteen relaxed minutes beat an hour of tension.
 
-## What are the effects of screens on family meals?
+Children copy what they see. If adults check messages at the table, children will want to as well. Read more about how [parents shape screen habits](/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants).
 
-### Impact of screen use during meals
+## What if my child will only eat with a screen?
 
-Technologies at the table can lead to disengaged meals, where each family member is absorbed by their own digital world, thus reducing the quality of exchanges and attention paid to food (Addin et al., 2021)[^4]. This presence during meals limits discussions about the day’s events or important topics.
+This is very common, especially with toddlers and young children. Change it step by step rather than all at once.
 
-### Effect of technologies on children’s food awareness
+- **Week 1:** keep the show, but sit at the table together and chat during it.
+- **Week 2:** choose a shorter episode that ends before the meal does.
+- **Week 3:** swap the video for music or an audio story.
+- **Week 4:** try table talk or a simple game instead.
 
-When a child eats while watching a show or playing a game, their attention is captured by the screen. They then neglect the food in front of them. This distraction limits their ability to explore and appreciate the sensory aspects of their meal, such as textures, aromas, and flavors. Moreover, eating on autopilot can prevent them from recognizing their body’s satiety signals. This then leads to inattentive eating.
+Serve small portions with at least one food your child already likes. Let them help, for example by setting the table or pouring water. Avoid pressure to finish the plate.
 
-### Family meals: an opportunity to strengthen bonds
+If your child eats a very narrow range of foods, is losing weight, or meals are causing a lot of distress, talk to your doctor or health visitor.
 
-Family meals are privileged moments that provide a regular structure to share, listen, and transmit family values and traditions. These moments also help reinforce the sense of belonging and continuity. They therefore play a fundamental role in children’s emotional well-being and social development.
+## How do you share meals with teens and busy schedules?
 
-### Strategies to reduce screen use at the table
+Teens often have clubs, homework and friends, and parents may work late or in shifts. Flexibility helps more than strict rules.
 
-It is necessary to establish clear family rules, such as screen-free zones at the table. This encourages each family member to reconnect and share quality moments. Activities like conversation games or reflection questions can stimulate exchanges and fuel conversations.
+- **Any shared meal counts.** A late snack, a weekend brunch or breakfast before school all work.
+- **Let teens shape it.** They can pick the music, the menu or the topic once a week.
+- **Keep it light.** Avoid using the meal for difficult talks about grades or rules. Save those for another time.
+- **Phones away for everyone,** with an exception agreed in advance if someone is waiting for an important call.
 
-### Testimonials and case studies
+## Does breakfast count as a family meal?
 
-Families report benefits observed after limiting the use of connected devices at the table. They have, among other things, noted an improvement in communication and interpersonal relationships. « Since we implemented a ‘no screens at the table’ rule, our meals have become moments of laughter and sharing. The children tell us about their day, and we talk about anything and everything. It has brought us closer in a way I would never have imagined, » shares Claire Martin, mother of two children.
+Yes. In the 2018 meta-analysis, the type of meal (breakfast, lunch or dinner) did not change how family meals were linked to eating more healthy food, eating less unhealthy food or body weight.[^2] If evenings are hard, a 10-minute screen-free breakfast together is a great start.
 
-## How to manage screen use within the family?
+To write screen-free meals into your family rules, try our [media plan tool](/tools/media-plan).
 
-Here are some tips to regulate screen time for young people and promote family communication:
+## Try this offline
 
-- Set consumption rules and encourage varied off-screen activities.
-- Be a role model by also limiting your own connection time.
-- Share digital moments as a family so that they become an interactive experience.
-- Discuss digital content to show interest in their activities and open channels of communication.
-- Establish screen-free times for family activities and daily conversations.
+Play "High, low, funny" at your next meal.
 
-## In conclusion
+1. Phones go in the basket and the TV goes off.
+2. Each person shares three things from their day: a high (the best moment), a low (something hard) and something funny.
+3. Everyone else just listens. No advice, no fixing, only "thank you for sharing".
+4. The youngest person chooses who goes next.
 
-Screens have transformed family dynamics, particularly during meals. Finding a balance between their use and maintaining rich family communications is crucial to nourish family ties. Negative effects on children’s health and growth can thus be avoided.
+**Time:** 15 minutes. **Ages:** 4 and up. **You need:** nothing, just a meal together.
 
-**Disclaimer**
+Print our dinner conversation cards and a "phones are napping" table tent to fold and colour together from our [printables](/printables).
 
-This article is informative and does not replace professional advice.
+## Sources
 
-[^1]: Moktan, S., & Karki, U. (2022). Rising Trend in Screen Time and Associated Autism-like Symptoms in the Digital Age of COVID-19 Pandemic. [Journal of Pediatric and Adolescent Nutrition](https://www.nepjol.info/index.php/JPAN/article/download/53872/40299).
+[^1]: Avery A, Anderson C, McCullough F (2017). Associations between children's diet quality and watching television during meal or snack consumption: a systematic review. Maternal & Child Nutrition, 13(4). https://doi.org/10.1111/mcn.12428
 
-[^2]: Smirnova, S., & Klopotova, E. (2024). Children’s interaction with digital devices: an overview of research and recommendations. [Journal of Modern Foreign Psychology](https://psyjournals.ru/journals/jmfp/archive/2023_n4/jmfp_2023_n4_Smirnova_Klopotova.pdf).
+[^2]: Dallacker M, Hertwig R, Mata J (2018). The frequency of family meals and nutritional health in children: a meta-analysis. Obesity Reviews, 19(5). https://doi.org/10.1111/obr.12659
 
-[^3]: Addin Kurnia Putri, M.A., Supriyadi, S., Wijaya, M., & Pujihartati, S. H. (2021). SOCIAL CAPITAL TO CONTROL GENERATION Z’S SCREEN TIME BEHAVIOR. [Journal of Adolescence Studies](https://doi.org/10.20961/JAS.V10I0.50485).
+[^3]: Robinson E, Aveyard P, Daley A, et al. (2013). Eating attentively: a systematic review and meta-analysis of the effect of food intake memory and awareness on eating. The American Journal of Clinical Nutrition, 97(4). https://doi.org/10.3945/ajcn.112.045245
 
-[^4]: Korhonen, L. (2021). The good, the bad and the ugly of children's screen time during the COVID‐19 pandemic. [Acta Paediatrica](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apa.16012).
+[^4]: American Academy of Pediatrics (2026). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
