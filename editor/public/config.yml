@@ -1,0 +1,640 @@
+# yaml-language-server: $schema=../node_modules/@sveltia/cms/schema/sveltia-cms.json
+#
+# Sveltia CMS configuration for editor.curosee.com. This file is public: no secrets here.
+#
+# Never set `default` on an optional field: the CMS also writes the default into existing entries when they are saved
+# (a `default: true` on `draft` would unpublish them).
+#
+# It mirrors the content schemas (scripts/lib/schema.mjs, generated into schema/*.schema.json). `npm --prefix editor run
+# check` fails when the two disagree (missing or unknown field, required flag, options, limits, patterns) or when a file
+# in content/ has a key this file does not define, so change them together.
+# Owner and editor guide: docs/cms-editor.md.
+
+backend:
+  name: github
+  repo: curosee/curosee-content
+  branch: main
+  # sveltia-cms-auth Worker with the GitHub App (docs/cms-editor.md §3.1-3.3). The same origin is in the CSP connect-src.
+  base_url: https://cms-auth.curosee.com
+  # `token`: fallback sign-in with a fine-grained token (this repository only, short expiry), e.g. before the Worker
+  # exists. Set [oauth] to turn it off.
+  auth_methods: [oauth, token]
+  commit_messages:
+    create: 'content({{collection}}): add {{slug}}'
+    update: 'content({{collection}}): update {{slug}}'
+    delete: 'content({{collection}}): delete {{slug}}'
+    uploadMedia: 'content(media): upload {{path}}'
+    updateMedia: 'content(media): update {{path}}'
+    deleteMedia: 'content(media): delete {{path}}'
+
+# Every save goes to a branch (cms/<collection>/<key>) and a pull request. Collections set `publish: false`, so nothing
+# is merged from the CMS: merging to main publishes, and that happens on GitHub after content:check and a review.
+publish_mode: editorial_workflow
+
+site_url: https://curosee.com
+app_title: CuroSee editor
+logo:
+  src: /logo.svg
+  show_in_header: false
+
+media_folder: media
+public_folder: /media
+media_libraries:
+  all:
+    # content:check rejects files over 1 MB, paths that are not lowercase ASCII, and SVG.
+    max_file_size: 1048576
+    slugify_filename: true
+    transformations:
+      raster_image:
+        format: webp
+        quality: 80
+        width: 2000
+        height: 2000
+  # No stock photo services: they need more origins in the CSP, and images must be in this repository.
+  stock_assets:
+    providers: []
+
+# No preview pane: it would not look like the site. The second pane shows another language instead.
+editor:
+  preview: false
+
+output:
+  # Empty optional fields must be absent: the schemas reject null and "".
+  omit_empty_optional_fields: true
+
+# Keys are ASCII kebab-case (KEY_RE in scripts/lib/config.mjs).
+slug:
+  encoding: ascii
+  clean_accents: true
+  maxlength: 120
+
+i18n:
+  structure: multiple_files
+  locales: [en, fr, es, ar, fa]
+  default_locale: en
+  # New entries start in English only. The other languages are added by the translation step or from the language menu.
+  initial_locales: [en]
+
+field_defaults:
+  richtext:
+    modes: [rich_text, raw]
+    # No H1 (the title is the H1) and no code. Captions would be saved as HTML, which content:check rejects.
+    buttons: [bold, italic, link, heading-two, heading-three, heading-four, bulleted-list, numbered-list, quote]
+    editor_components: [image, table]
+    linked_images: false
+    captioned_images: false
+    sanitize_preview: true
+
+collections:
+  # ------------------------------------------------------------------------------------------------------------------
+  - name: articles
+    label: Articles
+    label_singular: Article
+    icon: article
+    description: >-
+      Articles on curosee.com. Saving opens a pull request; a reviewer publishes it. Read docs/editorial-policy.md first.
+    folder: content/articles
+    path: '{{slug}}/index'
+    extension: md
+    format: yaml-frontmatter
+    slug: &key_slug
+      template: '{{translationKey}}'
+      editable: false
+    i18n: true
+    create: true
+    delete: false
+    duplicate: false
+    publish: false
+    media_folder: /media/articles/{{slug}}
+    public_folder: /media/articles/{{slug}}
+    preview_path: /{{locale}}/articles/{{slug}}
+    # The URL key never changes in the CMS, and aliases are locale-agnostic paths, so the CMS must not append any.
+    aliases_field: false
+    identifier_field: title
+    summary: '{{title}}'
+    thumbnail: image
+    sortable_fields:
+      fields: [title, date, updated, category]
+      default: { field: date, direction: descending }
+    view_filters:
+      - { label: Drafts, field: draft, eq: true }
+      - { label: Published, field: draft, ne: true }
+    view_groups:
+      - { label: Category, field: category }
+      - { label: Author, field: author }
+    fields:
+      - &title
+        name: title
+        label: Title
+        widget: string
+        i18n: true
+        maxlength: 200
+        hint: The H1 of the page.
+      - &description
+        name: description
+        label: Description
+        widget: text
+        i18n: true
+        maxlength: 300
+        hint: 'One or two sentences that answer the question on their own. Aim for 120 to 160 characters: search engines and AI assistants quote it.'
+      - &translationKey
+        name: translationKey
+        label: URL key
+        widget: string
+        i18n: sync
+        unique: true
+        pattern: &key_pattern ['^[a-z0-9]+(?:-[a-z0-9]+)*$', 'Lowercase letters (a-z), numbers and single hyphens only, for example screen-time-before-bed']
+        hint: 'The folder name and the last part of the address, the same in every language, for example **screen-time-before-bed**. Choose it once: it never changes after the first save.'
+      - name: date
+        label: First published
+        widget: datetime
+        type: date
+        format: YYYY-MM-DD
+        i18n: sync
+        default: '{{now}}'
+      - &updated
+        name: updated
+        label: Last reviewed
+        widget: datetime
+        type: date
+        format: YYYY-MM-DD
+        i18n: true
+        required: false
+        hint: The day this language version was last checked for accuracy.
+      - name: author
+        label: Author
+        widget: relation
+        i18n: sync
+        collection: authors
+        value_field: '{{slug}}'
+        display_fields: [name]
+        search_fields: [name]
+        default: curosee-team
+      - name: category
+        label: Category
+        widget: select
+        i18n: sync
+        # Same keys as content/taxonomies/categories.yml.
+        options:
+          - { value: screen-exposure, label: Screen exposure }
+          - { value: parental-education, label: Parenting }
+          - { value: research-findings, label: Research findings }
+          - { value: screen-time-alternatives, label: Screen-free alternatives }
+          - { value: workshops, label: Workshops }
+      - name: tags
+        label: Tags
+        label_singular: tag
+        widget: list
+        i18n: sync
+        required: false
+        field: { name: tag, label: Tag, widget: string, pattern: *key_pattern }
+        hint: Curated English keys, for example sleep. Leave empty if unsure.
+      - &image
+        name: image
+        label: Cover image
+        widget: image
+        i18n: sync
+        required: false
+        choose_url: false
+        accept: .webp,.avif,.jpg,.jpeg,.png,.gif
+        # No `pattern` here: it would reject a new upload, which is a blob: URL until the entry is saved.
+        hint: Landscape photo or illustration, saved as WebP (2000 px at most). No identifiable children. The image must be ours or have a free licence.
+      - &imageAlt
+        name: imageAlt
+        label: Image description (alt text)
+        widget: string
+        i18n: true
+        required: false
+        hint: Required when there is a cover image. Say what the picture shows.
+      - name: imageCredit
+        label: Image credit
+        widget: string
+        i18n: sync
+        required: false
+        hint: 'For example Annie Spratt / Unsplash.'
+      - &body
+        name: body
+        label: Text
+        widget: richtext
+        i18n: true
+        hint: 'Start with the answer, then sections from Heading 2. For footnotes such as [^1], switch to **Markdown** mode and leave existing ones as they are.'
+      - name: faq
+        label: Questions and answers
+        label_singular: question
+        widget: list
+        i18n: true
+        required: false
+        collapsed: true
+        summary: '{{q}}'
+        fields:
+          - { name: q, label: Question, widget: string, i18n: true }
+          - { name: a, label: Answer, widget: text, i18n: true }
+      - &seo
+        name: seo
+        label: Search engines (optional)
+        widget: object
+        i18n: true
+        required: false
+        collapsed: true
+        fields:
+          - { name: title, label: Search title, widget: string, i18n: true, required: false, maxlength: 70, hint: Only if the title is too long for search results. }
+          - { name: noindex, label: Hide from search engines, widget: boolean, i18n: true, required: false }
+      - &sourceLocale
+        name: sourceLocale
+        label: Original language
+        widget: select
+        i18n: sync
+        options: &locale_options
+          - { value: en, label: English }
+          - { value: fr, label: Français }
+          - { value: es, label: Español }
+          - { value: ar, label: العربية }
+          - { value: fa, label: فارسی }
+        default: en
+        hint: The language the text was first written in.
+      - &translation
+        name: translation
+        label: Translation status
+        widget: object
+        i18n: true
+        fields:
+          - name: status
+            label: Status
+            widget: select
+            i18n: true
+            options:
+              - { value: source, label: Original text }
+              - { value: machine, label: Automatic translation (not checked) }
+              - { value: reviewed, label: Translation checked by a person }
+            default: source
+            default_localized: { fr: machine, es: machine, ar: machine, fa: machine }
+            hint: The original language is always "Original text". Only a fluent person sets "checked".
+          - { name: reviewedBy, label: Checked by, widget: string, i18n: true, required: false }
+          - name: sourceHash
+            label: Source version (set by the tools)
+            widget: string
+            i18n: true
+            required: false
+            readonly: true
+            pattern: ['^[0-9a-f]{16}$', 'Set by the translation tools']
+      - &draft
+        name: draft
+        label: Draft (hidden from the site)
+        widget: boolean
+        # Per language: one unfinished translation can stay hidden while the others are published.
+        i18n: true
+        required: false
+        hint: Hides this language version. Turn it off in each language that is ready to publish.
+      - &draftReason
+        name: draftReason
+        label: Why it is a draft
+        widget: string
+        i18n: true
+        required: false
+        hint: Required while it is a draft. Clear it when you publish.
+      - &aliases
+        name: aliases
+        label: Old addresses that redirect here
+        label_singular: address
+        widget: list
+        i18n: sync
+        required: false
+        field: { name: path, label: Old path, widget: string, pattern: ['^/(?![/\\])[^\s\\]*$', 'A path that starts with one slash, for example /articles/old-name'] }
+      - &legacy
+        name: legacy
+        label: WordPress origin (read-only)
+        widget: object
+        i18n: duplicate
+        required: false
+        readonly: true
+        collapsed: true
+        hint: Kept for redirects from the old site. Do not change.
+        fields:
+          - { name: wpId, label: WordPress ID, widget: number, value_type: int, min: 1, i18n: duplicate, required: false, readonly: true }
+          - { name: wpSlug, label: WordPress slug, widget: string, i18n: duplicate, required: false, readonly: true }
+          - name: wpUrl
+            label: WordPress address
+            widget: string
+            i18n: duplicate
+            required: false
+            readonly: true
+            maxlength: 2048
+            pattern: ['^https://(?![^/?#]*@)[^\s\\]+$', 'A link that starts with https://']
+
+  # ------------------------------------------------------------------------------------------------------------------
+  - name: pages
+    label: Pages
+    label_singular: Page
+    icon: description
+    description: >-
+      Fixed pages: About and the legal pages. Legal pages always need a human review; keep [PLACEHOLDERS] until the owner
+      fills them in.
+    folder: content/pages
+    path: '{{slug}}/index'
+    extension: md
+    format: yaml-frontmatter
+    slug: *key_slug
+    i18n: true
+    # The app links to a fixed set of pages.
+    create: false
+    delete: false
+    duplicate: false
+    publish: false
+    media_folder: /media/pages/{{slug}}
+    public_folder: /media/pages/{{slug}}
+    preview_path: /{{locale}}/pages/{{slug}}
+    aliases_field: false
+    identifier_field: title
+    summary: '{{title}}'
+    fields:
+      - *title
+      - *description
+      - *translationKey
+      - *updated
+      - *image
+      - *imageAlt
+      - *body
+      - *seo
+      - *sourceLocale
+      - *translation
+      - *draft
+      - *draftReason
+      - *aliases
+      - *legacy
+
+  # ------------------------------------------------------------------------------------------------------------------
+  - name: authors
+    label: Authors
+    label_singular: Author
+    icon: person
+    description: People and teams that sign articles. Real people only, with their agreement.
+    folder: content/authors
+    path: '{{slug}}/index'
+    extension: md
+    format: yaml-frontmatter
+    slug: *key_slug
+    i18n: true
+    create: true
+    delete: false
+    duplicate: false
+    publish: false
+    media_folder: /media/authors/{{slug}}
+    public_folder: /media/authors/{{slug}}
+    identifier_field: name
+    summary: '{{name}}'
+    fields:
+      - { name: name, label: Name, widget: string, i18n: true, maxlength: 120 }
+      - *translationKey
+      - { name: role, label: Role, widget: string, i18n: true, required: false, maxlength: 200 }
+      - *image
+      - name: sameAs
+        label: Profile links
+        label_singular: link
+        widget: list
+        i18n: sync
+        required: false
+        field: { name: url, label: Link, widget: string, maxlength: 2048, pattern: ['^https://(?![^/?#]*@)[^\s\\]+$', 'A link that starts with https://'] }
+      - *body
+      - *sourceLocale
+      - *translation
+      - *draft
+      - *draftReason
+
+  # ------------------------------------------------------------------------------------------------------------------
+  # Printable card sets (8 cards each, printed 2 x 4 on A4/Letter). Mirrors schema/pocket-aid-set.schema.json. The sets,
+  # their codes and card ids are fixed by the print layout: edit the wording here, add sets by pull request.
+  - name: pocket-aids
+    label: Pocket aids
+    label_singular: Pocket-aid set
+    icon: style
+    description: >-
+      Printable card sets. Every set is printed as a whole in each language, so all five languages must exist and fit
+      the limits (card front 120 characters, back 220). Plain text only: no Markdown, links or line breaks.
+    folder: content/pocket-aids
+    path: '{{slug}}/index'
+    extension: yml
+    format: yaml
+    slug: *key_slug
+    i18n: true
+    create: false
+    delete: false
+    duplicate: false
+    publish: false
+    identifier_field: title
+    summary: '{{code}} {{title}}'
+    sortable_fields:
+      fields: [code, title, updated]
+      default: { field: code, direction: ascending }
+    fields:
+      - { name: translationKey, label: Set key, widget: string, i18n: duplicate, readonly: true, pattern: *key_pattern }
+      - { name: code, label: Set code, widget: string, i18n: duplicate, readonly: true, pattern: ['^[PSH]\d$', 'P1 to P9 (parents), S1 to S9 (self), H1 to H9 (supporters)'] }
+      - name: persona
+        label: Who holds the cards
+        widget: select
+        i18n: duplicate
+        readonly: true
+        options:
+          - { value: parent, label: Parent }
+          - { value: self, label: Self }
+          - { value: supporter, label: Supporter }
+      - name: icon
+        label: Cover icon
+        widget: select
+        i18n: duplicate
+        # Asset names in the app's illustration set (design/illustrations/manifest.json in curosee/curosee.com).
+        options: &icon_options
+          - glyph-ball
+          - glyph-bike
+          - glyph-board-game
+          - glyph-book
+          - glyph-car
+          - glyph-cooking
+          - glyph-dinner
+          - glyph-do
+          - glyph-music
+          - glyph-paint
+          - glyph-phone-basket
+          - glyph-plant
+          - glyph-print
+          - glyph-puzzle
+          - glyph-sleep
+          - glyph-stick
+          - glyph-talk
+          - glyph-tent
+          - glyph-walk
+          - sticker-book
+          - sticker-heart
+          - sticker-leaf
+          - sticker-moon
+          - sticker-rainbow
+          - sticker-star
+          - sticker-sun
+      - { name: title, label: Set title, widget: string, i18n: true, maxlength: 40, pattern: &line_pattern ['^(?=\S)(?=.*\S$)(?!.*(?:[hH][tT][tT][pP][sS]?:|[wW][wW][wW]\.))[^<>*_`[\]{}\\|#\n]*$', 'One line of plain text: no line breaks, Markdown, HTML or links'] }
+      - name: description
+        label: Cover text
+        widget: text
+        i18n: true
+        minlength: 50
+        maxlength: 160
+        pattern: *line_pattern
+        hint: 120 to 160 characters. Also the page description.
+      - { name: updated, label: Last reviewed, widget: datetime, type: date, format: YYYY-MM-DD, i18n: true }
+      - *sourceLocale
+      - *translation
+      - *draft
+      - *draftReason
+      - name: cards
+        label: Cards
+        label_singular: card
+        widget: list
+        i18n: true
+        min: 8
+        max: 8
+        allow_add: false
+        allow_remove: false
+        allow_reorder: false
+        allow_duplicate: false
+        collapsed: true
+        summary: '{{id}} {{title}}'
+        fields:
+          - { name: id, label: Card id, widget: string, i18n: duplicate, readonly: true, pattern: ['^[psh]\d-\d{2}$', 'Set code and number, for example p1-01'] }
+          - { name: icon, label: Icon, widget: select, i18n: duplicate, options: *icon_options }
+          - name: ageBands
+            label: Ages
+            widget: select
+            i18n: duplicate
+            multiple: true
+            min: 1
+            options: &age_band_options
+              - { value: 3-5, label: 3 to 5 }
+              - { value: 6-9, label: 6 to 9 }
+              - { value: 10-12, label: 10 to 12 }
+              - { value: 13-17, label: 13 to 17 }
+              - { value: adults, label: Adults }
+          - { name: title, label: Title (1 to 4 words), widget: string, i18n: true, maxlength: 30, pattern: *line_pattern }
+          - { name: front, label: Front (what to say or notice), widget: text, i18n: true, maxlength: 120, pattern: *line_pattern }
+          - { name: back, label: Back (one concrete action), widget: text, i18n: true, maxlength: 220, pattern: *line_pattern }
+
+  # ------------------------------------------------------------------------------------------------------------------
+  # Offline activity catalog. PROVISIONAL: modelled on docs/review/2026-12-launch/visuals.md §4.3 (app repo) until
+  # TASK-023 adds the activity schema to scripts/lib. `npm --prefix editor run check` reports it as pending until then
+  # and fails as soon as that schema exists and differs, so whichever lands second aligns the two.
+  - name: activities
+    label: Offline activities
+    label_singular: Activity
+    icon: toys
+    description: >-
+      Screen-free activities used for printable card decks and the "offline next step" on the site. Two or three short
+      steps in the text. Inclusive: no assumptions about family shape, budget, garden or religion.
+    folder: content/activities
+    path: '{{slug}}/index'
+    extension: md
+    format: yaml-frontmatter
+    slug: *key_slug
+    i18n: true
+    create: true
+    delete: false
+    duplicate: true
+    publish: false
+    media_folder: /media/activities/{{slug}}
+    public_folder: /media/activities/{{slug}}
+    identifier_field: title
+    summary: '{{title}}'
+    view_filters:
+      - { label: Drafts, field: draft, eq: true }
+    view_groups:
+      - { label: Setting, field: setting }
+      - { label: Preparation, field: prep }
+    fields:
+      - { name: title, label: Title, widget: string, i18n: true, maxlength: 80, hint: 'Short and concrete, for example Board game night.' }
+      - { name: description, label: Description, widget: text, i18n: true, maxlength: 160, hint: One sentence shown on the card and in search results. }
+      - *translationKey
+      - name: minutes
+        label: Minutes (shortest, longest)
+        label_singular: duration
+        widget: list
+        i18n: duplicate
+        min: 1
+        max: 2
+        field: { name: minutes, label: Minutes, widget: number, value_type: int, min: 5, max: 240 }
+      - { name: ages, label: Ages, widget: select, i18n: duplicate, multiple: true, min: 1, options: *age_band_options }
+      - name: who
+        label: Who takes part
+        widget: select
+        i18n: duplicate
+        multiple: true
+        min: 1
+        options:
+          - { value: solo, label: One person }
+          - { value: pair, label: Two people }
+          - { value: family, label: Family }
+          - { value: group, label: Group }
+      - name: energy
+        label: Energy
+        widget: select
+        i18n: duplicate
+        multiple: true
+        min: 1
+        options:
+          - { value: calm, label: Calm }
+          - { value: normal, label: Normal }
+          - { value: active, label: Active }
+      - name: setting
+        label: Where
+        widget: select
+        i18n: duplicate
+        multiple: true
+        min: 1
+        options:
+          - { value: home-indoors, label: Indoors at home }
+          - { value: outdoors, label: Outdoors }
+          - { value: on-the-go, label: On the go }
+      - name: prep
+        label: Preparation
+        widget: select
+        i18n: duplicate
+        options:
+          - { value: no-prep, label: None }
+          - { value: light-prep, label: A little }
+          - { value: some-prep, label: Some }
+      - name: needs
+        label: What you need
+        label_singular: item
+        widget: list
+        i18n: true
+        required: false
+        field: { name: item, label: Item, widget: string, maxlength: 60 }
+        hint: Everyday things most homes have. Leave empty if nothing is needed.
+      - name: season
+        label: Season
+        widget: select
+        i18n: duplicate
+        multiple: true
+        min: 1
+        options:
+          - { value: any, label: Any time }
+          - { value: spring, label: Spring }
+          - { value: summer, label: Summer }
+          - { value: autumn, label: Autumn }
+          - { value: winter, label: Winter }
+      - name: tags
+        label: Tags
+        label_singular: tag
+        widget: list
+        i18n: duplicate
+        required: false
+        field: { name: tag, label: Tag, widget: string, pattern: *key_pattern }
+      - { name: glyph, label: Pictogram, widget: select, i18n: duplicate, required: false, options: *icon_options }
+      - name: pairsWith
+        label: Good counterweight to
+        label_singular: screen use
+        widget: list
+        i18n: duplicate
+        required: false
+        field: { name: use, label: Screen use, widget: string, pattern: *key_pattern }
+        hint: Kinds of screen use this activity balances, for example gaming or video-streaming.
+      - *body
+      - *sourceLocale
+      - *translation
+      - *draft
+      - *draftReason
