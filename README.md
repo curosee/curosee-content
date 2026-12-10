@@ -64,6 +64,12 @@ legacy: { wpId: 10, wpUrl: … } # migration provenance
 - Body: GitHub-flavoured Markdown. Citations are footnotes (`text[^1]` … `[^1]: Author (year). Title. https://doi.org/…`).
   Internal links are locale-agnostic paths (`/articles/<key>`, `/pages/<key>`, `/courses/…`, `/tools/…`); the app adds
   the locale. Images are `/media/…` paths to files in this repository (no hotlinking).
+- Security (the app renders this content and anyone can open a PR): URL fields (`authors.sameAs`, `legacy.wpUrl`) are
+  `https://` only. Markdown links may use `https:`, `mailto:`, `tel:`, site paths and `#anchors`; any other scheme
+  (`http:`, `javascript:`, `data:`, …) and protocol-relative `//host` links are errors, even in drafts. No raw HTML:
+  the allowlist (`ALLOWED_HTML_TAGS` in `scripts/lib/config.mjs`) is empty, script-capable HTML fails even in drafts.
+  Media are WebP/AVIF/JPEG/PNG/GIF; SVG is rejected (by extension and by file content). The app should still render
+  Markdown with raw HTML disabled.
 
 ### Redirects
 
@@ -71,7 +77,8 @@ legacy: { wpId: 10, wpUrl: … } # migration provenance
 
 - `scope: "app"`: paths on curosee.com, locale-agnostic. Match `from` with or without a `/<locale>` prefix and with or
   without a trailing slash; prefix `to` with the request locale (default `en`).
-- `scope: "cms-host"`: paths on the retired `cms.curosee.com`; `to` is an absolute URL.
+- `scope: "cms-host"`: paths on the retired `cms.curosee.com`; `to` is an absolute `https://curosee.com/…` URL (the schema
+  rejects other hosts, so a redirect cannot point off-site).
 - `status: 410` has `to: null`. A trailing `*` in `from` matches the rest of the path; exact entries win.
 - `target` names the content entry (`{ collection, key }`) so the app can follow later slug changes.
 
@@ -85,7 +92,8 @@ npm run schema:build      # regenerate schema/*.schema.json after editing script
 ```
 
 `content:check` errors on: schema violations, missing locale files not listed in `missing-locales.yml`, broken internal
-links or images, hotlinked images, media over 1 MB, and, in published (non-draft) files, AI/markup residue such as
+links or images, hotlinked images, media over 1 MB, SVG files, non-https/unsafe link schemes and script-capable HTML (also
+in drafts), and, in published (non-draft) files, AI/markup residue such as
 `chat.openai.com` links, `REF [^n^]` placeholders, control characters, raw HTML, WordPress block markup, literal `**`
 asterisks, quote/backtick-only lines and source entries cut off after an opening quote. In drafts the residue is a
 warning. It warns (no failure) on citation template placeholders such as `[Titre de l’article]` and on redirects whose

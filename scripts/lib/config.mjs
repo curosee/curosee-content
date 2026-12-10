@@ -34,7 +34,30 @@ export const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 export const MEDIA_WARN_BYTES = 400 * 1024;
 export const MEDIA_MAX_BYTES = 1024 * 1024;
 export const MEDIA_MAX_DIMENSION = 2000;
-export const MEDIA_EXTENSIONS = ['.webp', '.avif', '.jpg', '.jpeg', '.png', '.svg', '.gif'];
+// SVG is not allowed: it can carry scripts and event handlers, and it is served from the same origin.
+export const MEDIA_EXTENSIONS = ['.webp', '.avif', '.jpg', '.jpeg', '.png', '.gif'];
+
+/**
+ * /media/... image path. Every segment starts with [a-z0-9], so `..`, `.` and empty (`//`) segments are impossible.
+ * Used by the frontmatter schema (image fields) and by content:check for Markdown images.
+ */
+export const MEDIA_PATH_RE = /^\/media(?:\/[a-z0-9][a-z0-9_.-]*)+\.(?:webp|avif|jpe?g|png|gif)$/;
+
+/** Site path: one leading slash, not `//` or `/\` (protocol-relative URLs), no whitespace or backslashes. */
+export const SITE_PATH_RE = /^\/(?![/\\])[^\s\\]*$/;
+
+/** https URL with a host and no user:password@ part (zod also parses it with new URL() and checks the protocol). */
+export const HTTPS_URL_RE = /^https:\/\/(?![^/?#]*@)[^\s\\]+$/;
+
+/** URL schemes allowed in Markdown links. Anything else (http:, javascript:, data:, vbscript:, file:, …) is an error. */
+export const ALLOWED_LINK_SCHEMES = ['https:', 'mailto:', 'tel:'];
+
+/**
+ * Raw HTML tags allowed in Markdown bodies (attribute-less only, e.g. `sup`, `sub`, `br`). Empty: no raw HTML at all,
+ * so the app can render Markdown with HTML disabled. Anything else is an error in published files.
+ * @type {string[]}
+ */
+export const ALLOWED_HTML_TAGS = [];
 
 /** App routes (locale-agnostic) that internal Markdown links may point to besides content entries. */
 export const KNOWN_APP_ROUTES = [

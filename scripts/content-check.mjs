@@ -6,10 +6,15 @@
 // - frontmatter: strict zod schema per collection (scripts/lib/schema.mjs), translationKey == folder,
 //   sourceLocale file present and consistent, draft => draftReason, category/author exist
 // - locales: every locale present per key, or listed in content/missing-locales.yml
-// - body: forbidden residue (chat.openai.com, REF [^n^], control chars, raw HTML, WP markup) is an error
-//   in published files and a warning in drafts; footnote refs/defs match; internal links and images
-//   resolve; no external images; alt text; duplicate paragraphs; stale translation sourceHash
-// - media: files under media/ within the budget (warn > 400 KB, fail > 1 MB), allowed extensions
+// - body (articles, pages and authors): forbidden residue (chat.openai.com, REF [^n^], control chars, raw HTML,
+//   WP markup) is an error in published files and a warning in drafts; footnote refs/defs match; internal links
+//   and images resolve; no external images; alt text; duplicate paragraphs; stale translation sourceHash
+// - security (errors even in drafts): link schemes other than https:, mailto:, tel:, site paths and #anchors
+//   (no http:, javascript:, data:, protocol-relative //host); images only as /media/... paths; dangerous raw HTML
+//   (script, iframe, object, embed, style, on*= handlers, javascript: URLs). Other raw HTML outside
+//   ALLOWED_HTML_TAGS is an error in published files. Frontmatter text fields (FAQ, credits) get the same checks.
+// - media: files under media/ within the budget (warn > 400 KB, fail > 1 MB), allowed extensions, no SVG
+//   (by extension or by content)
 // - redirects: content/redirects.generated.json schema, unique sources, targets exist (warn when a target is
 //   a draft in every locale)
 //
@@ -26,6 +31,7 @@ import remarkParse from 'remark-parse';
 import remarkGfm from 'remark-gfm';
 import { visit } from 'unist-util-visit';
 import {
+  ALLOWED_HTML_TAGS,
   COLLECTIONS,
   CONTENT_DIR,
   KEY_RE,
@@ -36,6 +42,7 @@ import {
   MEDIA_EXTENSIONS,
   MEDIA_MAX_BYTES,
   MEDIA_MAX_DIMENSION,
+  MEDIA_PATH_RE,
   MEDIA_WARN_BYTES,
   ROOT,
 } from './lib/config.mjs';
@@ -43,6 +50,7 @@ import { parseFrontmatter } from './lib/frontmatter.mjs';
 import { bodyHash } from './lib/hash.mjs';
 import { duplicateParagraphs, footnotes } from './lib/lint.mjs';
 import { FORBIDDEN_PATTERNS, SUSPICIOUS_PATTERNS, findPatterns } from './lib/patterns.mjs';
+import { classifyHtml, unsafeUrlReason, urlScheme } from './lib/safety.mjs';
 import { SCHEMAS, categoriesSchema, missingLocalesSchema, redirectsSchema } from './lib/schema.mjs';
 
 const { values: args } = parseArgs({ options: { strict: { type: 'boolean', default: false }, quiet: { type: 'boolean', default: false } } });
@@ -54,6 +62,9 @@ const warn = (file, message) => issues.push({ level: 'warning', file: rel(file),
 const rel = (file) => (path.isAbsolute(file) ? path.relative(ROOT, file) : file);
 
 const markdown = unified().use(remarkParse).use(remarkGfm);
+
+/** image-size types accepted under media/ (avif is reported as heif by some versions). */
+const RASTER_TYPES = new Set(['webp', 'avif', 'heif', 'jpg', 'png', 'gif']);
 
 // ---------------------------------------------------------------------------------------------
 // Shared data files.
@@ -175,7 +186,6 @@ for (const [collection, byKey] of entries) {
       if (typeof data.description === 'string' && (data.description.length < 50 || data.description.length > 160)) {
         warn(file, `description is ${data.description.length} characters (aim for 120–160)`);
       }
-      if (collection === 'authors') continue;
       checkBody(entry, published);
     }
   }
@@ -189,6 +199,10 @@ for (const file of await walk(MEDIA_DIR)) {
   if (base === '.gitkeep') continue;
   const ext = path.extname(file).toLowerCase();
   const urlPath = `/media/${path.relative(MEDIA_DIR, file).split(path.sep).join('/')}`;
+  if (ext === '.svg' || ext === '.svgz') {
+    error(file, 'SVG is not allowed in media/ (it can carry scripts); convert it to WebP or PNG');
+    continue;
+  }
   if (!MEDIA_EXTENSIONS.includes(ext)) {
     if (!['.json', '.md'].includes(ext)) error(file, `unsupported media type ${ext} (allowed: ${MEDIA_EXTENSIONS.join(' ')})`);
     continue;
@@ -199,15 +213,15 @@ for (const file of await walk(MEDIA_DIR)) {
   mediaStats.bytes += size;
   if (size > MEDIA_MAX_BYTES) error(file, `${(size / 1024).toFixed(0)} KB exceeds the 1 MB media budget`);
   else if (size > MEDIA_WARN_BYTES) warn(file, `${(size / 1024).toFixed(0)} KB is over the 400 KB target; re-encode (WebP q≈80, ≤ 2000 px)`);
-  if (ext !== '.svg') {
-    try {
-      const dim = imageSize(await readFile(file));
-      if ((dim.width ?? 0) > MEDIA_MAX_DIMENSION || (dim.height ?? 0) > MEDIA_MAX_DIMENSION) {
-        warn(file, `${dim.width}x${dim.height} is larger than ${MEDIA_MAX_DIMENSION}px`);
-      }
-    } catch {
-      error(file, 'unreadable image');
+  try {
+    const dim = imageSize(await readFile(file));
+    // Sniff the real format: an SVG (or anything else) renamed to .png must not pass.
+    if (!RASTER_TYPES.has(String(dim.type))) error(file, `file content is ${dim.type ?? 'unknown'}, not a raster image (no SVG)`);
+    else if ((dim.width ?? 0) > MEDIA_MAX_DIMENSION || (dim.height ?? 0) > MEDIA_MAX_DIMENSION) {
+      warn(file, `${dim.width}x${dim.height} is larger than ${MEDIA_MAX_DIMENSION}px`);
     }
+  } catch {
+    error(file, 'unreadable image');
   }
   if (!referencedMedia.has(urlPath)) warn(file, 'media file is not referenced by any entry');
 }
@@ -289,47 +303,74 @@ process.exit(errors.length || (args.strict && warnings.length) ? 1 : 0);
 // ---------------------------------------------------------------------------------------------
 /** @param {Entry} entry @param {boolean} published */
 function checkBody(entry, published) {
-  const { file, body } = entry;
+  const { file, body, data } = entry;
   const report = published ? error : warn;
   for (const hit of findPatterns(body, FORBIDDEN_PATTERNS)) report(file, `${hit.message} (body line ${hit.line}): ${hit.excerpt}`);
-  for (const hit of findPatterns(`${entry.data.title ?? ''}\n${entry.data.description ?? ''}`, FORBIDDEN_PATTERNS)) {
-    report(file, `${hit.message} in title/description`);
-  }
+  const heading = [data.title, data.description, data.name, data.role, data.seo?.title].filter((v) => typeof v === 'string').join('\n');
+  for (const hit of findPatterns(heading, FORBIDDEN_PATTERNS)) report(file, `${hit.message} in title/description/name`);
   for (const hit of findPatterns(body, SUSPICIOUS_PATTERNS)) warn(file, `${hit.message} (body line ${hit.line}): ${hit.excerpt}`);
   for (const dup of duplicateParagraphs(body)) warn(file, `duplicated paragraph: "${dup}…"`);
 
-  const tree = markdown.parse(body);
+  checkMarkdown(file, body, 'body', report, true);
+  // Frontmatter strings the app may render as Markdown get the same link/image/HTML rules.
+  const extra = [
+    ['imageAlt', data.imageAlt],
+    ['imageCredit', data.imageCredit],
+    ...(Array.isArray(data.faq) ? data.faq.flatMap((f, i) => [[`faq.${i}.q`, f?.q], [`faq.${i}.a`, f?.a]]) : []),
+  ];
+  for (const [field, text] of extra) {
+    if (typeof text !== 'string') continue;
+    for (const hit of findPatterns(text, FORBIDDEN_PATTERNS)) report(file, `${hit.message} in ${field}`);
+    checkMarkdown(file, text, field, report, false);
+  }
+
   // remark only creates footnote nodes when both sides exist, so match them textually.
   const { refs, defs } = footnotes(body);
-  visit(tree, (node) => {
-    switch (node.type) {
-      case 'heading':
-        if (node.depth === 1) warn(file, 'body contains an H1; the title is the H1, start sections at ##');
-        break;
-      case 'image':
-        checkImage(file, node.url, node.alt, report);
-        break;
-      case 'link':
-      case 'definition':
-        checkLink(file, node.url, report);
-        break;
-      case 'html':
-        report(file, `raw HTML in Markdown: ${String(node.value).slice(0, 60)}`);
-        break;
-      default:
-    }
-  });
   for (const r of refs) if (!defs.has(r)) report(file, `footnote [^${r}] has no definition`);
   for (const d of defs) if (!refs.has(d)) warn(file, `footnote definition [^${d}] is never referenced (it will not render)`);
 }
 
-function checkImage(file, url, alt, report) {
-  if (/^https?:\/\//i.test(url)) {
-    report(file, `external image ${url}: download it into media/ (no hotlinking)`);
+/**
+ * Link, image and raw HTML rules for a Markdown string.
+ * @param {string} file @param {string} text @param {string} where @param {typeof error} report @param {boolean} isBody
+ */
+function checkMarkdown(file, text, where, report, isBody) {
+  const at = (node) => (isBody ? ` (body line ${node.position?.start.line ?? '?'})` : ` in ${where}`);
+  visit(markdown.parse(text), (node) => {
+    switch (node.type) {
+      case 'heading':
+        if (isBody && node.depth === 1) warn(file, 'body contains an H1; the title is the H1, start sections at ##');
+        break;
+      case 'image':
+        checkImage(file, node.url, node.alt, report, at(node));
+        break;
+      case 'link':
+      case 'definition':
+        checkLink(file, node.url, report, at(node));
+        break;
+      case 'html':
+        checkHtml(file, String(node.value), report, at(node));
+        break;
+      default:
+    }
+  });
+}
+
+/** Security rules shared by links and images (errors even in drafts). Returns true when the URL was rejected. */
+function rejectUnsafeUrl(file, url, kind, where) {
+  const reason = unsafeUrlReason(url);
+  if (reason) error(file, `${kind} ${url.slice(0, 80)}${where}: ${reason}`);
+  return Boolean(reason);
+}
+
+function checkImage(file, url, alt, report, where = '') {
+  if (rejectUnsafeUrl(file, url, 'image', where)) return;
+  if (/^https:/i.test(url)) {
+    report(file, `external image ${url}${where}: download it into media/ (no hotlinking)`);
     return;
   }
-  if (!url.startsWith('/media/')) {
-    report(file, `image ${url} must be a /media/... path`);
+  if (!MEDIA_PATH_RE.test(url)) {
+    error(file, `image ${url}${where} must be a /media/... path to a .webp/.avif/.jpg/.png/.gif file (no SVG)`);
     return;
   }
   referencedMedia.add(url);
@@ -337,10 +378,10 @@ function checkImage(file, url, alt, report) {
   if (!alt || !alt.trim()) warn(file, `image ${url} has no alt text`);
 }
 
-function checkLink(file, url, report) {
-  if (/^(https?:|mailto:|tel:)/i.test(url)) {
-    if (/^http:\/\//i.test(url)) warn(file, `insecure link ${url} (use https)`);
-    if (/^https?:\/\/(www\.|cms\.)?curosee\.com/i.test(url)) report(file, `absolute link to our own site ${url}: use a locale-agnostic path like /articles/<key>`);
+function checkLink(file, url, report, where = '') {
+  if (rejectUnsafeUrl(file, url, 'link', where)) return;
+  if (urlScheme(url)) {
+    if (/^https:\/\/(www\.|cms\.)?curosee\.com/i.test(url)) report(file, `absolute link to our own site ${url}: use a locale-agnostic path like /articles/<key>`);
     return;
   }
   if (url.startsWith('#')) return;
@@ -349,6 +390,10 @@ function checkLink(file, url, report) {
     return;
   }
   const clean = url.split(/[?#]/)[0].replace(/\/$/, '') || '/';
+  if (clean.split('/').some((seg) => seg === '..' || seg === '.')) {
+    error(file, `link ${url}${where}: path must not contain . or .. segments`);
+    return;
+  }
   const m = /^\/(articles|pages)\/([^/]+)$/.exec(clean);
   if (m) {
     const target = entries.get(m[1])?.get(m[2]);
@@ -366,6 +411,20 @@ function checkLink(file, url, report) {
   }
   if (!KNOWN_APP_ROUTES.includes(clean) && !KNOWN_APP_ROUTE_PREFIXES.some((p) => clean.startsWith(p))) {
     warn(file, `link to unknown app route ${clean}`);
+  }
+}
+
+/**
+ * Raw HTML in Markdown: only attribute-less ALLOWED_HTML_TAGS pass; script-capable markup is an error even in drafts.
+ * @param {string} file @param {string} html @param {typeof error} report @param {string} where
+ */
+function checkHtml(file, html, report, where) {
+  const excerpt = html.replace(/\s+/g, ' ').slice(0, 60);
+  const problem = classifyHtml(html);
+  if (problem?.level === 'dangerous') error(file, `dangerous raw HTML (${problem.reason})${where}: ${excerpt}`);
+  else if (problem) {
+    const list = ALLOWED_HTML_TAGS.length ? ` (allowed: ${ALLOWED_HTML_TAGS.join(', ')} without attributes)` : '';
+    report(file, `raw HTML in Markdown${where}: ${excerpt}; use Markdown${list}`);
   }
 }
 

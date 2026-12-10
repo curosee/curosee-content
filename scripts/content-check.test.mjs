@@ -127,3 +127,126 @@ test('media over the 1 MB budget fails', () => {
   assert.equal(code, 1);
   assert.match(out, /exceeds the 1 MB media budget/);
 });
+
+// ---------------------------------------------------------------------------------------------
+// Security rules (the app renders this content; anyone can open a PR).
+
+const authorWith = (fm, body = 'Bio.') =>
+  `---\ntranslationKey: team\nname: Team\nsourceLocale: en\ntranslation: { status: source }\n${fm}---\n\n${body}\n`;
+
+test('URL fields must be https', () => {
+  const { code, out } = run(
+    fixture((root) => {
+      write(root, 'content/authors/team/index.en.md', authorWith('sameAs: ["javascript:alert(1)", "http://example.org/me"]\n'));
+      write(root, 'content/articles/sample/index.fr.md', article('fr', { legacy: '{ wpUrl: "data:text/html,x" }' }));
+    }),
+  );
+  assert.equal(code, 1);
+  assert.match(out, /frontmatter sameAs\.0: must be an https:\/\/ URL/);
+  assert.match(out, /frontmatter sameAs\.1: must be an https:\/\/ URL/);
+  assert.match(out, /frontmatter legacy\.wpUrl: must be an https:\/\/ URL/);
+  const ok = run(fixture((root) => write(root, 'content/authors/team/index.en.md', authorWith('sameAs: ["https://example.org/me"]\n'))));
+  assert.equal(ok.code, 0, ok.out);
+});
+
+test('SVG and path traversal in image fields fail', () => {
+  const { code, out } = run(
+    fixture((root) => {
+      write(root, 'content/articles/sample/index.en.md', article('en', { image: '/media/articles/sample/a.svg', imageAlt: 'x' }));
+      write(root, 'content/articles/sample/index.fr.md', article('fr', { image: '/media/../../etc/passwd.png', imageAlt: 'x' }));
+      write(root, 'content/articles/sample/index.es.md', article('es', { aliases: '["//evil.example"]' }));
+    }),
+  );
+  assert.equal(code, 1);
+  assert.match(out, /index\.en\.md\n(?:.*\n)*?.*frontmatter image: must be a \/media\/\.\.\. path/);
+  assert.match(out, /index\.fr\.md\n(?:.*\n)*?.*frontmatter image: must be a \/media\/\.\.\. path/);
+  assert.match(out, /frontmatter aliases\.0: must be a site path/);
+});
+
+test('unsafe link and image schemes fail, even in drafts', () => {
+  const body = [
+    '[a](javascript:alert(1)) [b](<java\tscript:alert(1)>) [c](JaVaScRiPt&#58;alert(1)) [d](http://example.org)',
+    '[e](//evil.example/x) [f](data:text/html,x) <vbscript:msgbox>',
+    '![g](data:image/png;base64,AAAA) ![h](/media/articles/sample/x.svg)',
+    '',
+    '[ref]: javascript:alert(2)',
+  ].join('\n');
+  const { code, out } = run(
+    fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', { draft: 'true', draftReason: 'wip' }, body))),
+  );
+  assert.equal(code, 1);
+  assert.equal((out.match(/link javascript:alert\(1\).*disallowed scheme javascript:/gi) ?? []).length, 2, out); // a, c (entity decoded)
+  assert.match(out, /link java\tscript:alert\(1\).*disallowed scheme javascript:/);
+  assert.match(out, /link http:\/\/example\.org.*disallowed scheme http: \(use https:\/\/\)/);
+  assert.match(out, /link \/\/evil\.example\/x.*protocol-relative/);
+  assert.match(out, /link data:text\/html,x.*disallowed scheme data:/);
+  assert.match(out, /link vbscript:msgbox.*disallowed scheme vbscript:/);
+  assert.match(out, /image data:image\/png.*disallowed scheme data:/);
+  assert.match(out, /image \/media\/articles\/sample\/x\.svg.*no SVG/);
+  assert.match(out, /link javascript:alert\(2\).*disallowed scheme/);
+});
+
+test('https, mailto, tel, anchors and site paths are allowed', () => {
+  const body = '[a](https://example.org) [b](mailto:hi@example.org) [c](tel:+33123456789) [d](#top) [e](/courses/x) [f](/articles/sample)';
+  const { code, out } = run(fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', {}, body))));
+  assert.equal(code, 0, out);
+});
+
+test('raw HTML fails in published files; script-capable HTML fails even in drafts', () => {
+  const published = run(fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', {}, 'H<sub>2</sub>O and E = mc<sup>2</sup><br>'))));
+  assert.equal(published.code, 1);
+  assert.match(published.out, /error +raw HTML in Markdown \(body line \d+\): <sub>/);
+  assert.match(published.out, /error +raw HTML in Markdown \(body line \d+\): <br>/);
+
+  const draft = run(
+    fixture((root) =>
+      write(
+        root,
+        'content/articles/sample/index.fr.md',
+        article('fr', { draft: 'true', draftReason: 'wip' }, '<img src=x onerror=alert(1)>\n\nText <a href="javascript:alert(1)">x</a> and <b>bold</b>.'),
+      ),
+    ),
+  );
+  assert.equal(draft.code, 1, draft.out);
+  assert.match(draft.out, /error +dangerous raw HTML \(event handler attribute\)/);
+  assert.match(draft.out, /error +dangerous raw HTML \(script URL\)/);
+  assert.match(draft.out, /warning raw HTML in Markdown \(body line \d+\): <b>/);
+});
+
+test('author bodies and FAQ answers get the body checks', () => {
+  const { code, out } = run(
+    fixture((root) => {
+      write(root, 'content/authors/team/index.en.md', authorWith('', 'Bio with [x](javascript:alert(1)) and <iframe src="https://e.example"></iframe> REF [^1^]'));
+      write(root, 'content/articles/sample/index.fr.md', article('fr', { faq: '[{ q: "Why?", a: "See [x](data:text/html,1)" }]' }));
+    }),
+  );
+  assert.equal(code, 1);
+  assert.match(out, /authors\/team\/index\.en\.md\n(?:.*\n)*?.*link javascript:alert\(1\)/);
+  assert.match(out, /dangerous raw HTML \(active element\)/);
+  assert.match(out, /REF \[\^n\^\] citation placeholder/);
+  assert.match(out, /link data:text\/html,1 in faq\.0\.a: disallowed scheme data:/);
+});
+
+test('SVG files under media/ fail, also when renamed to a raster extension', () => {
+  const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="10" height="10"><script>alert(1)</script></svg>';
+  const { code, out } = run(
+    fixture((root) => {
+      mkdirSync(path.join(root, 'media/articles/sample'), { recursive: true });
+      write(root, 'media/articles/sample/logo.svg', svg);
+      write(root, 'media/articles/sample/fake.png', svg);
+    }),
+  );
+  assert.equal(code, 1);
+  assert.match(out, /SVG is not allowed in media\//);
+  assert.match(out, /fake\.png\n.*file content is svg, not a raster image/);
+});
+
+test('redirect targets must stay on curosee.com', () => {
+  const redirects = (to) =>
+    JSON.stringify({ redirects: [{ scope: 'cms-host', from: '/old/', to, status: 301, source: 'wp-page' }] });
+  const bad = run(fixture((root) => write(root, 'content/redirects.generated.json', redirects('https://evil.example/'))));
+  assert.equal(bad.code, 1);
+  assert.match(bad.out, /redirects\.0\.to/);
+  const ok = run(fixture((root) => write(root, 'content/redirects.generated.json', redirects('https://curosee.com/en/articles/sample'))));
+  assert.equal(ok.code, 0, ok.out);
+});

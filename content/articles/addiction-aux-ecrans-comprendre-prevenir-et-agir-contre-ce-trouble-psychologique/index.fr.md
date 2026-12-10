@@ -136,4 +136,4 @@ Cet article est à but informatif et ne remplace pas les conseils d’un profess
 
 [^1]: [Xu, K. Y., Tedrick, T., & Gold, J. A. (2022). Screen Use and Social Media « Addiction » in the Era of TikTok: What Generalists Should Know.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10743327/)
 
-[^2]: [Solon Júnior, L. J. F., et al. (2021). Smartphone addiction is associated with symptoms of anxiety, depression, stress, tension, confusion, and insomnia: A cross-sectional and comparative study with physically and non-physically active adults in self-isolation during the COVID-19 pandemic.](http://revistasaludmental.mx/index.php/salud_mental/article/view/SM.0185-3325.2021.025)
+[^2]: [Solon Júnior, L. J. F., et al. (2021). Smartphone addiction is associated with symptoms of anxiety, depression, stress, tension, confusion, and insomnia: A cross-sectional and comparative study with physically and non-physically active adults in self-isolation during the COVID-19 pandemic.](https://doi.org/10.17711/SM.0185-3325.2021.025)

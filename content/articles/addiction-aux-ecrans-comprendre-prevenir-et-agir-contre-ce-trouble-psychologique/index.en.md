@@ -11,7 +11,7 @@ imageCredit: Inspa Makers / Unsplash
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: e29730d0ec12407c
+  sourceHash: 2f55dc2003e3371a
 draft: true
 draftReason: calls screen addiction a "psychological disorder"; only gaming disorder is a recognised diagnosis (content.md H9)
 legacy:
@@ -137,4 +137,4 @@ This article is for informational purposes and does not replace the advice of a 
 
 [^1]: [Xu, K. Y., Tedrick, T., & Gold, J. A. (2022). Screen Use and Social Media « Addiction » in the Era of TikTok: What Generalists Should Know.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10743327/)
 
-[^2]: [Solon Júnior, L. J. F., et al. (2021). Smartphone addiction is associated with symptoms of anxiety, depression, stress, tension, confusion, and insomnia: A cross-sectional and comparative study with physically and non-physically active adults in self-isolation during the COVID-19 pandemic.](http://revistasaludmental.mx/index.php/salud_mental/article/view/SM.0185-3325.2021.025)
+[^2]: [Solon Júnior, L. J. F., et al. (2021). Smartphone addiction is associated with symptoms of anxiety, depression, stress, tension, confusion, and insomnia: A cross-sectional and comparative study with physically and non-physically active adults in self-isolation during the COVID-19 pandemic.](https://doi.org/10.17711/SM.0185-3325.2021.025)

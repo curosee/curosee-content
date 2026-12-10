@@ -134,6 +134,6 @@ Cet article est basé sur des recherches scientifiques et des déclarations publ
 
 [^1]: Khan, S., Dkhar, S., Quansar, R., & Haq, I. (2022). Increase in screen-time for children during COVID times and its effects. [Lien](https://go.gale.com/ps/i.do?id=GALE%7CA757705848&sid=sitemap&v=2.1&it=r&p=HRCA&sw=w&userGroupName=anon%7E124ae91f&aty=open-web-entry)
 
-[^2]: Kondati, S., L., N., Thiruneelan, L.S., Solomon, H., Swaminathan, J., & Rani A., A. (2022). Awareness Among Parents Working in the Healthcare Sector on Screen Addiction and Its Impact on Children and Adolescents. [Lien](http://ijcrr.com/uploads/4608_pdf.pdf)
+[^2]: Kondati, S., L., N., Thiruneelan, L.S., Solomon, H., Swaminathan, J., & Rani A., A. (2022). Awareness Among Parents Working in the Healthcare Sector on Screen Addiction and Its Impact on Children and Adolescents. [Lien](https://ijcrr.com/uploads/4608_pdf.pdf)
 
 [^3]: Munsamy, A., Chetty, V., & Ramlall, S. (2022). Screen-based behaviour in children is more than meets the eye. [Lien](https://safpj.co.za/index.php/safpj/article/download/5374/7209)

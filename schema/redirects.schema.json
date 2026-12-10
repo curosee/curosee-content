@@ -21,13 +21,21 @@
           },
           "from": {
             "type": "string",
-            "pattern": "^\\/\\S*$"
+            "pattern": "^\\/(?![/\\\\])[^\\s\\\\]*$"
           },
           "to": {
             "anyOf": [
               {
-                "type": "string",
-                "minLength": 1
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^\\/(?![/\\\\])[^\\s\\\\]*$"
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "^https:\\/\\/(?:www\\.)?curosee\\.com(?:[/?#][^\\s\\\\]*)?$"
+                  }
+                ]
               },
               {
                 "type": "null"

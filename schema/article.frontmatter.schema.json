@@ -43,7 +43,7 @@
     },
     "image": {
       "type": "string",
-      "pattern": "^\\/media\\/[a-z0-9][a-z0-9/_.-]*\\.(webp|avif|jpe?g|png|svg|gif)$"
+      "pattern": "^\\/media(?:\\/[a-z0-9][a-z0-9_.-]*)+\\.(?:webp|avif|jpe?g|png|gif)$"
     },
     "imageAlt": {
       "type": "string",
@@ -136,7 +136,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^\\/[^\\s]*$"
+        "pattern": "^\\/(?![/\\\\])[^\\s\\\\]*$"
       }
     },
     "legacy": {
@@ -153,7 +153,8 @@
         },
         "wpUrl": {
           "type": "string",
-          "format": "uri"
+          "maxLength": 2048,
+          "pattern": "^https:\\/\\/(?![^/?#]*@)[^\\s\\\\]+$"
         }
       },
       "additionalProperties": false
