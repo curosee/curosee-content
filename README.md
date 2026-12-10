@@ -4,7 +4,7 @@ Articles, pages, guidelines, offline activities and printable card content for [
 in English, French, Spanish, Arabic and Persian.
 
 - **Edited by** AI agents (via pull requests) and human editors (via Sveltia CMS on `editor.curosee.com`).
-- **Published by** the CuroSee app, which reads this repository at build time. Merging to `main` publishes.
+- **Published by** the CuroSee app, which reads this repository at build time. Merging to `main` publishes: a workflow asks the app to rebuild (setup and manual fallback: [docs/DEPLOY_TRIGGER.md](docs/DEPLOY_TRIGGER.md)).
 - **Rules** for writing, translation, SEO and GEO/AEO: see [AGENTS.md](AGENTS.md) and `.claude/skills/`.
 
 ## Layout

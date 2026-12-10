@@ -1,123 +1,127 @@
 ---
 translationKey: negative-effects-of-screen-time-on-children-what-science-says
-title: "Negative Effects of Screen Time on Children: What Science Says"
-description: Screens are everywhere in family life today, from TVs to tablets and smartphones.
+title: How does screen time affect children? What the science says
+description: Research links heavy screen use with small differences in sleep, language, mood and fitness. Most effects are modest, and what screens replace matters most.
 date: "2025-09-10"
+updated: "2026-12-10"
 author: curosee-team
 category: parental-education
+image: /media/articles/negative-effects-of-screen-time-on-children-what-science-says/children-laughing-and-dancing.webp
+imageAlt: Three young girls in colourful clothes laugh and dance together.
+faq:
+  - q: Do screens damage children's brains?
+    a: There is no good evidence that ordinary screen use damages the brain. Large studies find small links between heavy use and things like mood, attention or sleep, and they cannot show cause. A study of nearly 12,000 children aged 9 and 10 (Paulich, 2021) found modest links and concluded that screen time was unlikely to be directly harmful. Family income mattered more.
+  - q: Do screens cause ADHD?
+    a: No study shows that screens cause ADHD. One study of teens (Ra, 2018) found that very frequent digital media use was linked with a small rise in attention symptoms two years later. Children who find it hard to focus may also be drawn to screens, so the link can run both ways. If you are worried about your child's attention, talk to your doctor.
+  - q: Is educational content different?
+    a: Yes, content and context matter. A 2024 review of 100 studies of children under 6 found that watching together was linked with better thinking skills, while background TV and content meant for older ages were linked with poorer outcomes. Calm, age-appropriate programmes that you talk about together are the best kind of screen time for young children.
 sourceLocale: en
 translation:
   status: source
 draft: true
-draftReason: 3 duplicated paragraph(s) (paste error)
+draftReason: Rewritten health piece on sleep, mood, attention and WHO/AAP age guidance (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
   wpId: 1110
   wpUrl: https://cms.curosee.com/articles/parental-education/negative-effects-of-screen-time-on-children-what-science-says/
 ---
 
-Screens are everywhere in family life today, from TVs to tablets and smartphones. According to the **World Health Organization (WHO)**, even **children younger than 2** are increasingly exposed to digital media, raising concerns about early childhood development.
+Research links heavy screen use with small differences in children's sleep, language, mood and fitness. Most of these studies show a link, not proof that screens are the cause, and the effects are usually modest. What screens replace, such as sleep, play and talk, and what children watch matter more than the exact number of minutes.
 
-Research published in the **Journal of the American Medical Association (JAMA)** has found that screen time is linked to reduced cognitive development and attention in preschool children.
+## Key takeaways
 
-The **American Academy of Pediatrics (AAP)** warns of health risks, while **Common Sense Media** highlights emotional and social challenges. This article explores developmental, physical, and emotional effects—and how parents can limit screen use for balance.
+- Most research shows that screen use and problems go together, not that screens cause them.
+- When effects are found, they are usually small, and they often run both ways.
+- The clearest links are with sleep, early language and time spent sitting.
+- Content and context count: watching together helps, while background TV and content for older ages do not.
+- Protecting sleep, play and talk does more good than counting minutes.
 
-## Brain Development and Attention Span – How Much Screen Time Is Too Much?
+## What does "linked to" mean, and why does it matter?
 
-Screens are everywhere in family life today, from TVs to tablets and smartphones. According to the **World Health Organization (WHO)**, even **children younger than 2** are increasingly exposed to digital media, raising concerns about early childhood development.
+Most screen studies follow children over time and look for patterns. If heavy screen users sleep less, the two are "linked". That does not tell us which came first, or whether something else, like a stressful time or a busy household, explains both.
 
-Research published in the **Journal of the American Medical Association (JAMA)** has found that screen time is linked to reduced cognitive development and attention in preschool children.
+A large 2025 review pulled together 117 long-term studies of almost 300,000 children.[^1] It found that more screen use was followed by slightly more emotional and behaviour problems. It also found the reverse: children who were already struggling went on to use screens more. Both effects were small. Gaming showed stronger links than other uses.
 
-The **American Academy of Pediatrics (AAP)** warns of health risks, while **Common Sense Media** highlights emotional and social challenges. This article explores developmental, physical, and emotional effects—and how parents can limit screen use for balance.
+So when you read "screens cause X", look for the word "linked". It usually means "goes together with, a little".
 
-## Physical Health Risks of Excessive Screen Time
+## How does screen time affect sleep?
 
-Research has **shown that excessive screen time** negatively affects **children’s health** in multiple ways. A **JAMA** study reported that higher **hours of screen time** are associated with increased risk of obesity, poor posture, and vision strain among **school-aged children and adolescents**.
+Sleep shows one of the clearest links. A review of 20 studies of more than 125,000 children and teens found that using a phone or tablet at bedtime was linked with shorter sleep, poorer sleep and more daytime tiredness.[^2] Even having a device in the bedroom without using it was linked with less sleep.
 
-The **American Academy of Pediatrics (AAP)** also emphasizes that **sedentary screen time** reduces opportunities for active play, sleep, and healthy routines. These **negative effects** demonstrate why the **use of screen** should be balanced with physical activity and regular breaks.
+These were snapshot studies, so they show a pattern rather than proof. Exciting content and the urge to keep going seem to matter more than the light from the screen. Our article on [screens and sleep](/articles/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant) has practical bedtime ideas.
 
-### Sedentary Screen Time and Obesity
+## Does screen time affect language and development?
 
-Prolonged sitting during **screen activities** means more **sedentary time** and less movement. The **World Health Organization (WHO)** notes that **children spending** too much time in front of a **TV screen** or device are at greater risk of obesity.
+For babies and toddlers, time with people matters most. A Japanese study of more than 7,000 children found that 4 or more hours of screen time a day at age 1 was linked with a higher chance of delays in communication at ages 2 and 4.[^3] Only about 4 in 100 children in the study had that much.
 
-This is especially true for **older children** who replace outdoor play with digital entertainment. The **association between screen time** and unhealthy weight gain highlights the **risks of excessive screen** use for both **kids and teens**, making it crucial to **reduce screen** exposure and encourage active play.
+A Canadian study of about 2,400 children found that more screen time at ages 2 and 3 was followed by slightly lower scores on a development check a year or two later.[^4] Again, the effect was small.
 
-### Posture, Sleep, and Eye Strain
+A likely reason is simple: an hour of screens is often an hour without back-and-forth talk. You can read more in our articles on [screens and young children's development](/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau) and on [screens and learning](/articles/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants).
 
-The **impact of screen time** extends to posture, sleep, and vision. Poor ergonomics during **time on screens** often cause neck, back, and shoulder problems in **children and adolescents**.
+## Does screen time affect mood and behaviour?
 
-Meanwhile, **screen time and sleep** are connected: the **National Institutes of Health** reports that **time spent watching** devices before bed disrupts **sleep time** and rest quality.
+The links with mood and behaviour are real but small, and they go in both directions.[^1] A child who feels anxious or lonely may turn to screens for comfort. Long hours on screens may then crowd out the things that help, like friends and outdoor play.
 
-**Screen exposure** also causes digital eye strain, with headaches and blurred vision becoming common. These outcomes stress the importance of **screen time limits** and teaching children to take breaks during **screen viewing**.
+A US study of nearly 12,000 children aged 9 and 10 found only modest links between screen time and mood, behaviour, sleep and school results. Family income was more strongly linked to every outcome.[^11] In teens, very frequent digital media use was linked with a small rise in attention symptoms two years later.[^12]
 
-## Emotional and Social Effects of Screen Time on Children and Adolescents
+If your child seems withdrawn, irritable or worried, look at the whole picture, not only the screen. Our article on [screens, anxiety and behaviour](/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes) explains what to watch for.
 
-The **effects of screen time** are not only physical—they also impact emotions and relationships. According to **Common Sense Media**, excessive **screen use** can interfere with empathy, communication, and the **quality of interactions between children** and parents.
+## Does screen time affect the body?
 
-The **negative effects of screen** on social behavior are seen in both **children younger than 18** and **school-aged children and adolescents**. These challenges underline the importance of balanced **child’s screen time** to protect mental health and encourage stronger **family time** connections.
+Screens usually mean sitting. A review of 235 studies of school-age children found that more screen time was linked with less healthy body weight and lower fitness.[^5] The quality of that evidence ranged from very low to moderate, so the size of the effect is uncertain.
 
-### Emotional Well-Being and Screen Addiction
+The answer is not to ban screens but to keep moving. WHO (2020) asks families to limit recreational screen time for ages 5 to 17 and to aim for active play every day.[^6]
 
-Studies in **Paediatr Child Health** have shown that **screen time is associated** with higher risks of anxiety, irritability, and even depression in **kids and teens**. Overuse can turn into **screen addiction**, where the child constantly seeks digital stimulation.
+## What can screens do well?
 
-The **impact of screen** overexposure often disrupts daily routines, reducing **sleep time** and limiting real-world connections. Such **outcomes in children** demonstrate that **negative effects** of prolonged **screen activities** are not only behavioral but also emotional, making it vital for parents to **limit screen use** and model **healthy screen** behavior.
+Screens are not only a risk. They can help children learn, create, keep in touch with family far away and relax after a long day.
 
-### Social Delays and Language Development Issues
+A 2024 review of 100 studies of children under 6 found that context matters as much as time.[^7] Watching together was linked with better thinking skills. Background TV, content meant for older ages and parents using phones during routines such as meals were linked with poorer outcomes.
 
-The **American Academy of Pediatrics (AAP)** highlights that **early screen exposure** and excessive **time on screens** contribute to **negative effects on language development**. For **children younger** than preschool age, too **much time spent** in **front of a screen** can hinder **language skills for all children**.
+The Canadian Paediatric Society (2019) suggests four principles for school-age children: manage screen use, make it meaningful, model healthy habits and keep an eye on how it is going.[^8]
 
-Research in **BMC Public Health** found that **screen media exposure** reduces opportunities for **young children learn** through conversation, impacting **skills in young children**.
+## What matters more than the number of minutes?
 
-These **effects of too much screen** use limit **development in young children**, delaying speech, social confidence, and overall **child development**.
+The American Academy of Pediatrics (AAP, 2026) dropped fixed time limits. It asks families to look at quality, context and conversation instead.[^9] For under-5s, WHO (2019) still gives numbers: no screen time before age 2 and up to 1 hour a day at ages 2 to 4.[^10] Our [guide to screen time by age](/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun) compares all the advice.
 
-![Negative effects of screen time on children](/media/articles/negative-effects-of-screen-time-on-children-what-science-says/image-7af33a3c.webp)
+Four questions help at any age:
 
-## How Much Is Too Much? Healthy Screen Guidelines
+1. **Sleep:** Are screens out of the bedroom at night, and does your child sleep enough?
+2. **Movement:** Does your child move and play actively every day?
+3. **People:** Is there still time for family, friends and talk?
+4. **Content:** Is what they watch suited to their age, and do they come away calm?
 
-Parents often wonder: **much is too much** when it comes to **children’s screen time**? The **American Academy of Pediatrics (AAP)** recommends no **screen time before 12 months**, and very limited **screen time for young children**, especially **children under 2**. For **preschool-aged children**, only one hour of high-quality **screen media** daily is advised, with co-viewing encouraged to support **development in a digital world**.
+## What do we know, and how sure are we?
 
-The **National Institutes of Health** adds that **screen time should be limited** for **school-aged children and adolescents**, balancing **screen activities** with outdoor play, socialization, and adequate **sleep time**.
+| Area | What research finds | How sure |
+|---|---|---|
+| Sleep | Bedtime device use linked with shorter, poorer sleep | Fairly sure: consistent links, but mostly snapshot studies |
+| Early language | Heavy use in toddlers linked with slower communication | Moderately sure: long-term studies, small effects |
+| Mood and behaviour | Small links in both directions, stronger for gaming | Moderately sure: many long-term studies, small effects |
+| Body and fitness | More screen time linked with less healthy weight and fitness | Less sure: evidence quality very low to moderate |
+| Context | Watching together helps; background TV and content for older ages do not | Moderately sure: one large review, small to moderate effects |
 
-Experts stress that **screen time limits** should vary by **children’s age**, and that **screen time among young children** must focus on interactive learning rather than passive **time on screens**. Setting boundaries helps reduce the **impact of screen time** on attention, health, and **outcomes in children**.
+## Try this offline
 
-Parents can foster **healthy screen** habits by monitoring the **total screen time**, guiding **screen time use**, and emphasizing **limiting screen time** as part of daily routines. By practicing mindful **screen time use by children**, families can strike the right balance to support positive **development in children**.
+**The "what did screens replace?" week** (5 minutes a day for one week, all ages, you need paper and a pen)
 
-## Practical Tips for Parents to Reduce Screen Exposure
+1. Draw a simple table with the 7 days and three columns: screens, sleep, and time with people or play.
+2. Each evening, jot down roughly how much of each your child had. No need to be exact.
+3. At the end of the week, look at it together: on which days did screens crowd out sleep or play?
+4. Choose one small change for next week, such as screen-free dinners or no devices in the bedroom.
 
-Experts agree that **reducing screen time** is not about eliminating technology but about finding balance. The **World Health Organization (WHO)** emphasizes that **children need** active play, interaction, and rest alongside moderate **screen time use**.
+Printable: a weekly screen-and-sleep log will soon be in CuroSee's printables. A sheet of paper on the fridge works just as well tonight.
 
-By setting consistent routines and creating **screen time limits**, parents can improve **outcomes in children** while minimizing the **negative effects of screen** overexposure. Thoughtful strategies can help replace **sedentary screen time** with healthier alternatives that benefit **child development** and overall **children’s health**.
+This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.
 
-![Negative effects of screen time on children](/media/articles/negative-effects-of-screen-time-on-children-what-science-says/image-160c573e.webp)
-
-### Limit Screen Use and Build Better Habits
-
-To encourage healthy habits, families should **limit screen** exposure by defining rules around devices. The **American Academy of Pediatrics (AAP)** advises that **screen time should be limited** to encourage better sleep, play, and learning.
-
- Parents can set up device-free zones—such as during meals or before bedtime—to **reduce screen** dependence. Limiting **time on screens** also decreases **prolonged screen exposure**, ensuring more physical activity and less **sedentary time**.
-
-Establishing these patterns early supports **development in young children** and creates lifelong routines of **healthy screen** behavior.
-
-### Family Time and Modeling Healthy Screen Use
-
-The **effects of screen media** are strongly tied to the **quality of interactions between children** and caregivers. Studies in **BMC Public Health** found that more **family time** and conversation help strengthen **language development** and emotional bonds.
-
-To build this balance, parents should **use screens** mindfully, co-view content, and openly **talk to your child** about what they watch. When adults **model healthy screen use, children spending** time with them learn positive habits.
-
-This shared approach reduces **risks of excessive screen** dependence and promotes **skills for all children aged** different stages of growth.
-
-## Conclusion
-
-The **negative effects of screen time** are clear—impacting **child development, children’s health**, sleep, and social skills. Research has **found that screen time** affects both **cognitive development** and emotional well-being, especially with the **effects of too much screen** exposure in **children and adolescents**.
-
-Yet, these risks can be reduced by **limiting screen time**, encouraging outdoor play, and strengthening **family time**. Technology itself isn’t the enemy; mindful **screen time use** helps ensure healthier **outcomes in children** and supports balanced growth in today’s digital world.
-
-**Resources:**
-
-- American Academy of Pediatrics (AAP). (2016, reaffirmed 2022). _Media and young minds; Media use in school-aged children and adolescents._ Pediatrics, 138(5). https://doi.org/10.1542/peds.2016-2591
-- Strasburger, V. C., Hogan, M. J., Mulligan, D. A., Ameenuddin, N., Christakis, D. A., Cross, C., … & Media Committee, American Academy of Pediatrics. (2013). _Children, adolescents, and the media._ Pediatrics, 132(5), 958–961. https://doi.org/10.1542/peds.2013-2656
-- World Health Organization (WHO). (2019). _Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age._ Geneva: World Health Organization. https://www.who.int/publications/i/item/9789241550536
-- Madigan, S., Browne, D., Racine, N., Mori, C., & Tough, S. (2023). _Association between screen time at age 1 year and communication and problem-solving developmental delays at ages 2 and 4 years._ JAMA Pediatrics, 177(8), 808–815. https://doi.org/10.1001/jamapediatrics.2023.2008
-- Common Sense Media. (2021). _The Common Sense census: Media use by tweens and teens, 2021._ San Francisco, CA: Common Sense Media. https://www.commonsensemedia.org/research
-- Mayo Clinic Health System. (n.d.). _Children and screen time: How to guide your child._ Mayo Clinic Health System. Retrieved 2024, from https://www.mayoclinichealthsystem.org
-- Tremblay, M. S., Carson, V., & Chaput, J. P. (2017). _Screen-based sedentary behaviors and health indicators in school-aged children and youth: A systematic review._ Applied Physiology, Nutrition, and Metabolism, 41(6), S240–S265. https://doi.org/10.1139/apnm-2015-0630
-- Canadian Paediatric Society. (2017). _Screen time and young children: Promoting health and development in a digital world._ Paediatrics & Child Health, 22(8), 461–468. https://doi.org/10.1093/pch/pxx123
+[^1]: Vasconcellos RP, et al. (2025). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
+[^2]: Carter B, Rees P, Hale L, Bhattacharjee D, Paradkar MS (2016). Association Between Portable Screen-Based Media Device Access or Use and Sleep Outcomes: A Systematic Review and Meta-analysis. *JAMA Pediatrics*, 170(12), 1202-1208. https://doi.org/10.1001/jamapediatrics.2016.2341
+[^3]: Takahashi I, et al. (2023). Screen Time at Age 1 Year and Communication and Problem-Solving Developmental Delay at 2 and 4 Years. *JAMA Pediatrics*, 177(10), 1039-1046. https://doi.org/10.1001/jamapediatrics.2023.3057
+[^4]: Madigan S, Browne D, Racine N, Mori C, Tough S (2019). Association Between Screen Time and Children's Performance on a Developmental Screening Test. *JAMA Pediatrics*, 173(3), 244-250. https://doi.org/10.1001/jamapediatrics.2018.5056
+[^5]: Carson V, et al. (2016). Systematic review of sedentary behaviour and health indicators in school-aged children and youth: an update. *Applied Physiology, Nutrition, and Metabolism*, 41(6 Suppl 3), S240-S265. https://doi.org/10.1139/apnm-2015-0630
+[^6]: World Health Organization (2020). *WHO guidelines on physical activity and sedentary behaviour*. https://www.who.int/publications/i/item/9789240015128
+[^7]: Mallawaarachchi S, et al. (2024). Early Childhood Screen Use Contexts and Cognitive and Psychosocial Outcomes: A Systematic Review and Meta-analysis. *JAMA Pediatrics*, 178(10), 1017-1026. https://doi.org/10.1001/jamapediatrics.2024.2620
+[^8]: Canadian Paediatric Society, Digital Health Task Force (2019). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-408. https://doi.org/10.1093/pch/pxz095
+[^9]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
+[^10]: World Health Organization (2019). *Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age*. https://www.who.int/publications/i/item/9789241550536
+[^11]: Paulich KN, Ross JM, Lessem JM, Hewitt JK (2021). Screen time and early adolescent mental health, academic, and social outcomes in 9- and 10- year old children: Utilizing the Adolescent Brain Cognitive Development (ABCD) Study. *PLOS ONE*, 16(9), e0256591. https://doi.org/10.1371/journal.pone.0256591
+[^12]: Ra CK, et al. (2018). Association of Digital Media Use With Subsequent Symptoms of Attention-Deficit/Hyperactivity Disorder Among Adolescents. *JAMA*, 320(3), 255-263. https://doi.org/10.1001/jama.2018.8931

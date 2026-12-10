@@ -1,104 +1,99 @@
 ---
 translationKey: utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant
-title: "Utilisation des écrans : L’écoute passive et la relation parent-enfant"
-description: L’avènement des technologies numériques a profondément modifié notre quotidien, notamment celui des plus jeunes.
+title: "La télé en fond sonore\_: quel effet sur les échanges et le jeu avec votre enfant\_?"
+seo:
+  title: "Télé en fond sonore\_: quel effet sur votre jeune enfant\_?"
+description: Une télé allumée en fond est associée à moins de mots et à des jeux plus courts entre parents et jeunes enfants. L'éteindre une heure est un geste simple.
 date: "2024-02-13"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
-image: /media/articles/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant/cover.webp
-imageAlt: "Utilisation des écrans : L’écoute passive et la relation parent-enfant"
+image: /media/articles/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant/family-relaxing-on-bed.webp
+imageAlt: Une fillette brandit un téléphone comme pour photographier ses parents souriants et le bébé de la famille sur un lit.
 imageCredit: Jonathan Borba / Unsplash
-sourceLocale: fr
+faq:
+  - q: "La musique compte-t-elle comme une télé en fond sonore\_?"
+    a: Les études ont porté sur la télévision, pas sur la musique, donc on en sait moins. La musique n'a pas d'images qui attirent le regard, et beaucoup de familles chantent, dansent et parlent par-dessus. Si vous aimez avoir du son à la maison, une musique à faible volume est un choix raisonnable. Baissez-la quand vous voulez discuter ou lire ensemble.
+  - q: "Puis-je laisser les infos allumées pendant que mon enfant joue\_?"
+    a: De temps en temps, oui. Mais les informations sont faites pour les adultes, elles détournent votre attention, et certaines images ou histoires peuvent inquiéter un jeune enfant même s'il semble ne pas regarder. Essayez de suivre l'actualité avec des écouteurs, sur votre téléphone après le coucher, ou à la radio quand votre enfant n'est pas là.
+  - q: "Et si les grands-parents ont toujours la télé allumée\_?"
+    a: Inutile de changer leur maison. Demandez si la télé pourrait être éteinte pendant une partie de la visite, par exemple pendant un repas ou un jeu. Apportez un livre ou un jouet simple à partager. Les grands-parents aiment souvent qu'on leur confie un rôle, comme lire une histoire ou jouer à un jeu, et la plupart éteignent volontiers quand il y a mieux à faire.
+sourceLocale: en
 translation:
-  status: source
+  status: machine
+  sourceHash: dfebdb6a128b95fb
 draft: false
 legacy:
   wpId: 815
   wpUrl: https://cms.curosee.com/articles/screen-exposure/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant/
 ---
 
-L’avènement des technologies numériques a profondément modifié notre quotidien, notamment celui des plus jeunes. L’utilisation des écrans n’est pas sans conséquences sur les enfants, la relation parent-enfant. Dans cet article, un accent particulier sera mis sur l’écoute passive et son influence sur la dynamique familiale. Il vise également à éclairer les parents sur les meilleures pratiques pour intégrer les écrans dans la vie de leur progéniture de manière saine et constructive.
+La télé en fond sonore, c'est un écran allumé que personne ne regarde vraiment. Les études l'associent à moins de mots de la part des parents, moins de sons et d'échanges chez les bébés et les tout-petits, et à des jeux plus courts et moins concentrés. Elles montrent moins d'échanges, pas des dégâts. Éteindre la télé une partie de la journée est un changement simple et gratuit qui redonne du temps pour parler.
 
-## Écrans et exposition chez les jeunes enfants
+## À retenir
 
-### Exposition aux écrans avant 3 ans
+- La télé en fond sonore, c'est un écran allumé pendant que l'enfant joue ou que la famille fait autre chose.
+- Télé allumée, les parents ont tendance à dire moins de mots et les jeunes enfants à faire moins de sons.
+- Les études montrent moins d'interactions, pas un effet nocif sur le cerveau.
+- L'éteindre une heure par jour est un bon point de départ.
+- La musique, une fenêtre ouverte ou simplement la conversation peuvent remplir le silence.
 
-Les enfants sont exposés aux médias numériques dès les premières années de leur vie, alors qu’avant 3 ans, la règle est zéro exposition. Cette pratique soulève des questions quant à son impact sur leur développement. Cette exposition précoce nécessite une attention particulière pour éviter les effets négatifs sur leur croissance.
+## Qu'est-ce qu'une télé en fond sonore ?
 
-### Impact de l’utilisation des écrans sur les jeunes enfants
+C'est un écran allumé qui n'est pas au centre de l'attention. Quelques exemples courants :
 
-Les recherches indiquent que l’exposition excessive aux écrans peut altérer le développement cognitif et émotionnel des enfants, en limitant notamment leurs interactions sociales ([Rachel Acheson, 2022](https://doi.org/10.1080/0075417X.2022.2127839))[^1]. Il est donc important de comprendre et de modérer l’usage de ces dispositifs pour protéger leur bien-être.
+- La télé tourne toute la journée pour « faire de la compagnie », même quand personne ne regarde.
+- Une émission pour adultes ou les infos passent pendant qu'un enfant joue aux cubes à côté.
+- Une tablette enchaîne les vidéos alors que l'enfant est parti jouer ailleurs.
 
-### Conseils pour l’usage des écrans chez les très jeunes enfants
+Un programme que votre enfant choisit et regarde, surtout avec vous, n'est pas de la télé en fond sonore. C'est un visionnage actif, dont parle notre article sur [le choix de bonnes vidéos et applis](/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants).
 
-Il est conseillé de surveiller et de limiter l’utilisation des appareils numériques par les très jeunes enfants. Il faudrait alors privilégier les activités qui stimulent leur imagination et leur développement physique. Les loisirs en plein air et la lecture peuvent également contribuer à une croissance équilibrée.
+## Que montrent les études ?
 
-## Les écrans et la santé des enfants
+Trois types d'études vont dans le même sens.
 
-### Les effets de la surexposition aux dispositifs numériques sur la santé mentale et physique chez les petits
+- **Dans une salle de jeu.** Des chercheurs ont observé 51 enfants de 1 à 3 ans jouant une heure avec un parent. Pendant la moitié du temps, une émission pour adultes passait en fond. Télé allumée, les parents parlaient et jouaient moins avec leur enfant, et la qualité de leurs échanges baissait.[^1]
+- **À la maison, avec des enregistreurs.** Dans une étude américaine, 329 enfants de 2 mois à 4 ans ont porté de petits enregistreurs audio certains jours, au hasard. Chaque heure de télé audible était associée à moins de mots d'adultes, moins de sons de l'enfant et moins d'échanges à tour de rôle.[^2]
+- **Plus récemment.** Une étude australienne a suivi 220 familles quand les enfants avaient de 1 à 3 ans. Plus de temps d'écran était associé à moins de mots d'adultes, moins de sons de l'enfant et moins de tours de parole, avec l'écart le plus grand à 3 ans.[^3]
 
-La surexposition aux écrans est associée à des troubles du sommeil, de l’attention, ainsi qu’à une augmentation du risque d’obésité chez les enfants ([Shaun Liverpool et al., 2023](https://doi.org/10.1371/journal.pone.0282666))[^2]. Des règles claires doivent être établies pour préserver leur santé physique et mentale.
+Une revue de 2024 d'études sur des enfants de moins de 6 ans a aussi trouvé un petit lien entre la télé en fond sonore et de moins bonnes capacités de réflexion et de langage.[^4]
 
-### Les médias numériques et la santé publique : quelles sont les préoccupations ?
+Ces études montrent que la télé en fond va avec moins d'échanges. Elles ne montrent pas qu'elle abîme le cerveau de l'enfant. L'explication probable est simple : la télé capte les yeux et les oreilles des adultes, donc il y a moins de discussions, de chansons et de jeux partagés.
 
-Les impacts des appareils connectés sur la santé des jeunes enfants deviennent une préoccupation majeure de santé publique. Des campagnes d’information et de sensibilisation adaptées sont alors nécessaires. La sensibilisation des parents et des éducateurs est primordiale pour instaurer des habitudes saines dès le plus jeune âge. Une étude publiée par Santé publique France menée à à l’échelle nationale et de façon longitudinale a fait le constat que que le temps passé devant les écrans par les enfants français a augmenté ces dernières années
+## Pourquoi le silence paraît-il étrange, et que mettre à la place ?
 
-## La relation parent-enfant et l’utilisation des écrans
+Si la télé est souvent allumée, une pièce silencieuse peut sembler vide, voire triste, surtout pour un parent seul à la maison toute la journée. C'est normal. Quelques idées :
 
-### Les recommandations en pédiatrie pour mettre en place une relation parent-enfant saine en présence des écrans dans les foyers
+- **De la musique** à faible volume. Les études ont porté sur la télé, pas sur la musique, donc on en sait moins, mais elle n'attire pas le regard.
+- **Une fenêtre ouverte**, pour entendre les oiseaux, la circulation ou la pluie, et en parler.
+- **Racontez ce que vous faites.** « Je coupe les carottes. Crac ! Tu veux laver les pommes de terre ? » C'est bizarre au début, puis ça devient naturel.
+- **Une chanson ou une comptine préférée** à chanter ensemble en rangeant ou en cuisinant.
 
-La présence des écrans modifie la qualité des interactions entre parents et enfants, souvent au détriment des moments de partage et de communication directe. Pour préserver la qualité de la relation parent-enfant, il est capital d’établir des restrictions claires concernant l’utilisation de ces dispositifs au sein du foyer. Des moments en famille sans écrans peuvent renfircer les liens familiaux et favoriser le développement émotionnel de l’enfant.
+## Et si la télé est partagée avec d'autres à la maison ?
 
-## La communication et les interactions familiales face aux écrans
+Dans beaucoup de foyers, la télé appartient à tout le monde : grands frères et sœurs, conjoint, grands-parents. Pas besoin de tout interdire.
 
-### Les stratégies pour limiter l’impact négatif des écrans sur la dynamique familiale
+- **Mettez-vous d'accord sur des moments sans télé**, comme le petit-déjeuner, le dîner et l'heure avant le coucher. Notre article sur [les écrans à table](/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication) donne des idées.
+- **Créez un coin calme** avec des livres et des jouets, dans une pièce sans télé.
+- **Utilisez des écouteurs** pour les programmes d'adultes quand un jeune enfant est là.
+- **Éteignez à la fin d'une émission**, au lieu de laisser la suivante démarrer.
 
-Instaurer des « zones sans écran » et des moments dédiés à des activités familiales peut contribuer à réduire l’impact négatif des écrans sur la vie familiale. Encourager des discussions ouvertes sur le contenu visionné peut également être bénéfique pour le développement critique de l’enfant.
+Pour en savoir plus sur la façon dont les jeunes enfants apprennent en parlant et en jouant, lisez notre article sur [les écrans et le développement des jeunes enfants](/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau).
 
-### Comprendre l’écoute passive et son impact sur la relation parent-enfant
+## À essayer hors écran
 
-L’écoute passive est caractérisée par la présence d’un fond sonore constant d’appareils numériques. Celle-ci est susceptible de diminuer la qualité des échanges au sein de la famille. Elle peut également limiter les occasions d’interaction verbale et non verbale entre les enfants et leurs parents. Le développement émotionnel et social des petits risque alors d’être compromis. Il est donc nécessaire de modérer l’expositiondes enfants aux écrans pour encourager des activités interactives et engageantes. Cela aide aussi à contrebalancer les effets de l’écoute passive.
+**Une heure au calme** (1 heure, de 0 à 5 ans, aucun matériel)
 
-## Écrans, jeux vidéo et les tablettes chez les enfants
+1. Choisissez une heure où vous êtes ensemble à la maison, et éteignez la télé et les autres écrans.
+2. Racontez ce que vous faites, et faites des pauses pour laisser votre enfant répondre par un son, un mot ou un geste.
+3. Comptez les échanges : vous dites quelque chose, votre enfant répond, vous répondez à votre tour. Des bâtons sur une feuille suffisent.
+4. À la fin, remarquez ce que vous avez ressenti. Recommencez la même heure demain.
 
-### Les jeux vidéo et leur impact sur les enfants
+Fiche à imprimer : une page « Notre heure au calme » sera bientôt disponible dans les fiches à imprimer de CuroSee. Une feuille avec des bâtons fait très bien l'affaire aujourd'hui.
 
-Si les jeux vidéo peuvent développer certaines compétences cognitives, leur utilisation excessive est liée à des risques de comportements addictifs et à des troubles de l’attention chez les enfants. Une utilisation modérée et supervisée peut cependant offrir des avantages éducatifs.
+Cet article donne des informations générales et ne remplace pas un avis médical. Si le langage ou la parole de votre enfant vous inquiète, parlez-en à votre médecin ou à un professionnel qualifié.
 
-### L’usage des tablettes chez les jeunes enfants : conseils et bonnes pratiques
-
-Les tablettes, si elles sont utilisées de manière encadrée, peuvent être des outils pédagogiques enrichissants, à condition de privilégier des contenus éducatifs et interactifs. Il est préférable de choisir des applications adaptées à l’âge de l’enfant et de limiter le temps d’utilisation pour éviter la surstimulation.
-
-### Les bénéfices de l’exposition aux appareils numériques pour les petits
-
-Les écrans peuvent être utilisés de manière intelligente. Ils deviennent alors des opportunités d’apprentissage et de développement, notamment à travers des applications éducatives et des programmes adaptés à l’âge de l’enfant. Il est capital de veiller à ce que ces outils complètent et non remplacent les interactions humaines et les activités physiques.
-
-### Analyse du temps passé devant les écrans dans le quotidien des enfants
-
-Une analyse attentive du temps passé devant les médias numériques par les petits révèle la nécessité d’une approche équilibrée, où la technologie sert de complément. Il revient aux adultes d’instaurer des habitudes saines dès le plus jeune âge pour les aider à naviguer dans un monde de plus en plus numérisé.
-
-## L’éducation à l’ère des écrans : enjeux et perspectives
-
-### Les pratiques éducatives en lien avec l’utilisation des écrans chez les jeunes enfants
-
-L’intégration des technologies numériques dans les pratiques éducatives requiert une réflexion approfondie sur les contenus, le temps d’écran et l’interaction avec les enfants. Une approche équilibrée permet de tirer parti des avantages de ces dispositifs tout en minimisant leurs inconvénients.
-
-### Les discours des experts sur l’intégration des écrans dans l’éducation des enfants
-
-Les experts soulignent la nécessité d’une approche sensée, qui reconnaît les bénéfices potentiels des écrans tout en mettant en garde contre leurs risques. Une formation des éducateurs et des parents aux meilleures pratiques pour intégrer les écrans de manière bénéfique dans l’éducation est requise.
-
-### Les enjeux liés à l’éducation face aux écrans : perspectives et débats
-
-Le débat sur l’utilisation des écrans dans l’éducation des enfants reflète la complexité de trouver un équilibre entre les avantages pédagogiques et les risques de surexposition. Une réflexion collective est nécessaire pour élaborer des stratégies éducatives adaptées à l’ère numérique.
-
-## En conclusion
-
-La gestion de l’utilisation des écrans chez les jeunes enfants représente un défi pour les parents et les éducateurs. Une approche équilibrée qui privilégie la qualité des interactions et l’utilisation consciente des médias numériques, est capitale pour le bien-être et le développement harmonieux des enfants.
-
-**Disclaimer**
-
-Cet article est destiné à des fins éducatives et informatives et ne doit pas être interprété comme un conseil médical.
-
-[^1]: Rachel Acheson, « Research digest: Digital technology and its impact on child mental health », [Journal of Child Psychology and Psychiatry, 2022](https://doi.org/10.1080/0075417X.2022.2127839).
-
-[^2]: Shaun Liverpool, Yasmin Draoui, Judea Tucker, Brent Pereira, Jamal Prescod, Michael Owen, Catherine Trotman, « Factors associated with children and young people’s mental health in the English-speaking Caribbean region: Systematic review and narrative synthesis », [PLOS ONE, 2023](https://doi.org/10.1371/journal.pone.0282666).
+[^1]: Kirkorian HL, Pempek TA, Murphy LA, Schmidt ME, Anderson DR (2009). The Impact of Background Television on Parent-Child Interaction. *Child Development*, 80(5), 1350-1359. https://doi.org/10.1111/j.1467-8624.2009.01337.x
+[^2]: Christakis DA, et al. (2009). Audible Television and Decreased Adult Words, Infant Vocalizations, and Conversational Turns: A Population-Based Study. *Archives of Pediatrics & Adolescent Medicine*, 163(6), 554-558. https://doi.org/10.1001/archpediatrics.2009.61
+[^3]: Brushe ME, Haag DG, Melhuish EC, Reilly S, Gregory T (2024). Screen Time and Parent-Child Talk When Children Are Aged 12 to 36 Months. *JAMA Pediatrics*, 178(4), 369-375. https://doi.org/10.1001/jamapediatrics.2023.6790
+[^4]: Mallawaarachchi S, et al. (2024). Early Childhood Screen Use Contexts and Cognitive and Psychosocial Outcomes: A Systematic Review and Meta-analysis. *JAMA Pediatrics*, 178(10), 1017-1026. https://doi.org/10.1001/jamapediatrics.2024.2620

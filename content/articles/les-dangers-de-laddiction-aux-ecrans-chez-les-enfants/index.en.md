@@ -1,127 +1,120 @@
 ---
 translationKey: les-dangers-de-laddiction-aux-ecrans-chez-les-enfants
-title: The Dangers of Screen Addiction in Children
-description: Screen addiction is a threat looming over children today. Screens are ubiquitous in our daily lives, as they are in those of our little ones.
+title: Is my child addicted to screens? Signs of a problem and what helps
+seo:
+  title: Is my child addicted to screens? Signs and what helps
+description: Most heavy screen use is not an addiction. Look at what is being lost, like sleep, school, friends and mood, and at whether your child can stop.
 date: "2023-12-07"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
-image: /media/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants/cover.webp
-imageAlt: The Dangers of Screen Addiction in Children
+image: /media/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants/teen-girl-looking-at-phone.webp
+imageAlt: A teenage girl sits hugging her knees while looking at her phone.
 imageCredit: Alexander Grey / Unsplash
-sourceLocale: fr
+faq:
+  - q: How many hours of screen time count as addiction?
+    a: There is no number of hours that means addiction. Doctors look at the effect on a child's life, not the clock. WHO describes gaming disorder as losing control over gaming, putting it before other interests and carrying on despite harm, with serious problems in daily life, usually for at least 12 months. A child who games for hours but sleeps, learns and sees friends is not in that group.
+  - q: Should I take the device away?
+    a: Taking a device away suddenly, as a punishment, often leads to conflict and secrecy, and it does not teach a child to manage screens. It usually works better to agree clear limits together, such as no devices at night and screen-free meals, and to add offline activities your child enjoys. If safety is at risk, for example contact with strangers, act at once and explain why.
+  - q: Is there a test for screen addiction?
+    a: There is no reliable home test. Professionals use questionnaires as a first step, but these give very different results depending on which one is used. A doctor or psychologist looks at the whole picture over time. The six questions in this article can help you decide whether to talk to a professional, but they are not a diagnosis.
+sourceLocale: en
 translation:
-  status: machine
-  sourceHash: baa3b51bc33ed587
-draft: false
+  status: source
+draft: true
+draftReason: Rewritten mental-health piece (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
   wpId: 528
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants/
 ---
 
-Screen addiction is a threat looming over children today. Screens are ubiquitous in our daily lives, as they are in those of our little ones. However, excessive use can lead to serious problems for them. This article aims to warn about the dangers of screen addiction in children, based on recent scientific studies.
+Most heavy screen use is not an addiction. A child can spend a lot of time on screens and still sleep well, keep up at school, see friends and stop when asked. The warning sign is what is being lost. If screens are pushing out sleep, school, friendships or mood, and your child cannot cut back, it is time to act and maybe to get help.
 
-## Screen addiction in children
+## Key takeaways
 
-### What is screen addiction?
+- Lots of screen time and problem use are not the same thing.
+- "Gaming disorder" is a rare clinical diagnosis made by a professional, not a label for a child who loves games.
+- Look at six areas: sleep, school, friends, mood, stopping and hiding.
+- Calm limits agreed together work better than sudden bans.
+- If your child seems very low, anxious or unsafe, talk to a professional soon.
 
-Screen addiction is characterized by excessive and compulsive use of digital devices to the point where it interferes with the individual's daily life[^1].
+## Is it a lot of screen time, or a problem?
 
-### Risks and consequences of screen addiction
+Many children go through phases of using screens a lot, especially when a new game or app arrives. That alone is not a sign of illness. The table shows the difference to look for.
 
-Children overexposed to screens can develop various problems, such as attention disorders, sleep problems, and behavioral disorders[^2]. Moreover, it can affect their neurological and cognitive development[^1].
+| Lots of screen time | Signs of a problem |
+|---|---|
+| Plays a lot, but sleeps enough on school nights | Stays up late on screens and is often exhausted |
+| School work mostly gets done | Grades drop, homework is skipped |
+| Still sees friends and enjoys other hobbies | Has dropped friends, sport or hobbies they used to love |
+| Grumbles when time is up, then stops | Becomes very angry or distressed when asked to stop, again and again |
+| Talks about what they play or watch | Hides how much they use, or lies about it |
+| Use goes up and down with holidays and moods | Problems last for months and keep getting worse |
 
-## Prevention and tips to avoid screen addiction
+## What is gaming disorder?
 
-It is essential to establish clear limits regarding screen time and to encourage children to engage in other activities. Parents play a crucial role in setting these limits and promoting balanced screen use[^3]. Spending time together as a family without screens strengthens family bonds and creates precious memories.
+The World Health Organization (WHO) lists gaming disorder in the ICD-11, its international list of health conditions.[^1] It means a pattern of gaming with three features: losing control over gaming, putting gaming before other interests and daily activities, and carrying on despite harm. The problems must be serious enough to affect family, school or social life, and they are usually present for at least 12 months.
 
-## The dangers of overexposure to screens for children and teens
+It is uncommon. A review of 53 studies from around the world estimated that about 2 to 3 in 100 people meet the criteria.[^2] Estimates were higher in teenagers and in boys. They also varied a lot depending on which questionnaire was used, which is one reason there is no simple home test.
 
-### Effects on development in children and adolescents
+WHO uses this diagnosis only for gaming. For phones and social media, doctors usually talk about problematic screen use instead.
 
-Overexposure to screens can also have harmful effects on the social and emotional development of children and adolescents[^1].
+## What questions can help me decide?
 
-### Too much screen time and risk of obesity
+Think about the last few months, not one bad weekend. Ask yourself:
 
-Children who spend too much time in front of screens also face a risk of developing obesity, due to a lack of physical activity and eating habits that can accompany excessive screen use[^4].
+1. **Sleep:** Is your child regularly losing sleep because of screens?
+2. **School:** Have grades, attendance or homework slipped?
+3. **Friends:** Have they pulled away from friends or family in real life?
+4. **Mood:** Do they seem low, anxious or irritable much of the time, especially away from screens?
+5. **Stopping:** Do they keep trying to cut back and fail, or become very upset when asked to stop?
+6. **Hiding:** Do they hide or lie about how much they use?
 
-### Attention disorders in children overexposed to screens
+If you answer yes to one or two, start with the steps below. If you answer yes to several, or the problems have lasted months, talk to a professional.
 
-Children overexposed to screens are likely to develop attention disorders and have difficulty concentrating on tasks that are not screen-related[^2]. This can also affect their school performance.
+Remember that the link can run both ways. A large 2025 review found that children who were already struggling emotionally went on to game more, and that heavy gaming was followed by more problems.[^3] Sometimes the screen is a way of coping with something else.
 
-## Principles to limit children's screen use
+## Why are some apps so hard to put down?
 
-It is important to implement clear and consistent rules regarding screen use. At the same time, adults should encourage younger ones to take part in activities that are not screen-related. These activities, such as outdoor play, reading, or artistic activities, contribute to the physical, cognitive, and social development of children.
+It is not only about willpower. Many apps and games are designed to keep people using them, with endless feeds, rewards and streaks. The American Academy of Pediatrics (AAP, 2026) asks families and companies to pay attention to these design features, not only to time limits.[^4]
 
-## Video games and their impact on children's health
+Talking about this openly helps. Children often feel relieved to hear that the pull they feel is built in, and that adults feel it too.
 
-### Video games and children's health
+## What can I do this week?
 
-Although video games offer certain benefits, such as the development of cognitive skills, they can also have harmful effects if used excessively[^4].
+1. **Talk when things are calm.** Ask what they enjoy about the game or app and what it gives them. Listen before you suggest changes. Our course [Words That Open Doors](/courses/words-that-open-doors) has ideas for talking without a fight.
+2. **Agree a few clear limits together.** Start with nights and meals: devices charge outside the bedroom, and meals are screen-free.[^4]
+3. **Add, don't only remove.** Plan offline time your child actually likes, with you or with friends.
+4. **Try a short challenge.** Our [screen-break challenge](/tools/detox-challenge) turns a few days of change into a game for the whole family.
+5. **Look at your own habits.** Children copy what we do more than what we say.
 
-### Benefits and risks of video games
+If gaming is the main issue, our [guide to gaming and screen balance](/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse) goes further. For parents of teens who seem lost in screens, the course [Someone I Love Is Lost in Screens](/courses/someone-i-love-lost-in-screens) offers step-by-step support.
 
-It is important to find a balance between the benefits and risks of video games, and to ensure that children do not spend too much time playing. Finding the right balance will promote their overall well-being.
+## When to get help
 
-### Tips for responsible video game use
+Talk to your family doctor, your child's paediatrician or a psychologist if:
 
-Parents should monitor their children's video game use by checking the content. They should also ensure that the titles are age-appropriate. Group or family play sessions should be favored. They promote social interaction and help develop communication skills and empathy.
+- the problems have lasted several months, or are getting worse;
+- your child has stopped going to school or seeing friends;
+- your child seems very sad, anxious or angry much of the time;
+- you feel you can no longer talk with your child about it.
 
-## How to prevent screen dependency in young people
+If someone is in immediate danger, call your local emergency number now. If your child talks about hurting themselves, or you think they are in danger, get help straight away. Our [help page](/pages/help) lists emergency and support services in your country. You can find a free, confidential helpline in your country at [Find A Helpline](https://findahelpline.com).
 
-### Roles of parents and educators
+## Try this offline
 
-Parents and educators play an important role in preventing screen dependency in young people. It is their responsibility to set rules regarding the use of different devices. At the same time, they must offer alternatives so as not to frustrate children, and also to balance digital life and real life.
+**One screen-free hour, planned by your child** (1 hour, ages 6 to 15, you need nothing)
 
-### Signs of possible screen addiction
+1. Ask your child to choose a screen-free hour this week and what to do with it: a walk, a board game, cooking, a bike ride.
+2. Put it on the calendar, and keep your own phone away too.
+3. Afterwards, ask: "What was the best part?" No lectures.
+4. If it went well, plan the next one together.
 
-It is important to watch for signs of possible screen addiction, such as excessive time spent in front of screens, irritability when access to screens is limited, and neglect of other activities.
+Printable: a blank sticker chart will soon be in CuroSee's printables, so your child can mark each screen-free hour. A sheet of paper with hand-drawn boxes works just as well tonight.
 
-### What attitude to adopt when a parent feels helpless in front of a screen?
+This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.
 
-Parents should seek help and resources to learn how to manage their children's screen use. Indeed, children also learn to manage their time effectively.
-
-## The importance of limiting screen exposure time
-
-It is crucial to limit screen exposure time to prevent the risks associated with excessive use.
-
-### Recommendations for screen time for children under 9
-
-Experts recommend avoiding screens completely for children under 2 years old, limiting screen time to a few minutes per day for children 3 to 6 years old. They advise restricting to 1 hour per day for 6 to 9 year olds, for educational purposes and under adult supervision.
-
-### Recommendations for those over 9
-
-From 9 to 12 years old, it should still be for educational purposes, without Internet access and always under parental control. Between 12 and 16 years old, they are allowed to surf the web, always under parental supervision. From 16 to 18 years old, they may benefit from broader Internet access, still in an educational and informative framework, without the constant presence of an adult.
-
-## Screens in life and their impact on children's development
-
-### Influence of screens on children's development
-
-Screens can have both positive and negative effects on children's development. It is important to establish a healthy balance between the digital world and the real world.
-
-### Positive and negative effects of screens
-
-Screens can be used for educational purposes, but beware of excess. All the negative effects inherent to this overexposure have already been mentioned above.
-
-### Using screens to support learning
-
-Screens can be used constructively to support learning. It is a matter of choosing informative and educational content.
-
-## Prevention and intervention strategies for proper screen use
-
-It is important to implement prevention and intervention strategies to encourage proper screen use. This can consist of educating children about the negative consequences of overexposure while highlighting the positive effects of moderate use. Offering alternatives such as creative, playful, or sports activities encourages responsible and moderate use of technology.
-
-## In conclusion,
-
-Monitoring children's screen use and establishing clear limits help prevent the risks associated with excessive use, such as addiction. Parents and educators play an essential role in promoting balanced and responsible screen use. Offering alternatives to screens ensures balanced and healthy development in children, while strengthening social and family bonds.
-
-**Disclaimer**
-
-This article is based on scientific studies and aims to provide reliable and up-to-date information. However, it does not replace the advice of a health professional.
-
-[^1]: Neophytou, E., Manwell, L., & Eikelboom, R. (2019). Effects of Excessive Screen Time on Neurodevelopment, Learning, Memory, Mental Health, and Neurodegeneration: a Scoping Review. [Link to the article](https://doi.org/10.1007/s11469-019-00182-2)
-
-[^2]: McArthur, B., Volkova, V. G., Tomopoulos, S., & Madigan, S. (2022). Global Prevalence of Meeting Screen Time Guidelines Among Children 5 Years and Younger: A Systematic Review and Meta-analysis. [Link to the article](https://doi.org/10.1001/jamapediatrics.2021.6386)
-
-[^3]: Liu, W., Wu, X., Huang, K., Yan, S., Ma, L., Cao, H., Gan, H., & Tao, F. (2021). Early childhood screen time as a predictor of emotional and behavioral problems in children at 4 years: a birth cohort study in China. [Link to the article](https://doi.org/10.1186/s12199-020-00926-w)
-
-[^4]: Moitra, P., & Madan, J. (2022). Impact of screen time during COVID-19 on eating habits, physical activity, sleep, and depression symptoms: A cross-sectional study in Indian adolescents. [Link to the article](https://doi.org/10.1371/journal.pone.0264951)
+[^1]: World Health Organization (2020). Addictive behaviours: Gaming disorder (questions and answers). https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder
+[^2]: Stevens MW, Dorstyn D, Delfabbro PH, King DL (2021). Global prevalence of gaming disorder: A systematic review and meta-analysis. *Australian & New Zealand Journal of Psychiatry*, 55(6), 553-568. https://doi.org/10.1177/0004867420962851
+[^3]: Vasconcellos RP, et al. (2025). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
+[^4]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
