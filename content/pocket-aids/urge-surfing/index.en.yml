@@ -1,0 +1,59 @@
+translationKey: urge-surfing
+code: S1
+persona: self
+icon: sticker-rainbow
+title: "Ride the urge"
+description: "Eight short steps for when your phone pulls at you. Notice the urge, let it rise and pass, then choose what you really want."
+updated: "2026-12-10"
+sourceLocale: en
+translation:
+  status: source
+cards:
+  - id: s1-01
+    icon: sticker-leaf
+    ageBands: ["13-17", "adults"]
+    title: "Pause"
+    front: "My phone is pulling at me. I can wait thirty seconds and just notice."
+    back: "Put the phone face down and count thirty slow seconds. You don’t have to fight the urge, only watch it."
+  - id: s1-02
+    icon: glyph-talk
+    ageBands: ["13-17", "adults"]
+    title: "Name it"
+    front: "What do I feel right now: bored, tired, lonely, stressed, or something else?"
+    back: "Say the word quietly or write it on paper. Then finish this sentence: “What I really need is…”"
+  - id: s1-03
+    icon: sticker-heart
+    ageBands: ["13-17", "adults"]
+    title: "In the body"
+    front: "Where do I feel this urge? In my hands, my chest, my stomach?"
+    back: "Rest a hand on that spot and breathe out slowly, five times. Notice what changes, even a little."
+  - id: s1-04
+    icon: sticker-rainbow
+    ageBands: ["13-17", "adults"]
+    title: "Like a wave"
+    front: "An urge is like a wave: it rises, it peaks and it passes. I can float."
+    back: "Trace a wave in the air with your finger: breathe in as it rises, out as it falls. Repeat until the pull feels smaller."
+  - id: s1-05
+    icon: glyph-walk
+    ageBands: ["13-17", "adults"]
+    title: "Move a little"
+    front: "My whole body wants to move, not just my thumb."
+    back: "Stand up, stretch your arms high and walk to a window. Name three things you can see outside."
+  - id: s1-06
+    icon: glyph-phone-basket
+    ageBands: ["13-17", "adults"]
+    title: "Make some distance"
+    front: "Out of reach, it’s easier to let go."
+    back: "Put your phone in another room, a drawer or a bag for ten minutes. Tell someone nearby, so you have support."
+  - id: s1-07
+    icon: glyph-puzzle
+    ageBands: ["13-17", "adults"]
+    title: "Choose on purpose"
+    front: "If I pick up my phone, it’s my choice. What for?"
+    back: "Before you unlock it, say your reason out loud: one thing, and for how long. When it’s done, put the phone back down."
+  - id: s1-08
+    icon: sticker-sun
+    ageBands: ["13-17", "adults"]
+    title: "Begin again"
+    front: "I slipped. That’s human. I can begin again right now."
+    back: "Put it down, sip some water, no blame. If it often feels out of control, talk to someone you trust or a professional."

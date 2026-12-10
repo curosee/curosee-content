@@ -150,7 +150,7 @@ export const redirectsSchema = z
           to: z.union([sitePath, ownUrl]).nullable(),
           status: z.union([z.literal(301), z.literal(308), z.literal(410)]),
           target: redirectTarget.optional(),
-          source: z.enum(['wp-permalink', 'wp-legacy-slug', 'wp-page', 'wp-media', 'encoded-slug', 'page-alias', 'spa-route', 'catch-all']),
+          source: z.enum(['wp-permalink', 'wp-legacy-slug', 'wp-page', 'wp-media', 'encoded-slug', 'page-alias', 'spa-route', 'catch-all', 'editorial-merge']),
         })
         .strict(),
     ),

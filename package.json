@@ -10,6 +10,7 @@
   },
   "scripts": {
     "content:check": "node scripts/content-check.mjs",
+    "pocket-aids:hash": "node scripts/pocket-aids-hash.mjs",
     "schema:build": "node scripts/build-json-schema.mjs",
     "migrate:export": "bash scripts/migrate/export-db.sh",
     "migrate:wordpress": "node scripts/migrate/migrate-wordpress.mjs",
