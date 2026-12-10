@@ -1,7 +1,7 @@
 ---
 translationKey: la-france-veut-reguler-le-temps-decran-des-enfants
 title: À quel âge un premier téléphone et les réseaux sociaux ?
-description: Il n'existe pas d'âge idéal pour un premier téléphone. Ce que proposent les experts français et l'AAP, ce que dit la loi, et comment juger si votre enfant est prêt.
+description: Il n'existe pas d'âge idéal pour un premier téléphone. Ce que proposent les experts français et l'AAP, ce que dit la loi, et comment savoir s'il est prêt.
 date: "2024-01-26"
 updated: "2026-12-10"
 author: curosee-team

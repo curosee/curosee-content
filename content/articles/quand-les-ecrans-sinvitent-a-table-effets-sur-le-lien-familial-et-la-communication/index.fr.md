@@ -1,89 +1,110 @@
 ---
 translationKey: quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication
-title: "Quand les écrans s’invitent à table : effets sur le lien familial et la communication"
-description: En peu de temps, les technologies numériques ont investi nos vies. Les écrans se sont mêmes incrustés dans notre intimité perturbant les habitudes familiales.
+title: "Écrans à table : comment retrouver les repas en famille"
+description: Les repas en famille sans écran laissent aux enfants le temps de parler et de savourer. Commencez par un repas par semaine et un petit jeu de table.
 date: "2024-02-29"
+updated: "2026-12-10"
 author: curosee-team
-category: screen-exposure
+category: parental-education
 image: /media/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication/cover.webp
-imageAlt: "Quand les écrans s’invitent à table : effets sur le lien familial et la communication"
+imageAlt: Une mère, un père et leur fille trinquent ensemble autour d'un repas partagé
 imageCredit: Pablo Merchan Montes / Unsplash
-sourceLocale: fr
+faq:
+  - q: Mon enfant ne mange que devant les dessins animés. Que faire ?
+    a: Changez une petite chose à la fois. Gardez d'abord le programme mais asseyez-vous ensemble, puis passez à un épisode plus court, ensuite à de la musique ou à une histoire audio, et enfin à la conversation. Servez de petites portions d'aliments connus, évitez de forcer à finir et laissez votre enfant aider à mettre la table. La plupart des enfants s'adaptent en quelques semaines.
+  - q: La télé allumée en fond pendant les repas, est-ce un problème ?
+    a: Mieux vaut l'éteindre. La télé en fond détourne l'attention du repas et des autres, même quand personne ne la regarde vraiment. Une revue de 13 études associe le fait de manger devant la télé à moins de fruits et légumes et à plus de boissons sucrées. Une musique douce est un bon compromis si le silence vous semble étrange.
+  - q: Comment partager des repas en famille quand les parents travaillent en horaires décalés ?
+    a: Tous les repas comptent. Le petit-déjeuner, un déjeuner le week-end ou un goûter avec ceux qui sont à la maison valent autant que le dîner. Les recherches sur les repas en famille trouvent des liens semblables qu'un seul parent ou toute la famille soit présente. Choisissez le repas qui convient à votre semaine et protégez-le, même deux fois par semaine.
+sourceLocale: en
 translation:
-  status: source
-draft: true
-draftReason: contains a fabricated-looking testimonial quote ("Claire Martin, mother of two") (content.md 7.A.5)
+  status: machine
+  sourceHash: 578963175679db7f
+draft: false
 legacy:
   wpId: 973
   wpUrl: https://cms.curosee.com/articles/screen-exposure/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication/
 ---
 
-En peu de temps, les technologies numériques ont investi nos vies. Les écrans se sont mêmes incrustés dans notre intimité perturbant les habitudes familiales. Cette intrusion dans les moments intimes, comme les repas en famille, a bien évidemment des conséquences multiples, notamment sur le tissu familial. Voyons comment cette omniprésence peut à la fois enrichir et entraver la communication et les liens familiaux.
+Les repas en famille sans écran laissent aux enfants le temps de parler, d'être écoutés et de savourer ce qu'ils mangent. Les études associent des repas en famille fréquents à une meilleure qualité de l'alimentation, et manger devant la télé à des choix alimentaires moins équilibrés. Pas besoin de dîners parfaits chaque soir : commencez par un repas sans écran par semaine et faites-en un moment attendu.[^1][^2]
 
-## Comment les écrans peuvent-ils connecter ou détourner au sein de la famille ?
+## À retenir
 
-Les écrans possèdent le potentiel de connecter les membres de la famille à travers des expériences partagées, comme regarder un film ensemble ou participer à des jeux vidéo qui favorisent l’interaction. Cependant, leur utilisation excessive peut aussi créer un fossé, car ils détournent l’attention des conversations face à face et réduisent les occasions d’échanges authentiques. Selon une enquête menée par Kantar, 1/3 des français utilisent un écran à table.
+- Les repas en famille sont une occasion simple et quotidienne de parler et de se retrouver, et les enfants remarquent quand les téléphones sont rangés.
+- Les recherches associent des repas en famille plus fréquents à une meilleure qualité de l'alimentation, à tout âge et dans de nombreux pays.
+- Manger devant un écran rend plus difficile l'attention portée au repas et est associé à des choix alimentaires moins équilibrés.
+- Commencez petit : un repas sans écran par semaine, avec les téléphones de tous dans un panier, adultes compris.
+- Le petit-déjeuner, le déjeuner ou un goûter ensemble comptent autant que le dîner.
 
-### Omniprésence des technologies dans la vie familiale
+## Qu'apportent les repas partagés aux enfants ?
 
-L’augmentation de l’usage des technologies pendant les repas est notable, particulièrement depuis le début de la pandémie de COVID-19. Les familles ont trouvé refuge dans le numérique pour le travail, l’éducation, et le divertissement, souvent simultanément (Moktan & Karki, 2022)[^1]. Cette tendance s’explique par la facilité d’accès aux appareils numériques et le besoin de rester connecté avec le monde extérieur, que ce soit pour le travail, l’école, ou le loisir. Cette situation a même transformé les repas en moments multitâches.
+Les repas sont l'un des rares moments où toute la famille est réunie au même endroit. Sans écran, ils deviennent un temps pour échanger des nouvelles, rire et s'exercer à la conversation.
 
-### Effets des écrans sur la communication familiale
+Les recherches sont encourageantes. Une méta-analyse de 57 études publiée en 2018 montre que les enfants qui mangent plus souvent en famille ont une alimentation globalement de meilleure qualité.[^2] Ce lien se retrouve chez les jeunes enfants comme chez les plus grands, dans différents pays et milieux, qu'un seul parent ou toute la famille soit à table.
 
-L’attention partagée, primordiale pour une communication familiale de qualité, est mise à mal par la présence constante des écrans, réduisant les interactions verbales et la capacité à interpréter les signaux non verbaux, fondamentaux dans les relations humaines (Smirnova & Klopotova, 2024)[^2]. La recherche montre que le temps passé devant les appareils peut diminuer la qualité des interactions familiales, affectant le développement social des enfants et réduisant la cohésion familiale (Korhonen, 2021)[^3].
+Les écrans à table semblent jouer en sens inverse. Une revue de 13 études montre que manger en regardant la télé est associé à moins de fruits et légumes et à plus de boissons sucrées.[^1] La distraction compte aussi : quand on mange en étant distrait, on a tendance à manger davantage, pendant le repas et plus tard, parce qu'on garde moins en mémoire ce qu'on a mangé.[^3]
 
-### Les écrans comme moyen de connecter les membres de la famille
+L'AAP (2026) indique que les repas, comme les chambres, sont de bons points de départ pour des habitudes sans écran.[^4]
 
-Utilisés à bon escient, les appareils connectés peuvent enrichir les moments familiaux, par l’apprentissage et le divertissement communs. Cependant, il est important de trouver un équilibre pour ne pas empiéter sur le temps précieux de communication directe.
+## Comment commencer les repas sans écran ?
 
-### Les risques de détourner l’attention des médias pendant les interactions familiales
+Commencez par un repas par semaine et avancez à partir de là. Les petites victoires durent plus longtemps que les grandes règles.
 
-L’usage non régulé des écrans à table peut entraver les échanges significatives. En effet, celles-ci sont nécessaires pour le renforcement des liens familiaux et pour la construction d’une communication saine et ouverte au sein du foyer.
+1. **Choisissez un repas** habituellement calme, comme le déjeuner du dimanche ou le dîner du mercredi.
+2. **Offrez un lit aux téléphones.** Posez un panier ou une boîte sur une étagère, loin de la table. Tous les téléphones y vont, ceux des adultes compris.
+3. **Éteignez la télé,** pas seulement le son. La télé en fond capte l'attention même quand personne ne regarde. Pour en savoir plus, lisez notre article sur [la télé en fond et la vie de famille](/articles/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant).
+4. **Apportez un sujet de conversation,** comme une question ou un jeu de table (voir « À essayer hors écran »).
+5. **Faites court et chaleureux.** Quinze minutes détendues valent mieux qu'une heure tendue.
 
-## Quels sont les effets des écrans sur les repas familiaux ?
+Les enfants imitent ce qu'ils voient. Si les adultes consultent leurs messages à table, les enfants voudront faire de même. Découvrez comment [les parents influencent les habitudes d'écran](/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants).
 
-### Impact de l’utilisation des écrans pendant le repas
+## Et si mon enfant ne mange que devant un écran ?
 
-Les technologies à table peuvent mener à des repas désengagés, où chaque membre de la famille est absorbé par son propre monde numérique, diminuant ainsi la qualité des échanges et l’attention portée à l’alimentation (Addin et al., 2021)[^4]. Cette présence pendant les repas limite les discussions sur les événements de la journée ou les sujets importants.
+C'est très courant, surtout chez les tout-petits et les jeunes enfants. Changez les choses étape par étape plutôt que d'un coup.
 
-### Effet des technologies sur la conscience alimentaire des enfants
+- **Semaine 1 :** gardez le programme, mais asseyez-vous à table ensemble et discutez pendant ce temps.
+- **Semaine 2 :** choisissez un épisode plus court qui se termine avant la fin du repas.
+- **Semaine 3 :** remplacez la vidéo par de la musique ou une histoire audio.
+- **Semaine 4 :** essayez la conversation ou un petit jeu à la place.
 
-Quand un enfant mange tout en regardant une émission ou en jouant à un jeu, son attention est captivée par l’écran. Il néglige alors les aliments devant lui. Cette distraction limite sa capacité à explorer et apprécier les aspects sensoriels de son repas, comme les textures, les arômes et les saveurs. De plus, manger en mode automatique peut l’empêcher de reconnaître les signaux de satiété de son corps. Cela entraine alors une consommation inattentive.
+Servez de petites portions avec au moins un aliment que votre enfant aime déjà. Laissez-le participer, par exemple en mettant la table ou en servant l'eau. Évitez de le forcer à finir son assiette.
 
-### Les repas en famille : une opportunité de renforcement des liens
+Si votre enfant mange une gamme très restreinte d'aliments, perd du poids ou si les repas causent beaucoup de détresse, parlez-en à votre médecin ou à la PMI.
 
-Les repas en famille sont des moments privilégiés qui constituent une structure régulière pour partager, écouter et transmettre des valeurs et les traditions familiales. Ces moments permettent également de renforcer le sentiment d’appartenance et de continuité. Ils jouent alors un rôle fondamental dans le bien-être émotionnel et le développement social des enfants.
+## Comment partager les repas avec des ados et des emplois du temps chargés ?
 
-### Stratégies pour réduire l’usage des écrans à table
+Les ados ont souvent des activités, des devoirs et des amis, et les parents peuvent travailler tard ou en horaires décalés. La souplesse aide plus que des règles strictes.
 
-Il est nécessaire d’instaurer des règles familiales claires, telles que des zones sans écran à table. Cela encourage chaque composant de la famille à se reconnecter et à partager des moments de qualité. Des activités comme des jeux de conversation ou des questions de réflexion peuvent stimuler les échanges et alimenter les conversations.
+- **Tout repas partagé compte.** Un en-cas tardif, un brunch le week-end ou le petit-déjeuner avant l'école, tout fonctionne.
+- **Laissez les ados s'en emparer.** Une fois par semaine, ils choisissent la musique, le menu ou le sujet.
+- **Restez léger.** Évitez d'utiliser le repas pour les discussions difficiles sur les notes ou les règles. Gardez-les pour un autre moment.
+- **Téléphones rangés pour tous,** avec une exception convenue à l'avance si quelqu'un attend un appel important.
 
-### Témoignages et études de cas
+## Le petit-déjeuner compte-t-il comme repas en famille ?
 
-Des familles témoignent des bénéfices observés après avoir limité l’usage des dispositifs connectés à table. Ils ont, entre autres, noté une amélioration de la communication et des relations interpersonnelles. « Depuis que nous avons instauré une règle de ‘zéro écran à table’, nos repas sont devenus des moments de rire et de partage. Les enfants racontent leur journée, et nous discutons de tout et de rien. Cela nous a rapprochés d’une manière que je n’aurais jamais imaginée, » partage Claire Martin, mère de deux enfants.
+Oui. Dans la méta-analyse de 2018, le type de repas (petit-déjeuner, déjeuner ou dîner) ne changeait pas le lien entre repas en famille et qualité de l'alimentation.[^2] Si les soirées sont compliquées, un petit-déjeuner de 10 minutes ensemble et sans écran est un excellent début.
 
-## Comment gérer l’utilisation des écrans au sein de la famille ?
+Pour inscrire les repas sans écran dans vos règles familiales, essayez notre [outil de plan média](/tools/media-plan).
 
-Voici quelques astuces pour réguler le temps d’écran chez les jeunes et favoriser la communication familiale :
+## À essayer hors écran
 
-- Fixez des règles de consommation et encouragez des activités variées sans écran.
-- Soyez un modèle en limitant aussi votre propre temps de connexion.
-- Partagez des moments numériques en famille pour que cela devienne une expérience interactive.
-- Discutez du contenu numérique pour montrer de l’intérêt pour leurs activités et ouvrir des voies de communication.
-- Instaurez des moments sans écran pour des activités familiales et des discussions quotidiennes.
+Jouez à « Top, flop, rigolo » à votre prochain repas.
 
-## En conclusion
+1. Les téléphones vont dans le panier et la télé s'éteint.
+2. Chacun partage trois choses de sa journée : un top (le meilleur moment), un flop (un moment difficile) et un moment rigolo.
+3. Les autres écoutent, c'est tout. Pas de conseils, pas de solutions, juste « merci de nous l'avoir raconté ».
+4. Le plus jeune choisit qui parle ensuite.
 
-Les écrans ont transformé les dynamiques familiales, en particulier pendant les repas. Trouver un équilibre entre leur utilisation et le maintien de communications familiales riches est capital pour nourrir les liens familiaux. Les effets négatifs sur la santé et la croissance des enfants peuvent ainsi être évités.
+**Durée :** 15 minutes. **Âges :** dès 4 ans. **Matériel :** rien, juste un repas ensemble.
 
-**Disclaimer**
+Imprimez nos cartes de conversation pour le dîner et un chevalet « Les téléphones font la sieste » à plier et colorier ensemble depuis nos [ressources à imprimer](/printables).
 
-Cet article est informatif et ne remplace pas les conseils d’un professionnel.
+## Sources
 
-[^1]: Moktan, S., & Karki, U. (2022). Rising Trend in Screen Time and Associated Autism-like Symptoms in the Digital Age of COVID-19 Pandemic. [Journal of Pediatric and Adolescent Nutrition](https://www.nepjol.info/index.php/JPAN/article/download/53872/40299).
+[^1]: Avery A, Anderson C, McCullough F (2017). Associations between children's diet quality and watching television during meal or snack consumption: a systematic review. Maternal & Child Nutrition, 13(4). https://doi.org/10.1111/mcn.12428
 
-[^2]: Smirnova, S., & Klopotova, E. (2024). Children’s interaction with digital devices: an overview of research and recommendations. [Journal of Modern Foreign Psychology](https://psyjournals.ru/journals/jmfp/archive/2023_n4/jmfp_2023_n4_Smirnova_Klopotova.pdf).
+[^2]: Dallacker M, Hertwig R, Mata J (2018). The frequency of family meals and nutritional health in children: a meta-analysis. Obesity Reviews, 19(5). https://doi.org/10.1111/obr.12659
 
-[^3]: Addin Kurnia Putri, M.A., Supriyadi, S., Wijaya, M., & Pujihartati, S. H. (2021). SOCIAL CAPITAL TO CONTROL GENERATION Z’S SCREEN TIME BEHAVIOR. [Journal of Adolescence Studies](https://doi.org/10.20961/JAS.V10I0.50485).
+[^3]: Robinson E, Aveyard P, Daley A, et al. (2013). Eating attentively: a systematic review and meta-analysis of the effect of food intake memory and awareness on eating. The American Journal of Clinical Nutrition, 97(4). https://doi.org/10.3945/ajcn.112.045245
 
-[^4]: Korhonen, L. (2021). The good, the bad and the ugly of children's screen time during the COVID‐19 pandemic. [Acta Paediatrica](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apa.16012).
+[^4]: American Academy of Pediatrics (2026). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
