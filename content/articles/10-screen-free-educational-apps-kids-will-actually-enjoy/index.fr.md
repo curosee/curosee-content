@@ -13,6 +13,8 @@ faq:
     a: "Donnez à chacun un rôle adapté à son âge. Dans le jeu de la marchande, un enfant de 4 ans peut être le client qui compte ses pièces pendant qu'un enfant de 8 ans tient la caisse et rend la monnaie. Dans la ville en carton, le plus grand trace les routes et le plus jeune décore. Jouer entre âges différents profite aux deux : le plus jeune apprend, le plus grand s'entraîne à expliquer."
   - q: Mon enfant trouve ces activités ennuyeuses. Que faire ?
     a: L'ennui disparaît souvent après quelques minutes, quand l'enfant se prend au jeu. Commencez l'activité vous-même et laissez-le vous rejoindre, plutôt que de lui demander s'il en a envie. Proposez un choix entre deux cartes, suivez ses idées même s'il change les règles, et gardez le premier essai court. Certains jours, ça ne prendra pas, et ce n'est pas grave.
+seo:
+  title: 10 activités sans écran pour apprendre en s'amusant
 sourceLocale: en
 translation:
   status: machine

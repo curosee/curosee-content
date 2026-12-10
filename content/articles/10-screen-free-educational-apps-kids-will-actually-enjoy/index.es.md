@@ -13,6 +13,8 @@ faq:
     a: "Da a cada niño un papel según su edad. En la tienda, uno de 4 años puede ser el cliente que cuenta monedas mientras uno de 8 lleva la caja y da el cambio. En la ciudad de cartón, el mayor diseña las calles y el pequeño decora. Jugar con distintas edades ayuda a los dos: el pequeño aprende y el mayor practica cómo explicar."
   - q: Mi hijo dice que estas actividades son aburridas. ¿Y ahora qué?
     a: El aburrimiento suele pasar a los pocos minutos, cuando el niño se mete en el juego. Empieza tú la actividad y deja que se sume, en lugar de preguntarle si quiere. Ofrece elegir entre dos tarjetas, sigue sus ideas aunque cambie las reglas y haz que el primer intento sea corto. Algunos días no funcionará, y no pasa nada.
+seo:
+  title: 10 actividades sin pantallas para aprender jugando
 sourceLocale: en
 translation:
   status: machine

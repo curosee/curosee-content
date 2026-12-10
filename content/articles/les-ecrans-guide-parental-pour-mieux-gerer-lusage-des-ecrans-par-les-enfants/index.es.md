@@ -18,6 +18,8 @@ faq:
     a: Puede funcionar de vez en cuando, pero convertir las pantallas en el premio o el castigo principal las hace aún más deseadas y lleva a negociar cada día. Muchas familias encuentran más tranquilo que los momentos de pantalla sean previsibles y estén en el plan, y que los premios sean una salida al parque, un juego juntos o elegir la cena.
   - q: ¿Cómo llevar las normas de pantallas entre dos casas?
     a: Busca unas pocas bases comunes con la otra casa, como cargar los dispositivos fuera del dormitorio por la noche y no usar el móvil en la mesa, y acepta que otros detalles cambien. Explica con calma a tu hijo que cada casa tiene sus normas. Evita pedirle que lleve mensajes o que cuente lo que pasa en la otra casa; habla directamente con el otro progenitor cuando puedas.
+seo:
+  title: "Normas de pantallas que funcionan: plan familiar de medios"
 sourceLocale: en
 translation:
   status: machine

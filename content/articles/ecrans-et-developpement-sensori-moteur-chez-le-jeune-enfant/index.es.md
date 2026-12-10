@@ -16,6 +16,8 @@ faq:
     a: Sí, el tiempo en el suelo sigue siendo importante. La OMS (2019) recomienda que los bebés estén activos varias veces al día, sobre todo con juegos en el suelo. Para los bebés que aún no se desplazan, eso incluye al menos 30 minutos boca abajo repartidos a lo largo del día mientras están despiertos. Cuando gateen, déjalos explorar el suelo libremente.
   - q: Mi hijo solo quiere pantallas. ¿Cómo consigo que juegue?
     a: Empieza jugando con él en lugar de mandarlo a jugar. Siéntate en el suelo, empieza algo sencillo como una torre de cojines y deja que se sume. Guarda las pantallas fuera de la vista durante los ratos de juego para que no sean siempre una opción. Ratos de juego cortos y regulares cada día funcionan mejor que una sesión larga.
+seo:
+  title: Ideas de juego sin pantallas para menores de 5 años
 sourceLocale: en
 translation:
   status: machine

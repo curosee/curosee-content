@@ -16,6 +16,8 @@ faq:
     a: Oui, le temps au sol reste important. L'OMS (2019) recommande que les bébés soient actifs plusieurs fois par jour, surtout par des jeux au sol. Pour les bébés qui ne se déplacent pas encore, cela comprend au moins 30 minutes sur le ventre, réparties dans la journée, quand ils sont éveillés. Dès qu'ils rampent, laissez-les explorer le sol librement.
   - q: Mon enfant ne veut que les écrans. Comment lui donner envie de jouer ?
     a: Commencez par jouer avec lui plutôt que de l'envoyer jouer. Asseyez-vous par terre, lancez quelque chose de simple comme une tour de coussins, et laissez-le vous rejoindre. Rangez les écrans hors de vue pendant les moments de jeu pour qu'ils ne soient pas une option permanente. De courts moments de jeu réguliers chaque jour marchent mieux qu'une longue séance.
+seo:
+  title: Idées de jeux sans écran pour les moins de 5 ans
 sourceLocale: en
 translation:
   status: machine
