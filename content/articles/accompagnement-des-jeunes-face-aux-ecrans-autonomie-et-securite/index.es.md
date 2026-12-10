@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 5972a3e12b798b85
+  sourceHash: 8bb03fc4a3dbc6c9
 draft: false
 aliases:
   - /articles/le-role-des-parents-face-aux-ecrans-chez-les-adolescents-pour-construire-un-tissu-social-solide
@@ -101,6 +101,10 @@ Pasará: una norma incumplida, un control saltado, un secreto que sale a la luz.
 5. **Cumple la revisión.** Si todo va bien, devuelve la libertad como prometiste.
 
 Nuestro artículo [Cómo hablar de pantallas sin discutir](/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans) tiene frases para estas conversaciones.
+
+## Cuándo pedir ayuda
+
+Busca ayuda enseguida si ves señales de que un adulto está manipulando o amenazando a tu hijo, de que alguien lo presiona con imágenes o de que tu hijo podría hacerse daño. Mantén la calma, no borres los mensajes ni reenvíes ninguna imagen, y contacta con la policía o con un profesional. Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país. Puedes encontrar líneas de ayuda gratuitas y verificadas en tu país en [Find A Helpline](https://findahelpline.com).
 
 ## Prueba esto sin pantallas
 

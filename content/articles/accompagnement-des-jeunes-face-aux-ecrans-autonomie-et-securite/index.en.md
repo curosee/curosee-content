@@ -101,6 +101,10 @@ It will happen: a rule gets broken, a control gets bypassed, a secret comes out.
 
 Our article on [how to talk about screens without fighting](/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans) has scripts for these conversations.
 
+## When to get help
+
+Get help straight away if you see signs that an adult is grooming or threatening your child, that someone is pressuring them over images, or that your child may hurt themselves. Stay calm, do not delete the messages or forward any images, and contact the police or a professional. If someone is in immediate danger, call your local emergency number now. You can find free, verified helplines in your country at [Find A Helpline](https://findahelpline.com).
+
 ## Try this offline
 
 **The 20-minute "freedom ladder" talk** (20 minutes, ages 10 to 17, you need paper and a pen)

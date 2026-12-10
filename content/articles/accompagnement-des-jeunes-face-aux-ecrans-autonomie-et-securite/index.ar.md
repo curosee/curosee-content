@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 5972a3e12b798b85
+  sourceHash: 8bb03fc4a3dbc6c9
 draft: false
 aliases:
   - /articles/le-role-des-parents-face-aux-ecrans-chez-les-adolescents-pour-construire-un-tissu-social-solide
@@ -101,6 +101,10 @@ legacy:
 5. **التزموا بالمراجعة.** إن سارت الأمور جيدًا، أعيدوا الحرية كما وعدتم.
 
 يقدّم مقالنا [كيف نتحدث عن الشاشات بلا شجار](/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans) عبارات لهذه الأحاديث.
+
+## متى تطلبون المساعدة
+
+اطلبوا المساعدة فورًا إن رأيتم علامات على أن شخصًا بالغًا يستدرج طفلكم أو يهدّده، أو أن أحدًا يضغط عليه بسبب صور، أو أن طفلكم قد يؤذي نفسه. حافظوا على هدوئكم، ولا تحذفوا الرسائل ولا تعيدوا إرسال أي صور، وتواصلوا مع الشرطة أو مع مختص. إذا كان أحدٌ في خطر مباشر، اتصلوا فورًا برقم الطوارئ المحلي. يمكنكم إيجاد خطوط مساعدة مجانية وموثّقة في بلدكم عبر [Find A Helpline](https://findahelpline.com).
 
 ## جرّبوا هذا بعيدًا عن الشاشات
 

@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 5972a3e12b798b85
+  sourceHash: 8bb03fc4a3dbc6c9
 draft: false
 aliases:
   - /articles/le-role-des-parents-face-aux-ecrans-chez-les-adolescents-pour-construire-un-tissu-social-solide
@@ -101,6 +101,10 @@ Cela arrivera : une règle non respectée, un contrôle contourné, un secret d
 5. **Tenez le bilan.** Si tout se passe bien, rendez la liberté comme promis.
 
 Notre article [Comment parler des écrans sans se disputer](/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans) propose des phrases pour ces conversations.
+
+## Quand demander de l'aide
+
+Demandez de l'aide tout de suite si vous voyez des signes qu'un adulte manipule ou menace votre enfant, que quelqu'un fait pression sur lui à propos d'images, ou que votre enfant pourrait se faire du mal. Restez calme, ne supprimez pas les messages, ne transférez aucune image et contactez la police ou un professionnel. Si quelqu'un est en danger immédiat, appelez tout de suite le numéro d'urgence local. Vous trouverez des lignes d'écoute gratuites et vérifiées dans votre pays sur [Find A Helpline](https://findahelpline.com).
 
 ## À essayer hors écran
 

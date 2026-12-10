@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 5972a3e12b798b85
+  sourceHash: 8bb03fc4a3dbc6c9
 draft: false
 aliases:
   - /articles/le-role-des-parents-face-aux-ecrans-chez-les-adolescents-pour-construire-un-tissu-social-solide
@@ -101,6 +101,10 @@ legacy:
 5. **سر بازبینی بمانید.** اگر همه چیز خوب پیش رفت، آزادی را همان‌طور که قول داده بودید برگردانید.
 
 مقالهٔ ما [چطور بدون دعوا دربارهٔ صفحه‌نمایش حرف بزنیم](/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans) برای این گفت‌وگوها جمله‌های آماده دارد.
+
+## چه زمانی کمک بگیریم
+
+اگر نشانه‌هایی می‌بینید که بزرگسالی فرزندتان را فریب می‌دهد یا تهدید می‌کند، کسی به خاطر عکس‌ها به او فشار می‌آورد، یا فرزندتان ممکن است به خودش آسیب بزند، فوراً کمک بگیرید. آرام بمانید، پیام‌ها را پاک نکنید و هیچ عکسی را برای کسی نفرستید، و با پلیس یا یک متخصص تماس بگیرید. اگر کسی در خطر فوری است، همین حالا با شمارهٔ اورژانس محلی تماس بگیرید. می‌توانید خطوط کمک رایگان و تأییدشده در کشورتان را در [Find A Helpline](https://findahelpline.com) پیدا کنید.
 
 ## این را آفلاین امتحان کنید
 
