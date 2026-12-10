@@ -1,145 +1,116 @@
 ---
 translationKey: reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants
-title: "Social media and screens: the risks of screen use for children"
-description: Social media and screens are now an integral part of our modern life. The digital age has transformed how we live, learn and communicate.
+title: "Cyberbullying and online risks: how to keep your child safe"
+description: If your child is bullied or threatened online, stay calm, keep the evidence and don't take the phone away. Here is what to do in the first 24 hours.
 date: "2023-12-18"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
-image: /media/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants/cover.webp
-imageAlt: "Social media and screens: the risks of screen use for children"
+image: /media/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants/phone-charging-on-laptop.webp
+imageAlt: A smartphone full of apps lies charging on a laptop keyboard.
 imageCredit: Szabo Viktor / Unsplash
-sourceLocale: fr
+faq:
+  - q: Should I contact the other child's parents?
+    a: Sometimes it helps, but it can also make things worse. If the children are at the same school, it is usually safer to go to the school first, with your saved evidence. If you know the other family well and feel calm, a short, factual message can work. Describe what happened, avoid blaming, and ask for help to make it stop.
+  - q: Should my child delete their account?
+    a: Not straight away. Deleting an account can also delete the evidence you may need. First take screenshots, then block and report the people involved, and tighten privacy settings. Later, your child may choose to take a break from the app or close the account. Let them help decide, so it does not feel like a punishment.
+  - q: When should I report to the police?
+    a: Report to the police if there are threats of violence, if someone shares or asks for sexual images of a child, if someone demands money or more images, or if an adult is trying to meet your child. Keep all messages and usernames, and do not pay or reply. For other bullying, start with the app's reporting tools and the school.
+sourceLocale: en
 translation:
-  status: machine
-  sourceHash: 9df9d25c6dda523e
-draft: false
+  status: source
+draft: true
+draftReason: Rewritten safety piece (bullying, sextortion, self-harm signpost; TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
   wpId: 578
   wpUrl: https://cms.curosee.com/articles/screen-exposure/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants/
 ---
 
-Social networks and screens are now an integral part of our modern life. The digital age has transformed the way we live, learn and communicate. However, this revolution also has its downsides, especially for our children. This article addresses the dangers related to children’s and adolescents’ use of screens and the dominant role of social networks. It also proposes strategies to protect them.
+If your child is being bullied or threatened online, the first steps are simple. Stay calm and listen, so they keep talking to you. Save the evidence with screenshots before anything is deleted. Do not punish them by taking the phone away: many children hide problems because they fear exactly that. Then block, report and, if needed, involve the school.
 
-## What are the dangers of screens for children and teens?
+## Key takeaways
 
-### The harmful effects of screens on mental health
+- About 1 in 6 young teens in Europe, central Asia and Canada say they have been cyberbullied.
+- Your calm reaction decides whether your child will tell you next time.
+- Keep evidence, block and report; do not reply or retaliate.
+- If someone asks for sexual images or demands money, do not pay, do not delete, and report.
+- If your child seems very low or talks about self-harm, get help the same day.
 
-A study from the University of San Diego (2018) found a correlation between increased screen use and a rise in symptoms of depression and anxiety among adolescents (Twenge and Campbell, 2018)[^1].
+## What is cyberbullying, and how common is it?
 
-### Correlation between social networks and cyberbullying
+Cyberbullying is bullying through phones, apps, games or social media. UNICEF describes it as repeated behaviour meant to scare, anger or shame someone.[^1] It can mean hurtful messages, embarrassing photos shared without consent, fake accounts or being left out of group chats on purpose.
 
-According to a study published in the _Journal of Child Psychology and Psychiatry_ (2019), about 36% of adolescents have been victims of cyberbullying, leading to serious psychological consequences (Smith et al., 2019)[^2]. This highlights the need to understand and manage the impact of digital technologies on young people’s mental health.
+It is common. In a 2021-2022 survey of more than 279,000 young people aged 11, 13 and 15 in 44 countries, about 1 in 6 (15%) said they had been cyberbullied, up from 2018.[^2] About 1 in 8 (12%) said they had cyberbullied others.
 
-### The risks of addiction to social networks and video games
+Online bullying can feel as if it follows a child everywhere, even into their bedroom. That is why a quick, calm response matters.
 
-Stanford University (2020) highlighted that excessive use of social networks and video games can lead to addictive behaviors in young people[^3]. Balanced and controlled use of these technologies is therefore necessary to preserve adolescents’ mental health and well-being. Nowadays, it is common to share one’s thoughts and experiences on a social network.
+## What signs might I notice?
 
-### Problems of overexposure to screens
+Children do not always say what is happening. You might notice that your child:
 
-Overexposure to screens can lead to sleep disorders, decreased physical activity and vision problems, as noted by a study from the American Academy of Pediatrics (2018)[^4]. Moreover, this overconsumption of tablets and other devices can also negatively affect children’s social skills and emotional development.
+- seems jumpy or upset when a message arrives, or suddenly stops using a device;
+- hides their screen or deletes apps;
+- does not want to go to school or to activities;
+- sleeps badly, or complains of headaches or stomach aches;
+- withdraws from friends or family, or loses interest in things they used to enjoy.
 
-## How does the use of social networks and screens affect children’s health?
+These signs can have other causes too. A gentle "You've seemed a bit down lately. Is anything going on, online or at school?" opens the door.
 
-### Impacts on the mental health of children and adolescents
+## What should I do in the first 24 hours?
 
-Intensive use of screens and social networks can have negative effects on young people’s mental health. Studies have also shown an increase in sleep disorders among children and adolescents who spend a lot of time in front of screens (Twenge and Campbell, 2018)[^1].
+1. **Listen and thank them for telling you.** Say clearly that it is not their fault.
+2. **Keep the phone in their hands.** Taking it away feels like a punishment and can cut them off from friends who support them.
+3. **Save the evidence.** Take screenshots that show messages, usernames, dates and times. Store them somewhere safe.
+4. **Do not reply or hit back.** Answering usually makes things worse.
+5. **Block and report.** Use the reporting tools in the app or game. Our article on [parental controls and online safety settings](/articles/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite) shows where to find them.
+6. **Tell the school** if classmates are involved. Bring your screenshots.
+7. **Agree a plan together** and check in each day for the next week.
 
-### Consequences of prolonged exposure to screens
+## What if my child did the bullying?
 
-Prolonged exposure to screens can lead to reduced physical activity, increasing the risk of obesity in children. In addition, it can negatively affect their cognitive development (American Academy of Pediatrics, 2018)[^4]. Prolonged screen exposure can affect brain development, mental health and the physical well-being of children.
+It is hard to hear, but it is a chance to teach. Stay calm and find out what happened, without labels like "bully". Ask how the other child might have felt. Help your child make it right, for example by deleting posts and apologising. Link any consequence to the behaviour, such as supervised use of the app for a while.
 
-### The dangers of cyberbullying and addiction to social networks
+Look for what is behind it. Group pressure, anger or being bullied themselves can play a part. If it keeps happening, talk to the school or a professional.
 
-Cyberbullying is a major risk associated with the use of social networks, potentially causing serious psychological consequences for young victims (Smith et al., 2019)[^2]. In addition, addiction to social networks and video games has become a growing concern.
+## What about strangers, grooming and sextortion?
 
-### Risks related to overexposure to screens and social networks
+Most people your child meets online are who they say they are, but a few adults try to trick children. Use plain words with your child.
 
-Overexposure to screens and social networks can lead to information overload and a decrease in real social interactions. This can affect children’s emotional development. Furthermore, it can lead to screen dependence, with the negative effects that this entails.
+- **Grooming** is when someone builds trust online in order to harm a child. Warning signs include asking for secrets, giving gifts or game credits, asking for photos, or moving the chat quickly to a private app.[^3]
+- **Sextortion** is when someone threatens to share a sexual image of a child unless the child sends more images or pays money. Teenage boys are often targeted for money.[^3]
 
-### Protective measures to preserve the health of children and adolescents
+Tell your child, before anything happens: "If someone ever threatens you online, come to me. You will not be in trouble." If it happens:
 
-Adults must establish clear rules on screen use and promote off-screen activities for the sake of the children.
+1. **Do not pay** and do not send anything more. Paying rarely stops the threats.
+2. **Do not delete** the messages or the account. Keep them as evidence.
+3. **Block and report** the account on the platform, and report it to the police.
+4. **Ask for removal.** The Take It Down service, run by the US National Center for Missing & Exploited Children, is free and can help stop nude or sexual images taken before age 18 from being shared on participating platforms.[^4]
 
-## What are the best practices to limit the negative impact of screens and social networks on children?
+## When to get help
 
-### Parental control and screen time management
+- **School:** if classmates are involved, or if your child is afraid to go to school.
+- **Police:** for threats of violence, sexual images of a child, demands for money, or an adult trying to meet your child.
+- **Doctor or psychologist:** if your child seems very sad, anxious or withdrawn for more than a couple of weeks.
 
-Using parental controls and setting screen time limits are effective measures to regulate children’s exposure to screens.
+If your child talks about hurting themselves or not wanting to be alive, get help today. Stay with them and use our [help page](/pages/help), which lists emergency and support services in your country.
 
-### The importance of media and cybersecurity education
+## Try this offline
 
-Teaching children about media and cybersecurity is important to help them navigate the digital environment safely.
+**The "what would you do if...?" game** (15 minutes, ages 8 to 15, you need nothing)
 
-### Promoting physical and social activities outside of screens
+1. At dinner or in the car, take turns asking "What would you do if...?" questions, for example: "someone posts a mean photo of a friend", "a stranger in a game offers you free credits", "someone says they will share a photo unless you pay".
+2. Let your child answer first. Praise good ideas.
+3. Add anything they missed: screenshot, don't reply, block, report, tell a trusted adult.
+4. End by naming three adults they could tell.
 
-Encouraging children to participate in physical and social activities can help reduce their dependence on screens and improve their overall well-being. It also helps develop their social and interpersonal skills.
+Printable: a "Who I can tell" card with space for trusted adults' names will soon be in CuroSee's printables. A small handwritten card in their bag or wallet works just as well.
 
-### Advice to promote healthy use of screens and social networks
+For more on online life at this age, see our guide to [screens in middle school](/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite) and our article on [screens and self-esteem](/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants). The American Academy of Pediatrics (AAP, 2026) encourages regular, open conversations about online life, rather than limits alone.[^5]
 
-It is the parents’ responsibility to guide their children toward responsible and balanced use of screens. To do this, they should emphasize quality rather than quantity of time spent online.
+This article is general information, not medical or legal advice. If you are worried about your child, talk to your doctor, the school or a qualified professional.
 
-### The involvement of teachers and health professionals in raising awareness of the risks
-
-Teachers and health professionals also play a key role in raising awareness of the dangers of screens and social networks. Their support will be valuable to families.
-
-## What are the recommendations regarding the appropriate age for screen exposure and social network use?
-
-### Challenges related to early screen use in children
-
-The World Health Organization (2019) recommends limiting screen time for children under 5 years old[^6]. Before age 3, it is advised to avoid screens completely, while between 3 and 6 years old, a few minutes per day are tolerable, with a preference for zero screen time.
-
-Between 6 and 9 years old, exposure should be limited to one hour per day, mainly for educational purposes, and parents should monitor and limit this use, favoring human interaction during or around these sessions.
-
-### Screens and their effects on the development of young exposed children
-
-Young children are particularly vulnerable to the negative effects of screens. They are easily liable to find themselves helpless in the face of various threats.
-
-### Safety and ethical standards regarding minimum age for social networks for children
-
-It is essential to respect safety and ethical standards regarding the minimum age for a child’s use of a social network. The recommended minimum age varies by platform and legislation, but it is generally set at 13 years. However, it is important to note that the minimum age may vary depending on the specific laws of each country.
-
-### The need to regulate children’s and adolescents’ access to online content
-
-Regulations are needed to protect children and adolescents from inappropriate content on the web or on a social network, and from risks related to online video games.
-
-For preadolescents aged 9 to 12, the use of educational screens without Internet is recommended, always under adult supervision, while balancing screen time with other activities. For adolescents aged 12 to 16, limited Internet access is possible, but always under adult control. Finally, for young people aged 16 to 18, greater freedom of Internet access is granted, without the need for constant adult supervision, favoring educational and informational use to support their learning.
-
-### The importance of raising awareness among parents and educators about the impact of screens on young people
-
-It is important to inform parents and educators about the effects of screens on children and to actively involve them in managing their use.
-
-## What are the latest scientific studies on the impact of screens and social networks on children?
-
-### Analyses of trends in screen and social network use among young people
-
-Recent studies analyze trends in screen and social network use among young people and their impacts on development. They also shed light on the long-term effects of this digital exposure.
-
-### Recommendations from experts on public health and children’s well-being
-
-Public health experts recommend various strategies to minimize the negative impacts of screens on children’s well-being. This always involves limiting their exposure time.
-
-### Evolution of practices and policies aimed at protecting the health of children exposed to screens and social networks
-
-Policies and practices are evolving to better protect children’s health in an increasingly digitized world.
-
-## In conclusion,
-
-It is imperative to understand and manage the impact of screens and social networks on our children. By adopting prevention and education strategies, we can help them navigate this digital universe in a healthy and safe way.
-
-Disclaimer
-
-This article is for informational purposes and does not replace the advice of a health professional.
-
-## Sources
-
-- [University of California (2019). Screen time and its effect on children’s brain development.](https://www.mdpi.com/2414-4088/7/5/52)
-
-[^1]: [Twenge, J. M., & Campbell, W. K. (2018). Increases in depressive symptoms, suicide-related outcomes, and suicide rates among U.S. adolescents after 2010 and links to increased new media screen time. _Clinical Psychological Science_.](https://journals.sagepub.com/doi/full/10.1177/2167702617723376)
-
-[^2]: [Smith, P. K., et al. (2019). Cyberbullying: Its nature and impact in secondary school pupils. _Journal of Child Psychology and Psychiatry_.](https://pubmed.ncbi.nlm.nih.gov/18363945/)
-
-[^3]: [Stanford University (2020). Gaming disorder and effects of gaming on health.](https://pubmed.ncbi.nlm.nih.gov/18363945/)
-
-[^4]: [American Academy of Pediatrics (2018). Media and Young Minds.](https://pubmed.ncbi.nlm.nih.gov/27940793/)
-
-[^6]: [World Health Organization (2019). Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age.](https://www.who.int/publications/i/item/9789241550536)
+[^1]: UNICEF. Cyberbullying: What is it and how to stop it. https://www.unicef.org/end-violence/how-to-stop-cyberbullying
+[^2]: WHO Regional Office for Europe (2024). One in six school-aged children experiences cyberbullying, finds new WHO/Europe study (27 March 2024), about *A focus on adolescent peer violence and bullying in Europe, central Asia and Canada. Health Behaviour in School-aged Children international report from the 2021/2022 survey. Volume 2*. https://www.who.int/europe/news/item/27-03-2024-one-in-six-school-aged-children-experiences-cyberbullying--finds-new-who-europe-study and https://www.who.int/europe/publications/i/item/9789289060929
+[^3]: National Center for Missing & Exploited Children (NCMEC). Sextortion. https://www.missingkids.org/theissues/sextortion
+[^4]: National Center for Missing & Exploited Children (NCMEC). Take It Down. https://takeitdown.ncmec.org/
+[^5]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320

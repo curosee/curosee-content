@@ -1,144 +1,119 @@
 ---
 translationKey: reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants
-title: "Réseau social et écran : les risques liés aux écrans pour les enfants"
-description: Réseau social et écran font désormais partie intégrante de notre vie moderne. L’ère numérique a transformé notre façon de vivre, d’apprendre et de communiquer.
+title: "Cyberharcèlement et risques en ligne\_: comment protéger votre enfant"
+seo:
+  title: "Cyberharcèlement : comment protéger votre enfant"
+description: Si votre enfant est harcelé ou menacé en ligne, restez calme, gardez les preuves et ne confisquez pas son téléphone. Que faire dans les 24 premières heures.
 date: "2023-12-18"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
-image: /media/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants/cover.webp
-imageAlt: "Réseau social et écran : les risques liés aux écrans pour les enfants"
+image: /media/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants/phone-charging-on-laptop.webp
+imageAlt: Un smartphone rempli d'applications est posé en charge sur le clavier d'un ordinateur portable.
 imageCredit: Szabo Viktor / Unsplash
-sourceLocale: fr
+faq:
+  - q: "Faut-il contacter les parents de l'autre enfant\_?"
+    a: Parfois cela aide, mais cela peut aussi aggraver les choses. Si les enfants sont dans le même établissement, il est généralement plus sûr de passer d'abord par l'école, avec vos preuves. Si vous connaissez bien l'autre famille et que vous êtes calme, un message court et factuel peut fonctionner. Décrivez ce qui s'est passé, sans accuser, et demandez de l'aide pour que cela cesse.
+  - q: "Mon enfant doit-il supprimer son compte\_?"
+    a: Pas tout de suite. Supprimer un compte peut aussi effacer les preuves dont vous aurez peut-être besoin. Faites d'abord des captures d'écran, puis bloquez et signalez les personnes en cause, et renforcez les paramètres de confidentialité. Plus tard, votre enfant pourra choisir de faire une pause ou de fermer le compte. Laissez-le participer à la décision, pour que cela ne ressemble pas à une punition.
+  - q: "Quand faut-il porter plainte auprès de la police\_?"
+    a: Signalez les faits à la police en cas de menaces de violence, si quelqu'un diffuse ou demande des images sexuelles d'un enfant, si quelqu'un réclame de l'argent ou d'autres images, ou si un adulte cherche à rencontrer votre enfant. Gardez tous les messages et pseudos, et ne payez pas, ne répondez pas. Pour les autres formes de harcèlement, commencez par les outils de signalement de l'appli et par l'école.
+sourceLocale: en
 translation:
-  status: source
-draft: false
+  status: machine
+  sourceHash: 99802935b34197b8
+draft: true
+draftReason: Rewritten safety piece (bullying, sextortion, self-harm signpost; TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
   wpId: 578
   wpUrl: https://cms.curosee.com/articles/screen-exposure/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants/
 ---
 
-Réseau social et écran font désormais partie intégrante de notre vie moderne. L’ère numérique a transformé notre façon de vivre, d’apprendre et de communiquer. Cependant, cette révolution a aussi ses revers, surtout pour nos enfants. Cet article traite des dangers liés à l’utilisation des écrans par les enfants et les adolescents ainsi que du rôle prépondérant des réseaux sociaux. Il propose également des stratégies pour les protéger.
+Si votre enfant est harcelé ou menacé en ligne, les premiers gestes sont simples. Restez calme et écoutez-le, pour qu'il continue à vous parler. Gardez les preuves avec des captures d'écran avant que quoi que ce soit ne soit effacé. Ne le punissez pas en lui retirant son téléphone : beaucoup d'enfants cachent leurs problèmes justement par peur de cela. Ensuite, bloquez, signalez et, si besoin, impliquez l'école.
 
-## Quels sont les dangers des écrans pour les enfants et les ados?
+## À retenir
 
-### Les effets néfastes des écrans sur la santé mentale
+- Environ 1 jeune adolescent sur 6 en Europe, en Asie centrale et au Canada dit avoir été cyberharcelé.
+- Votre réaction calme décide s'il vous en parlera la prochaine fois.
+- Gardez les preuves, bloquez et signalez ; ne répondez pas et ne ripostez pas.
+- Si quelqu'un demande des images sexuelles ou réclame de l'argent : ne payez pas, n'effacez rien, signalez.
+- Si votre enfant semble très mal ou parle de se faire du mal, demandez de l'aide le jour même.
 
-Une étude de l’Université de San Diego (2018) a révélé une corrélation entre l’utilisation accrue des écrans et une augmentation des symptômes de dépression et d’anxiété chez les adolescents (Twenge et Campbell, 2018)[^1].
+## Qu'est-ce que le cyberharcèlement, et est-ce fréquent ?
 
-### Corrélation entre réseau social et cyberharcèlement
+Le cyberharcèlement, c'est du harcèlement par téléphone, applis, jeux ou réseaux sociaux. L'UNICEF le décrit comme un comportement répété qui vise à effrayer, mettre en colère ou humilier quelqu'un.[^1] Cela peut prendre la forme de messages blessants, de photos gênantes partagées sans accord, de faux comptes ou d'une exclusion volontaire de groupes de discussion.
 
-Selon une étude publiée dans le _Journal of Child Psychology and Psychiatry_ (2019), environ 36% des adolescents ont été victimes de cyberharcèlement, entraînant des conséquences psychologiques graves (Smith et al., 2019)[^2]. Cela met en lumière la nécessité de comprendre et de gérer l’impact des technologies numériques sur la santé mentale des jeunes.
+C'est fréquent. Dans une enquête de 2021-2022 auprès de plus de 279 000 jeunes de 11, 13 et 15 ans dans 44 pays, environ 1 sur 6 (15 %) a dit avoir été cyberharcelé, une hausse par rapport à 2018.[^2] Environ 1 sur 8 (12 %) a dit avoir cyberharcelé quelqu'un.
 
-### Les risques d’addiction aux réseaux sociaux et aux jeux vidéo
+Le harcèlement en ligne peut donner l'impression de suivre l'enfant partout, jusque dans sa chambre. C'est pourquoi une réaction rapide et calme compte.
 
-L’Université de Stanford (2020) a mis en évidence que l’utilisation excessive des réseaux sociaux et des jeux vidéo peut entraîner des comportements addictifs chez les jeunes[^3]. Une utilisation équilibrée et contrôlée de ces technologies s’avère alors nécessaire pour préserver la santé mentale et le bien-être des adolescents. de nos jours, il est courant de partager ses pensées et ses expériences sur un réseau social.
+## Quels signes peuvent m'alerter ?
 
-### Les problèmes de surexposition aux écrans
+Les enfants ne disent pas toujours ce qui se passe. Vous remarquerez peut-être que votre enfant :
 
-La surexposition aux écrans peut entraîner des troubles du sommeil, une baisse de l’activité physique et des problèmes de vision, comme le souligne une étude de l’American Academy of Pediatrics (2018)[^4]. En outre, cette surconsommation des tablettes et autres appareils, peut également affecter négativement les compétences sociales et le développement émotionnel des enfants.
+- sursaute ou se crispe quand un message arrive, ou arrête soudain d'utiliser un appareil ;
+- cache son écran ou supprime des applis ;
+- ne veut plus aller à l'école ou à ses activités ;
+- dort mal, ou se plaint de maux de tête ou de ventre ;
+- s'éloigne de ses amis ou de sa famille, ou perd l'intérêt pour ce qu'il aimait.
 
-## Comment l’utilisation des réseaux sociaux et des écrans affecte-t-elle la santé des enfants?
+Ces signes peuvent avoir d'autres causes. Un simple « Tu as l'air un peu triste ces temps-ci. Il se passe quelque chose, en ligne ou à l'école ? » ouvre la porte.
 
-### Les impacts sur la santé mentale des enfants et des adolescents
+## Que faire dans les 24 premières heures ?
 
-L’utilisation intensive des écrans et d’un réseau social peut avoir des effets négatifs sur la santé mentale des jeunes. Des études ont également montré une augmentation des cas de troubles du sommeil chez les enfants et adolescents qui passent beaucoup de temps devant les écrans (Twenge et Campbell, 2018)[^1].
+1. **Écoutez-le et remerciez-le de vous en parler.** Dites clairement que ce n'est pas sa faute.
+2. **Laissez-lui son téléphone.** Le confisquer ressemble à une punition et peut le couper des amis qui le soutiennent.
+3. **Gardez les preuves.** Faites des captures d'écran qui montrent les messages, les pseudos, les dates et les heures. Rangez-les en lieu sûr.
+4. **Ne répondez pas, ne ripostez pas.** Répondre aggrave généralement les choses.
+5. **Bloquez et signalez.** Utilisez les outils de signalement de l'appli ou du jeu. Notre article sur [le contrôle parental et les réglages de sécurité](/articles/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite) montre où les trouver.
+6. **Prévenez l'école** si des camarades sont impliqués. Apportez vos captures d'écran.
+7. **Décidez d'un plan ensemble** et prenez des nouvelles chaque jour pendant la semaine suivante.
 
-### Les conséquences de l’exposition prolongée aux écrans
+## Et si c'est mon enfant qui a harcelé ?
 
-Une exposition prolongée aux écrans peut entraîner une diminution de l’activité physique, ce qui augmente le risque d’obésité chez les enfants. De plus, cela peut affecter négativement leur développement cognitif (American Academy of Pediatrics, 2018)[^4]. L’exposition prolongée aux écrans peut affecter le développement cérébral, la santé mentale et le bien-être physique des enfants.
+C'est dur à entendre, mais c'est une occasion d'apprendre. Restez calme et cherchez à comprendre ce qui s'est passé, sans étiquette comme « harceleur ». Demandez-lui ce que l'autre enfant a pu ressentir. Aidez-le à réparer, par exemple en supprimant les publications et en s'excusant. Liez toute conséquence au comportement, comme un usage de l'appli sous supervision pendant un temps.
 
-### Les dangers du cyberharcèlement et de l’addiction aux réseaux sociaux
+Cherchez ce qu'il y a derrière. La pression du groupe, la colère ou le fait d'avoir été harcelé soi-même peuvent jouer. Si cela se répète, parlez-en à l'école ou à un professionnel.
 
-Le cyberharcèlement est un risque majeur associé à l’utilisation d’un réseau social, pouvant entraîner des conséquences psychologiques graves chez les jeunes victimes (Smith et al., 2019)[^2]. De plus, l’addiction aux réseaux sociaux et aux jeux vidéo est devenue une préoccupation croissante.
+## Et les inconnus, la manipulation en ligne et la sextorsion ?
 
-### Les risques liés à la surexposition aux écrans et aux réseaux sociaux
+La plupart des personnes que votre enfant rencontre en ligne sont bien qui elles disent être, mais quelques adultes cherchent à piéger des enfants. Utilisez des mots simples avec votre enfant.
 
-La surexposition aux écrans et à un réseau social peut entraîner une surcharge d’informations et une diminution des interactions sociales réelles. Cela peut affecter le développement émotionnel des enfants. En outre, cela peut conduire à une dépendance aux écrans, avec les effets négatifs que cela implique.
+- **La manipulation en ligne (grooming)**, c'est quand quelqu'un gagne la confiance d'un enfant sur Internet dans le but de lui nuire. Signes d'alerte : demander des secrets, offrir des cadeaux ou des crédits de jeu, demander des photos, ou déplacer vite la conversation vers une appli privée.[^3]
+- **La sextorsion**, c'est quand quelqu'un menace de diffuser une image sexuelle d'un enfant si celui-ci n'envoie pas d'autres images ou ne paie pas. Les adolescents garçons sont souvent visés pour de l'argent.[^3]
 
-### Les mesures de protection pour préserver la santé des enfants et des adolescents
+Dites à votre enfant, avant que quoi que ce soit n'arrive : « Si un jour quelqu'un te menace en ligne, viens me voir. Tu n'auras pas d'ennuis. » Si cela arrive :
 
-Les adultes doivent établir des règles claires sur l’utilisation des écrans et de promouvoir des activités hors écran pour le bien des enfants.
+1. **Ne payez pas** et n'envoyez plus rien. Payer arrête rarement les menaces.
+2. **N'effacez pas** les messages ni le compte. Gardez-les comme preuves.
+3. **Bloquez et signalez** le compte sur la plateforme, et signalez-le à la police.
+4. **Demandez le retrait.** Le service Take It Down, géré par le National Center for Missing & Exploited Children (États-Unis), est gratuit et peut aider à empêcher la diffusion, sur les plateformes participantes, d'images intimes prises avant 18 ans.[^4]
 
-## Quelles sont les meilleures pratiques pour limiter l’impact négatif des écrans et des réseaux sociaux sur les enfants?
+## Quand demander de l'aide
 
-### Le contrôle parental et la gestion du temps d’écran
+- **L'école :** si des camarades sont impliqués, ou si votre enfant a peur d'y aller.
+- **La police :** en cas de menaces de violence, d'images sexuelles d'un enfant, de demandes d'argent, ou si un adulte cherche à rencontrer votre enfant.
+- **Un médecin ou un psychologue :** si votre enfant semble très triste, anxieux ou replié sur lui depuis plus de deux semaines.
 
-L’utilisation de contrôles parentaux et la mise en place de limites de temps d’écran sont des mesures efficaces pour réguler l’exposition des enfants aux écrans.
+Si votre enfant parle de se faire du mal ou de ne plus vouloir vivre, demandez de l'aide aujourd'hui. Restez avec lui et consultez notre [page d'aide](/pages/help), qui indique les services d'urgence et de soutien de votre pays.
 
-### L’importance de l’éducation aux médias et à la cyber-sécurité
+## À essayer hors écran
 
-Éduquer les enfants aux médias et à la cyber-sécurité est important pour les aider à naviguer en toute sécurité dans l’environnement numérique.
+**Le jeu du « Que ferais-tu si… ? »** (15 minutes, de 8 à 15 ans, aucun matériel)
 
-### La promotion des activités physiques et sociales en dehors des écrans
+1. À table ou en voiture, posez-vous à tour de rôle des questions « Que ferais-tu si… ? », par exemple : « quelqu'un publie une photo moqueuse d'un ami », « un inconnu dans un jeu t'offre des crédits gratuits », « quelqu'un dit qu'il va partager une photo si tu ne paies pas ».
+2. Laissez votre enfant répondre en premier. Félicitez les bonnes idées.
+3. Ajoutez ce qui manque : capture d'écran, ne pas répondre, bloquer, signaler, en parler à un adulte de confiance.
+4. Terminez en nommant trois adultes à qui il pourrait en parler.
 
-Encourager les enfants à participer à des activités physiques et sociales peut aider à réduire leur dépendance aux écrans et à améliorer leur bien-être global. Cela aide égalemnt à développer leurs compétences sociales et humaines.
+Fiche à imprimer : une carte « À qui je peux en parler », avec de la place pour noter les noms d'adultes de confiance, sera bientôt disponible dans les fiches à imprimer de CuroSee. Une petite carte écrite à la main dans son sac ou son portefeuille fait très bien l'affaire.
 
-### Les conseils pour promouvoir un usage sain des écrans et des réseaux sociaux
+Pour en savoir plus sur la vie en ligne à cet âge, lisez notre guide [les écrans au collège](/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite) et notre article sur [les écrans et l'estime de soi](/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants). L'Académie américaine de pédiatrie (AAP, 2026) encourage des conversations régulières et ouvertes sur la vie en ligne, plutôt que des limites seules.[^5]
 
-Il incombe aux parents de guider leurs enfants vers un usage responsable et équilibré des écrans. Pour ce faire, ils devraient en mettre l’accent sur la qualité plutôt que sur la quantité du temps passé en ligne.
+Cet article donne des informations générales et ne remplace pas un avis médical ou juridique. Si vous vous inquiétez pour votre enfant, parlez-en à votre médecin, à l'école ou à un professionnel qualifié.
 
-### L’implication des enseignants et des professionnels de la santé dans la sensibilisation aux risques
-
-Les enseignants et les professionnels de la santé jouent aussi un rôle clé dans la sensibilisation aux dangers des écrans et des réseaux sociaux. Leur soutien sera précieux aux familles.
-
-## Quelles sont les recommandations concernant l’âge approprié pour l’exposition aux écrans et l’utilisation des réseaux sociaux?
-
-### Les défis liés à l’utilisation précoce des écrans chez les enfants
-
-L’Organisation Mondiale de la Santé (2019) recommande de limiter le temps d’écran pour les enfants de moins de 5 ans[^6]. Avant 3 ans, il est conseillé d’éviter complètement les écrans, tandis qu’entre 3 et 6 ans, quelques minutes par jour sont tolérables, avec une préférence pour le zéro écran.
-
-Entre 6 et 9 ans, l’exposition doit être limitée à une heure par jour, principalement à des fins éducatives, et les parents doivent surveiller et limiter cette utilisation, en favorisant l’interaction humaine pendant ou autour de ces sessions.
-
-### Les écrans et leurs effets sur le développement des jeunes enfants exposés
-
-Les jeunes enfants sont particulièrement vulnérables aux effets négatifs des écrans. Ils sont facilement susceptibles de se retrouver démunis face aux différentes menaces.
-
-### Les normes de sécurité et d’éthique concernant l’âge minimum pour les réseaux sociaux pour les enfants
-
-Il est essentiel de respecter les normes de sécurité et d’éthique en matière d’âge minimum pour l’utilisation d’un réseau social par les enfants. L’âge minimum recommandé varie selon les plateformes et les législations, mais il est généralement fixé à 13 ans. Cependant, il est important de noter que l’âge minimum peut varier en fonction des lois spécifiques de chaque pays.
-
-### La nécessité de réglementer l’accès des enfants et des adolescents aux contenus en ligne
-
-Des réglementations sont nécessaires pour protéger les enfants et les adolescents des contenus inappropriés sur le web ou sur un réseau social, et des risques liés aux jeux vidéo en ligne.
-
-Pour les préadolescents de 9 à 12 ans, l’utilisation d’écrans éducatifs sans Internet est recommandée, toujours sous la supervision d’un adulte, tout en équilibrant le temps d’écran avec d’autres activités. Chez les adolescents de 12 à 16 ans, un accès limité à Internet est possible, mais toujours sous contrôle adulte. Enfin, pour les jeunes de 16 à 18 ans, une plus grande liberté d’accès à Internet est accordée, sans la nécessité d’une supervision adulte constante, en privilégiant une utilisation éducative et informative pour soutenir leur apprentissage.
-
-### L’importance de sensibiliser les parents et les éducateurs à l’impact des écrans sur les jeunes
-
-Il est important d’informer les parents et les éducateurs sur les effets des écrans sur les enfants et de les impliquer activement dans la gestion de leur utilisation.
-
-## Quelles sont les dernières études scientifiques sur l’impact des écrans et des réseaux sociaux sur les enfants?
-
-### Les analyses des tendances d’utilisation des écrans et des réseaux sociaux chez les jeunes
-
-Les études récentes analysent les tendances d’utilisation des écrans et des réseaux sociaux chez les jeunes et leurs impacts sur leur développement. Elles mettent également en lumière les effets à long terme de cette exposition numérique.
-
-### Les recommandations des experts en matière de santé publique et de bien-être des enfants
-
-Les experts en santé publique recommandent différentes stratégies pour minimiser les impacts négatifs des écrans sur le bien-être des enfants. Cela passe toujours par une limitation de leur temps d’exposition.
-
-### Evolution des pratiques et des politiques visant à protéger la santé des enfants exposés aux écrans et aux réseaux sociaux
-
-Les politiques et les pratiques évoluent pour mieux protéger la santé des enfants dans un monde de plus en plus numérisé.
-
-## En conclusion,
-
-Il est impératif de comprendre et de gérer l’impact des écrans et des réseaux sociaux sur nos enfants. En adoptant des stratégies de prévention et d’éducation, nous pouvons les aider à naviguer dans cet univers numérique de manière saine et sécurisée.
-
-Disclaimer
-
-Cet article est à but informatif et ne remplace pas les conseils d’un professionnel de la santé.
-
-## Sources
-
-- [Université de Californie (2019). Screen time and its effect on children’s brain development.](https://www.mdpi.com/2414-4088/7/5/52)
-
-[^1]: [Twenge, J. M., & Campbell, W. K. (2018). Increases in depressive symptoms, suicide-related outcomes, and suicide rates among U.S. adolescents after 2010 and links to increased new media screen time. _Clinical Psychological Science_.](https://journals.sagepub.com/doi/full/10.1177/2167702617723376)
-
-[^2]: [Smith, P. K., et al. (2019). Cyberbullying: Its nature and impact in secondary school pupils. _Journal of Child Psychology and Psychiatry_.](https://pubmed.ncbi.nlm.nih.gov/18363945/)
-
-[^3]: [Stanford University (2020). Gaming disorder and effects of gaming on health.](https://pubmed.ncbi.nlm.nih.gov/18363945/)
-
-[^4]: [American Academy of Pediatrics (2018). Media and Young Minds.](https://pubmed.ncbi.nlm.nih.gov/27940793/)
-
-[^6]: [Organisation Mondiale de la Santé (2019). Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age.](https://www.who.int/publications/i/item/9789241550536)
+[^1]: UNICEF. Cyberbullying: What is it and how to stop it. https://www.unicef.org/end-violence/how-to-stop-cyberbullying
+[^2]: WHO Regional Office for Europe (2024). One in six school-aged children experiences cyberbullying, finds new WHO/Europe study (27 March 2024), about *A focus on adolescent peer violence and bullying in Europe, central Asia and Canada. Health Behaviour in School-aged Children international report from the 2021/2022 survey. Volume 2*. https://www.who.int/europe/news/item/27-03-2024-one-in-six-school-aged-children-experiences-cyberbullying--finds-new-who-europe-study and https://www.who.int/europe/publications/i/item/9789289060929
+[^3]: National Center for Missing & Exploited Children (NCMEC). Sextortion. https://www.missingkids.org/theissues/sextortion
+[^4]: National Center for Missing & Exploited Children (NCMEC). Take It Down. https://takeitdown.ncmec.org/
+[^5]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
