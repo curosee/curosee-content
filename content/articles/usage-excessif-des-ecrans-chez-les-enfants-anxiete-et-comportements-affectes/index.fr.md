@@ -1,139 +1,125 @@
 ---
 translationKey: usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes
-title: "Usage excessif des écrans chez les enfants : anxiété et comportements affectés"
-description: Une surexposition aux écrans peut être source d’anxiété chez les enfants.
+title: "Écrans, anxiété et déprime chez les enfants et les ados\_: ce qui aide"
+description: "La recherche trouve un lien faible entre écrans et anxiété ou déprime, et il va dans les deux sens. Sommeil, mouvement et relations\_: voilà par où commencer."
 date: "2023-12-06"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
-image: /media/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/cover.webp
-imageAlt: "Usage excessif des écrans chez les enfants : anxiété et comportements affectés"
+image: /media/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/two-people-laptops-kitchen-table.webp
+imageAlt: Deux personnes travaillent sur des ordinateurs portables à une table de cuisine, sur une photo en noir et blanc.
 imageCredit: Alexander Grey / Unsplash
-sourceLocale: fr
+faq:
+  - q: "Mon ado doit-il supprimer ses réseaux sociaux s'il semble anxieux\_?"
+    a: "Pas forcément. Pour certains ados, une pause aide\_; pour d'autres, les réseaux sociaux sont un lien essentiel avec leurs amis. Commencez par demander ce que chaque appli lui fait ressentir, puis ajustez ensemble\_: couper les notifications, ne plus suivre les comptes qui le font se sentir mal, garder le téléphone hors de la chambre la nuit. Si l'anxiété dure ou s'aggrave, consultez un professionnel."
+  - q: "Le «\_doomscrolling\_» est-il le signe que quelque chose ne va pas\_?"
+    a: "Cela peut l'être. Beaucoup de gens font défiler davantage quand ils se sentent inquiets, seuls ou abattus, et ce défilement peut ensuite les faire se sentir encore moins bien. Ce n'est pas un diagnostic, mais cela mérite une question douce\_: «\_J'ai remarqué que tu es souvent sur ton téléphone tard le soir. Comment tu vas\_?\_» Regardez le sommeil et l'humeur, pas seulement les minutes."
+  - q: "Les amis en ligne peuvent-ils aider un enfant anxieux\_?"
+    a: "Oui. Les amis en ligne peuvent apporter un vrai soutien, surtout aux enfants qui se sentent différents ou isolés là où ils vivent. Le but n'est pas de les supprimer mais de garder un équilibre\_: du temps en face à face, des paramètres de confidentialité sûrs et une porte ouverte pour que votre enfant puisse vous dire si quelque chose en ligne le met mal à l'aise."
+sourceLocale: en
 translation:
-  status: source
-draft: false
+  status: machine
+  sourceHash: 9735b826f4056e2b
+draft: true
+draftReason: "YMYL mental-health piece rewritten in TASK-024: needs a human (qualified) review of the source and translations, or explicit owner approval of machine translations, before publishing."
+aliases:
+  - /articles/les-dangers-de-la-depression-causee-par-lusage-des-ecrans-chez-les-enfants
 legacy:
   wpId: 496
   wpUrl: https://cms.curosee.com/articles/screen-exposure/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/
-aliases:
-  - /articles/les-dangers-de-la-depression-causee-par-lusage-des-ecrans-chez-les-enfants
 ---
 
-Une surexposition aux écrans peut être source d’anxiété chez les enfants. En effet, tablettes et autres appareils sont devenus omniprésents dans notre vie quotidienne, avec les effets négatifs que cela implique. En outre, un usage excessif peut entraîner divers problèmes de santé, y compris des troubles comportementaux et de l’anxiété. Dans cet article, nous décortiquerons les dangers associés à une exposition excessive aux écrans et les mesures que les parents peuvent prendre pour protéger leurs enfants[^1].
+Les études trouvent un lien entre l'usage des écrans et l'anxiété ou la déprime chez les enfants et les ados, mais il est en général faible et il va dans les deux sens : les écrans peuvent nourrir l'inquiétude, et les enfants inquiets ou abattus se tournent souvent vers les écrans. Les changements qui aident le plus ne concernent souvent pas les écrans : mieux dormir, bouger chaque jour et passer du temps avec les autres.
 
-## Exposition abusive aux écrans et troubles comportementaux chez les enfants
+## À retenir
 
-Les enfants sont particulièrement vulnérables aux effets néfastes des écrans. Une exposition prolongée est susceptible de causer des troubles du comportement, tels que l’irritabilité, l’agressivité et des problèmes d’attention[^2].
+- Le lien entre écrans et anxiété ou déprime est réel mais faible, et il fonctionne dans les deux sens.
+- Les écrans peuvent empiéter sur le sommeil, le mouvement et le temps entre amis, qui protègent tous le moral.
+- Un enfant anxieux ou abattu peut utiliser davantage les écrans pour faire face : un usage intense peut être un signal, pas seulement une cause.
+- Commencez par le sommeil, le mouvement et les relations avant de réduire le temps d'écran.
+- Si la déprime dure plus de deux semaines, ou si votre enfant parle de se faire du mal, demandez de l'aide.
 
-## Écrans et enfants : des impacts physiques et comportementaux
+## Les écrans causent-ils l'anxiété et la dépression chez l'enfant ?
 
-Les écrans peuvent avoir des effets négatifs sur le développement global des enfants. Une surexposition impactera ainsi à la fois leur bien-être physique et mental. Les problèmes physiques comprennent la fatigue oculaire, tandis que les impacts comportementaux peuvent inclure des troubles du sommeil et de l’anxiété[^3].
+Les meilleures données disent que les écrans sont une petite pièce d'un tableau plus large, pas la cause principale.
 
-## Prévenir les effets des écrans : les gestes à adopter
+- Une synthèse de 2025 portant sur 117 études longitudinales et plus de 290 000 enfants a trouvé de petits effets dans les deux sens. L'usage des écrans prédisait des difficultés émotionnelles et sociales plus tard, et ces difficultés prédisaient plus d'écrans ensuite. Les liens étaient plus forts pour les jeux vidéo que pour les autres usages.[^1]
+- Une synthèse de 2022 portant sur 87 études chez des enfants de 12 ans et moins a trouvé de petits liens entre plus de temps d'écran et plus d'anxiété ou de tristesse, et des liens un peu plus nets avec l'agitation et les comportements d'opposition.[^2]
+- Une grande analyse de 2019 portant sur plus de 355 000 adolescents a montré que l'usage du numérique expliquait au plus 0,4 % des différences de bien-être.[^3]
+- En 2024, les Académies nationales des sciences des États-Unis ont conclu que la recherche ne montre pas que les réseaux sociaux modifient la santé des ados à l'échelle de toute la population. Elles ajoutent que certains jeunes peuvent tout de même en souffrir et qu'il faut agir sur la conception et la sécurité.[^4]
 
-Il est du devoir des adultes de mettre en place des règles d’utilisation des écrans et d’encourager les activités hors écran. Les parents ont également la possibilité d’utiliser des applications de contrôle parental pour surveiller et limiter le temps passé devant les écrans. Il faudrait aussi encourager des pauses régulières et veiller à une bonne posture pour éviter la fatigue oculaire et les maux de tête.
+Faible en moyenne ne veut pas dire faible pour chaque enfant. Certains enfants sont plus sensibles, et le type de contenu et le moment de la journée comptent.
 
-### Quelles règles adopter pour les 0 à 9 ans ?
+## Comment les écrans peuvent-ils nourrir l'inquiétude, et l'inquiétude nourrir les écrans ?
 
-Néanmoins, la meilleure recommandation reste la suivante. Il est conseillé aux jeunes parents de proscrire tout accès aux écrans pour les enfants de moins de 3 ans[^4]. De 3 à 6 ans, une exposition très limitée de quelques minutes et occasionnelle est acceptable, bien que l’absence d’écran soit préférable. Pour les 6-9 ans, le temps d’écran doit être restreint à une heure quotidienne, à des fins éducatives et sous la surveillance d’un adulte.
+Cela fonctionne souvent comme une boucle.
 
-### Quelles recommandations pour les 9 à 18 ans ?
+**Les écrans peuvent nourrir l'inquiétude quand ils :**
+- retardent le coucher ou réveillent l'enfant avec des notifications ;
+- remplacent le mouvement, le jeu dehors et le temps entre amis ;
+- exposent l'enfant à des actualités pénibles, à la comparaison ou à des commentaires blessants ;
+- rendent l'arrêt difficile, avec des fils sans fin et la lecture automatique.
 
-Les enfants de 9 à 12 ans peuvent utiliser des écrans éducatifs sans accès à Internet, toujours sous la supervision d’un adulte. Entre 12 et 16 ans, un accès contrôlé à Internet est permis en présence d’un adulte. Enfin, de 16 à 18 ans, les adolescents peuvent bénéficier d’une plus grande liberté d’accès à Internet, à condition que l’utilisation reste éducative et informative, même si la surveillance adulte constante n’est plus nécessaire.
+**L'inquiétude peut nourrir les écrans quand :**
+- l'enfant fait défiler ou joue pour échapper à des émotions difficiles ;
+- les situations sociales sont pénibles, si bien que le contact en ligne paraît plus sûr ;
+- le sommeil est mauvais, et le téléphone remplit la nuit.
 
-## Trop d’écrans, des effets délétères sur la santé ?
+Un usage intense peut donc signaler autre chose. Cela vaut la peine d'en parler avec bienveillance, et pas seulement de poser une limite.
 
-Une exposition excessive aux écrans est susceptible d’avoir des conséquences graves sur la santé, sur les résultats scolaires. Elle peut aussi impacter sur la personnalité et le comportement des plus jeunes.
+## Que changer en premier ?
 
-## Écrans et lumière bleue, attention danger !
+Commencez par trois choses qui protègent le moral de tous.
 
-La lumière bleue émise par les écrans risque de perturber le rythme circadien et contribuer à des troubles du sommeil. Il est recommandé d’utiliser des filtres de lumière bleue et de limiter l’utilisation des écrans avant le coucher.
+1. **Le sommeil.** Téléphones et tablettes se rechargent hors de la chambre la nuit, et l'heure avant le coucher est sans écran. Notre article sur [les écrans et le sommeil](/articles/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant) explique pourquoi.
+2. **Le mouvement.** Un peu de jeu actif ou d'exercice chaque jour, idéalement dehors. Pas besoin de sport : une marche ou une danse comptent.
+3. **Les relations.** Du temps régulier avec les amis et la famille, en face à face. Des repas ensemble sans téléphone sont un début simple.
 
-## Écrans : des problèmes d’endormissement ?
+Regardez ensuite les contenus ensemble. Quelles applis ou quels comptes laissent votre enfant moins bien ? Nos articles sur [le FOMO et la pression d'être toujours connecté](/articles/stress-et-reseaux-sociaux-un-lien-complexe) et sur [les écrans et l'estime de soi](/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants) peuvent aider à en parler.
 
-Les enfants qui passent trop de temps devant les écrans sont susceptibles d’éprouver des difficultés à s’endormir et à maintenir un sommeil de qualité[^5]. En outre, avant le coucher cela peut retarder l’endormissement et réduire la durée du sommeil profond.
+## Comment demander « ça va ? » sans le braquer ?
 
-## Écrans : quel impact sur le développement cognitif ?
+Choisissez un moment détendu, côte à côte plutôt que face à face. Gardez un ton curieux, pas inquiet.
 
-Une utilisation excessive des écrans peut entraver le développement cognitif des enfants. En plus de perturber leur concentration, cela va affecter leurs capacités d’apprentissage et leur mémoire.
+> **Parent :** Tu as l'air un peu silencieux ces temps-ci. Comment ça va, franchement ?
+>
+> **Ado :** Ça va.
+>
+> **Parent :** D'accord. Je ne cherche pas à te prendre ton téléphone. Je veux juste savoir comment tu vas. Quelque chose te tracasse ?
+>
+> **Ado :** Des histoires avec des amis.
+>
+> **Parent :** Ça a l'air dur. Tu veux m'en parler, ou tu préfères que je t'écoute simplement pour l'instant ?
 
-## Écrans : quel impact sur la santé mentale ?
+Écoutez sans chercher à régler le problème tout de suite. Remerciez-le de vous en parler. Demandez ce qui l'aiderait. S'il ne veut pas parler, laissez la porte ouverte : « Quand tu seras prêt, je suis là. »
 
-Les écrans peuvent également avoir un impact sur la santé mentale des enfants, avec une augmentation du risque de dépression, d’anxiété et d’autres troubles mentaux chez les enfants et les adolescents.
+Si un membre de votre famille a du mal avec les écrans et que vous ne savez pas comment l'aider, notre cours [Quelqu'un que j'aime est perdu dans les écrans](/courses/someone-i-love-lost-in-screens) propose un accompagnement pas à pas.
 
-## La sédentarité : le principal impact physique d’une surexposition chez les enfants et les adolescents
+## Quand demander de l'aide
 
-Les enfants qui passent trop de temps devant les écrans sont plus susceptibles de prendre du poids et de développer des problèmes de santé associés à l’obésité.
+Parlez-en à votre médecin ou à un professionnel de santé mentale si :
 
-## Sédentarité et obésité
+- la déprime, l'inquiétude ou l'irritabilité durent plus de **deux semaines** ;
+- votre enfant s'éloigne de ses amis, de sa famille ou d'activités qu'il aimait ;
+- le sommeil, l'alimentation ou la scolarité changent beaucoup ;
+- l'inquiétude l'empêche de faire les choses du quotidien.
 
-Il existe un lien direct entre le temps passé devant les écrans et le risque d’obésité chez les enfants et les adolescents.
+**Agissez tout de suite** si votre enfant parle de se faire du mal, dit que la vie ne vaut pas la peine, ou si vous voyez des signes d'automutilation. Restez avec lui, restez calme et demandez de l'aide le jour même. Si quelqu'un est en danger immédiat, appelez tout de suite le numéro d'urgence local. Vous trouverez des lignes d'écoute gratuites et vérifiées dans votre pays sur [Find A Helpline](https://findahelpline.com).
 
-## Sédentarité et problèmes de santé
+## À essayer hors écran
 
-La sédentarité peut également contribuer à d’autres problèmes de santé, tels que le diabète de type 2 et les maladies cardiovasculaires. Des problèmes musculo-squelettiques et une mauvaise circulation sanguine ne sont pas non plus à écarter.
+**La marche côte à côte de 15 minutes** (15 minutes, dès 8 ans, il faut de bonnes chaussures)
 
-## Les écrans favorisent-ils la dépression et le décrochage scolaire des adolescents ?
+1. Proposez à votre enfant une courte marche, téléphones laissés à la maison ou en silencieux dans la poche.
+2. Marchez côte à côte et laissez la conversation vagabonder. Pas de questions sur les notes ni sur le temps d'écran.
+3. Remarquez ensemble trois choses autour de vous : un son, une couleur, quelque chose qui vous fait sourire.
+4. À la fin, demandez : « On recommence cette semaine ? »
 
-Il existe des preuves suggérant qu’il existe un lien entre l’utilisation excessive des écrans et la dépression ainsi que le décrochage scolaire chez les adolescents. Cela se manifeste aussi par une augmentation des symptômes dépressifs et une baisse des performances scolaires.
+Fiche à imprimer : un carnet hebdomadaire d'humeur et de temps hors écran arrive bientôt dans les fiches à imprimer de CuroSee. En attendant, un cahier où votre ado note son sommeil, son humeur et un bon moment par jour fonctionne très bien.
 
-## L’utilisation anormale des écrans relevée par le Haut conseil de santé publique
+Cet article est une information générale, pas un avis médical. Si vous êtes inquiet pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
-Le Haut conseil de santé publique a souligné la nécessité de limiter le temps d’écran chez les enfants et les adolescents. Il a également mis en garde contre les dangers de cette surexposition, notamment chez les jeunes.
-
-## Plus d’un ado sur deux présente au moins un trouble du sommeil
-
-Les troubles du sommeil sont courants chez les adolescents qui utilisent excessivement les écrans, notamment avant le coucher.
-
-## Les jeux vidéo comme exutoires
-
-Bien que les jeux vidéo puissent servir d’exutoire, une utilisation excessive est susceptible d’avoir des conséquences négatives. Cela peut, par exemple, entraîner des problèmes de comportement.
-
-## Utilisation des écrans et relations interpersonnelles
-
-La surexposition aux écrans risque d’affecter la qualité des relations interpersonnelles, en particulier chez les adolescents. En effet, le temps passé avec la famille et les amis est réduit.
-
-## Les problèmes relationnels liés à une mauvaise utilisation des réseaux sociaux
-
-Les réseaux sociaux peuvent contribuer à des problèmes relationnels, tels que la jalousie et à un sentiment d’isolement, de frustration.
-
-## Jeux vidéo et comportement agressif
-
-Il existe un lien entre les jeux vidéo violents et le comportement agressif chez certains adolescents. Certains jeux vidéo sont susceptibles d’encourager ce type de comportement, surtout s’ils sont joués de manière excessive.
-
-## Parler du cyber harcèlement avec son ado
-
-Il est important de discuter du cyber harcèlement avec les adolescents et de mettre en place des stratégies de prévention. Il est nécessaire de les éduquer sur la manière de se protéger en ligne.
-
-## Exposition aux écrans et anxiété : quel est le rapport ?
-
-L’exposition excessive aux écrans peut contribuer à l’anxiété chez les enfants, les adolescents et en particulier, chez les jeunes.
-
-## Éduquer et sensibiliser sur les dangers liés à la dépendance aux écrans chez les adolescents et les enfants
-
-Il est de la responsabilité des adultes d’éduquer et de sensibiliser les enfants et les adolescents aux dangers de la dépendance aux écrans. Il faudrait aussi promouvoir une utilisation saine de ces appareils.
-
-## Importance de la relation parent-enfant dans la lutte contre l’addiction des enfants aux écrans
-
-La relation parent-enfant est importante dans la prévention de l’addiction aux écrans. Les parents jouent également un rôle clé dans la régulation de l’utilisation des écrans par leurs enfants.
-
-## L’addiction parentale aux écrans entraine-t-elle automatiquement une addiction des enfants ?
-
-Les parents doivent être conscients de leur propre utilisation des écrans et de son impact sur leurs enfants. En effet, s’ils sont accros aux écrans, leurs petits sont plus susceptibles de développer une dépendance similaire.
-
-## En conclusion,
-
-Il est essentiel de prendre conscience des dangers liés à une exposition excessive aux écrans et de mettre en place des stratégies de prévention pour protéger la santé mentale et physique des enfants. Il est de la responsabilité de veille au bien-être des petits.
-
-**Disclaimer**
-Cet article est basé sur des connaissances générales et ne remplace pas les conseils médicaux professionnels.
-
-[^1]: [Les dangers des écrans pour les enfants](https://sante-pratique-paris.fr/addiction/les-dangers-des-ecrans-pour-les-enfants/)
-
-[^2]: [Impact des écrans sur le développement de l’enfant](https://www.lemonde.fr/sciences/article/2023/09/14/impact-des-ecrans-sur-le-developpement-de-l-enfant-une-etude-francaise-relance-le-debat_6189275_1650684.html)
-
-[^3]: [Le véritable impact des écrans sur le développement des enfants](https://www.futura-sciences.com/sante/actualites/enfant-veritable-impact-ecrans-developpement-enfants-79388/)
-
-[^4]: [Pas d’écran avant trois ans](https://www.lpcr.fr/fr/nos-conseils-par-age/pas-decran-avant-trois-ans)
-
-[^5]: [Les écrans et votre entourage : jeunes enfants et écrans](https://lebonusagedesecrans.fr/les-ecrans-et-votre-entourage/jeunes-enfants-ecrans/)
+[^1]: Vasconcellos RP, Sanders T, Lonsdale C, Parker P, et al. (2025). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
+[^2]: Eirich R, McArthur BA, Anhorn C, McGuinness C, Christakis DA, Madigan S (2022). Association of Screen Time With Internalizing and Externalizing Behavior Problems in Children 12 Years or Younger: A Systematic Review and Meta-analysis. *JAMA Psychiatry*, 79(5), 393-405. https://doi.org/10.1001/jamapsychiatry.2022.0155
+[^3]: Orben A, Przybylski AK (2019). The association between adolescent well-being and digital technology use. *Nature Human Behaviour*, 3(2), 173-182. https://doi.org/10.1038/s41562-018-0506-1
+[^4]: National Academies of Sciences, Engineering, and Medicine (2024). *Social Media and Adolescent Health*. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396

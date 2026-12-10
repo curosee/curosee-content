@@ -1,140 +1,125 @@
 ---
 translationKey: usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes
-title: "Uso excesivo de las pantallas en los niños: ansiedad y conductas afectadas"
-description: Una sobreexposición a las pantallas puede ser fuente de ansiedad en los niños.
+title: "Pantallas, ansiedad y bajo ánimo en niños y adolescentes: qué ayuda"
+description: La investigación encuentra una relación pequeña entre pantallas y ansiedad o bajo ánimo, y va en ambos sentidos. Sueño, movimiento y personas son el punto de partida.
 date: "2023-12-06"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
-image: /media/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/cover.webp
-imageAlt: "Uso excesivo de las pantallas en los niños: ansiedad y conductas afectadas"
+image: /media/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/two-people-laptops-kitchen-table.webp
+imageAlt: Dos personas trabajan con portátiles en la mesa de una cocina, en una foto en blanco y negro.
 imageCredit: Alexander Grey / Unsplash
-sourceLocale: fr
+faq:
+  - q: ¿Debería mi hijo adolescente borrar sus redes sociales si parece ansioso?
+    a: "No necesariamente. A algunos adolescentes les ayuda un descanso; para otros, las redes son un vínculo vital con sus amigos. Empieza preguntando cómo le hace sentir cada app y ajustad juntos: desactivar notificaciones, dejar de seguir cuentas que le hacen sentir peor y dejar el móvil fuera del dormitorio por la noche. Si la ansiedad dura o empeora, consulta a un profesional."
+  - q: ¿El «doomscrolling» es señal de que algo va mal?
+    a: "Puede serlo. Mucha gente desliza más cuando se siente preocupada, sola o decaída, y deslizar mucho rato puede dejarla peor. No es un diagnóstico, pero merece una pregunta suave: «He notado que estás mucho con el móvil por la noche. ¿Cómo estás?». Fíjate en el sueño y el ánimo, no solo en los minutos."
+  - q: ¿Pueden ayudar los amigos en línea a un niño ansioso?
+    a: "Sí. Los amigos en línea pueden dar un apoyo real, sobre todo a niños que se sienten diferentes o aislados donde viven. El objetivo no es quitarlos, sino mantener un equilibrio: algo de tiempo cara a cara, ajustes de privacidad seguros y una puerta abierta para que tu hijo te cuente si algo en internet le hace sentir mal."
+sourceLocale: en
 translation:
   status: machine
-  sourceHash: f7aaf1346cd47a83
-draft: false
+  sourceHash: 9735b826f4056e2b
+draft: true
+draftReason: "YMYL mental-health piece rewritten in TASK-024: needs a human (qualified) review of the source and translations, or explicit owner approval of machine translations, before publishing."
+aliases:
+  - /articles/les-dangers-de-la-depression-causee-par-lusage-des-ecrans-chez-les-enfants
 legacy:
   wpId: 496
   wpUrl: https://cms.curosee.com/articles/screen-exposure/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/
-aliases:
-  - /articles/les-dangers-de-la-depression-causee-par-lusage-des-ecrans-chez-les-enfants
 ---
 
-Una sobreexposición a las pantallas puede ser fuente de ansiedad en los niños. De hecho, las tabletas y otros dispositivos se han vuelto omnipresentes en nuestra vida cotidiana, con los efectos negativos que ello conlleva. Además, un uso excesivo puede ocasionar diversos problemas de salud, incluidos trastornos del comportamiento y ansiedad. En este artículo, desgranaremos los peligros asociados a una exposición excesiva a las pantallas y las medidas que los padres pueden tomar para proteger a sus hijos[^1].
+Los estudios encuentran una relación entre el uso de pantallas y la ansiedad o el bajo ánimo en niños y adolescentes, pero suele ser pequeña y va en ambos sentidos: las pantallas pueden alimentar la preocupación, y los niños preocupados o decaídos a menudo recurren a ellas. Los cambios que más ayudan a menudo no tienen que ver con las pantallas: dormir mejor, moverse cada día y pasar tiempo con otras personas.
 
-## Exposición abusiva a las pantallas y trastornos conductuales en los niños
+## Lo esencial
 
-Los niños son particularmente vulnerables a los efectos nocivos de las pantallas. Una exposición prolongada puede provocar trastornos del comportamiento, como irritabilidad, agresividad y problemas de atención[^2].
+- La relación entre pantallas y ansiedad o bajo ánimo es real pero pequeña, y funciona en ambos sentidos.
+- Las pantallas pueden restar tiempo al sueño, al movimiento y a los amigos, que protegen el ánimo.
+- Un niño ansioso o decaído puede usar más las pantallas para sobrellevarlo, así que un uso intenso puede ser una señal, no solo una causa.
+- Empieza por el sueño, el movimiento y las personas antes de recortar pantallas.
+- Si el bajo ánimo dura más de dos semanas, o tu hijo habla de hacerse daño, pide ayuda.
 
-## Pantallas y niños: impactos físicos y conductuales
+## ¿Las pantallas causan ansiedad y depresión en los niños?
 
-Las pantallas pueden tener efectos negativos en el desarrollo global de los niños. Una sobreexposición afectará tanto su bienestar físico como mental. Los problemas físicos incluyen la fatiga ocular, mientras que los impactos conductuales pueden abarcar trastornos del sueño y ansiedad[^3].
+Las mejores pruebas dicen que las pantallas son una pieza pequeña de un cuadro más grande, no la causa principal.
 
-## Prevenir los efectos de las pantallas: medidas a adoptar
+- Una revisión de 2025 de 117 estudios a largo plazo, con más de 290.000 niños, encontró efectos pequeños en ambos sentidos. El uso de pantallas predecía problemas emocionales y sociales posteriores, y esos problemas predecían más uso de pantallas después. La relación era más fuerte con los videojuegos que con otros usos.[^1]
+- Una revisión de 2022 de 87 estudios con niños de 12 años o menos encontró relaciones pequeñas entre más tiempo de pantalla y más ansiedad o tristeza, y algo más claras con la conducta desafiante o inquieta.[^2]
+- Un gran análisis de 2019 con más de 355.000 adolescentes halló que el uso de tecnología digital explicaba como mucho el 0,4 % de las diferencias en su bienestar.[^3]
+- En 2024, las Academias Nacionales de Ciencias de Estados Unidos concluyeron que la investigación no demuestra que las redes sociales cambien la salud de los adolescentes en el conjunto de la población. Añadieron que algunos jóvenes sí pueden sufrir daños y que hace falta actuar sobre el diseño y la seguridad.[^4]
 
-Es deber de los adultos establecer normas de uso de las pantallas y fomentar las actividades fuera de ellas. Los padres también pueden utilizar aplicaciones de control parental para supervisar y limitar el tiempo frente a las pantallas. También conviene fomentar pausas regulares y vigilar una buena postura para evitar la fatiga ocular y los dolores de cabeza.
+Pequeño en promedio no significa pequeño para cada niño. Algunos niños son más sensibles, y el tipo de contenido y la hora del día importan.
 
-### ¿Qué reglas adoptar para los 0 a 9 años ?
+## ¿Cómo pueden las pantallas alimentar la preocupación, y la preocupación alimentar las pantallas?
 
-No obstante, la mejor recomendación sigue siendo la siguiente. Se aconseja a los padres primerizos prohibir totalmente el acceso a las pantallas a los niños menores de 3 años[^4]. De 3 a 6 años, una exposición muy limitada de unos minutos y ocasional es aceptable, aunque lo ideal es la ausencia de pantalla. Para los 6-9 años, el tiempo de pantalla debe limitarse a una hora diaria, con fines educativos y bajo la supervisión de un adulto.
+Suele funcionar como un círculo.
 
-### ¿Qué recomendaciones para los 9 a 18 ans ?
+**Las pantallas pueden alimentar la preocupación cuando:**
+- retrasan la hora de dormir o despiertan con notificaciones;
+- sustituyen al movimiento, al juego al aire libre y al tiempo con amigos;
+- exponen a noticias angustiosas, a comparaciones o a comentarios crueles;
+- hacen difícil parar, con feeds infinitos y reproducción automática.
 
-Los niños de 9 a 12 años pueden usar pantallas educativas sin acceso a Internet, siempre bajo la supervisión de un adulto. Entre 12 y 16 años, se permite un acceso controlado a Internet en presencia de un adulto. Por último, de 16 a 18 años, los adolescentes pueden gozar de mayor libertad de acceso a Internet, siempre que el uso siga siendo educativo e informativo, aunque la supervisión adulta constante ya no sea necesaria.
+**La preocupación puede alimentar las pantallas cuando:**
+- el niño desliza o juega para escapar de emociones difíciles;
+- las situaciones sociales cuestan, y el contacto en línea parece más seguro;
+- duerme mal, y el móvil llena la noche.
 
-## ¿Demasiadas pantallas, efectos perjudiciales para la salud ?
+Por eso un uso intenso puede indicar que pasa algo más. Vale la pena preguntar con cuidado, y no solo poner un límite.
 
-Una exposición excesiva a las pantallas puede tener consecuencias graves para la salud y el rendimiento escolar. También puede afectar la personalidad y el comportamiento de los más jóvenes.
+## ¿Qué cambiamos primero?
 
-## Pantallas y luz azul, ¡atención peligro!
+Empieza por tres cosas que protegen el ánimo de todos.
 
-La luz azul emitida por las pantallas puede alterar el ritmo circadiano y contribuir a trastornos del sueño. Se recomienda usar filtros de luz azul y limitar el uso de las pantallas antes de acostarse.
+1. **Sueño.** Móviles y tabletas se cargan fuera del dormitorio por la noche, y la hora antes de dormir es sin pantallas. Nuestro artículo sobre [las pantallas y el sueño](/articles/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant) explica por qué.
+2. **Movimiento.** Algo de juego activo o ejercicio cada día, mejor al aire libre. No hace falta que sea deporte: un paseo o un baile cuentan.
+3. **Personas.** Tiempo regular con amigos y familia, cara a cara. Comer juntos sin móviles es un comienzo sencillo.
 
-## Pantallas: ¿problemas para conciliar el sueño?
+Después, mirad juntos los contenidos. ¿Qué apps o cuentas le dejan peor? Nuestros artículos sobre [el FOMO y la presión de estar siempre conectado](/articles/stress-et-reseaux-sociaux-un-lien-complexe) y sobre [las pantallas y la autoestima](/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants) pueden ayudarte en esa conversación.
 
-Los niños que pasan demasiado tiempo frente a las pantallas pueden experimentar dificultades para conciliar el sueño y mantener un descanso de calidad[^5]. Además, el uso de pantallas antes de acostarse puede retrasar el inicio del sueño y reducir la duración del sueño profundo.
+## ¿Cómo pregunto «¿estás bien?» sin alejarlo?
 
-## Pantallas: ¿qué impacto en el desarrollo cognitivo ?
+Elige un momento relajado, uno al lado del otro en vez de cara a cara. Usa un tono curioso, no preocupado.
 
-Un uso excesivo de las pantallas puede obstaculizar el desarrollo cognitivo de los niños. Además de alterar su concentración, afectará sus capacidades de aprendizaje y su memoria.
+> **Madre o padre:** Te veo un poco callado últimamente. ¿Cómo estás, de verdad?
+>
+> **Adolescente:** Bien.
+>
+> **Madre o padre:** Vale. No quiero quitarte el móvil. Solo quiero saber cómo estás. ¿Te ronda algo por la cabeza?
+>
+> **Adolescente:** Cosas con amigos.
+>
+> **Madre o padre:** Suena difícil. ¿Quieres contármelo, o prefieres que de momento solo te escuche?
 
-## Pantallas: ¿qué impacto en la salud mental ?
+Escucha sin intentar arreglarlo enseguida. Dale las gracias por contártelo. Pregunta qué le ayudaría. Si no quiere hablar, deja la puerta abierta: «Cuando quieras, aquí estoy».
 
-Las pantallas también pueden tener un impacto en la salud mental de los niños, con un aumento del riesgo de depresión, ansiedad y otros trastornos mentales en niños y adolescentes.
+Si alguien de tu familia tiene dificultades con las pantallas y no sabes cómo ayudar, nuestro curso [Alguien a quien quiero está perdido en las pantallas](/courses/someone-i-love-lost-in-screens) ofrece apoyo paso a paso.
 
-## Sedentarismo: el principal impacto físico de una sobreexposición en niños y adolescentes
+## Cuándo pedir ayuda
 
-Los niños que pasan demasiado tiempo frente a las pantallas son más propensos a ganar peso y a desarrollar problemas de salud asociados a la obesidad.
+Habla con tu médico o con un profesional de salud mental si:
 
-## Sedentarismo y obesidad
+- el bajo ánimo, la preocupación o la irritabilidad duran más de **dos semanas**;
+- tu hijo se aleja de amigos, familia o actividades que antes disfrutaba;
+- el sueño, la alimentación o los estudios cambian mucho;
+- la preocupación le impide hacer las cosas del día a día.
 
-Existe una relación directa entre el tiempo frente a las pantallas y el riesgo de obesidad en niños y adolescentes.
+**Actúa ya** si tu hijo habla de hacerse daño, dice que la vida no merece la pena o ves señales de autolesión. Quédate con él, mantén la calma y busca ayuda ese mismo día. Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país. Puedes encontrar líneas de ayuda gratuitas y verificadas en tu país en [Find A Helpline](https://findahelpline.com).
 
-## Sedentarismo y problemas de salud
+## Prueba esto sin pantallas
 
-El sedentarismo también puede contribuir a otros problemas de salud, como la diabetes tipo 2 y las enfermedades cardiovasculares. Tampoco se deben descartar problemas musculoesqueléticos y una mala circulación sanguínea.
+**El paseo uno al lado del otro de 15 minutos** (15 minutos, desde los 8 años, necesitas calzado cómodo)
 
-## ¿Las pantallas fomentan la depresión y el abandono escolar en los adolescentes ?
+1. Invita a tu hijo a un paseo corto, con los móviles en casa o en silencio en el bolsillo.
+2. Caminad uno al lado del otro y dejad que la conversación fluya. Sin preguntas sobre notas ni tiempo de pantalla.
+3. Fijaos juntos en tres cosas: un sonido, un color, algo que os haga sonreír.
+4. Al final, pregunta: «¿Lo repetimos esta semana?».
 
-Existen pruebas que sugieren un vínculo entre el uso excesivo de las pantallas y la depresión, así como el abandono escolar en los adolescentes. Esto también se manifiesta por un aumento de los síntomas depresivos y una disminución del rendimiento académico.
+Imprimible: pronto habrá en los imprimibles de CuroSee un registro semanal de ánimo y tiempo sin pantallas. Mientras tanto, un cuaderno donde tu hijo anote cada día su sueño, su ánimo y un buen momento funciona muy bien.
 
-## El uso anómalo de las pantallas observado por el Haut conseil de santé publique
+Este artículo es información general, no consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
-El Alto Consejo de Salud Pública ha subrayado la necesidad de limitar el tiempo de pantalla en niños y adolescentes. También ha advertido sobre los peligros de esta sobreexposición, especialmente en los jóvenes.
-
-## Más de uno de cada dos adolescentes presenta al menos un trastorno del sueño
-
-Los trastornos del sueño son frecuentes entre los adolescentes que usan en exceso las pantallas, especialmente antes de acostarse.
-
-## Los videojuegos como desahogo
-
-Aunque los videojuegos pueden servir como desahogo, un uso excesivo puede tener consecuencias negativas. Esto puede, por ejemplo, provocar problemas de comportamiento.
-
-## Uso de las pantallas y relaciones interpersonales
-
-La sobreexposición a las pantallas puede afectar la calidad de las relaciones interpersonales, especialmente en los adolescentes. De hecho, el tiempo dedicado a la familia y a los amigos se reduce.
-
-## Los problemas relacionales vinculados a un uso indebido de las redes sociales
-
-Las redes sociales pueden contribuir a problemas relacionales, como los celos y a un sentimiento de aislamiento y frustración.
-
-## Videojuegos y comportamiento agresivo
-
-Existe una relación entre los videojuegos violentos y el comportamiento agresivo en algunos adolescentes. Algunos videojuegos pueden fomentar este tipo de conducta, especialmente si se juegan de forma excesiva.
-
-## Hablar del ciberacoso con tu adolescente
-
-Es importante hablar sobre el ciberacoso con los adolescentes y establecer estrategias de prevención. Es necesario educarlos sobre cómo protegerse en línea.
-
-## Exposición a las pantallas y ansiedad: ¿cuál es la relación ?
-
-La exposición excesiva a las pantallas puede contribuir a la ansiedad en los niños, los adolescentes y, en particular, en los jóvenes.
-
-## Educar y concienciar sobre los peligros de la dependencia a las pantallas en adolescentes y niños
-
-Es responsabilidad de los adultos educar y concienciar a los niños y adolescentes sobre los peligros de la dependencia a las pantallas. También debería promoverse un uso saludable de estos dispositivos.
-
-## Importancia de la relación parent-enfant dans la lutte contre l’addiction des enfants aux écrans
-
-La relación entre padres e hijos es importante en la prevención de la adicción a las pantallas. Los padres también desempeñan un papel clave en la regulación del uso de las pantallas por parte de sus hijos.
-
-## ¿La adicción parental a las pantallas provoca automáticamente la adicción de los niños ?
-
-Los padres deben ser conscientes de su propio uso de las pantallas y de su impacto en sus hijos. De hecho, si ellos son adictos a las pantallas, sus pequeños son más propensos a desarrollar una dependencia similar.
-
-## En conclusion,
-
-Es esencial tomar conciencia de los peligros asociados a una exposición excesiva a las pantallas y poner en marcha estrategias de prevención para proteger la salud mental y física de los niños. Es responsabilidad velar por el bienestar de los pequeños.
-
-**Aviso**
-Este artículo se basa en conocimientos generales y no sustituye el consejo médico profesional.
-
-[^1]: [Los peligros de las pantallas para los niños](https://sante-pratique-paris.fr/addiction/les-dangers-des-ecrans-pour-les-enfants/)
-
-[^2]: [Impacto de las pantallas en el desarrollo del niño](https://www.lemonde.fr/sciences/article/2023/09/14/impact-des-ecrans-sur-le-developpement-de-l-enfant-une-etude-francaise-relance-le-debat_6189275_1650684.html)
-
-[^3]: [El verdadero impacto de las pantallas en el desarrollo de los niños](https://www.futura-sciences.com/sante/actualites/enfant-veritable-impact-ecrans-developpement-enfants-79388/)
-
-[^4]: [No pantallas antes de los tres años](https://www.lpcr.fr/fr/nos-conseils-par-age/pas-decran-avant-trois-ans)
-
-[^5]: [Las pantallas y su entorno: niños pequeños y pantallas](https://lebonusagedesecrans.fr/les-ecrans-et-votre-entourage/jeunes-enfants-ecrans/)
+[^1]: Vasconcellos RP, Sanders T, Lonsdale C, Parker P, et al. (2025). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
+[^2]: Eirich R, McArthur BA, Anhorn C, McGuinness C, Christakis DA, Madigan S (2022). Association of Screen Time With Internalizing and Externalizing Behavior Problems in Children 12 Years or Younger: A Systematic Review and Meta-analysis. *JAMA Psychiatry*, 79(5), 393-405. https://doi.org/10.1001/jamapsychiatry.2022.0155
+[^3]: Orben A, Przybylski AK (2019). The association between adolescent well-being and digital technology use. *Nature Human Behaviour*, 3(2), 173-182. https://doi.org/10.1038/s41562-018-0506-1
+[^4]: National Academies of Sciences, Engineering, and Medicine (2024). *Social Media and Adolescent Health*. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396
