@@ -22,7 +22,8 @@ sourceLocale: en
 translation:
   status: machine
   sourceHash: 1e9101a6b512af8a
-draft: false
+draft: true
+draftReason: "Age-guidance piece (health and safety) rewritten in TASK-024: needs a human review of the source and reviewed translations, or explicit owner approval of machine translations, before publishing."
 aliases:
   - /articles/conseils-pour-une-meilleure-utilisation-des-ecrans-chez-les-jeunes-et-les-enfants
   - /articles/medias-numeriques-promotion-dune-utilisation-saine-chez-les-jeunes-enfants-et-les-adolescents
