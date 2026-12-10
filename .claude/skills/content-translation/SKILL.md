@@ -25,7 +25,7 @@ Read first: `content/guidelines/glossary.yml` (approved terms), `content/guideli
 1. Read the whole source file and the existing translation, if any.
 2. If the translation exists and only part of the source changed, update only the changed parts. Keep reviewed wording elsewhere.
 3. Translate meaning, not words (see "Adapt, don't transliterate").
-4. Set `translation.status: machine` and the new `sourceHash` (use the repo script that computes it, `npm run content:hash` or whatever `scripts/` provides; never invent a hash).
+4. Set `translation.status: machine` and the new `sourceHash` (use the repo script that computes it, `npm run content:hash` or whatever `scripts/` provides; never invent a hash). For activities: `npm run activities:hash -- --write <id>`, then `npm run activities:build`.
 5. Run the QA checks below and `npm run content:check`.
 6. Open a PR titled `i18n(<locale>): <key>`; list anything you could not adapt and ask for a native review. One PR may cover several locales of one piece.
 

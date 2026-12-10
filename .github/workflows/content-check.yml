@@ -35,5 +35,8 @@ jobs:
       - name: JSON schemas up to date
         run: npm run schema:build -- --check
 
+      - name: Activities data file up to date
+        run: npm run activities:build -- --check
+
       - name: Validate content (schema, locales, links, images, media budget, residue)
         run: npm run content:check

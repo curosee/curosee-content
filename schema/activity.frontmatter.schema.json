@@ -1,0 +1,325 @@
+{
+  "$id": "https://github.com/curosee/curosee-content/schema/activity.frontmatter.schema.json",
+  "description": "Frontmatter of content/activities/<id>/index.<locale>.md",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Equals the folder name; stable, never renamed"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60,
+      "description": "Card title"
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 30,
+      "maxLength": 180,
+      "description": "One sentence: what you do and why it is fun"
+    },
+    "steps": {
+      "minItems": 3,
+      "maxItems": 6,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 220
+      },
+      "description": "3-6 short imperative steps"
+    },
+    "ageBands": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "0-2",
+          "3-5",
+          "6-8",
+          "9-12",
+          "13-17"
+        ]
+      }
+    },
+    "durationMin": {
+      "type": "integer",
+      "minimum": 5,
+      "maximum": 180,
+      "description": "Minutes, lower bound"
+    },
+    "durationMax": {
+      "description": "Minutes, upper bound",
+      "type": "integer",
+      "minimum": 5,
+      "maximum": 240
+    },
+    "setting": {
+      "type": "string",
+      "enum": [
+        "indoor",
+        "outdoor",
+        "both"
+      ]
+    },
+    "season": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "any",
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ]
+      }
+    },
+    "occasions": {
+      "minItems": 0,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "rainy-day",
+          "bedtime",
+          "dinner",
+          "car",
+          "weekend",
+          "morning",
+          "after-school",
+          "waiting"
+        ]
+      }
+    },
+    "energy": {
+      "type": "string",
+      "enum": [
+        "calm",
+        "moderate",
+        "active"
+      ]
+    },
+    "who": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "pair",
+          "family",
+          "group"
+        ]
+      }
+    },
+    "prep": {
+      "type": "string",
+      "enum": [
+        "none",
+        "light",
+        "some"
+      ]
+    },
+    "supervision": {
+      "type": "string",
+      "enum": [
+        "nearby",
+        "active"
+      ]
+    },
+    "skills": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "connection",
+          "conversation",
+          "creativity",
+          "imagination",
+          "language",
+          "literacy",
+          "numeracy",
+          "science",
+          "nature",
+          "music",
+          "movement",
+          "fine-motor",
+          "gross-motor",
+          "sensory",
+          "calm",
+          "emotions",
+          "cooking",
+          "life-skills",
+          "problem-solving",
+          "cooperation",
+          "observation",
+          "memory"
+        ]
+      }
+    },
+    "materials": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "description": "Keys of content/taxonomies/materials.yml (common household items only); empty when nothing is needed"
+    },
+    "hazards": {
+      "minItems": 0,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "water",
+          "heat",
+          "sharp",
+          "road",
+          "dark",
+          "sun",
+          "food-allergy"
+        ]
+      }
+    },
+    "glyph": {
+      "type": "string",
+      "enum": [
+        "board-game",
+        "book",
+        "bike",
+        "ball",
+        "cooking",
+        "music",
+        "paint",
+        "walk",
+        "plant",
+        "puzzle",
+        "tent",
+        "sleep",
+        "phone-basket",
+        "dinner",
+        "car",
+        "talk",
+        "theater",
+        "star",
+        "sun",
+        "snowflake",
+        "leaf",
+        "rain",
+        "water",
+        "baby",
+        "blocks",
+        "dance",
+        "stretch",
+        "letter",
+        "paper-plane",
+        "heart",
+        "hide",
+        "bucket",
+        "ear",
+        "socks",
+        "bubbles",
+        "question",
+        "scissors",
+        "cloud",
+        "bowl",
+        "lantern"
+      ]
+    },
+    "pairsWith": {
+      "minItems": 0,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "social",
+          "video",
+          "gaming",
+          "browsing"
+        ]
+      }
+    },
+    "offlineNudge": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 140,
+      "description": "One-line prompt that gets the family off screens and into the activity"
+    },
+    "safetyNote": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 220
+    },
+    "sourceLocale": {
+      "type": "string",
+      "enum": [
+        "en",
+        "fr",
+        "es",
+        "ar",
+        "fa"
+      ]
+    },
+    "translation": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "source",
+            "machine",
+            "reviewed"
+          ]
+        },
+        "sourceHash": {
+          "description": "activityHash of the source-locale translated fields this translation was made from",
+          "type": "string",
+          "pattern": "^[0-9a-f]{16}$"
+        },
+        "reviewedBy": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "status"
+      ],
+      "additionalProperties": false
+    },
+    "draft": {
+      "type": "boolean"
+    },
+    "draftReason": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "summary",
+    "steps",
+    "ageBands",
+    "durationMin",
+    "setting",
+    "season",
+    "occasions",
+    "energy",
+    "who",
+    "prep",
+    "supervision",
+    "skills",
+    "materials",
+    "glyph",
+    "offlineNudge",
+    "sourceLocale",
+    "translation"
+  ],
+  "additionalProperties": false
+}

@@ -53,7 +53,7 @@ FAQ goes in the frontmatter `faq` field (3-5 questions); the app renders it visi
 
 Other content types:
 - **Pages** (about, legal): no takeaways or "Try this". Legal texts keep `[PLACEHOLDERS]` until a human fills them.
-- **Activities** (`content/activities/`): 2-3 short steps, materials, minutes, ages. No screens needed to do them.
+- **Activities** (`content/activities/`): 3-6 short imperative steps, common household materials only, minutes, age bands. No screens needed to do them; only the `offlineNudge` may mention putting devices away. Under-3s: nothing that fits through a toilet-roll tube, no cords, active supervision. Water, heat, knives, roads, dark and sun need a `safetyNote`. No open flames, alcohol or pork. Field rules: README → "Offline activities".
 - **Pocket-aid cards**: 120 characters or fewer per card, one action per card.
 
 ## Evidence and citations
