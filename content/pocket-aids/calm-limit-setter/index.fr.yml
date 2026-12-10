@@ -1,0 +1,60 @@
+translationKey: calm-limit-setter
+code: P1
+persona: parent
+icon: glyph-phone-basket
+title: "Des limites en douceur"
+description: "Huit phrases douces et fermes pour éteindre les écrans. Dites le recto de la carte, faites le verso, et gardez la limite avec moins de tensions."
+updated: "2026-12-10"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "a5d2c36855f21e11"
+cards:
+  - id: p1-01
+    icon: glyph-phone-basket
+    ageBands: ["3-5", "6-9", "10-12"]
+    title: "C’est l’heure"
+    front: "Tu voudrais continuer, je le vois bien. C’est fini pour aujourd’hui. On choisit la suite ensemble ?"
+    back: "Mettez-vous à sa hauteur, dites-le une fois, puis attendez. Proposez deux idées sans écran : dessiner ou aider au repas."
+  - id: p1-02
+    icon: glyph-board-game
+    ageBands: ["3-5", "6-9", "10-12"]
+    title: "Encore cinq minutes"
+    front: "Encore cinq minutes, puis on arrête. Montre-moi ton passage préféré avant d’éteindre."
+    back: "Prévenez en personne, pas d’une autre pièce. Restez près de lui la dernière minute et parlez du jeu ou de la vidéo."
+  - id: p1-03
+    icon: sticker-heart
+    ageBands: ["6-9", "10-12", "13-17"]
+    title: "Pas une punition"
+    front: "Ce n’est pas une punition. Veiller sur ton sommeil et ton temps libre, ça fait partie de mon rôle."
+    back: "Donnez une raison courte, puis arrêtez-vous. Si votre enfant insiste, hochez la tête et répétez la phrase avec douceur."
+  - id: p1-04
+    icon: sticker-star
+    ageBands: ["6-9", "10-12"]
+    title: "Pas aujourd’hui"
+    front: "Je ne dis pas « jamais ». Je dis « pas aujourd’hui ». On cherche un moment qui nous convient ?"
+    back: "Notez ensemble le prochain moment d’écran sur le calendrier familial. Avec une date précise, un « non » passe mieux."
+  - id: p1-05
+    icon: glyph-dinner
+    ageBands: ["3-5", "6-9", "10-12", "13-17"]
+    title: "Le repas, c’est nous"
+    front: "Le repas, c’est notre moment. Tous les téléphones se reposent dans le panier, le mien aussi."
+    back: "Posez un panier ou un bol près de la table, votre téléphone dedans d’abord. Puis demandez à chacun son meilleur moment."
+  - id: p1-06
+    icon: glyph-sleep
+    ageBands: ["6-9", "10-12", "13-17"]
+    title: "Les téléphones dorment"
+    front: "Les téléphones dorment hors de la chambre. On va leur dire bonne nuit ensemble ?"
+    back: "Créez un seul point de recharge familial, dans la cuisine ou l’entrée. Ce soir, branchez votre téléphone en premier."
+  - id: p1-07
+    icon: glyph-talk
+    ageBands: ["10-12", "13-17"]
+    title: "À toi de proposer"
+    front: "Ton idée m’intéresse. Quelle limite serait juste pour nous deux ?"
+    back: "Écoutez deux minutes sans répondre. Notez un point d’accord, essayez-le une semaine, puis reparlez-en."
+  - id: p1-08
+    icon: sticker-rainbow
+    ageBands: ["3-5", "6-9", "10-12", "13-17"]
+    title: "Je reste là"
+    front: "Je sais que c’est décevant, et c’est normal. La limite ne change pas, et je suis là avec toi."
+    back: "Restez tout près, sans mots ni règles en plus. L’orage passé, proposez un câlin, un verre d’eau ou une petite promenade."
