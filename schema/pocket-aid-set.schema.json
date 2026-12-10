@@ -1,0 +1,271 @@
+{
+  "$id": "https://github.com/curosee/curosee-content/schema/pocket-aid-set.schema.json",
+  "description": "content/pocket-aids/<key>/index.<locale>.yml",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "translationKey": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "code": {
+      "type": "string",
+      "pattern": "^[PSH]\\d$"
+    },
+    "persona": {
+      "type": "string",
+      "enum": [
+        "parent",
+        "self",
+        "supporter"
+      ]
+    },
+    "icon": {
+      "type": "string",
+      "enum": [
+        "glyph-ball",
+        "glyph-bike",
+        "glyph-board-game",
+        "glyph-book",
+        "glyph-car",
+        "glyph-cooking",
+        "glyph-dinner",
+        "glyph-do",
+        "glyph-music",
+        "glyph-paint",
+        "glyph-phone-basket",
+        "glyph-plant",
+        "glyph-print",
+        "glyph-puzzle",
+        "glyph-sleep",
+        "glyph-stick",
+        "glyph-talk",
+        "glyph-tent",
+        "glyph-walk",
+        "sticker-book",
+        "sticker-heart",
+        "sticker-leaf",
+        "sticker-moon",
+        "sticker-rainbow",
+        "sticker-star",
+        "sticker-sun"
+      ],
+      "description": "Cover icon"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40,
+      "allOf": [
+        {
+          "pattern": "^\\S(?:.*\\S)?$"
+        },
+        {
+          "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+        },
+        {
+          "pattern": "^(?!.*(?:https?:|www\\.))"
+        }
+      ]
+    },
+    "description": {
+      "type": "string",
+      "minLength": 50,
+      "maxLength": 160,
+      "allOf": [
+        {
+          "pattern": "^\\S(?:.*\\S)?$"
+        },
+        {
+          "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+        },
+        {
+          "pattern": "^(?!.*(?:https?:|www\\.))"
+        }
+      ],
+      "description": "Cover text of the set, also used as the page description (120 to 160 characters)"
+    },
+    "updated": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "sourceLocale": {
+      "type": "string",
+      "enum": [
+        "en",
+        "fr",
+        "es",
+        "ar",
+        "fa"
+      ]
+    },
+    "translation": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "source",
+            "machine",
+            "reviewed"
+          ]
+        },
+        "sourceHash": {
+          "description": "Hash of the source-locale body this translation was made from (scripts/lib/hash.mjs)",
+          "type": "string",
+          "pattern": "^[0-9a-f]{16}$"
+        },
+        "reviewedBy": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "status"
+      ],
+      "additionalProperties": false
+    },
+    "draft": {
+      "type": "boolean"
+    },
+    "draftReason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cards": {
+      "minItems": 8,
+      "maxItems": 8,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[psh]\\d-\\d{2}$",
+            "description": "Stable id: set code in lower case, then the card number (01 to 08)"
+          },
+          "icon": {
+            "type": "string",
+            "enum": [
+              "glyph-ball",
+              "glyph-bike",
+              "glyph-board-game",
+              "glyph-book",
+              "glyph-car",
+              "glyph-cooking",
+              "glyph-dinner",
+              "glyph-do",
+              "glyph-music",
+              "glyph-paint",
+              "glyph-phone-basket",
+              "glyph-plant",
+              "glyph-print",
+              "glyph-puzzle",
+              "glyph-sleep",
+              "glyph-stick",
+              "glyph-talk",
+              "glyph-tent",
+              "glyph-walk",
+              "sticker-book",
+              "sticker-heart",
+              "sticker-leaf",
+              "sticker-moon",
+              "sticker-rainbow",
+              "sticker-star",
+              "sticker-sun"
+            ],
+            "description": "Asset name in the app's illustration set"
+          },
+          "ageBands": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "3-5",
+                "6-9",
+                "10-12",
+                "13-17",
+                "adults"
+              ]
+            },
+            "description": "Ages the card suits"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 30,
+            "allOf": [
+              {
+                "pattern": "^\\S(?:.*\\S)?$"
+              },
+              {
+                "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+              },
+              {
+                "pattern": "^(?!.*(?:https?:|www\\.))"
+              }
+            ],
+            "description": "1 to 4 words"
+          },
+          "front": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120,
+            "allOf": [
+              {
+                "pattern": "^\\S(?:.*\\S)?$"
+              },
+              {
+                "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+              },
+              {
+                "pattern": "^(?!.*(?:https?:|www\\.))"
+              }
+            ],
+            "description": "What to say or notice"
+          },
+          "back": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 220,
+            "allOf": [
+              {
+                "pattern": "^\\S(?:.*\\S)?$"
+              },
+              {
+                "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+              },
+              {
+                "pattern": "^(?!.*(?:https?:|www\\.))"
+              }
+            ],
+            "description": "One concrete action"
+          }
+        },
+        "required": [
+          "id",
+          "icon",
+          "ageBands",
+          "title",
+          "front",
+          "back"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "translationKey",
+    "code",
+    "persona",
+    "icon",
+    "title",
+    "description",
+    "updated",
+    "sourceLocale",
+    "translation",
+    "cards"
+  ],
+  "additionalProperties": false
+}

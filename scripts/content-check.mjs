@@ -13,6 +13,8 @@
 //   (no http:, javascript:, data:, protocol-relative //host); images only as /media/... paths; dangerous raw HTML
 //   (script, iframe, object, embed, style, on*= handlers, javascript: URLs). Other raw HTML outside
 //   ALLOWED_HTML_TAGS is an error in published files. Frontmatter text fields (FAQ, credits) get the same checks.
+// - pocket aids: strict schema, 8 cards per set, every locale, card text limits, script/typography rules
+//   (scripts/lib/pocket-aids.mjs)
 // - media: files under media/ within the budget (warn > 400 KB, fail > 1 MB), allowed extensions, no SVG
 //   (by extension or by content)
 // - redirects: content/redirects.generated.json schema, unique sources, targets exist (warn when a target is
@@ -50,6 +52,7 @@ import { parseFrontmatter } from './lib/frontmatter.mjs';
 import { bodyHash } from './lib/hash.mjs';
 import { duplicateParagraphs, footnotes } from './lib/lint.mjs';
 import { FORBIDDEN_PATTERNS, SUSPICIOUS_PATTERNS, findPatterns } from './lib/patterns.mjs';
+import { POCKET_AIDS_COLLECTION, checkPocketAids } from './lib/pocket-aids.mjs';
 import { classifyHtml, unsafeUrlReason, urlScheme } from './lib/safety.mjs';
 import { SCHEMAS, categoriesSchema, missingLocalesSchema, redirectsSchema } from './lib/schema.mjs';
 
@@ -192,6 +195,10 @@ for (const [collection, byKey] of entries) {
 }
 
 // ---------------------------------------------------------------------------------------------
+// Pocket aids (printable card sets).
+const pocketAids = await checkPocketAids(CONTENT_DIR, { error, warn });
+
+// ---------------------------------------------------------------------------------------------
 // Media files.
 const mediaStats = { files: 0, bytes: 0 };
 for (const file of await walk(MEDIA_DIR)) {
@@ -293,6 +300,15 @@ for (const [collection, byKey] of entries) {
     row[locale] = `${pub}/${draft}`;
   }
   table[collection] = row;
+}
+if (pocketAids.size) {
+  const row = { keys: pocketAids.size };
+  for (const locale of LOCALES) {
+    const sets = [...pocketAids.values()].flatMap((byLocale) => byLocale.get(locale) ?? []);
+    const drafts = sets.filter((set) => set.draft === true).length;
+    row[locale] = `${sets.length - drafts}/${drafts}`;
+  }
+  table[POCKET_AIDS_COLLECTION] = row;
 }
 console.log('published/draft per locale:');
 console.table(table);
