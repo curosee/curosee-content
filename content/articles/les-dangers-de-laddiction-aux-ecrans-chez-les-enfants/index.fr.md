@@ -1,126 +1,121 @@
 ---
 translationKey: les-dangers-de-laddiction-aux-ecrans-chez-les-enfants
-title: Les dangers de l’addiction aux écrans chez les enfants
-description: L’addiction aux écrans est une menace qui plane au-dessus des enfants actuellement.
+title: "Mon enfant est-il accro aux écrans\_? Les signes d'un problème et ce qui aide"
+seo:
+  title: "Mon enfant est-il accro aux écrans\_? Signes et solutions"
+description: Un usage intensif n'est pas forcément une addiction. Regardez ce qui se perd (sommeil, école, amis, humeur) et si votre enfant arrive à s'arrêter.
 date: "2023-12-07"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
-image: /media/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants/cover.webp
-imageAlt: Les dangers de l’addiction aux écrans chez les enfants
+image: /media/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants/teen-girl-looking-at-phone.webp
+imageAlt: Une adolescente assise, les bras autour des genoux, regarde son téléphone.
 imageCredit: Alexander Grey / Unsplash
-sourceLocale: fr
+faq:
+  - q: "À partir de combien d'heures d'écran parle-t-on d'addiction\_?"
+    a: Aucun nombre d'heures ne définit une addiction. Les médecins regardent l'effet sur la vie de l'enfant, pas l'horloge. L'OMS décrit le trouble du jeu vidéo comme une perte de contrôle sur le jeu, qui passe avant les autres intérêts et continue malgré les dégâts, avec de sérieux problèmes au quotidien, en général depuis au moins 12 mois. Un enfant qui joue des heures mais dort, apprend et voit ses amis n'est pas dans ce cas.
+  - q: "Faut-il confisquer l'appareil\_?"
+    a: Confisquer brutalement, en guise de punition, entraîne souvent des conflits et des cachotteries, et n'apprend pas à l'enfant à gérer les écrans. Il vaut généralement mieux fixer ensemble des limites claires, comme pas d'appareil la nuit et des repas sans écran, et ajouter des activités hors écran que votre enfant aime. Si sa sécurité est en jeu, par exemple un contact avec un inconnu, agissez tout de suite et expliquez pourquoi.
+  - q: "Existe-t-il un test d'addiction aux écrans\_?"
+    a: Il n'existe pas de test fiable à faire à la maison. Les professionnels utilisent des questionnaires comme première étape, mais leurs résultats varient beaucoup selon l'outil utilisé. Un médecin ou un psychologue regarde l'ensemble de la situation dans la durée. Les six questions de cet article peuvent vous aider à décider s'il faut consulter, mais elles ne posent pas de diagnostic.
+sourceLocale: en
 translation:
-  status: source
-draft: false
+  status: machine
+  sourceHash: 0181df0abeff48b3
+draft: true
+draftReason: Rewritten mental-health piece (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
   wpId: 528
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants/
 ---
 
-L’addiction aux écrans est une menace qui plane au-dessus des enfants actuellement. Les écrans sont omniprésents dans notre vie quotidienne, tout comme dans celle de nos petits. Cependant, un usage excessif peut entraîner de sérieux problèmes chez eux. Cet article vise à mettre en garde contre les dangers de l’addiction aux écrans chez les enfants, en s’appuyant sur des études scientifiques récentes.
+Un usage intensif des écrans n'est pas, la plupart du temps, une addiction. Un enfant peut passer beaucoup de temps sur les écrans et pourtant bien dormir, suivre à l'école, voir ses amis et s'arrêter quand on le lui demande. Le signal d'alerte, c'est ce qui se perd. Si les écrans prennent la place du sommeil, de l'école, des amitiés ou de la bonne humeur, et que votre enfant n'arrive pas à réduire, il est temps d'agir, et peut-être de demander de l'aide.
 
-## L’addiction aux écrans chez les enfants
+## À retenir
 
-### Qu’est-ce que l’addiction aux écrans ?
+- Beaucoup de temps d'écran et usage problématique, ce n'est pas la même chose.
+- Le « trouble du jeu vidéo » est un diagnostic rare, posé par un professionnel, pas une étiquette pour un enfant qui aime jouer.
+- Regardez six domaines : le sommeil, l'école, les amis, l'humeur, la capacité à s'arrêter et le fait de cacher son usage.
+- Des limites calmes, décidées ensemble, marchent mieux que des interdictions soudaines.
+- Si votre enfant semble très abattu, anxieux ou en danger, consultez rapidement un professionnel.
 
-L’addiction aux écrans se caractérise par une utilisation excessive et compulsive des dispositifs numériques, au point où cela interfère avec la vie quotidienne de l’individu[^1].
+## Beaucoup d'écran, ou un vrai problème ?
 
-### Les risques et les conséquences de l’addiction aux écrans
+Beaucoup d'enfants traversent des périodes d'usage intense, surtout quand un nouveau jeu ou une nouvelle appli arrive. Cela ne suffit pas à parler de maladie. Le tableau montre la différence à observer.
 
-Les enfants surexposés aux écrans peuvent développer divers problèmes, tels que des troubles de l’attention, des problèmes de sommeil et des troubles du comportement[^2]. De plus, cela peut affecter leur développement neurologique et cognitif[^1].
+| Beaucoup de temps d'écran | Signes d'un problème |
+|---|---|
+| Joue beaucoup, mais dort assez les soirs d'école | Veille tard sur les écrans et est souvent épuisé |
+| Les devoirs sont faits la plupart du temps | Les notes baissent, les devoirs sont sautés |
+| Voit encore ses amis et garde d'autres loisirs | A laissé tomber des amis, un sport ou des loisirs qu'il adorait |
+| Râle quand le temps est fini, puis arrête | Se met très en colère ou est très mal quand on lui demande d'arrêter, encore et encore |
+| Raconte ce à quoi il joue ou ce qu'il regarde | Cache combien de temps il y passe, ou ment à ce sujet |
+| L'usage varie avec les vacances et l'humeur | Les problèmes durent depuis des mois et s'aggravent |
 
-## Prévention et conseils pour éviter l’addiction aux écrans
+## Qu'est-ce que le trouble du jeu vidéo ?
 
-Il est primordial d’établir des limites claires concernant le temps passé devant les écrans et d’encourager les enfants à participer à d’autres activités. Les parents jouent un rôle essentiel dans la mise en place de ces limites et dans la promotion d’un usage équilibré des écrans[^3]. Passer du temps ensemble en famille sans écrans renforce les liens familiaux et crée des souvenirs précieux.
+L'Organisation mondiale de la santé (OMS) a inscrit le trouble du jeu vidéo dans la CIM-11, sa classification internationale des maladies.[^1] Il s'agit d'un comportement de jeu qui réunit trois éléments : une perte de contrôle sur le jeu, la priorité donnée au jeu sur les autres intérêts et activités du quotidien, et la poursuite du jeu malgré ses conséquences négatives. Les problèmes doivent être assez graves pour toucher la vie familiale, scolaire ou sociale, et durer en général depuis au moins 12 mois.
 
-## Les dangers d’une surexposition aux écrans pour les enfants et les ados
+C'est peu fréquent. Une revue de 53 études menées dans le monde estime qu'environ 2 à 3 personnes sur 100 remplissent ces critères.[^2] Les estimations étaient plus élevées chez les adolescents et chez les garçons. Elles variaient aussi beaucoup selon le questionnaire utilisé, l'une des raisons pour lesquelles il n'existe pas de test simple à faire chez soi.
 
-### Effets sur le développement chez les enfants et les adolescents
+L'OMS réserve ce diagnostic aux jeux vidéo. Pour les téléphones et les réseaux sociaux, les médecins parlent plutôt d'usage problématique des écrans.
 
-Une surexposition aux écrans peut aussi avoir des effets néfastes sur le développement social, émotionnel des enfants et des adolescents[^1].
+## Quelles questions peuvent m'aider à y voir clair ?
 
-### Trop de temps passé devant les écrans et risque d’obésité
+Pensez aux derniers mois, pas à un seul mauvais week-end. Demandez-vous :
 
-Les enfants qui passent trop de temps devant les écrans présentent également un risque de développer de l’obésité, en raison du manque d’activité physique et des habitudes alimentaires qui peuvent accompagner l’usage excessif des écrans[^4].
+1. **Sommeil :** votre enfant perd-il régulièrement du sommeil à cause des écrans ?
+2. **École :** les notes, l'assiduité ou les devoirs ont-ils baissé ?
+3. **Amis :** s'est-il éloigné de ses amis ou de sa famille dans la vraie vie ?
+4. **Humeur :** semble-t-il abattu, anxieux ou irritable la plupart du temps, surtout loin des écrans ?
+5. **S'arrêter :** essaie-t-il de réduire sans y arriver, ou est-il très contrarié quand on lui demande d'arrêter ?
+6. **Cacher :** cache-t-il ou ment-il sur le temps qu'il y passe ?
 
-### Troubles de l’attention chez les enfants surexposés aux écrans
+Si vous répondez oui à une ou deux questions, commencez par les étapes ci-dessous. Si vous répondez oui à plusieurs, ou si les problèmes durent depuis des mois, parlez-en à un professionnel.
 
-Les enfants surexposés aux écrans sont susceptibles de développer des troubles de l’attention et avoir des difficultés à se concentrer sur des tâches qui ne sont pas liées aux écrans[^2]. Cela peut aussi affecter leurs résultats scolaires.
+Gardez en tête que le lien peut aller dans les deux sens. Une grande revue publiée en 2025 a montré que les enfants qui allaient déjà mal sur le plan émotionnel jouaient ensuite davantage, et que beaucoup jouer était suivi de plus de difficultés.[^3] Parfois, l'écran est une façon de faire face à autre chose.
 
-## Principes pour limiter l’usage des écrans pour les enfants
+## Pourquoi certaines applis sont-elles si difficiles à lâcher ?
 
-Il est important de mettre en place des règles claires et cohérentes concernant l’usage des écrans. Parallèlement à cela, les adultes devraient encourager les plus jeunes à participer à des activités qui ne sont pas liées aux écrans. Ces dernières, comme les jeux en plein air, la lecture, ou les activités artistiques, contribuent au développement physique, cognitif et social des enfants.
+Ce n'est pas qu'une question de volonté. Beaucoup d'applis et de jeux sont conçus pour qu'on continue : fils d'actualité sans fin, récompenses, séries de jours consécutifs. L'Académie américaine de pédiatrie (AAP, 2026) demande aux familles et aux entreprises de prêter attention à ces mécanismes de conception, et pas seulement aux limites de temps.[^4]
 
-## Les jeux vidéo et leur impact sur la santé des enfants
+En parler ouvertement aide. Les enfants sont souvent soulagés d'apprendre que l'attraction qu'ils ressentent est voulue par la conception de l'appli, et que les adultes la ressentent aussi.
 
-### Les jeux vidéo et la santé des enfants
+## Que puis-je faire cette semaine ?
 
-Bien que les jeux vidéo présentent certains avantages, comme le développement de compétences cognitives, ils peuvent également avoir des effets néfastes s’ils sont utilisés de manière excessive[^4].
+1. **Parlez-en à un moment calme.** Demandez ce qu'il aime dans ce jeu ou cette appli et ce que cela lui apporte. Écoutez avant de proposer des changements. Notre cours [Words That Open Doors](/courses/words-that-open-doors) donne des pistes pour en parler sans dispute.
+2. **Fixez ensemble quelques limites claires.** Commencez par les nuits et les repas : les appareils se rechargent hors de la chambre, et les repas se passent sans écran.[^4]
+3. **Ajoutez, ne faites pas que retirer.** Prévoyez du temps hors écran que votre enfant aime vraiment, avec vous ou avec des amis.
+4. **Essayez un petit défi.** Notre [défi pause écrans](/tools/detox-challenge) transforme quelques jours de changement en jeu pour toute la famille.
+5. **Regardez vos propres habitudes.** Les enfants imitent ce que nous faisons plus que ce que nous disons.
 
-### Les bénéfices et les risques des jeux vidéo
+Si le jeu vidéo est le principal sujet, notre [guide sur le jeu vidéo et l'équilibre avec les écrans](/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse) va plus loin. Pour les parents d'adolescents qui semblent perdus dans les écrans, le cours [Someone I Love Is Lost in Screens](/courses/someone-i-love-lost-in-screens) propose un accompagnement pas à pas.
 
-Il est important de trouver un équilibre entre les bénéfices et les risques des jeux vidéo, et de s’assurer que les enfants ne passent pas trop de temps à jouer. Trouver le bon équilibre favorisera leur bien-être général.
+## Quand demander de l'aide
 
-### Conseils pour un usage responsable des jeux vidéo
+Parlez-en à votre médecin traitant, au pédiatre de votre enfant ou à un psychologue si :
 
-Les parents doivent surveiller l’usage des jeux vidéo par leurs enfants, en vérifiant leurs contenus. Ils doivent aussi veiller à ce que ces titres sont adaptés à leur âge. Les parties en groupe ou en famille sont aussi à privilégier. Elles favorisent l’interaction sociale et aident à développer les compétences de communication et d’empathie.
+- les problèmes durent depuis plusieurs mois, ou s'aggravent ;
+- votre enfant ne va plus à l'école ou ne voit plus ses amis ;
+- votre enfant semble très triste, anxieux ou en colère la plupart du temps ;
+- vous sentez que vous n'arrivez plus à en parler avec lui.
 
-## Comment prévenir la dépendance aux écrans chez les jeunes
+Si quelqu'un est en danger immédiat, appelez tout de suite le numéro d'urgence local. Si votre enfant parle de se faire du mal, ou si vous pensez qu'il est en danger, demandez de l'aide immédiatement. Notre [page d'aide](/pages/help) indique les services d'urgence et de soutien de votre pays. Vous pouvez trouver une ligne d'écoute gratuite et confidentielle dans votre pays sur [Find A Helpline](https://findahelpline.com).
 
-### Rôles des parents et des éducateurs
+## À essayer hors écran
 
-Les parents et les éducateurs jouent un rôle important dans la prévention de la dépendance aux écrans chez les jeunes. Il leur revient de fixer des règles quant à l’utilisation des différents appareils. Parallèlement à cela, ils doivent proposer des alternatives afin de ne pas frustrer les enfants, mais aussi pour équilibrer la vie numérique et la vie réelle.
+**Une heure sans écran, organisée par votre enfant** (1 heure, de 6 à 15 ans, aucun matériel)
 
-### Les signes d’une possible addiction aux écrans
+1. Demandez à votre enfant de choisir une heure sans écran cette semaine et ce qu'il veut en faire : une balade, un jeu de société, cuisiner, un tour à vélo.
+2. Notez-la sur le calendrier, et rangez aussi votre propre téléphone.
+3. Ensuite, demandez : « Qu'est-ce qui t'a plu le plus ? » Sans sermon.
+4. Si ça s'est bien passé, prévoyez la suivante ensemble.
 
-Il est important de surveiller les signes d’une possible addiction aux écrans, tels que le temps excessif passé devant les écrans, l’irritabilité lorsque l’accès aux écrans est limité et la négligence d’autres activités.
+Fiche à imprimer : un tableau à gommettes vierge sera bientôt disponible dans les fiches à imprimer de CuroSee, pour que votre enfant coche chaque heure sans écran. Une feuille avec des cases dessinées à la main fait très bien l'affaire dès ce soir.
 
-### Quelle attitude adopter quand un parent se sent démuni devant un écran ?
+Cet article donne des informations générales et ne remplace pas un avis médical. Si vous vous inquiétez pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
-Les parents doivent chercher de l’aide et des ressources pour apprendre à gérer l’usage des écrans par leurs enfants. En effet, ces derniers apprennent également à gérer leur temps de manière efficace.
-
-## L’importance d’une limitation du temps d’exposition aux écrans
-
-Il est crucial de limiter le temps d’exposition aux écrans pour prévenir les risques associés à leur usage excessif.
-
-### Recommandations pour le temps devant les écrans pour les moins de 9 ans
-
-Les experts recommandent d’éviter complètement les écrans pour les enfants de moins de 2 ans, de limiter le temps passé devant les écrans à quelques minutes par jour pour les enfants de 3 à 6 ans. Ils préconisent de restreindre à 1 heure par jour pour les 6 à 9 ans, à titre éducatif et sous la surveillance d’un adulte.
-
-### Recommandations pour les plus de 9 ans
-
-De 9 à 12 ans, ce sera toujours à visée éducative, sans accès à Internet et toujours sous contrôle parental. Entre 12 et 16 ans, ils sont autorisés à surfer sur le Web, toujours sous la supervision des parents. De 16 à 18 ans, ils peuvent bénéficier d’un accès plus large à Internet, toujours dans un cadre éducatif et informatif, sans la présence constante d’un adulte.
-
-## Les écrans dans la vie et leur impact sur le développement des enfants
-
-### Influence des écrans sur le développement des enfants
-
-Les écrans peuvent avoir à la fois des effets positifs et négatifs sur le développement des enfants. Il est important de mettre en place un équilibre sain entre monde numérique et monde réel.
-
-### Les effets positifs et négatifs des écrans
-
-Les écrans peuvent être utilisés de manière éducative, mais attention à ne pas tomber dans l’excès. Tous les effets négatifs inhérents à cette surexposition ont déjà été cités ci-dessus.
-
-### Utilisation des écrans pour favoriser les apprentissages
-
-Les écrans peuvent être utilisés de manière constructive pour favoriser les apprentissages. Il s’agit d’opter pour des contenus informatifs et éducatifs.
-
-## Stratégies de prévention et d’intervention pour un bon usage des écrans
-
-Il est important de mettre en place des stratégies de prévention et d’intervention pour encourager un bon usage des écrans. Cela peut consister à éduquer les petits sur les conséquences négatives d’une surexposition tout en mettant en avant les effets positifs d’une utilisation modérée. Proposer des alternatives comme des activités créatives, ludiques ou sportives, encourage un usage responsable et modéré de la technologie.
-
-## En conclusion,
-
-Surveiller l’usage des écrans par les enfants et mettre en place des limites claires aident à prévenir les risques associés à leur usage excessif, tels que la dépendance. Les parents et les éducateurs jouent un rôle essentiel dans la promotion d’un usage équilibré et responsable des écrans. Proposer des alternatives aux écrans assure un développement équilibré et sain chez les enfants, tout en renforçant les liens sociaux et familiaux.
-
-**Disclaimer**
-
-Cet article est basé sur des études scientifiques et vise à fournir des informations fiables et à jour. Cependant, il ne remplace pas les conseils d’un professionnel de la santé.
-
-[^1]: Neophytou, E., Manwell, L., & Eikelboom, R. (2019). Effects of Excessive Screen Time on Neurodevelopment, Learning, Memory, Mental Health, and Neurodegeneration: a Scoping Review. [Lien vers l’article](https://doi.org/10.1007/s11469-019-00182-2)
-
-[^2]: McArthur, B., Volkova, V. G., Tomopoulos, S., & Madigan, S. (2022). Global Prevalence of Meeting Screen Time Guidelines Among Children 5 Years and Younger: A Systematic Review and Meta-analysis. [Lien vers l’article](https://doi.org/10.1001/jamapediatrics.2021.6386)
-
-[^3]: Liu, W., Wu, X., Huang, K., Yan, S., Ma, L., Cao, H., Gan, H., & Tao, F. (2021). Early childhood screen time as a predictor of emotional and behavioral problems in children at 4 years: a birth cohort study in China. [Lien vers l’article](https://doi.org/10.1186/s12199-020-00926-w)
-
-[^4]: Moitra, P., & Madan, J. (2022). Impact of screen time during COVID-19 on eating habits, physical activity, sleep, and depression symptoms: A cross-sectional study in Indian adolescents. [Lien vers l’article](https://doi.org/10.1371/journal.pone.0264951)
+[^1]: World Health Organization (2020). Addictive behaviours: Gaming disorder (questions and answers). https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder
+[^2]: Stevens MW, Dorstyn D, Delfabbro PH, King DL (2021). Global prevalence of gaming disorder: A systematic review and meta-analysis. *Australian & New Zealand Journal of Psychiatry*, 55(6), 553-568. https://doi.org/10.1177/0004867420962851
+[^3]: Vasconcellos RP, et al. (2025). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
+[^4]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
