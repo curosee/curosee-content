@@ -1,0 +1,25 @@
+{
+  "name": "curosee-content-editor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sveltia CMS for editor.curosee.com, built into static files with no CDN",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "vite build",
+    "check": "node scripts/check.mjs",
+    "check:dist": "node scripts/check.mjs --dist",
+    "test": "node --test \"scripts/**/*.test.mjs\"",
+    "preview": "node scripts/serve.mjs",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "devDependencies": {
+    "@sveltia/cms": "5.7.0",
+    "ajv": "8.20.0",
+    "js-yaml": "4.3.3",
+    "playwright": "1.58.2",
+    "vite": "8.4.2"
+  }
+}

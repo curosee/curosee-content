@@ -1,0 +1,60 @@
+translationKey: conflict-de-escalation
+code: P3
+persona: parent
+icon: sticker-leaf
+title: "Cuando sube el tono"
+description: "Ocho frases y gestos para los momentos tensos por las pantallas. Primero baja el ritmo, después escucha y más tarde busquen juntos una solución."
+updated: "2026-12-10"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "9ff18274f997485e"
+cards:
+  - id: p3-01
+    icon: sticker-leaf
+    ageBands: ["3-5", "6-9", "10-12", "13-17"]
+    title: "Primero, una pausa"
+    front: "Yo también me estoy alterando. Voy a respirar despacio tres veces antes de hablar."
+    back: "Apoya los dos pies en el suelo y suelta el aire despacio, tres veces. Tu calma ayuda a tu hijo a encontrar la suya."
+  - id: p3-02
+    icon: sticker-heart
+    ageBands: ["3-5", "6-9"]
+    title: "Ponerle nombre"
+    front: "Da mucha rabia que se acabe el juego, ¿verdad? Es difícil. Estoy aquí."
+    back: "Ponte a su altura, nombra una emoción y guarda silencio. Deja que tu hijo te corrija. Todavía no hay nada que resolver."
+  - id: p3-03
+    icon: glyph-music
+    ageBands: ["6-9", "10-12", "13-17"]
+    title: "Más bajito"
+    front: "Quiero escucharte y no puedo si gritamos. ¿Bajamos el volumen los dos?"
+    back: "Siéntate y baja la voz, casi hasta un susurro. Espera a que se relajen tus hombros antes de seguir."
+  - id: p3-04
+    icon: glyph-walk
+    ageBands: ["10-12", "13-17"]
+    title: "Un descanso"
+    front: "Hagamos una pausa y hablemos en veinte minutos. Yo voy a buscarte."
+    back: "Vayan a cuartos distintos o salgan a caminar. Pon un temporizador y cumple: vuelve, aunque solo sea para saludar."
+  - id: p3-05
+    icon: sticker-rainbow
+    ageBands: ["3-5", "6-9", "10-12"]
+    title: "A salvo"
+    front: "Puedes enojarte todo lo que necesites. No voy a dejar que nadie se lastime."
+    back: "Aparta lo frágil y quédate cerca. Dale un cojín para apretar. Si el enojo suele acabar en golpes, consulta a su médico."
+  - id: p3-06
+    icon: glyph-talk
+    ageBands: ["10-12", "13-17"]
+    title: "Lo que entendí"
+    front: "Cuéntame tu versión. Yo la repito para que veas si te entendí."
+    back: "Escucha hasta el final y di: “Entonces, para ti lo más difícil es…”. Pregunta si es así antes de dar tu opinión."
+  - id: p3-07
+    icon: sticker-moon
+    ageBands: ["10-12", "13-17"]
+    title: "Mañana, con calma"
+    front: "Esto es importante y no lo vamos a resolver esta noche. Hablemos mañana, con más descanso."
+    back: "Elige para mañana un momento y un lugar agradables, como el desayuno o un paseo. Anótalo y pégalo en el refrigerador."
+  - id: p3-08
+    icon: sticker-sun
+    ageBands: ["3-5", "6-9", "10-12", "13-17"]
+    title: "Hacer las paces"
+    front: "Perdón por gritar. Me importas más que cualquier regla sobre pantallas."
+    back: "Discúlpate solo por tu parte, sin “pero”. Después compartan algo pequeño, como una merienda o mirar el cielo."

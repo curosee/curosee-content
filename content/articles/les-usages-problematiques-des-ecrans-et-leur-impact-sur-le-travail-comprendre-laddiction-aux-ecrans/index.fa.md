@@ -12,7 +12,8 @@ sourceLocale: fr
 translation:
   status: machine
   sourceHash: c8a12f04643cbc8b
-draft: false
+draft: true
+draftReason: "Not in the v1 launch set (TASK-024 editorial triage): the topic is outside the family focus (adults, couples, work or sociology), the text is generic and its sources are unverified. Rewrite under the content rules before publishing."
 legacy:
   wpId: 716
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-usages-problematiques-des-ecrans-et-leur-impact-sur-le-travail-comprendre-laddiction-aux-ecrans/

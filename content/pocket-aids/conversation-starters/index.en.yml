@@ -1,0 +1,59 @@
+translationKey: conversation-starters
+code: H1
+persona: supporter
+icon: glyph-talk
+title: "Opening the conversation"
+description: "Eight gentle ways to talk about screens with someone you care about. Ask one question, listen well and leave the door open."
+updated: "2026-12-10"
+sourceLocale: en
+translation:
+  status: source
+cards:
+  - id: h1-01
+    icon: sticker-heart
+    ageBands: ["13-17", "adults"]
+    title: "Start with care"
+    front: "I miss spending time with you. Shall we have a coffee or tea this week?"
+    back: "Choose a calm moment, away from any argument. Suggest something simple, and leave screens out of your first sentence."
+  - id: h1-02
+    icon: glyph-talk
+    ageBands: ["13-17", "adults"]
+    title: "Ask first"
+    front: "There’s something I’d like to talk about. Is this a good time?"
+    back: "If the answer is no, say “Thanks for telling me” and ask when would be better. Waiting shows respect."
+  - id: h1-03
+    icon: sticker-leaf
+    ageBands: ["13-17", "adults"]
+    title: "What I noticed"
+    front: "You seem low on energy lately. How are you, really?"
+    back: "Mention one thing you saw, with no “always” or “never”. Then stay quiet and count to ten in your head."
+  - id: h1-04
+    icon: glyph-board-game
+    ageBands: ["13-17", "adults"]
+    title: "What it gives you"
+    front: "What do you enjoy most about it? I’d like to understand."
+    back: "Look for the need behind the screen: rest, friends, feeling capable. Then repeat what you heard in your own words."
+  - id: h1-05
+    icon: sticker-star
+    ageBands: ["13-17", "adults"]
+    title: "Zero to ten"
+    front: "From 0 to 10, how happy are you with your screen time?"
+    back: "Say thanks, then ask, “What would make it one point higher?” Let them find the answer, without giving tips."
+  - id: h1-06
+    icon: glyph-phone-basket
+    ageBands: ["13-17", "adults"]
+    title: "Me too"
+    front: "I find it hard to put my phone down too. Shall we try something together?"
+    back: "Suggest one small shared plan for this week, such as a phone-free meal or an evening walk. Then keep your side of it."
+  - id: h1-07
+    icon: sticker-rainbow
+    ageBands: ["13-17", "adults"]
+    title: "Offer help"
+    front: "You don’t have to handle this alone. Shall we look for support together?"
+    back: "Offer one step, like finding a doctor or counselor. If anyone is in immediate danger, call your local emergency number."
+  - id: h1-08
+    icon: sticker-sun
+    ageBands: ["13-17", "adults"]
+    title: "The door stays open"
+    front: "No need to answer now. I care about you, and I’m here whenever you want to talk."
+    back: "Stop here and do something ordinary together. Look after yourself too: tell a friend how you feel."
