@@ -1,127 +1,121 @@
 ---
 translationKey: les-dangers-de-laddiction-aux-ecrans-chez-les-enfants
-title: Los peligros de la adicción a las pantallas en los niños
-description: La adicción a las pantallas es una amenaza que se cierne sobre los niños en la actualidad.
+title: ¿Mi hijo es adicto a las pantallas? Señales de un problema y qué ayuda
+seo:
+  title: ¿Mi hijo es adicto a las pantallas? Señales y qué ayuda
+description: La mayor parte del uso intenso no es una adicción. Fíjate en lo que se pierde, como sueño, estudios, amigos y ánimo, y en si tu hijo es capaz de parar.
 date: "2023-12-07"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
-image: /media/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants/cover.webp
-imageAlt: Los peligros de la adicción a las pantallas en los niños
+image: /media/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants/teen-girl-looking-at-phone.webp
+imageAlt: Una adolescente sentada, abrazada a sus rodillas, mira su teléfono.
 imageCredit: Alexander Grey / Unsplash
-sourceLocale: fr
+faq:
+  - q: ¿Cuántas horas de pantalla se consideran adicción?
+    a: Ningún número de horas significa adicción. Los médicos miran el efecto en la vida del niño, no el reloj. La OMS describe el trastorno por videojuegos como perder el control sobre el juego, ponerlo por delante de otros intereses y seguir a pesar del daño, con problemas serios en la vida diaria, normalmente durante al menos 12 meses. Un niño que juega muchas horas pero duerme, aprende y ve a sus amigos no está en ese grupo.
+  - q: ¿Debo quitarle el dispositivo?
+    a: Quitarlo de golpe, como castigo, suele traer conflictos y secretos, y no enseña al niño a manejar las pantallas. Suele funcionar mejor acordar juntos límites claros, como nada de dispositivos por la noche y comidas sin pantallas, y añadir actividades sin pantallas que le gusten. Si su seguridad está en riesgo, por ejemplo por contacto con desconocidos, actúa enseguida y explica por qué.
+  - q: ¿Existe un test de adicción a las pantallas?
+    a: No hay un test fiable para hacer en casa. Los profesionales usan cuestionarios como primer paso, pero dan resultados muy distintos según cuál se use. Un médico o un psicólogo mira la situación completa a lo largo del tiempo. Las seis preguntas de este artículo pueden ayudarte a decidir si hablar con un profesional, pero no son un diagnóstico.
+sourceLocale: en
 translation:
   status: machine
-  sourceHash: baa3b51bc33ed587
-draft: false
+  sourceHash: f16dc8cb774baf4b
+draft: true
+draftReason: Rewritten mental-health piece (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
   wpId: 528
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants/
 ---
 
-La adicción a las pantallas es una amenaza que se cierne sobre los niños actualmente. Las pantallas están omnipresentes en nuestra vida cotidiana, al igual que en la de los más pequeños. Sin embargo, un uso excesivo puede ocasionar serios problemas en ellos. Este artículo pretende advertir sobre los peligros de la adicción a las pantallas en los niños, apoyándose en estudios científicos recientes.
+La mayor parte del uso intenso de pantallas no es una adicción. Un niño puede pasar mucho tiempo con pantallas y aun así dormir bien, seguir el ritmo en clase, ver a sus amigos y parar cuando se lo piden. La señal de alarma es lo que se pierde. Si las pantallas están desplazando el sueño, los estudios, las amistades o el ánimo, y tu hijo no consigue reducirlas, es momento de actuar y quizá de pedir ayuda.
 
-## La adicción a las pantallas en los niños
+## Lo esencial
 
-### ¿Qué es la adicción a las pantallas?
+- Mucho tiempo de pantalla y uso problemático no son lo mismo.
+- El "trastorno por videojuegos" es un diagnóstico clínico poco frecuente que hace un profesional, no una etiqueta para un niño al que le encantan los juegos.
+- Fíjate en seis áreas: sueño, estudios, amigos, ánimo, capacidad de parar y ocultación.
+- Los límites tranquilos y acordados juntos funcionan mejor que las prohibiciones repentinas.
+- Si tu hijo parece muy decaído, ansioso o en peligro, habla pronto con un profesional.
 
-La adicción a las pantallas se caracteriza por un uso excesivo y compulsivo de los dispositivos digitales, hasta el punto de que interfiere con la vida cotidiana del individuo[^1].
+## ¿Mucho tiempo de pantalla o un problema?
 
-### Los riesgos y las consecuencias de la adicción a las pantallas
+Muchos niños pasan épocas de usar mucho las pantallas, sobre todo cuando llega un juego o una app nueva. Eso por sí solo no es señal de enfermedad. La tabla muestra la diferencia que conviene observar.
 
-Los niños sobreexpuestos a las pantallas pueden desarrollar diversos problemas, como trastornos de la atención, problemas de sueño y trastornos del comportamiento[^2]. Además, esto puede afectar su desarrollo neurológico y cognitivo[^1].
+| Mucho tiempo de pantalla | Señales de un problema |
+|---|---|
+| Juega mucho, pero duerme lo suficiente entre semana | Se queda despierto hasta tarde con pantallas y suele estar agotado |
+| Los deberes casi siempre se hacen | Bajan las notas, se salta los deberes |
+| Sigue viendo a sus amigos y disfruta de otras aficiones | Ha dejado amigos, deporte o aficiones que le encantaban |
+| Protesta cuando se acaba el tiempo, pero para | Se enfada mucho o se angustia cuando le piden parar, una y otra vez |
+| Cuenta a qué juega o qué ve | Oculta cuánto lo usa o miente sobre ello |
+| El uso sube y baja con las vacaciones y el ánimo | Los problemas duran meses y van a peor |
 
-## Prevención y consejos para evitar la adicción a las pantallas
+## ¿Qué es el trastorno por videojuegos?
 
-Es primordial establecer límites claros respecto al tiempo frente a las pantallas y fomentar que los niños participen en otras actividades. Los padres desempeñan un papel esencial en la instauración de estos límites y en la promoción de un uso equilibrado de las pantallas[^3]. Pasar tiempo en familia sin pantallas refuerza los lazos familiares y crea recuerdos valiosos.
+La Organización Mundial de la Salud (OMS) incluye el trastorno por videojuegos en la CIE-11, su clasificación internacional de enfermedades.[^1] Se trata de un patrón de juego con tres rasgos: pérdida de control sobre el juego, darle prioridad frente a otros intereses y actividades diarias, y seguir jugando a pesar del daño. Los problemas deben ser tan serios que afecten a la vida familiar, escolar o social, y suelen durar al menos 12 meses.
 
-## Los peligros de una sobreexposición a las pantallas para los niños y los adolescentes
+Es poco frecuente. Una revisión de 53 estudios de todo el mundo estimó que unas 2 o 3 personas de cada 100 cumplen los criterios.[^2] Las cifras eran más altas en adolescentes y en chicos. También variaban mucho según el cuestionario usado, una de las razones por las que no existe un test sencillo para hacer en casa.
 
-### Efectos en el desarrollo de los niños y los adolescentes
+La OMS usa este diagnóstico solo para los videojuegos. Para el móvil y las redes sociales, los médicos suelen hablar de uso problemático de las pantallas.
 
-Una sobreexposición a las pantallas también puede tener efectos perjudiciales en el desarrollo social y emocional de los niños y adolescentes[^1].
+## ¿Qué preguntas me ayudan a decidir?
 
-### Demasiado tiempo frente a las pantallas y riesgo de obesidad
+Piensa en los últimos meses, no en un mal fin de semana. Pregúntate:
 
-Los niños que pasan demasiado tiempo frente a las pantallas presentan asimismo un riesgo de desarrollar obesidad, debido a la falta de actividad física y a los hábitos alimentarios que pueden acompañar el uso excesivo de las pantallas[^4].
+1. **Sueño:** ¿pierde sueño a menudo por las pantallas?
+2. **Estudios:** ¿han bajado las notas, la asistencia o los deberes?
+3. **Amigos:** ¿se ha alejado de sus amigos o de la familia en la vida real?
+4. **Ánimo:** ¿parece decaído, ansioso o irritable gran parte del tiempo, sobre todo lejos de las pantallas?
+5. **Parar:** ¿intenta reducir una y otra vez sin conseguirlo, o se altera mucho cuando le piden parar?
+6. **Ocultar:** ¿oculta o miente sobre cuánto lo usa?
 
-### Trastornos de la atención en los niños sobreexpuestos a las pantallas
+Si respondes que sí a una o dos, empieza por los pasos de abajo. Si respondes que sí a varias, o los problemas duran meses, habla con un profesional.
 
-Los niños sobreexpuestos a las pantallas son más propensos a desarrollar trastornos de la atención y a tener dificultades para concentrarse en tareas que no están relacionadas con las pantallas[^2]. Esto también puede afectar sus resultados escolares.
+Recuerda que la relación puede ir en ambos sentidos. Una gran revisión de 2025 encontró que los niños que ya lo estaban pasando mal emocionalmente jugaban más después, y que jugar mucho iba seguido de más problemas.[^3] A veces, la pantalla es una forma de afrontar otra cosa.
 
-## Principios para limitar el uso de las pantallas para los niños
+## ¿Por qué cuesta tanto soltar algunas apps?
 
-Es importante establecer normas claras y coherentes respecto al uso de las pantallas. Paralelamente, los adultos deberían animar a los más pequeños a participar en actividades que no estén relacionadas con las pantallas. Estas últimas, como los juegos al aire libre, la lectura o las actividades artísticas, contribuyen al desarrollo físico, cognitivo y social de los niños.
+No es solo cuestión de fuerza de voluntad. Muchas apps y juegos están diseñados para que sigas usándolos, con contenidos sin fin, recompensas y rachas. La Academia Estadounidense de Pediatría (AAP, 2026) pide a familias y empresas que presten atención a esos rasgos de diseño, no solo a los límites de tiempo.[^4]
 
-## Los videojuegos y su impacto en la salud de los niños
+Hablarlo abiertamente ayuda. A muchos niños les alivia saber que esa atracción viene del propio diseño, y que los adultos también la sienten.
 
-### Los videojuegos y la salud de los niños
+## ¿Qué puedo hacer esta semana?
 
-Aunque los videojuegos presentan ciertas ventajas, como el desarrollo de habilidades cognitivas, también pueden tener efectos perjudiciales si se utilizan de manera excesiva[^4].
+1. **Habla en un momento tranquilo.** Pregúntale qué le gusta del juego o la app y qué le aporta. Escucha antes de proponer cambios. Nuestro curso [Words That Open Doors](/courses/words-that-open-doors) tiene ideas para hablar sin pelear.
+2. **Acordad juntos unos pocos límites claros.** Empieza por las noches y las comidas: los dispositivos se cargan fuera del dormitorio y las comidas son sin pantallas.[^4]
+3. **Añade, no solo quites.** Planea tiempo sin pantallas que a tu hijo le guste de verdad, contigo o con amigos.
+4. **Prueba un reto corto.** Nuestro [reto de descanso de pantallas](/tools/detox-challenge) convierte unos días de cambio en un juego para toda la familia.
+5. **Mira tus propios hábitos.** Los niños copian lo que hacemos más que lo que decimos.
 
-### Beneficios y riesgos de los videojuegos
+Si el tema principal son los videojuegos, nuestra [guía sobre videojuegos y equilibrio con las pantallas](/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse) va más allá. Para padres de adolescentes que parecen perdidos en las pantallas, el curso [Someone I Love Is Lost in Screens](/courses/someone-i-love-lost-in-screens) ofrece apoyo paso a paso.
 
-Es importante encontrar un equilibrio entre los beneficios y los riesgos de los videojuegos, y asegurarse de que los niños no pasen demasiado tiempo jugando. Encontrar el equilibrio adecuado favorecerá su bienestar general.
+## Cuándo pedir ayuda
 
-### Consejos para un uso responsable de los videojuegos
+Habla con tu médico de familia, con el pediatra de tu hijo o con un psicólogo si:
 
-Los padres deben supervisar el uso de los videojuegos por parte de sus hijos, verificando sus contenidos. También deben cerciorarse de que estos títulos son adecuados para su edad. Conviene privilegiar las partidas en grupo o en familia. Favorecen la interacción social y ayudan a desarrollar las habilidades de comunicación y empatía.
+- los problemas duran varios meses o van a peor;
+- tu hijo ha dejado de ir a clase o de ver a sus amigos;
+- tu hijo parece muy triste, ansioso o enfadado gran parte del tiempo;
+- sientes que ya no podéis hablar del tema.
 
-## Cómo prevenir la dependencia a las pantallas en los jóvenes
+Si tu hijo habla de hacerse daño, o crees que está en peligro, pide ayuda de inmediato. Nuestra [página de ayuda](/pages/help) recoge los servicios de urgencia y apoyo de tu país.
 
-### Roles de los padres y educadores
+## Prueba esto sin pantallas
 
-Los padres y los educadores desempeñan un papel importante en la prevención de la dependencia a las pantallas en los jóvenes. Les corresponde fijar reglas sobre el uso de los distintos dispositivos. Paralelamente, deben ofrecer alternativas para no frustrar a los niños, pero también para equilibrar la vida digital y la vida real.
+**Una hora sin pantallas, planeada por tu hijo** (1 hora, de 6 a 15 años, no necesitas nada)
 
-### Señales de una posible adicción a las pantallas
+1. Pide a tu hijo que elija una hora sin pantallas esta semana y qué hacer en ella: un paseo, un juego de mesa, cocinar, una vuelta en bici.
+2. Apuntadla en el calendario y guarda también tu propio móvil.
+3. Después, pregunta: "¿Qué fue lo mejor?" Sin sermones.
+4. Si salió bien, planead juntos la siguiente.
 
-Es importante vigilar las señales de una posible adicción a las pantallas, tales como el tiempo excesivo frente a las pantallas, la irritabilidad cuando se limita el acceso a las pantallas y la negligencia de otras actividades.
+Imprimible: pronto habrá una tabla de pegatinas en blanco entre los imprimibles de CuroSee, para que tu hijo marque cada hora sin pantallas. Mientras tanto, una hoja con casillas dibujadas a mano sirve igual de bien esta noche.
 
-### ¿Qué actitud adoptar cuando un progenitor se siente desamparado ante las pantallas?
+Este artículo ofrece información general y no sustituye el consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
-Los padres deben buscar ayuda y recursos para aprender a gestionar el uso de las pantallas por parte de sus hijos. De hecho, estos últimos también aprenden a gestionar su tiempo de manera eficaz.
-
-## La importancia de limitar el tiempo de exposición a las pantallas
-
-Es crucial limitar el tiempo de exposición a las pantallas para prevenir los riesgos asociados a su uso excesivo.
-
-### Recomendaciones para el tiempo frente a las pantallas para menores de 9 años
-
-Los expertos recomiendan evitar por completo las pantallas en niños menores de 2 años, limitar el tiempo frente a las pantallas a unos minutos al día para los niños de 3 a 6 años. Proponen restringirlo a 1 hora al día para los de 6 a 9 años, con fines educativos y bajo la supervisión de un adulto.
-
-### Recomendaciones para los mayores de 9 años
-
-De 9 a 12 años, será siempre con finalidad educativa, sin acceso a Internet y siempre bajo control parental. Entre 12 y 16 años, se les permite navegar por la web, siempre bajo la supervisión de los padres. De 16 a 18 años, pueden beneficiarse de un acceso más amplio a Internet, siempre en un marco educativo e informativo, sin la presencia constante de un adulto.
-
-## Las pantallas en la vida y su impacto en el desarrollo de los niños
-
-### Influencia de las pantallas en el desarrollo de los niños
-
-Las pantallas pueden tener tanto efectos positivos como negativos en el desarrollo de los niños. Es importante establecer un equilibrio sano entre el mundo digital y el mundo real.
-
-### Efectos positivos y negativos de las pantallas
-
-Las pantallas pueden utilizarse con fines educativos, pero hay que tener cuidado de no caer en el exceso. Todos los efectos negativos inherentes a esta sobreexposición ya han sido citados más arriba.
-
-### Uso de las pantallas para favorecer los aprendizajes
-
-Las pantallas pueden emplearse de forma constructiva para favorecer los aprendizajes. Se trata de optar por contenidos informativos y educativos.
-
-## Estrategias de prevención e intervención para un buen uso de las pantallas
-
-Es importante implementar estrategias de prevención e intervención para fomentar un buen uso de las pantallas. Esto puede consistir en educar a los pequeños sobre las consecuencias negativas de una sobreexposición, al tiempo que se destacan los efectos positivos de un uso moderado. Ofrecer alternativas como actividades creativas, lúdicas o deportivas, fomenta un uso responsable y moderado de la tecnología.
-
-## En conclusión,
-
-Vigilar el uso de las pantallas por parte de los niños y establecer límites claros ayuda a prevenir los riesgos asociados a su uso excesivo, como la dependencia. Los padres y educadores desempeñan un papel esencial en la promoción de un uso equilibrado y responsable de las pantallas. Ofrecer alternativas a las pantallas asegura un desarrollo equilibrado y saludable en los niños, al tiempo que refuerza los lazos sociales y familiares.
-
-**Descargo de responsabilidad**
-
-Este artículo se basa en estudios científicos y pretende proporcionar información fiable y actualizada. Sin embargo, no sustituye los consejos de un profesional de la salud.
-
-[^1]: Neophytou, E., Manwell, L., & Eikelboom, R. (2019). Effects of Excessive Screen Time on Neurodevelopment, Learning, Memory, Mental Health, and Neurodegeneration: a Scoping Review. [Enlace al artículo](https://doi.org/10.1007/s11469-019-00182-2)
-
-[^2]: McArthur, B., Volkova, V. G., Tomopoulos, S., & Madigan, S. (2022). Global Prevalence of Meeting Screen Time Guidelines Among Children 5 Years and Younger: A Systematic Review and Meta-analysis. [Enlace al artículo](https://doi.org/10.1001/jamapediatrics.2021.6386)
-
-[^3]: Liu, W., Wu, X., Huang, K., Yan, S., Ma, L., Cao, H., Gan, H., & Tao, F. (2021). Early childhood screen time as a predictor of emotional and behavioral problems in children at 4 years: a birth cohort study in China. [Enlace al artículo](https://doi.org/10.1186/s12199-020-00926-w)
-
-[^4]: Moitra, P., & Madan, J. (2022). Impact of screen time during COVID-19 on eating habits, physical activity, sleep, and depression symptoms: A cross-sectional study in Indian adolescents. [Enlace al artículo](https://doi.org/10.1371/journal.pone.0264951)
+[^1]: World Health Organization (2020). Addictive behaviours: Gaming disorder (questions and answers). https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder
+[^2]: Stevens MW, Dorstyn D, Delfabbro PH, King DL (2021). Global prevalence of gaming disorder: A systematic review and meta-analysis. *Australian & New Zealand Journal of Psychiatry*, 55(6), 553-568. https://doi.org/10.1177/0004867420962851
+[^3]: Vasconcellos RP, et al. (2025). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
+[^4]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
