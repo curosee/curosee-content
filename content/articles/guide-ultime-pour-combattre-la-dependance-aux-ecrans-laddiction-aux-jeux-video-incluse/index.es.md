@@ -89,7 +89,7 @@ Parar en mitad de una partida le parece injusto a un niño y puede dejar tirados
 - **Deja consolas y dispositivos fuera de los dormitorios por la noche** y apágalos una hora antes de dormir.
 - **Planifica el tiempo de juego** en el calendario, por ejemplo sesiones más largas el fin de semana.
 
-Añade estas normas a vuestro plan familiar con nuestra [herramienta de plan de medios](/tools/media-plan). Si el enfado al perder es frecuente, nuestro artículo sobre [pantallas y agresividad](/articles/ecran-et-agressivite-chez-les-jeunes-enfants) tiene ideas para calmarse.
+Añade estas normas a tu plan familiar con nuestra [herramienta de plan de medios](/tools/media-plan). Si el enfado al perder es frecuente, nuestro artículo sobre [pantallas y agresividad](/articles/ecran-et-agressivite-chez-les-jeunes-enfants) tiene ideas para calmarse.
 
 ## Cuándo pedir ayuda
 
