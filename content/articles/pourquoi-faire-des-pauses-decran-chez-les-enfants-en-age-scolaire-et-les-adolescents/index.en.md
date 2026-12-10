@@ -66,6 +66,8 @@ Sleep is part of this. Screens late in the evening can push bedtime back. Our ar
 - **Do homework on a screen in short chunks,** with a break between them. Our article on [screens at school](/articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation) has more ideas.
 - **Take breaks yourself.** Children copy what they see.
 
+Write your family's break rhythm into a shared plan with our [media plan tool](/tools/media-plan).
+
 For a fuller picture of how much screen time suits each age, see our [guide by age](/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun).
 
 ## When to get help

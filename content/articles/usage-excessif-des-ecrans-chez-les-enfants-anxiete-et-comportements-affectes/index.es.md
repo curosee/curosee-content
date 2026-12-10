@@ -16,6 +16,8 @@ faq:
     a: "Puede serlo. Mucha gente desliza más cuando se siente preocupada, sola o decaída, y deslizar mucho rato puede dejarla peor. No es un diagnóstico, pero merece una pregunta suave: «He notado que estás mucho con el móvil por la noche. ¿Cómo estás?». Fíjate en el sueño y el ánimo, no solo en los minutos."
   - q: ¿Pueden ayudar los amigos en línea a un niño ansioso?
     a: "Sí. Los amigos en línea pueden dar un apoyo real, sobre todo a niños que se sienten diferentes o aislados donde viven. El objetivo no es quitarlos, sino mantener un equilibrio: algo de tiempo cara a cara, ajustes de privacidad seguros y una puerta abierta para que tu hijo te cuente si algo en internet le hace sentir mal."
+seo:
+  title: "Pantallas, ansiedad y bajo ánimo en niños: qué ayuda"
 sourceLocale: en
 translation:
   status: machine

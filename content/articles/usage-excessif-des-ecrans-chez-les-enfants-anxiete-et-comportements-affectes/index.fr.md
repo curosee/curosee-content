@@ -16,6 +16,8 @@ faq:
     a: "Cela peut l'être. Beaucoup de gens font défiler davantage quand ils se sentent inquiets, seuls ou abattus, et ce défilement peut ensuite les faire se sentir encore moins bien. Ce n'est pas un diagnostic, mais cela mérite une question douce\_: «\_J'ai remarqué que tu es souvent sur ton téléphone tard le soir. Comment tu vas\_?\_» Regardez le sommeil et l'humeur, pas seulement les minutes."
   - q: "Les amis en ligne peuvent-ils aider un enfant anxieux\_?"
     a: "Oui. Les amis en ligne peuvent apporter un vrai soutien, surtout aux enfants qui se sentent différents ou isolés là où ils vivent. Le but n'est pas de les supprimer mais de garder un équilibre\_: du temps en face à face, des paramètres de confidentialité sûrs et une porte ouverte pour que votre enfant puisse vous dire si quelque chose en ligne le met mal à l'aise."
+seo:
+  title: "Écrans, anxiété et déprime chez les jeunes\_: ce qui aide"
 sourceLocale: en
 translation:
   status: machine

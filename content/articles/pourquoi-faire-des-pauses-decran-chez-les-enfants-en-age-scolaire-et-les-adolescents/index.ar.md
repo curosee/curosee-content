@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: e74fd37a3d2e6c84
+  sourceHash: ee106c6cab018ac4
 draft: false
 legacy:
   wpId: 605
@@ -66,6 +66,8 @@ legacy:
 - **اخرجوا كل يوم،** ولو 15 دقيقة، وأكثر في عطلة نهاية الأسبوع.
 - **أنجزوا الواجبات على الشاشة على دفعات قصيرة،** مع استراحة بين كل دفعة. يقدّم مقالنا عن [الشاشات في المدرسة](/articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation) أفكارًا أخرى.
 - **خذوا استراحات أنتم أيضًا.** الأطفال يقلّدون ما يرونه.
+
+اكتبوا إيقاع الاستراحات في عائلتكم ضمن خطة مشتركة باستخدام [أداة الخطة الإعلامية](/tools/media-plan).
 
 لمعرفة وقت الشاشة المناسب لكل عمر، راجعوا [دليلنا حسب العمر](/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun).
 

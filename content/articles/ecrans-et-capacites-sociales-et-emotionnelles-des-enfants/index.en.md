@@ -85,6 +85,8 @@ Shyness is a temperament, not a problem to fix. Some shy children find screens a
 4. **Watch together and talk** about how the characters felt and what they could have done.
 5. **Make space for friends:** play dates, clubs, sports or time with cousins.
 
+Write your screen-free times, such as meals and play dates, into a family plan with our [media plan tool](/tools/media-plan).
+
 ## When to get help
 
 Talk to your doctor, health visitor or your child's teacher if your child:

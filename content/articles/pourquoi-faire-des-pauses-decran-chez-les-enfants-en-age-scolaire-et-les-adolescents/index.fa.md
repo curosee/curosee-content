@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: e74fd37a3d2e6c84
+  sourceHash: ee106c6cab018ac4
 draft: false
 legacy:
   wpId: 605
@@ -66,6 +66,8 @@ legacy:
 - **هر روز بیرون بروید،** حتی ۱۵ دقیقه، و آخر هفته‌ها بیشتر.
 - **تکالیف روی صفحه را در بخش‌های کوتاه انجام دهید،** با یک وقفه بین هر بخش. مقالهٔ ما دربارهٔ [صفحه‌نمایش در مدرسه](/articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation) ایده‌های بیشتری دارد.
 - **خودتان هم وقفه بگیرید.** بچه‌ها از چیزی که می‌بینند تقلید می‌کنند.
+
+ریتم وقفه‌های خانواده را با [ابزار برنامهٔ رسانه‌ای](/tools/media-plan) در یک برنامهٔ مشترک بنویسید.
 
 برای اینکه بدانید چه مقدار صفحه‌نمایش برای هر سن مناسب است، [راهنمای ما بر اساس سن](/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun) را ببینید.
 

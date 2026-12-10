@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: e74fd37a3d2e6c84
+  sourceHash: ee106c6cab018ac4
 draft: false
 legacy:
   wpId: 605
@@ -66,6 +66,8 @@ El sueño forma parte de esto. Las pantallas a última hora pueden retrasar la h
 - **Salid cada día,** aunque sean 15 minutos, y más los fines de semana.
 - **Haced los deberes en pantalla en bloques cortos,** con una pausa entre ellos. Nuestro artículo sobre [las pantallas en el colegio](/articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation) tiene más ideas.
 - **Haz pausas tú también.** Los niños copian lo que ven.
+
+Anotad el ritmo de pausas de la familia en un plan común con nuestra [herramienta de plan de medios](/tools/media-plan).
 
 Para saber qué tiempo de pantalla conviene a cada edad, consulta nuestra [guía por edades](/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun).
 

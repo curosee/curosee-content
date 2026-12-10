@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: e74fd37a3d2e6c84
+  sourceHash: ee106c6cab018ac4
 draft: false
 legacy:
   wpId: 605
@@ -66,6 +66,8 @@ Le sommeil en fait partie. Les écrans tard le soir peuvent retarder le coucher.
 - **Sortez chaque jour,** même 15 minutes, et davantage le week-end.
 - **Faites les devoirs sur écran par petits morceaux,** avec une pause entre chaque. Notre article sur [les écrans à l'école](/articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation) donne d'autres idées.
 - **Faites des pauses vous aussi.** Les enfants imitent ce qu'ils voient.
+
+Inscrivez le rythme de pauses de la famille dans un plan commun avec notre [outil de plan média](/tools/media-plan).
 
 Pour savoir quel temps d'écran convient à chaque âge, voyez notre [guide par âge](/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun).
 

@@ -15,6 +15,8 @@ faq:
     a: "Las rachas premian abrir la app cada día, así que perder una puede sentirse como fallarle a un amigo. Habladlo abiertamente: es la app la que cuenta los días, no la amistad. Algunos amigos acuerdan dejar las rachas juntos, o pausarlas en vacaciones o exámenes. Tu hijo también puede avisar a sus amigos de que estará desconectado un tiempo."
   - q: ¿Cómo puede mi hijo decir a sus amigos que no contestará enseguida?
     a: "Breve y amable, hablando de sus hábitos y no de los amigos. Por ejemplo: «Por las noches dejo el móvil, contesto por la mañana. Si es urgente, llámame». Muchos amigos sienten la misma presión y se alegran de que alguien lo diga primero. Acordar horarios de respuesta en grupo ayuda a todos."
+seo:
+  title: "El FOMO y la presión de estar conectado: cómo aliviarla"
 sourceLocale: en
 translation:
   status: machine

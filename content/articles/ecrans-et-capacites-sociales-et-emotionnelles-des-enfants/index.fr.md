@@ -1,7 +1,7 @@
 ---
 translationKey: ecrans-et-capacites-sociales-et-emotionnelles-des-enfants
 title: "Les écrans nuisent-ils aux compétences sociales des enfants\_? Comment les renforcer"
-description: "Les écrans sont liés à de faibles effets sociaux et émotionnels, dans les deux sens. Les enfants apprennent en jouant et en parlant avec les autres."
+description: Les écrans sont liés à de faibles effets sociaux et émotionnels, dans les deux sens. Les enfants apprennent en jouant et en parlant avec les autres.
 date: "2023-08-03"
 updated: "2026-12-10"
 author: curosee-team
@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 52a5b9817b5adb64
+  sourceHash: 801b1830ad11e75e
 draft: false
 aliases:
   - /articles/lisolement-social-menace-t-il-les-enfants-surexposes-aux-ecrans
@@ -85,6 +85,8 @@ La timidité est un tempérament, pas un problème à corriger. Certains enfants
 3. **Jouer ensemble,** y compris à des jeux de société où il faut attendre, perdre et gagner avec élégance.
 4. **Regarder ensemble et en parler :** ce que les personnages ont ressenti et ce qu'ils auraient pu faire.
 5. **Faire de la place aux amis :** invitations, clubs, sport ou temps avec les cousins.
+
+Inscrivez vos moments sans écran, comme les repas et les invitations, dans un plan familial avec notre [outil de plan média](/tools/media-plan).
 
 ## Quand demander de l'aide
 

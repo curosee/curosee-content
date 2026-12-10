@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 52a5b9817b5adb64
+  sourceHash: 801b1830ad11e75e
 draft: false
 aliases:
   - /articles/lisolement-social-menace-t-il-les-enfants-surexposes-aux-ecrans
@@ -85,6 +85,8 @@ La timidez es un temperamento, no un problema que arreglar. Algunos niños tími
 3. **Jugar juntos,** también a juegos de mesa en los que hay que esperar, perder y ganar con deportividad.
 4. **Ver juntos y hablar** de cómo se sentían los personajes y qué podrían haber hecho.
 5. **Hacer sitio a los amigos:** quedadas, actividades, deporte o tiempo con los primos.
+
+Anotad vuestros momentos sin pantallas, como las comidas y las quedadas, en un plan familiar con nuestra [herramienta de plan de medios](/tools/media-plan).
 
 ## Cuándo pedir ayuda
 

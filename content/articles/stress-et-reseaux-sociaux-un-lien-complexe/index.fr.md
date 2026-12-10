@@ -15,6 +15,8 @@ faq:
     a: "Les séries récompensent le fait d'ouvrir l'appli chaque jour\_: en perdre une peut donner l'impression de laisser tomber un ami. Parlez-en ouvertement\_: c'est l'appli qui compte les jours, pas l'amitié. Certains amis décident d'abandonner les séries ensemble, ou de les mettre en pause pendant les vacances ou les examens. Votre ado peut aussi prévenir ses amis qu'il sera hors ligne un moment."
   - q: "Comment mon ado peut-il dire à ses amis qu'il ne répondra pas tout de suite\_?"
     a: "Court et sympathique, en parlant de ses habitudes, pas de ses amis. Par exemple\_: «\_Je range mon téléphone le soir, je répondrai le matin. Si c'est urgent, appelle-moi.\_» Beaucoup d'amis ressentent la même pression et sont soulagés que quelqu'un le dise en premier. Se mettre d'accord en groupe sur des horaires de réponse aide tout le monde."
+seo:
+  title: "Le FOMO et la pression d'être connecté\_: comment l'apaiser"
 sourceLocale: en
 translation:
   status: machine
