@@ -1,0 +1,68 @@
+name: Editor
+
+# Sveltia CMS editor (editor/, served on editor.curosee.com). Checks that the CMS config still matches the content
+# schemas and the files in content/, that the security headers agree, that the build has SRI, and runs the headless
+# smoke test against a mock of the GitHub API (no token or network access to GitHub needed).
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'editor/**'
+      - 'content/**'
+      - 'schema/**'
+      - 'scripts/lib/**'
+      - '.github/workflows/editor.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'editor/**'
+      - 'content/**'
+      - 'schema/**'
+      - 'scripts/lib/**'
+      - '.github/workflows/editor.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: editor-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: editor
+
+jobs:
+  editor:
+    name: editor config, build and smoke test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: editor/package-lock.json
+
+      - run: npm ci --no-audit --no-fund
+
+      - name: Unit tests of the checks
+        run: npm test
+
+      - name: Config against the Sveltia schema, content schemas, content files and headers
+        run: npm run check
+
+      - name: Build
+        run: npm run build
+
+      - name: Built site (SRI, no external scripts)
+        run: npm run check:dist
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Smoke test (sign in, open, right-to-left pane, edit and save against a GitHub API mock)
+        run: npm run smoke
