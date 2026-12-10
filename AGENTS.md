@@ -42,9 +42,9 @@ Frontmatter per locale file. The authoritative definition is the strict zod sche
 | `translation` | translated | `{ status: source\|machine\|reviewed, sourceHash }`, tooling-managed |
 | `draft` | same | `true` hides the piece in every locale |
 | `aliases` | same | old paths that redirect here |
-| `legacy` | same | migration provenance (optional) |
+| `legacy` | per file | migration provenance (optional, informational; a translation may omit it) |
 
-Do not add fields in content PRs. Schema changes go through the tooling owner (`scripts/`) and the app loader together.
+Do not add fields in content PRs. Schema changes go through the tooling owner (`scripts/`) and the app loader together, and the CMS config in `editor/public/config.yml` in the same PR: any change to a schema in `scripts/lib/` (fields, required, lengths, patterns, options) needs the matching change there. `cd editor && npm ci && npm run check` compares the two, and the `editor` CI job fails when they differ. See `docs/cms-editor.md`.
 
 Body conventions (articles): answer-first paragraph, `## Key takeaways`, question H2s, `## Try this offline` with a printable suggestion, `## When to get help` where relevant, footnote sources, health disclaimer. Details in `content-writing`; localized heading strings in `glossary.yml` → `headings`.
 
@@ -101,6 +101,7 @@ AGENTS.md / CLAUDE.md        agent rules (CLAUDE.md imports this file)
 content/articles|pages|authors|activities|pocket-aids|taxonomies/
 content/guidelines/          screen-time.yml, crisis-resources.yml, glossary.yml (sources of truth)
 media/                       images (WebP, ≤ 1 MB)
-docs/                        human-review.md, editorial-policy.md
+docs/                        human-review.md, editorial-policy.md, cms-editor.md
 scripts/                     migration and validation tooling (content:check)
+editor/                      Sveltia CMS for editor.curosee.com (config.yml mirrors scripts/lib schemas)
 ```

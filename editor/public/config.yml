@@ -304,18 +304,18 @@ collections:
         name: legacy
         label: WordPress origin (read-only)
         widget: object
-        i18n: duplicate
+        i18n: true
         required: false
         readonly: true
         collapsed: true
-        hint: Kept for redirects from the old site. Do not change.
+        hint: Where this text came from on the old WordPress site, for reference only. Each language keeps its own value. Do not change.
         fields:
-          - { name: wpId, label: WordPress ID, widget: number, value_type: int, min: 1, i18n: duplicate, required: false, readonly: true }
-          - { name: wpSlug, label: WordPress slug, widget: string, i18n: duplicate, required: false, readonly: true }
+          - { name: wpId, label: WordPress ID, widget: number, value_type: int, min: 1, i18n: true, required: false, readonly: true }
+          - { name: wpSlug, label: WordPress slug, widget: string, i18n: true, required: false, readonly: true }
           - name: wpUrl
             label: WordPress address
             widget: string
-            i18n: duplicate
+            i18n: true
             required: false
             readonly: true
             maxlength: 2048
@@ -409,7 +409,7 @@ collections:
     icon: style
     description: >-
       Printable card sets. Every set is printed as a whole in each language, so all five languages must exist and fit
-      the limits (card front 120 characters, back 220). Plain text only: no Markdown, links or line breaks.
+      the limits (120 characters on each side of a card). Plain text only: no Markdown, links or line breaks.
     folder: content/pocket-aids
     path: '{{slug}}/index'
     extension: yml
@@ -513,7 +513,7 @@ collections:
               - { value: adults, label: Adults }
           - { name: title, label: Title (1 to 4 words), widget: string, i18n: true, maxlength: 30, pattern: *line_pattern }
           - { name: front, label: Front (what to say or notice), widget: text, i18n: true, maxlength: 120, pattern: *line_pattern }
-          - { name: back, label: Back (one concrete action), widget: text, i18n: true, maxlength: 220, pattern: *line_pattern }
+          - { name: back, label: Back (one concrete action), widget: text, i18n: true, maxlength: 120, pattern: *line_pattern }
 
   # ------------------------------------------------------------------------------------------------------------------
   # Offline activity catalog (TASK-023): frontmatter only, no body. Mirrors schema/activity.frontmatter.schema.json
@@ -686,7 +686,7 @@ collections:
         widget: select
         i18n: sync
         multiple: true
-        hint: Common household items only. Leave empty when nothing is needed. New items go into content/taxonomies/materials.yml first.
+        hint: Common household items only. Leave empty when nothing is needed (the entry then saves as a draft but cannot be moved to In review here; ask a maintainer to review the pull request on GitHub). New items go into content/taxonomies/materials.yml first.
         options:
           - { value: ball, label: "a soft ball" }
           - { value: basket, label: "a basket" }
