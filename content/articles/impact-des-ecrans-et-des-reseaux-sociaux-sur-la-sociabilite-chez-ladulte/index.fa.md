@@ -12,7 +12,8 @@ sourceLocale: fr
 translation:
   status: machine
   sourceHash: acfa843fffbd3ed4
-draft: false
+draft: true
+draftReason: "Not in the v1 launch set (TASK-024 editorial triage): the topic is outside the family focus (adults, couples, work or sociology), the text is generic and its sources are unverified. Rewrite under the content rules before publishing."
 legacy:
   wpId: 751
   wpUrl: https://cms.curosee.com/articles/screen-exposure/impact-des-ecrans-et-des-reseaux-sociaux-sur-la-sociabilite-chez-ladulte/

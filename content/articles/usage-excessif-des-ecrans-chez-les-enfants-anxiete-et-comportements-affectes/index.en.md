@@ -1,138 +1,124 @@
 ---
 translationKey: usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes
-title: "Excessive screen use in children: anxiety and altered behavior"
-description: Overexposure to screens can cause anxiety in children. Indeed, tablets and other devices have become omnipresent in our daily lives, with the negative…
+title: "Screens, anxiety and low mood in kids and teens: what helps"
+description: Research finds a small link between screen use and anxiety or low mood, and it runs both ways. Sleep, movement and people are the best places to start.
 date: "2023-12-06"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
-image: /media/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/cover.webp
-imageAlt: "Excessive screen use in children: anxiety and altered behavior"
+image: /media/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/two-people-laptops-kitchen-table.webp
+imageAlt: Two people work on laptops at a kitchen table, in a black and white photo.
 imageCredit: Alexander Grey / Unsplash
-sourceLocale: fr
+faq:
+  - q: Should my teen delete social media if they seem anxious?
+    a: "Not necessarily. For some teens, a break helps; for others, social media is a lifeline to friends. Start by asking how different apps make them feel, then adjust together: turn off notifications, unfollow accounts that leave them feeling worse, and keep phones out of the bedroom at night. If anxiety lasts or gets worse, talk to a professional."
+  - q: Is doomscrolling a sign that something is wrong?
+    a: "It can be. Many people scroll more when they feel worried, lonely or low, and long scrolling can then leave them feeling worse. Doomscrolling is not a diagnosis, but it is worth a gentle question: \"I've noticed you're on your phone a lot late at night. How are you doing?\" Look at sleep and mood, not just minutes."
+  - q: Can online friends help an anxious child?
+    a: "Yes, they can. Online friends can offer real support, especially for children who feel different or isolated where they live. The goal is not to remove them but to keep a balance: some time with people face to face, safe privacy settings, and an open door so your child can tell you if something online feels wrong."
+sourceLocale: en
 translation:
-  status: machine
-  sourceHash: f7aaf1346cd47a83
-draft: false
+  status: source
+draft: true
+draftReason: "YMYL mental-health piece rewritten in TASK-024: needs a human (qualified) review of the source and translations, or explicit owner approval of machine translations, before publishing."
+aliases:
+  - /articles/les-dangers-de-la-depression-causee-par-lusage-des-ecrans-chez-les-enfants
 legacy:
   wpId: 496
   wpUrl: https://cms.curosee.com/articles/screen-exposure/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/
 ---
 
-Overexposure to screens can be a source of anxiety in children. Indeed, tablets and other devices have become omnipresent in our daily lives, with the negative effects that implies. In addition, excessive use can lead to various health problems, including behavioral disorders and anxiety. In this article, we will break down the dangers associated with excessive screen exposure and the measures parents can take to protect their children[^1].
+Studies find a link between screen use and anxiety or low mood in children and teens, but it is usually small and it runs both ways: screens can feed worry, and worried or low children often turn to screens. The changes that help most are often not about screens at all: better sleep, daily movement and time with people.
 
-## Excessive screen exposure and behavioral disorders in children
+## Key takeaways
 
-Children are particularly vulnerable to the harmful effects of screens. Prolonged exposure is likely to cause behavioral disorders, such as irritability, aggression, and attention problems[^2].
+- The link between screen use and anxiety or low mood is real but small, and it works in both directions.
+- Screens can crowd out sleep, movement and time with friends, which all protect mood.
+- A child who is anxious or low may use screens more to cope, so heavy use can be a signal, not only a cause.
+- Start with sleep, movement and people before cutting screen time.
+- If low mood lasts more than two weeks, or your child talks about self-harm, get help.
 
-## Screens and children: physical and behavioral impacts
+## Do screens cause anxiety and depression in children?
 
-Screens can have negative effects on the overall development of children. Overexposure will therefore affect both their physical and mental well-being. Physical problems include eye strain, while behavioral impacts can include sleep disorders and anxiety[^3].
+The best evidence says screens are one small piece of a bigger picture, not the main cause.
 
-## Preventing the effects of screens: actions to take
+- A 2025 review of 117 long-term studies, covering more than 290,000 children, found small effects in both directions. Screen use predicted later emotional and social problems, and those problems predicted more screen use later. Links were stronger for gaming than for other uses.[^1]
+- A 2022 review of 87 studies of children aged 12 and under found small links between more screen time and more anxious or low feelings, and somewhat larger links with acting-out behaviour.[^2]
+- A large 2019 analysis of more than 355,000 teenagers found that digital technology use explained at most 0.4% of the differences in their well-being.[^3]
+- In 2024, the US National Academies of Sciences concluded that research does not show that social media causes changes in teen health across the whole population. They added that some young people can still be harmed, and that action on design and safety is still needed.[^4]
 
-It is the duty of adults to establish rules for screen use and to encourage off-screen activities. Parents also have the option of using parental control apps to monitor and limit screen time. Regular breaks should also be encouraged and good posture ensured to avoid eye fatigue and headaches.
+Small on average does not mean small for every child. Some children are more sensitive, and the type of content and the time of day matter.
 
-### What rules to adopt for ages 0 to 9?
+## How can screens feed worry, and how can worry feed screens?
 
-Nevertheless, the best recommendation remains the following. Young parents are advised to prohibit any screen access for children under 3 years old[^4]. From 3 to 6 years old, very limited, occasional exposure of a few minutes is acceptable, although no screen is preferable. For 6-9 year-olds, screen time should be restricted to one hour per day, for educational purposes and under adult supervision.
+It often works like a loop.
 
-### What recommendations for ages 9 to 18?
+**Screens can feed worry when they:**
+- push bedtime later or keep children awake with notifications;
+- replace movement, outdoor play and time with friends;
+- expose children to upsetting news, comparison or unkind comments;
+- make it hard to stop, through endless feeds and autoplay.
 
-Children aged 9 to 12 can use educational screens without internet access, always under adult supervision. Between 12 and 16, controlled internet access is allowed in the presence of an adult. Finally, from 16 to 18, adolescents can be granted greater freedom of internet access, provided the use remains educational and informative, even if constant adult supervision is no longer necessary.
+**Worry can feed screens when:**
+- a child scrolls or games to escape difficult feelings;
+- social situations feel hard, so online contact feels safer;
+- sleep is poor, so the phone fills the night.
 
-## Too many screens, harmful effects on health?
+So heavy use can be a sign that something else is going on. It is worth asking about it with care, not only setting a limit.
 
-Excessive exposure to screens is likely to have serious consequences on health and on academic results. It can also impact the personality and behavior of the youngest.
+## What should we change first?
 
-## Screens and blue light, watch out!
+Start with three things that protect mood for everyone.
 
-The blue light emitted by screens can disrupt the circadian rhythm and contribute to sleep disorders. It is recommended to use blue light filters and to limit screen use before bedtime.
+1. **Sleep.** Phones and tablets charge outside the bedroom at night, and the hour before bed is screen-free. Our article on [screens and sleep](/articles/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant) explains why.
+2. **Movement.** Some active play or exercise every day, ideally outside. It does not need to be sport; a walk or a dance counts.
+3. **People.** Regular time with friends and family, face to face. Meals together without phones are a simple start.
 
-## Screens: problems falling asleep?
+Then look at content together. Which apps or accounts leave your child feeling worse? Our articles on [FOMO and the pressure to stay connected](/articles/stress-et-reseaux-sociaux-un-lien-complexe) and on [screens and self-esteem](/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants) can help with that conversation.
 
-Children who spend too much time in front of screens are likely to experience difficulties falling asleep and maintaining quality sleep[^5]. In addition, screen use before bedtime can delay sleep onset and reduce the duration of deep sleep.
+## How do I ask "are you OK?" without pushing them away?
 
-## Screens: what impact on cognitive development?
+Pick a relaxed moment, side by side rather than face to face. Keep your tone curious, not worried.
 
-Excessive use of screens can hinder children'rsquo;s cognitive development. In addition to disrupting their concentration, it will affect their learning abilities and memory.
+> **Parent:** You've seemed a bit quiet lately. How are things, honestly?
+>
+> **Teen:** I'm fine.
+>
+> **Parent:** OK. I'm not trying to take your phone. I just want to know how you're doing. Is anything on your mind?
+>
+> **Teen:** Just stuff with friends.
+>
+> **Parent:** That sounds hard. Do you want to tell me about it, or would you rather I just listened for now?
 
-## Screens: what impact on mental health?
+Listen without fixing straight away. Thank them for telling you. Ask what would help. If they don't want to talk, leave the door open: "Whenever you're ready, I'm here."
 
-Screens can also impact children'rsquo;s mental health, with an increased risk of depression, anxiety, and other mental disorders among children and adolescents.
+If someone in your family is struggling with screen use and you are not sure how to help, our course [Someone I Love Is Lost in Screens](/courses/someone-i-love-lost-in-screens) offers step-by-step support.
 
-## Sedentary behavior: the main physical impact of overexposure in children and adolescents
+## When to get help
 
-Children who spend too much time in front of screens are more likely to gain weight and develop health problems associated with obesity.
+Talk to your doctor or a mental health professional if:
 
-## Sedentary behavior and obesity
+- low mood, worry or irritability lasts more than **two weeks**;
+- your child pulls away from friends, family or activities they used to enjoy;
+- sleep, eating or school change a lot;
+- worry stops them doing everyday things.
 
-There is a direct link between time spent in front of screens and the risk of obesity in children and adolescents.
+**Act now** if your child talks about hurting themselves, says life is not worth living, or you see signs of self-harm. Stay with them, stay calm and get help the same day. If someone is in immediate danger, call your local emergency number now. You can find free, verified helplines in your country at [Find A Helpline](https://findahelpline.com).
 
-## Sedentary behavior and health problems
+## Try this offline
 
-Sedentary behavior can also contribute to other health problems, such as type 2 diabetes and cardiovascular disease. Musculoskeletal problems and poor blood circulation should not be ruled out either.
+**The 15-minute side-by-side walk** (15 minutes, ages 8 and up, you need comfortable shoes)
 
-## Do screens promote depression and school drop-out among adolescents?
+1. Invite your child for a short walk, with phones left at home or on silent in a pocket.
+2. Walk side by side and let the conversation wander. No questions about school marks or screen time.
+3. Notice three things around you together: a sound, a colour, something that makes you smile.
+4. At the end, ask: "Shall we do this again this week?"
 
-There is evidence suggesting a link between excessive screen use and depression as well as school dropout among adolescents. This also manifests as an increase in depressive symptoms and a decline in academic performance.
+Printable: a weekly mood and offline log is coming soon to CuroSee's printables. For now, a notebook where your teen jots down sleep, mood and one good moment each day works well.
 
-## Abnormal screen use noted by the High Council for Public Health
+This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.
 
-The High Council for Public Health has emphasized the need to limit screen time among children and adolescents. It also warned about the dangers of this overexposure, particularly among the young.
-
-## More than one in two teens has at least one sleep disorder
-
-Sleep disorders are common among adolescents who excessively use screens, particularly before bedtime.
-
-## Video games as outlets
-
-Although video games can serve as an outlet, excessive use is likely to have negative consequences. This can, for example, lead to behavioral problems.
-
-## Screen use and interpersonal relationships
-
-Overexposure to screens is likely to affect the quality of interpersonal relationships, especially among adolescents. Indeed, time spent with family and friends is reduced.
-
-## Relational problems linked to misuse of social networks
-
-Social networks can contribute to relational problems, such as jealousy and feelings of isolation or frustration.
-
-## Video games and aggressive behavior
-
-There is a link between violent video games and aggressive behavior in some adolescents. Some video games are likely to encourage this type of behavior, especially if played excessively.
-
-## Talk about cyberbullying with your teen
-
-It is important to discuss cyberbullying with adolescents and to implement prevention strategies. They need to be educated on how to protect themselves online.
-
-## Screen exposure and anxiety: what is the connection?
-
-Excessive exposure to screens can contribute to anxiety in children, adolescents, and particularly in young people.
-
-## Educate and raise awareness about the dangers of screen addiction among adolescents and children
-
-It is the responsibility of adults to educate and raise awareness among children and adolescents about the dangers of screen addiction. Healthy use of these devices should also be promoted.
-
-## Importance of the parent-child relationship in combating children'rsquo;s screen addiction
-
-The parent-child relationship is important in preventing screen addiction. Parents also play a key role in regulating their children'rsquo;s screen use.
-
-## Does parental screen addiction automatically lead to children'rsquo;s addiction?
-
-Parents should be aware of their own screen use and its impact on their children. Indeed, if they are addicted to screens, their young ones are more likely to develop a similar dependence.
-
-## In conclusion,
-
-It is essential to be aware of the dangers associated with excessive screen exposure and to implement prevention strategies to protect the mental and physical health of children. It is the responsibility of adults to ensure the well-being of the young.
-
-**Disclaimer**
-This article is based on general knowledge and does not replace professional medical advice.
-
-[^1]: [The dangers of screens for children](https://sante-pratique-paris.fr/addiction/les-dangers-des-ecrans-pour-les-enfants/)
-
-[^2]: [Impact of screens on child development](https://www.lemonde.fr/sciences/article/2023/09/14/impact-des-ecrans-sur-le-developpement-de-l-enfant-une-etude-francaise-relance-le-debat_6189275_1650684.html)
-
-[^3]: [The true impact of screens on children'rsquo;s development](https://www.futura-sciences.com/sante/actualites/enfant-veritable-impact-ecrans-developpement-enfants-79388/)
-
-[^4]: [No screens before three years old](https://www.lpcr.fr/fr/nos-conseils-par-age/pas-decran-avant-trois-ans)
-
-[^5]: [Screens and your circle: young children and screens](https://lebonusagedesecrans.fr/les-ecrans-et-votre-entourage/jeunes-enfants-ecrans/)
+[^1]: Vasconcellos RP, Sanders T, Lonsdale C, Parker P, et al. (2025). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
+[^2]: Eirich R, McArthur BA, Anhorn C, McGuinness C, Christakis DA, Madigan S (2022). Association of Screen Time With Internalizing and Externalizing Behavior Problems in Children 12 Years or Younger: A Systematic Review and Meta-analysis. *JAMA Psychiatry*, 79(5), 393-405. https://doi.org/10.1001/jamapsychiatry.2022.0155
+[^3]: Orben A, Przybylski AK (2019). The association between adolescent well-being and digital technology use. *Nature Human Behaviour*, 3(2), 173-182. https://doi.org/10.1038/s41562-018-0506-1
+[^4]: National Academies of Sciences, Engineering, and Medicine (2024). *Social Media and Adolescent Health*. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396

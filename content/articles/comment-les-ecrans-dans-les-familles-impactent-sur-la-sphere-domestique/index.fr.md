@@ -11,7 +11,8 @@ imageCredit: Ron Sinda / Unsplash
 sourceLocale: fr
 translation:
   status: source
-draft: false
+draft: true
+draftReason: "Merged into /articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/comment-les-ecrans-dans-les-familles-impactent-sur-la-sphere-domestique to the target's aliases."
 legacy:
   wpId: 908
   wpUrl: https://cms.curosee.com/articles/screen-exposure/comment-les-ecrans-dans-les-familles-impactent-sur-la-sphere-domestique/

@@ -82,6 +82,42 @@ legacy: { wpId: 10, wpUrl: … } # migration provenance
 - `status: 410` has `to: null`. A trailing `*` in `from` matches the rest of the path; exact entries win.
 - `target` names the content entry (`{ collection, key }`) so the app can follow later slug changes.
 
+### Pocket aids
+
+Printable card sets (printables PR-15): `content/pocket-aids/<key>/index.<locale>.yml`, one YAML file per locale, every
+locale required (a deck prints as a whole, there is no English fallback). Schema: `pocketAidSetSchema` in
+`scripts/lib/pocket-aids.mjs` (JSON Schema copy: `schema/pocket-aid-set.schema.json`).
+The app (printables, TASK-038) reads these YAML files directly; there is no generated data file. Each card side
+(`front`, `back`) is at most 120 characters so body text stays at 12 pt or more on a 95 × 65 mm card in every locale.
+
+```yaml
+translationKey: calm-limit-setter # == folder name
+code: P1                          # P = parent, S = self, H = supporter (persona); unique across sets
+persona: parent
+icon: glyph-phone-basket          # cover icon, a glyph/sticker name from the app's illustration set
+title: "Calm limits"              # ≤ 40 characters
+description: "…"                  # set cover text and page description, 120–160 characters (hard limit 160)
+updated: "2026-12-10"
+sourceLocale: en
+translation:
+  status: source                  # translations: machine | reviewed, plus sourceHash
+cards:                            # exactly 8 (one A4 or Letter sheet, 2 × 4)
+  - id: p1-01                     # <code in lower case>-<01…08>, in order; the set is the containing file
+    icon: glyph-phone-basket
+    ageBands: ["3-5", "6-9"]      # 3-5 | 6-9 | 10-12 | 13-17 | adults (age of the child, holder or loved one)
+    title: "Time’s up"            # ≤ 30 characters
+    front: "…"                    # what to say or notice, ≤ 120 characters
+    back: "…"                     # one concrete action, ≤ 120 characters
+```
+
+- All text is one line of plain text (no Markdown, HTML, links or line breaks); it is printed as is.
+- `code`, `persona`, icons and age bands must match the source locale; `front` and `back` must be translated.
+- Typography is checked per locale: typographic quotes, French non-breaking spaces, Arabic and Persian punctuation,
+  Persian letters and digits (`ی ک ۰-۹`), no Latin letters in `ar`/`fa`, no manual direction marks, and the
+  glossary's wording to avoid.
+- After updating a translation to match a changed source, run `npm run pocket-aids:hash -- <key> <locale…>`;
+  `content:check` warns while a translation's `sourceHash` is stale.
+
 ## Commands
 
 ```bash
@@ -89,6 +125,7 @@ npm ci
 npm run content:check     # schema, locales, links, images, media budget, forbidden residue (CI on every PR)
 npm test                  # tooling tests
 npm run schema:build      # regenerate schema/*.schema.json after editing scripts/lib/schema.mjs
+npm run pocket-aids:hash -- <set> [locale…]   # record the source hash in up-to-date pocket-aid translations
 ```
 
 `content:check` errors on: schema violations, missing locale files not listed in `missing-locales.yml`, broken internal

@@ -13,7 +13,7 @@ translation:
   status: machine
   sourceHash: 3a0b0650088481e2
 draft: true
-draftReason: duplicate of les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage (87% overlap) with the same off-topic sugar claim (content.md B2, H4)
+draftReason: "Merged into /articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage-2 to the target's aliases."
 legacy:
   wpId: 472
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage-2/

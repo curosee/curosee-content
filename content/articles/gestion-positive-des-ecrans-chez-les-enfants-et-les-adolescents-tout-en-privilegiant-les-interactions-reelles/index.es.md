@@ -12,7 +12,8 @@ sourceLocale: fr
 translation:
   status: machine
   sourceHash: b150febe5af38c68
-draft: false
+draft: true
+draftReason: "Merged into /articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/gestion-positive-des-ecrans-chez-les-enfants-et-les-adolescents-tout-en-privilegiant-les-interactions-reelles to the target's aliases."
 legacy:
   wpId: 849
   wpUrl: https://cms.curosee.com/articles/parental-education/gestion-positive-des-ecrans-chez-les-enfants-et-les-adolescents-tout-en-privilegiant-les-interactions-reelles/
