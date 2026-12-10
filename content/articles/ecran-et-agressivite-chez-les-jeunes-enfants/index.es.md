@@ -1,131 +1,127 @@
 ---
 translationKey: ecran-et-agressivite-chez-les-jeunes-enfants
-title: Pantalla y agresividad en niños pequeños
-description: Las investigaciones recientes subrayan los efectos potenciales de la sobreexposición, en particular en términos de agresividad, así como en el desarrollo…
+title: ¿Los videojuegos y vídeos violentos vuelven agresivos a los niños?
+seo:
+  title: ¿Los videojuegos violentos vuelven agresivos a los niños?
+description: Los estudios hallan una relación pequeña y discutida entre juegos violentos y agresividad, y ninguna prueba sólida de que causen violencia real. Qué ayuda.
 date: "2023-12-13"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
-image: /media/articles/ecran-et-agressivite-chez-les-jeunes-enfants/cover.webp
-imageAlt: Pantalla y agresividad en niños pequeños
-imageCredit: Izzy Park / Unsplash
-sourceLocale: fr
+image: /media/articles/ecran-et-agressivite-chez-les-jeunes-enfants/hands-holding-game-controller.webp
+imageAlt: Dos manos sostienen un mando de videojuegos frente a la pantalla de un ordenador que muestra un juego.
+imageCredit: Glenn Carstens Peters / Unsplash
+faq:
+  - q: ¿Fortnite es adecuado para un niño de 9 años?
+    a: En Europa, el modo principal Fortnite Battle Royale tiene calificación PEGI 12 por violencia moderada, y el contenido creado por jugadores lleva la etiqueta "se recomienda supervisión parental". Algunos niños de 9 años lo juegan sin problemas; a otros les resulta demasiado intenso o se ven arrastrados a compras dentro del juego y a chatear con desconocidos. Si dices que sí, jugad juntos primero, desactiva o limita el chat de voz y pon límites de gasto.
+  - q: ¿Debo prohibir los juegos de disparos?
+    a: No es necesario. Una prohibición puede llevar el juego a casa de amigos, donde no tienes nada que decir. Usa la calificación por edad como guía, juega tú al juego y observa cómo se comporta tu hijo después. Si parece alterado, asustado o brusco, prueba otro juego o partidas más cortas, y hablad de lo que vio. Los mayores pueden ayudar a decidir las normas.
+  - q: ¿Cuenta la violencia de los dibujos animados?
+    a: "Es más suave, y las calificaciones la permiten para edades tempranas porque es poco realista. Aun así, los niños pequeños imitan lo que ven, incluidos los golpes y empujones de un dibujo animado. Si tu hijo empieza a imitarlo, habladlo: \"En los dibujos nadie se hace daño, pero en la vida real pegar duele.\" Si sigue pasando, elige programas más tranquilos durante un tiempo."
+sourceLocale: en
 translation:
   status: machine
-  sourceHash: 22786887e5a34b3c
-draft: false
+  sourceHash: e4d49d90e20fc7c4
+draft: true
+draftReason: Rewritten piece on child aggression with a When to get help section (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
   wpId: 556
   wpUrl: https://cms.curosee.com/articles/screen-exposure/ecran-et-agressivite-chez-les-jeunes-enfants/
 ---
 
-Las investigaciones recientes subrayan los efectos potenciales de la sobreexposición, en particular en términos de agresividad, así como en el desarrollo cognitivo y conductual de los niños. La exposición temprana y excesiva a las pantallas se ha convertido en una preocupación importante para los padres y los profesionales de la salud. Este artículo explora los diversos impactos de la exposición a las pantallas en los niños pequeños, basándose en estudios científicos.
+Los estudios encuentran una relación pequeña y discutida entre los juegos violentos y la conducta agresiva, como empujar, insultar o discutir. No hay pruebas sólidas de que los juegos o los vídeos causen violencia real. Los niños pequeños imitan lo que ven, así que los pasos más útiles son sencillos: seguir las calificaciones por edad, ver o jugar juntos y hablar después de una escena que asuste o sea violenta.
 
-## ¿Cuáles son los efectos de la exposición de los niños pequeños a las pantallas?
+## Lo esencial
 
-### Impacto en el desarrollo cognitivo de los niños pequeños
+- Los estudios no se ponen de acuerdo: algunos hallan un pequeño aumento de la conducta agresiva y otros ninguno.
+- La agresividad (una conducta que busca herir o molestar) no es lo mismo que la violencia, y no se ha demostrado que los juegos causen violencia.
+- Muy pocas investigaciones han estudiado a niños menores de 10 años, que son los que más tienden a imitar lo que ven.
+- Las calificaciones por edad, jugar juntos y hablar después ayudan más que las prohibiciones totales.
+- Si tu hijo hace daño a otros a menudo, mira la situación en su conjunto y pide ayuda.
 
-El estudio de Guellai et al. (2022) subraya que el impacto de las pantallas en el desarrollo cognitivo de los niños depende en gran medida del contexto de visualización. Por ejemplo, el comportamiento de los adultos durante la visualización y el contenido visto en relación con la edad del niño son primordiales. Las pantallas pueden tener efectos positivos, neutros o negativos sobre la cognición de los niños según estos factores[^1]. Las consecuencias nocivas sobre su desarrollo cerebral son las más preocupantes.
+## ¿Qué dicen los estudios?
 
-### Los riesgos de la sobreexposición a las pantallas en niños y adolescentes
+Los investigadores llevan décadas discutiéndolo. Estas son las dos posturas.
 
-La sobreexposición a las pantallas puede provocar diversos problemas de salud y conductuales en los niños. Un estudio de García y Dias de Carvalho (2022) pone de relieve los efectos de la exposición temprana a las pantallas en el desarrollo global de los niños, incluido el mayor riesgo de obesidad y trastornos del sueño[^2].
+- **Una relación pequeña.** Una revisión de 2018 combinó 24 estudios a largo plazo con más de 17 000 niños y adolescentes de 9 a 19 años. Jugar a juegos violentos se relacionó con un pequeño aumento de la agresividad física con el tiempo, incluso teniendo en cuenta la conducta previa.[^1]
+- **Ninguna relación.** Un estudio de 2019 con 1004 adolescentes británicos de 14 y 15 años, con el plan de análisis registrado de antemano, no encontró relación entre jugar a juegos violentos y la conducta agresiva descrita por sus padres o cuidadores.[^2]
+- **La opinión profesional.** La Asociación Estadounidense de Psicología (APA, 2020) considera el uso de juegos violentos un factor de riesgo de agresividad entre muchos otros. También advierte que culpar a los videojuegos de la violencia, como los tiroteos masivos, "no tiene base científica".[^3]
 
-### Efectos psicológicos de la exposición a las pantallas en los niños pequeños
+El tiempo total de pantalla es una cuestión distinta del contenido violento. Un estudio estadounidense con casi 12 000 niños de 9 y 10 años encontró que más tiempo de pantalla en total se relacionaba con algo más de problemas de conducta. Las relaciones eran modestas, y los ingresos familiares pesaban más. El estudio no midió el contenido violento.[^4]
 
-La exposición excesiva a las pantallas puede afectar negativamente la salud mental de los niños. Hessen y Zina (2023) encontraron que el uso excesivo de pantallas puede conducir a trastornos del lenguaje, capacidades cognitivas reducidas y problemas psicológicos como la introversión y la pérdida de confianza[^3].
+## ¿Qué diferencia hay entre agresividad y violencia?
 
-### Recomendaciones para limitar el uso excesivo de pantallas en niños y adolescentes
+Los psicólogos llaman "agresividad" a la conducta que busca herir o molestar a alguien, desde un empujón hasta un comentario cruel. La violencia es el extremo, como un daño físico grave. La APA señala que la investigación se ha centrado en la agresividad cotidiana, y que hay muy pocos estudios sobre si los juegos violentos causan violencia grave.[^3]
 
-Se recomienda limitar el tiempo de pantalla para los niños pequeños. Muppalla et al. (2023) sugieren establecer límites, usar controles parentales y mostrar un buen comportamiento frente a las pantallas para gestionar su uso en los niños[^4].
+Así que, cuando un titular dice que "los juegos vuelven violentos a los niños", la investigación suele haber medido algo más leve, durante poco tiempo y con efectos pequeños.
 
-## La agresividad, uno de los riesgos asociados al uso excesivo de pantallas en los niños y adolescentes
+## Los niños pequeños imitan lo que ven. ¿Qué puedo hacer?
 
-### Impacto de la televisión en el comportamiento de los niños
+La APA señala que muy pocas de estas investigaciones incluyeron a niños menores de 10 años.[^3] Pero sabemos que los niños pequeños aprenden imitando, y que les cuesta más distinguir lo inventado de lo real.
 
-La televisión, en particular los contenidos violentos o inapropiados, es susceptible de influir negativamente en el comportamiento de los niños. Puede provocar, entre otras cosas, un aumento de la agresividad y una disminución de la empatía.
+- **Elige contenidos pensados para su edad.** Nuestro artículo sobre [cómo elegir buenos vídeos y apps](/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants) tiene consejos prácticos.
+- **Mirad y jugad juntos** cuando puedas, sobre todo con juegos o programas nuevos.
+- **Pon nombre a lo que veis.** "Está muy enfadado. ¿Qué otra cosa podría hacer en vez de pegar?"
+- **Desactiva la reproducción automática**, para que un vídeo no lleve a algo más fuerte.
+- **Fíjate en el después.** Si tu hijo está alterado o brusco después de jugar, prueba un juego más tranquilo o partidas más cortas. Nuestro artículo sobre [las pantallas y la irritabilidad](/articles/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant) explica por qué a algunos niños les cuesta después de usar pantallas.
 
-### Efectos perjudiciales del uso excesivo de videojuegos
+## ¿Cómo funcionan las calificaciones por edad de los juegos?
 
-El abuso de los videojuegos puede conducir a problemas de concentración, de conducta y de salud mental. Los padres tienen el deber de supervisar y moderar su uso.
+Las calificaciones describen el contenido de un juego, no su dificultad. En Europa se usa sobre todo PEGI y en Norteamérica, ESRB.
 
-### Consecuencias psicológicas y sociales del uso excesivo de pantallas
+| Edad | PEGI (Europa)[^5] | ESRB (Norteamérica)[^6] |
+|---|---|---|
+| Todas las edades | PEGI 3: violencia muy leve en un contexto cómico o infantil | Everyone: violencia mínima, de dibujos, fantástica o leve |
+| Desde 7 | PEGI 7: puede asustar a niños pequeños; violencia muy leve y poco realista | |
+| Desde 10 | | Everyone 10+: más violencia de dibujos, fantástica o leve |
+| Desde 12-13 | PEGI 12: violencia más explícita contra personajes de fantasía | Teen (13+): violencia, muy poca sangre |
+| Desde 16-17 | PEGI 16: violencia de aspecto realista | Mature (17+): violencia intensa, sangre y escenas sangrientas |
+| 18 | PEGI 18: violencia extrema | Adults Only (18+) |
 
-Un uso excesivo de pantallas puede llevar al aislamiento social, a la ansiedad y a la depresión. Esto subraya la importancia de promover un uso equilibrado de las pantallas.
+Los juegos en línea pueden cambiar con el tiempo e incluir contenido creado por otros jugadores, así que comprueba la calificación actual y juega un poco tú. Para saber más sobre juegos, consulta nuestra [guía sobre videojuegos y equilibrio con las pantallas](/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse).
 
-### Recomendaciones en cuanto a la exposición a pantallas para los niños pequeños
+## ¿Qué puedo decir después de una escena que asusta o es violenta?
 
-Se recomienda evitar las pantallas para los niños menores de 3 años. Entre 3 y 6 años, un uso ocasional y limitado es aceptable. Para los 6-9 años, limite el tiempo de pantalla a una hora al día para actividades educativas bajo supervisión adulta. Los niños de 9 a 12 años pueden usar pantallas educativas sin Internet, siempre bajo supervisión. Entre 12 y 16 años, se aconseja un acceso a Internet controlado con supervisión adulta. De 16 a 18 años, los adolescentes pueden tener un acceso más libre a Internet para usos educativos, con menos supervisión.
+Mantén la calma y la curiosidad. Un breve guion para niños pequeños:
 
-## ¿Cómo limitar el tiempo frente a pantallas en los niños y adolescentes?
+1. **Observa:** "Esa parte parecía de miedo. ¿Cómo te sientes?"
+2. **Explica:** "Es de mentira. Son actores, o es un dibujo. Nadie se ha hecho daño de verdad."
+3. **Tranquiliza:** "Estás a salvo. Estoy aquí."
+4. **Cambia de actividad:** "¿Hacemos algo tranquilo juntos, como un cuento o un puzle?"
 
-### Estrategias para limitar el tiempo frente a la televisión o las pantallas en los niños pequeños
+Si la escena le vuelve a la cabeza a la hora de dormir, mantén una rutina tranquila y evita las pantallas antes de dormir durante unos días.
 
-Para minimizar los efectos negativos de la sobreexposición a las pantallas, es importante fijar límites de tiempo claros, por ejemplo, una hora al día de televisión para los niños. Elegir contenidos adecuados y fomentar actividades fuera de la tableta u otro tipo de dispositivo también son esenciales para reducir la exposición a las pantallas.
+## Cuándo pedir ayuda
 
-## Papel de los padres en la gestión de la exposición a pantallas de los niños pequeños
+Algo de enfado y de juego brusco es normal, sobre todo en niños pequeños. Habla con tu médico, con el pediatra de tu hijo o con un psicólogo si tu hijo:
 
-Los padres deben establecer normas claras para un buen uso de las pantallas. La televisión en la habitación desde los primeros años debe estar proscrita.
+- hace daño a menudo a otros niños, a adultos o a animales;
+- tiene arrebatos agresivos en casa y en el colegio o la guardería;
+- parece incapaz de calmarse, incluso con ayuda;
+- cambia de conducta de repente después de un acontecimiento estresante.
 
-### Prohibir y luego explicar
+Avisa también al colegio o a la guardería, para trabajar juntos.
 
-Es importante abordar el uso de las pantallas con una estrategia de prohibición seguida de explicación. Cuando un progenitor limita el acceso a las pantallas, es importante explicar claramente las razones de dicha restricción. Se deberá hacer hincapié en los beneficios de un uso moderado y en los riesgos de la sobreexposición. Este enfoque ayuda a los niños a comprender las decisiones parentales y a interiorizar las normas para un uso saludable de las pantallas.
+Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país. Nuestra [página de ayuda](/pages/help) recoge los servicios de urgencia y apoyo de tu país. Puedes encontrar una línea de ayuda gratuita y confidencial en tu país en [Find A Helpline](https://findahelpline.com).
 
-### Dar el ejemplo y anticiparse
+## Prueba esto sin pantallas
 
-Los padres deben ser modelos en cuanto al uso de las pantallas. Al limitar su propio tiempo de pantalla y privilegiar las interacciones cara a cara, dan un ejemplo positivo. Anticipar las necesidades e intereses de los niños proponiendo alternativas atractivas a las pantallas también puede ayudar a prevenir una dependencia excesiva y fomentar hábitos saludables desde la primera infancia.
+**El juego de las estatuas, con normas** (15 minutos, de 3 a 9 años, necesitas algo de espacio y música)
 
-### Alternativas a la exposición a pantallas antes de los 3 años y para los niños pequeños
+1. Acordad primero tres normas: no se hace daño, "para" significa parar, y cualquiera puede decir "pausa".
+2. Poned música y dejad que todos se muevan, jueguen a pelear con suavidad o bailen. Los adultos también participan.
+3. Cuando la música se para, todos se quedan quietos como estatuas. El último en quedarse quieto elige el siguiente movimiento.
+4. Terminad con tres respiraciones lentas juntos y luego una actividad tranquila.
 
-Proponer actividades creativas, juegos al aire libre y momentos de lectura son alternativas saludables a las pantallas.
+El juego brusco con normas claras es una forma segura de gastar energía y practicar parar cuando se pide.
 
-### Educación mediática y sensibilización de los niños pequeños sobre los peligros de las pantallas
+Imprimible: pronto habrá entre los imprimibles de CuroSee tarjetas para calmarse. Hoy mismo puedes dibujar las tuyas en fichas: "respira como un globo", "aprieta un cojín", "pide un abrazo".
 
-Es deber de los padres educar a los niños en el uso de los medios desde temprana edad. Esto contribuye a desarrollar su pensamiento crítico frente a los contenidos digitales.
+Este artículo ofrece información general y no sustituye el consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
-## ¿Cuáles son los signos que indican una reacción negativa en los niños pequeños expuestos a las pantallas?
-
-### Signos de adicción a las pantallas en los niños pequeños
-
-Los niños que pasan demasiado tiempo frente a las pantallas muestran inconscientemente señales a las que los padres deben estar atentos. Estas señales incluyen irritabilidad cuando se les retira la pantalla, un aumento del uso con el tiempo y la negligencia de otras actividades.
-
-### Manifestaciones psicológicas de la sobreexposición a las pantallas en los niños pequeños
-
-Ante una práctica excesiva de las pantallas, algunos adultos observan pasividad en los niños pequeños frente al mundo que les rodea, como si estuvieran desconectados de la realidad. A veces pueden estar más ansiosos.
-
-### Impacto en el comportamiento social de los niños pequeños expuestos excesivamente a las pantallas
-
-Una sobreexposición puede provocar dificultades en las interacciones sociales y en el desarrollo de las competencias emocionales.
-
-### Consejos para manejar las reacciones negativas de los niños pequeños frente a las pantallas
-
-Para gestionar mejor las reacciones negativas frente a las pantallas, los adultos deberían elegir programas educativos y apropiados para la edad de los pequeños. También deberían evitar contenidos violentos o inapropiados.
-
-## ¿Cuáles son las mejores prácticas para un uso saludable de las pantallas en los niños pequeños?
-
-### Fomentar un uso moderado de las pantallas en los niños pequeños
-
-Alternando los períodos de uso de pantallas con actividades diversas como juegos creativos e interacciones sociales, los padres pueden ayudar a sus hijos a establecer una relación sana con la tecnología desde la primera infancia.
-
-### Promoción de actividades físicas y de ocio no digitales
-
-Fomentar las actividades físicas y los pasatiempos no digitales es esencial para el desarrollo integral de los niños pequeños. Estas actividades favorecen no solo la salud física, sino también las habilidades sociales, la creatividad y el bienestar emocional.
-
-### Educar a los niños pequeños sobre un uso responsable y seguro de las pantallas
-
-Es importante iniciar a los niños en un uso responsable y seguro de las pantallas desde temprana edad. Esto incluye sensibilizarlos sobre los peligros potenciales de Internet, enseñarles a gestionar el tiempo de pantalla y comprender la importancia de la calidad del contenido.
-
-## En conclusión,
-
-La exposición a las pantallas en los niños pequeños debe gestionarse con prudencia para evitar impactos negativos en su desarrollo cognitivo y conductual. Los padres juegan un papel esencial en la regulación de esta exposición. Por tanto, deben estar informados sobre las mejores prácticas para promover un uso saludable de las pantallas.
-
-Descargo de responsabilidad
-
-Este artículo es informativo y está basado en investigaciones científicas. No sustituye el consejo de un profesional de la salud.
-
-[^1]: Guellai, B., Somogyi, E., Esseily, R., & Chopin, A. (2022). Effects of screen exposure on young children’s cognitive development: A review. _Frontiers in Psychology_. [Enlace](https://doi.org/10.3389/fpsyg.2022.923370)
-
-[^2]: García, S. V., & Dias de Carvalho, T. (2022). Screen use among toddlers and preschool children. [Enlace](https://doi.org/10.5546/aap.2022.eng.340)
-
-[^3]: Hessen, I., & Zina, A. (2023). HOW EXCESSIVE EXPOSURE TO SCREENS AFFECTS CHILDREN’S DEVELOPMENT AND BEHAVIOUR. [Enlace](https://doi.org/10.47832/2717-8293.21.6)
-
-[^4]: Muppalla, S. K., Vuppalapati, S., Pulliahgaru, A. R., & Sreenivasulu, H. (2023). Effects of Excessive Screen Time on Child Development: An Updated Review and Strategies for Management. [Enlace](https://doi.org/10.7759/cureus.40608)
+[^1]: Prescott AT, Sargent JD, Hull JG (2018). Metaanalysis of the relationship between violent video game play and physical aggression over time. *Proceedings of the National Academy of Sciences*, 115(40), 9882-9888. https://doi.org/10.1073/pnas.1611617114
+[^2]: Przybylski AK, Weinstein N (2019). Violent video game engagement is not associated with adolescents' aggressive behaviour: evidence from a registered report. *Royal Society Open Science*, 6(2), 171474. https://doi.org/10.1098/rsos.171474
+[^3]: American Psychological Association (2020). APA Resolution on Violent Video Games (February 2020 revision to the 2015 resolution). https://www.apa.org/about/policy/resolution-violent-video-games.pdf
+[^4]: Paulich KN, Ross JM, Lessem JM, Hewitt JK (2021). Screen time and early adolescent mental health, academic, and social outcomes in 9- and 10- year old children: Utilizing the Adolescent Brain Cognitive Development (ABCD) Study. *PLOS ONE*, 16(9), e0256591. https://doi.org/10.1371/journal.pone.0256591
+[^5]: PEGI. What do the labels mean? https://pegi.info/what-do-the-labels-mean
+[^6]: ESRB. Ratings guide. https://www.esrb.org/ratings-guide/

@@ -1,105 +1,96 @@
 ---
 translationKey: utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant
-title: "Screen use: Passive listening and the parent-child relationship"
-description: The advent of digital technologies has profoundly changed our daily lives, particularly those of the youngest.
+title: "Background TV: what it does to talk and play with your child"
+description: A TV left on in the background is linked with fewer words and shorter play between parents and young children. Switching it off for an hour is an easy fix.
 date: "2024-02-13"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
-image: /media/articles/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant/cover.webp
-imageAlt: "Screen use: Passive listening and the parent-child relationship"
+image: /media/articles/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant/family-relaxing-on-bed.webp
+imageAlt: A toddler holds up a phone as if taking a photo of her smiling parents and baby sibling on a bed.
 imageCredit: Jonathan Borba / Unsplash
-sourceLocale: fr
+faq:
+  - q: Does music count as background TV?
+    a: Studies have looked at TV, not music, so we know less about it. Music has no pictures pulling your eyes away, and many families sing, dance and talk along with it. If you like having sound in the house, music at a low volume is a reasonable choice. Turn it down when you want to talk or read together.
+  - q: Is it OK to have the news on while my child plays?
+    a: Occasionally, yes. But news is made for adults, it pulls your attention away, and some images and stories can upset young children even when they seem not to be watching. Try catching up on the news with headphones, on your phone after bedtime, or on the radio when your child is not around.
+  - q: What if grandparents always have the TV on?
+    a: You don't need to change their home. Ask whether the TV could be off for part of the visit, such as during a meal or a game. Bring a book or a simple toy to share. Grandparents often enjoy being given a role, like reading a story or playing a game, and most are happy to switch off when there is something better to do.
+sourceLocale: en
 translation:
-  status: machine
-  sourceHash: e6a20624eb8c65b8
+  status: source
 draft: false
 legacy:
   wpId: 815
   wpUrl: https://cms.curosee.com/articles/screen-exposure/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant/
 ---
 
-The advent of digital technologies has profoundly changed our daily lives, particularly those of younger people. The use of screens is not without consequences for children and the parent-child relationship. This article will place particular emphasis on passive listening and its influence on family dynamics. It also aims to inform parents about best practices for integrating screens into their offspring's lives in a healthy and constructive way.
+Background TV means a screen that is on while nobody is really watching it. Studies link it with fewer words from parents, fewer sounds and turns from babies and toddlers, and shorter, less focused play. These studies show less talk and interaction, not damage. Switching the TV off for part of the day is a simple, free change that gives back time to talk.
 
-## Screens and exposure in young children
+## Key takeaways
 
-### Screen exposure before age 3
+- Background TV is a screen left on while a child plays or the family does something else.
+- With the TV on, parents tend to say fewer words and young children make fewer sounds.
+- The research shows less interaction, not harm to the brain.
+- Turning it off for one hour a day is an easy place to start.
+- Music, an open window or simply chatting can fill the silence.
 
-Children are exposed to digital media from the first years of their lives, whereas before age 3 the rule is zero exposure. This practice raises questions about its impact on their development. This early exposure requires particular attention to avoid negative effects on their growth.
+## What counts as background TV?
 
-### Impact of screen use on young children
+Background TV is any screen that is on while it is not the focus. Common examples:
 
-Research indicates that excessive screen exposure can alter children's cognitive and emotional development, notably by limiting their social interactions ([Rachel Acheson, 2022](https://doi.org/10.1080/0075417X.2022.2127839))[^1]. It is therefore important to understand and moderate the use of these devices to protect their well-being.
+- The TV runs all day for company, even when nobody watches.
+- An adult show or the news plays while a child builds blocks nearby.
+- A tablet keeps playing the next video after the child has wandered off.
 
-### Advice for screen use in very young children
+A programme your child chooses and watches, especially with you, is not background TV. That is foreground viewing, and our article on [choosing good videos and apps](/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants) covers it.
 
-It is advisable to monitor and limit the use of digital devices by very young children. Activities that stimulate their imagination and physical development should be favored. Outdoor play and reading can also contribute to balanced growth.
+## What have studies found?
 
-## Screens and children's health
+Three kinds of studies point the same way.
 
-### Effects of overexposure to digital devices on mental and physical health in young children
+- **In a play room.** Researchers watched 51 children aged 1 to 3 playing with a parent for an hour. For half the time, an adult TV show was on in the background. With the TV on, parents talked and played with their child less, and the quality of their interaction dropped.[^1]
+- **At home, with recorders.** In a US study, 329 children aged 2 months to 4 years wore small audio recorders on random days. Each hour of audible TV was linked with fewer adult words, fewer sounds from the child and fewer back-and-forth exchanges.[^2]
+- **More recently.** An Australian study followed 220 families when children were 1 to 3 years old. More screen time was linked with fewer adult words, fewer child sounds and fewer conversational turns, with the biggest gap at age 3.[^3]
 
-Overexposure to screens is associated with sleep disorders, attention problems, and an increased risk of obesity in children ([Shaun Liverpool et al., 2023](https://doi.org/10.1371/journal.pone.0282666))[^2]. Clear rules should be established to preserve their physical and mental health.
+A 2024 review of studies of children under 6 also found a small link between background TV and poorer thinking and language skills.[^4]
 
-### Digital media and public health: what are the concerns?
+These studies show that background TV goes with less talk. They do not show that it damages a child's brain. The likely reason is simple: the TV catches adults' eyes and ears, so there are fewer chats, songs and shared games.
 
-The impacts of connected devices on the health of young children are becoming a major public health concern. Appropriate information and awareness campaigns are therefore necessary. Raising awareness among parents and educators is essential to establish healthy habits from an early age. A study published by Santé publique France, conducted at the national level and longitudinally, found that the time French children spend in front of screens has increased in recent years
+## Why does silence feel strange, and what can I use instead?
 
-## The parent-child relationship and screen use
+If the TV is usually on, a quiet room can feel empty or even lonely, especially for a parent at home all day. That is normal. A few ideas:
 
-### Pediatric recommendations to establish a healthy parent-child relationship in the presence of screens in the home
+- **Music** at a low volume. Studies have looked at TV, not music, so we know less about it, but it does not pull your eyes away.
+- **An open window**, so you can hear birds, traffic or rain, and talk about what you hear.
+- **Narrate your day.** "I'm cutting the carrots. Crunch! Do you want to wash the potatoes?" It feels odd at first, then natural.
+- **A favourite song or rhyme** you sing together while you tidy or cook.
 
-The presence of screens changes the quality of interactions between parents and children, often to the detriment of moments of sharing and direct communication. To preserve the quality of the parent-child relationship, it is crucial to establish clear restrictions regarding the use of these devices within the household. Screen-free family time can reinforce family bonds and promote the child's emotional development.
+## What if the TV is shared with others at home?
 
-## Communication and family interactions in the face of screens
+In many homes the TV belongs to everyone: older siblings, a partner, grandparents. You don't need a full ban.
 
-### Strategies to limit the negative impact of screens on family dynamics
+- **Agree on TV-free times**, such as breakfast, dinner and the hour before bed. Our article on [screens at the dinner table](/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication) has ideas.
+- **Create a quiet corner** with books and toys in a room without a TV.
+- **Use headphones** for adult programmes when a young child is around.
+- **Switch off when a show ends**, rather than letting the next one start.
 
-Establishing 'screen-free zones' and times dedicated to family activities can help reduce the negative impact of screens on family life. Encouraging open discussions about the content viewed can also be beneficial for the child's critical development.
+For more on how young children learn through talk and play, see our article on [screens and young children's development](/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau).
 
-### Understanding passive listening and its impact on the parent-child relationship
+## Try this offline
 
-Passive listening is characterized by a constant background sound from digital devices. This can diminish the quality of exchanges within the family. It can also limit opportunities for verbal and non-verbal interaction between children and their parents. The emotional and social development of young children may then be compromised. It is therefore necessary to moderate children's exposure to screens to encourage interactive and engaging activities. This also helps counterbalance the effects of passive listening.
+**One quiet hour** (1 hour, ages 0 to 5, you need nothing)
 
-## Screens, video games and tablets in children
+1. Choose an hour when you are at home together, and switch off the TV and other screens.
+2. Narrate what you are doing, and pause to let your child answer with a sound, a word or a gesture.
+3. Count the back-and-forth turns: you say something, your child answers, you answer back. Tally marks on a piece of paper are enough.
+4. At the end, notice how it felt. Try the same hour again tomorrow.
 
-### Video games and their impact on children
+Printable: a one-page "Our quiet hour" sheet will soon be in CuroSee's printables. A sheet of paper with tally marks works just as well today.
 
-While video games can develop certain cognitive skills, their excessive use is linked to risks of addictive behavior and attention disorders in children. Moderate and supervised use can, however, offer educational benefits.
+This article is general information, not medical advice. If you are worried about your child's speech or language, talk to your doctor or a qualified professional.
 
-### Tablet use in young children: advice and best practices
-
-When used in a structured way, tablets can be enriching educational tools, provided that educational and interactive content is prioritized. It is preferable to choose applications appropriate for the child's age and to limit usage time to avoid overstimulation.
-
-### Benefits of exposure to digital devices for young children
-
-Screens can be used intelligently. They then become opportunities for learning and development, notably through educational applications and programs adapted to the child's age. It is essential to ensure that these tools complement and do not replace human interactions and physical activities.
-
-### Analysis of screen time in children's daily lives
-
-A careful analysis of the time young children spend in front of digital media reveals the need for a balanced approach in which technology serves as a complement. It is up to adults to establish healthy habits from an early age to help them navigate an increasingly digital world.
-
-## Education in the age of screens: issues and perspectives
-
-### Educational practices related to screen use in young children
-
-The integration of digital technologies into educational practices requires careful consideration of content, screen time, and interaction with children. A balanced approach allows one to take advantage of the benefits of these devices while minimizing their drawbacks.
-
-### Expert discourse on integrating screens into children's education
-
-Experts emphasize the need for a sensible approach that recognizes the potential benefits of screens while warning against their risks. Training for educators and parents on best practices for integrating screens beneficially into education is required.
-
-### Educational challenges regarding screens: perspectives and debates
-
-The debate over the use of screens in children's education reflects the complexity of finding a balance between pedagogical benefits and the risks of overexposure. Collective reflection is necessary to develop educational strategies adapted to the digital age.
-
-## In conclusion
-
-Managing screen use in young children is a challenge for parents and educators. A balanced approach that prioritizes the quality of interactions and the conscious use of digital media is essential for the well-being and harmonious development of children.
-
-**Disclaimer**
-
-This article is intended for educational and informational purposes and should not be interpreted as medical advice.
-
-[^1]: Rachel Acheson, "Research digest: Digital technology and its impact on child mental health", [Journal of Child Psychology and Psychiatry, 2022](https://doi.org/10.1080/0075417X.2022.2127839).
-
-[^2]: Shaun Liverpool, Yasmin Draoui, Judea Tucker, Brent Pereira, Jamal Prescod, Michael Owen, Catherine Trotman, "Factors associated with children and young people’s mental health in the English-speaking Caribbean region: Systematic review and narrative synthesis", [PLOS ONE, 2023](https://doi.org/10.1371/journal.pone.0282666).
+[^1]: Kirkorian HL, Pempek TA, Murphy LA, Schmidt ME, Anderson DR (2009). The Impact of Background Television on Parent-Child Interaction. *Child Development*, 80(5), 1350-1359. https://doi.org/10.1111/j.1467-8624.2009.01337.x
+[^2]: Christakis DA, et al. (2009). Audible Television and Decreased Adult Words, Infant Vocalizations, and Conversational Turns: A Population-Based Study. *Archives of Pediatrics & Adolescent Medicine*, 163(6), 554-558. https://doi.org/10.1001/archpediatrics.2009.61
+[^3]: Brushe ME, Haag DG, Melhuish EC, Reilly S, Gregory T (2024). Screen Time and Parent-Child Talk When Children Are Aged 12 to 36 Months. *JAMA Pediatrics*, 178(4), 369-375. https://doi.org/10.1001/jamapediatrics.2023.6790
+[^4]: Mallawaarachchi S, et al. (2024). Early Childhood Screen Use Contexts and Cognitive and Psychosocial Outcomes: A Systematic Review and Meta-analysis. *JAMA Pediatrics*, 178(10), 1017-1026. https://doi.org/10.1001/jamapediatrics.2024.2620
