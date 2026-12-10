@@ -1,0 +1,31 @@
+{
+  "name": "curosee-content",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CuroSee articles, pages and media (Markdown) plus validation tooling",
+  "license": "SEE LICENSE IN README.md",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "content:check": "node scripts/content-check.mjs",
+    "schema:build": "node scripts/build-json-schema.mjs",
+    "migrate:export": "bash scripts/migrate/export-db.sh",
+    "migrate:wordpress": "node scripts/migrate/migrate-wordpress.mjs",
+    "test": "node --test \"scripts/**/*.test.mjs\""
+  },
+  "devDependencies": {
+    "@joplin/turndown-plugin-gfm": "^1.0.71",
+    "@mixmark-io/domino": "^2.3.0",
+    "image-size": "^2.3.0",
+    "js-yaml": "^4.3.3",
+    "remark-gfm": "^4.0.1",
+    "remark-parse": "^11.0.0",
+    "sharp": "^0.35.6",
+    "turndown": "^7.2.5",
+    "unified": "^11.0.5",
+    "unist-util-visit": "^5.2.0",
+    "zod": "^4.6.7"
+  }
+}

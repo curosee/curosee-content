@@ -17,14 +17,97 @@ content/
   guidelines/                        # sources of truth (e.g. screen-time.yml) with citations
   activities/                        # offline activity catalog
   pocket-aids/                       # printable card sets
-  taxonomies/                        # categories, tags (labels per locale)
+  taxonomies/categories.yml          # category key -> label per locale
+  missing-locales.yml                # translations known to be missing (per collection and key)
+  redirects.generated.json           # old WordPress / old SPA URLs -> new paths (read by the app)
 media/
-  articles/<key>/…                   # images, WebP, ≤ 1 MB each
+  articles/<key>/…                   # images, WebP, ≤ 1 MB each (target ≤ 400 KB, ≤ 2000 px)
   pages/<key>/…
+schema/                              # JSON Schemas generated from scripts/lib/schema.mjs
 scripts/                             # migration and validation tooling
 ```
 
-Locales: `en`, `fr`, `es`, `ar`, `fa` (RTL: `ar`, `fa`). A missing locale file means "not translated yet".
+Locales: `en`, `fr`, `es`, `ar`, `fa` (RTL: `ar`, `fa`). A missing locale file means "not translated yet"; it must be
+listed in `content/missing-locales.yml` until the translation exists, or `content:check` fails.
+
+### Frontmatter
+
+Every Markdown file starts with YAML frontmatter. The schemas are strict (unknown keys fail) and live in
+`scripts/lib/schema.mjs`; JSON Schema copies are in `schema/` (`npm run schema:build`). Article example:
+
+```yaml
+translationKey: les-ecrans-et-lestime-de-soi-chez-les-enfants # == folder name
+title: Screens and self-esteem in children
+description: 120–160 characters, a standalone answer-style summary
+date: "2023-08-02"            # first published (same in every locale)
+updated: "2025-08-29"         # optional, last reviewed in this locale
+author: curosee-team          # content/authors/<key>
+category: screen-exposure     # content/taxonomies/categories.yml
+tags: [sleep]                 # optional, curated English keys
+image: /media/articles/<key>/cover.webp
+imageAlt: Child looking at a tablet at night   # required when image is set
+imageCredit: Annie Spratt / Unsplash           # optional
+faq: [{ q: …, a: … }]         # optional
+seo: { title: …, noindex: false }              # optional
+sourceLocale: fr              # which locale file is the original
+translation: { status: source | machine | reviewed, sourceHash: 0123456789abcdef }
+draft: true                   # drafts are not published
+draftReason: why it is a draft (required when draft is true)
+aliases: [/articles/old-slug] # old paths that redirect here
+legacy: { wpId: 10, wpUrl: … } # migration provenance
+```
+
+- YAML is read with the **core schema**: dates stay strings. App loaders must do the same
+  (gray-matter: `engines: { yaml: (s) => yaml.load(s, { schema: yaml.CORE_SCHEMA }) }`).
+- `translation.sourceHash` is `scripts/lib/hash.mjs` applied to the source-locale body when the translation was made;
+  `content:check` warns when the source changed since.
+- Body: GitHub-flavoured Markdown. Citations are footnotes (`text[^1]` … `[^1]: Author (year). Title. https://doi.org/…`).
+  Internal links are locale-agnostic paths (`/articles/<key>`, `/pages/<key>`, `/courses/…`, `/tools/…`); the app adds
+  the locale. Images are `/media/…` paths to files in this repository (no hotlinking).
+- Security (the app renders this content and anyone can open a PR): URL fields (`authors.sameAs`, `legacy.wpUrl`) are
+  `https://` only. Markdown links may use `https:`, `mailto:`, `tel:`, site paths and `#anchors`; any other scheme
+  (`http:`, `javascript:`, `data:`, …) and protocol-relative `//host` links are errors, even in drafts. No raw HTML:
+  the allowlist (`ALLOWED_HTML_TAGS` in `scripts/lib/config.mjs`) is empty, script-capable HTML fails even in drafts.
+  Media are WebP/AVIF/JPEG/PNG/GIF; SVG is rejected (by extension and by file content). The app should still render
+  Markdown with raw HTML disabled.
+
+### Redirects
+
+`content/redirects.generated.json` lists `{ scope, from, to, status, target?, source }` entries:
+
+- `scope: "app"`: paths on curosee.com, locale-agnostic. Match `from` with or without a `/<locale>` prefix and with or
+  without a trailing slash; prefix `to` with the request locale (default `en`).
+- `scope: "cms-host"`: paths on the retired `cms.curosee.com`; `to` is an absolute `https://curosee.com/…` URL (the schema
+  rejects other hosts, so a redirect cannot point off-site).
+- `status: 410` has `to: null`. A trailing `*` in `from` matches the rest of the path; exact entries win.
+- `target` names the content entry (`{ collection, key }`) so the app can follow later slug changes.
+
+## Commands
+
+```bash
+npm ci
+npm run content:check     # schema, locales, links, images, media budget, forbidden residue (CI on every PR)
+npm test                  # tooling tests
+npm run schema:build      # regenerate schema/*.schema.json after editing scripts/lib/schema.mjs
+```
+
+`content:check` errors on: schema violations, missing locale files not listed in `missing-locales.yml`, broken internal
+links or images, hotlinked images, media over 1 MB, SVG files, non-https/unsafe link schemes and script-capable HTML (also
+in drafts), and, in published (non-draft) files, AI/markup residue such as
+`chat.openai.com` links, `REF [^n^]` placeholders, control characters, raw HTML, WordPress block markup, literal `**`
+asterisks, quote/backtick-only lines and source entries cut off after an opening quote. In drafts the residue is a
+warning. It warns (no failure) on citation template placeholders such as `[Titre de l’article]` and on redirects whose
+target is a draft in every locale.
+
+## WordPress migration (one-off, December 2026)
+
+Articles and the About page were migrated from the WordPress-backed cache tables of the app database with
+`scripts/migrate/` (`npm run migrate:export` then `npm run migrate:wordpress`; needs the local Supabase container).
+The migration cleans ChatGPT paste residue, turns `REF [^n^]` markers into footnotes, downloads the referenced images
+(originals, converted to WebP), and writes `content/redirects.generated.json`. Articles that still fail (unresolved
+citations, duplicates, untranslated text, problems listed in the launch content review) are `draft: true` with a
+`draftReason`. Duplicate posts (`DUPLICATE_OF` in `scripts/migrate/editorial-flags.mjs`) stay as drafts, and their old
+URLs and aliases point at the surviving article. Per-article details are in `scripts/migrate/report.json`.
 
 ## License
 

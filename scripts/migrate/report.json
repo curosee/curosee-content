@@ -1,0 +1,4164 @@
+{
+  "generatedAt": "2026-12-10T09:27:53.770Z",
+  "articles": [
+    {
+      "key": "les-ecrans-et-lestime-de-soi-chez-les-enfants",
+      "wpId": 10,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-lestime-de-soi-chez-les-enfants/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "ecrans-et-capacites-sociales-et-emotionnelles-des-enfants",
+      "wpId": 41,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants",
+      "wpId": 69,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "replaced control characters"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "les-ecrans-et-les-troubles-du-sommeil-chez-lenfant",
+      "wpId": 80,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "dependance-aux-ecrans-aux-jeux-sociaux-mobiles-chez-les-etudiants-universitaires",
+      "wpId": 279,
+      "sourceLocale": "fr",
+      "category": "research-findings",
+      "permalink": "https://cms.curosee.com/articles/research-findings/dependance-aux-ecrans-aux-jeux-sociaux-mobiles-chez-les-etudiants-universitaires/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "dependance-aux-jeux-en-ligne-et-relations-familiales",
+      "wpId": 297,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/dependance-aux-jeux-en-ligne-et-relations-familiales/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "limpact-de-la-dependance-aux-ecrans-sur-lestime-de-soi",
+      "wpId": 308,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/limpact-de-la-dependance-aux-ecrans-sur-lestime-de-soi/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "le-stress-et-lutilisation-des-ecrans-comprendre-et-gerer-limpact-sur-notre-bien-etre",
+      "wpId": 321,
+      "sourceLocale": "fr",
+      "category": "research-findings",
+      "permalink": "https://cms.curosee.com/articles/research-findings/le-stress-et-lutilisation-des-ecrans-comprendre-et-gerer-limpact-sur-notre-bien-etre/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "stress-et-reseaux-sociaux-un-lien-complexe",
+      "wpId": 332,
+      "sourceLocale": "fr",
+      "category": "research-findings",
+      "permalink": "https://cms.curosee.com/articles/research-findings/stress-et-reseaux-sociaux-un-lien-complexe/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux",
+      "wpId": 342,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants",
+      "wpId": 352,
+      "sourceLocale": "fr",
+      "category": "research-findings",
+      "permalink": "https://cms.curosee.com/articles/research-findings/effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "replaced control characters"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans",
+      "wpId": 363,
+      "sourceLocale": "fr",
+      "category": "parental-education",
+      "permalink": "https://cms.curosee.com/articles/parental-education/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "anxiete-et-addiction-aux-ecrans",
+      "wpId": 370,
+      "sourceLocale": "fr",
+      "category": "parental-education",
+      "permalink": "https://cms.curosee.com/articles/parental-education/anxiete-et-addiction-aux-ecrans/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        }
+      }
+    },
+    {
+      "key": "anxiety-and-screen-addiction",
+      "wpId": 378,
+      "sourceLocale": "ar",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/%d8%a7%d9%84%d9%82%d9%84%d9%82-%d9%88%d8%a7%d9%84%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/",
+      "locales": {
+        "en": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of anxiete-et-addiction-aux-ecrans (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of anxiete-et-addiction-aux-ecrans (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of anxiete-et-addiction-aux-ecrans (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of anxiete-et-addiction-aux-ecrans (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of anxiete-et-addiction-aux-ecrans (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "parent-child-relationship-and-screen-attachment",
+      "wpId": 401,
+      "sourceLocale": "ar",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d8%b6-%d9%84%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/%d8%af%d9%88%d8%b1-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d9%82%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d9%88%d8%a7%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d9%81%d9%8a-%d8%aa/",
+      "locales": {
+        "en": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        },
+        "ar": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "parental-screen-addiction-effect-on-children",
+      "wpId": 407,
+      "sourceLocale": "ar",
+      "category": "parental-education",
+      "permalink": "https://cms.curosee.com/articles/%d8%aa%d9%88%d8%b9%d9%8a%d8%a9-%d8%a7%d9%84%d8%a2%d8%a8%d8%a7%d8%a1/%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a5/",
+      "locales": {
+        "en": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "psychological-stress-demographics-and-social-media-use",
+      "wpId": 421,
+      "sourceLocale": "ar",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d8%b6-%d9%84%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88%d8%a7%d9%84%d8%b9%d9%88%d8%a7%d9%85%d9%84-%d8%a7%d9%84%d8%af%d9%8a%d9%85%d9%88%d8%ba%d8%b1/",
+      "locales": {
+        "en": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "psychological-stress-and-social-media",
+      "wpId": 438,
+      "sourceLocale": "ar",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d8%b6-%d9%84%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%88%d8%a7%d8%b5%d9%84-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9/",
+      "locales": {
+        "en": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of stress-et-reseaux-sociaux-un-lien-complexe (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of stress-et-reseaux-sociaux-un-lien-complexe (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of stress-et-reseaux-sociaux-un-lien-complexe (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of stress-et-reseaux-sociaux-un-lien-complexe (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": true,
+          "reasons": [
+            "duplicate: Arabic WP original of stress-et-reseaux-sociaux-un-lien-complexe (content.md H4)"
+          ],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        }
+      }
+    },
+    {
+      "key": "les-dangers-de-la-depression-causee-par-lusage-des-ecrans-chez-les-enfants",
+      "wpId": 462,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-dangers-de-la-depression-causee-par-lusage-des-ecrans-chez-les-enfants/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "replaced control characters"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      },
+      "notes": "cites a reference that returns 404 (medicalresearchjournal.org) (content.md M6)"
+    },
+    {
+      "key": "les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage",
+      "wpId": 470,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/",
+      "locales": {
+        "en": {
+          "draft": true,
+          "reasons": [
+            "off-topic and unsupported opening claim (added sugar and creativity, sourced from a nutrition paper); near-duplicate of 472 (content.md B2, H4)"
+          ],
+          "flags": [],
+          "fixes": [
+            "replaced control characters",
+            "removed 1 ChatGPT citation card(s)",
+            "dropped 4 chat.openai.com link(s)"
+          ]
+        },
+        "fr": {
+          "draft": true,
+          "reasons": [
+            "off-topic and unsupported opening claim (added sugar and creativity, sourced from a nutrition paper); near-duplicate of 472 (content.md B2, H4)"
+          ],
+          "flags": [],
+          "fixes": [
+            "removed 1 ChatGPT citation card(s)",
+            "dropped 4 chat.openai.com link(s)"
+          ]
+        },
+        "es": {
+          "draft": true,
+          "reasons": [
+            "off-topic and unsupported opening claim (added sugar and creativity, sourced from a nutrition paper); near-duplicate of 472 (content.md B2, H4)"
+          ],
+          "flags": [],
+          "fixes": [
+            "removed 1 ChatGPT citation card(s)",
+            "dropped 4 chat.openai.com link(s)"
+          ]
+        },
+        "ar": {
+          "draft": true,
+          "reasons": [
+            "off-topic and unsupported opening claim (added sugar and creativity, sourced from a nutrition paper); near-duplicate of 472 (content.md B2, H4)",
+            "possibly untranslated: 12% Latin script in the ar text"
+          ],
+          "flags": [],
+          "fixes": [
+            "removed 1 ChatGPT citation card(s)",
+            "dropped 4 chat.openai.com link(s)"
+          ]
+        },
+        "fa": {
+          "draft": true,
+          "reasons": [
+            "off-topic and unsupported opening claim (added sugar and creativity, sourced from a nutrition paper); near-duplicate of 472 (content.md B2, H4)"
+          ],
+          "flags": [],
+          "fixes": [
+            "removed 1 ChatGPT citation card(s)",
+            "dropped 4 chat.openai.com link(s)"
+          ]
+        }
+      }
+    },
+    {
+      "key": "les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage-2",
+      "wpId": 472,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage-2/",
+      "locales": {
+        "en": {
+          "draft": true,
+          "reasons": [
+            "duplicate of les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage (87% overlap) with the same off-topic sugar claim (content.md B2, H4)"
+          ],
+          "flags": [],
+          "fixes": [
+            "removed 1 ChatGPT citation card(s)",
+            "dropped 4 chat.openai.com link(s)"
+          ]
+        },
+        "fr": {
+          "draft": true,
+          "reasons": [
+            "duplicate of les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage (87% overlap) with the same off-topic sugar claim (content.md B2, H4)"
+          ],
+          "flags": [],
+          "fixes": [
+            "removed 1 ChatGPT citation card(s)",
+            "dropped 4 chat.openai.com link(s)"
+          ]
+        },
+        "es": {
+          "draft": true,
+          "reasons": [
+            "duplicate of les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage (87% overlap) with the same off-topic sugar claim (content.md B2, H4)"
+          ],
+          "flags": [],
+          "fixes": [
+            "removed 1 ChatGPT citation card(s)",
+            "dropped 4 chat.openai.com link(s)"
+          ]
+        },
+        "ar": {
+          "draft": true,
+          "reasons": [
+            "duplicate of les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage (87% overlap) with the same off-topic sugar claim (content.md B2, H4)"
+          ],
+          "flags": [],
+          "fixes": [
+            "removed 1 ChatGPT citation card(s)",
+            "dropped 4 chat.openai.com link(s)"
+          ]
+        },
+        "fa": {
+          "draft": true,
+          "reasons": [
+            "duplicate of les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage (87% overlap) with the same off-topic sugar claim (content.md B2, H4)"
+          ],
+          "flags": [],
+          "fixes": [
+            "removed 1 ChatGPT citation card(s)",
+            "dropped 4 chat.openai.com link(s)"
+          ]
+        }
+      }
+    },
+    {
+      "key": "les-dangers-de-la-digitalisation-lies-a-la-surexposition-aux-ecrans-chez-les-jeunes-enfants",
+      "wpId": 487,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-dangers-de-la-digitalisation-lies-a-la-surexposition-aux-ecrans-chez-les-jeunes-enfants/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "replaced control characters",
+            "dropped 6 chat.openai.com link(s)"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 6 chat.openai.com link(s)"
+          ]
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 6 chat.openai.com link(s)"
+          ]
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 6 chat.openai.com link(s)"
+          ]
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 6 chat.openai.com link(s)"
+          ]
+        }
+      }
+    },
+    {
+      "key": "usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes",
+      "wpId": 496,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "replaced control characters",
+            "dropped 5 chat.openai.com link(s)"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 5 chat.openai.com link(s)"
+          ]
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 5 chat.openai.com link(s)"
+          ]
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 5 chat.openai.com link(s)"
+          ]
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 5 chat.openai.com link(s)"
+          ]
+        }
+      }
+    },
+    {
+      "key": "irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant",
+      "wpId": 505,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 4"
+          ],
+          "fixes": [
+            "replaced control characters",
+            "dropped 5 chat.openai.com link(s)"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 4"
+          ],
+          "fixes": [
+            "dropped 5 chat.openai.com link(s)"
+          ]
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 4"
+          ],
+          "fixes": [
+            "dropped 5 chat.openai.com link(s)"
+          ]
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 4"
+          ],
+          "fixes": [
+            "dropped 5 chat.openai.com link(s)"
+          ]
+        },
+        "fa": {
+          "draft": true,
+          "reasons": [
+            "translation has untranslated French headings (content.md H3)",
+            "possibly untranslated: 21% Latin script in the fa text"
+          ],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 4"
+          ],
+          "fixes": [
+            "dropped 5 chat.openai.com link(s)"
+          ]
+        }
+      }
+    },
+    {
+      "key": "lisolement-social-menace-t-il-les-enfants-surexposes-aux-ecrans",
+      "wpId": 513,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/lisolement-social-menace-t-il-les-enfants-surexposes-aux-ecrans/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 4 chat.openai.com link(s)"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 4 chat.openai.com link(s)"
+          ]
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 4 chat.openai.com link(s)"
+          ]
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML",
+            "dropped 4 chat.openai.com link(s)"
+          ]
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 4 chat.openai.com link(s)"
+          ]
+        }
+      }
+    },
+    {
+      "key": "les-dangers-de-laddiction-aux-ecrans-chez-les-enfants",
+      "wpId": 528,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 9 chat.openai.com link(s)"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 9 chat.openai.com link(s)"
+          ]
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 9 chat.openai.com link(s)"
+          ]
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 9 chat.openai.com link(s)"
+          ]
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 9 chat.openai.com link(s)"
+          ]
+        }
+      }
+    },
+    {
+      "key": "les-dangers-de-la-passivite-liee-a-une-surexposition-aux-ecrans-des-enfants",
+      "wpId": 542,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-dangers-de-la-passivite-liee-a-une-surexposition-aux-ecrans-des-enfants/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "les-ecrans-et-la-desintegration-du-tissu-social-lanalyse-dun-sociologue",
+      "wpId": 548,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-la-desintegration-du-tissu-social-lanalyse-dun-sociologue/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        }
+      }
+    },
+    {
+      "key": "ecran-et-agressivite-chez-les-jeunes-enfants",
+      "wpId": 556,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/ecran-et-agressivite-chez-les-jeunes-enfants/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "replaced control characters"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "les-dangers-de-la-surexposition-des-enfants-aux-ecrans-comment-proteger-nos-jeunes-de-lecran",
+      "wpId": 569,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-dangers-de-la-surexposition-des-enfants-aux-ecrans-comment-proteger-nos-jeunes-de-lecran/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants",
+      "wpId": 578,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 5"
+          ],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 5"
+          ],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 5"
+          ],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 5"
+          ],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 5"
+          ],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "les-dangers-de-laddiction-aux-ecrans-tout-ce-quil-faut-savoir",
+      "wpId": 591,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-dangers-de-laddiction-aux-ecrans-tout-ce-quil-faut-savoir/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation",
+      "wpId": 598,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "removed 1 quote/backtick-only paragraph(s)"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "removed 1 quote/backtick-only paragraph(s)"
+          ]
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "removed 1 quote/backtick-only paragraph(s)"
+          ]
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "removed 1 quote/backtick-only paragraph(s)"
+          ]
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "removed 1 quote/backtick-only paragraph(s)"
+          ]
+        }
+      }
+    },
+    {
+      "key": "pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents",
+      "wpId": 605,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "les-ecrans-et-ladolescent-trouver-lequilibre-dans-lutilisation-et-la-socialisation",
+      "wpId": 618,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-ladolescent-trouver-lequilibre-dans-lutilisation-et-la-socialisation/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "matched an unlabelled reference list to citation numbers by order"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "matched an unlabelled reference list to citation numbers by order"
+          ]
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "matched an unlabelled reference list to citation numbers by order"
+          ]
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "matched an unlabelled reference list to citation numbers by order"
+          ]
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "matched an unlabelled reference list to citation numbers by order"
+          ]
+        }
+      }
+    },
+    {
+      "key": "medias-numeriques-promotion-dune-utilisation-saine-chez-les-jeunes-enfants-et-les-adolescents",
+      "wpId": 654,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/medias-numeriques-promotion-dune-utilisation-saine-chez-les-jeunes-enfants-et-les-adolescents/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "addiction-aux-ecrans-comprendre-prevenir-et-agir-contre-ce-trouble-psychologique",
+      "wpId": 661,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/addiction-aux-ecrans-comprendre-prevenir-et-agir-contre-ce-trouble-psychologique/",
+      "locales": {
+        "en": {
+          "draft": true,
+          "reasons": [
+            "calls screen addiction a \"psychological disorder\"; only gaming disorder is a recognised diagnosis (content.md H9)"
+          ],
+          "flags": [],
+          "fixes": [
+            "removed 1 quote/backtick-only paragraph(s)"
+          ]
+        },
+        "fr": {
+          "draft": true,
+          "reasons": [
+            "calls screen addiction a \"psychological disorder\"; only gaming disorder is a recognised diagnosis (content.md H9)"
+          ],
+          "flags": [],
+          "fixes": [
+            "removed 1 quote/backtick-only paragraph(s)"
+          ]
+        },
+        "es": {
+          "draft": true,
+          "reasons": [
+            "calls screen addiction a \"psychological disorder\"; only gaming disorder is a recognised diagnosis (content.md H9)"
+          ],
+          "flags": [],
+          "fixes": [
+            "removed 1 quote/backtick-only paragraph(s)"
+          ]
+        },
+        "ar": {
+          "draft": true,
+          "reasons": [
+            "calls screen addiction a \"psychological disorder\"; only gaming disorder is a recognised diagnosis (content.md H9)"
+          ],
+          "flags": [],
+          "fixes": [
+            "removed 1 quote/backtick-only paragraph(s)"
+          ]
+        },
+        "fa": {
+          "draft": true,
+          "reasons": [
+            "calls screen addiction a \"psychological disorder\"; only gaming disorder is a recognised diagnosis (content.md H9)"
+          ],
+          "flags": [],
+          "fixes": [
+            "removed 1 quote/backtick-only paragraph(s)"
+          ]
+        }
+      }
+    },
+    {
+      "key": "les-nouvelles-technologies-et-les-ecrans-guide-pratique-pour-une-parentalite-equilibree",
+      "wpId": 669,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-nouvelles-technologies-et-les-ecrans-guide-pratique-pour-une-parentalite-equilibree/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 2"
+          ],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup",
+            "joined 1 reference(s) split across pasted blocks"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 2"
+          ],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup",
+            "joined 1 reference(s) split across pasted blocks"
+          ]
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 2"
+          ],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup",
+            "joined 1 reference(s) split across pasted blocks"
+          ]
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 2"
+          ],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup",
+            "joined 1 reference(s) split across pasted blocks"
+          ]
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 2"
+          ],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup",
+            "joined 1 reference(s) split across pasted blocks"
+          ]
+        }
+      }
+    },
+    {
+      "key": "guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse",
+      "wpId": 676,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML",
+            "unwrapped pasted ChatGPT UI markup"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup"
+          ]
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup"
+          ]
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup"
+          ]
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup"
+          ]
+        }
+      }
+    },
+    {
+      "key": "les-ecrans-et-lagressivite-chez-les-jeunes-le-bon-usage-des-ecrans",
+      "wpId": 689,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-lagressivite-chez-les-jeunes-le-bon-usage-des-ecrans/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "la-france-veut-reguler-le-temps-decran-des-enfants",
+      "wpId": 697,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/la-france-veut-reguler-le-temps-decran-des-enfants/",
+      "locales": {
+        "en": {
+          "draft": true,
+          "reasons": [
+            "outdated news item (January 2024 press conference date to verify; omits the April 2024 commission report) (content.md M7)"
+          ],
+          "flags": [],
+          "fixes": [
+            "replaced control characters"
+          ]
+        },
+        "fr": {
+          "draft": true,
+          "reasons": [
+            "outdated news item (January 2024 press conference date to verify; omits the April 2024 commission report) (content.md M7)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": true,
+          "reasons": [
+            "outdated news item (January 2024 press conference date to verify; omits the April 2024 commission report) (content.md M7)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": true,
+          "reasons": [
+            "outdated news item (January 2024 press conference date to verify; omits the April 2024 commission report) (content.md M7)"
+          ],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": true,
+          "reasons": [
+            "outdated news item (January 2024 press conference date to verify; omits the April 2024 commission report) (content.md M7)"
+          ],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        }
+      }
+    },
+    {
+      "key": "les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants",
+      "wpId": 707,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "les-usages-problematiques-des-ecrans-et-leur-impact-sur-le-travail-comprendre-laddiction-aux-ecrans",
+      "wpId": 716,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-usages-problematiques-des-ecrans-et-leur-impact-sur-le-travail-comprendre-laddiction-aux-ecrans/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 4 chat.openai.com link(s)"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 4 chat.openai.com link(s)"
+          ]
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 4 chat.openai.com link(s)"
+          ]
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 4 chat.openai.com link(s)"
+          ]
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 4 chat.openai.com link(s)"
+          ]
+        }
+      }
+    },
+    {
+      "key": "conseils-pour-une-meilleure-utilisation-des-ecrans-chez-les-jeunes-et-les-enfants",
+      "wpId": 724,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/conseils-pour-une-meilleure-utilisation-des-ecrans-chez-les-jeunes-et-les-enfants/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "replaced control characters"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": true,
+          "reasons": [
+            "translation mixes French and Persian mid-sentence (content.md H3)",
+            "possibly untranslated: 42% Latin script in the fa text"
+          ],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau",
+      "wpId": 737,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau/",
+      "locales": {
+        "en": {
+          "draft": true,
+          "reasons": [
+            "unresolved citations: reference list had duplicate numbers; renumbered by order (verify)"
+          ],
+          "flags": [],
+          "fixes": [
+            "replaced control characters",
+            "unwrapped pasted ChatGPT UI markup"
+          ]
+        },
+        "fr": {
+          "draft": true,
+          "reasons": [
+            "unresolved citations: reference list had duplicate numbers; renumbered by order (verify)"
+          ],
+          "flags": [],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup"
+          ]
+        },
+        "es": {
+          "draft": true,
+          "reasons": [
+            "unresolved citations: reference list had duplicate numbers; renumbered by order (verify)"
+          ],
+          "flags": [],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup"
+          ]
+        },
+        "ar": {
+          "draft": true,
+          "reasons": [
+            "unresolved citations: reference list had duplicate numbers; renumbered by order (verify)"
+          ],
+          "flags": [],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup"
+          ]
+        },
+        "fa": {
+          "draft": true,
+          "reasons": [
+            "unresolved citations: reference list had duplicate numbers; renumbered by order (verify)"
+          ],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML",
+            "unwrapped pasted ChatGPT UI markup"
+          ]
+        }
+      }
+    },
+    {
+      "key": "limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents",
+      "wpId": 744,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "impact-des-ecrans-et-des-reseaux-sociaux-sur-la-sociabilite-chez-ladulte",
+      "wpId": 751,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/impact-des-ecrans-et-des-reseaux-sociaux-sur-la-sociabilite-chez-ladulte/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 1 chat.openai.com link(s)"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 1 chat.openai.com link(s)"
+          ]
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 1 chat.openai.com link(s)"
+          ]
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 1 chat.openai.com link(s)"
+          ]
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 1 chat.openai.com link(s)"
+          ]
+        }
+      }
+    },
+    {
+      "key": "lexposition-aux-ecrans-et-la-desocialisation-precoce-des-enfants-un-seul-facteur-a-prendre-en-compte",
+      "wpId": 762,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/lexposition-aux-ecrans-et-la-desocialisation-precoce-des-enfants-un-seul-facteur-a-prendre-en-compte/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 3 chat.openai.com link(s)"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 3 chat.openai.com link(s)"
+          ]
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 3 chat.openai.com link(s)"
+          ]
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 3 chat.openai.com link(s)"
+          ]
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 3 chat.openai.com link(s)"
+          ]
+        }
+      }
+    },
+    {
+      "key": "les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite",
+      "wpId": 769,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "replaced control characters"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "dynamiques-familiales-autour-des-pratiques-decrans-la-relation-parents-enfants-en-question",
+      "wpId": 777,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/dynamiques-familiales-autour-des-pratiques-decrans-la-relation-parents-enfants-en-question/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "le-role-des-parents-face-aux-ecrans-chez-les-adolescents-pour-construire-un-tissu-social-solide",
+      "wpId": 790,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/le-role-des-parents-face-aux-ecrans-chez-les-adolescents-pour-construire-un-tissu-social-solide/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation",
+      "wpId": 798,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "comment-les-ecrans-affectent-ils-les-relations-de-couple",
+      "wpId": 807,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/comment-les-ecrans-affectent-ils-les-relations-de-couple/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "matched an unlabelled reference list to citation numbers by order"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "matched an unlabelled reference list to citation numbers by order"
+          ]
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "matched an unlabelled reference list to citation numbers by order"
+          ]
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "matched an unlabelled reference list to citation numbers by order"
+          ]
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "matched an unlabelled reference list to citation numbers by order"
+          ]
+        }
+      }
+    },
+    {
+      "key": "utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant",
+      "wpId": 815,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "les-ecrans-et-leur-impact-sur-les-competences-sociales-et-emotionnelles-des-preadolescents",
+      "wpId": 822,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-leur-impact-sur-les-competences-sociales-et-emotionnelles-des-preadolescents/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "replaced control characters"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "addiction-aux-ecrans-et-isolement-chez-les-adultes",
+      "wpId": 832,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/addiction-aux-ecrans-et-isolement-chez-les-adultes/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 2"
+          ],
+          "fixes": [
+            "replaced control characters"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 2"
+          ],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 2"
+          ],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 2"
+          ],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 2"
+          ],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "surexposition-aux-ecrans-prevenir-lisolement-social-des-la-petite-enfance",
+      "wpId": 841,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/surexposition-aux-ecrans-prevenir-lisolement-social-des-la-petite-enfance/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML",
+            "replaced control characters"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "gestion-positive-des-ecrans-chez-les-enfants-et-les-adolescents-tout-en-privilegiant-les-interactions-reelles",
+      "wpId": 849,
+      "sourceLocale": "fr",
+      "category": "parental-education",
+      "permalink": "https://cms.curosee.com/articles/parental-education/gestion-positive-des-ecrans-chez-les-enfants-et-les-adolescents-tout-en-privilegiant-les-interactions-reelles/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "replaced control characters"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "le-role-des-reseaux-sociaux-dans-la-sociabilite-numerique-et-les-liens-sociaux",
+      "wpId": 856,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/le-role-des-reseaux-sociaux-dans-la-sociabilite-numerique-et-les-liens-sociaux/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant",
+      "wpId": 863,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "les-defis-des-familles-contemporaines-a-lere-du-numerique-constats-et-recommandations",
+      "wpId": 870,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-defis-des-familles-contemporaines-a-lere-du-numerique-constats-et-recommandations/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "replaced control characters"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "impact-professionnel-des-ecrans-equilibre-entre-productivite-et-gestion-du-temps",
+      "wpId": 879,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/impact-professionnel-des-ecrans-equilibre-entre-productivite-et-gestion-du-temps/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 2"
+          ],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 2"
+          ],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 2"
+          ],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 2"
+          ],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 2"
+          ],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants",
+      "wpId": 886,
+      "sourceLocale": "fr",
+      "category": "parental-education",
+      "permalink": "https://cms.curosee.com/articles/parental-education/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite",
+      "wpId": 893,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "replaced control characters"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "limpact-des-ecrans-sur-la-sante-mentale-des-adultes-entre-dangers-et-bienfaits",
+      "wpId": 900,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/limpact-des-ecrans-sur-la-sante-mentale-des-adultes-entre-dangers-et-bienfaits/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 3 chat.openai.com link(s)"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 3 chat.openai.com link(s)"
+          ]
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 3 chat.openai.com link(s)"
+          ]
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 3 chat.openai.com link(s)"
+          ]
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 3 chat.openai.com link(s)"
+          ]
+        }
+      }
+    },
+    {
+      "key": "comment-les-ecrans-dans-les-familles-impactent-sur-la-sphere-domestique",
+      "wpId": 908,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/comment-les-ecrans-dans-les-familles-impactent-sur-la-sphere-domestique/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 2 chat.openai.com link(s)"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 2 chat.openai.com link(s)"
+          ]
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 2 chat.openai.com link(s)"
+          ]
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 2 chat.openai.com link(s)"
+          ]
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "dropped 2 chat.openai.com link(s)"
+          ]
+        }
+      }
+    },
+    {
+      "key": "les-reseaux-sociaux-pour-le-maintien-du-lien-social-ou-source-de-stress",
+      "wpId": 915,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-reseaux-sociaux-pour-le-maintien-du-lien-social-ou-source-de-stress/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "wpId": 923,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "matched an unlabelled reference list to citation numbers by order"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "matched an unlabelled reference list to citation numbers by order"
+          ]
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "matched an unlabelled reference list to citation numbers by order"
+          ]
+        },
+        "ar": {
+          "draft": true,
+          "reasons": [
+            "translation is largely untranslated French (content.md H3)",
+            "possibly untranslated: 91% Latin script in the ar text"
+          ],
+          "flags": [],
+          "fixes": [
+            "matched an unlabelled reference list to citation numbers by order"
+          ]
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "matched an unlabelled reference list to citation numbers by order"
+          ]
+        }
+      }
+    },
+    {
+      "key": "les-ecrans-chez-les-jeunes-enfants-comprendre-les-differences-dexposition-en-fonction-des-categories-sociales",
+      "wpId": 932,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/les-ecrans-chez-les-jeunes-enfants-comprendre-les-differences-dexposition-en-fonction-des-categories-sociales/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 2"
+          ],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 2"
+          ],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 2"
+          ],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 2"
+          ],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [
+            "source(s) never cited in the text, listed under a sources heading: 2"
+          ],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "utilisation-des-ecrans-chez-les-adolescents-impact-sur-lien-social-en-milieu-scolaire",
+      "wpId": 939,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/utilisation-des-ecrans-chez-les-adolescents-impact-sur-lien-social-en-milieu-scolaire/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "consommation-responsable-des-ecrans-chez-les-adultes-en-presence-des-enfants",
+      "wpId": 946,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/consommation-responsable-des-ecrans-chez-les-adultes-en-presence-des-enfants/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        }
+      }
+    },
+    {
+      "key": "omnipresence-des-ecrans-preserver-les-competences-sociales-des-enfants-dans-un-monde-numerique",
+      "wpId": 957,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/omnipresence-des-ecrans-preserver-les-competences-sociales-des-enfants-dans-un-monde-numerique/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      }
+    },
+    {
+      "key": "omnipresence-des-ecrans-a-lere-du-numerique-conseils-pour-developper-les-habiletes-sociales-des-enfants",
+      "wpId": 964,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/omnipresence-des-ecrans-a-lere-du-numerique-conseils-pour-developper-les-habiletes-sociales-des-enfants/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        }
+      }
+    },
+    {
+      "key": "quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication",
+      "wpId": 973,
+      "sourceLocale": "fr",
+      "category": "screen-exposure",
+      "permalink": "https://cms.curosee.com/articles/screen-exposure/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication/",
+      "locales": {
+        "en": {
+          "draft": true,
+          "reasons": [
+            "contains a fabricated-looking testimonial quote (\"Claire Martin, mother of two\") (content.md 7.A.5)"
+          ],
+          "flags": [],
+          "fixes": [
+            "replaced control characters"
+          ]
+        },
+        "fr": {
+          "draft": true,
+          "reasons": [
+            "contains a fabricated-looking testimonial quote (\"Claire Martin, mother of two\") (content.md 7.A.5)"
+          ],
+          "flags": [],
+          "fixes": [
+            "replaced control characters"
+          ]
+        },
+        "es": {
+          "draft": true,
+          "reasons": [
+            "contains a fabricated-looking testimonial quote (\"Claire Martin, mother of two\") (content.md 7.A.5)"
+          ],
+          "flags": [],
+          "fixes": [
+            "replaced control characters"
+          ]
+        },
+        "ar": {
+          "draft": true,
+          "reasons": [
+            "contains a fabricated-looking testimonial quote (\"Claire Martin, mother of two\") (content.md 7.A.5)"
+          ],
+          "flags": [],
+          "fixes": [
+            "replaced control characters"
+          ]
+        },
+        "fa": {
+          "draft": true,
+          "reasons": [
+            "contains a fabricated-looking testimonial quote (\"Claire Martin, mother of two\") (content.md 7.A.5)"
+          ],
+          "flags": [],
+          "fixes": [
+            "replaced control characters"
+          ]
+        }
+      }
+    },
+    {
+      "key": "screen-time-for-kids-how-to-keep-it-healthy-and-fun",
+      "wpId": 1022,
+      "sourceLocale": "en",
+      "category": "parental-education",
+      "permalink": "https://cms.curosee.com/articles/parental-education/screen-time-for-kids-how-to-keep-it-healthy-and-fun/",
+      "locales": {
+        "en": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "fr": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "es": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        },
+        "ar": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML"
+          ]
+        },
+        "fa": {
+          "draft": false,
+          "reasons": [],
+          "flags": [],
+          "fixes": []
+        }
+      },
+      "notes": "inline images were hotlinked from neuroncdn.com (AI writing tool CDN, licence unknown); self-hosted, licence to confirm"
+    },
+    {
+      "key": "negative-effects-of-screen-time-on-children-what-science-says",
+      "wpId": 1110,
+      "sourceLocale": "en",
+      "category": "parental-education",
+      "permalink": "https://cms.curosee.com/articles/parental-education/negative-effects-of-screen-time-on-children-what-science-says/",
+      "locales": {
+        "en": {
+          "draft": true,
+          "reasons": [
+            "3 duplicated paragraph(s) (paste error)"
+          ],
+          "flags": [],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup"
+          ]
+        },
+        "fr": {
+          "draft": true,
+          "reasons": [
+            "3 duplicated paragraph(s) (paste error)"
+          ],
+          "flags": [],
+          "fixes": [
+            "unescaped backslash-escaped HTML",
+            "unwrapped pasted ChatGPT UI markup"
+          ]
+        },
+        "es": {
+          "draft": true,
+          "reasons": [
+            "3 duplicated paragraph(s) (paste error)"
+          ],
+          "flags": [],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup"
+          ]
+        },
+        "ar": {
+          "draft": true,
+          "reasons": [
+            "3 duplicated paragraph(s) (paste error)"
+          ],
+          "flags": [],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup"
+          ]
+        },
+        "fa": {
+          "draft": true,
+          "reasons": [
+            "3 duplicated paragraph(s) (paste error)"
+          ],
+          "flags": [],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup"
+          ]
+        }
+      },
+      "notes": "inline images were hotlinked from neuroncdn.com (AI writing tool CDN, licence unknown); self-hosted, licence to confirm; duplicated intro paragraph (cms.md H2)"
+    },
+    {
+      "key": "10-screen-free-educational-apps-kids-will-actually-enjoy",
+      "wpId": 1114,
+      "sourceLocale": "en",
+      "category": "screen-time-alternatives",
+      "permalink": "https://cms.curosee.com/articles/screen-time-alternatives/10-screen-free-educational-apps-kids-will-actually-enjoy/",
+      "locales": {
+        "en": {
+          "draft": true,
+          "reasons": [
+            "likely hallucinated citation (Madigan et al. 2023 title belongs to Takahashi et al.) and self-contradictory, keyword-stuffed headline (content.md B2)"
+          ],
+          "flags": [],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup"
+          ]
+        },
+        "fr": {
+          "draft": true,
+          "reasons": [
+            "likely hallucinated citation (Madigan et al. 2023 title belongs to Takahashi et al.) and self-contradictory, keyword-stuffed headline (content.md B2)"
+          ],
+          "flags": [],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup"
+          ]
+        },
+        "es": {
+          "draft": true,
+          "reasons": [
+            "likely hallucinated citation (Madigan et al. 2023 title belongs to Takahashi et al.) and self-contradictory, keyword-stuffed headline (content.md B2)"
+          ],
+          "flags": [],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup"
+          ]
+        },
+        "ar": {
+          "draft": true,
+          "reasons": [
+            "likely hallucinated citation (Madigan et al. 2023 title belongs to Takahashi et al.) and self-contradictory, keyword-stuffed headline (content.md B2)",
+            "possibly untranslated: 15% Latin script in the ar text"
+          ],
+          "flags": [],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup"
+          ]
+        },
+        "fa": {
+          "draft": true,
+          "reasons": [
+            "likely hallucinated citation (Madigan et al. 2023 title belongs to Takahashi et al.) and self-contradictory, keyword-stuffed headline (content.md B2)",
+            "possibly untranslated: 16% Latin script in the fa text"
+          ],
+          "flags": [],
+          "fixes": [
+            "unwrapped pasted ChatGPT UI markup"
+          ]
+        }
+      }
+    }
+  ],
+  "pages": [
+    {
+      "key": "about",
+      "locales": [
+        "fr"
+      ],
+      "draft": true,
+      "flags": [
+        "dropped 1 image(s) without a usable source"
+      ],
+      "fixes": []
+    },
+    {
+      "skipped": [
+        "ecrans-bien-etre",
+        "articles",
+        "privacy-policy",
+        "terms-of-service",
+        "cookie-policy",
+        "contact",
+        "loginpress"
+      ],
+      "reason": "empty in WordPress (legal pages), a form (contact) or an app route (front page, articles, loginpress)"
+    }
+  ],
+  "media": {
+    "files": 82,
+    "bytes": 12650800,
+    "failures": [],
+    "items": {
+      "/media/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/08/annie-spratt-ecrans-estime-de-soi-enfants.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 167270,
+        "originalBytes": 6136457
+      },
+      "/media/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants/ludovic-toinel-ecrans-estime-de-soi-dependence-enfant.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/08/ludovic-toinel-ecrans-estime-de-soi-dependence-enfant.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 70072,
+        "originalBytes": 1907328
+      },
+      "/media/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/08/john-schnobrich-2FPjlAyMQTA-unsplash-ecran.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 247594,
+        "originalBytes": 1584738
+      },
+      "/media/articles/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/08/compare-fibre-Y8TiLvKnLeg-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 101814,
+        "originalBytes": 2785409
+      },
+      "/media/articles/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/08/alexandra-gorn-smuS_jUZa9I-unsplash.jpg",
+        "width": 2000,
+        "height": 2000,
+        "bytes": 133952,
+        "originalBytes": 1447062
+      },
+      "/media/articles/dependance-aux-ecrans-aux-jeux-sociaux-mobiles-chez-les-etudiants-universitaires/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/08/dependence-ecrans_curosee.ext_.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 122314,
+        "originalBytes": 2673916
+      },
+      "/media/articles/limpact-de-la-dependance-aux-ecrans-sur-lestime-de-soi/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/08/dependance-ecran-estime-de-soi_curosee.ext_.jpg",
+        "width": 1333,
+        "height": 2000,
+        "bytes": 87992,
+        "originalBytes": 2056852
+      },
+      "/media/articles/le-stress-et-lutilisation-des-ecrans-comprendre-et-gerer-limpact-sur-notre-bien-etre/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/08/stress-utilisation-ecran-curosee.ext_.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 221446,
+        "originalBytes": 3188051
+      },
+      "/media/articles/stress-et-reseaux-sociaux-un-lien-complexe/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/08/stress-reseaux-sociaux-FOMO_curosee.ext_.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 42450,
+        "originalBytes": 2392257
+      },
+      "/media/articles/limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/08/stress-reseaux-sociaux-age-sexe_curosee.ext_.jpg",
+        "width": 1336,
+        "height": 2000,
+        "bytes": 242340,
+        "originalBytes": 1874264
+      },
+      "/media/articles/effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/08/dependance-ecran-parent-enfant_curosee.exe.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 130436,
+        "originalBytes": 3735480
+      },
+      "/media/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/08/addiction-parent-enfant_curosee.exe-1.jpg-1.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 115384,
+        "originalBytes": 4740139
+      },
+      "/media/articles/anxiete-et-addiction-aux-ecrans/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/08/anxiete-parent-enfant-ecran_curosee.exe.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 103584,
+        "originalBytes": 1096918
+      },
+      "/media/articles/anxiety-and-screen-addiction/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/08/anxiete-parent-enfant-ecran_curosee.exe.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 103584,
+        "originalBytes": 1096918
+      },
+      "/media/articles/parent-child-relationship-and-screen-attachment/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/08/addiction-parent-enfant_curosee.exe-1.jpg-1.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 115384,
+        "originalBytes": 4740139
+      },
+      "/media/articles/parental-screen-addiction-effect-on-children/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/08/dependance-ecran-parent-enfant_curosee.exe.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 130436,
+        "originalBytes": 3735480
+      },
+      "/media/articles/psychological-stress-demographics-and-social-media-use/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/08/stress-reseaux-sociaux-age-sexe_curosee.ext_.jpg",
+        "width": 1336,
+        "height": 2000,
+        "bytes": 242340,
+        "originalBytes": 1874264
+      },
+      "/media/articles/psychological-stress-and-social-media/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/08/stress-reseaux-sociaux-FOMO_curosee.ext_.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 42450,
+        "originalBytes": 2392257
+      },
+      "/media/articles/les-dangers-de-la-depression-causee-par-lusage-des-ecrans-chez-les-enfants/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/12/depression-ecrans-enfants-curosee-kyle-cleveland-Psco3wmlnQY-unsplash.jpeg",
+        "width": 1920,
+        "height": 1491,
+        "bytes": 270182,
+        "originalBytes": 503347
+      },
+      "/media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/12/mick-haupt-k9OqVfJRWlI-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 249810,
+        "originalBytes": 4470434
+      },
+      "/media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage-2/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/12/mick-haupt-k9OqVfJRWlI-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 249810,
+        "originalBytes": 4470434
+      },
+      "/media/articles/les-dangers-de-la-digitalisation-lies-a-la-surexposition-aux-ecrans-chez-les-jeunes-enfants/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/12/nils-huenerfuerst-BLI6L8EDLjs-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 237514,
+        "originalBytes": 7861164
+      },
+      "/media/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/12/alexander-grey-x28N9KpQasg-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 120174,
+        "originalBytes": 2977400
+      },
+      "/media/articles/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/12/thomas-park-PjQ8VIZrZRE-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 111484,
+        "originalBytes": 2593589
+      },
+      "/media/articles/lisolement-social-menace-t-il-les-enfants-surexposes-aux-ecrans/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/12/ludovic-toinel-nGwyaWKFRVI-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 70072,
+        "originalBytes": 1907328
+      },
+      "/media/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/12/alexander-grey-boSYG0x_tBQ-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 132842,
+        "originalBytes": 3389586
+      },
+      "/media/articles/les-dangers-de-la-passivite-liee-a-une-surexposition-aux-ecrans-des-enfants/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/12/adrien-olichon-MYlCex1M7Ok-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 93388,
+        "originalBytes": 1926029
+      },
+      "/media/articles/les-ecrans-et-la-desintegration-du-tissu-social-lanalyse-dun-sociologue/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/12/kenny-eliason-Rohz2qhg8Wg-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 197396,
+        "originalBytes": 1655118
+      },
+      "/media/articles/ecran-et-agressivite-chez-les-jeunes-enfants/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/12/izzy-park-0O9HJrUEpiE-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 179098,
+        "originalBytes": 4018040
+      },
+      "/media/articles/les-dangers-de-la-surexposition-des-enfants-aux-ecrans-comment-proteger-nos-jeunes-de-lecran/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/12/liam-charmer-0Z6gQ0p9hVI-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 255394,
+        "originalBytes": 3109209
+      },
+      "/media/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/12/szabo-viktor-tsbcvd1YBZo-unsplash.jpg",
+        "width": 1333,
+        "height": 2000,
+        "bytes": 112614,
+        "originalBytes": 3284834
+      },
+      "/media/articles/les-dangers-de-laddiction-aux-ecrans-tout-ce-quil-faut-savoir/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/12/kenny-eliason-mqoLpeeYBic-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 103584,
+        "originalBytes": 1096918
+      },
+      "/media/articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/12/matt-ragland-02z1I7gv4ao-unsplash.jpg",
+        "width": 1600,
+        "height": 1200,
+        "bytes": 346906,
+        "originalBytes": 3060328
+      },
+      "/media/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/12/ramiro-pianarosa-lTPljjmE-Vo-unsplash.jpg",
+        "width": 1575,
+        "height": 2000,
+        "bytes": 98284,
+        "originalBytes": 1394584
+      },
+      "/media/articles/les-ecrans-et-ladolescent-trouver-lequilibre-dans-lutilisation-et-la-socialisation/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2023/12/john-schnobrich-2FPjlAyMQTA-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 247594,
+        "originalBytes": 1584738
+      },
+      "/media/articles/medias-numeriques-promotion-dune-utilisation-saine-chez-les-jeunes-enfants-et-les-adolescents/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/01/annie-spratt-4-4WPFLVhAY-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 159070,
+        "originalBytes": 5533286
+      },
+      "/media/articles/addiction-aux-ecrans-comprendre-prevenir-et-agir-contre-ce-trouble-psychologique/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/01/inspa-makers-5fg2k51iZ34-unsplash.jpg",
+        "width": 2000,
+        "height": 1600,
+        "bytes": 53058,
+        "originalBytes": 647271
+      },
+      "/media/articles/les-nouvelles-technologies-et-les-ecrans-guide-pratique-pour-une-parentalite-equilibree/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/01/ann-danilina-c_rnPbSYVFM-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 284704,
+        "originalBytes": 3174241
+      },
+      "/media/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/01/alexander-grey-boSYG0x_tBQ-unsplash-1.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 132842,
+        "originalBytes": 3389586
+      },
+      "/media/articles/les-ecrans-et-lagressivite-chez-les-jeunes-le-bon-usage-des-ecrans/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/01/bermix-studio-wbc8MlFbuZU-unsplash-1.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 81292,
+        "originalBytes": 2868576
+      },
+      "/media/articles/la-france-veut-reguler-le-temps-decran-des-enfants/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/01/catgirlmutant-jMcsXHCDokA-unsplash.jpg",
+        "width": 2000,
+        "height": 1600,
+        "bytes": 255410,
+        "originalBytes": 7475421
+      },
+      "/media/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/01/surface-TFH8e9Lmp0s-unsplash.jpg",
+        "width": 1334,
+        "height": 2000,
+        "bytes": 83320,
+        "originalBytes": 7177431
+      },
+      "/media/articles/les-usages-problematiques-des-ecrans-et-leur-impact-sur-le-travail-comprendre-laddiction-aux-ecrans/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/01/campaign-creators-gMsnXqILjp4-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 172776,
+        "originalBytes": 2790629
+      },
+      "/media/articles/conseils-pour-une-meilleure-utilisation-des-ecrans-chez-les-jeunes-et-les-enfants/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/01/sarah-richer-04SXht_SprY-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 141102,
+        "originalBytes": 2114957
+      },
+      "/media/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/cdc-gsRi9cWCIB0-unsplash.jpg",
+        "width": 2000,
+        "height": 1331,
+        "bytes": 227960,
+        "originalBytes": 2629844
+      },
+      "/media/articles/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/arpad-czapp-Cg94g0QFHv4-unsplash.jpg",
+        "width": 1333,
+        "height": 2000,
+        "bytes": 68210,
+        "originalBytes": 2125556
+      },
+      "/media/articles/impact-des-ecrans-et-des-reseaux-sociaux-sur-la-sociabilite-chez-ladulte/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/szabo-viktor-tsbcvd1YBZo-unsplash-1.jpg",
+        "width": 1333,
+        "height": 2000,
+        "bytes": 105924,
+        "originalBytes": 3185673
+      },
+      "/media/articles/lexposition-aux-ecrans-et-la-desocialisation-precoce-des-enfants-un-seul-facteur-a-prendre-en-compte/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/annie-spratt-U2uMgZAZAnw-unsplash.jpg",
+        "width": 2000,
+        "height": 1923,
+        "bytes": 393172,
+        "originalBytes": 2349569
+      },
+      "/media/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/glenn-carstens-peters-0woyPEJQ7jc-unsplash.jpg",
+        "width": 2000,
+        "height": 1331,
+        "bytes": 57338,
+        "originalBytes": 815059
+      },
+      "/media/articles/dynamiques-familiales-autour-des-pratiques-decrans-la-relation-parents-enfants-en-question/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/ron-sinda-7KbsV60OCew-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 53108,
+        "originalBytes": 1251624
+      },
+      "/media/articles/le-role-des-parents-face-aux-ecrans-chez-les-adolescents-pour-construire-un-tissu-social-solide/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/sofatutor-zgq9OXecyqI-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 96770,
+        "originalBytes": 4650883
+      },
+      "/media/articles/les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/onur-binay-tBKFX1_pDH8-unsplash.jpg",
+        "width": 2000,
+        "height": 1125,
+        "bytes": 109416,
+        "originalBytes": 2792028
+      },
+      "/media/articles/comment-les-ecrans-affectent-ils-les-relations-de-couple/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/krakenimages-4l8UH4G2_Dg-unsplash.jpg",
+        "width": 1334,
+        "height": 2000,
+        "bytes": 116194,
+        "originalBytes": 4288780
+      },
+      "/media/articles/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/jonathan-borba-DUrU_bZV8So-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 137614,
+        "originalBytes": 3140437
+      },
+      "/media/articles/les-ecrans-et-leur-impact-sur-les-competences-sociales-et-emotionnelles-des-preadolescents/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/igor-starkov-s4GL0XwPSIU-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 312584,
+        "originalBytes": 4410620
+      },
+      "/media/articles/addiction-aux-ecrans-et-isolement-chez-les-adultes/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/vitolda-klein-L8oEIAZ59_g-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 146072,
+        "originalBytes": 4075438
+      },
+      "/media/articles/surexposition-aux-ecrans-prevenir-lisolement-social-des-la-petite-enfance/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/jelleke-vanooteghem-chuzevDl4qM-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 197266,
+        "originalBytes": 3133616
+      },
+      "/media/articles/gestion-positive-des-ecrans-chez-les-enfants-et-les-adolescents-tout-en-privilegiant-les-interactions-reelles/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/gustavo-ferreira-mGMWpkCdTuU-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 78192,
+        "originalBytes": 1022688
+      },
+      "/media/articles/le-role-des-reseaux-sociaux-dans-la-sociabilite-numerique-et-les-liens-sociaux/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/brett-jordan-fmqhTMu4IVU-unsplash.jpg",
+        "width": 2000,
+        "height": 1500,
+        "bytes": 380304,
+        "originalBytes": 4208346
+      },
+      "/media/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/charlesdeluvio-BMBdiTaY6Mg-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 217546,
+        "originalBytes": 3931897
+      },
+      "/media/articles/les-defis-des-familles-contemporaines-a-lere-du-numerique-constats-et-recommandations/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/jimmy-dean-bYBSrQZ-dM8-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 129886,
+        "originalBytes": 6104432
+      },
+      "/media/articles/impact-professionnel-des-ecrans-equilibre-entre-productivite-et-gestion-du-temps/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/alex-kotliarskyi-QBpZGqEMsKg-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 211886,
+        "originalBytes": 3812357
+      },
+      "/media/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/ahmed-hindawi-bjB2mGI8PtI-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 169376,
+        "originalBytes": 2148146
+      },
+      "/media/articles/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/eliott-reyna-iO2d-KYp5JU-unsplash.jpg",
+        "width": 2000,
+        "height": 1602,
+        "bytes": 268288,
+        "originalBytes": 4676764
+      },
+      "/media/articles/limpact-des-ecrans-sur-la-sante-mentale-des-adultes-entre-dangers-et-bienfaits/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/mark-cruz-VW2oU66mwbc-unsplash.jpg",
+        "width": 2000,
+        "height": 1011,
+        "bytes": 123312,
+        "originalBytes": 1802728
+      },
+      "/media/articles/comment-les-ecrans-dans-les-familles-impactent-sur-la-sphere-domestique/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/ron-sinda-7KbsV60OCew-unsplash-1.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 53108,
+        "originalBytes": 1251624
+      },
+      "/media/articles/les-reseaux-sociaux-pour-le-maintien-du-lien-social-ou-source-de-stress/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/austin-distel-tLZhFRLj6nY-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 187216,
+        "originalBytes": 2103496
+      },
+      "/media/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/alex-bodini-txYfYqJMPlQ-unsplash.jpg",
+        "width": 2000,
+        "height": 1376,
+        "bytes": 205078,
+        "originalBytes": 2607223
+      },
+      "/media/articles/les-ecrans-chez-les-jeunes-enfants-comprendre-les-differences-dexposition-en-fonction-des-categories-sociales/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/alexander-dummer-UH-xs-FizTk-unsplash.jpg",
+        "width": 2000,
+        "height": 1334,
+        "bytes": 257828,
+        "originalBytes": 7358880
+      },
+      "/media/articles/utilisation-des-ecrans-chez-les-adolescents-impact-sur-lien-social-en-milieu-scolaire/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/tamarcus-brown-zuQDqLFavI4-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 128708,
+        "originalBytes": 2308091
+      },
+      "/media/articles/consommation-responsable-des-ecrans-chez-les-adultes-en-presence-des-enfants/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/allgo-an-app-for-plus-size-people-ubGC57HG-jY-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 259824,
+        "originalBytes": 5675337
+      },
+      "/media/articles/omnipresence-des-ecrans-preserver-les-competences-sociales-des-enfants-dans-un-monde-numerique/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/cdc-EpMIv296POE-unsplash.jpg",
+        "width": 2000,
+        "height": 1331,
+        "bytes": 120646,
+        "originalBytes": 1645272
+      },
+      "/media/articles/omnipresence-des-ecrans-a-lere-du-numerique-conseils-pour-developper-les-habiletes-sociales-des-enfants/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/surface-mtnOWv6EGNs-unsplash.jpg",
+        "width": 1334,
+        "height": 2000,
+        "bytes": 84766,
+        "originalBytes": 2448516
+      },
+      "/media/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication/cover.webp": {
+        "source": "https://cms.curosee.com/wp-content/uploads/sites/26/2024/02/pablo-merchan-montes-wYOPqmtDD0w-unsplash.jpg",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 112560,
+        "originalBytes": 1994309
+      },
+      "/media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/image-99774da2.webp": {
+        "source": "https://neuroncdn.com/cdn-0001/99774da20a78fad3b928ca5210c344f60de6a9f1a9440257ad7b32775c8763c7?ts=1756394396",
+        "width": 1600,
+        "height": 896,
+        "bytes": 112138,
+        "originalBytes": 157516
+      },
+      "/media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/image-daf7c9ce.webp": {
+        "source": "https://neuroncdn.com/cdn-0001/daf7c9ce855322927186c145a4b3ac156bd688b250790f40d4f8fd528c169824?ts=1756393958",
+        "width": 1600,
+        "height": 896,
+        "bytes": 106308,
+        "originalBytes": 155936
+      },
+      "/media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/image-f093cc80.webp": {
+        "source": "https://neuroncdn.com/cdn-0001/f093cc80d4fccaab61c9714414f72d05858b8ef2135f05214337e91a89ccf838?ts=1756394255",
+        "width": 1600,
+        "height": 896,
+        "bytes": 120908,
+        "originalBytes": 170294
+      },
+      "/media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/image-d8cf81b3.webp": {
+        "source": "https://neuroncdn.com/cdn-0001/d8cf81b3dd37768f18237eff91d91d3abeb61ce88b45ae448ca4b1cd581ec66e?ts=1756394057",
+        "width": 1600,
+        "height": 896,
+        "bytes": 71268,
+        "originalBytes": 119308
+      },
+      "/media/articles/negative-effects-of-screen-time-on-children-what-science-says/image-7af33a3c.webp": {
+        "source": "https://neuroncdn.com/cdn-0001/7af33a3cf5bf506944b9c32e263832bfe12bfcf1eab00d8db2ecefc897002469?ts=1756734037",
+        "width": 1600,
+        "height": 896,
+        "bytes": 46034,
+        "originalBytes": 85018
+      },
+      "/media/articles/negative-effects-of-screen-time-on-children-what-science-says/image-160c573e.webp": {
+        "source": "https://neuroncdn.com/cdn-0001/160c573ef337289e93fb72a554c56a4c2620de1832b1204971cec91e2821b237?ts=1756733340",
+        "width": 1600,
+        "height": 896,
+        "bytes": 145890,
+        "originalBytes": 191423
+      },
+      "/media/articles/10-screen-free-educational-apps-kids-will-actually-enjoy/image-c2fe9fe9.webp": {
+        "source": "https://neuroncdn.com/cdn-0001/c2fe9fe9fe818dabf262f702bc6ccc4e055f2c36bfdbb5d9d33e415614c95019?ts=1760454927",
+        "width": 1600,
+        "height": 896,
+        "bytes": 106172,
+        "originalBytes": 146847
+      },
+      "/media/articles/10-screen-free-educational-apps-kids-will-actually-enjoy/image-22ea925e.webp": {
+        "source": "https://neuroncdn.com/cdn-0001/22ea925ec773f2380e932eb2623ce0dd645f945b3375fb41c08c3d247929ca80?ts=1760455457",
+        "width": 1600,
+        "height": 896,
+        "bytes": 71368,
+        "originalBytes": 125456
+      }
+    }
+  },
+  "counts": {
+    "en": {
+      "published": 64,
+      "draft": 13
+    },
+    "fr": {
+      "published": 64,
+      "draft": 13
+    },
+    "es": {
+      "published": 64,
+      "draft": 13
+    },
+    "ar": {
+      "published": 63,
+      "draft": 14
+    },
+    "fa": {
+      "published": 62,
+      "draft": 15
+    }
+  }
+}
