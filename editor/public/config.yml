@@ -516,124 +516,312 @@ collections:
           - { name: back, label: Back (one concrete action), widget: text, i18n: true, maxlength: 220, pattern: *line_pattern }
 
   # ------------------------------------------------------------------------------------------------------------------
-  # Offline activity catalog. PROVISIONAL: modelled on docs/review/2026-12-launch/visuals.md §4.3 (app repo) until
-  # TASK-023 adds the activity schema to scripts/lib. `npm --prefix editor run check` reports it as pending until then
-  # and fails as soon as that schema exists and differs, so whichever lands second aligns the two.
+  # Offline activity catalog (TASK-023): frontmatter only, no body. Mirrors schema/activity.frontmatter.schema.json
+  # (scripts/lib/activities-schema.mjs). Shared fields are identical in every language file (i18n: sync); translated:
+  # title, summary, steps, offlineNudge, safetyNote. Material options are the keys of content/taxonomies/materials.yml.
   - name: activities
     label: Offline activities
     label_singular: Activity
     icon: toys
     description: >-
-      Screen-free activities used for printable card decks and the "offline next step" on the site. Two or three short
-      steps in the text. Inclusive: no assumptions about family shape, budget, garden or religion.
+      Screen-free activities for printable card decks and the "offline next step" on the site. Common household
+      items only. Inclusive: no assumptions about family shape, budget, garden or religion. Safety rules are checked
+      by content:check (materials for under-3s, sharp items, food allergies).
     folder: content/activities
     path: '{{slug}}/index'
     extension: md
     format: yaml-frontmatter
-    slug: *key_slug
+    slug:
+      template: '{{id}}'
+      editable: false
     i18n: true
     create: true
     delete: false
     duplicate: true
     publish: false
-    media_folder: /media/activities/{{slug}}
-    public_folder: /media/activities/{{slug}}
     identifier_field: title
     summary: '{{title}}'
+    sortable_fields:
+      fields: [title, durationMin]
+      default: { field: title, direction: ascending }
     view_filters:
       - { label: Drafts, field: draft, eq: true }
     view_groups:
       - { label: Setting, field: setting }
-      - { label: Preparation, field: prep }
+      - { label: Energy, field: energy }
     fields:
-      - { name: title, label: Title, widget: string, i18n: true, maxlength: 80, hint: 'Short and concrete, for example Board game night.' }
-      - { name: description, label: Description, widget: text, i18n: true, maxlength: 160, hint: One sentence shown on the card and in search results. }
-      - *translationKey
-      - name: minutes
-        label: Minutes (shortest, longest)
-        label_singular: duration
+      - name: id
+        label: Activity key
+        widget: string
+        i18n: sync
+        unique: true
+        pattern: *key_pattern
+        hint: 'Folder name, the same in every language, for example **alphabet-road-game**. Never changes after the first save.'
+      - { name: title, label: Title, widget: string, i18n: true, maxlength: 60, hint: 'Card title, short and concrete, for example Alphabet road game.' }
+      - { name: summary, label: Summary, widget: text, i18n: true, minlength: 30, maxlength: 180, hint: One sentence. What you do and why it is fun. }
+      - name: steps
+        label: Steps
+        label_singular: step
         widget: list
-        i18n: duplicate
-        min: 1
-        max: 2
-        field: { name: minutes, label: Minutes, widget: number, value_type: int, min: 5, max: 240 }
-      - { name: ages, label: Ages, widget: select, i18n: duplicate, multiple: true, min: 1, options: *age_band_options }
-      - name: who
-        label: Who takes part
+        i18n: true
+        min: 3
+        max: 6
+        field: { name: step, label: Step, widget: text, i18n: true, maxlength: 220 }
+        hint: 3 to 6 short steps, each starting with a verb.
+      - { name: offlineNudge, label: Offline nudge, widget: string, i18n: true, maxlength: 140, hint: One line that gets the family off screens and into the activity. }
+      - { name: safetyNote, label: Safety note, widget: text, i18n: true, required: false, maxlength: 220, hint: 'Required with sharp items, food, water, heat, roads or the dark.' }
+      - name: ageBands
+        label: Ages
         widget: select
-        i18n: duplicate
+        i18n: sync
         multiple: true
         min: 1
         options:
-          - { value: solo, label: One person }
-          - { value: pair, label: Two people }
-          - { value: family, label: Family }
-          - { value: group, label: Group }
-      - name: energy
-        label: Energy
-        widget: select
-        i18n: duplicate
-        multiple: true
-        min: 1
-        options:
-          - { value: calm, label: Calm }
-          - { value: normal, label: Normal }
-          - { value: active, label: Active }
+          - { value: 0-2, label: 0 to 2 }
+          - { value: 3-5, label: 3 to 5 }
+          - { value: 6-8, label: 6 to 8 }
+          - { value: 9-12, label: 9 to 12 }
+          - { value: 13-17, label: 13 to 17 }
+      - { name: durationMin, label: Minutes (at least), widget: number, value_type: int, i18n: sync, min: 5, max: 180 }
+      - { name: durationMax, label: Minutes (at most), widget: number, value_type: int, i18n: sync, required: false, min: 5, max: 240 }
       - name: setting
         label: Where
         widget: select
-        i18n: duplicate
-        multiple: true
-        min: 1
+        i18n: sync
         options:
-          - { value: home-indoors, label: Indoors at home }
-          - { value: outdoors, label: Outdoors }
-          - { value: on-the-go, label: On the go }
-      - name: prep
-        label: Preparation
-        widget: select
-        i18n: duplicate
-        options:
-          - { value: no-prep, label: None }
-          - { value: light-prep, label: A little }
-          - { value: some-prep, label: Some }
-      - name: needs
-        label: What you need
-        label_singular: item
-        widget: list
-        i18n: true
-        required: false
-        field: { name: item, label: Item, widget: string, maxlength: 60 }
-        hint: Everyday things most homes have. Leave empty if nothing is needed.
+          - { value: indoor, label: Indoors }
+          - { value: outdoor, label: Outdoors }
+          - { value: both, label: Both }
       - name: season
         label: Season
         widget: select
-        i18n: duplicate
+        i18n: sync
         multiple: true
         min: 1
         options:
-          - { value: any, label: Any time }
+          - { value: any, label: Any time (on its own) }
           - { value: spring, label: Spring }
           - { value: summer, label: Summer }
           - { value: autumn, label: Autumn }
           - { value: winter, label: Winter }
-      - name: tags
-        label: Tags
-        label_singular: tag
-        widget: list
-        i18n: duplicate
+      - name: occasions
+        label: Good for
+        widget: select
+        i18n: sync
+        multiple: true
+        min: 0
+        options:
+          - { value: rainy-day, label: Rainy day }
+          - { value: bedtime, label: Bedtime }
+          - { value: dinner, label: Dinner }
+          - { value: car, label: In the car }
+          - { value: weekend, label: Weekend }
+          - { value: morning, label: Morning }
+          - { value: after-school, label: After school }
+          - { value: waiting, label: Waiting }
+      - name: energy
+        label: Energy
+        widget: select
+        i18n: sync
+        options:
+          - { value: calm, label: Calm }
+          - { value: moderate, label: Moderate }
+          - { value: active, label: Active }
+      - name: who
+        label: Who takes part
+        widget: select
+        i18n: sync
+        multiple: true
+        min: 1
+        options:
+          - { value: pair, label: One adult and one child }
+          - { value: family, label: The family together }
+          - { value: group, label: With friends or cousins }
+      - name: prep
+        label: Preparation
+        widget: select
+        i18n: sync
+        options:
+          - { value: none, label: None }
+          - { value: light, label: A little }
+          - { value: some, label: Some }
+      - name: supervision
+        label: Supervision
+        widget: select
+        i18n: sync
+        options:
+          - { value: nearby, label: An adult nearby }
+          - { value: active, label: An adult the whole time }
+      - name: skills
+        label: Skills
+        widget: select
+        i18n: sync
+        multiple: true
+        min: 1
+        options:
+          - connection
+          - conversation
+          - creativity
+          - imagination
+          - language
+          - literacy
+          - numeracy
+          - science
+          - nature
+          - music
+          - movement
+          - fine-motor
+          - gross-motor
+          - sensory
+          - calm
+          - emotions
+          - cooking
+          - life-skills
+          - problem-solving
+          - cooperation
+          - observation
+          - memory
+      - name: materials
+        label: What you need
+        widget: select
+        i18n: sync
+        multiple: true
+        hint: Common household items only. Leave empty when nothing is needed. New items go into content/taxonomies/materials.yml first.
+        options:
+          - { value: ball, label: "a soft ball" }
+          - { value: basket, label: "a basket" }
+          - { value: bicycles, label: "bicycles" }
+          - { value: blankets, label: "blankets" }
+          - { value: board-game, label: "a board game" }
+          - { value: books, label: "books" }
+          - { value: bowl, label: "a bowl" }
+          - { value: bucket, label: "a bucket" }
+          - { value: cardboard-box, label: "a cardboard box" }
+          - { value: chairs, label: "chairs" }
+          - { value: cloth-bag, label: "a cloth bag" }
+          - { value: clothes-pegs, label: "clothes pegs" }
+          - { value: cooking-pot, label: "a cooking pot" }
+          - { value: cushions, label: "cushions" }
+          - { value: dried-beans, label: "a few dried beans" }
+          - { value: envelopes, label: "envelopes and stamps" }
+          - { value: flour, label: "flour" }
+          - { value: fruit, label: "fruit" }
+          - { value: glass-jar, label: "a clean glass jar" }
+          - { value: glue-stick, label: "a glue stick" }
+          - { value: helmets, label: "helmets" }
+          - { value: ingredients, label: "the recipe ingredients" }
+          - { value: jigsaw-puzzle, label: "a jigsaw puzzle" }
+          - { value: kitchen-knife, label: "a kitchen knife (for adults)" }
+          - { value: kitchen-paper, label: "kitchen paper" }
+          - { value: large-lids, label: "large plastic lids" }
+          - { value: large-spoons, label: "large plastic spoons or scoops" }
+          - { value: large-vegetables, label: "large whole vegetables" }
+          - { value: leaves, label: "fallen leaves" }
+          - { value: lentils, label: "lentils" }
+          - { value: markers, label: "markers" }
+          - { value: mixing-bowl, label: "a mixing bowl" }
+          - { value: notebook, label: "a notebook" }
+          - { value: paper, label: "paper" }
+          - { value: pencils, label: "pencils" }
+          - { value: picnic-food, label: "picnic food" }
+          - { value: picture-books, label: "sturdy board books" }
+          - { value: plant-pot, label: "a plant pot" }
+          - { value: plastic-containers, label: "plastic tubs and boxes" }
+          - { value: plastic-cups, label: "plastic cups" }
+          - { value: plates, label: "plates" }
+          - { value: playing-cards, label: "a deck of playing cards" }
+          - { value: pots-and-pans, label: "pots and pans" }
+          - { value: raincoats-and-boots, label: "raincoats and boots" }
+          - { value: salt, label: "salt" }
+          - { value: scarf, label: "a light scarf" }
+          - { value: scissors, label: "child-safe scissors" }
+          - { value: seeds, label: "seeds" }
+          - { value: socks, label: "socks" }
+          - { value: soft-toy, label: "a soft toy" }
+          - { value: soil, label: "potting soil" }
+          - { value: string, label: "string" }
+          - { value: tape, label: "masking tape" }
+          - { value: torch, label: "a torch" }
+          - { value: towels, label: "towels" }
+          - { value: vegetables, label: "vegetables" }
+          - { value: warm-clothes, label: "warm clothes" }
+          - { value: washing-up-bowl, label: "a washing-up bowl" }
+          - { value: washing-up-liquid, label: "washing-up liquid" }
+          - { value: water, label: "water" }
+          - { value: water-bottle, label: "a water bottle" }
+          - { value: wooden-spoons, label: "wooden spoons" }
+      - name: hazards
+        label: Hazards
+        widget: select
+        i18n: sync
+        multiple: true
+        min: 0
         required: false
-        field: { name: tag, label: Tag, widget: string, pattern: *key_pattern }
-      - { name: glyph, label: Pictogram, widget: select, i18n: duplicate, required: false, options: *icon_options }
+        options:
+          - water
+          - heat
+          - sharp
+          - road
+          - dark
+          - sun
+          - food-allergy
+      - name: glyph
+        label: Pictogram
+        widget: select
+        i18n: sync
+        options:
+          - board-game
+          - book
+          - bike
+          - ball
+          - cooking
+          - music
+          - paint
+          - walk
+          - plant
+          - puzzle
+          - tent
+          - sleep
+          - phone-basket
+          - dinner
+          - car
+          - talk
+          - theater
+          - star
+          - sun
+          - snowflake
+          - leaf
+          - rain
+          - water
+          - baby
+          - blocks
+          - dance
+          - stretch
+          - letter
+          - paper-plane
+          - heart
+          - hide
+          - bucket
+          - ear
+          - socks
+          - bubbles
+          - question
+          - scissors
+          - cloud
+          - bowl
+          - lantern
       - name: pairsWith
         label: Good counterweight to
-        label_singular: screen use
-        widget: list
-        i18n: duplicate
+        widget: select
+        i18n: sync
+        multiple: true
+        min: 0
         required: false
-        field: { name: use, label: Screen use, widget: string, pattern: *key_pattern }
-        hint: Kinds of screen use this activity balances, for example gaming or video-streaming.
-      - *body
+        options:
+          - { value: social, label: Social media }
+          - { value: video, label: Videos }
+          - { value: gaming, label: Gaming }
+          - { value: browsing, label: Browsing }
       - *sourceLocale
       - *translation
       - *draft

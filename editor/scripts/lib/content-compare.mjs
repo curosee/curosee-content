@@ -142,7 +142,10 @@ export async function checkCollectionContent({ root, collection, locales }) {
         warnings.push(`${rel}/${file}: not an index.<locale>.${ext} file, the CMS ignores it`);
         continue;
       }
-      const { data } = parseEntry(await readFile(path.join(dir, dirent.name, file), 'utf8'), collection.format);
+      const { data, body } = parseEntry(await readFile(path.join(dir, dirent.name, file), 'utf8'), collection.format);
+      if (body.trim() && !collection.fields.some((f) => f.name === (collection.body_field ?? 'body'))) {
+        errors.push(`${rel}/${file}: has a Markdown body, but the collection has no body field (a save would drop it)`);
+      }
       if (!isPlainObject(data)) {
         errors.push(`${rel}/${file}: not a YAML mapping`);
         continue;

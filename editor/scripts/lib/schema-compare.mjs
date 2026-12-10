@@ -124,7 +124,8 @@ const isRequired = (field) => field.required === undefined || field.required ===
  * @param {any} opts.schema JSON Schema of the whole file (type object)
  * @param {any[]} opts.fields CMS fields of the collection
  * @param {string} opts.collection
- * @param {boolean} opts.hasBody whether the format has a Markdown body (frontmatter formats)
+ * @param {boolean} opts.hasBody whether the format can have a Markdown body (frontmatter formats); a `body` field is then
+ *   allowed besides the schema properties. Files with a body but no body field are reported by content-compare.mjs.
  * @param {Record<string, string[]>} [opts.samples] content values by field path, used as extra pattern probes
  * @param {(path: string, field: any) => string[] | undefined} [opts.optionSource] expected select options by field path
  * @returns {string[]} errors
@@ -155,7 +156,6 @@ export function compareCollection({ schema, fields, collection, hasBody, samples
       if (root && hasBody && field.name === 'body' && ['richtext', 'markdown'].includes(field.widget)) continue;
       err(path ? `${path}.${field.name}` : field.name, 'in the CMS config but not in the schema (content:check would reject it)');
     }
-    if (root && hasBody && !byName.has('body')) err('body', 'Markdown collections need a body field');
   };
 
   const compareField = (prop, field, path, required) => {
@@ -242,8 +242,15 @@ export function compareCollection({ schema, fields, collection, hasBody, samples
     if (prop.maxItems === undefined && field.max !== undefined) err(path, `max ${field.max} in the CMS, no maxItems in the schema`);
     const items = prop.items ?? {};
     if (widget === 'select') {
-      if (!items.enum) err(path, 'multiple select, but the schema items have no enum');
-      else compareOptions(items.enum.map(String), field, path);
+      const expected = items.enum ? items.enum.map(String) : optionSource?.(path, field);
+      if (!expected) {
+        err(path, 'multiple select, but the schema items have no enum and no option source is known');
+        return;
+      }
+      const values = compareOptions(expected, field, path);
+      for (const value of values) {
+        if (!schemaPatterns(items).every((p) => new RegExp(p).test(value))) err(path, `option ${JSON.stringify(value)} does not match the schema pattern`);
+      }
       return;
     }
     if (widget !== 'list') {

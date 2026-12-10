@@ -79,7 +79,10 @@ if (!/^User-agent: \*\nDisallow: \/$/m.test(readFileSync(path.join(EDITOR, 'publ
 section('Collections against the content schemas and files');
 const categoriesFile = path.join(ROOT, 'content/taxonomies/categories.yml');
 const categories = existsSync(categoriesFile) ? Object.keys(yaml.load(readFileSync(categoriesFile, 'utf8')) ?? {}) : undefined;
-const optionSource = (fieldPath) => (fieldPath === 'category' ? categories : undefined);
+const materialsFile = path.join(ROOT, 'content/taxonomies/materials.yml');
+const materials = existsSync(materialsFile) ? Object.keys(yaml.load(readFileSync(materialsFile, 'utf8')) ?? {}) : undefined;
+/** Select options that must equal a taxonomy file (the schema only has a key pattern for them). */
+const optionSource = (fieldPath) => ({ category: categories, materials })[fieldPath];
 const collectionNames = new Set((config.collections ?? []).map((c) => c.name));
 for (const name of Object.keys(SCHEMA_FILES)) if (!collectionNames.has(name)) errors.push(`collection ${name} is missing from config.yml`);
 

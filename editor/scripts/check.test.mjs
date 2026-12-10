@@ -81,6 +81,17 @@ test('a CMS pattern equivalent to several schema patterns passes', () => {
   assert.deepEqual(patternDisagreements(line, '^.*$').includes('**x**'), true);
 });
 
+test('a multiple select without schema enum is compared with its option source (taxonomy keys)', () => {
+  const s = { type: 'object', properties: { materials: { type: 'array', items: { type: 'string', pattern: KEY } } }, required: ['materials'] };
+  const f = [{ name: 'materials', widget: 'select', multiple: true, i18n: 'sync', options: ['ball', 'Paper'] }];
+  const source = (p) => (p === 'materials' ? ['ball', 'books'] : undefined);
+  const errors = compareCollection({ schema: s, fields: f, collection: 'x', hasBody: true, optionSource: source }).join('\n');
+  assert.match(errors, /options missing in the CMS: books/);
+  assert.match(errors, /options not allowed by the schema: Paper/);
+  assert.match(errors, /option "Paper" does not match the schema pattern/);
+  assert.match(compareCollection({ schema: s, fields: f, collection: 'x', hasBody: true }).join('\n'), /no option source/);
+});
+
 test('content keys unknown to the CMS are found, nested ones included', () => {
   const data = { title: 't', legacy: { wpId: 1 }, faq: [{ q: 'a', x: 1 }] };
   assert.deepEqual(unknownKeys(fields(), data), ['legacy', 'faq[0].x']);
@@ -108,6 +119,9 @@ test('content scan: layout, unknown keys and diverging duplicated values', async
     writeFileSync(path.join(dir, 'notes.txt'), 'x');
     writeFileSync(path.join(root, 'content/things/stray.md'), 'x');
     const collection = { name: 'things', folder: 'content/things', path: '{{slug}}/index', extension: 'md', format: 'yaml-frontmatter', fields: fields() };
+    const noBody = { ...collection, fields: fields().filter((f) => f.name !== 'body') };
+    const withoutBodyField = await checkCollectionContent({ root, collection: noBody, locales: ['en', 'fr'] });
+    assert.match(withoutBodyField.errors.join('\n'), /index\.en\.md: has a Markdown body, but the collection has no body field/);
     const { errors, warnings, samples, entries } = await checkCollectionContent({ root, collection, locales: ['en', 'fr'] });
     assert.equal(entries, 1);
     assert.match(errors.join('\n'), /stray\.md: the CMS only reads folders/);
