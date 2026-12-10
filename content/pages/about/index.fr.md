@@ -1,28 +1,46 @@
 ---
 translationKey: about
-title: À propos
-description: Chez curosee, nous croyons en un avenir où la technologie et le bien-être coexistent harmonieusement. Notre mission?
-sourceLocale: fr
+title: "À propos de CuroSee"
+description: "CuroSee aide les familles à vivre plus sereinement avec les écrans : cours, outils, articles et fiches à imprimer, gratuits et en cinq langues."
+updated: "2026-12-10"
+sourceLocale: en
 translation:
-  status: source
+  status: machine
+  sourceHash: "5af5a59c33e24b34"
 draft: true
-draftReason: migrated WordPress About text (French only, identical in all WP locales); fear-framed mission statement; to be rewritten in 5 locales by TASK-022
-legacy:
-  wpId: 147
-  wpUrl: https://cms.curosee.com/about/
+draftReason: "About page, needs the owner's review before publication (AGENTS.md); then set draft to false in every locale"
 ---
 
-## Chez curosee,
+Le dîner est prêt. L'un finit un message, l'autre finit sa partie, et il faut appeler trois fois. Si cela ressemble à chez vous, CuroSee est fait pour vous.
 
-nous croyons en un avenir où la technologie et le bien-être coexistent harmonieusement. Notre mission? Éduquer et sensibiliser sur les dangers de l’exposition aux écrans.
+Nous aidons les familles à trouver un équilibre plus serein avec les écrans, pour laisser plus de place au reste : dormir, jouer, parler, être ensemble.
 
-Nous sommes passionnés par la santé et la technologie. Notre équipe se consacre à la recherche des dernières découvertes scientifiques pour vous fournir des informations précises et à jour, ainsi que vous proposer des alternatives.
+## Ce que nous croyons
 
-curosee n’est pas seulement un site d’information. C’est une communauté. Nous collaborons avec des parents, des éducateurs et des professionnels de la santé pour créer un environnement sûr et sain pour nos enfants et pour nous.
+**Les écrans ne sont pas l'ennemi.** Ils nous aident à apprendre, à rire, à travailler et à rester proches de ceux qui sont loin. La question n'est pas « avec ou sans écran ». C'est plutôt : de quoi avez-vous envie davantage, à la maison ?
 
-Nous ne sommes pas contre la technologie. Nous sommes pour une utilisation équilibrée et consciente des écrans. C’est pourquoi nous proposons des alternatives créatives à l’exposition aux écrans, des jeux de société aux ateliers éducatifs et de formation.
+**Personne n'a besoin de culpabiliser davantage.** Les parents sont fatigués, et les applications sont conçues pour retenir notre attention. Vous ne trouverez ici ni titres alarmants ni leçons de morale.
 
-[Rejoignez-nous dans notre mission](/contact). Ensemble, nous pouvons créer un avenir plus lumineux.
+**Les petits pas sont les plus efficaces.** Un repas sans écran, c'est un bon début. Un téléphone qui dort dans la cuisine aussi.
 
-[Amir Moradi,](https://linkedin.com/in/amirhmoradi)
-Fondateur
+**Le meilleur se passe hors écran.** Nos leçons, nos articles et nos outils mènent à quelque chose à faire sans écran, souvent avec une fiche à imprimer et à coller sur le frigo.
+
+## Ce que vous trouverez ici
+
+- **[Des cours](/courses)** pour les parents, pour les ados avec leurs parents, pour les adultes qui veulent changer leurs habitudes et pour ceux qui s'inquiètent pour un proche.
+- **[Des outils](/tools)** pour écrire un plan média familial, organiser la semaine ou relever un défi détox ensemble.
+- **[Des articles](/articles)** qui répondent aux questions que se posent les parents.
+- **Des fiches à imprimer** : accords familiaux, tableaux et calendriers.
+
+Tout est gratuit, en français, anglais, espagnol, arabe et persan.
+
+## Comment nous travaillons
+
+- **Nous partons des preuves.** Nous nous appuyons sur la recherche publiée et sur les conseils d'organismes de santé publique et de santé de l'enfant, comme l'Organisation mondiale de la santé. Quand ils ne sont pas d'accord, nous le disons.
+- **Nous sommes transparents sur l'IA.** Nous utilisons l'IA pour rédiger et traduire, en suivant des règles écrites sur les sources, la sécurité et le ton. Elle peut encore se tromper. Si vous voyez une erreur, [dites-le-nous](/contact).
+- **Nous connaissons nos limites.** CuroSee donne des informations générales. Il ne remplace ni un médecin ni un thérapeute. Si vous ou un proche avez besoin d'aide maintenant, consultez notre [page d'aide](/help).
+- **Nous respectons votre vie privée.** Pas de publicité, et nous ne vendons pas vos données. Le compte est facultatif et ne demande qu'une adresse e-mail. Lisez notre [politique de confidentialité](/privacy).
+
+## Faisons connaissance
+
+Une question, une idée, une histoire de votre quotidien ? [Écrivez-nous](/contact). Nous serons heureux de vous lire.
