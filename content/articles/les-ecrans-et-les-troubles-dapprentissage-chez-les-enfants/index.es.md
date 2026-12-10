@@ -1,43 +1,120 @@
 ---
 translationKey: les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants
-title: Las pantallas y los trastornos del aprendizaje en los niños
-description: Hoy en día, las pantallas se han vuelto omnipresentes en la vida cotidiana de los niños.
+title: ¿Causan las pantallas dificultades de aprendizaje? Mitos y datos
+description: Las pantallas no causan dislexia ni TDAH. Pueden afectar al sueño, la atención y el lenguaje, y algunas herramientas ayudan a quienes aprenden distinto.
 date: "2023-08-03"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants/cover.webp
-imageAlt: Las pantallas y los trastornos del aprendizaje en los niños
+imageAlt: Un niño con auriculares escribe notas junto a un portátil
 imageCredit: Compare Fibre / Unsplash
-sourceLocale: fr
+faq:
+  - q: ¿Las pantallas causan TDAH?
+    a: No. El TDAH está relacionado con diferencias genéticas y suele darse en varias personas de una misma familia. Un estudio con adolescentes encontró que un uso muy frecuente de medios digitales se asociaba a una probabilidad algo mayor de declarar síntomas de TDAH dos años después, pero no pudo demostrar que las pantallas los causaran. Las pantallas pueden dificultar la atención en algunos niños, sobre todo cuando les quitan horas de sueño.
+  - q: ¿Pueden las pantallas causar autismo?
+    a: No. El NHS, el servicio de salud británico, explica que el autismo se tiene desde el nacimiento y que su causa exacta no se conoce, aunque puede darse en varias personas de una familia. Algunos niños autistas se sienten muy atraídos por las pantallas, lo que puede hacer que la relación parezca al revés. Si notas señales de autismo, habla con tu médico; los hábitos de pantalla no son la causa.
+  - q: ¿Son útiles las apps educativas para niños con dificultades de aprendizaje?
+    a: Algunas herramientas pueden ayudar mucho, sobre todo la lectura en voz alta, los audiolibros, el dictado por voz y los ajustes que hacen el texto más fácil de leer. Funcionan mejor como apoyo elegido con el docente, no como sustituto de la enseñanza. Desconfía de las apps que prometen curar la dislexia o el TDAH o eliminarlos con entrenamiento; ninguna app puede hacerlo.
+seo:
+  title: ¿Las pantallas causan dificultades de aprendizaje?
+sourceLocale: en
 translation:
   status: machine
-  sourceHash: 3757607aef3e2740
-draft: false
+  sourceHash: a4badace003094ac
+draft: true
+draftReason: Rewritten December 2026 (YMYL, neurodevelopmental conditions); needs human review or owner approval of machine translations before publishing
 legacy:
   wpId: 69
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants/
 ---
 
-Ya sea en casa, en la escuela o incluso en lugares públicos, los niños están constantemente expuestos a los dispositivos electrónicos. Sin embargo, esta dependencia de las pantallas puede tener consecuencias perjudiciales para su desarrollo, en particular en lo que respecta a sus capacidades de aprendizaje.
+No. Las pantallas no causan dislexia, discalculia ni TDAH. Son diferencias en cómo se desarrolla el cerebro y suelen darse en varias personas de una familia. Aun así, las pantallas pueden afectar al aprendizaje de forma indirecta, a través del sueño, la atención y el tiempo que los niños hablan y juegan. Bien usada, la tecnología, como la lectura en voz alta, también ayuda a quienes aprenden distinto.[^1][^2]
 
-## Los trastornos del aprendizaje relacionados con el uso de las pantallas
+## Lo esencial
 
-Los trastornos del aprendizaje son dificultades específicas que afectan la capacidad de un niño para adquirir ciertas habilidades escolares, como la lectura, la escritura, las matemáticas o la concentración. Estos trastornos pueden ser causados por diversos factores, como problemas genéticos, traumatismos craneales, trastornos del desarrollo o factores ambientales como la exposición excesiva a las pantallas.
+- Las dificultades de aprendizaje como la dislexia, y condiciones como el TDAH, no las causan las pantallas ni la crianza.
+- El uso intensivo de pantallas se asocia con un lenguaje menos desarrollado en niños pequeños y con más problemas de atención en algunos adolescentes, pero son asociaciones, no pruebas de causa.
+- El sueño es la vía más clara por la que las pantallas pueden afectar al aprendizaje. Dejar los dispositivos fuera de los dormitorios por la noche ayuda.
+- Algunas tecnologías, como la lectura en voz alta y los audiolibros, son una ayuda real para quienes aprenden distinto.
+- Si a tu hijo le cuesta el colegio, empieza por el docente y luego el médico. El apoyo temprano facilita la escuela.
 
-Una de las principales razones por las que las pantallas pueden causar trastornos del aprendizaje en los niños es el tiempo excesivo que pasan frente a estos dispositivos. Cuando un niño pasa horas jugando a videojuegos, viendo vídeos o navegando por Internet, limita considerablemente el tiempo que podría dedicar a actividades más enriquecedoras desde el punto de vista cognitivo, como la lectura, la escritura o los ejercicios de matemáticas. Esta reducción del tiempo de aprendizaje puede provocar un retraso en el desarrollo de las competencias académicas esenciales.
+## ¿Qué causa las dificultades de aprendizaje?
 
-Además, las pantallas también pueden tener un impacto negativo en la concentración y la atención de los niños. Los estímulos visuales y sonoros constantes procedentes de las pantallas pueden perturbar su capacidad para concentrarse en una tarea determinada, lo que puede hacer que se distraigan con más facilidad y sean menos capaces de centrarse en clase. Esta dificultad para concentrarse puede traducirse en un descenso del rendimiento escolar y en un sentimiento de frustración en los niños.
+Las dificultades específicas de aprendizaje son diferencias en la forma en que el cerebro procesa la información. La dislexia afecta sobre todo a la lectura, la escritura y la ortografía. No afecta a la inteligencia.[^1] El TDAH puede deberse a diferencias genéticas y suele darse en varias personas de una familia.[^2] El autismo se tiene desde el nacimiento.[^3]
 
-Otra consecuencia de la exposición excesiva a las pantallas es el impacto en el sueño de los niños. La luz azul emitida por las pantallas puede alterar el ritmo circadiano y suprimir la producción de melatonina, una hormona esencial para la regulación del sueño. Cuando los niños pasan tiempo frente a las pantallas antes de acostarse, esto puede provocar trastornos del sueño como insomnio o dificultades para conciliar el sueño. Un sueño de mala calidad puede tener un impacto significativo en las capacidades cognitivas y en el aprendizaje de los niños.
+Ninguna de estas condiciones la causan las pantallas, las decisiones de los padres ni la pereza del niño. Los niños con estas diferencias suelen esforzarse mucho y pueden frustrarse cuando el colegio les resulta difícil.
 
-## Los trastornos del lenguaje[\*](https://www.tf1info.fr/education/parents-pourquoi-trop-d-ecrans-telephone-tablette-television-reduisent-l-apprentissage-de-vos-enfants-2258689.html) relacionados con el uso de las pantallas en los niños :
+## ¿En qué pueden influir las pantallas?
 
-Las pantallas pueden provocar una disminución de las interacciones verbales. En efecto, cuando los niños pasan demasiado tiempo frente a una pantalla, están menos inclinados a comunicarse con su entorno. Pueden preferir los juegos o los vídeos en solitario en lugar de interactuar con otros niños o adultos. Esta disminución de las interacciones verbales puede perjudicar el desarrollo del lenguaje del niño.
+Las pantallas no crean una dificultad de aprendizaje, pero pueden hacer que aprender sea más difícil para cualquier niño, de tres maneras.
 
-Además, el uso excesivo de las pantallas puede también producir retrasos en la adquisición del lenguaje. Los niños necesitan interacciones reales para aprender a hablar y a comprender las palabras. Pasar demasiado tiempo frente a una pantalla puede limitar las oportunidades de aprendizaje y retrasar el desarrollo del lenguaje.
+- **El sueño.** A un niño cansado le cuesta más concentrarse y recordar. La Academia Estadounidense de Pediatría (AAP, 2026) sugiere mantener los dormitorios sin pantallas y apagarlas la hora antes de dormir.[^4]
+- **La atención.** Un estudio con unos 2600 adolescentes de 15 y 16 años encontró que quienes hacían muchas actividades digitales con mucha frecuencia tenían una probabilidad algo mayor de declarar síntomas de TDAH dos años después.[^5] El estudio no pudo demostrar que las pantallas causaran los síntomas y no midió diagnósticos de TDAH.
+- **Hablar y jugar.** Un metaanálisis de 42 estudios publicado en 2020 encontró que los niños pequeños con más tiempo de pantalla y más televisión de fondo tendían a tener un lenguaje menos desarrollado. Los programas educativos y ver contenidos juntos se asociaban a un mejor lenguaje.[^6]
 
-Por último, las pantallas también pueden afectar la calidad del lenguaje en los niños. Los programas de televisión o los vídeos en línea a menudo utilizan un lenguaje simplificado o poco rico en vocabulario. Los niños que pasan mucho tiempo frente a una pantalla corren el riesgo de estar menos expuestos a un lenguaje complejo y variado, lo que puede afectar su capacidad para expresarse correctamente y entender el lenguaje de los demás.
+Así que la pregunta no es tanto «pantallas sí o no», sino qué, cuándo y con quién.
 
-Por tanto, es esencial limitar la exposición de los niños a las pantallas y favorecer actividades más beneficiosas para su desarrollo. Los padres y los educadores pueden animar a los niños a leer libros, jugar a juegos de mesa, practicar actividades deportivas o artísticas, que estimularán su creatividad, su imaginación y sus habilidades cognitivas. También es importante fijar límites claros respecto al tiempo frente a las pantallas y establecer normas estrictas, como no pantallas antes de acostarse o no pantallas durante las comidas.
+## ¿Cómo puede ayudar la tecnología a quienes aprenden distinto?
 
-En conclusión, las pantallas pueden tener consecuencias perjudiciales sobre las capacidades de aprendizaje de los niños. Al animar a los niños a participar en actividades que refuercen sus competencias académicas y fomenten su creatividad, los padres y educadores pueden contribuir a su desarrollo integral y a su éxito escolar
+Para muchos niños con dificultades de aprendizaje, la tecnología es un puente, no una barrera. El NHS menciona el uso de la tecnología, por ejemplo para que las pantallas sean más fáciles de leer, entre las formas en que el colegio puede apoyar a los niños con dislexia.[^1]
+
+Algunas herramientas útiles:
+
+- **lectura en voz alta**, que lee el texto en voz alta;
+- **audiolibros**, para que el niño disfrute de historias a la altura de su pensamiento;
+- **dictado por voz**, para niños a los que escribir les resulta lento o cansado;
+- **ajustes de lectura**, como letra más grande, más espacio o un color de fondo distinto.
+
+Elige las herramientas con el docente, para que encajen con cómo aprende tu hijo en clase.
+
+## ¿Cuáles son los mitos más comunes sobre las pantallas y el aprendizaje?
+
+| Mito | Dato |
+|---|---|
+| Las pantallas causan dislexia. | La dislexia es una diferencia en cómo el cerebro procesa el lenguaje. No afecta a la inteligencia.[^1] |
+| Las pantallas causan TDAH. | El TDAH está relacionado con diferencias genéticas y suele darse en varias personas de una familia. Los estudios asocian el uso intensivo de medios con algunos síntomas de atención, no con causar TDAH.[^2][^5] |
+| Las pantallas causan autismo. | El autismo se tiene desde el nacimiento.[^3] |
+| Todo el tiempo de pantalla perjudica el aprendizaje. | La calidad y el contexto importan. Ver contenido educativo juntos se asocia a un mejor lenguaje en niños pequeños.[^6] |
+| Una app especial puede curar la dislexia. | Ninguna app cura una dificultad de aprendizaje. Las buenas herramientas y la buena enseñanza facilitan aprender. |
+
+## Cuándo pedir ayuda
+
+Si a tu hijo la lectura, la escritura, los números o la concentración le resultan mucho más difíciles que a otros niños de su edad, no has hecho nada mal, y hay ayuda disponible.
+
+1. **Habla con el docente** o con el orientador del centro. Pueden contarte lo que ven en clase y proponer apoyos.
+2. **Consulta a tu médico o al pediatra.** Puede revisar la audición y la vista, que pueden afectar al aprendizaje, y derivarte si hace falta.[^1]
+3. **Pregunta por especialistas:** un logopeda para el lenguaje y la lectura, o un psicólogo o psicopedagogo para una evaluación.
+
+Pon la confianza de tu hijo en el centro. Dile que su cerebro funciona a su manera y que juntos encontrarán lo que le ayuda.
+
+Nuestro artículo sobre [las pantallas en el colegio](/articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation) trata la tecnología en el aula, y nuestro artículo sobre [las pantallas y los niños pequeños](/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants) cubre los primeros años.
+
+## Prueba esto sin pantallas
+
+Compartan esta noche 10 minutos de lectura por turnos.
+
+1. Deja que tu hijo elija un libro, un cómic o una revista, aunque parezca fácil.
+2. Lean por turnos: tú lees una página y luego él lee una línea o una página, o te cuenta qué pasa en los dibujos.
+3. Haz una pausa para preguntar: «¿Qué crees que pasará ahora?».
+4. Paren mientras todavía sea divertido y elogia el esfuerzo más que la rapidez.
+
+**Tiempo:** 10 minutos. **Edades:** de 4 a 10 años. **Necesitas:** cualquier libro.
+
+Imprime nuestra hoja «leer juntos» para llevar la cuenta de los libros que comparten, desde nuestros [imprimibles](/printables).
+
+Este artículo ofrece información general y no sustituye el consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
+
+## Fuentes
+
+[^1]: NHS. Dyslexia in children. Page last reviewed 11 March 2026. https://www.nhs.uk/conditions/dyslexia-in-children/
+
+[^2]: NHS. ADHD in children and young people. Page last reviewed 19 March 2025. https://www.nhs.uk/conditions/adhd-children-teenagers/
+
+[^3]: NHS. What is autism? Page last reviewed 6 May 2026. https://www.nhs.uk/conditions/autism/what-is-autism/
+
+[^4]: American Academy of Pediatrics (2026). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
+
+[^5]: Ra CK, Cho J, Stone MD, et al. (2018). Association of digital media use with subsequent symptoms of attention-deficit/hyperactivity disorder among adolescents. JAMA, 320(3). https://doi.org/10.1001/jama.2018.8931
+
+[^6]: Madigan S, McArthur BA, Anhorn C, Eirich R, Christakis DA (2020). Associations between screen use and child language skills: a systematic review and meta-analysis. JAMA Pediatrics, 174(7). https://doi.org/10.1001/jamapediatrics.2020.0327

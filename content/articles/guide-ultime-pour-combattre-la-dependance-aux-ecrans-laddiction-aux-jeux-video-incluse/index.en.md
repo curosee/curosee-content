@@ -1,115 +1,126 @@
 ---
 translationKey: guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse
-title: Ultimate guide to combating screen addiction, including video game addiction
-description: In an increasingly digitized world, screen and video game addiction has become a major concern.
+title: When does gaming become a problem? A guide for parents
+description: Gaming becomes a problem when it takes over daily life, not just when hours are long. Learn the signs to watch, how to set limits and when to get help.
 date: "2024-01-17"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse/cover.webp
-imageAlt: Ultimate guide to combating screen addiction, including video game addiction
+imageAlt: A teenager sitting with knees drawn up, looking down at a phone
 imageCredit: Alexander Grey / Unsplash
-sourceLocale: fr
+faq:
+  - q: How many hours of gaming is too much?
+    a: No health body sets a number of hours for gaming. What matters is the pattern. A child who games a lot at the weekend but sleeps well, does schoolwork and sees friends is usually fine. Be more concerned if gaming pushes out sleep, school, meals or friends, and if your child cannot stop even when they want to.
+  - q: Should I ban Fortnite or Roblox?
+    a: "A ban rarely solves the problem and can push gaming out of sight. Learn how the game works first: play a round with your child, check the age rating, chat settings and spending options. Then agree clear rules on when, where and with whom they play. If a specific game keeps causing trouble, a break agreed together works better than a sudden ban."
+  - q: My child rages when they lose. Is that a sign of a problem?
+    a: Frustration after losing is common, especially in competitive online games. It is a chance to practise calming down, not usually a sign of a disorder. Agree a plan in a calm moment, such as a short break after two losses in a row. Be more concerned if anger is extreme, frequent, or appears whenever gaming is limited.
+sourceLocale: en
 translation:
-  status: machine
-  sourceHash: 994c12823238ee76
-draft: false
+  status: source
+draft: true
+draftReason: Rewritten December 2026 (YMYL, gaming disorder); needs human review or owner approval of machine translations before publishing
 legacy:
   wpId: 676
   wpUrl: https://cms.curosee.com/articles/screen-exposure/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse/
 ---
 
-In an increasingly digitized world, dependence on screens and video games has become a major concern. This article analyzes the impacts of this addiction and proposes strategies to effectively combat it.
+Gaming becomes a problem when it takes over, not simply when the hours are long. The World Health Organization (WHO) describes gaming disorder as losing control over gaming, putting it before other activities, and carrying on despite harm, usually for at least 12 months. Few players are affected. Watch the pattern, and get help if daily life suffers.[^1]
 
-## The effects of screen and video game addiction
+## Key takeaways
 
-### Impact on mental and physical health
+- Most children who play video games, even a lot, do not have a gaming problem.
+- Gaming disorder is a diagnosis made by a professional. It is about loss of control and harm to daily life, not hours alone.
+- Studies estimate that around 2 to 3 percent of the people studied meet the criteria, but estimates vary widely depending on how it is measured.
+- Games can bring real benefits: problem solving, persistence, fun and friendship.
+- Limits work better when they fit how games are built, such as matches and levels, rather than minutes.
 
-Screen addiction can lead to sleep disorders, anxiety and even depressive symptoms, as highlighted by a study conducted by Shabina Mohammad et al.[^1]. Overexposure to screens also affects physical health. It leads to increased sedentary behavior and visual disturbances.
+## What do children get from video games?
 
-### Dangers for children and adolescents
+For many children, games are a main way to relax, be creative and stay close to friends. A 2014 review in American Psychologist found evidence that games can support thinking skills, motivation, managing emotions and social connection.[^2] Many games are played together, online or on the sofa, and they give children something to share. See our article on [games, friendships and isolation](/articles/les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation).
 
-Young people are particularly vulnerable to the negative effects of screen addiction, notably in terms of cognitive and social development. Children excessively exposed to screens may encounter difficulties in their emotional development and social interactions[^2].
+Starting from what your child enjoys makes every other conversation easier. Ask them to show you their favourite game, and play a round.
 
-### Signs of screen and video game addiction
+## When does gaming become a problem?
 
-Loss of control, a progressive increase in time spent in front of screens and the inability to reduce this consumption or an excessive preoccupation with video games are alarming signs of pathological addiction[^3]. It is important to recognize these early signs.
+WHO includes gaming disorder in its International Classification of Diseases (ICD-11). It describes a pattern with three parts:[^1]
 
-### Loss of control and its consequences
+1. **Impaired control:** finding it very hard to stop or limit gaming.
+2. **Increasing priority:** gaming takes precedence over other interests and daily activities.
+3. **Continuing despite harm:** carrying on or gaming more even when it causes problems.
 
-Dependent individuals may neglect other aspects of their lives, such as social relationships, studies or work, in favor of time spent with digital media. This loss of control is also likely to lead to decreased physical activity and deterioration of mental health.
+For a diagnosis, the pattern must cause significant problems in family life, friendships, school or other important areas, and would normally have been present for at least 12 months.[^1] Only a professional can make this diagnosis.
 
-### Sleep disorders related to addiction
+How common is it? A 2021 meta-analysis of 53 studies in 17 countries estimated that about 3 percent of people studied met the criteria, and about 2 percent when only the best-designed studies were counted.[^3] The authors warn that the numbers depend heavily on the questionnaire used, and that some studies overestimate the problem. Rates were higher in teenage samples and in boys.
 
-Excessive screen exposure, especially before bedtime, can disrupt sleep cycles and lead to insomnia. Moreover, pathological addiction to digital media can worsen these disorders. It makes sleep less restorative and contributes to chronic fatigue and decreased alertness during the day.
+If you are worried about screens in general rather than gaming, read our article on [when screen use becomes hard to control](/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants).
 
-## Understanding screen and video game addiction
+## Which signs should parents watch for?
 
-### Causes of screen and video game addiction
+Look at the pattern over weeks, not at one long weekend. Signs that deserve attention include:
 
-Screen addiction among young adults is often linked to psychological and social factors, such as the need for escape or instant gratification[^4]. This dependence can also be exacerbated by environmental factors, such as stress or social isolation.
+- gaming instead of sleeping, or regularly gaming late into the night;
+- dropping activities or friends they used to enjoy;
+- school marks falling, or homework regularly not done;
+- strong anger, anxiety or low mood whenever gaming is limited;
+- hiding how much they play, or spending money without permission;
+- saying they want to cut down but not managing to.
 
-### Impact of screen addiction in adults
+One or two of these on their own are common in many teens. Several together, lasting for months, are a reason to talk and, if needed, to get help.
 
-Adults are not immune, with consequences for their professional and personal lives. This disorder may affect their productivity and relationships.
+## What about loot boxes and in-game spending?
 
-### The role of the reward circuit in addiction
+Many games sell extras inside the game. Loot boxes are paid packs with random contents: your child doesn't know what they will get until they open one. This can make it hard to stop buying.
 
-Video games, in particular, are designed to stimulate the brain's reward circuit. This reinforces addiction. This constant stimulation can create a compulsive need to play, even in the absence of real pleasure or satisfaction.
+- Turn on purchase approval or spending limits in the console, phone or app store settings.
+- Don't save a bank card on the account. Use a gift card with a fixed amount if you agree to spending.
+- Explain how random rewards work, and compare them with real-world prizes your child already knows.
+- Agree a monthly budget together and review it.
 
-### Risk factors associated with addiction
+## How can you set limits that fit how games work?
 
-Certain factors, such as family history, mood disorders or an unstimulating environment, increase the risk of developing a screen addiction.
+Stopping in the middle of a match feels unfair to a child and can let teammates down. Limits work better when they fit the game.
 
-### Behavioral effects of screen addiction
+- **Count rounds, not minutes.** "Three matches" is clearer than "40 minutes" in a game where a match has no fixed length.
+- **Agree before they start**, not when you want them to stop.
+- **Give a warning before the last round**, and let them finish it.
+- **Keep consoles and devices out of bedrooms at night**, and switch off an hour before bed.
+- **Plan gaming time** on the calendar, for example longer sessions at the weekend.
 
-Addiction may manifest as increased irritability, social withdrawal or decreased performance in daily activities, including professional ones.
+Add these rules to your family plan with our [media plan tool](/tools/media-plan). If anger after losing is a regular issue, our article on [screens and aggression](/articles/ecran-et-agressivite-chez-les-jeunes-enfants) has ideas for calming down.
 
-## How to prevent and treat addictive screen and video game use
+## When to get help
 
-### Strategies to limit screen time
+Talk to your family doctor, paediatrician or a psychologist if:
 
-It is essential to set screen time limits, encourage regular breaks and promote off-screen activities. Using parental control tools and screen time tracking apps can also help manage and regulate the use of these digital devices.
+- gaming has caused serious problems with school, sleep, family or friends for several months;
+- your child has stopped seeing friends or going to school;
+- your child seems very low, anxious or withdrawn, or talks about not wanting to live.
 
-### Therapeutic approaches for screen addiction
+If someone is in immediate danger, call your local emergency number now. To find a free helpline in your country, use the [Find A Helpline directory](https://findahelpline.com).
 
-Behavioral and cognitive therapies, as well as digital detox programs, can be effective. In addition, psychosocial interventions and family support play an important role in the recovery process.
+If you are supporting a child or another loved one who struggles with screens, our course [Someone I love is lost in screens](/courses/someone-i-love-lost-in-screens) offers step-by-step support.
 
-### Actions to take within the circle of a dependent person
+## Try this offline
 
-It is helpful to support and encourage the dependent person in their effort to reduce screen use. Open, non-judgmental communication is essential to help the person recognize and manage their addiction.
+Design your own board game together, based on your child's favourite video game.
 
-## Restoring a healthy balance in screen and video game use, for children and adults
+1. Ask your child what makes their favourite game fun: the levels, the characters, the rewards?
+2. On a large sheet of paper, draw a path with a start, a finish and special squares (traps, bonuses, power-ups).
+3. Make cards with challenges or questions, and use coins or buttons as players.
+4. Play a first round, then let your child change the rules to make it better.
 
-It is beneficial for everyone to find a balance between screen use and other enriching activities. Encouraging off-media hobbies, such as sports, reading or the arts, contributes to a more balanced and healthy lifestyle. It also facilitates the reduction of this disorder.
+**Time:** 30 to 40 minutes. **Ages:** 6 and up. **You need:** paper, pens, a dice or paper spinner, coins or buttons.
 
-### The role of parents in managing screen use
+Print a blank game board and cards to fill in from our [printables](/printables).
 
-Parents have an active role in supervising their children's screen use and establishing clear rules. They should also set an example by adopting good behaviors themselves.
+This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.
 
-### Tips for reasonable screen use by teenagers
+## Sources
 
-It is crucial to educate teenagers about the risks associated with excessive screen use and to teach them, for example, to use the Internet responsibly.
+[^1]: World Health Organization. Gaming disorder (questions and answers, ICD-11). https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder
 
-### Building an environment conducive to moderate screen use
+[^2]: Granic I, Lobel A, Engels RCME (2014). The benefits of playing video games. American Psychologist, 69(1). https://doi.org/10.1037/a0034857
 
-Creating a family environment where screen use is balanced and regulated can help prevent addiction. Establishing 'screen-free zones' and family times without technology can also strengthen bonds.
-
-### Limiting the risks associated with video game addiction
-
-It is essential to monitor the types of games children and adolescents are exposed to and to limit access to addictive games. Encouraging titles that promote learning and social interaction also helps mitigate the negative effects of this type of addiction.
-
-## In conclusion,
-
-Screen and video game addiction is a contemporary challenge that requires awareness and proactive action. By adopting effective prevention and treatment strategies, it is possible to reduce risks and promote healthy, balanced use of digital technologies.
-
-**Disclaimer**
-
-This article is based on scientific research and does not replace advice from a healthcare professional.
-
-[^1]: Mohammad, S., Jan, R. A., & Alsaedi, S. L. (2023). Symptoms, Mechanisms, and Treatments of Video Game Addiction. [Cureus](https://doi.org/10.7759/cureus.36957).
-
-[^2]: Rao, S., Saraf, P., Adarkar, S., et al. (2022). Knowledge and attitudes of parents, teachers, and doctors regarding screen overuse and its addiction in children, adolescents, and young adults. [Annals of Indian Psychiatry](https://doi.org/10.4103/aip.aip_1_22).
-
-[^3]: Ouertani, M., Ben Fredj, S., Ghammem, R., et al. (2022). Video game addiction among Tunisian adolescents in Sousse: A cross-sectional study in high schools. [European Journal of Public Health](https://doi.org/10.1093/eurpub/ckac129.520).
-
-[^4]: Shawalludin, S., Sanmugam, M., Mohamed, H., & Khlaif, Z. N. (2023). Examining the Relationship Between User Interface Preference and Screen Addiction in Video Games. [Asian Journal of Environment-Behaviour Studies](https://doi.org/10.21834/aje-bs.v8i24.421).
+[^3]: Stevens MWR, Dorstyn D, Delfabbro PH, King DL (2021). Global prevalence of gaming disorder: a systematic review and meta-analysis. Australian & New Zealand Journal of Psychiatry, 55(6). https://doi.org/10.1177/0004867420962851

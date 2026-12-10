@@ -1,90 +1,110 @@
 ---
 translationKey: quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication
-title: "Cuando las pantallas se cuelan en la mesa: efectos sobre el vínculo familiar y la comunicación"
-description: En poco tiempo, las tecnologías digitales han invadido nuestras vidas.
+title: "Pantallas en la mesa: cómo recuperar las comidas en familia"
+description: Las comidas en familia sin pantallas dan a los niños tiempo para hablar y disfrutar. Empieza con una comida a la semana y un juego sencillo en la mesa.
 date: "2024-02-29"
+updated: "2026-12-10"
 author: curosee-team
-category: screen-exposure
+category: parental-education
 image: /media/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication/cover.webp
-imageAlt: "Cuando las pantallas se cuelan en la mesa: efectos sobre el vínculo familiar y la comunicación"
+imageAlt: Una madre, un padre y su hija brindan juntos durante una comida compartida
 imageCredit: Pablo Merchan Montes / Unsplash
-sourceLocale: fr
+faq:
+  - q: Mi hijo solo come viendo dibujos animados. ¿Qué puedo hacer?
+    a: Cambia una cosa pequeña cada vez. Primero mantén el programa pero siéntate a la mesa con tu hijo, luego pasa a un episodio más corto, después a música o a un cuento en audio y, por último, a la conversación. Sirve raciones pequeñas de alimentos conocidos, no presiones para que se lo termine todo y deja que ayude a poner la mesa. La mayoría de los niños se adaptan en pocas semanas.
+  - q: ¿Está bien tener la tele encendida de fondo durante las comidas?
+    a: Mejor apagarla. La tele de fondo desvía la atención de la comida y de los demás, aunque nadie la esté mirando de verdad. Una revisión de 13 estudios relacionó comer con la tele encendida con tomar menos frutas y verduras y más bebidas azucaradas. Una música suave es un buen punto intermedio si el silencio resulta raro.
+  - q: ¿Cómo tener comidas familiares cuando los padres trabajan por turnos?
+    a: Cualquier comida cuenta. El desayuno, una comida del fin de semana o una merienda con quien esté en casa valen igual que la cena. Los estudios sobre comidas familiares encontraron relaciones parecidas tanto si estaba un solo progenitor como toda la familia. Elige la comida que encaje en tu semana y protégela, aunque solo sea dos veces por semana.
+sourceLocale: en
 translation:
   status: machine
-  sourceHash: 432afc601e7d5f99
-draft: true
-draftReason: contains a fabricated-looking testimonial quote ("Claire Martin, mother of two") (content.md 7.A.5)
+  sourceHash: de0886350784e623
+draft: false
 legacy:
   wpId: 973
   wpUrl: https://cms.curosee.com/articles/screen-exposure/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication/
 ---
 
-En poco tiempo, las tecnologías digitales han invadido nuestras vidas. Las pantallas incluso se han incrustado en nuestra intimidad, alterando las costumbres familiares. Esta intrusión en los momentos íntimos, como las comidas en familia, tiene obviamente múltiples consecuencias, sobre todo en el tejido familiar. Veamos cómo esta omnipresencia puede tanto enriquecer como entorpecer la comunicación y los lazos familiares.
+Las comidas en familia sin pantallas dan a los niños tiempo para hablar, sentirse escuchados y disfrutar de lo que comen. Los estudios relacionan las comidas familiares frecuentes con una mejor calidad de la dieta, y comer delante de la tele con peores elecciones de alimentos. No hacen falta cenas perfectas cada noche: empieza con una comida sin pantallas a la semana y conviértela en algo que todos esperen.[^1][^2]
 
-## ¿Cómo pueden las pantallas conectar o distraer en el seno de la familia?
+## Lo esencial
 
-Las pantallas tienen el potencial de conectar a los miembros de la familia a través de experiencias compartidas, como ver una película juntos o participar en videojuegos que fomentan la interacción. Sin embargo, su uso excesivo también puede crear una brecha, ya que desvían la atención de las conversaciones cara a cara y reducen las oportunidades de intercambios auténticos. Según una encuesta realizada por Kantar, 1/3 de los franceses usan una pantalla en la mesa.
+- Las comidas en familia son una ocasión sencilla y diaria para hablar y conectar, y los niños notan cuando los móviles se guardan.
+- Los estudios relacionan las comidas familiares más frecuentes con una mejor calidad de la dieta, a todas las edades y en muchos países.
+- Comer delante de una pantalla dificulta prestar atención a la comida y se asocia con peores elecciones de alimentos.
+- Empieza poco a poco: una comida sin pantallas a la semana, con los móviles de todos en una cesta, también los de los adultos.
+- El desayuno, la comida o una merienda juntos cuentan tanto como la cena.
 
-### Omnipresencia de las tecnologías en la vida familiar
+## ¿Qué aportan las comidas compartidas a los niños?
 
-El aumento del uso de las tecnologías durante las comidas es notable, particularmente desde el comienzo de la pandemia de COVID-19. Las familias encontraron refugio en lo digital para el trabajo, la educación y el entretenimiento, a menudo de manera simultánea (Moktan & Karki, 2022)[^1]. Esta tendencia se explica por la facilidad de acceso a los dispositivos digitales y la necesidad de mantenerse conectados con el mundo exterior, ya sea por trabajo, escuela o ocio. Esta situación incluso ha transformado las comidas en momentos multitarea.
+Las comidas son uno de los pocos momentos en que toda la familia está en el mismo sitio. Sin pantallas, se convierten en un rato para contarse cosas, reír y practicar la conversación.
 
-### Efectos de las pantallas en la comunicación familiar
+Los estudios son alentadores. Un metaanálisis de 57 estudios publicado en 2018 encontró que los niños que comían más a menudo en familia tenían una dieta de mejor calidad en general.[^2] La relación se mantenía en niños pequeños y mayores, en distintos países y niveles de ingresos, y tanto si en la mesa estaba un solo progenitor como toda la familia.
 
-La atención compartida, primordial para una comunicación familiar de calidad, se ve afectada por la presencia constante de las pantallas, reduciendo las interacciones verbales y la capacidad de interpretar las señales no verbales, fundamentales en las relaciones humanas (Smirnova & Klopotova, 2024)[^2]. La investigación muestra que el tiempo frente a los dispositivos puede disminuir la calidad de las interacciones familiares, afectando el desarrollo social de los niños y reduciendo la cohesión familiar (Korhonen, 2021)[^3].
+Las pantallas en la mesa parecen ir en sentido contrario. Una revisión de 13 estudios encontró que comer viendo la tele se asociaba con tomar menos frutas y verduras y más bebidas azucaradas.[^1] La distracción también influye: cuando comemos distraídos, solemos comer más, en esa comida y después, porque recordamos peor lo que hemos comido.[^3]
 
-### Las pantallas como medio para conectar a los miembros de la familia
+La AAP (2026) dice que las comidas, junto con los dormitorios, son buenos lugares para empezar hábitos sin pantallas.[^4]
 
-Utilizados de manera adecuada, los dispositivos conectados pueden enriquecer los momentos familiares mediante el aprendizaje y el entretenimiento compartido. Sin embargo, es importante encontrar un equilibrio para que no invadan el tiempo valioso de comunicación directa.
+## ¿Cómo empezar las comidas sin pantallas?
 
-### Los riesgos de distraer la atención con los medios durante las interacciones familiares
+Empieza con una comida a la semana y ve sumando. Los pequeños logros duran más que las grandes normas.
 
-El uso no regulado de las pantallas en la mesa puede entorpecer los intercambios significativos. De hecho, estos son necesarios para el fortalecimiento de los lazos familiares y para la construcción de una comunicación sana y abierta en el hogar.
+1. **Elige una comida** que suela ser tranquila, como la del domingo o la cena del miércoles.
+2. **Dales una cama a los móviles.** Pon una cesta o una caja en una estantería lejos de la mesa. Todos los móviles van dentro, también los de los adultos.
+3. **Apaga la tele,** no solo el sonido. La tele de fondo atrae la atención aunque nadie la mire. Lee más sobre [la tele de fondo y la vida familiar](/articles/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant).
+4. **Lleva algo de qué hablar,** como una pregunta o un juego de mesa (mira «Prueba esto sin pantallas»).
+5. **Que sea breve y cálido.** Quince minutos relajados valen más que una hora de tensión.
 
-## ¿Cuáles son los efectos de las pantallas en las comidas familiares?
+Los niños imitan lo que ven. Si los adultos miran los mensajes en la mesa, los niños también querrán hacerlo. Lee más sobre cómo [los padres influyen en los hábitos con las pantallas](/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants).
 
-### Impacto del uso de las pantallas durante la comida
+## ¿Y si mi hijo solo come con una pantalla delante?
 
-Las tecnologías en la mesa pueden conducir a comidas desconectadas, donde cada miembro de la familia está absorto en su propio mundo digital, disminuyendo así la calidad de los intercambios y la atención a la alimentación (Addin et al., 2021)[^4]. Esta presencia durante las comidas limita las conversaciones sobre los acontecimientos del día o temas importantes.
+Es muy habitual, sobre todo en niños pequeños. Cámbialo paso a paso en lugar de todo de golpe.
 
-### Efecto de las tecnologías en la conciencia alimentaria de los niños
+- **Semana 1:** mantén el programa, pero siéntate a la mesa con tu hijo y conversen mientras tanto.
+- **Semana 2:** elige un episodio más corto que termine antes que la comida.
+- **Semana 3:** cambia el vídeo por música o un cuento en audio.
+- **Semana 4:** prueba con conversación o un juego sencillo.
 
-Cuando un niño come mientras mira un programa o juega a un juego, su atención queda cautivada por la pantalla. Entonces descuida los alimentos frente a él. Esta distracción limita su capacidad para explorar y apreciar los aspectos sensoriales de su comida, como las texturas, los aromas y los sabores. Además, comer en modo automático puede impedirle reconocer las señales de saciedad de su propio cuerpo. Esto conduce a un consumo no atento.
+Sirve raciones pequeñas con al menos un alimento que ya le guste. Deja que participe, por ejemplo poniendo la mesa o sirviendo el agua. No le presiones para que se acabe el plato.
 
-### Las comidas en familia: una oportunidad para fortalecer los lazos
+Si tu hijo come una variedad muy reducida de alimentos, pierde peso o las comidas causan mucho malestar, habla con su pediatra.
 
-Las comidas en familia son momentos privilegiados que constituyen una estructura regular para compartir, escuchar y transmitir valores y tradiciones familiares. Estos momentos también permiten reforzar el sentimiento de pertenencia y de continuidad. Juegan, por tanto, un papel fundamental en el bienestar emocional y el desarrollo social de los niños.
+## ¿Cómo compartir comidas con adolescentes y horarios complicados?
 
-### Estrategias para reducir el uso de pantallas en la mesa
+Los adolescentes suelen tener actividades, deberes y amigos, y los padres pueden trabajar hasta tarde o por turnos. La flexibilidad ayuda más que las normas estrictas.
 
-Es necesario instaurar reglas familiares claras, como zonas sin pantalla en la mesa. Esto anima a cada miembro de la familia a reconectarse y a compartir momentos de calidad. Actividades como juegos de conversación o preguntas de reflexión pueden estimular los intercambios y alimentar las conversaciones.
+- **Cualquier comida compartida cuenta.** Un tentempié tardío, un brunch el fin de semana o el desayuno antes de clase funcionan.
+- **Deja que los adolescentes la hagan suya.** Una vez a la semana pueden elegir la música, el menú o el tema.
+- **Que sea ligera.** Evita usar la comida para conversaciones difíciles sobre notas o normas. Déjalas para otro momento.
+- **Móviles guardados para todos,** con una excepción acordada de antemano si alguien espera una llamada importante.
 
-### Testimonios y estudios de caso
+## ¿El desayuno cuenta como comida familiar?
 
-Familias relatan los beneficios observados después de haber limitado el uso de dispositivos conectados en la mesa. Han notado, entre otras cosas, una mejora en la comunicación y en las relaciones interpersonales. «Desde que instauramos la regla de 'cero pantallas en la mesa', nuestras comidas se han convertido en momentos de risa y de compartir. Los niños cuentan su día, y hablamos de todo y de nada. Esto nos ha unido de una manera que nunca habría imaginado», comparte Claire Martin, madre de dos hijos.
+Sí. En el metaanálisis de 2018, el tipo de comida (desayuno, comida o cena) no cambiaba la relación entre comidas familiares y el consumo de alimentos saludables, el consumo de alimentos poco saludables o el peso.[^2] Si las tardes son difíciles, un desayuno de 10 minutos juntos y sin pantallas es un gran comienzo.
 
-## ¿Cómo gestionar el uso de las pantallas en la familia?
+Para incluir las comidas sin pantallas en las normas familiares, prueba nuestra [herramienta de plan de medios](/tools/media-plan).
 
-Aquí van algunos consejos para regular el tiempo de pantalla en los jóvenes y favorecer la comunicación familiar:
+## Prueba esto sin pantallas
 
-- Establezcan reglas de consumo y fomenten actividades variadas sin pantalla.
-- Sé un modelo limitando también tu propio tiempo de conexión.
-- Compartan momentos digitales en familia para que se conviertan en una experiencia interactiva.
-- Hablen sobre el contenido digital para mostrar interés por sus actividades y abrir vías de comunicación.
-- Establezcan momentos sin pantalla para actividades familiares y conversaciones cotidianas.
+Jueguen a «Lo mejor, lo peor y lo más divertido» en la próxima comida.
 
-## En conclusión
+1. Los móviles van a la cesta y la tele se apaga.
+2. Cada persona cuenta tres cosas de su día: lo mejor, algo difícil y algo divertido.
+3. Los demás solo escuchan. Sin consejos ni soluciones, solo «gracias por contarlo».
+4. La persona más pequeña elige quién sigue.
 
-Las pantallas han transformado las dinámicas familiares, especialmente durante las comidas. Encontrar un equilibrio entre su uso y el mantenimiento de comunicaciones familiares ricas es clave para nutrir los lazos familiares. De este modo se pueden evitar los efectos negativos sobre la salud y el crecimiento de los niños.
+**Tiempo:** 15 minutos. **Edades:** a partir de 4 años. **Necesitas:** nada, solo una comida juntos.
 
-**Descargo de responsabilidad**
+Imprime nuestras tarjetas de conversación para la cena y un cartel plegable de «Los móviles duermen la siesta» para colorear juntos desde nuestros [imprimibles](/printables).
 
-Este artículo es informativo y no reemplaza el consejo de un profesional.
+## Fuentes
 
-[^1]: Moktan, S., & Karki, U. (2022). Rising Trend in Screen Time and Associated Autism-like Symptoms in the Digital Age of COVID-19 Pandemic. [Journal of Pediatric and Adolescent Nutrition](https://www.nepjol.info/index.php/JPAN/article/download/53872/40299).
+[^1]: Avery A, Anderson C, McCullough F (2017). Associations between children's diet quality and watching television during meal or snack consumption: a systematic review. Maternal & Child Nutrition, 13(4). https://doi.org/10.1111/mcn.12428
 
-[^2]: Smirnova, S., & Klopotova, E. (2024). Children’s interaction with digital devices: an overview of research and recommendations. [Journal of Modern Foreign Psychology](https://psyjournals.ru/journals/jmfp/archive/2023_n4/jmfp_2023_n4_Smirnova_Klopotova.pdf).
+[^2]: Dallacker M, Hertwig R, Mata J (2018). The frequency of family meals and nutritional health in children: a meta-analysis. Obesity Reviews, 19(5). https://doi.org/10.1111/obr.12659
 
-[^3]: Addin Kurnia Putri, M.A., Supriyadi, S., Wijaya, M., & Pujihartati, S. H. (2021). SOCIAL CAPITAL TO CONTROL GENERATION Z’S SCREEN TIME BEHAVIOR. [Journal of Adolescence Studies](https://doi.org/10.20961/JAS.V10I0.50485).
+[^3]: Robinson E, Aveyard P, Daley A, et al. (2013). Eating attentively: a systematic review and meta-analysis of the effect of food intake memory and awareness on eating. The American Journal of Clinical Nutrition, 97(4). https://doi.org/10.3945/ajcn.112.045245
 
-[^4]: Korhonen, L. (2021). The good, the bad and the ugly of children's screen time during the COVID‐19 pandemic. [Acta Paediatrica](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apa.16012).
+[^4]: American Academy of Pediatrics (2026). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx

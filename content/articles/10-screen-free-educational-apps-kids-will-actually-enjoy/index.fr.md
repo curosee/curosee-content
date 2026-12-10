@@ -1,117 +1,128 @@
 ---
 translationKey: 10-screen-free-educational-apps-kids-will-actually-enjoy
-title: 10 applications éducatives sans écran que les enfants apprécieront vraiment
-description: Des rapports récents de l'Organisation mondiale de la Santé (OMS) et de l'American Academy of Pediatrics (AAP) indiquent qu'un temps d'écran excessif est…
+title: 10 activités d'apprentissage sans écran que les enfants adorent
+description: Dix jeux gratuits pour apprendre avec ce que vous avez déjà à la maison, de la science en cuisine à l'interview de famille, de 10 à 30 minutes, de 3 à 12 ans.
 date: "2025-10-23"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-time-alternatives
+faq:
+  - q: "Quelles activités sans écran pour un jour de pluie\_?"
+    a: Choisissez les cartes d'intérieur qui ne demandent presque pas de place. Le théâtre d'ombres, les dés à histoires, la chasse aux lettres dans l'appartement et le pont entre deux livres fonctionnent dans une petite pièce. Une ville en carton peut grandir sur plusieurs jours de pluie si vous gardez les boîtes dans un coin. Laissez votre enfant choisir, pour que ce soit un plaisir et non un lot de consolation.
+  - q: "Comment faire jouer ensemble des enfants d'âges différents\_?"
+    a: "Donnez à chacun un rôle adapté à son âge. Dans le jeu de la marchande, un enfant de 4 ans peut être le client qui compte ses pièces pendant qu'un enfant de 8 ans tient la caisse et rend la monnaie. Dans la ville en carton, le plus grand trace les routes et le plus jeune décore. Jouer entre âges différents profite aux deux\_: le plus jeune apprend, le plus grand s'entraîne à expliquer."
+  - q: "Mon enfant trouve ces activités ennuyeuses. Que faire\_?"
+    a: L'ennui disparaît souvent après quelques minutes, quand l'enfant se prend au jeu. Commencez l'activité vous-même et laissez-le vous rejoindre, plutôt que de lui demander s'il en a envie. Proposez un choix entre deux cartes, suivez ses idées même s'il change les règles, et gardez le premier essai court. Certains jours, ça ne prendra pas, et ce n'est pas grave.
+seo:
+  title: 10 activités sans écran pour apprendre en s'amusant
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 7c777dd525e35359
-draft: true
-draftReason: likely hallucinated citation (Madigan et al. 2023 title belongs to Takahashi et al.) and self-contradictory, keyword-stuffed headline (content.md B2)
+  sourceHash: 4822091715dddbe7
+draft: false
 legacy:
   wpId: 1114
   wpUrl: https://cms.curosee.com/articles/screen-time-alternatives/10-screen-free-educational-apps-kids-will-actually-enjoy/
 ---
 
-Des rapports récents de l'**Organisation mondiale de la Santé (OMS)** et de l'**Académie américaine de pédiatrie (AAP)** indiquent que l'exposition **excessive aux écrans** est associée à des capacités d'attention plus courtes et à une qualité de sommeil réduite chez les enfants.
+Les enfants apprennent beaucoup en jouant, et bien des activités les plus riches ne demandent ni écran, ni argent, ni matériel spécial. Le rapport « The Power of Play » de l'Académie américaine de pédiatrie (2018) explique que le jeu développe le langage, la réflexion et la maîtrise de soi. Voici 10 activités avec ce que vous avez déjà chez vous, de 10 à 30 minutes chacune.[^1]
 
-Pourtant, selon **JAMA Pediatrics**, un mélange équilibré de jeu interactif et d'activités basées sur l'audio peut améliorer la concentration et la rétention de la mémoire. C'est pourquoi de plus en plus de parents se tournent vers des **applications éducatives sans écran** qui stimulent la curiosité sans une exposition constante aux écrans lumineux.
+## À retenir
 
-Comme le note **Common Sense Media**, les **meilleurs outils éducatifs** d'aujourd'hui **rendent le temps d'écran productif** et transforment l'apprentissage en une **expérience éducative amusante**. Explorez notre liste des meilleures options qui allient technologie et découverte dans le monde réel.
+- Le jeu est la façon dont les jeunes enfants apprennent : il développe le langage, la résolution de problèmes, la maîtrise de soi et les amitiés.
+- Aucune de ces activités ne demande d'écran, d'achat ou de matériel spécial.
+- La plupart durent de 10 à 30 minutes et conviennent à une large tranche d'âge.
+- Votre enfant apprend le plus quand il mène le jeu et que vous le rejoignez, plutôt que quand vous enseignez.
+- Gardez une petite « boîte à activités » prête pour démarrer facilement un jour chargé.
 
-## Que signifie « sans écran » à l'ère numérique ?
+## Pourquoi le jeu aide-t-il les enfants à apprendre ?
 
-Dans le monde numérique d'aujourd'hui, « sans écran » ou « faible écran » ne signifie pas éviter la technologie totalement — cela signifie l'utiliser de manière réfléchie. Les applications sans écran mettent l'accent sur les **instructions audio**, les **supports pédagogiques imprimables** et les **activités interactives** qui encouragent l'engagement dans le monde réel plutôt que le défilement passif.
+Le jeu n'est pas une pause dans l'apprentissage : pour les jeunes enfants, c'est l'apprentissage. Le rapport de l'AAP sur le jeu (2018) explique que jouer avec les parents et d'autres enfants développe les compétences sociales et émotionnelles, la réflexion, le langage et la maîtrise de soi.[^1] Le jeu renforce aussi le lien parent-enfant, ce qui aide l'enfant à faire face au stress.
 
-**Les spécialistes de l'apprentissage** et **les experts en éducation** s'accordent à dire que combiner le jeu tactile avec des indications numériques conduit à une meilleure compréhension et à de meilleurs **résultats d'apprentissage**. Ces outils offrent **diverses expériences éducatives**, favorisent **un apprentissage personnalisé** et aident les enfants à assimiler les connaissances de manière **ludique et engageante**.
+Inutile de transformer le jeu en leçon. Les enfants apprennent le plus quand ils sont curieux et s'amusent. Votre rôle : préparer, participer et suivre leurs idées.
 
-De nombreuses applications pédagogiques proposent désormais des fonctionnalités telles que des livres interactifs, des jeux de lecture et des défis mathématiques conçus pour minimiser la surcharge visuelle et maintenir les enfants activement engagés.
+## Quelle activité pour quel âge ?
 
-Cette approche équilibrée aide les enfants à rester actifs tout en apprenant.
+| Activité | Âges | Minutes | Matériel | Ce qu'elle développe |
+|---|---|---|---|---|
+| Science en cuisine | 3-8 | 15 | Un saladier d'eau, de petits objets | Prédire et tester |
+| Chasse au trésor avec carte | 5-10 | 20-30 | Papier, crayon, un petit « trésor » | Repérage et orientation |
+| Dés à histoires | 4-10 | 15 | Carrés de papier, crayon | Langage et imagination |
+| Ville en carton | 4-10 | 30 | Boîtes, ruban adhésif, feutres | Organisation et travail d'équipe |
+| Jeu de la marchande | 4-9 | 20 | Boîtes de conserve ou fruits, pièces ou billets en papier | Compter et manier l'argent |
+| Histoire et dessin | 3-8 | 15 | Papier, crayons de couleur | Écoute et mémoire |
+| Théâtre d'ombres | 3-10 | 20 | Lampe de poche ou lampe, un mur | Raconter des histoires |
+| Chasse aux lettres | 4-7 | 10-15 | Rien | Sons et mots |
+| Construire un pont | 6-12 | 20-30 | Livres, papier, pièces | Ingénierie et patience |
+| Interview de famille | 6-12 | 20 | Papier, crayon, un proche | Questionner et écouter |
 
-![Applications éducatives pour enfants](/media/articles/10-screen-free-educational-apps-kids-will-actually-enjoy/image-c2fe9fe9.webp)
+## Quelles sont les 10 activités d'apprentissage sans écran ?
 
-**Les enseignants peuvent utiliser** ces plateformes pour **l'apprentissage collaboratif** et pour **suivre les progrès des élèves en temps réel**, garantissant que chaque enfant évolue avec confiance et créativité, tant en ligne que hors ligne.
+### 1. Science en cuisine : ça coule ou ça flotte ?
 
-## Top 10 des applications d'apprentissage sans écran et à faible écran que les enfants adoreront
+Remplissez un saladier d'eau et rassemblez de petits objets : une cuillère, un bouchon, une feuille, une pièce. Avant chaque essai, votre enfant devine « ça coule ou ça flotte ? », puis vérifie. Classez les résultats en deux tas et demandez-lui pourquoi, selon lui, c'est arrivé.
 
-À une époque où l'apprentissage numérique domine, les applications éducatives sans écran apportent un équilibre en combinant technologie, créativité, jeu et exploration. Selon l'Organisation mondiale de la Santé (OMS, 2019) et l'American Academy of Pediatrics (AAP, 2022), les enfants tirent le meilleur parti d'une utilisation numérique interactive et limitée dans le temps. Ces outils stimulent les enfants par le son, le toucher et l'imagination plutôt que par un regard constant sur l'écran.
+### 2. Chasse au trésor avec carte
 
-Des livres interactifs aux activités pratiques, ces applications transforment l'éducation en une expérience joyeuse.
+Dessinez un plan simple d'une pièce, de votre logement ou d'un parc voisin, et marquez d'une croix l'endroit où vous avez caché un petit trésor. Votre enfant suit la carte pour le trouver. Au tour suivant, c'est lui qui cache et dessine la carte pour vous.
 
-Beaucoup proposent également des versions gratuites sur l'App Store ou Android, compatibles iOS et Android, permettant aux parents de choisir des options adaptées aux besoins, au rythme d'apprentissage et à la curiosité de leur enfant.
+### 3. Dés à histoires
 
-### 1\. Khan Academy Kids App – Apprendre avec Khan de façon ludique et engageante
+Dessinez six images simples sur de petits carrés de papier : un chat, une clé, un bateau, un orage, un gâteau, une porte. Votre enfant en pioche trois sans regarder et invente une histoire qui les utilise toutes. Ajoutez chacun une phrase à tour de rôle.
 
-L'application Khan Academy Kids, également connue sous le nom de Khan Kids, est une plateforme d'apprentissage primée et gratuite pour les enfants de 2 à 8 ans, offrant des leçons ludiques qui stimulent la curiosité et le développement.
-Créée dans le but de fournir un programme éducatif gratuit et conforme aux standards, elle propose des leçons interactives, de la lecture et des mathématiques, l'apprentissage des langues et des jeux éducatifs amusants. Les enseignants peuvent l'utiliser pour créer des devoirs, tandis que les élèves apprennent et progressent à leur rythme. Disponible sur l'App Store et Android, elle est gratuite, faisant de Khan l'application d'apprentissage idéale pour les enfants (Common Sense Media, 2024).
+### 4. Ville en carton
 
-### 2\. PBS Kids Play and Learn Science
+Récupérez des boîtes et des emballages vides. Ensemble, imaginez une rue avec des maisons, des magasins et une école, puis construisez-la avec du ruban adhésif et des feutres. Les petits jouets peuvent s'y installer. Gardez-la quelques jours et ajoutez un bâtiment à chaque fois.
 
-Cette application pour enfants de PBS Kids transforme la science en apprentissage ludique grâce à des expériences pratiques. Idéale à la maison ou en voyage, elle aide les enfants à explorer des concepts naturels en utilisant des outils simples. L'application couvre divers sujets, notamment la météo et le mouvement, et propose des leçons et des jeux liés aux standards du Common Core. Une version gratuite est disponible pour les deux principales plateformes (AAP, 2022).
+### 5. Jeu de la marchande
 
-### 3\. Toca Nature (série Toca Boca)
+Installez une épicerie avec des boîtes de conserve, des fruits ou des jouets, et écrivez des étiquettes de prix simples. Utilisez de vraies pièces en euros ou des billets en papier. Votre enfant achète, paie et compte la monnaie, puis vous échangez les rôles et il tient la boutique.
 
-Toca Nature incite les enfants à explorer et à construire des forêts virtuelles tout en limitant le temps d'écran. Cette application destinée aux enfants de 4 à 9 ans leur permet de rendre l'apprentissage des écosystèmes tactile et visuel. C'est une excellente application pour renforcer l'apprentissage sur la faune, l'environnement et l'observation par le jeu (JAMA Pediatrics, 2021).
+### 6. Histoire et dessin
 
-### 4\. Montessori Preschool – Apprentissage ludique pour les jeunes apprenants
+Lisez une histoire à voix haute, racontez-en une de mémoire, ou écoutez une histoire audio, écran éteint. Votre enfant dessine sa scène préférée en écoutant, puis vous parle de son dessin. Demandez-lui ce qui, selon lui, va se passer ensuite.
 
-Conçue par des experts en éducation, Montessori Preschool utilise des leçons interactives et des activités éducatives ludiques pour l'apprentissage précoce, aidant les enfants à développer des compétences en lecture, en mathématiques et en pensée créative de manière engageante et pratique. Les enfants pratiquent des jeux de lecture conformes aux standards, des compétences mathématiques et explorent des livres interactifs qui rendent le temps d'écran constructif. Elle propose une version gratuite et des options premium sur l'App Store pour des activités éducatives étendues (Common Sense Media, 2023).
+### 7. Théâtre d'ombres
 
-### 5\. Yoto Play – Lecteur d'histoires sans écran
+Faites l'obscurité et dirigez une lampe de poche ou une lampe vers un mur. Faites des animaux avec vos mains, ou découpez des formes simples dans du papier et tenez-les devant la lumière. Jouez une histoire ensemble, avec des voix.
 
-Yoto Play mêle apprentissage physique et numérique avec son système de livre audio par carte, créant une expérience d'apprentissage pratique qui maintient la curiosité des enfants sans nécessiter d'écran. Parfait pour l'heure du coucher ou les trajets en voiture, cette application propose du contenu éducatif téléchargeable qui divertit les enfants de 3 à 8 ans tout en améliorant l'apprentissage des langues et les compétences d'écoute. Aucun écran requis — juste de l'imagination (OMS, 2019).
+### 8. Chasse aux lettres
 
-### 6\. Osmo Little Genius Starter Kit
+Choisissez une lettre ou un son, par exemple « b ». Votre enfant cherche dans la maison des objets qui commencent par ce son : un bol, un ballon, une bougie. Les plus jeunes peuvent chercher des couleurs ou des formes à la place.
 
-Osmo, une application éducative pour enfants, combine des applications iPad avec des activités pratiques, se classant parmi les meilleures applications pour un apprentissage précoce efficace et amusant grâce à l'interaction créative avec le monde réel.
+### 9. Construire un pont
 
-Elle enseigne la lecture et les mathématiques via des livres interactifs et des activités d'apprentissage, favorisant l'apprentissage collaboratif. Adaptée aux élèves du primaire et aux élèves de la maternelle au lycée (K-12), elle aide les enfants à progresser à leur propre rythme. L'application est conçue pour les iPads et disponible sur l'App Store (AAP, 2022).
+Placez deux livres à petite distance l'un de l'autre. Avec du papier, des cuillères ou des crayons, votre enfant construit un pont entre les deux, puis teste combien de pièces il supporte avant de s'effondrer. Essayez de plier le papier de différentes façons et comparez.
 
-### 7\. Storynory – Livres audio gratuits pour enfants
+### 10. Interview de famille
 
-Application éducative gratuite pour enfants, Storynory propose des centaines de livres interactifs et de contes de fées audio. Elle aide les élèves à apprendre la narration et le vocabulaire de manière amusante et engageante, idéale pour l'heure du coucher ou les moments calmes. Cette ressource gratuite soutient naturellement l'apprentissage et le développement linguistique de votre enfant (Common Sense Media, 2024).
+Votre enfant prépare cinq questions pour un grand-parent, une tante, un oncle ou un voisin, par exemple « À quoi jouais-tu quand tu étais petit ? ». Il pose ses questions, par téléphone ou en personne, et écrit ou dessine les réponses.
 
-### 8\. Sago Mini World – Apprendre en s'amusant avec le jeu créatif
+## Comment faire du jeu sans écran une habitude ?
 
-Sago Mini World est une application pour enfants de 2 à 8 ans, remplie d'activités amusantes, éducatives et interactives. Conçue pour rendre l'apprentissage joyeux à travers l'art, la narration et l'exploration, elle inclut des jeux éducatifs et des jeux pour enfants dans divers domaines pour maintenir l'engagement et l'inspiration des enfants.
+- **Préparez une boîte à activités.** Rangez du papier, du ruban adhésif, une lampe de poche et quelques boîtes au même endroit, pour démarrer en quelques secondes.
+- **Laissez votre enfant choisir.** Proposez deux cartes et laissez-le décider. Le choix nourrit la motivation.
+- **Suivez son idée.** Si les dés à histoires deviennent un spectacle de marionnettes, laissez faire.
+- **Refaites les activités préférées.** Les enfants adorent refaire la même chose, et ils apprennent quelque chose de nouveau à chaque fois.
+- **Associez-les au temps d'écran.** Une courte activité après un programme est une routine facile à installer.
 
-Une version gratuite est disponible, et ses jeux pour enfants encouragent la créativité et les résultats d'apprentissage via un apprentissage ludique (OMS, 2019).
+L'ennui fait aussi partie du processus. Un peu de temps libre fait souvent naître les meilleures idées, comme nous l'expliquons dans notre article sur [les pauses d'écran chez les enfants](/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents). Envie d'un défi pour toute la famille ? Essayez notre [défi sans écran](/tools/detox-challenge).
 
-### 9\. Prodigy Math – Apprentissage personnalisé par le jeu
+**Sécurité :** surveillez toujours les jeux d'eau, et gardez les petits objets comme les pièces hors de portée des enfants de moins de 3 ans.
 
-Application d'apprentissage gamifiée axée sur les compétences en mathématiques et les principes du Common Core, Prodigy transforme les leçons en aventures. Les enseignants peuvent créer des exercices et suivre les progrès des élèves, tandis que les enfants profitent d'une approche ludique et efficace de l'apprentissage. Elle permet le suivi des progrès des élèves en temps réel pour les élèves du primaire, disponible sur iOS et Android (JAMA Pediatrics, 2021).
+## À essayer hors écran
 
-![Applications éducatives pour enfants](/media/articles/10-screen-free-educational-apps-kids-will-actually-enjoy/image-22ea925e.webp)
+Choisissez une carte de cette liste ce soir et essayez-la pendant 15 minutes.
 
-### 10\. Highlights Monster Day – Élever des enfants avec empathie
+1. Lisez la liste avec votre enfant et laissez-le choisir une activité.
+2. Rassemblez ensemble ce qu'il faut. Fouiller la maison fait partie du jeu.
+3. Jouez 15 minutes en suivant les idées de votre enfant.
+4. À la fin, demandez : « Quel a été le meilleur moment ? » et notez-le.
 
-Cette application combine des jeux éducatifs avec l'apprentissage émotionnel. Conçue pour les enfants de 3 à 6 ans, elle encourage des objectifs d'apprentissage tels que l'empathie et la résolution de problèmes de manière amusante et engageante. Approuvée par des experts en éducation, elle aide à élever des enfants dans un environnement éducatif équilibré qui favorise la gentillesse en même temps que les connaissances (Common Sense Media, 2023).
+**Durée :** 15 minutes. **Âges :** de 3 à 12 ans. **Matériel :** seulement ce qu'indique la carte choisie.
 
-## Choisir les bonnes applications en fonction du style d'apprentissage de votre enfant
+Imprimez les cartes d'activités et une planche d'autocollants à colorier pour marquer chaque activité essayée, depuis nos [ressources à imprimer](/printables).
 
-Chaque enfant apprend différemment, donc les bonnes applications doivent correspondre au rythme d'apprentissage, à la curiosité et à la personnalité de l'enfant. Selon l'American Academy of Pediatrics (AAP, 2022) et Common Sense Media (2024), les meilleurs outils numériques sont ceux qui maintiennent les enfants activement impliqués plutôt que de les laisser regarder passivement.
+## Sources
 
-Les spécialistes de l'apprentissage soulignent que les applications les plus efficaces rendent l'apprentissage pratique, créatif et réfléchi. Les meilleures couvrent divers sujets tels que la lecture et les mathématiques, l'apprentissage des langues et les sciences, aidant les enfants à rester curieux tout en développant des compétences dans plusieurs domaines.
-
-Des recherches publiées dans JAMA Pediatrics (2021) et des rapports de l'Organisation mondiale de la Santé (OMS, 2019) montrent que les élèves peuvent également bénéficier grandement de programmes éducatifs ludiques qui renforcent l'apprentissage au-delà des frontières de la classe.
-
-Les enseignants peuvent utiliser ces outils pour surveiller les progrès des élèves, soutenir un enseignement personnalisé et guider les apprenants vers l'atteinte des objectifs d'apprentissage conformes aux standards du Common Core. Cette approche encourage la croissance par l'engagement et le retour d'information, plutôt que la dépendance aux écrans.
-
-## Conclusion : Rendez le temps d'écran significatif
-
-En fin de compte, les applications éducatives sans écran aident les enfants à explorer et à apprendre de manière ludique et engageante, en alliant le meilleur de la technologie au jeu dans le monde réel. Comme l'insistent l'Organisation mondiale de la Santé (OMS, 2019) et l'American Academy of Pediatrics (AAP, 2022), la qualité compte plus que la quantité — l'apprentissage interactif doit inspirer la créativité, et non le visionnage passif.
-
-Les meilleures applications éducatives sont celles qui captivent vraiment mes enfants, encourageant la curiosité et la confiance plutôt que la distraction. Beaucoup de ces applications sont gratuites, disponibles via l'App Store, et soutiennent naturellement l'apprentissage de votre enfant — que ce soit à la maison, en déplacement ou lors des routines du coucher (Common Sense Media, 2024).
-
-**Ressources :**
-
-- American Academy of Pediatrics (AAP). (2016, reaffirmed 2022). Media and young minds; Media use in school-aged children and adolescents. Pediatrics, 138(5). https://doi.org/10.1542/peds.2016-2591
-- Strasburger, V. C., Hogan, M. J., Mulligan, D. A., Ameenuddin, N., Christakis, D. A., Cross, C., … & Media Committee, American Academy of Pediatrics. (2013). Children, adolescents, and the media. Pediatrics, 132(5), 958–961. https://doi.org/10.1542/peds.2013-2656
-- World Health Organization (OMS). (2019). Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age. Geneva: World Health Organization. https://www.who.int/publications/i/item/9789241550536
-- Madigan, S., Browne, D., Racine, N., Mori, C., & Tough, S. (2023). Association between screen time at age 1 year and communication and problem-solving developmental delays at ages 2 and 4 years. JAMA Pediatrics, 177(8), 808–815. https://doi.org/10.1001/jamapediatrics.2023.2008
-- Common Sense Media. (2021). The Common Sense census: Media use by tweens and teens, 2021. San Francisco, CA: Common Sense Media. https://www.commonsensemedia.org/research
-- Mayo Clinic Health System. (n.d.). Children and screen time: How to guide your child. Mayo Clinic Health System. Retrieved 2024, from https://www.mayoclinichealthsystem.org
+[^1]: Yogman M, Garner A, Hutchinson J, Hirsh-Pasek K, Golinkoff RM, AAP Committee on Psychosocial Aspects of Child and Family Health, Council on Communications and Media (2018). The Power of Play: A Pediatric Role in Enhancing Development in Young Children. Pediatrics, 142(3). https://doi.org/10.1542/peds.2018-2058
