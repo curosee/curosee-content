@@ -1,148 +1,124 @@
 ---
 translationKey: irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant
-title: "Irritabilité et écran : Quel est l’impact des écrans sur un jeune enfant ?"
-description: Existe-t-il une corrélation entre irritabilité et écran? Une question que beaucoup de parents se posent actuellement.
+title: "Pourquoi mon enfant est-il si irritable après les écrans\_? Éteindre sans crise"
+description: "Arrêter un écran, c'est quitter un plaisir en plein élan\_: beaucoup d'enfants protestent. Un avertissement, une fin claire et un atterrissage calme aident."
 date: "2023-12-06"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
-image: /media/articles/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant/cover.webp
-imageAlt: "Irritabilité et écran : Quel est l’impact des écrans sur un jeune enfant ?"
+image: /media/articles/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant/boy-looking-at-laptop.webp
+imageAlt: Un garçon au visage sérieux regarde attentivement l'écran d'un ordinateur portable, à la maison.
 imageCredit: Thomas Park / Unsplash
-sourceLocale: fr
+faq:
+  - q: "Faut-il prévenir avant la fin du temps d'écran\_?"
+    a: "Oui, et de façon concrète. «\_Encore deux minutes\_» ne veut pas dire grand-chose pour un jeune enfant. «\_Quand cet épisode est fini, on éteint\_» ou un minuteur visuel fonctionnent mieux. Une étude auprès de familles d'enfants de 1 à 5 ans a montré que les fins marquées par le contenu lui-même, comme la fin d'un épisode, se passaient mieux que les arrêts imposés en plein milieu."
+  - q: "Peut-on utiliser une tablette pour calmer une colère\_?"
+    a: De temps en temps, c'est compréhensible, surtout dans une salle d'attente ou pendant un long trajet. Comme habitude, cela peut ne pas aider. Une étude chez des enfants de 3 à 5 ans a trouvé que l'usage fréquent d'un appareil pour calmer un enfant contrarié était associé à plus de réactivité émotionnelle quelques mois plus tard, surtout chez les garçons. Les enfants ont aussi besoin de s'entraîner à se calmer avec une personne.
+  - q: "Faut-il supprimer complètement les écrans\_?"
+    a: "En général, non. Interdire les écrans déplace souvent le conflit ailleurs. Des routines claires et prévisibles marchent mieux\_: des horaires fixes, une fin connue, la lecture automatique désactivée et une activité calme après. Si les conflits à l'extinction sont quotidiens et intenses, simplifiez un temps, par exemple un seul moment d'écran prévu par jour, puis réélargissez."
+seo:
+  title: "Irritable après les écrans\_? Éteindre sans crise"
+sourceLocale: en
 translation:
-  status: source
+  status: machine
+  sourceHash: 112a7d03338fb62a
 draft: false
 legacy:
   wpId: 505
   wpUrl: https://cms.curosee.com/articles/screen-exposure/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant/
 ---
 
-Existe-t-il une corrélation entre irritabilité et écran? Une question que beaucoup de parents se posent actuellement. La montée en flèche de l’exposition des petits enfants aux écrans suscite une inquiétude grandissante parmi les adultes, les éducateurs et les acteurs du domaine médical. Dans notre monde actuel, les écrans sont partout et la question de leur influence sur l’évolution et le développement des enfants fait l’objet de nombreuses recherches et discussions animées.
+Beaucoup d'enfants se fâchent ou pleurent quand l'écran s'éteint, parce qu'on les arrache à quelque chose d'agréable en plein milieu. C'est normal et ce n'est pas le signe d'un problème. Un avertissement clair, un point d'arrêt naturel et une activité « d'atterrissage » calme rendent l'extinction bien plus facile dans la plupart des familles.
 
-## Une exposition croissante des enfants aux écrans
+## À retenir
 
-Les enfants d’aujourd’hui sont exposés aux écrans dès leur plus jeune âge. Que ce soit à la maison, à l’école ou même dans les lieux publics, les écrans font partie intégrante de leur environnement quotidien.
+- Protester à l'extinction est courant : arrêter une chose agréable est difficile, surtout pour les jeunes enfants.
+- Les fins données par le contenu, comme la fin d'un épisode, se passent souvent mieux qu'un « on éteint maintenant » soudain.
+- Une routine courte et prévisible avant, pendant et après l'écran évite beaucoup de crises.
+- En pleine crise, restez calme, tenez la limite et aidez votre enfant à s'apaiser ; les explications viendront plus tard.
+- Calmer un enfant avec un appareil de temps en temps se comprend, mais en habitude cela peut freiner l'apprentissage du retour au calme.
 
-## Les effets de l’exposition aux écrans sur les jeunes enfants
+## Pourquoi est-il si difficile pour un enfant d'arrêter un écran ?
 
-Selon une étude menée par John S. Hutton et ses collègues, l’utilisation des écrans par les jeunes enfants est associée à des modifications de l’intégrité de la matière blanche du cerveau, affectant les compétences linguistiques et de littératie[^1]. Cette recherche souligne l’importance de surveiller et de limiter l’utilisation des écrans chez les jeunes enfants pour préserver leur développement cérébral. Les effets néfastes sur leur santé physique sont aussi multiples et ne sont pas négligeables.
+Séries, jeux et vidéos sont conçus pour qu'on continue. La lecture automatique, le suspense et « encore un niveau » font qu'il y a rarement un bon moment pour s'arrêter.
 
-## Les statistiques de l’exposition aux écrans chez les jeunes enfants
+Pour un enfant, devoir s'arrêter en plein élan peut ressembler à une perte. Des chercheurs qui ont suivi des familles d'enfants de 1 à 5 ans ont constaté que l'extinction était souvent pénible. Les transitions se passaient mieux quand la technologie elle-même offrait un point d'arrêt, comme la fin d'un épisode, que quand un parent intervenait en plein milieu.[^1]
 
-Les enfants de 3 à 5 ans passent en moyenne plusieurs heures par jour devant les écrans. Cela a des implications potentielles sur leur développement cognitif et comportemental.
+La fatigue, la faim et ce qui vient ensuite comptent aussi. Éteindre un dessin animé pour aller au lit est plus dur que pour aller au parc.
 
-## Les risques pour les jeunes enfants face aux écrans
+## Que dire avant, pendant et après l'écran ?
 
-L’exposition excessive aux écrans peut entraîner divers risques pour les jeunes enfants, notamment des troubles du sommeil, des problèmes de concentration et une augmentation de l’irritabilité. Les enfants qui passent beaucoup de temps devant les tablettes et autres appareils subissent aussi les effets négatifs de la sédentarité.
+Une routine courte, utilisée de la même façon chaque jour, fait une grande partie du travail à votre place.
 
-## Les effets néfastes des écrans sur le développement du cerveau
+**Avant de commencer**
 
-Les recherches montrent que l’exposition excessive aux écrans peut altérer le développement du cerveau des jeunes enfants. Leur capacité à apprendre et à développer des compétences sociales et émotionnelles est alors affectée[^2].
+- Fixez la fin ensemble : « Tu peux regarder deux épisodes, ensuite c'est l'heure du bain. »
+- Demandez à votre enfant de le répéter : « Alors, qu'est-ce qui se passe après deux épisodes ? »
+- Dites ce qui vient après, et faites-en quelque chose d'attendu.
 
-## Les conséquences d’une surexposition aux écrans chez les jeunes enfants
+**Vers la fin**
 
-L’utilisation excessive des écrans est associée à divers problèmes de santé chez les jeunes enfants, y compris l’obésité, les troubles de la vision et les problèmes de comportement[^3].
+- Prévenez en lien avec le contenu : « C'est le dernier épisode. Quand il est fini, on éteint. »
+- Asseyez-vous à côté pour les dernières minutes, pour être là au moment de la fin.
+- Nommez l'émotion à l'avance : « C'est dur d'arrêter quand c'est bien. Je comprends. »
 
-## Les effets de la lumière bleue
+**À la fin**
 
-La lumière bleue émise par les écrans risque de perturber le sommeil des jeunes enfants et contribuer à l’augmentation de l’irritabilité[^1]. L’exposition avant le coucher est la plus néfaste.
+- Laissez votre enfant appuyer lui-même sur « éteindre ». Avoir un rôle lui donne un peu de contrôle.
+- Enchaînez tout de suite : « On éteint. Qui arrive à la salle de bain à cloche-pied ? »
+- Félicitez l'effort, pas seulement le résultat : « C'était difficile d'arrêter, et tu l'as fait. »
 
-## Quel est le lien entre irritabilité et écran chez les enfants ?
+Avec les plus grands, fixez les règles ensemble et écrivez-les. Notre article sur [les règles d'écran en famille](/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants) et l'[outil de plan média](/tools/media-plan) peuvent vous aider.
 
-L’irritabilité chez les jeunes enfants est susceptible d’être exacerbée par une utilisation excessive des écrans. Leur humeur et leur comportement en seront les premiers affectés.
+## Que faire en pleine crise ?
 
-## Irritabilité et jeux vidéo
+Quand votre enfant est déjà bouleversé, la partie de son cerveau qui réfléchit est momentanément débordée. Les longues explications ne passent pas.
 
-Les jeux vidéo, en particulier ceux qui sont violents ou très stimulants, peuvent augmenter les niveaux d’irritabilité chez les jeunes enfants. Il appartient aux parents de surveiller la nature de ces jeux.
+1. **Restez calme et proche.** Baissez la voix et mettez-vous à sa hauteur.
+2. **Tenez la limite, avec douceur.** « Je sais que tu es en colère. L'écran, c'est fini pour aujourd'hui. »
+3. **Nommez l'émotion.** « Tu avais vraiment envie de voir la suite. »
+4. **Offrez du réconfort, pas un débat.** Un câlin, un verre d'eau, ou simplement rester assis ensemble.
+5. **Parlez-en plus tard.** Une fois tout le monde calme, demandez : « Qu'est-ce qui t'aiderait à arrêter plus facilement la prochaine fois ? »
 
-## Irritabilité et troubles du sommeil
+Évitez de rendre l'écran pour faire cesser les pleurs : cela apprend qu'une grosse protestation fonctionne. Notre article sur [parler des écrans sans se disputer](/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans) propose d'autres phrases.
 
-L’exposition aux écrans avant l’heure du coucher peut perturber le sommeil des jeunes enfants. Cela va contribuer à leur irritabilité et à d’autres troubles.
+**Et calmer un enfant avec un appareil ?** Une étude auprès de 422 familles d'enfants de 3 à 5 ans a montré que l'usage fréquent d'appareils mobiles pour calmer un enfant contrarié était associé à plus de réactivité émotionnelle quelques mois plus tard, surtout chez les garçons.[^2] Selon les auteurs, cela pourrait priver l'enfant d'occasions de s'entraîner à d'autres façons de se calmer. L'AAP encourage aussi à aider les jeunes enfants à se calmer sans appareil.[^3][^4]
 
-## Quand faut-il s’inquiéter ?
+## Comment trouver des points d'arrêt naturels ?
 
-Il est important pour les parents de surveiller l’utilisation des écrans par leurs enfants et de rechercher des signes d’utilisation excessive, auxquels ils doivent être très attentifs.
+Vous pouvez faire en sorte que l'écran vous aide à finir à l'heure.
 
-## Les signes d’un usage abusif des écrans chez les jeunes enfants
+- **Désactivez la lecture automatique** dans les applis de vidéo et de streaming, pour qu'un épisode n'enchaîne pas sur le suivant.
+- **Choisissez des contenus avec une vraie fin :** un épisode, un court film, un jeu à niveaux courts.
+- **Évitez les fils sans fin** pour les jeunes enfants : ils n'offrent jamais d'endroit où s'arrêter.
+- **Utilisez un minuteur visuel** que votre enfant peut voir, plutôt que celui de votre téléphone.
+- **Placez l'écran avant un moment agréable,** comme le goûter ou le jeu dehors, plutôt qu'avant le coucher ou les devoirs.
 
-Les signes d’utilisation excessive des écrans, tels que le temps passé devant les écrans, les changements de comportement et les troubles du sommeil, devraient alerter les adultes.
+## Quand demander de l'aide
 
-## Les recommandations des experts concernant une bonne utilisation des écrans pour les jeunes enfants
+La plupart des protestations s'apaisent avec le temps et une routine stable. Parlez-en à votre médecin ou à un professionnel de l'enfance si :
 
-Les experts recommandent de limiter le temps passé devant les écrans pour les jeunes enfants et de s’assurer qu’ils sont exposés à du contenu éducatif et approprié à leur âge[^5].
+- les crises sont fréquentes, très intenses ou surviennent dans beaucoup de situations, pas seulement avec les écrans ;
+- votre enfant se fait mal ou blesse les autres pendant ses colères ;
+- vous remarquez des difficultés de sommeil, d'alimentation, à l'école ou avec les amis ;
+- vous vous sentez dépassé.
 
-### Quelles recommandations pour les 0 à 9 ans ?
+Si vous craignez que l'usage des écrans soit devenu difficile à contrôler, notre article sur [l'usage problématique des écrans](/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse) explique les signes et les prochaines étapes.
 
-Concrètement, il est recommandé pour les parents de jeunes enfants d’éviter complètement l’utilisation des écrans pour avant l’âge de 3 ans. Entre 3 et 6 ans, une utilisation très restreinte et ponctuelle peut être tolérée, bien qu’il soit préférable de s’abstenir totalement. Pour les enfants de 6 à 9 ans, le temps passé devant les écrans devrait être limité à une heure par jour, principalement à des fins éducatives et toujours sous la surveillance d’un adulte.
+## À essayer hors écran
 
-### Une exposition sous surveillance de 9 à 18 ans
+**Le rituel « d'atterrissage » de 10 minutes** (10 minutes, de 2 à 10 ans, il faut un minuteur et un goûter ou un peu d'espace pour bouger)
 
-Les enfants de 9 à 12 ans peuvent avoir accès à des contenus éducatifs sur écran, sans connexion internet, et doivent toujours être accompagnés d’un adulte. De 12 à 16 ans, une utilisation contrôlée d’Internet est autorisée, avec un suivi adulte. Enfin, pour les adolescents de 16 à 18 ans, une plus grande liberté d’accès à internet peut être accordée, à condition que l’utilisation soit dans un but éducatif et informatif, et une surveillance adulte constante n’est plus indispensable.
+1. Avant d'allumer, fixez ensemble la fin et réglez un minuteur visuel.
+2. Quand il sonne, votre enfant appuie sur « éteindre ».
+3. Passez directement à l'atterrissage : un petit goûter à table ou un jeu de mouvement rapide, comme « marcher comme des animaux » à travers la pièce.
+4. Passez ces 10 minutes ensemble, sans téléphone, et discutez de ce qu'il a regardé ou joué.
 
-## Le danger des écrans pris à la légère
+Fiche à imprimer : des cartes de poche « poser une limite avec calme » pour les parents arrivent bientôt dans les fiches à imprimer de CuroSee. En attendant, notez vos trois phrases préférées de cet article sur un post-it près de la télé.
 
-Il ne faut pas sous-estimer l’impact des écrans sur le développement des jeunes enfants. Les parents ont le devoir de prendre les mesures névessaires pour préserver le bien-être de leurs petits.
+Cet article est une information générale, pas un avis médical. Si vous êtes inquiet pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
-## Comment protéger les jeunes enfants d’un usage excessif des écrans ?
-
-Les parents peuvent protéger leurs enfants en établissant des limites claires sur le temps d’exposition aux écrans. Ils peuvent, par exemple, encourager et promouvoir les activités hors écran. Parallèlement, il leur est recommandé de surveiller le contenu auquel leurs petits sont exposés.
-
-## Les conseils pour limiter le temps passé devant les écrans chez les enfants
-
-Les adultes peuvent restreindre le temps passé devant les écrans en établissant des routines. Pour ce faire, ils peuvent encourager les jeux et activités physiques. De plus en plus de parents s’efforcent de passer du temps de qualité en famille sans écrans.
-
-## Les alternatives aux écrans pour les jeunes enfants
-
-Il existe de nombreuses alternatives aux écrans pour les jeunes enfants. Vous avez les jeux de société, les activités artistiques, le sport et les sorties en plein air.
-
-## Comment aider les parents face aux effets de l’exposition de leurs enfants devant les écrans ?
-
-Les parents peuvent chercher des ressources et des conseils pour gérer le temps d’écran de leurs enfants et minimiser les effets négatifs de l’exposition aux écrans.
-
-## Les ressources disponibles pour les parents concernant la gestion du temps devant les écrans
-
-Il existe de nombreuses ressources en ligne et imprimées disponibles pour aider les parents à mieux gérer le temps d’écran de leurs enfants et à promouvoir des habitudes saines.
-
-## Les solutions pour accompagner les parents quand leur enfant passe trop de temps devant les écrans
-
-Les professionnels de la santé et les éducateurs peuvent jouer un rôle clé en fournissant un soutien et des conseils aux parents concernant la gestion de l’utilisation des écrans par leurs enfants.
-
-## Rappeler l’importance de l’activité physique
-
-L’activité physique est primordiale pour le développement des jeunes enfants. Elle peut également aider à contrebalancer les effets négatifs de la surexposition aux écrans.
-
-## Quels sont les risques d’une dépendance aux écrans chez les jeunes enfants ?
-
-La dépendance aux écrans peut avoir des conséquences graves sur la santé et le développement des jeunes enfants, comme la prise de poids. Ils peuvent aussi devenir plus anxieux. Une attitude passive face au monde est aussi à craindre, en particulier chez les adolescents.
-
-## Les autres conséquences d’une dépendance aux écrans chez les jeunes enfants
-
-En plus de causer des problèmes de santé physique et mental, la dépendance aux écrans risque aussi d’entraîner des difficultés d’apprentissage et impacter sur les résultats académiques des enfants. Les difficultés relationnelles ne sont pas non plus à écarter.
-
-## Les mesures à prendre pour éviter cette addiction aux écrans
-
-Les parents peuvent prendre diverses mesures pour éviter la dépendance aux écrans chez leurs enfants. Cela passe par la mise en place de restrictions claires, la conscientisation aux conséquences néfastes de cette surexposition. Les adultes doivent également servir de modèle, en évitant, par exemple, d’être suspendu à leurs smartphones à longueur de journée.
-
-## Attention aux fausses bonnes réponses
-
-Il est important de ne pas se laisser tromper par des solutions faciles. Il ne faut pas non plus s’engager activement à limiter l’exposition des enfants aux écrans. Il faudrait promouvoir un bon usage de ces appareils et trouver un bon équilibre entre temps d’écran et les autres activités. Attention de ne pas diaboliser les écrans. Il est aussi utile d’encourager les activités saines.
-
-### En conclusion,
-
-L’impact des écrans sur le développement des jeunes enfants est un sujet complexe et multifacette. Il est important pour les parents, les éducateurs et les professionnels de la santé de travailler ensemble pour comprendre cet impact et prendre des mesures pour protéger les jeunes enfants face aux risques associés à une exposition excessive aux écrans.
-
-**Disclaimer**
-
-Cet article est basé sur des recherches scientifiques et vise à fournir des informations précises et à jour. Cependant, il ne remplace pas les conseils professionnels et doit être utilisé comme guide plutôt que comme prescription.
-
-## Sources
-
-- [Les effets de l’exposition aux écrans sur le comportement des enfants](https://www.sciencedirect.com/science/article/abs/pii/S0140197119300145)
-
-[^1]: [Associations Between Screen-Based Media Use and Brain White Matter Integrity in Preschool-Aged Children](https://doi.org/10.1001/jamapediatrics.2019.3869)
-
-[^2]: [Les écrans et le développement cognitif chez les enfants](https://pediatrics.aappublications.org/content/138/5/e20162591)
-
-[^3]: [L’utilisation des écrans et les compétences sociales chez les enfants](https://www.jahonline.org/article/S1054-139X\(18\)30053-3/fulltext)
-
-[^5]: [Recommandations pour une utilisation saine des écrans chez les enfants](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more)
+[^1]: Hiniker A, Suh H, Cao S, Kientz JA (2016). Screen Time Tantrums: How Families Manage Screen Media Experiences for Toddlers and Preschoolers. *Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems*, 648-660. https://doi.org/10.1145/2858036.2858278
+[^2]: Radesky JS, Kaciroti N, Weeks HM, Schaller A, Miller AL (2023). Longitudinal Associations Between Use of Mobile Devices for Calming and Emotional Reactivity and Executive Functioning in Children Aged 3 to 5 Years. *JAMA Pediatrics*, 177(1), 62-70. https://doi.org/10.1001/jamapediatrics.2022.4793
+[^3]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
+[^4]: American Academy of Pediatrics (2026). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media. https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/
