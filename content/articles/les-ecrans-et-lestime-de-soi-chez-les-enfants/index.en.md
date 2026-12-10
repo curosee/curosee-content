@@ -92,7 +92,7 @@ Talk to your doctor or a mental health professional soon if your child:
 
 If you are worried about your child's safety, act straight away. If someone is in immediate danger, call your local emergency number now. You can find a free, confidential helpline in your country at [Find A Helpline](https://findahelpline.com).
 
-Worries can also show up as stress or anxiety. Our [article on screens and anxiety](/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes) and our article on [social media and stress](/articles/les-reseaux-sociaux-pour-le-maintien-du-lien-social-ou-source-de-stress) can help.
+Worries can also show up as stress or anxiety. Our [article on screens and anxiety](/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes) and our article on [social media and stress](/articles/stress-et-reseaux-sociaux-un-lien-complexe) can help.
 
 ## Try this offline
 

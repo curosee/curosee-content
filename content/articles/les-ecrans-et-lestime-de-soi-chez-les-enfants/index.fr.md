@@ -20,7 +20,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: edabc1ccc2a685aa
+  sourceHash: d07cfbba9c4b8131
 draft: true
 draftReason: "Rewritten mental-health piece (body image). Publish after a human or owner review of the English source and of each translation (AGENTS.md publishing rule for health pieces)."
 legacy:
@@ -93,7 +93,7 @@ Parlez rapidement à votre médecin ou à un professionnel de la santé mentale 
 
 Si vous craignez pour la sécurité de votre enfant, agissez tout de suite. Si quelqu'un est en danger immédiat, appelez tout de suite le numéro d'urgence local. Vous pouvez trouver une ligne d'écoute gratuite et confidentielle dans votre pays sur [Find A Helpline](https://findahelpline.com).
 
-Les soucis peuvent aussi prendre la forme de stress ou d'anxiété. Notre [article sur les écrans et l'anxiété](/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes) et notre article sur [les réseaux sociaux et le stress](/articles/les-reseaux-sociaux-pour-le-maintien-du-lien-social-ou-source-de-stress) peuvent aider.
+Les soucis peuvent aussi prendre la forme de stress ou d'anxiété. Notre [article sur les écrans et l'anxiété](/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes) et notre article sur [les réseaux sociaux et le stress](/articles/stress-et-reseaux-sociaux-un-lien-complexe) peuvent aider.
 
 ## À essayer hors écran
 

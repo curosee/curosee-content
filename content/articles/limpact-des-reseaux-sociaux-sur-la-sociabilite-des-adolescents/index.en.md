@@ -55,13 +55,13 @@ The National Academies (2024) concluded there is not enough evidence to say soci
 
 ## How can it hurt?
 
-- **Comparison.** Social media can encourage unhealthy comparisons with others.[^2] Our article on [social media, body image and self-esteem](/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants) has practical steps.
-- **Exclusion and conflict.** Seeing photos of a party you were not invited to, or being left out of a group chat, can hurt. So can mean comments. Read more about the [risks of social media and online bullying](/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants).
+- **Comparison.** Social media can encourage unhealthy comparisons with others.[^2]
+- **Exclusion and conflict.** Seeing photos of a party you were not invited to, or being left out of a group chat, can hurt. So can mean comments.
 - **Time.** Social media can take time that could go to sleep, exercise, studying or other activities.[^2]
 
 A large UK study followed more than 17,000 young people aged 10 to 21. At certain ages, higher social media use predicted lower life satisfaction a year later: around 11 to 13 for girls and 14 to 15 for boys, and again around 19 for both. It also worked the other way: lower life satisfaction predicted more social media use later.[^4] These findings are based on self-reports and show patterns, not certain cause.
 
-Many families notice that the pressure to keep up can be intense, a feeling often called FOMO (fear of missing out). Our article on [social media and stress](/articles/les-reseaux-sociaux-pour-le-maintien-du-lien-social-ou-source-de-stress) looks at it in more detail.
+Many families notice that the pressure to keep up can be intense, a feeling often called FOMO (fear of missing out). Our article on [social media and stress](/articles/stress-et-reseaux-sociaux-un-lien-complexe) looks at it in more detail.
 
 ## Is chatting better than scrolling?
 

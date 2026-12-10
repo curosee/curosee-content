@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 01eb197523ea908b
+  sourceHash: 19b5b126a8bdfabf
 draft: false
 legacy:
   wpId: 798
@@ -42,7 +42,7 @@ Pour beaucoup d'enfants, oui. Les amis se retrouvent dans un jeu après l'école
 
 Une revue très citée de Granic et ses collègues (2014) a avancé que la recherche s'était surtout intéressée aux méfaits et qu'un regard plus équilibré était nécessaire. Les auteurs notaient que les jeux sont devenus « de plus en plus complexes, variés, réalistes et sociaux », et résumaient les premiers indices de bénéfices, y compris sociaux.[^1] Ils précisaient aussi que d'autres recherches étaient nécessaires. Les jeux ne sont ni bons ni mauvais en eux-mêmes. C'est la façon de jouer, avec qui et combien de temps, qui fait la différence.
 
-Si vous craignez que le jeu soit devenu difficile à arrêter, notre article sur [les jeux en ligne et les relations familiales](/articles/dependance-aux-jeux-en-ligne-et-relations-familiales) traite de l'usage problématique. Cet article parle du côté convivial du jeu.
+Cet article parle du côté convivial du jeu, pas du jeu devenu difficile à arrêter.
 
 ## Seul, en ligne ou sur le canapé : quelle différence ?
 
@@ -63,8 +63,6 @@ Les chats vocaux et écrits sont l'endroit où l'amitié et les risques se renco
 - **Gardez les informations personnelles pour soi.** Pas de nom complet, d'école, d'adresse, de photos ni de mots de passe.
 - **Couper le son, bloquer, signaler.** Entraînez-vous ensemble pour que votre enfant sache le faire vite.
 - **Convenez du moment où il doit vous prévenir.** Si quelqu'un est méchant, pose des questions personnelles, propose des cadeaux ou de la monnaie virtuelle, ou veut passer sur une appli privée, votre enfant vous le dit. Promettez-lui que vous en parler ne lui fera pas perdre le jeu.
-
-Pour en savoir plus, lisez notre article sur [le cyberharcèlement et les autres risques](/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants).
 
 ## Que puis-je demander à mon joueur ?
 

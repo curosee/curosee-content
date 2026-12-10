@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 13e6a2d96b2d5762
+  sourceHash: 05fb806b7aa06e2c
 draft: false
 legacy:
   wpId: 598
@@ -40,7 +40,7 @@ legacy:
 
 ## صفحه‌نمایش به یادگیری کمک می‌کند یا آسیب می‌زند؟
 
-هر دو، بسته به نحوهٔ استفاده. صفحه‌نمایش وقتی هدفی روشن دارد می‌تواند کمک کند: معلمی که برای توضیح یک ایده ویدیو نشان می‌دهد، تمرین با بازخورد فوری، یا ابزارهایی مثل تبدیل متن به گفتار که به برخی کودکانِ دارای دشواری خواندن کمک می‌کنند. مقالهٔ ما دربارهٔ [صفحه‌نمایش و اختلال‌های یادگیری](/articles/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants) این موضوع را بیشتر بررسی می‌کند.
+هر دو، بسته به نحوهٔ استفاده. صفحه‌نمایش وقتی هدفی روشن دارد می‌تواند کمک کند: معلمی که برای توضیح یک ایده ویدیو نشان می‌دهد، تمرین با بازخورد فوری، یا ابزارهایی مثل تبدیل متن به گفتار که به برخی کودکانِ دارای دشواری خواندن کمک می‌کنند.
 
 صفحه‌نمایش وقتی حواس را پرت کند آسیب می‌زند. گزارش ۲۰۲۳ یونسکو، *فناوری در آموزش: ابزاری با شرایط چه کسی؟*، نتیجه گرفت که «شواهد محکم اندکی دربارهٔ ارزش افزودهٔ فناوری دیجیتال در آموزش» وجود دارد. این گزارش افزود که ارزیابی‌های بزرگ بین‌المللی مانند PISA «از پیوندی منفی میان استفادهٔ بیش از حد از فناوری اطلاعات و ارتباطات و عملکرد دانش‌آموزان حکایت دارند».[^1]
 
@@ -100,6 +100,6 @@ legacy:
 
 [^3]: Goodyear VA, Randhawa A, Adab P, et al. (2025). School phone policies and their association with mental wellbeing, phone use, and social media use (SMART Schools): a cross-sectional observational study. *The Lancet Regional Health - Europe*, 51, 101211. https://doi.org/10.1016/j.lanepe.2025.101211
 
-[^4]: Canadian Paediatric Society, Digital Health Task Force (2019). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-417. https://doi.org/10.1093/pch/pxz095
+[^4]: Canadian Paediatric Society, Digital Health Task Force (2019). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-408. https://doi.org/10.1093/pch/pxz095
 
 [^5]: Delgado P, Vargas C, Ackerman R, Salmerón L (2018). Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension. *Educational Research Review*, 25, 23-38. https://doi.org/10.1016/j.edurev.2018.09.003

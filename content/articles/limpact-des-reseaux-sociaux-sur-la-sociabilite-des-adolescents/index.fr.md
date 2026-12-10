@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 0ac4fbe47f1a54db
+  sourceHash: 4944b19d080ee941
 draft: false
 legacy:
   wpId: 744
@@ -56,13 +56,13 @@ Les Académies nationales (2024) ont conclu qu'il n'y a pas assez de preuves pou
 
 ## Comment peuvent-ils faire du mal ?
 
-- **La comparaison.** Les réseaux sociaux peuvent encourager des comparaisons malsaines avec les autres.[^2] Notre article sur [les réseaux sociaux, l'image du corps et l'estime de soi](/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants) propose des pistes concrètes.
-- **L'exclusion et les conflits.** Voir les photos d'une fête où l'on n'était pas invité, ou être exclu d'une conversation de groupe, peut faire mal. Les commentaires méchants aussi. Pour en savoir plus, lisez notre article sur [les risques des réseaux sociaux et le cyberharcèlement](/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants).
+- **La comparaison.** Les réseaux sociaux peuvent encourager des comparaisons malsaines avec les autres.[^2]
+- **L'exclusion et les conflits.** Voir les photos d'une fête où l'on n'était pas invité, ou être exclu d'une conversation de groupe, peut faire mal. Les commentaires méchants aussi.
 - **Le temps.** Les réseaux sociaux peuvent prendre du temps qui pourrait aller au sommeil, au sport, aux études ou à d'autres activités.[^2]
 
 Une grande étude britannique a suivi plus de 17 000 jeunes de 10 à 21 ans. À certains âges, un usage plus important des réseaux sociaux prédisait une satisfaction de vie plus faible un an plus tard : vers 11-13 ans pour les filles et 14-15 ans pour les garçons, puis de nouveau vers 19 ans pour les deux. L'inverse était vrai aussi : une satisfaction de vie plus faible prédisait plus d'usage des réseaux sociaux ensuite.[^4] Ces résultats reposent sur ce que les jeunes déclarent eux-mêmes et montrent des tendances, pas une cause certaine.
 
-Beaucoup de familles remarquent que la pression de rester dans le coup peut être forte, un sentiment souvent appelé FOMO (la peur de rater quelque chose). Notre article sur [les réseaux sociaux et le stress](/articles/les-reseaux-sociaux-pour-le-maintien-du-lien-social-ou-source-de-stress) l'aborde plus en détail.
+Beaucoup de familles remarquent que la pression de rester dans le coup peut être forte, un sentiment souvent appelé FOMO (la peur de rater quelque chose). Notre article sur [les réseaux sociaux et le stress](/articles/stress-et-reseaux-sociaux-un-lien-complexe) l'aborde plus en détail.
 
 ## Discuter vaut-il mieux que faire défiler ?
 

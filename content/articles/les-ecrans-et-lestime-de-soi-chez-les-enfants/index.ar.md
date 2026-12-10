@@ -20,7 +20,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: edabc1ccc2a685aa
+  sourceHash: d07cfbba9c4b8131
 draft: true
 draftReason: "Rewritten mental-health piece (body image). Publish after a human or owner review of the English source and of each translation (AGENTS.md publishing rule for health pieces)."
 legacy:
@@ -93,7 +93,7 @@ legacy:
 
 إذا كنتم قلقين على سلامة طفلكم، فتصرّفوا فورًا. إذا كان أحدٌ في خطر مباشر، اتصلوا فورًا برقم الطوارئ المحلي. ويمكنكم العثور على خط مساعدة مجاني وسرّي في بلدكم عبر [Find A Helpline](https://findahelpline.com).
 
-قد يظهر القلق أيضًا على شكل توتر أو قلق نفسي. ويمكن أن يساعدكم [مقالنا عن الشاشات والقلق](/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes) ومقالنا عن [وسائل التواصل الاجتماعي والتوتر](/articles/les-reseaux-sociaux-pour-le-maintien-du-lien-social-ou-source-de-stress).
+قد يظهر القلق أيضًا على شكل توتر أو قلق نفسي. ويمكن أن يساعدكم [مقالنا عن الشاشات والقلق](/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes) ومقالنا عن [وسائل التواصل الاجتماعي والتوتر](/articles/stress-et-reseaux-sociaux-un-lien-complexe).
 
 ## جرّبوا هذا بعيدًا عن الشاشات
 

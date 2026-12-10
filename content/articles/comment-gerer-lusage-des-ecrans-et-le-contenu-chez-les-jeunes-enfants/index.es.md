@@ -19,8 +19,9 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: b5aed7d97617615c
-draft: false
+  sourceHash: c1ca8f6b8e20bcf4
+draft: true
+draftReason: "Rewritten piece with age guidance for ages 2 to 6 (WHO, AAP, French commission). Publish after a human review of the English source and of each locale, or after the owner approves machine translations for this piece in a PR (AGENTS.md rule for health and safety pieces)."
 legacy:
   wpId: 886
   wpUrl: https://cms.curosee.com/articles/parental-education/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants/
@@ -40,7 +41,7 @@ Los buenos videos y apps para niños pequeños son lentos, amables, pensados par
 
 Los tres grandes organismos dan respuestas distintas, porque miran preguntas distintas.
 
-- **OMS (2019):** de 2 a 4 años, no más de 1 hora al día sentados frente a una pantalla; cuanto menos, mejor. A partir de los 5, limitar las pantallas de ocio, sin una cifra concreta.[^2]
+- **OMS (2019):** de 2 a 4 años, no más de 1 hora al día sentados frente a una pantalla; cuanto menos, mejor.[^2] A partir de los 5, la OMS (2020) pide limitar las pantallas de ocio, sin una cifra concreta.[^6]
 - **Academia Estadounidense de Pediatría (AAP, 2026):** sin un límite de tiempo fijo. Se centra en la calidad del contenido, en ver juntos, en un plan familiar de medios y en dormitorios y comidas sin pantallas.[^4]
 - **Comisión de expertos francesa (2024):** desaconseja las pantallas antes de los 6 años o, al menos, un uso muy limitado, ocasional, con contenido de calidad educativa y acompañado por un adulto.[^3]
 
@@ -123,3 +124,5 @@ Imprime la [lista de revisión de contenidos](/printables) para tenerla junto a 
 [^4]: Munzer T, et al.; American Academy of Pediatrics (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. Resumen para familias (en inglés): https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 
 [^5]: American Academy of Pediatrics, Center of Excellence on Social Media and Youth Mental Health. The 5 Cs of Media Use. https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/5cs-of-media-use/
+
+[^6]: World Health Organization (2020). WHO guidelines on physical activity and sedentary behaviour. https://www.who.int/publications/i/item/9789240015128

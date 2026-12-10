@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 0ac4fbe47f1a54db
+  sourceHash: 4944b19d080ee941
 draft: false
 legacy:
   wpId: 744
@@ -56,13 +56,13 @@ Las Academias Nacionales (2024) concluyeron que no hay pruebas suficientes para 
 
 ## ¿Cómo pueden hacer daño?
 
-- **La comparación.** Las redes sociales pueden fomentar comparaciones poco sanas con los demás.[^2] Nuestro artículo sobre [redes sociales, imagen corporal y autoestima](/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants) tiene pasos prácticos.
-- **Exclusión y conflictos.** Ver fotos de una fiesta a la que no te invitaron, o quedarte fuera de un chat de grupo, puede doler. Los comentarios crueles también. Lee más sobre [los riesgos de las redes sociales y el ciberacoso](/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants).
+- **La comparación.** Las redes sociales pueden fomentar comparaciones poco sanas con los demás.[^2]
+- **Exclusión y conflictos.** Ver fotos de una fiesta a la que no te invitaron, o quedarte fuera de un chat de grupo, puede doler. Los comentarios crueles también.
 - **El tiempo.** Las redes sociales pueden quitar tiempo al sueño, el ejercicio, el estudio u otras actividades.[^2]
 
 Un gran estudio británico siguió a más de 17 000 jóvenes de 10 a 21 años. A ciertas edades, un mayor uso de redes sociales predecía una menor satisfacción con la vida un año después: hacia los 11-13 años en las chicas y los 14-15 en los chicos, y de nuevo hacia los 19 en ambos. También funcionaba al revés: una menor satisfacción con la vida predecía más uso de redes después.[^4] Estos resultados se basan en lo que los propios jóvenes contaron y muestran patrones, no una causa segura.
 
-Muchas familias notan que la presión por estar al día puede ser intensa, una sensación a menudo llamada FOMO (miedo a perderse algo). Nuestro artículo sobre [redes sociales y estrés](/articles/les-reseaux-sociaux-pour-le-maintien-du-lien-social-ou-source-de-stress) lo trata con más detalle.
+Muchas familias notan que la presión por estar al día puede ser intensa, una sensación a menudo llamada FOMO (miedo a perderse algo). Nuestro artículo sobre [redes sociales y estrés](/articles/stress-et-reseaux-sociaux-un-lien-complexe) lo trata con más detalle.
 
 ## ¿Chatear es mejor que desplazarse sin más?
 

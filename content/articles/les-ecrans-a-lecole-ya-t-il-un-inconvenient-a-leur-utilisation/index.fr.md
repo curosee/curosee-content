@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 13e6a2d96b2d5762
+  sourceHash: 05fb806b7aa06e2c
 draft: false
 legacy:
   wpId: 598
@@ -38,7 +38,7 @@ Les écrans peuvent aider à apprendre quand un enseignant les utilise dans un b
 
 ## Les écrans aident-ils ou nuisent-ils à l'apprentissage ?
 
-Les deux, selon la façon de les utiliser. Les écrans peuvent aider quand ils ont un but clair : un enseignant qui montre une vidéo pour expliquer une idée, des exercices avec correction immédiate, ou des outils comme la synthèse vocale qui aident certains enfants ayant des difficultés de lecture. Notre article sur [les écrans et les troubles des apprentissages](/articles/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants) approfondit ce point.
+Les deux, selon la façon de les utiliser. Les écrans peuvent aider quand ils ont un but clair : un enseignant qui montre une vidéo pour expliquer une idée, des exercices avec correction immédiate, ou des outils comme la synthèse vocale qui aident certains enfants ayant des difficultés de lecture.
 
 Les écrans nuisent quand ils distraient. Le rapport 2023 de l'UNESCO, *Les technologies dans l'éducation : qui est aux commandes ?*, conclut qu'il existe « peu de preuves solides de la valeur ajoutée des technologies numériques dans l'éducation ». Il ajoute que les grandes évaluations internationales comme PISA « suggèrent un lien négatif entre un usage excessif des TIC et les performances des élèves ».[^1]
 
@@ -98,6 +98,6 @@ Imprimez le [tableau de routine après l'école](/printables) pour intégrer ce 
 
 [^3]: Goodyear VA, Randhawa A, Adab P, et al. (2025). School phone policies and their association with mental wellbeing, phone use, and social media use (SMART Schools): a cross-sectional observational study. *The Lancet Regional Health - Europe*, 51, 101211. https://doi.org/10.1016/j.lanepe.2025.101211
 
-[^4]: Canadian Paediatric Society, Digital Health Task Force (2019). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-417. https://doi.org/10.1093/pch/pxz095
+[^4]: Canadian Paediatric Society, Digital Health Task Force (2019). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-408. https://doi.org/10.1093/pch/pxz095
 
 [^5]: Delgado P, Vargas C, Ackerman R, Salmerón L (2018). Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension. *Educational Research Review*, 25, 23-38. https://doi.org/10.1016/j.edurev.2018.09.003

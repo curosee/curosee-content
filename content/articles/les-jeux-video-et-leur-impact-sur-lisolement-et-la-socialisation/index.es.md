@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 01eb197523ea908b
+  sourceHash: 19b5b126a8bdfabf
 draft: false
 legacy:
   wpId: 798
@@ -44,7 +44,7 @@ Para muchos niños, sí. Los amigos se encuentran en un juego después del coleg
 
 Una revisión muy citada de Granic y sus colegas (2014) sostuvo que la investigación se había centrado sobre todo en los daños y que hacía falta una mirada más equilibrada. Los autores señalaron que los juegos se han vuelto "cada vez más complejos, diversos, realistas y sociales", y resumieron los primeros indicios de beneficios, también sociales.[^1] También dijeron que hacía falta más investigación. Los juegos no son buenos ni malos en sí mismos. Cómo, con quién y cuánto tiempo juegan los niños marca la diferencia.
 
-Si te preocupa que a tu hijo le cueste dejar de jugar, nuestro artículo sobre [los juegos en línea y las relaciones familiares](/articles/dependance-aux-jeux-en-ligne-et-relations-familiales) trata el uso problemático. Este artículo trata del lado amistoso del juego.
+Este artículo trata del lado amistoso del juego, no del juego que se ha vuelto difícil de dejar.
 
 ## A solas, en línea o en el sofá: ¿qué diferencia hay?
 
@@ -65,8 +65,6 @@ Los chats de voz y de texto son donde se encuentran la amistad y el riesgo. Unos
 - **Datos personales, en privado.** Nada de nombre completo, colegio, dirección, fotos ni contraseñas.
 - **Silenciar, bloquear, denunciar.** Practíquenlo juntos para que tu hijo sepa hacerlo rápido.
 - **Acuerden cuándo debe avisarte.** Si alguien es cruel, hace preguntas personales, ofrece regalos o dinero del juego, o quiere pasar a una app privada, tu hijo te lo cuenta. Prométele que contártelo no significará perder el juego.
-
-Lee más sobre [el ciberacoso y otros riesgos](/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants).
 
 ## ¿Qué puedo preguntarle a mi hijo jugador?
 

@@ -21,8 +21,9 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: b5aed7d97617615c
-draft: false
+  sourceHash: c1ca8f6b8e20bcf4
+draft: true
+draftReason: "Rewritten piece with age guidance for ages 2 to 6 (WHO, AAP, French commission). Publish after a human review of the English source and of each locale, or after the owner approves machine translations for this piece in a PR (AGENTS.md rule for health and safety pieces)."
 legacy:
   wpId: 886
   wpUrl: https://cms.curosee.com/articles/parental-education/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants/
@@ -42,7 +43,7 @@ legacy:
 
 تعطي الهيئات الثلاث الكبرى إجابات مختلفة، لأن كلًّا منها ينظر إلى سؤال مختلف.
 
-- **منظمة الصحة العالمية (2019):** من 2 إلى 4 سنوات، لا أكثر من ساعة يوميًا من الجلوس أمام الشاشة، والأقلّ أفضل. ومن سنّ الخامسة، الحدّ من الشاشات الترفيهية دون رقم محدّد.[^2]
+- **منظمة الصحة العالمية (2019):** من 2 إلى 4 سنوات، لا أكثر من ساعة يوميًا من الجلوس أمام الشاشة، والأقلّ أفضل.[^2] ومن سنّ الخامسة، تطلب منظمة الصحة العالمية (2020) الحدّ من الشاشات الترفيهية دون رقم محدّد.[^6]
 - **الأكاديمية الأمريكية لطب الأطفال (AAP، 2026):** لا حدّ زمنيًا ثابتًا. التركيز على جودة المحتوى والمشاهدة معًا وخطة إعلامية عائلية وغرف نوم ووجبات بلا شاشات.[^4]
 - **لجنة الخبراء الفرنسية المعنية بالشاشات (2024):** تنصح بتجنّب الشاشات قبل السادسة، أو على الأقل باستخدام محدود جدًا وعرضي، بمحتوى ذي جودة تعليمية وبرفقة شخص بالغ.[^3]
 
@@ -125,3 +126,5 @@ legacy:
 [^4]: Munzer T, et al.; American Academy of Pediatrics (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. ملخّص للأهل (بالإنجليزية): https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 
 [^5]: American Academy of Pediatrics, Center of Excellence on Social Media and Youth Mental Health. The 5 Cs of Media Use. https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/5cs-of-media-use/
+
+[^6]: World Health Organization (2020). WHO guidelines on physical activity and sedentary behaviour. https://www.who.int/publications/i/item/9789240015128

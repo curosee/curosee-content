@@ -20,7 +20,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: edabc1ccc2a685aa
+  sourceHash: d07cfbba9c4b8131
 draft: true
 draftReason: "Rewritten mental-health piece (body image). Publish after a human or owner review of the English source and of each translation (AGENTS.md publishing rule for health pieces)."
 legacy:
@@ -93,7 +93,7 @@ legacy:
 
 اگر نگران امنیت فرزندتان هستید، فوراً اقدام کنید. اگر کسی در خطر فوری است، همین حالا با شمارهٔ اورژانس محلی تماس بگیرید. می‌توانید یک خط کمک رایگان و محرمانه در کشورتان را در [Find A Helpline](https://findahelpline.com) پیدا کنید.
 
-نگرانی‌ها ممکن است به شکل استرس یا اضطراب هم ظاهر شوند. [مقالهٔ ما دربارهٔ صفحه‌نمایش و اضطراب](/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes) و مقالهٔ ما دربارهٔ [شبکه‌های اجتماعی و استرس](/articles/les-reseaux-sociaux-pour-le-maintien-du-lien-social-ou-source-de-stress) می‌توانند کمک کنند.
+نگرانی‌ها ممکن است به شکل استرس یا اضطراب هم ظاهر شوند. [مقالهٔ ما دربارهٔ صفحه‌نمایش و اضطراب](/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes) و مقالهٔ ما دربارهٔ [شبکه‌های اجتماعی و استرس](/articles/stress-et-reseaux-sociaux-un-lien-complexe) می‌توانند کمک کنند.
 
 ## این را آفلاین امتحان کنید
 

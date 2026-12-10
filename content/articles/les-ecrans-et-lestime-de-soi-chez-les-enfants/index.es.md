@@ -20,7 +20,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: edabc1ccc2a685aa
+  sourceHash: d07cfbba9c4b8131
 draft: true
 draftReason: "Rewritten mental-health piece (body image). Publish after a human or owner review of the English source and of each translation (AGENTS.md publishing rule for health pieces)."
 legacy:
@@ -93,7 +93,7 @@ Habla pronto con tu médico o con un profesional de salud mental si tu hijo:
 
 Si temes por la seguridad de tu hijo, actúa de inmediato. Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país. Puedes encontrar una línea de ayuda gratuita y confidencial en tu país en [Find A Helpline](https://findahelpline.com).
 
-Las preocupaciones también pueden aparecer como estrés o ansiedad. Nuestro [artículo sobre pantallas y ansiedad](/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes) y nuestro artículo sobre [redes sociales y estrés](/articles/les-reseaux-sociaux-pour-le-maintien-du-lien-social-ou-source-de-stress) pueden ayudar.
+Las preocupaciones también pueden aparecer como estrés o ansiedad. Nuestro [artículo sobre pantallas y ansiedad](/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes) y nuestro artículo sobre [redes sociales y estrés](/articles/stress-et-reseaux-sociaux-un-lien-complexe) pueden ayudar.
 
 ## Prueba esto sin pantallas
 

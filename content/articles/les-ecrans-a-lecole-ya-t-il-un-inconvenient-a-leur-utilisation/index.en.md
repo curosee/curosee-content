@@ -37,7 +37,7 @@ Screens can help learning when a teacher uses them for a clear purpose, and get 
 
 ## Do screens help or hurt learning?
 
-Both, depending on how they are used. Screens can help when they have a clear purpose: a teacher showing a video to explain an idea, practice with instant feedback, or tools like text-to-speech that help some children with reading difficulties. Our article on [screens and learning difficulties](/articles/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants) looks at this in more detail.
+Both, depending on how they are used. Screens can help when they have a clear purpose: a teacher showing a video to explain an idea, practice with instant feedback, or tools like text-to-speech that help some children with reading difficulties.
 
 Screens hurt when they distract. UNESCO's 2023 report, *Technology in education: A tool on whose terms?*, concluded that there is "little robust evidence on digital technology's added value in education". It added that large international assessments such as PISA "suggest a negative link between excessive ICT use and student performance".[^1]
 
@@ -97,6 +97,6 @@ Print the [after-school routine chart](/printables) to make the block part of th
 
 [^3]: Goodyear VA, Randhawa A, Adab P, et al. (2025). School phone policies and their association with mental wellbeing, phone use, and social media use (SMART Schools): a cross-sectional observational study. *The Lancet Regional Health - Europe*, 51, 101211. https://doi.org/10.1016/j.lanepe.2025.101211
 
-[^4]: Canadian Paediatric Society, Digital Health Task Force (2019). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-417. https://doi.org/10.1093/pch/pxz095
+[^4]: Canadian Paediatric Society, Digital Health Task Force (2019). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-408. https://doi.org/10.1093/pch/pxz095
 
 [^5]: Delgado P, Vargas C, Ackerman R, Salmerón L (2018). Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension. *Educational Research Review*, 25, 23-38. https://doi.org/10.1016/j.edurev.2018.09.003

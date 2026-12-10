@@ -41,7 +41,7 @@ For many children, yes. Friends meet in a game after school the way earlier gene
 
 A widely cited review by Granic and colleagues (2014) argued that research had focused mostly on harms, and that a more balanced view was needed. The authors noted that games have become "increasingly complex, diverse, realistic, and social", and summarised early evidence of benefits, including social ones.[^1] They also said more research was needed. Games are not good or bad in themselves. How, with whom and how long children play makes the difference.
 
-If you are worried that gaming has become hard to stop, our article on [online gaming and family relationships](/articles/dependance-aux-jeux-en-ligne-et-relations-familiales) covers problem use. This article is about the friendly side of play.
+This article is about the friendly side of play, not about gaming that has become hard to stop.
 
 ## Solo, online or on the sofa: what is the difference?
 
@@ -62,8 +62,6 @@ Voice and text chat are where friendship and risk meet. A few habits make a big 
 - **Keep personal details private.** No full names, school, address, photos or passwords.
 - **Mute, block, report.** Practise these together so your child can do them quickly.
 - **Agree on when to tell you.** If someone is mean, asks personal questions, offers gifts or in-game money, or wants to move to a private app, your child tells you. Promise that telling will not mean losing the game.
-
-Read more about [online bullying and other risks](/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants).
 
 ## What can I ask my gamer?
 
