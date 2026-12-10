@@ -1,29 +1,37 @@
 # Crisis and help resources by country: the single source of truth for "Need help now?" blocks in
 # articles, courses, printables, the footer and the chatbot crisis handoff.
 #
-# Status: SKELETON. TASK-022 (legal and safety) completes it and an owner or legal reviewer signs it
-# off. Until then, only entries marked `verified` may be shown to readers.
+# Status: DRAFT (TASK-022). An owner or legal reviewer signs it off. `npm run content:check` validates
+# this file, and `npm run help:build` writes the "by country" section of content/pages/help/ from it.
+#
+# How to use it (app, chatbot, courses, footer):
+# - Country known: `countries.<ISO2>`. Country unknown: `localeDefaults.<locale>` (the emergency rule plus
+#   the international directory). A locale is not a country: never guess the country from the language.
+# - Show only helplines with `status: verified`, and only emergency numbers of a country that has
+#   `verifiedEmergency`. Entries with `status: unverified` are research notes and stay hidden.
+# - Order: local emergency numbers first, then the helplines in file order, then the directory.
+# - Labels for topics, services, hours and cost are in `labels`, in 5 locales. Names of services stay in
+#   their own language. `localeCountries` is the order of countries on each locale's help page.
+# - In RTL text (ar, fa), isolate phone numbers that contain spaces or symbols (`<bdi dir="ltr">` in the
+#   app, U+2066...U+2069 in Markdown), or the groups of digits appear in the wrong order.
 #
 # Rules:
-# - Never show a number that is not `verified` within the last 6 months. Unverified entries stay hidden.
-# - Show the local emergency number first, then the most relevant free helpline, then the
-#   international directory (`international.findahelpline`).
-# - Keep the text short and calm. No fear framing. Add "If someone is in immediate danger, call ..."
+# - Never show a number that is not `verified` within the last 6 months.
+# - Keep the text short and calm. No fear framing. Put "If someone is in immediate danger, call ..."
 #   before any other line.
-# - A locale is not a country. Spanish readers may be in Spain or Latin America, Arabic readers in
-#   any of 20+ countries, Persian readers in Iran, Afghanistan or the diaspora. When the country is
-#   unknown, show `localeDefaults` (the emergency rule plus the international directory), never another
-#   country's numbers as if they were local.
-# - US numbers may appear in English content only as labelled examples ("In the US: 988").
+# - US numbers may appear in general English content only as labelled examples ("In the US: 988").
 #
-# Verification: `verified.date` is when the official URL was opened and the number, hours and cost
-# were read on the page. `method` says how.
+# Verification: `verified.date` is when `verified.url` was opened and the number was read there; `method`
+# says what was read. Accepted sources: the service's own site, a government site, a directory entry marked
+# "Information verified by this helpline" (findahelpline.com), or the member list of Child Helpline
+# International. A news report alone is not enough: the entry stays `unverified`.
+# "FCDO" below is the UK government's travel advice, used for national emergency numbers.
 
-schemaVersion: 1
+schemaVersion: 2
 id: crisis-resources
-lastVerified: 2026-12-10
+lastVerified: '2026-12-10'
 reviewEvery: 6 months
-status: skeleton # skeleton -> draft (TASK-022) -> reviewed (owner/legal sign-off)
+status: draft # skeleton -> draft (TASK-022) -> reviewed (owner/legal sign-off)
 
 international:
   findahelpline:
@@ -32,8 +40,9 @@ international:
     description: Free directory of verified helplines by country and topic.
     countryUrlPattern: https://findahelpline.com/countries/{iso2} # lowercase ISO 3166-1 alpha-2
     verified:
-      date: 2026-12-10
-      method: Home page and country pages fr, us, es, ir, ma, dz, ae, ca, be, ch, mx, ar returned 200. eg, sa, af returned 404 (no country page).
+      date: '2026-12-10'
+      url: https://findahelpline.com
+      method: Home page and the country pages used in this file returned 200, except eg, sa and af (404, no country page).
 
 # Shown when the reader's country is unknown. `emergencyRule` is localized text with no number.
 localeDefaults:
@@ -43,162 +52,790 @@ localeDefaults:
   ar: { emergencyRule: "إذا كان أحدٌ في خطر مباشر، اتصلوا فورًا برقم الطوارئ المحلي.", directory: findahelpline }
   fa: { emergencyRule: "اگر کسی در خطر فوری است، همین حالا با شمارهٔ اورژانس محلی تماس بگیرید.", directory: findahelpline }
 
+# Countries listed on each locale's help page, in this order.
+localeCountries:
+  en: [US, GB, IE, CA, AU]
+  fr: [FR, BE, CH, CA, MA, DZ, TN, LB]
+  es: [ES, MX, AR, CO, CL, US]
+  ar: [MA, DZ, TN, EG, SA, AE, JO, LB, QA, KW, FR]
+  fa: [IR, AF, DE, GB, CA, US, FR]
+
+labels:
+  # Section on the help page that `npm run help:build` generates (from this heading to the next `## `).
+  numbersHeading:
+    en: Help lines by country
+    fr: Les lignes d'aide par pays
+    es: Líneas de ayuda por país
+    ar: خطوط المساعدة حسب البلد
+    fa: خط‌های کمک به تفکیک کشور
+  numbersIntro:
+    en: "We last checked these numbers on {date}. If a line doesn't answer, call your emergency number or look in the international directory below."
+    fr: "Nous avons vérifié ces numéros pour la dernière fois le {date}. Si une ligne ne répond pas, appelez le numéro d'urgence ou consultez l'annuaire international ci-dessous."
+    es: "Revisamos estos números por última vez el {date}. Si una línea no contesta, llama al número de emergencias o consulta el directorio internacional que aparece más abajo."
+    ar: "راجعنا هذه الأرقام آخر مرة في {date}. إذا لم يُجب أحد، فاتصلوا برقم الطوارئ أو ابحثوا في الدليل الدولي أدناه."
+    fa: "آخرین بار این شماره‌ها را در {date} بررسی کردیم. اگر خطی پاسخ نداد، با شمارهٔ اورژانس تماس بگیرید یا فهرست بین‌المللی پایین همین صفحه را ببینید."
+  emergency: { en: Emergency, fr: Urgences, es: Emergencias, ar: الطوارئ, fa: اورژانس }
+  noHelpline:
+    en: "We have no checked help line for this country yet. Please use the international directory below."
+    fr: "Nous n'avons pas encore de ligne d'aide vérifiée pour ce pays. Consultez l'annuaire international ci-dessous."
+    es: "Todavía no tenemos una línea de ayuda revisada para este país. Consulta el directorio internacional que aparece más abajo."
+    ar: "ليس لدينا بعدُ خط مساعدة تحقّقنا منه في هذا البلد. يُرجى استخدام الدليل الدولي أدناه."
+    fa: "هنوز خط کمک بررسی‌شده‌ای برای این کشور نداریم. لطفاً از فهرست بین‌المللی پایین صفحه استفاده کنید."
+  service:
+    all: { en: all emergencies, fr: toutes les urgences, es: todas las emergencias, ar: جميع حالات الطوارئ, fa: همهٔ موارد اضطراری }
+    medical: { en: ambulance, fr: secours médicaux, es: ambulancia, ar: الإسعاف, fa: آمبولانس و اورژانس پزشکی }
+    police: { en: police, fr: police, es: policía, ar: الشرطة, fa: پلیس }
+    fire: { en: fire service, fr: pompiers, es: bomberos, ar: الإطفاء, fa: آتش‌نشانی }
+    deaf:
+      en: deaf and hard-of-hearing people, by text
+      fr: personnes sourdes ou malentendantes, par SMS
+      es: personas sordas o con dificultades auditivas, por SMS
+      ar: الصم وضعاف السمع، عبر الرسائل النصية
+      fa: ناشنوایان و کم‌شنوایان، با پیامک
+  topic:
+    suicide:
+      en: suicidal thoughts, or worry about someone
+      fr: idées suicidaires ou inquiétude pour un proche
+      es: pensamientos suicidas o preocupación por alguien
+      ar: أفكار انتحارية أو قلق على شخص قريب
+      fa: افکار خودکشی یا نگرانی برای یکی از نزدیکان
+    distress:
+      en: someone to talk to when things feel too hard
+      fr: une écoute quand tout devient trop lourd
+      es: alguien con quien hablar cuando todo pesa demasiado
+      ar: من يستمع إليكم عندما تشتد الأمور
+      fa: گفت‌وگو وقتی همه‌چیز سخت شده است
+    children:
+      en: for children and teens
+      fr: pour les enfants et les ados
+      es: para niños, niñas y adolescentes
+      ar: للأطفال والمراهقين
+      fa: ویژهٔ کودکان و نوجوانان
+    child-safety:
+      en: a child who is being hurt or is at risk
+      fr: un enfant en danger ou maltraité
+      es: un niño o una niña en peligro o que sufre maltrato
+      ar: طفل يتعرض للأذى أو للخطر
+      fa: کودکی که آسیب می‌بیند یا در خطر است
+    parents:
+      en: for parents and other adults worried about a child
+      fr: pour les parents et les adultes inquiets pour un enfant
+      es: para madres, padres y adultos preocupados por un menor
+      ar: للأهل والكبار القلقين على طفل
+      fa: ویژهٔ والدین و بزرگسالان نگران یک کودک
+    online-safety:
+      en: online bullying, blackmail and other online harm
+      fr: cyberharcèlement, chantage et violences en ligne
+      es: ciberacoso, chantaje y otros problemas en internet
+      ar: التنمر والابتزاز والأذى عبر الإنترنت
+      fa: آزار، باج‌گیری و آسیب‌های آنلاین
+    violence:
+      en: violence against women or at home
+      fr: violences faites aux femmes ou dans la famille
+      es: violencia contra las mujeres o en el hogar
+      ar: العنف ضد النساء أو داخل الأسرة
+      fa: خشونت علیه زنان یا خشونت خانگی
+  hours:
+    always: { en: Day and night, fr: Jour et nuit, es: Día y noche, ar: ليلًا ونهارًا, fa: شبانه‌روزی }
+    daily: { en: 'Every day, {from} to {to}', fr: 'Tous les jours de {from} à {to}', es: 'Todos los días, de {from} a {to}', ar: 'يوميًا من {from} إلى {to}', fa: 'هر روز از {from} تا {to}' }
+    mon-fri: { en: 'Monday to Friday, {from} to {to}', fr: 'Du lundi au vendredi de {from} à {to}', es: 'De lunes a viernes, de {from} a {to}', ar: 'من الاثنين إلى الجمعة، من {from} إلى {to}', fa: 'دوشنبه تا جمعه، از {from} تا {to}' }
+    mon-sat: { en: 'Monday to Saturday, {from} to {to}', fr: 'Du lundi au samedi de {from} à {to}', es: 'De lunes a sábado, de {from} a {to}', ar: 'من الاثنين إلى السبت، من {from} إلى {to}', fa: 'دوشنبه تا شنبه، از {from} تا {to}' }
+    sat-wed: { en: 'Saturday to Wednesday, {from} to {to}', fr: 'Du samedi au mercredi de {from} à {to}', es: 'De sábado a miércoles, de {from} a {to}', ar: 'من السبت إلى الأربعاء، من {from} إلى {to}', fa: 'شنبه تا چهارشنبه، از {from} تا {to}' }
+  cost:
+    free: { en: free, fr: gratuit, es: gratis, ar: مجاني, fa: رایگان }
+  text: { en: 'text {keyword} to {number}', fr: 'envoyez {keyword} par SMS au {number}', es: 'envía {keyword} por SMS al {number}', ar: 'أرسلوا {keyword} في رسالة نصية إلى {number}', fa: 'واژهٔ {keyword} را به {number} پیامک کنید' }
+  textNumber: { en: 'text {number}', fr: 'SMS au {number}', es: 'SMS al {number}', ar: 'رسالة نصية إلى {number}', fa: 'پیامک به {number}' }
+  chat: { en: Online chat, fr: Tchat en ligne, es: Chat en línea, ar: محادثة عبر الإنترنت, fa: گفت‌وگوی آنلاین }
+  area:
+    sharjah: { en: Sharjah, fr: Charjah, es: Sharjah, ar: إمارة الشارقة, fa: شارجه }
+    flanders: { en: in Dutch, fr: en néerlandais, es: en neerlandés, ar: بالهولندية, fa: به زبان هلندی }
+
 countries:
   FR:
-    name: { en: France, fr: France }
-    locales: [fr]
-    status: verified # entries inside may still be unverified; check each
+    name: { en: France, fr: France, es: Francia, ar: فرنسا, fa: فرانسه }
     emergency:
-      - number: '112'
-        label: European emergency number, any phone
-      - number: '15'
-        label: SAMU, medical emergency
-      - number: '114'
-        label: Emergency number for deaf, hard-of-hearing and speech-impaired people (SMS, app, web)
+      - { number: '112', service: all }
+      - { number: '15', service: medical }
+      - { number: '17', service: police }
+      - { number: '114', service: deaf }
     verifiedEmergency:
-      date: 2026-12-10
+      date: '2026-12-10'
       url: https://www.service-public.gouv.fr/particuliers/vosdroits/F33954
-      method: Official service-public page listing emergency and listening numbers, read on the date.
+      method: Official service-public page listing emergency and listening numbers; 15, 17, 112 and 114 also read on the FCDO France page.
     helplines:
       - id: fr-3114
         name: 3114, numéro national de prévention du suicide
         phone: '3114'
-        topics: [suicide, distress, worried-about-someone]
-        hours: 24/7
+        topics: [suicide, distress]
+        hours: { days: always }
         cost: free
         url: https://3114.fr
-        verified: { date: 2026-12-10, method: 'Official site: "accessible 24h/24 et 7j/7, gratuitement, en France entière".' }
+        status: verified
+        verified: { date: '2026-12-10', url: https://3114.fr, method: 'Official site: "accessible 24h/24 et 7j/7, gratuitement, en France entière".' }
       - id: fr-119
         name: 119, Allô Enfance en Danger
         phone: '119'
-        topics: [child-abuse, child-in-danger]
-        hours: 24/7
-        cost: free from any phone
+        topics: [child-safety]
+        hours: { days: always }
+        cost: free
         url: https://www.allo119.gouv.fr
-        verified: { date: 2026-12-10, method: Official site read; free from all phones, open day and night. }
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.allo119.gouv.fr, method: 'Official site read; free from all phones, open day and night.' }
       - id: fr-3018
-        name: 3018, harcèlement et violences numériques (e-Enfance)
+        name: 3018, e-Enfance
         phone: '3018'
-        topics: [cyberbullying, online-violence, sextortion]
+        topics: [online-safety]
         audience: Young people up to 25, parents, professionals
-        hours: Every day, 9:00-23:00
-        cost: free, confidential
-        channels: [phone, chat-in-app]
-        url: https://e-enfance.org/le3018/
-        verified: { date: 2026-12-10, method: 'Official page: "Tous les jours de 9 h à 23 h", "Gratuit et confidentiel".' }
+        hours: { days: daily, from: '9:00', to: '23:00' }
+        cost: free
+        url: https://e-enfance.org
+        status: verified
+        verified: { date: '2026-12-10', url: https://e-enfance.org/le3018/, method: 'Official page: "Tous les jours de 9 h à 23 h", "Gratuit et confidentiel".' }
       - id: fr-fil-sante-jeunes
         name: Fil Santé Jeunes
-        phone: 0800 235 236
-        topics: [teen-health, distress]
+        phone: 0 800 235 236
+        topics: [children, distress]
         audience: Ages 12-25
-        hours: Every day, 9:00-23:00
-        cost: free, anonymous
+        hours: { days: daily, from: '9:00', to: '23:00' }
+        cost: free
         url: https://www.filsantejeunes.com
-        verified: { date: 2026-12-10, method: Official site read. }
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.filsantejeunes.com, method: 'Official site read.' }
+
+  BE:
+    name: { en: Belgium, fr: Belgique, es: Bélgica, ar: بلجيكا, fa: بلژیک }
+    emergency:
+      - { number: '112', service: all }
+      - { number: '101', service: police }
+    verifiedEmergency: { date: '2026-12-10', url: https://112.be/fr, method: 'Official 112 site: 112 for ambulance or fire service, 101 for urgent police help.' }
+    helplines:
+      - id: be-cps
+        name: Centre de Prévention du Suicide
+        phone: 0800 32 123
+        topics: [suicide, distress]
+        cost: free
+        url: https://www.preventionsuicide.be
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.preventionsuicide.be, method: 'Official site, "Ligne d''écoute 0800 32 123" (a Belgian freephone prefix). Hours not stated on the home page.' }
+      - id: be-103
+        name: 103 Écoute
+        phone: '103'
+        topics: [children]
+        hours: { days: daily, from: '10:00', to: '24:00' }
+        cost: free
+        url: https://www.103ecoute.be
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.103ecoute.be, method: 'Official site: free number and chat, 10:00-24:00 every day.' }
+      - id: be-1813
+        name: Zelfmoordlijn 1813
+        phone: '1813'
+        area: flanders
+        topics: [suicide]
+        hours: { days: always }
+        cost: free
+        url: https://www.zelfmoord1813.be
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.zelfmoord1813.be, method: 'Official site: "Bel 1813, 24/7 bereikbaar", anonymous and free.' }
+
+  CH:
+    name: { en: Switzerland, fr: Suisse, es: Suiza, ar: سويسرا, fa: سوئیس }
+    emergency:
+      - { number: '112', service: all }
+      - { number: '144', service: medical }
+      - { number: '117', service: police }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.gov.uk/foreign-travel-advice/switzerland/getting-help, method: 'FCDO page read.' }
+    helplines:
+      - id: ch-143
+        name: 143, La Main Tendue
+        phone: '143'
+        topics: [suicide, distress]
+        hours: { days: always }
+        url: https://www.143.ch/fr/
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.143.ch/fr/, method: 'Official site: day and night, anonymous. The conversation is free but some operators charge for the call, so no cost is shown.' }
+      - id: ch-147
+        name: 147, Pro Juventute
+        phone: '147'
+        topics: [children]
+        hours: { days: always }
+        cost: free
+        url: https://www.147.ch/fr/
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.147.ch/fr/, method: 'Official site: "24h/24, de manière gratuite et confidentielle".' }
+
+  CA:
+    name: { en: Canada, fr: Canada, es: Canadá, ar: كندا, fa: کانادا }
+    emergency:
+      - { number: '911', service: all }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.gov.uk/foreign-travel-advice/canada/getting-help, method: 'FCDO page read.' }
+    helplines:
+      - id: ca-988
+        name: 9-8-8 Suicide Crisis Helpline / Ligne d'aide en cas de crise de suicide
+        phone: '988'
+        sms: '988'
+        topics: [suicide, distress]
+        hours: { days: always }
+        cost: free
+        url: https://988.ca
+        status: verified
+        verified: { date: '2026-12-10', url: https://988.ca, method: 'Official site (en, fr): call or text 9-8-8, 24/7.' }
+      - id: ca-kids-help-phone
+        name: Kids Help Phone / Jeunesse, J'écoute
+        phone: 1-800-668-6868
+        sms: '686868'
+        smsKeyword: { en: CONNECT, fr: PARLER }
+        topics: [children]
+        hours: { days: always }
+        cost: free
+        url: https://kidshelpphone.ca
+        status: verified
+        verified: { date: '2026-12-10', url: https://kidshelpphone.ca, method: 'Official site: phone 24/7 in several languages; text CONNECT (en) or PARLER (fr) to 686868.' }
 
   US:
-    name: { en: United States }
-    locales: [en, es]
-    status: verified # entries inside may still be unverified; check each
+    name: { en: United States, fr: États-Unis, es: Estados Unidos, ar: الولايات المتحدة, fa: ایالات متحده }
     emergency:
-      - number: '911'
-        label: Emergency services
+      - { number: '911', service: all }
     verifiedEmergency:
-      date: 2026-12-10
-      url: https://www.911.gov
-      method: >-
-        911.gov blocks scripted requests (403). 911 is confirmed as the emergency number on the
-        official 988 and Childhelp pages ("If this is an emergency, call 911").
+      date: '2026-12-10'
+      url: https://www.gov.uk/foreign-travel-advice/usa/getting-help
+      method: FCDO page read. Also confirmed on the official 988 and Childhelp pages. 911.gov blocks scripted requests.
     helplines:
       - id: us-988
         name: 988 Suicide & Crisis Lifeline
         phone: '988'
         sms: '988'
-        topics: [suicide, distress, substance-use, worried-about-someone]
-        hours: 24/7
-        cost: free, confidential
-        channels: [phone, sms, chat]
+        topics: [suicide, distress]
+        hours: { days: always }
+        cost: free
         url: https://988lifeline.org
-        verified: { date: 2026-12-10, method: Official site read (call, text or chat; 24/7; free). }
+        status: verified
+        verified: { date: '2026-12-10', url: https://988lifeline.org, method: 'Official site read (call, text or chat; 24/7; free). Spanish site: https://988lifeline.org/es/.' }
       - id: us-crisis-text-line
         name: Crisis Text Line
         sms: '741741'
         smsKeyword: { en: HOME, es: HOLA }
         topics: [distress]
-        hours: 24/7
-        cost: free (message and data rates may apply)
+        hours: { days: always }
+        cost: free
         url: https://www.crisistextline.org
-        verified: { date: 2026-12-10, method: 'Official site: "Text HOME to 741741", HOLA for Spanish.' }
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.crisistextline.org, method: 'Official site: "Text HOME to 741741", 24/7, free, confidential; HOLA for Spanish.' }
       - id: us-childhelp
         name: Childhelp National Child Abuse Hotline
         phone: 1-800-422-4453
-        topics: [child-abuse]
+        topics: [child-safety]
         url: https://www.childhelphotline.org
-        notes: Not a reporting line and not connected to 911. Hours and cost not stated on the home page; confirm in TASK-022.
-        verified: { date: 2026-12-10, method: Official site read (number and purpose only). }
+        notes: Not a reporting line and not connected to 911. Hours and cost not stated on the home page.
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.childhelphotline.org, method: 'Official site read (number and purpose).' }
+
+  GB:
+    name: { en: United Kingdom, fr: Royaume-Uni, es: Reino Unido, ar: المملكة المتحدة, fa: بریتانیا }
+    emergency:
+      - { number: '999', service: all }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/, method: 'Official NHS page read.' }
+    helplines:
+      - id: gb-samaritans
+        name: Samaritans
+        phone: 116 123
+        topics: [suicide, distress]
+        hours: { days: always }
+        cost: free
+        url: https://www.samaritans.org
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.samaritans.org/how-we-can-help/contact-samaritan/, method: 'Official page: any time, day or night, free from any phone (UK and Ireland).' }
+      - id: gb-childline
+        name: Childline
+        phone: 0800 1111
+        topics: [children]
+        hours: { days: always }
+        cost: free
+        url: https://www.childline.org.uk
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.childline.org.uk/get-support/contacting-childline/, method: 'Official page: free, "open 24 hours a day and 7 days a week".' }
+      - id: gb-shout
+        name: Shout
+        sms: '85258'
+        smsKeyword: { en: SHOUT }
+        topics: [distress]
+        hours: { days: always }
+        cost: free
+        url: https://giveusashout.org
+        status: verified
+        verified: { date: '2026-12-10', url: https://giveusashout.org/get-help/, method: 'Official page: text "Shout" to 85258, free, confidential, 24/7.' }
+      - id: gb-nspcc
+        name: NSPCC Helpline
+        phone: 0808 800 5000
+        topics: [parents, child-safety]
+        hours: { days: mon-fri, from: '10:00', to: '16:00' }
+        url: https://www.nspcc.org.uk
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.nspcc.org.uk/about-us/our-services/nspcc-helpline/, method: 'Official page: phone 10:00-16:00 Monday to Friday; email 11:00-16:00 every day.' }
+
+  IE:
+    name: { en: Ireland, fr: Irlande, es: Irlanda, ar: أيرلندا, fa: ایرلند }
+    emergency:
+      - { number: '112', service: all }
+      - { number: '999', service: all }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.gov.uk/foreign-travel-advice/ireland/getting-help, method: 'FCDO page read.' }
+    helplines:
+      - id: ie-samaritans
+        name: Samaritans
+        phone: 116 123
+        topics: [suicide, distress]
+        hours: { days: always }
+        cost: free
+        url: https://www.samaritans.org
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.samaritans.org/how-we-can-help/contact-samaritan/, method: 'Official page covering the UK and Ireland.' }
+      - id: ie-childline
+        name: Childline (ISPCC)
+        phone: 1800 66 66 66
+        topics: [children]
+        hours: { days: always }
+        cost: free
+        url: https://www.childline.ie
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.childline.ie, method: 'Official site: free, 24 hours a day, every day.' }
+
+  AU:
+    name: { en: Australia, fr: Australie, es: Australia, ar: أستراليا, fa: استرالیا }
+    emergency:
+      - { number: '000', service: all }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.lifeline.org.au, method: 'Lifeline site: "If life is in danger, call Triple Zero (000)"; FCDO page agrees.' }
+    helplines:
+      - id: au-lifeline
+        name: Lifeline
+        phone: 13 11 14
+        topics: [suicide, distress]
+        hours: { days: always }
+        url: https://www.lifeline.org.au
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.lifeline.org.au, method: 'Official site: phone, chat and text (0477 13 11 14), 24/7.' }
+      - id: au-kids-helpline
+        name: Kids Helpline
+        phone: 1800 55 1800
+        topics: [children]
+        hours: { days: always }
+        url: https://kidshelpline.com.au
+        status: verified
+        verified: { date: '2026-12-10', url: https://kidshelpline.com.au, method: 'Official site: "We''re here to talk 24/7".' }
+
+  DE:
+    name: { en: Germany, fr: Allemagne, es: Alemania, ar: ألمانيا, fa: آلمان }
+    emergency:
+      - { number: '112', service: medical }
+      - { number: '110', service: police }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.gov.uk/foreign-travel-advice/germany/getting-help, method: 'FCDO page read.' }
+    helplines:
+      - id: de-telefonseelsorge
+        name: TelefonSeelsorge
+        phone: 0800 111 0 111
+        topics: [suicide, distress]
+        hours: { days: always }
+        cost: free
+        url: https://www.telefonseelsorge.de
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.telefonseelsorge.de, method: 'Official site: "Tag und Nacht erreichbar", free; also 0800 111 0 222 and 116 123.' }
+      - id: de-nummer-gegen-kummer
+        name: Nummer gegen Kummer
+        phone: 116 111
+        topics: [children]
+        hours: { days: mon-sat, from: '14:00', to: '20:00' }
+        cost: free
+        url: https://www.nummergegenkummer.de
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.nummergegenkummer.de, method: 'Official site: Monday to Saturday 14-20, free, anonymous.' }
+      - id: de-elterntelefon
+        name: Elterntelefon (Nummer gegen Kummer)
+        phone: 0800 111 0 550
+        topics: [parents]
+        hours: { days: mon-fri, from: '9:00', to: '17:00' }
+        cost: free
+        url: https://www.nummergegenkummer.de
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.nummergegenkummer.de/elternberatung/, method: 'Official page: Mon-Fri 9-17, until 19 on Tuesday and Thursday, free.' }
 
   ES:
-    name: { en: Spain, es: España }
-    locales: [es]
-    status: verified # entries inside may still be unverified; check each
+    name: { en: Spain, fr: Espagne, es: España, ar: إسبانيا, fa: اسپانیا }
     emergency:
-      - number: '112'
-        label: Emergencias
+      - { number: '112', service: all }
     verifiedEmergency:
-      date: 2026-12-10
+      date: '2026-12-10'
       url: https://www.sanidad.gob.es/linea024/home.htm
       method: 'Ministry of Health 024 page: "En caso de emergencia vital inminente puede llamar directamente al teléfono de emergencias 112."'
     helplines:
       - id: es-024
         name: Línea 024 de atención a la conducta suicida
         phone: '024'
-        topics: [suicide, distress, worried-about-someone]
-        hours: 24/7, 365 days
-        cost: free, confidential
-        channels: [phone, chat, sign-language-video]
+        topics: [suicide, distress]
+        hours: { days: always }
+        cost: free
         url: https://www.sanidad.gob.es/linea024/home.htm
-        verified: { date: 2026-12-10, method: Official Ministry of Health page read. }
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.sanidad.gob.es/linea024/home.htm, method: 'Official Ministry of Health page read.' }
       - id: es-anar
         name: Fundación ANAR, Teléfono de Ayuda a Niños y Adolescentes
         phone: 900 20 20 10
-        topics: [child-in-danger, bullying, distress]
-        audience: Children and teens
-        hours: 24/7
-        cost: free, confidential
+        topics: [children]
+        hours: { days: always }
+        cost: free
         url: https://www.anar.org
-        verified:
-          date: 2026-12-10
-          method: >-
-            anar.org returns 200 but its contact details render client-side; the number, 24/7 and free
-            were confirmed in ANAR's own annual reports linked from anar.org. Re-check on the live site.
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.anar.org, method: 'Number, 24/7 and free confirmed in ANAR''s own annual reports linked from anar.org (the site renders contact details client-side).' }
       - id: es-anar-adults
-        name: Fundación ANAR, Teléfono del Adulto y la Familia
+        name: Fundación ANAR, Teléfono de la Familia y los Centros Escolares
         phone: 600 50 51 52
-        topics: [parents-worried-about-child]
+        topics: [parents]
+        cost: free
         url: https://www.anar.org
-        status: unverified # sources disagree (one ANAR report prints 600 51 51 52); do not show yet
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.anar.org/en/telefono-anar-familia-y-centros-escolares/, method: 'Official ANAR page read ("600 50 51 52 ... free of charge to those adults requiring guidance"). An older report prints 600 51 51 52 (typo).' }
       - id: es-017
         name: INCIBE 017, Tu Ayuda en Ciberseguridad
         phone: '017'
-        topics: [online-safety, cyberbullying, privacy]
-        audience: Minors, families, educators, citizens
-        hours: Every day, 8:00-23:00
-        cost: free, confidential
-        channels: [phone, whatsapp, telegram, web-form]
+        topics: [online-safety]
+        hours: { days: daily, from: '8:00', to: '23:00' }
+        cost: free
         url: https://www.incibe.es/linea-de-ayuda-en-ciberseguridad
-        verified: { date: 2026-12-10, method: Official INCIBE page read (WhatsApp 900 116 117, Telegram @INCIBE017). }
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.incibe.es/linea-de-ayuda-en-ciberseguridad, method: 'Official INCIBE page read (WhatsApp 900 116 117, Telegram @INCIBE017).' }
 
-  # ---- Unverified countries: TASK-022 fills and verifies these. Do not show to readers yet. ----
-  BE: { name: { fr: Belgique }, locales: [fr], status: unverified, directory: https://findahelpline.com/countries/be }
-  CH: { name: { fr: Suisse }, locales: [fr], status: unverified, directory: https://findahelpline.com/countries/ch }
-  CA: { name: { en: Canada, fr: Canada }, locales: [en, fr], status: unverified, directory: https://findahelpline.com/countries/ca }
-  GB: { name: { en: United Kingdom }, locales: [en], status: unverified }
-  MX: { name: { es: México }, locales: [es], status: unverified, directory: https://findahelpline.com/countries/mx }
-  AR: { name: { es: Argentina }, locales: [es], status: unverified, directory: https://findahelpline.com/countries/ar }
-  MA: { name: { ar: المغرب, fr: Maroc }, locales: [ar, fr], status: unverified, directory: https://findahelpline.com/countries/ma }
-  DZ: { name: { ar: الجزائر, fr: Algérie }, locales: [ar, fr], status: unverified, directory: https://findahelpline.com/countries/dz }
-  AE: { name: { ar: الإمارات, en: United Arab Emirates }, locales: [ar, en], status: unverified, directory: https://findahelpline.com/countries/ae }
-  EG: { name: { ar: مصر }, locales: [ar], status: unverified, notes: No findahelpline country page on 2026-12-10. }
-  SA: { name: { ar: السعودية }, locales: [ar], status: unverified, notes: No findahelpline country page on 2026-12-10. }
-  IR: { name: { fa: ایران }, locales: [fa], status: unverified, directory: https://findahelpline.com/countries/ir }
-  AF: { name: { fa: افغانستان }, locales: [fa], status: unverified, notes: No findahelpline country page on 2026-12-10. }
+  MX:
+    name: { en: Mexico, fr: Mexique, es: México, ar: المكسيك, fa: مکزیک }
+    emergency:
+      - { number: '911', service: all }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.gov.uk/foreign-travel-advice/mexico/getting-help, method: 'FCDO page read.' }
+    helplines:
+      - id: mx-linea-de-la-vida
+        name: Línea de la Vida
+        phone: 800 911 2000
+        topics: [suicide, distress]
+        hours: { days: always }
+        cost: free
+        url: https://www.gob.mx/conasama/articulos/linea-de-la-vida-800-911-2000
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.gob.mx/conasama/articulos/linea-de-la-vida-800-911-2000, method: 'Official CONASAMA page: "las 24 horas del día, los 365 días del año. Llama al 800-911-2000".' }
+      - id: mx-saptel
+        name: SAPTEL
+        phone: 55 5259 8121
+        topics: [distress]
+        hours: { days: always }
+        cost: free
+        url: https://www.saptel.org.mx
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.saptel.org.mx, method: 'Official site: "(55) 5259-8121 Servicio gratuito las 24 horas".' }
+
+  AR:
+    name: { en: Argentina, fr: Argentine, es: Argentina, ar: الأرجنتين, fa: آرژانتین }
+    emergency:
+      - { number: '107', service: medical }
+      - { number: '911', service: police }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.gov.uk/foreign-travel-advice/argentina/getting-help, method: 'FCDO page read (police 911 or 101).' }
+    helplines:
+      - id: ar-salud-mental
+        name: Línea Nacional de Salud Mental
+        phone: 0800-999-0091
+        topics: [suicide, distress]
+        hours: { days: always }
+        cost: free
+        url: https://www.argentina.gob.ar/dispositivo-0800
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.argentina.gob.ar/dispositivo-0800, method: 'Official page: 24 hours, 365 days, free and confidential, whole country.' }
+      - id: ar-102
+        name: Línea 102
+        phone: '102'
+        topics: [children, child-safety]
+        cost: free
+        url: https://www.argentina.gob.ar/linea102
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.argentina.gob.ar/linea102, method: 'Official page: free and confidential, for children, teens and worried adults. Hours vary by province.' }
+
+  CO:
+    name: { en: Colombia, fr: Colombie, es: Colombia, ar: كولومبيا, fa: کلمبیا }
+    emergency:
+      - { number: '123', service: all }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.gov.uk/foreign-travel-advice/colombia/getting-help, method: 'FCDO page read (ambulance and police 123).' }
+    helplines:
+      - id: co-141
+        name: Línea 141 (ICBF)
+        phone: '141'
+        topics: [children, child-safety]
+        hours: { days: always }
+        cost: free
+        url: https://www.icbf.gov.co
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.icbf.gov.co, method: 'Official site: "Línea gratuita nacional para protección, emergencia y orientación. Disponible las 24 horas".' }
+
+  CL:
+    name: { en: Chile, fr: Chili, es: Chile, ar: تشيلي, fa: شیلی }
+    emergency:
+      - { number: '131', service: medical }
+      - { number: '133', service: police }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.gov.uk/foreign-travel-advice/chile/getting-help, method: 'FCDO page read.' }
+    helplines:
+      - id: cl-4141
+        name: Línea de Prevención del Suicidio
+        phone: '*4141'
+        topics: [suicide]
+        hours: { days: always }
+        cost: free
+        url: https://findahelpline.com/organizations/4141-linea-de-prevencion-del-suicidio-y-saludablemente
+        status: verified
+        verified: { date: '2026-12-10', url: https://findahelpline.com/organizations/4141-linea-de-prevencion-del-suicidio-y-saludablemente, method: 'findahelpline entry marked verified by the helpline: free, confidential, 24/7, run by the Ministry of Health. minsal.cl blocks scripted requests.' }
+      - id: cl-linea-libre
+        name: Línea Libre
+        phone: '1515'
+        topics: [children]
+        status: verified
+        url: https://childhelplineinternational.org/members/helplines/
+        verified: { date: '2026-12-10', url: https://childhelplineinternational.org/members/helplines/, method: 'Child Helpline International member list: Fundación Para la Confianza, 1515. Hours and cost not confirmed.' }
+
+  MA:
+    name: { en: Morocco, fr: Maroc, es: Marruecos, ar: المغرب, fa: مراکش }
+    emergency:
+      - { number: '150', service: medical }
+      - { number: '190', service: police }
+      - { number: '177', service: police }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.gov.uk/foreign-travel-advice/morocco/getting-help, method: 'FCDO page read: ambulance and fire 150, police 190, gendarmerie 177 (outside towns).' }
+    helplines:
+      - id: ma-2511
+        name: 2511, Observatoire national des droits de l'enfant (ONDE)
+        phone: '2511'
+        topics: [child-safety]
+        status: unverified
+        notes: 'Named as a free line in several Moroccan press reports (2025-2026) and, per search results, in a Council of Europe leaflet. onde.ma and 2511.ma did not load. Call or open 2511.ma to confirm, then mark verified.'
+      - id: ma-unfm
+        name: UNFM 8350
+        phone: '8350'
+        topics: [violence]
+        status: unverified
+        notes: Listed on findahelpline.com without the "verified by this helpline" mark.
+
+  DZ:
+    name: { en: Algeria, fr: Algérie, es: Argelia, ar: الجزائر, fa: الجزایر }
+    emergency:
+      - { number: '1021', service: medical }
+      - { number: '14', service: fire }
+      - { number: '1548', service: police }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.gov.uk/foreign-travel-advice/algeria/getting-help, method: 'FCDO page read: ambulance 1021, fire 14, police 17 or 1548.' }
+    helplines:
+      - id: dz-3033
+        name: "Je t'écoute (Réseau NADA)"
+        phone: '3033'
+        topics: [children, child-safety]
+        url: https://findahelpline.com/countries/dz
+        status: verified
+        verified: { date: '2026-12-10', url: https://findahelpline.com/countries/dz, method: 'findahelpline entry marked verified by the helpline; also in the Child Helpline International member list.' }
+
+  TN:
+    name: { en: Tunisia, fr: Tunisie, es: Túnez, ar: تونس, fa: تونس }
+    emergency:
+      - { number: '190', service: medical }
+      - { number: '197', service: police }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.gov.uk/foreign-travel-advice/tunisia/getting-help, method: 'FCDO page read: ambulance 190, police 197, National Guard 193 in rural areas, fire 198.' }
+    helplines:
+      - id: tn-1899
+        name: الخط الأخضر 1899 / Ligne verte 1899
+        phone: '1899'
+        topics: [violence]
+        hours: { days: always }
+        url: https://findahelpline.com/countries/tn
+        status: verified
+        verified: { date: '2026-12-10', url: https://findahelpline.com/countries/tn, method: 'findahelpline entry marked verified by the helpline: 24/7, confidential, Arabic and French.' }
+      - id: tn-1809
+        name: 1809, Délégué à la protection de l'enfance
+        phone: '1809'
+        topics: [child-safety]
+        status: unverified
+        notes: From general knowledge; no official source opened yet.
+
+  EG:
+    name: { en: Egypt, fr: Égypte, es: Egipto, ar: مصر, fa: مصر }
+    emergency:
+      - { number: '123', service: medical }
+      - { number: '122', service: police }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.gov.uk/foreign-travel-advice/egypt/getting-help, method: 'FCDO page read.' }
+    helplines:
+      - id: eg-16000
+        name: خط نجدة الطفل
+        phone: '16000'
+        topics: [child-safety, children]
+        url: https://childhelplineinternational.org/members/helplines/
+        status: verified
+        verified: { date: '2026-12-10', url: https://childhelplineinternational.org/members/helplines/, method: 'Child Helpline International member list: National Council for Childhood and Motherhood, 16000. Egyptian press (2026) says free, 24/7; nccm.gov.eg did not load, so hours and cost are not shown.' }
+      - id: eg-16328
+        name: الأمانة العامة للصحة النفسية وعلاج الإدمان
+        phone: '16328'
+        topics: [distress]
+        status: unverified
+        notes: 'State broadcaster Maspero (2026-10-14) quotes the Ministry of Health: 24/7 hotline 16328. mohp.gov.eg did not load. Confirm on an official page.'
+
+  SA:
+    name: { en: Saudi Arabia, fr: Arabie saoudite, es: Arabia Saudí, ar: السعودية, fa: عربستان سعودی }
+    emergency:
+      - { number: '911', service: all }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.gov.uk/foreign-travel-advice/saudi-arabia/getting-help, method: 'FCDO page read.' }
+    helplines:
+      - id: sa-ncmh
+        name: المركز الوطني لتعزيز الصحة النفسية
+        phone: '920033360'
+        topics: [distress]
+        url: https://www.moh.gov.sa/en/ministry/information-and-services/pages/psychiatry.aspx
+        notes: Working hours differ between sources, so none are shown. Not a 24/7 line.
+        status: verified
+        verified: { date: '2026-12-10', url: https://www.moh.gov.sa/en/ministry/information-and-services/pages/psychiatry.aspx, method: 'Ministry of Health page: the call centre on 920033360 gives psychological consultations to everyone in the Kingdom.' }
+      - id: sa-116111
+        name: خط مساندة الطفل
+        phone: '116111'
+        topics: [children, child-safety]
+        url: https://childhelplineinternational.org/members/helplines/
+        status: verified
+        verified: { date: '2026-12-10', url: https://childhelplineinternational.org/members/helplines/, method: 'Child Helpline International member list: National Family and Safety Programme, 116111.' }
+
+  AE:
+    name: { en: United Arab Emirates, fr: Émirats arabes unis, es: Emiratos Árabes Unidos, ar: الإمارات, fa: امارات متحدهٔ عربی }
+    emergency:
+      - { number: '998', service: medical }
+      - { number: '999', service: police }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.gov.uk/foreign-travel-advice/united-arab-emirates/getting-help, method: 'FCDO page read.' }
+    helplines:
+      - id: ae-sharjah-800700
+        name: خط نجدة الطفل 800 700
+        phone: 800 700
+        area: sharjah
+        topics: [children, child-safety]
+        url: https://childhelplineinternational.org/members/helplines/
+        status: verified
+        verified: { date: '2026-12-10', url: https://childhelplineinternational.org/members/helplines/, method: 'Child Helpline International member list: Sharjah Social Services Department, 800700.' }
+      - id: ae-116111
+        name: Ministry of Interior, Child Protection Centre
+        phone: 116 111
+        topics: [child-safety]
+        status: unverified
+        notes: Listed on findahelpline.com without the "verified by this helpline" mark; moi-cpc.ae has a certificate error.
+      - id: ae-hope
+        name: Mental Support Line 800 HOPE
+        phone: 800 4673
+        topics: [distress]
+        status: unverified
+        notes: Press reports only (Gulf News); another source says the UAE has no national mental health line.
+      - id: ae-dfwac
+        name: Dubai Foundation for Women and Children
+        phone: 800 111
+        topics: [violence]
+        status: unverified
+        notes: 'dfwac.ae and findahelpline print "800111 5111"; confirm which digits to dial.'
+
+  JO:
+    name: { en: Jordan, fr: Jordanie, es: Jordania, ar: الأردن, fa: اردن }
+    emergency:
+      - { number: '911', service: all }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.gov.uk/foreign-travel-advice/jordan/getting-help, method: 'FCDO page read.' }
+    helplines:
+      - id: jo-110
+        name: خط 110 للأسرة والطفل (مؤسسة نهر الأردن)
+        phone: '110'
+        topics: [children, parents]
+        cost: free
+        url: https://childhelplineinternational.org/jordan-jrf-110-helpline/
+        notes: 'Hours differ by day (Sunday to Thursday 8:00-20:00, Friday and Saturday 9:00-17:00), which the hours labels cannot express, so none are shown.'
+        status: verified
+        verified: { date: '2026-12-10', url: https://childhelplineinternational.org/jordan-jrf-110-helpline/, method: 'Child Helpline International page "Jordan: JRF 110 Helpline": number 110, run by the Jordan River Foundation, free, Arabic. The findahelpline entry (marked verified by the helpline) agrees on free and confidential.' }
+
+  LB:
+    name: { en: Lebanon, fr: Liban, es: Líbano, ar: لبنان, fa: لبنان }
+    emergency:
+      - { number: '140', service: medical }
+      - { number: '112', service: police }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.gov.uk/foreign-travel-advice/lebanon/getting-help, method: 'FCDO page read.' }
+    helplines:
+      - id: lb-1564
+        name: خط الحياة 1564 / Embrace Lifeline
+        phone: '1564'
+        topics: [suicide, distress]
+        hours: { days: always }
+        cost: free
+        url: https://embracelebanon.org
+        status: verified
+        verified: { date: '2026-12-10', url: https://embracelebanon.org, method: 'Official site: "Emotional support and suicide prevention, free and 24/7", with the Ministry of Public Health.' }
+
+  QA:
+    name: { en: Qatar, fr: Qatar, es: Catar, ar: قطر, fa: قطر }
+    emergency:
+      - { number: '999', service: all }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.gov.uk/foreign-travel-advice/qatar/getting-help, method: 'FCDO page read.' }
+    helplines:
+      - id: qa-919
+        name: مركز الحماية والتأهيل الاجتماعي (أمان)
+        phone: '919'
+        topics: [child-safety, violence]
+        url: https://childhelplineinternational.org/members/helplines/
+        status: verified
+        verified: { date: '2026-12-10', url: https://childhelplineinternational.org/members/helplines/, method: 'Child Helpline International member list: AMAN Protection and Rehabilitation Centre, 919.' }
+
+  KW:
+    name: { en: Kuwait, fr: Koweït, es: Kuwait, ar: الكويت, fa: کویت }
+    emergency:
+      - { number: '112', service: all }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.gov.uk/foreign-travel-advice/kuwait/getting-help, method: 'FCDO page read.' }
+    helplines:
+      - id: kw-147
+        name: البرنامج الوطني لحماية الطفل
+        phone: '147'
+        topics: [child-safety]
+        url: https://childhelplineinternational.org/members/helplines/
+        status: verified
+        verified: { date: '2026-12-10', url: https://childhelplineinternational.org/members/helplines/, method: 'Child Helpline International member list: Kuwait National Child Protection Program, 147.' }
+
+  IR:
+    name: { en: Iran, fr: Iran, es: Irán, ar: إيران, fa: ایران }
+    emergency:
+      - { number: '115', service: medical }
+      - { number: '110', service: police }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.gov.uk/foreign-travel-advice/iran/getting-help, method: 'FCDO page read.' }
+    helplines:
+      - id: ir-yara
+        name: صدای یارا (انجمن حمایت از حقوق کودکان)
+        phone: '42152'
+        topics: [children, parents]
+        hours: { days: sat-wed, from: '9:00', to: '17:00' }
+        cost: free
+        url: https://irsprc.org
+        status: verified
+        verified: { date: '2026-12-10', url: https://findahelpline.com/countries/ir, method: 'findahelpline entry marked verified by the helpline. irsprc.org is live but prints no number on its home page.' }
+      - id: ir-crisis-text-line
+        name: خط بحران ایران (Iran Crisis Text Line)
+        chatUrl: https://irancrisisline.org
+        topics: [suicide, distress]
+        hours: { days: always }
+        cost: free
+        url: https://irancrisisline.org
+        notes: Based outside Iran; the site may be filtered inside the country.
+        status: verified
+        verified: { date: '2026-12-10', url: https://findahelpline.com/organizations/iran-crisis-text-line, method: 'findahelpline entry marked verified by the helpline: free, 24/7, for Persian speakers anywhere. Official site opened.' }
+      - id: ir-123
+        name: اورژانس اجتماعی
+        phone: '123'
+        topics: [child-safety, violence]
+        status: unverified
+        notes: 'Widely reported (Mehr 2025, quoting the State Welfare Organization: free, day and night) and listed on findahelpline.com without the "verified" mark. behzisti.ir blocks access from here; confirm from Iran.'
+      - id: ir-1480
+        name: صدای مشاور
+        phone: '1480'
+        topics: [distress]
+        status: unverified
+        notes: 'State Welfare Organization counselling line per Mehr (2025); findahelpline.com lists the same number as the addiction helpline. Confirm from Iran.'
+
+  AF:
+    name: { en: Afghanistan, fr: Afghanistan, es: Afganistán, ar: أفغانستان, fa: افغانستان }
+    emergency:
+      - { number: '119', service: police }
+    verifiedEmergency: { date: '2026-12-10', url: https://www.gov.uk/foreign-travel-advice/afghanistan/getting-help, method: 'FCDO page read (police only).' }
+    helplines:
+      - id: af-awaaz
+        name: Awaaz
+        phone: '410'
+        topics: []
+        status: unverified
+        notes: 'Humanitarian information line, not a mental health line. Listed by UNHCR Afghanistan per search results (help.unhcr.org blocks scripted requests).'

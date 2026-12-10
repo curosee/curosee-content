@@ -11,6 +11,7 @@
   "scripts": {
     "content:check": "node scripts/content-check.mjs",
     "schema:build": "node scripts/build-json-schema.mjs",
+    "help:build": "node scripts/build-help.mjs",
     "migrate:export": "bash scripts/migrate/export-db.sh",
     "migrate:wordpress": "node scripts/migrate/migrate-wordpress.mjs",
     "test": "node --test \"scripts/**/*.test.mjs\""

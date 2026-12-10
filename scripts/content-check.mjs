@@ -17,6 +17,8 @@
 //   (by extension or by content)
 // - redirects: content/redirects.generated.json schema, unique sources, targets exist (warn when a target is
 //   a draft in every locale)
+// - crisis resources: content/guidelines/crisis-resources.yml schema and cross-checks (scripts/lib/crisis.mjs);
+//   the generated "help lines by country" section of content/pages/help/ matches the file (npm run help:build)
 //
 // Usage: node scripts/content-check.mjs [--strict] [--quiet]
 //   --strict  warnings fail too    --quiet  only print errors and the summary
@@ -50,6 +52,7 @@ import { parseFrontmatter } from './lib/frontmatter.mjs';
 import { bodyHash } from './lib/hash.mjs';
 import { duplicateParagraphs, footnotes } from './lib/lint.mjs';
 import { FORBIDDEN_PATTERNS, SUSPICIOUS_PATTERNS, findPatterns } from './lib/patterns.mjs';
+import { CRISIS_FILE, loadCrisis, withNumbersSection } from './lib/crisis.mjs';
 import { classifyHtml, unsafeUrlReason, urlScheme } from './lib/safety.mjs';
 import { SCHEMAS, categoriesSchema, missingLocalesSchema, redirectsSchema } from './lib/schema.mjs';
 
@@ -256,6 +259,18 @@ if (existsSync(redirectsFile)) {
         }
       }
     }
+  }
+}
+
+// ---------------------------------------------------------------------------------------------
+// Crisis resources and the help page.
+const crisis = await loadCrisis();
+if (crisis) {
+  for (const p of crisis.problems) (p.level === 'error' ? error : warn)(CRISIS_FILE, p.message);
+  for (const [locale, entry] of crisis.data ? (entries.get('pages')?.get('help') ?? []) : []) {
+    const next = withNumbersSection(entry.body, crisis.data, locale);
+    if (next === null) error(entry.file, `missing heading "## ${crisis.data.labels.numbersHeading[locale]}" (generated from crisis-resources.yml)`);
+    else if (next.trim() !== entry.body.trim()) error(entry.file, 'help lines are out of date with content/guidelines/crisis-resources.yml: run npm run help:build');
   }
 }
 

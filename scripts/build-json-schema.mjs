@@ -6,6 +6,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { z } from 'zod';
 import { ROOT } from './lib/config.mjs';
+import { crisisSchema } from './lib/crisis.mjs';
 import { articleSchema, authorSchema, categoriesSchema, missingLocalesSchema, pageSchema, redirectsSchema } from './lib/schema.mjs';
 
 const check = process.argv.includes('--check');
@@ -16,6 +17,7 @@ const outputs = {
   categories: [categoriesSchema, 'content/taxonomies/categories.yml'],
   'missing-locales': [missingLocalesSchema, 'content/missing-locales.yml'],
   redirects: [redirectsSchema, 'content/redirects.generated.json'],
+  'crisis-resources': [crisisSchema, 'content/guidelines/crisis-resources.yml (cross-checks such as known label keys are in scripts/lib/crisis.mjs)'],
 };
 
 const dir = path.join(ROOT, 'schema');
