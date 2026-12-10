@@ -1,151 +1,110 @@
 ---
 translationKey: screen-time-for-kids-how-to-keep-it-healthy-and-fun
-title: "Screen Time for Kids: How to Keep It Healthy and Fun"
-description: Screen time influences sleep, physical activity, and social-emotional skills, and its impact varies by age.
+title: How much screen time is OK for kids? A guide by age
+description: WHO advises no screens before 2 and up to 1 hour a day at ages 2 to 4. From 5, no health body sets a daily number. Here is what matters instead.
 date: "2025-09-10"
+updated: "2026-12-10"
 author: curosee-team
 category: parental-education
+image: /media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/girl-cheering-at-laptop.webp
+imageAlt: A smiling girl raises her arms in front of a laptop, with full bookshelves behind her.
+imageCredit: Annie Spratt / Unsplash
+faq:
+  - q: Is 2 hours of screen time a day too much?
+    a: It depends on age. For children aged 2 to 4, WHO (2019) advises no more than 1 hour a day of sitting screen time, so 2 hours is above that. From age 5, no major health body sets a daily number. Instead of counting, check whether your child sleeps well, moves every day, plays offline and enjoys family time.
+  - q: Do video calls with family count as screen time?
+    a: Live video calls are different from watching videos, because your child talks and reacts to a real person. The French expert commission (2024) does not object to short, occasional video calls, for example with grandparents, even for very young children. Keep them short and stay close so you can help your child join in.
+  - q: Does homework on a screen count?
+    a: WHO (2020) asks families to limit recreational screen time, which means screens used for fun. Schoolwork is a separate need. Still, long days on screens add up for the eyes and body, so build in movement breaks and keep the hour before bed free of screens when you can.
+  - q: What if we are already well over the guidance?
+    a: You are not failing, and most families are in the same place. Pick one small change rather than a big cut, such as screen-free dinners or charging devices outside the bedroom. Add one offline activity your child enjoys. Small steps that stick help more than strict rules that collapse after a week.
 sourceLocale: en
 translation:
   status: source
 draft: false
-legacy:
-  wpId: 1022
-  wpUrl: https://cms.curosee.com/articles/parental-education/screen-time-for-kids-how-to-keep-it-healthy-and-fun/
 aliases:
   - /articles/conseils-pour-une-meilleure-utilisation-des-ecrans-chez-les-jeunes-et-les-enfants
   - /articles/medias-numeriques-promotion-dune-utilisation-saine-chez-les-jeunes-enfants-et-les-adolescents
+legacy:
+  wpId: 1022
+  wpUrl: https://cms.curosee.com/articles/parental-education/screen-time-for-kids-how-to-keep-it-healthy-and-fun/
 ---
 
-**Screen time influences sleep, physical activity, and social-emotional skills, and its impact varies by age.** WHO (2019) warns that sedentary screen use reduces active play and sleep—especially in early childhood—while the AAP (2016; reaffirmed 2022) advises families to replace rigid daily numbers for 6+ with a **Family Media Plan** balancing screens with sleep, schoolwork, and face-to-face interaction.
+There is no single right number of hours for every child. WHO (2019) advises no screen time before age 2 and up to 1 hour a day for ages 2 to 4.[^1] For children aged 5 and over, no major health body sets a daily limit. What matters more is whether screens leave room for sleep, movement, play and family time.
 
-Common Sense Media (2021) shows heavy usage—about **8.5 hours for teens** and **5.5 hours for 8–12-year-olds**—underscoring the need for clear, age-appropriate boundaries.
+## Key takeaways
 
-## How Screen Time Affects Children and Adolescents
+- Only WHO gives daily numbers, and only for children under 5: no screen time before 2, and up to 1 hour a day at ages 2 to 4.
+- WHO, the American Academy of Pediatrics (AAP) and French experts disagree on details because each looks at a different question.
+- From age 5, no health body sets a daily limit; look at sleep, movement, play and the kind of content instead.
+- For babies and toddlers, time with people, talk and play matters most.
+- A family plan made together, with screen-free bedrooms and meals, works at every age.
 
-The impact of **screen time on children and adolescents** is a growing concern for parents and health experts. The **American Academy of Pediatrics (AAP, 2016; reaffirmed 2022)** stresses that **children’s screen time** must be carefully monitored to support healthy development.
+## How much screen time is recommended at each age?
 
-The **World Health Organization (WHO, 2019)** highlights that excessive **time kids spend in front of a screen** reduces physical activity and sleep quality, especially for **younger children**.
+Three trusted bodies give advice. They agree on the big picture but not on every detail. Here they are side by side.
 
-![time kids spend daily for reading](/media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/image-99774da2.webp)
+| Age | WHO | AAP (2026) | French expert commission (2024) |
+|---|---|---|---|
+| Under 1 | No screen time (2019) | No time limit; babies learn best from real-world interactions | No screens before age 3 |
+| 1 year | No sitting screen time (2019) | No time limit; focus on real-world play and talk | No screens before age 3 |
+| 2 years | Up to 1 hour a day, less is better (2019) | No time limit; good content watched together | No screens before age 3 |
+| 3-4 years | Up to 1 hour a day, less is better (2019) | No time limit; good content, watching together, screen-free meals and bedrooms | Avoid until 6, or keep it occasional, educational and with an adult |
+| 5 years | Limit recreational screen time; no number (2020) | No time limit; a family media plan | Avoid until 6, or keep it occasional, educational and with an adult |
+| 6-10 years | Limit recreational screen time; no number (2020) | No time limit; screen-free bedrooms, meals and the hour before bed | Moderate, supervised use; no phone of their own before 11 |
+| 11-14 years | Limit recreational screen time; no number (2020) | No time limit; no single right age for a first phone | From 11, a phone without internet; from 13, internet but no social media |
+| 15-17 years | Limit recreational screen time; no number (2020) | No time limit; protect sleep and watch for apps designed to keep teens scrolling | Social media from 15, ideally on platforms without addictive design |
 
-**Common Sense Media (2021) reports that teens (13–18) average about 8.5 hours daily and children (8–12) about 5.5 hours, outside of schoolwork.**
+Sources: WHO 2019 and 2020,[^1][^2] AAP 2026,[^3] French expert commission 2024.[^4]
 
-Parents need to focus on how much **screen time for kids** is truly healthy, since a recent **study found** strong links between the **relationship between screen time** and a child’s development.
+**Why do they differ?** WHO looks at physical activity and sleep in young children. The AAP looks at content, context and how apps are designed, and it dropped time limits in 2026. The French commission takes a careful, step-by-step view and sets ages for phones and social media. Following any of them is a reasonable choice.
 
-Experts also highlight that as a child grows, the amount of screen time should adjust to their needs, reinforcing that balance is key.
+## Why is less screen time better for babies and toddlers?
 
-### Impact of Screen Time on Children’s Health
+Young children learn language, feelings and problem-solving from people. Back-and-forth talk, play and books give them practice that a screen cannot.
 
-Research shows that **screen time on children’s health** can influence both **physical and mental health** outcomes. The **AAP (2016, 2022)** found that **excessive screen time** is linked to obesity, sleep disruption, and reduced school performance.
+A Japanese study of more than 7,000 children found that more screen time at age 1 was linked with a higher chance of delays in communication and problem-solving at ages 2 and 4.[^5] This kind of study shows a link, not proof that screens caused the delays. Still, it fits with what all three bodies say: at this age, people come first.
 
-A **JAMA Pediatrics study (Madigan et al., 2023)** revealed that early **screen use**—as young as **age 1**—was associated with developmental delays by **age 2** and **age 4**. The **WHO (2019)** also warns that too much **time on screens** can displace vital physical activity.
+If you use screens with a toddler, keep it short, pick calm content and watch together. Our article on [screens and toddlers' development](/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau) goes further.
 
-These findings stress the importance of **reducing screen time** and managing the **amount of time spent watching** media daily.
+## What are better questions than "how many hours?"
 
-Health organizations, including the **Mayo Clinic Health System**, caution that the **use of screen** in early life shapes long-term wellness. It’s vital to **talk to your child** about how much **time kids spend** daily on devices, and monitor where the **child spend** most of their time with screens.
+For school-age children and teens, the clock tells you little. The AAP suggests looking at the whole picture around a child's media use: the child, the content, how calm they feel, what screens crowd out, and how you talk about it.[^6] Four everyday questions help:
 
-![kids spend daily on devices](/media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/image-daf7c9ce.webp)
+1. **Sleep:** Is your child getting enough, and are screens out of the bedroom at night? Our [sleep article](/articles/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant) explains why the hour before bed matters.
+2. **Movement:** Do they move and play actively every day? WHO (2020) suggests an average of 60 minutes of activity a day for ages 5 to 17.[^2]
+3. **Play and people:** Is there still time for friends, family, hobbies and boredom?
+4. **Content:** Is what they watch or play suited to their age, and do they come away calm or wound up?
 
-### Effects of Too Much Time on Screens
+If the answers are mostly yes, the exact number of minutes matters less. If not, change one thing at a time. You can read more about [what research says about the downsides](/articles/negative-effects-of-screen-time-on-children-what-science-says).
 
-The **effects of too much screen time** extend beyond physical health to **social development** and emotional well-being. According to **AAP experts (Strasburger et al., 2013)**, heavy reliance on **screen media** can negatively affect attention spans, relationships, and self-regulation in **children and adolescents**.
+## How do I set screen rules that actually stick?
 
-A **Common Sense Media (2021)** survey confirmed that **increased screen time** among **school-aged children** often replaces face-to-face family interaction. Studies reviewed by **WHO (2019)** also highlight that **children younger than 5** need active play rather than prolonged **time watching** digital media.
+Rules work best when children help make them and when adults follow them too.
 
-Together, these findings reveal why parents should set clear **screen time rules**.
+- **Make a family plan together.** Our [media plan tool](/tools/media-plan) walks you through devices, times and places.
+- **See where the time goes.** The [screen-time calculator](/tools/screen-time) shows a typical day at a glance, so you can talk about it calmly.
+- **Start with screen-free places and times.** Bedrooms, meals and the hour before bed are a good first step at any age.[^3]
+- **Prefer shared devices for younger children.** A family tablet in the living room makes it easier to watch together.
+- **Plan the first phone.** No single age suits every child. The [first phone article](/articles/la-france-veut-reguler-le-temps-decran-des-enfants) compares the French milestones with other advice.
+- **Review the plan as children grow.** A rule that suits a 7-year-old will not fit a 14-year-old.
 
-When **school-aged children** return **home from school**, their **total screen time** often spikes, raising concerns about the balance between play and **media time**. Research shows that there are clear **age limits** that help guide families, ensuring the **rest of the time** is spent on social interaction, reading, or outdoor play.
+## Try this offline
 
-## Expert Guidance (AAP & WHO) — What to Apply at Home
+**The 20-minute screen-swap list** (about 20 minutes, ages 4 and up, you need paper and a pen)
 
-Global health authorities consistently highlight the importance of setting **screen time limits** for children and adolescents. The **American Academy of Pediatrics (AAP, 2016; reaffirmed 2022)** provides clear guidance on **screen media** use, stressing that **children’s screen time** should be age-appropriate and monitored.
+1. Sit down together and ask: "What do you love doing when there is no screen?"
+2. Write down 10 ideas your child chooses, from building a den to baking or kicking a ball.
+3. Stick the list on the fridge.
+4. Next time a screen session ends, your child picks one idea from the list.
 
-Similarly, the **World Health Organization (WHO, 2019)** recommends restricting **screen use** for **children younger than 5**, focusing instead on active play. These guidelines help parents manage the **amount of time kids spend watching** digital media responsibly.
+Printable: our blank Family Agreement will soon be in CuroSee's printables. A plain sheet of paper on the fridge works just as well tonight.
 
-![kids and screen](/media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/image-f093cc80.webp)
+This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.
 
-The **American Academy of Pediatrics discourages media use** for **children younger than 18 months**, except for **video chatting**. For **children ages 2–5**, they recommend limiting **screen time to about 1 hour per day** of high-quality programming.
-
-For **school-aged children**, the AAP emphasizes consistent **screen time rules** and co-viewing to ensure content supports **healthy development** (AAP, 2016; reaffirmed 2022).
-
-The AAP has set clear boundaries for **18 months of age, children ages 2**, and **children 2–5**, making sure families understand when **screen time is appropriate**. They also stress the importance of guiding how a **child uses** devices, encouraging parents to **let your child** learn with quality content rather than passive viewing.
-
-The **American Academy of Child and Adolescent Psychiatry** advises families to create shared agreements around **screen time use**. Their recommendations stress balancing **digital media** with non-digital play, limiting non-educational screen time, and encouraging face-to-face interaction for **children and adolescents**.
-
-This approach supports better **physical and mental health** outcomes, reducing the **negative impacts of excessive screen time** (Strasburger et al., 2013).
-
-## Setting Healthy Screen Time Limits by Child’s AgeEstablishing screen time limits is one of the most effective ways to ensure a child’s healthy development. The American Academy of Pediatrics (AAP, 2016; reaffirmed 2022) notes that the amount of time spent watching digital media should depend on the child’s age and maturity level.The World Health Organization (WHO, 2019) stresses that for children younger than 5, screen time is appropriate only in short, controlled periods. Clear guidelines help parents manage their child’s screen time and create a healthy balance
-
-### How Much Screen Time Is Appropriate?
-
-The AAP recommends **children aged 2–5** limit **screen time to about 1 hour per day** of high-quality content, while **school-aged children** should follow consistent **screen time rules** with emphasis on balance.
-
-The **WHO (2019)** adds that **younger children** need more physical play than **time spent watching** screens. Evidence from **Madigan et al. (2023, JAMA Pediatrics)** shows that early **increased screen time** may affect communication and problem-solving skills by **age 2 and age 4**.
-
-### Managing Your Child’s Screen Time at Home
-
-Parents can **manage their child’s screen time** by setting boundaries on **screen media** in the **child’s bedroom**, using parental controls, and co-viewing content. The **AAP (2016, 2022)** advises families to **limit non-educational screen time** and focus on creating healthy routines.
-
-Surveys from **Common Sense Media (2021)** reveal that when **parents and kids** follow agreed **screen time rules**, children are less likely to experience the **negative impacts of excessive screen time**, supporting long-term **physical and mental health**.
-
-For **children ages 2–5** and **school aged children**, experts highlight that parents should manage the **amount of time spent** on devices with clear **screen time rules**. This balance ensures the **child’s screen time** supports learning and play, while helping parents **manage your child’s screen time** effectively across the day.
-
-![talk to your child about screens](/media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/image-d8cf81b3.webp)
-
-## Different Types of Screens and Their Impact
-
-The **type of screen** children use can influence the **effects of screentime** on their development. While **watching TV** often leads to passive consumption, **tablets and smartphones** encourage interactive engagement but can increase distraction.
-
-The **American Academy of Pediatrics (AAP, 2016; reaffirmed 2022)** stresses that **the impact of screen time** varies by content and context. The **World Health Organization (WHO, 2019)** adds that prolonged exposure to **electronic devices** at a young age can displace active play and reduce sleep quality.
-
-### Watching TV vs. Tablets and Smartphones
-
-Research shows **time spent watching** television is generally more passive, while **tablet** and **smartphone** use allows for interactive learning. However, **children aged 2–5** who spend too much time on these devices face challenges with focus and sleep.
-
-According to **Common Sense Media (2021), children today** often multitask across multiple screens, increasing total **media time**. The **AAP (2016, 2022)** advises parents to **limit screen time** in the **child’s bedroom** to encourage healthier habits and reduce overuse.
-
-### Screen Media and Digital Media: Positive and Negative Uses
-
-Not all **screen media** is harmful—**screen time can be educational** when parents guide children toward quality content. A **systematic review and meta-analysis** has shown both **positive and negative** associations between **digital media** use and learning outcomes.
-
-According to **Strasburger et al. (2013, AAP)**, excessive **media use** may harm attention and **social development**, while balanced **screen time use** supports skills like problem-solving. The **WHO (2019)** stresses the importance of limiting **non-educational screen time** to promote overall **healthy development**.
-
-## Practical Tips to Reduce Screen Use
-
-Parents often struggle with the **amount of time spent in front of a screen**, but practical strategies can help. The **American Academy of Pediatrics (AAP, 2016; reaffirmed 2022)** recommends setting **screen time rules** that fit the **child’s age** and developmental needs.
-
-The **World Health Organization (WHO, 2019)** encourages families to **reduce screen use** by promoting active play. According to **Common Sense Media (2021)**, when **parents and kids** work together, they can successfully create routines that balance **media time** with non-digital activities.
-
-### Screen Time Rules for Parents and Kids
-
-Establish consistent **screen time rules**—such as no devices at meals and limits on **time kids spend watching TV**. The **AAP (2016, 2022)** suggests shared agreements between **parents and kids** to reduce conflict and promote **healthy screen time** habits.
-
-### Healthy Alternatives to Reduce Screen
-
-Encourage **children today** to swap **media time** with offline activities like puzzles, sports, or reading. The **WHO (2019)** highlights that replacing **children’s screen time** with physical play supports **healthy development** and improves sleep quality.
-
-### Encouraging Healthy Screen Time HabitsAllowing your child to make choices within set boundaries teaches balance. According to Strasburger et al. (2013, AAP), when parents encourage your child to mix digital media with offline play, it reduces the negative impacts of excessive screen time.
-
-## The Balance: Parents and Kids Together
-
-Finding balance in **children’s screen time** requires active involvement from both parents and kids. The **American Academy of Pediatrics (AAP, 2016; reaffirmed 2022)** emphasizes that parents should model healthy behaviors while children learn to self-regulate.
-
-The **World Health Organization (WHO, 2019)** highlights that family routines reducing the **amount of time spent in front of a screen** improve **physical and mental health**. Surveys by **Common Sense Media (2021)** show that when families cooperate, they reduce the **negative impacts** of **excessive screen time**.
-
-### Parents and Kids: Shared Responsibility for Healthy Screen TimeChildren and their parents share responsibility in managing media time. According to Strasburger et al. (2013, AAP), when parents and kids set screen use boundaries together, the impact of screen time is more positive.
-
-**Common Sense Media (2021)** reports that children are more likely to follow **screen time rules** if they see parents reducing their own **time on screens**, creating healthier digital routines for the whole family.
-
-## ConclusionScreens are part of childhood; structure makes them safe. WHO (2019) recommends no sedentary screen time in infancy and limiting use in preschool years, while the AAP (2016; reaffirmed 2022) emphasizes a Family Media Plan for school-aged children and teens. Evidence links poorly managed use with sleep disruption, obesity risk, and developmental delays (Madigan et al., 2023).
-
-The path forward isn’t elimination but **management**: set age-based limits, keep devices out of bedrooms, co-view high-quality content, and replace downtime with **active play, reading, and offline social time.
-
-Resources:**
-
-- American Academy of Pediatrics (AAP). (2016, reaffirmed 2022). Media and young minds; Media use in school-aged children and adolescents. Pediatrics, 138(5). https://doi.org/10.1542/peds.2016-2591
-- Strasburger, V. C., Hogan, M. J., Mulligan, D. A., Ameenuddin, N., Christakis, D. A., Cross, C., … & Media Committee, American Academy of Pediatrics. (2013). Children, adolescents, and the media. Pediatrics, 132(5), 958–961. https://doi.org/10.1542/peds.2013-2656
-- World Health Organization (WHO). (2019). Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age. Geneva: World Health Organization. https://www.who.int/publications/i/item/9789241550536
-- Madigan, S., Browne, D., Racine, N., Mori, C., & Tough, S. (2023). Association between screen time at age 1 year and communication and problem-solving developmental delays at ages 2 and 4 years. JAMA Pediatrics, 177(8), 808–815. https://doi.org/10.1001/jamapediatrics.2023.2008
-- Common Sense Media. (2021). The Common Sense census: Media use by tweens and teens, 2021. San Francisco, CA: Common Sense Media. https://www.commonsensemedia.org/research
-- Mayo Clinic Health System. (n.d.). Children and screen time: How to guide your child. Mayo Clinic Health System. Retrieved 2024, from https://www.mayoclinichealthsystem.org
+[^1]: World Health Organization (2019). *Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age*. https://www.who.int/publications/i/item/9789241550536
+[^2]: World Health Organization (2020). *WHO guidelines on physical activity and sedentary behaviour*. https://www.who.int/publications/i/item/9789240015128
+[^3]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
+[^4]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). *Enfants et écrans. À la recherche du temps perdu*. https://www.vie-publique.fr/rapport/293978-exposition-des-enfants-aux-ecrans-rapport-au-president-de-la-republique
+[^5]: Takahashi I, et al. (2023). Screen Time at Age 1 Year and Communication and Problem-Solving Developmental Delay at 2 and 4 Years. *JAMA Pediatrics*, 177(10), 1039-1046. https://doi.org/10.1001/jamapediatrics.2023.3057
+[^6]: American Academy of Pediatrics (2026). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media (the 5 Cs: Child, Content, Calm, Crowding Out, Communication). https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/
