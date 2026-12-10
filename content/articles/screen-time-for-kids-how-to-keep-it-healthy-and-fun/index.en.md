@@ -30,7 +30,7 @@ legacy:
   wpUrl: https://cms.curosee.com/articles/parental-education/screen-time-for-kids-how-to-keep-it-healthy-and-fun/
 ---
 
-There is no single right number of hours for every child. WHO (2019) advises no screen time before age 2 and up to 1 hour a day for ages 2 to 4.[^1] For children aged 5 and over, no major health body sets a daily limit. What matters more is whether screens leave room for sleep, movement, play and family time.
+There is no single right number of hours for every child. WHO (2019) advises no screen time before age 2 and up to 1 hour a day for ages 2 to 4.[^1] For children aged 5 and over, no major health body sets a daily limit. What matters is whether screens leave room for sleep, movement, play and family time.
 
 ## Key takeaways
 
