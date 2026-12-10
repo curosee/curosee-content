@@ -1,7 +1,7 @@
 ---
 translationKey: usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes
 title: "Pantallas, ansiedad y bajo ánimo en niños y adolescentes: qué ayuda"
-description: La investigación encuentra una relación pequeña entre pantallas y ansiedad o bajo ánimo, y va en ambos sentidos. Sueño, movimiento y personas son el punto de partida.
+description: "La investigación ve una relación pequeña entre pantallas y ansiedad o bajo ánimo, en ambos sentidos. Sueño, movimiento y personas: por ahí se empieza."
 date: "2023-12-06"
 updated: "2026-12-10"
 author: curosee-team
