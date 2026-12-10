@@ -1,6 +1,6 @@
 ---
 translationKey: les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants
-title: Les écrans causent-ils des troubles d'apprentissage ? Idées reçues
+title: "Les écrans causent-ils des troubles d'apprentissage\_? Idées reçues"
 description: Les écrans ne causent ni dyslexie ni TDAH. Ils peuvent jouer sur le sommeil, l'attention et le langage, et certains outils aident les enfants dys.
 date: "2023-08-03"
 updated: "2026-12-10"
@@ -10,14 +10,14 @@ image: /media/articles/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfant
 imageAlt: Un enfant avec un casque audio prend des notes à côté d'un ordinateur portable
 imageCredit: Compare Fibre / Unsplash
 faq:
-  - q: Les écrans causent-ils le TDAH ?
+  - q: "Les écrans causent-ils le TDAH\_?"
     a: Non. Le TDAH est lié à des différences génétiques et se retrouve souvent dans une même famille. Une étude menée auprès d'adolescents a montré qu'un usage très fréquent des médias numériques était associé à un risque un peu plus élevé de signaler des symptômes de TDAH deux ans plus tard, mais elle ne pouvait pas prouver que les écrans en étaient la cause. Les écrans peuvent rendre l'attention plus difficile pour certains enfants, surtout quand ils empiètent sur le sommeil.
-  - q: Les écrans peuvent-ils causer l'autisme ?
-    a: Non. Le NHS, le service de santé britannique, explique que l'autisme est présent dès la naissance et que sa cause exacte n'est pas connue, même s'il peut se retrouver dans une même famille. Certains enfants autistes sont très attirés par les écrans, ce qui peut faire croire à un lien inversé. Si vous remarquez des signes d'autisme, parlez-en à votre médecin ; les habitudes d'écran n'en sont pas la cause.
-  - q: Les applis éducatives sont-elles utiles pour les enfants qui ont des troubles d'apprentissage ?
-    a: "Certains outils peuvent beaucoup aider, surtout la synthèse vocale, les livres audio, la dictée vocale et les réglages qui rendent un texte plus lisible. Ils fonctionnent mieux comme aides choisies avec l'enseignant, pas comme remplacement de l'enseignement. Méfiez-vous des applis qui promettent de guérir la dyslexie ou le TDAH ou de les faire disparaître par l'entraînement : aucune appli n'en est capable."
+  - q: "Les écrans peuvent-ils causer l'autisme\_?"
+    a: "Non. Le NHS, le service de santé britannique, explique que l'autisme est présent dès la naissance et que sa cause exacte n'est pas connue, même s'il peut se retrouver dans une même famille. Certains enfants autistes sont très attirés par les écrans, ce qui peut faire croire à un lien inversé. Si vous remarquez des signes d'autisme, parlez-en à votre médecin\_; les habitudes d'écran n'en sont pas la cause."
+  - q: "Les applis éducatives sont-elles utiles pour les enfants qui ont des troubles d'apprentissage\_?"
+    a: "Certains outils peuvent beaucoup aider, surtout la synthèse vocale, les livres audio, la dictée vocale et les réglages qui rendent un texte plus lisible. Ils fonctionnent mieux comme aides choisies avec l'enseignant, pas comme remplacement de l'enseignement. Méfiez-vous des applis qui promettent de guérir la dyslexie ou le TDAH ou de les faire disparaître par l'entraînement\_: aucune appli n'en est capable."
 seo:
-  title: "Écrans et troubles d'apprentissage : idées reçues et faits"
+  title: "Écrans et troubles d'apprentissage\_: idées reçues et faits"
 sourceLocale: en
 translation:
   status: machine
@@ -39,13 +39,13 @@ Non. Les écrans ne causent ni la dyslexie, ni la dyscalculie, ni le TDAH. Ce so
 - Certains outils, comme la synthèse vocale et les livres audio, aident vraiment les enfants qui apprennent autrement.
 - Si votre enfant a du mal à l'école, commencez par l'enseignant, puis le médecin. Un accompagnement précoce facilite la scolarité.
 
-## Qu'est-ce qui cause les troubles d'apprentissage ?
+## Qu'est-ce qui cause les troubles d'apprentissage ?
 
 Les troubles spécifiques des apprentissages sont des différences dans la façon dont le cerveau traite l'information. La dyslexie touche surtout la lecture, l'écriture et l'orthographe. Elle n'a rien à voir avec l'intelligence.[^1] Le TDAH peut être lié à des différences génétiques et se retrouve souvent dans une même famille.[^2] L'autisme est présent dès la naissance.[^3]
 
 Aucun de ces troubles n'est causé par les écrans, par les choix d'un parent ou par la paresse d'un enfant. Les enfants concernés travaillent souvent très dur et peuvent se sentir découragés quand l'école est difficile.
 
-## Sur quoi les écrans peuvent-ils jouer ?
+## Sur quoi les écrans peuvent-ils jouer ?
 
 Les écrans ne créent pas de trouble d'apprentissage, mais ils peuvent rendre les apprentissages plus difficiles pour n'importe quel enfant, de trois façons.
 
@@ -53,22 +53,22 @@ Les écrans ne créent pas de trouble d'apprentissage, mais ils peuvent rendre l
 - **L'attention.** Une étude menée auprès d'environ 2 600 adolescents de 15 et 16 ans a montré que ceux qui pratiquaient très souvent de nombreuses activités numériques étaient un peu plus susceptibles de signaler des symptômes de TDAH deux ans plus tard.[^5] L'étude ne pouvait pas prouver que les écrans causaient ces symptômes, et elle ne mesurait pas les diagnostics de TDAH.
 - **Le langage et le jeu.** Une méta-analyse de 42 études publiée en 2020 a montré que les jeunes enfants exposés à plus d'écrans et à plus de télévision en fond sonore avaient tendance à avoir un langage moins développé. Les programmes éducatifs et le visionnage partagé étaient associés à un meilleur langage.[^6]
 
-La question n'est donc pas tant « écrans ou pas d'écrans » que quoi, quand et avec qui.
+La question n'est donc pas tant « écrans ou pas d'écrans » que quoi, quand et avec qui.
 
-## Comment la technologie peut-elle aider les enfants qui apprennent autrement ?
+## Comment la technologie peut-elle aider les enfants qui apprennent autrement ?
 
 Pour beaucoup d'enfants ayant des troubles d'apprentissage, la technologie est un pont, pas un obstacle. Le NHS cite l'usage de la technologie, par exemple pour rendre les écrans plus faciles à lire, parmi les façons dont l'école peut soutenir les enfants dyslexiques.[^1]
 
-Parmi les outils utiles :
+Parmi les outils utiles :
 
-- **la synthèse vocale**, qui lit le texte à voix haute ;
-- **les livres audio**, pour profiter d'histoires à la hauteur de sa réflexion ;
-- **la dictée vocale**, pour les enfants qui trouvent l'écriture lente ou fatigante ;
+- **la synthèse vocale**, qui lit le texte à voix haute ;
+- **les livres audio**, pour profiter d'histoires à la hauteur de sa réflexion ;
+- **la dictée vocale**, pour les enfants qui trouvent l'écriture lente ou fatigante ;
 - **les réglages de lecture**, comme un texte plus grand, plus d'espacement ou une autre couleur de fond.
 
 Choisissez ces outils avec l'enseignant, pour qu'ils correspondent à la façon dont votre enfant apprend en classe.
 
-## Quelles sont les idées reçues sur les écrans et l'apprentissage ?
+## Quelles sont les idées reçues sur les écrans et l'apprentissage ?
 
 | Idée reçue | Ce que l'on sait |
 |---|---|
@@ -84,7 +84,7 @@ Si votre enfant trouve la lecture, l'écriture, les nombres ou la concentration 
 
 1. **Parlez à l'enseignant** ou à l'équipe pédagogique. Ils peuvent partager ce qu'ils observent en classe et proposer un accompagnement.
 2. **Consultez votre médecin ou un pédiatre.** Il peut vérifier l'audition et la vue, qui peuvent jouer sur les apprentissages, et vous orienter si besoin.[^1]
-3. **Renseignez-vous sur les spécialistes :** un orthophoniste pour le langage et la lecture, ou un psychologue pour un bilan.
+3. **Renseignez-vous sur les spécialistes :** un orthophoniste pour le langage et la lecture, ou un psychologue pour un bilan.
 
 Gardez la confiance de votre enfant au centre. Dites-lui que son cerveau fonctionne à sa manière et que vous allez trouver ensemble ce qui l'aide.
 
@@ -95,13 +95,13 @@ Notre article sur [les écrans à l'école](/articles/les-ecrans-a-lecole-ya-t-i
 Partagez ce soir 10 minutes de lecture à tour de rôle.
 
 1. Laissez votre enfant choisir un livre, une BD ou un magazine, même s'il paraît facile.
-2. Lisez à tour de rôle : vous lisez une page, puis il lit une ligne ou une page, ou il vous raconte ce qui se passe sur les images.
-3. Faites une pause pour poser une question : « À ton avis, que va-t-il se passer ensuite ? »
+2. Lisez à tour de rôle : vous lisez une page, puis il lit une ligne ou une page, ou il vous raconte ce qui se passe sur les images.
+3. Faites une pause pour poser une question : « À ton avis, que va-t-il se passer ensuite ? »
 4. Arrêtez tant que c'est encore amusant, et félicitez l'effort plutôt que la vitesse.
 
-**Durée :** 10 minutes. **Âges :** de 4 à 10 ans. **Matériel :** n'importe quel livre.
+**Durée :** 10 minutes. **Âges :** de 4 à 10 ans. **Matériel :** n'importe quel livre.
 
-Imprimez notre fiche « lire ensemble » pour garder la trace des livres partagés, depuis nos [ressources à imprimer](/printables).
+Imprimez notre fiche « lire ensemble » pour garder la trace des livres partagés, depuis nos [ressources à imprimer](/printables).
 
 Cet article donne des informations générales et ne remplace pas un avis médical. Si vous êtes inquiet pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
