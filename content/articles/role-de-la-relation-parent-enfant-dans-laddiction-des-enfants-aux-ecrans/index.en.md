@@ -12,6 +12,9 @@ translation:
   status: machine
   sourceHash: 206a28d09fd0f2f3
 draft: false
+aliases:
+  - /articles/%d8%af%d9%88%d8%b1-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d9%82%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d9%88%d8%a7%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d9%81%d9%8a-%d8%aa
+  - /articles/دور-العلاقة-بين-الوالدين-والأطفال-في-ت
 legacy:
   wpId: 363
   wpUrl: https://cms.curosee.com/articles/parental-education/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans/

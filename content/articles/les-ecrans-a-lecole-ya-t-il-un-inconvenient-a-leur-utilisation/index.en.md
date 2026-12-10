@@ -11,7 +11,7 @@ imageCredit: Matt Ragland / Unsplash
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: 0264bcdde8eb9566
+  sourceHash: 6c7d773a86398c64
 draft: false
 legacy:
   wpId: 598
@@ -133,8 +133,6 @@ The use of screens at school presents advantages and disadvantages. The most imp
 Disclaimer
 
 This article is based on scientific research and does not replace the advice of a health or education professional.
-
-« \`
 
 [^1]: "Digital media: Promoting healthy screen use in school-aged children and adolescents." [Link](https://doi.org/10.1093/pch/pxz095)
 

@@ -101,11 +101,9 @@ L’équilibre entre les nouvelles technologies et la vie familiale est essentie
 
 Cet article est à but informatif et ne remplace pas les conseils d’un professionnel de la santé ou de l’éducation.
 
-‘Good’ and ‘Bad’ Screen Time: Parental Narratives of How Children Do Family Online\*\*. [Lien](https://doi.org/10.1007/978-3-030-65916-5_5)
-
 ## Sources
 
-- Sadowski, H., & Eklund, L. (2021). \*\*Children’s Rights to ‘
+- Sadowski, H., & Eklund, L. (2021). **Children’s Rights to ‘Good’ and ‘Bad’ Screen Time: Parental Narratives of How Children Do Family Online**. [Lien](https://doi.org/10.1007/978-3-030-65916-5_5)
 
 [^1]: Robidoux, H., Ellington, E., & Lauerer, J. A. (2019). **Screen Time: The Impact of Digital Technology on Children and Strategies in Care**. Journal of Psychosocial Nursing and Mental Health Services, 57(11), 15-20. [Lien](https://doi.org/10.3928/02793695-20191016-04)
 

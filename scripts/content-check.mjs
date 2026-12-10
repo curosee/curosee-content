@@ -10,7 +10,8 @@
 //   in published files and a warning in drafts; footnote refs/defs match; internal links and images
 //   resolve; no external images; alt text; duplicate paragraphs; stale translation sourceHash
 // - media: files under media/ within the budget (warn > 400 KB, fail > 1 MB), allowed extensions
-// - redirects: content/redirects.generated.json schema, unique sources, targets exist
+// - redirects: content/redirects.generated.json schema, unique sources, targets exist (warn when a target is
+//   a draft in every locale)
 //
 // Usage: node scripts/content-check.mjs [--strict] [--quiet]
 //   --strict  warnings fail too    --quiet  only print errors and the summary
@@ -235,6 +236,10 @@ if (existsSync(redirectsFile)) {
         const exists = entries.get(r.target.collection)?.has(r.target.key);
         if (!exists && r.target.collection === 'articles') error(redirectsFile, `${id}: target article "${r.target.key}" does not exist`);
         if (!exists && r.target.collection === 'pages') warn(redirectsFile, `${id}: target page "${r.target.key}" does not exist yet`);
+        const targetEntry = entries.get(r.target.collection)?.get(r.target.key);
+        if (targetEntry && [...targetEntry.values()].every((e) => e.data.draft === true)) {
+          warn(redirectsFile, `${id}: target ${r.target.collection}/${r.target.key} is a draft in every locale (the redirect lands on a 404 until it is published)`);
+        }
       }
     }
   }

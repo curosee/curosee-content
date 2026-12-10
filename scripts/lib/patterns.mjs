@@ -17,12 +17,24 @@ export const FORBIDDEN_PATTERNS = [
   { id: 'as-an-ai', re: /\bas an AI(?: language model)?\b/i, message: '"As an AI" residue' },
   { id: 'wp-markup', re: /wp-block-|wp-image-|<!--\s*\/?wp:/i, message: 'WordPress block markup' },
   { id: 'wp-hotlink', re: /cms\.curosee\.com\/wp-content/i, message: 'hotlinked WordPress media' },
+  { id: 'literal-asterisks', re: /\\\*\\\*/, message: 'literal ** (Markdown bold typed as text, shown as asterisks)' },
+  {
+    id: 'truncated-source',
+    re: /^(?:\[\^[^\]]+\]:|[-*] ).*[‘“«„‹(\[]\s*$/,
+    message: 'footnote/source entry ends in an opening quote or bracket (truncated reference)',
+  },
+  { id: 'stray-quote-line', re: /^(?:[«»"“”‘’„‹›`]|\\`)(?:\s*(?:[«»"“”‘’„‹›`]|\\`))*\s*$/, message: 'line with only quote marks/backticks (paste residue)' },
 ];
 
 /** Warnings only (they may be legitimate, e.g. legal drafts with [PLACEHOLDERS]). */
 export const SUSPICIOUS_PATTERNS = [
   { id: 'placeholder', re: /\[(?:PLACEHOLDER|TODO|TBD|INSERT)[^\]]*\]/, message: 'placeholder text' },
   { id: 'ellipsis-excerpt', re: /\[(?:…|\.\.\.|&hellip;)\]/, message: 'WordPress excerpt ellipsis [...]' },
+  {
+    id: 'citation-template',
+    re: /\\?\[(?:Titre de l['’]article|Title of (?:the )?article|Título del artículo|عنوان المقال|عنوان مقاله)\\?\]/i,
+    message: 'citation template placeholder (fill in or remove the reference)',
+  },
   { id: 'html-entity', re: /&(?:nbsp|rsquo|lsquo|hellip|amp|quot|#\d+|#x[0-9a-f]+);/i, message: 'HTML entity (use the character)' },
 ];
 

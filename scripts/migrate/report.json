@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:15:32.859Z",
+  "generatedAt": "2026-12-10T09:27:53.770Z",
   "articles": [
     {
       "key": "les-ecrans-et-lestime-de-soi-chez-les-enfants",
@@ -1466,31 +1466,41 @@
           "draft": false,
           "reasons": [],
           "flags": [],
-          "fixes": []
+          "fixes": [
+            "removed 1 quote/backtick-only paragraph(s)"
+          ]
         },
         "fr": {
           "draft": false,
           "reasons": [],
           "flags": [],
-          "fixes": []
+          "fixes": [
+            "removed 1 quote/backtick-only paragraph(s)"
+          ]
         },
         "es": {
           "draft": false,
           "reasons": [],
           "flags": [],
-          "fixes": []
+          "fixes": [
+            "removed 1 quote/backtick-only paragraph(s)"
+          ]
         },
         "ar": {
           "draft": false,
           "reasons": [],
           "flags": [],
-          "fixes": []
+          "fixes": [
+            "removed 1 quote/backtick-only paragraph(s)"
+          ]
         },
         "fa": {
           "draft": false,
           "reasons": [],
           "flags": [],
-          "fixes": []
+          "fixes": [
+            "removed 1 quote/backtick-only paragraph(s)"
+          ]
         }
       }
     },
@@ -1636,7 +1646,9 @@
             "calls screen addiction a \"psychological disorder\"; only gaming disorder is a recognised diagnosis (content.md H9)"
           ],
           "flags": [],
-          "fixes": []
+          "fixes": [
+            "removed 1 quote/backtick-only paragraph(s)"
+          ]
         },
         "fr": {
           "draft": true,
@@ -1644,7 +1656,9 @@
             "calls screen addiction a \"psychological disorder\"; only gaming disorder is a recognised diagnosis (content.md H9)"
           ],
           "flags": [],
-          "fixes": []
+          "fixes": [
+            "removed 1 quote/backtick-only paragraph(s)"
+          ]
         },
         "es": {
           "draft": true,
@@ -1652,7 +1666,9 @@
             "calls screen addiction a \"psychological disorder\"; only gaming disorder is a recognised diagnosis (content.md H9)"
           ],
           "flags": [],
-          "fixes": []
+          "fixes": [
+            "removed 1 quote/backtick-only paragraph(s)"
+          ]
         },
         "ar": {
           "draft": true,
@@ -1660,7 +1676,9 @@
             "calls screen addiction a \"psychological disorder\"; only gaming disorder is a recognised diagnosis (content.md H9)"
           ],
           "flags": [],
-          "fixes": []
+          "fixes": [
+            "removed 1 quote/backtick-only paragraph(s)"
+          ]
         },
         "fa": {
           "draft": true,
@@ -1668,7 +1686,9 @@
             "calls screen addiction a \"psychological disorder\"; only gaming disorder is a recognised diagnosis (content.md H9)"
           ],
           "flags": [],
-          "fixes": []
+          "fixes": [
+            "removed 1 quote/backtick-only paragraph(s)"
+          ]
         }
       }
     },
@@ -1686,7 +1706,8 @@
             "source(s) never cited in the text, listed under a sources heading: 2"
           ],
           "fixes": [
-            "unwrapped pasted ChatGPT UI markup"
+            "unwrapped pasted ChatGPT UI markup",
+            "joined 1 reference(s) split across pasted blocks"
           ]
         },
         "fr": {
@@ -1696,7 +1717,8 @@
             "source(s) never cited in the text, listed under a sources heading: 2"
           ],
           "fixes": [
-            "unwrapped pasted ChatGPT UI markup"
+            "unwrapped pasted ChatGPT UI markup",
+            "joined 1 reference(s) split across pasted blocks"
           ]
         },
         "es": {
@@ -1706,7 +1728,8 @@
             "source(s) never cited in the text, listed under a sources heading: 2"
           ],
           "fixes": [
-            "unwrapped pasted ChatGPT UI markup"
+            "unwrapped pasted ChatGPT UI markup",
+            "joined 1 reference(s) split across pasted blocks"
           ]
         },
         "ar": {
@@ -1716,7 +1739,8 @@
             "source(s) never cited in the text, listed under a sources heading: 2"
           ],
           "fixes": [
-            "unwrapped pasted ChatGPT UI markup"
+            "unwrapped pasted ChatGPT UI markup",
+            "joined 1 reference(s) split across pasted blocks"
           ]
         },
         "fa": {
@@ -1726,7 +1750,8 @@
             "source(s) never cited in the text, listed under a sources heading: 2"
           ],
           "fixes": [
-            "unwrapped pasted ChatGPT UI markup"
+            "unwrapped pasted ChatGPT UI markup",
+            "joined 1 reference(s) split across pasted blocks"
           ]
         }
       }

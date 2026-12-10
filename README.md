@@ -86,8 +86,10 @@ npm run schema:build      # regenerate schema/*.schema.json after editing script
 
 `content:check` errors on: schema violations, missing locale files not listed in `missing-locales.yml`, broken internal
 links or images, hotlinked images, media over 1 MB, and, in published (non-draft) files, AI/markup residue such as
-`chat.openai.com` links, `REF [^n^]` placeholders, control characters, raw HTML and WordPress block markup. In drafts
-the residue is a warning.
+`chat.openai.com` links, `REF [^n^]` placeholders, control characters, raw HTML, WordPress block markup, literal `**`
+asterisks, quote/backtick-only lines and source entries cut off after an opening quote. In drafts the residue is a
+warning. It warns (no failure) on citation template placeholders such as `[Titre de l’article]` and on redirects whose
+target is a draft in every locale.
 
 ## WordPress migration (one-off, December 2026)
 
@@ -96,7 +98,8 @@ Articles and the About page were migrated from the WordPress-backed cache tables
 The migration cleans ChatGPT paste residue, turns `REF [^n^]` markers into footnotes, downloads the referenced images
 (originals, converted to WebP), and writes `content/redirects.generated.json`. Articles that still fail (unresolved
 citations, duplicates, untranslated text, problems listed in the launch content review) are `draft: true` with a
-`draftReason`. Per-article details are in `scripts/migrate/report.json`.
+`draftReason`. Duplicate posts (`DUPLICATE_OF` in `scripts/migrate/editorial-flags.mjs`) stay as drafts, and their old
+URLs and aliases point at the surviving article. Per-article details are in `scripts/migrate/report.json`.
 
 ## License
 

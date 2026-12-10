@@ -11,7 +11,7 @@ imageCredit: Inspa Makers / Unsplash
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: 83416567cfe99c4c
+  sourceHash: e29730d0ec12407c
 draft: true
 draftReason: calls screen addiction a "psychological disorder"; only gaming disorder is a recognised diagnosis (content.md H9)
 legacy:
@@ -134,8 +134,6 @@ La adicción a las pantallas es un problema complejo que requiere un enfoque mul
 **Descargo de responsabilidad**
 
 Este artículo tiene fines informativos y no sustituye el consejo de un profesional de la salud.
-
-« \`
 
 [^1]: [Xu, K. Y., Tedrick, T., & Gold, J. A. (2022). Uso de pantallas y «adicción» a las redes sociales en la era de TikTok: lo que los generalistas deben saber.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10743327/)
 

@@ -50,6 +50,19 @@ export const ARTICLE_DRAFT_REASONS = {
   438: 'duplicate: Arabic WP original of stress-et-reseaux-sociaux-un-lien-complexe (content.md H4)',
 };
 
+/**
+ * Duplicate posts → the article that survives (content.md H4, cms.md H4: 301 duplicates to the survivor).
+ * Their old URLs (WP permalinks, encoded slugs) redirect to the survivor, which also gets their aliases.
+ */
+export const DUPLICATE_OF = {
+  378: 'anxiete-et-addiction-aux-ecrans',
+  401: 'role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans',
+  407: 'effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants',
+  421: 'limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux',
+  438: 'stress-et-reseaux-sociaux-un-lien-complexe',
+  472: 'les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage',
+};
+
 /** Draft reasons for single locale files (content.md H3). */
 export const LOCALE_DRAFT_REASONS = {
   '923:ar': 'translation is largely untranslated French (content.md H3)',

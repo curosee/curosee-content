@@ -11,7 +11,7 @@ imageCredit: Matt Ragland / Unsplash
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: 0264bcdde8eb9566
+  sourceHash: 6c7d773a86398c64
 draft: false
 legacy:
   wpId: 598
@@ -133,8 +133,6 @@ El uso de pantallas en la escuela presenta ventajas y desventajas. Lo más impor
 Descargo de responsabilidad
 
 Este artículo se basa en investigaciones científicas y no sustituye el consejo de un profesional de la salud o de la educación.
-
-« \`
 
 [^1]: « Medios digitales: Promover el uso saludable de pantallas en niños y adolescentes en edad escolar. » [Enlace](https://doi.org/10.1093/pch/pxz095)
 

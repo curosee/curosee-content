@@ -133,8 +133,6 @@ Disclaimer
 
 Cet article est basé sur des recherches scientifiques et ne remplace pas les conseils d’un professionnel de la santé ou de l’éducation.
 
-« \`
-
 [^1]: « Digital media: Promoting healthy screen use in school-aged children and adolescents. » [Lien](https://doi.org/10.1093/pch/pxz095)
 
 [^2]: « Association of Screen Time with Physical and Mental Health Among Children: A Cross-Sectional Study. » [Lien](https://doi.org/10.1177/09731342231168495)

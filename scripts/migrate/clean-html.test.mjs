@@ -81,3 +81,37 @@ test('images and links go through the resolvers; dropped images are flagged', ()
   assert.doesNotMatch(markdown, /pub\.example|chatgpt/);
   assert.ok(flags.some((f) => f.includes('dropped 1 image')));
 });
+
+test('a reference split across two pasted ChatGPT messages is joined into one source entry', () => {
+  const html = `<p>Body text REF [^1^].</p><p><strong>Références</strong></p>
+    <div data-message-author-role="assistant"><div class="markdown prose">
+      <p>REF [^1^]. Robidoux, H. (2019). <strong>Screen Time</strong>. <a href="https://doi.org/10.1/a">Lien</a></p>
+      <p>REF [^2^]. Sadowski, H., &amp; Eklund, L. (2021). **Children’s Rights to ‘</p>
+    </div></div>
+    <div data-message-author-role="assistant"><div class="markdown prose">
+      <p>‘Good’ and ‘Bad’ Screen Time: Parental Narratives of How Children Do Family Online**. <a href="https://doi.org/10.1/b">Lien</a></p>
+      <p>REF [^3^]. Grané, M. (2023). <strong>It depends on you</strong>. <a href="https://doi.org/10.1/c">Lien</a></p>
+    </div></div>`;
+  const { markdown, fixes } = convertHtml(html, { locale: 'fr' });
+  assert.match(
+    markdown,
+    /^- Sadowski, H\., & Eklund, L\. \(2021\)\. \*\*Children’s Rights to ‘Good’ and ‘Bad’ Screen Time: Parental Narratives of How Children Do Family Online\*\*\. \[Lien\]\(https:\/\/doi\.org\/10\.1\/b\)$/m,
+  );
+  assert.doesNotMatch(markdown, /\\\*/);
+  assert.equal(markdown.match(/Good’ and/g)?.length, 1);
+  assert.match(markdown, /^## Sources$/m);
+  assert.ok(fixes.some((f) => f.includes('joined 1 reference')));
+});
+
+test('a complete reference is not joined with the following block', () => {
+  const html = `<p>Text REF [^1^].</p><p>REF [^1^]. Doe, J. (2020). Study. <a href="https://doi.org/1">Link</a></p><p>Next paragraph.</p>`;
+  const { markdown } = convertHtml(html);
+  assert.match(markdown, /^Next paragraph\.$/m);
+  assert.match(markdown, /^\[\^1\]: Doe, J\. \(2020\)\. Study\. \[Link\]\(https:\/\/doi\.org\/1\)$/m);
+});
+
+test('quote/backtick-only paste residue paragraphs are dropped', () => {
+  const { markdown, fixes } = convertHtml('<p>Real text « here ».</p><p>« `</p><p>“</p>');
+  assert.equal(markdown.trim(), 'Real text « here ».');
+  assert.ok(fixes.some((f) => f.includes('quote/backtick-only')));
+});

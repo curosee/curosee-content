@@ -12,9 +12,6 @@ translation:
   status: source
 draft: true
 draftReason: "duplicate: Arabic WP original of limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux (content.md H4)"
-aliases:
-  - /articles/%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88%d8%a7%d9%84%d8%b9%d9%88%d8%a7%d9%85%d9%84-%d8%a7%d9%84%d8%af%d9%8a%d9%85%d9%88%d8%ba%d8%b1
-  - /articles/تأثير-الضغط-النفسي-والعوامل-الديموغر
 legacy:
   wpId: 421
   wpSlug: تأثير-الضغط-النفسي-والعوامل-الديموغر

@@ -28,6 +28,7 @@ import {
   ARTICLE_NOTES,
   CATEGORY_BY_PERMALINK,
   CATEGORY_BY_WP_ID,
+  DUPLICATE_OF,
   KEY_OVERRIDES,
   LOCALE_DRAFT_REASONS,
 } from './editorial-flags.mjs';
@@ -82,6 +83,26 @@ for (const [id, rows] of posts) {
   keyBySlug.set(slug.toLowerCase(), key);
 }
 for (const [legacy, id] of Object.entries(LEGACY_SLUGS)) keyBySlug.set(legacy, /** @type {string} */ (keyById.get(id)));
+const liveKeys = new Set(keyById.values());
+for (const [id, survivor] of Object.entries(DUPLICATE_OF)) {
+  if (!keyById.has(Number(id))) throw new Error(`DUPLICATE_OF: post ${id} does not exist`);
+  if (!liveKeys.has(survivor)) throw new Error(`DUPLICATE_OF: survivor "${survivor}" of post ${id} does not exist`);
+}
+/** Where a post's old URLs should land: the survivor for duplicates, otherwise the post itself. */
+const redirectKey = (/** @type {number} */ id) => DUPLICATE_OF[/** @type {keyof typeof DUPLICATE_OF} */ (id)] ?? /** @type {string} */ (keyById.get(id));
+// In-body links to a duplicate's old slug point at the survivor too.
+for (const [slug, key] of keyBySlug) {
+  const id = [...keyById].find(([, k]) => k === key)?.[0];
+  if (id !== undefined && DUPLICATE_OF[/** @type {keyof typeof DUPLICATE_OF} */ (id)]) keyBySlug.set(slug, redirectKey(id));
+}
+/** @type {Map<string, string[]>} key → old encoded-slug paths that redirect to it (frontmatter aliases) */
+const aliasesByKey = new Map();
+for (const [id, rows] of posts) {
+  if (!KEY_OVERRIDES[id]) continue;
+  const slug = rows[0].slug;
+  const to = redirectKey(id);
+  aliasesByKey.set(to, unique([...(aliasesByKey.get(to) ?? []), `/articles/${slug.toLowerCase()}`, `/articles/${safeDecode(slug)}`]));
+}
 
 // ---------------------------------------------------------------------------------------------
 // Link and image resolution.
@@ -196,7 +217,7 @@ for (const [id, rows] of posts) {
   const category = primaryCategory(source, permalink);
   const cover = source.featured_image ? planImage(key, source.featured_image, 'cover') : null;
   const coverOk = cover && mediaExists(cover) ? cover : null;
-  const aliases = KEY_OVERRIDES[id] ? unique([`/articles/${source.slug.toLowerCase()}`, `/articles/${safeDecode(source.slug)}`]) : undefined;
+  const aliases = aliasesByKey.get(key);
 
   /** @type {Record<string, { body: string, flags: string[], fixes: string[], row: any }>} */
   const converted = {};
@@ -302,7 +323,7 @@ await writeFile(
 const redirects = [];
 const add = (r) => redirects.push(r);
 for (const [id, rows] of posts) {
-  const key = /** @type {string} */ (keyById.get(id));
+  const key = redirectKey(id);
   const source = rows.find((r) => r.is_source) ?? rows[0];
   const target = { collection: 'articles', key };
   const permalink = permalinkById.get(id);

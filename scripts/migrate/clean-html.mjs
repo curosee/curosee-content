@@ -25,6 +25,10 @@ const DEF_LABEL_RE = new RegExp(
 const REFERENCES_HEADING_RE =
   /^[\s ]*(?:references?|références?|referencias?|referências|bibliograph\w*|sources?|fuentes|المراجع|مراجع|المصادر|منابع|مآخذ)[\s ]*:?[\s ]*$/i;
 
+/** A paragraph that is nothing but quote marks or backticks is paste residue. */
+const PUNCT_ONLY_RE = /^[\s«»"“”‘’„‹›'`]+$/u;
+const OPENING_QUOTE_RE = /[‘“«„‹(\[][\s\u00A0]*$/u;
+
 /** Control characters seen in the data are truncated typographic characters (U+20xx → 0x00xx). */
 const CONTROL_MAP = { '\u0019': "'", '\u0002': "'", '\u0018': "'", '\u001C': '"', '\u001D': '"', '\u0013': '–', '\u0014': '—' };
 
@@ -133,6 +137,18 @@ export function convertHtml(rawHtml, options = {}) {
     const text = el.textContent ?? '';
     if (DEF_LABEL_RE.test(text)) defBlocks.push(el);
   }
+  // A definition cut off mid-title (pasted across two ChatGPT messages) continues in the next, unlabelled
+  // block: "REF [^2^]. Author (2021). **Title to ‘" + "‘Rest of title**. Link". Join the two halves.
+  let mergedDefs = 0;
+  for (const el of defBlocks) {
+    if (!looksTruncated(el.textContent ?? '')) continue;
+    const next = nextLeafBlock(el);
+    if (!next || !['P', 'LI', 'DIV'].includes(next.tagName) || DEF_LABEL_RE.test(next.textContent ?? '')) continue;
+    joinBlocks(el, next);
+    removeWithEmptyAncestors(next);
+    mergedDefs++;
+  }
+  if (mergedDefs) fixes.push(`joined ${mergedDefs} reference(s) split across pasted blocks`);
   const labels = defBlocks.map((el) => Number(DEF_LABEL_RE.exec(el.textContent ?? '')?.[1]));
   const duplicatedLabels = new Set(labels).size !== labels.length;
   if (duplicatedLabels) flags.push('reference list had duplicate numbers; renumbered by order (verify)');
@@ -244,6 +260,17 @@ export function convertHtml(rawHtml, options = {}) {
     for (const attr of Array.from(el.attributes).map((x) => x.name)) if (!keep.includes(attr)) el.removeAttribute(attr);
   }
   for (const el of Array.from(body.querySelectorAll('span, font, section, article, main, header, footer'))) unwrap(el);
+  // Paste residue: a paragraph holding only quote marks or backticks (e.g. "« `" after a reference list).
+  let strayPunct = 0;
+  for (const el of Array.from(body.querySelectorAll('p, div'))) {
+    if (!el.isConnected || el.querySelector('img')) continue;
+    const text = normalizeSpace(el.textContent ?? '');
+    if (text && PUNCT_ONLY_RE.test(text)) {
+      removeWithEmptyAncestors(el);
+      strayPunct++;
+    }
+  }
+  if (strayPunct) fixes.push(`removed ${strayPunct} quote/backtick-only paragraph(s)`);
 
   const markdown = postProcess(turndown().turndown(body.innerHTML), definitions, flags, options.locale ?? 'en');
   return { markdown, flags, fixes };
@@ -310,7 +337,37 @@ function inlineMarkdown(html, { resolveLink }) {
       a.setAttribute('href', next);
     }
   }
-  return tidyMarkdown(turndown().turndown(doc.body.innerHTML)).replace(/\s*\n+\s*/g, ' ').trim();
+  return tidyMarkdown(turndown().turndown(doc.body.innerHTML))
+    .replace(/\s*\n+\s*/g, ' ')
+    .replace(LITERAL_BOLD_RE, '**$1**') // "**Title**" typed as text in the pasted source
+    .trim();
+}
+
+/** Markdown bold typed as literal text and escaped by Turndown: \\*\\*Title\\*\\* */
+const LITERAL_BOLD_RE = /\\\*\\\*(?=\S)(.+?)(?<=\S)\\\*\\\*/g;
+
+/** A definition whose text ends in an opening quote/bracket or has an unpaired literal "**". */
+function looksTruncated(text) {
+  const t = normalizeSpace(text);
+  return OPENING_QUOTE_RE.test(t) || (t.match(/\*\*/g) ?? []).length % 2 === 1;
+}
+
+/** Append block `b`'s content to block `a`, dropping a duplicated opening quote at the seam. */
+function joinBlocks(a, b) {
+  const tailNodes = [];
+  forEachTextNode(a, (n) => tailNodes.push(n));
+  const headNodes = [];
+  forEachTextNode(b, (n) => headNodes.push(n));
+  const tail = tailNodes.findLast((n) => normalizeSpace(n.nodeValue ?? ''));
+  const head = headNodes.find((n) => normalizeSpace(n.nodeValue ?? ''));
+  const opener = tail && OPENING_QUOTE_RE.test(tail.nodeValue ?? '') ? (tail.nodeValue ?? '').trimEnd().slice(-1) : null;
+  if (tail && opener) tail.nodeValue = (tail.nodeValue ?? '').trimEnd();
+  if (head && opener) {
+    const v = (head.nodeValue ?? '').trimStart();
+    head.nodeValue = v.startsWith(opener) ? v.slice(opener.length) : v;
+  }
+  if (!opener) a.appendChild(a.ownerDocument.createTextNode(' '));
+  while (b.firstChild) a.appendChild(b.firstChild);
 }
 
 /** @returns {TurndownService} */
@@ -421,6 +478,17 @@ function previousBlock(el) {
 function lastLeafBlock(el) {
   const children = Array.from(el.children).filter((c) => BLOCK_TAGS.has(c.tagName) && normalizeSpace(c.textContent ?? ''));
   return children.length && el.tagName === 'DIV' ? lastLeafBlock(children[children.length - 1]) : el;
+}
+
+/** First leaf block after `el` in document order (descends into wrapper divs). */
+function nextLeafBlock(el) {
+  let n = nextBlock(el);
+  while (n) {
+    const child = Array.from(n.children).find((c) => BLOCK_TAGS.has(c.tagName) && normalizeSpace(c.textContent ?? ''));
+    if (!child) break;
+    n = child;
+  }
+  return n;
 }
 
 function nextBlock(el) {

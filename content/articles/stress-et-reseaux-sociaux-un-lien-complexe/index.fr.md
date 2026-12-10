@@ -11,6 +11,9 @@ sourceLocale: fr
 translation:
   status: source
 draft: false
+aliases:
+  - /articles/%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%88%d8%a7%d8%b5%d9%84-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9
+  - /articles/الضغط-النفسي-و-شبكات-التواصل-الاجتماع
 legacy:
   wpId: 332
   wpUrl: https://cms.curosee.com/articles/research-findings/stress-et-reseaux-sociaux-un-lien-complexe/

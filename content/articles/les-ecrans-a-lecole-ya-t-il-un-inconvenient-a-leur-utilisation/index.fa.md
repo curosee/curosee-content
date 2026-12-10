@@ -11,7 +11,7 @@ imageCredit: Matt Ragland / Unsplash
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: 0264bcdde8eb9566
+  sourceHash: 6c7d773a86398c64
 draft: false
 legacy:
   wpId: 598
@@ -133,8 +133,6 @@ legacy:
 سلب مسئولیت
 
 این مقاله بر پایهٔ پژوهش‌های علمی است و جایگزین مشورت با یک متخصص سلامت یا آموزش نمی‌شود.
-
-« \`
 
 [^1]: «Digital media: Promoting healthy screen use in school-aged children and adolescents.» [لینک](https://doi.org/10.1093/pch/pxz095)
 

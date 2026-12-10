@@ -11,7 +11,7 @@ imageCredit: Matt Ragland / Unsplash
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: 0264bcdde8eb9566
+  sourceHash: 6c7d773a86398c64
 draft: false
 legacy:
   wpId: 598
@@ -133,8 +133,6 @@ legacy:
 Disclaimer
 
 تعتمد هذه المقالة على أبحاث علمية ولا تغني عن استشارة مختص في الصحة أو التربية.
-
-« \`
 
 [^1]: « الوسائط الرقمية: تعزيز استخدام صحي للشاشات لدى الأطفال والمراهقين في سن المدرسة. » [الرابط](https://doi.org/10.1093/pch/pxz095)
 

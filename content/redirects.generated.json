@@ -290,220 +290,220 @@
     {
       "scope": "cms-host",
       "from": "/articles/%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/%d8%a7%d9%84%d9%82%d9%84%d9%82-%d9%88%d8%a7%d9%84%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/",
-      "to": "https://curosee.com/ar/articles/anxiety-and-screen-addiction",
+      "to": "https://curosee.com/ar/articles/anxiete-et-addiction-aux-ecrans",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "anxiety-and-screen-addiction"
+        "key": "anxiete-et-addiction-aux-ecrans"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/%d8%a7%d9%84%d9%82%d9%84%d9%82-%d9%88%d8%a7%d9%84%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa",
-      "to": "/articles/anxiety-and-screen-addiction",
+      "to": "/articles/anxiete-et-addiction-aux-ecrans",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "anxiety-and-screen-addiction"
+        "key": "anxiete-et-addiction-aux-ecrans"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/%d8%a7%d9%84%d9%82%d9%84%d9%82-%d9%88%d8%a7%d9%84%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa",
-      "to": "/articles/anxiety-and-screen-addiction",
+      "to": "/articles/anxiete-et-addiction-aux-ecrans",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "anxiety-and-screen-addiction"
+        "key": "anxiete-et-addiction-aux-ecrans"
       },
       "source": "encoded-slug"
     },
     {
       "scope": "app",
       "from": "/articles/القلق-والإدمان-على-الشاشات",
-      "to": "/articles/anxiety-and-screen-addiction",
+      "to": "/articles/anxiete-et-addiction-aux-ecrans",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "anxiety-and-screen-addiction"
+        "key": "anxiete-et-addiction-aux-ecrans"
       },
       "source": "encoded-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d8%b6-%d9%84%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/%d8%af%d9%88%d8%b1-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d9%82%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d9%88%d8%a7%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d9%81%d9%8a-%d8%aa/",
-      "to": "https://curosee.com/ar/articles/parent-child-relationship-and-screen-attachment",
+      "to": "https://curosee.com/ar/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parent-child-relationship-and-screen-attachment"
+        "key": "role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d8%b6-%d9%84%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/%d8%af%d9%88%d8%b1-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d9%82%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d9%88%d8%a7%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d9%81%d9%8a-%d8%aa",
-      "to": "/articles/parent-child-relationship-and-screen-attachment",
+      "to": "/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parent-child-relationship-and-screen-attachment"
+        "key": "role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/%d8%af%d9%88%d8%b1-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d9%82%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d9%88%d8%a7%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d9%81%d9%8a-%d8%aa",
-      "to": "/articles/parent-child-relationship-and-screen-attachment",
+      "to": "/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parent-child-relationship-and-screen-attachment"
+        "key": "role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans"
       },
       "source": "encoded-slug"
     },
     {
       "scope": "app",
       "from": "/articles/دور-العلاقة-بين-الوالدين-والأطفال-في-ت",
-      "to": "/articles/parent-child-relationship-and-screen-attachment",
+      "to": "/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parent-child-relationship-and-screen-attachment"
+        "key": "role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans"
       },
       "source": "encoded-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/%d8%aa%d9%88%d8%b9%d9%8a%d8%a9-%d8%a7%d9%84%d8%a2%d8%a8%d8%a7%d8%a1/%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a5/",
-      "to": "https://curosee.com/ar/articles/parental-screen-addiction-effect-on-children",
+      "to": "https://curosee.com/ar/articles/effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parental-screen-addiction-effect-on-children"
+        "key": "effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/%d8%aa%d9%88%d8%b9%d9%8a%d8%a9-%d8%a7%d9%84%d8%a2%d8%a8%d8%a7%d8%a1/%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a5",
-      "to": "/articles/parental-screen-addiction-effect-on-children",
+      "to": "/articles/effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parental-screen-addiction-effect-on-children"
+        "key": "effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a5",
-      "to": "/articles/parental-screen-addiction-effect-on-children",
+      "to": "/articles/effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parental-screen-addiction-effect-on-children"
+        "key": "effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants"
       },
       "source": "encoded-slug"
     },
     {
       "scope": "app",
       "from": "/articles/تأثير-إدمان-الوالدين-على-الشاشات-على-إ",
-      "to": "/articles/parental-screen-addiction-effect-on-children",
+      "to": "/articles/effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parental-screen-addiction-effect-on-children"
+        "key": "effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants"
       },
       "source": "encoded-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d8%b6-%d9%84%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88%d8%a7%d9%84%d8%b9%d9%88%d8%a7%d9%85%d9%84-%d8%a7%d9%84%d8%af%d9%8a%d9%85%d9%88%d8%ba%d8%b1/",
-      "to": "https://curosee.com/ar/articles/psychological-stress-demographics-and-social-media-use",
+      "to": "https://curosee.com/ar/articles/limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "psychological-stress-demographics-and-social-media-use"
+        "key": "limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d8%b6-%d9%84%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88%d8%a7%d9%84%d8%b9%d9%88%d8%a7%d9%85%d9%84-%d8%a7%d9%84%d8%af%d9%8a%d9%85%d9%88%d8%ba%d8%b1",
-      "to": "/articles/psychological-stress-demographics-and-social-media-use",
+      "to": "/articles/limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "psychological-stress-demographics-and-social-media-use"
+        "key": "limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88%d8%a7%d9%84%d8%b9%d9%88%d8%a7%d9%85%d9%84-%d8%a7%d9%84%d8%af%d9%8a%d9%85%d9%88%d8%ba%d8%b1",
-      "to": "/articles/psychological-stress-demographics-and-social-media-use",
+      "to": "/articles/limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "psychological-stress-demographics-and-social-media-use"
+        "key": "limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux"
       },
       "source": "encoded-slug"
     },
     {
       "scope": "app",
       "from": "/articles/تأثير-الضغط-النفسي-والعوامل-الديموغر",
-      "to": "/articles/psychological-stress-demographics-and-social-media-use",
+      "to": "/articles/limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "psychological-stress-demographics-and-social-media-use"
+        "key": "limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux"
       },
       "source": "encoded-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d8%b6-%d9%84%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%88%d8%a7%d8%b5%d9%84-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9/",
-      "to": "https://curosee.com/ar/articles/psychological-stress-and-social-media",
+      "to": "https://curosee.com/ar/articles/stress-et-reseaux-sociaux-un-lien-complexe",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "psychological-stress-and-social-media"
+        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d8%b6-%d9%84%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%88%d8%a7%d8%b5%d9%84-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9",
-      "to": "/articles/psychological-stress-and-social-media",
+      "to": "/articles/stress-et-reseaux-sociaux-un-lien-complexe",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "psychological-stress-and-social-media"
+        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%88%d8%a7%d8%b5%d9%84-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9",
-      "to": "/articles/psychological-stress-and-social-media",
+      "to": "/articles/stress-et-reseaux-sociaux-un-lien-complexe",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "psychological-stress-and-social-media"
+        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
       },
       "source": "encoded-slug"
     },
     {
       "scope": "app",
       "from": "/articles/الضغط-النفسي-و-شبكات-التواصل-الاجتماع",
-      "to": "/articles/psychological-stress-and-social-media",
+      "to": "/articles/stress-et-reseaux-sociaux-un-lien-complexe",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "psychological-stress-and-social-media"
+        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
       },
       "source": "encoded-slug"
     },
@@ -554,22 +554,22 @@
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage-2/",
-      "to": "https://curosee.com/fr/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage-2",
+      "to": "https://curosee.com/fr/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage-2"
+        "key": "les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage-2",
-      "to": "/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage-2",
+      "to": "/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage-2"
+        "key": "les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage"
       },
       "source": "wp-permalink"
     },

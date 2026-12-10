@@ -12,6 +12,9 @@ translation:
   status: machine
   sourceHash: a85b876a807921bf
 draft: false
+aliases:
+  - /articles/%d8%a7%d9%84%d9%82%d9%84%d9%82-%d9%88%d8%a7%d9%84%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa
+  - /articles/القلق-والإدمان-على-الشاشات
 legacy:
   wpId: 370
   wpUrl: https://cms.curosee.com/articles/parental-education/anxiete-et-addiction-aux-ecrans/
