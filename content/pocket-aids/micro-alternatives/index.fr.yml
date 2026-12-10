@@ -1,0 +1,60 @@
+translationKey: micro-alternatives
+code: S3
+persona: self
+icon: glyph-paint
+title: "Au lieu de faire défiler"
+description: "Huit petites choses à faire quand la main part vers le téléphone. Chacune prend cinq minutes au plus, partout, avec presque rien."
+updated: "2026-12-10"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "efc79d6b58296e32"
+cards:
+  - id: s3-01
+    icon: sticker-rainbow
+    ageBands: ["13-17", "adults"]
+    title: "Dans la file d’attente"
+    front: "Vous attendez ? Laissez voyager vos yeux plutôt que votre pouce."
+    back: "Repérez autour de vous cinq choses de la même couleur. Puis inventez une petite histoire sur l’une d’elles."
+  - id: s3-02
+    icon: glyph-paint
+    ageBands: ["13-17", "adults"]
+    title: "Deux minutes de dessin"
+    front: "Un stylo sous la main ? Dessinez pendant deux minutes."
+    back: "Dessinez votre tasse, votre main ou la vue sans lever le stylo. Pas besoin que ce soit beau."
+  - id: s3-03
+    icon: glyph-book
+    ageBands: ["13-17", "adults"]
+    title: "Une seule page"
+    front: "Lisez une page. Une seule. Puis arrêtez, ou continuez."
+    back: "Laissez un livre ou un magazine à la place habituelle du téléphone, sur le canapé ou près du lit. Prenez-le d’abord."
+  - id: s3-04
+    icon: glyph-music
+    ageBands: ["13-17", "adults"]
+    title: "Pause chanson"
+    front: "Une chanson, zéro écran. Écoutez ou dansez."
+    back: "Lancez une chanson, retournez le téléphone, suivez un seul instrument jusqu’au bout. Ou fredonnez-la en bougeant."
+  - id: s3-05
+    icon: glyph-plant
+    ageBands: ["13-17", "adults"]
+    title: "Une minute verte"
+    front: "Allez dire bonjour à quelque chose de vert."
+    back: "Arrosez une plante, touchez une feuille ou regardez un arbre par la fenêtre une minute. Repérez un nouveau détail."
+  - id: s3-06
+    icon: glyph-ball
+    ageBands: ["13-17", "adults"]
+    title: "S’étirer, voir loin"
+    front: "Levez les bras, roulez les épaules, regardez au loin."
+    back: "Gardez chaque geste le temps de trois respirations lentes. Laissez vos yeux se reposer sur le point le plus éloigné."
+  - id: s3-07
+    icon: glyph-talk
+    ageBands: ["13-17", "adults"]
+    title: "Un vrai bonjour"
+    front: "Envie de compagnie ? Dites bonjour à quelqu’un que vous connaissez."
+    back: "Demandez-lui : « Comment se passe ta journée ? » Personne en vue ? Écrivez-lui deux lignes, à offrir plus tard."
+  - id: s3-08
+    icon: glyph-sleep
+    ageBands: ["13-17", "adults"]
+    title: "Clore la journée"
+    front: "La journée est finie. Mon téléphone se repose, et moi aussi."
+    back: "Chargez le téléphone hors de la chambre. Sur un papier, notez la première tâche de demain et un bon moment du jour."

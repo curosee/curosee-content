@@ -89,7 +89,8 @@
               "encoded-slug",
               "page-alias",
               "spa-route",
-              "catch-all"
+              "catch-all",
+              "editorial-merge"
             ]
           }
         },

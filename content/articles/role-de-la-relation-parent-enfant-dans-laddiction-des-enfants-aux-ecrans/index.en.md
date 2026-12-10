@@ -1,45 +1,131 @@
 ---
 translationKey: role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans
-title: The Role of the Parent-Child Relationship in Children's Screen Addiction
-description: Children's screen addiction, influenced by the parent-child relationship, is a growing concern.
+title: How to talk about screens without fighting
+description: Start with curiosity, state the limit once and kindly, stay calm if it explodes and repair afterwards. Connection makes screen rules easier to keep.
 date: "2023-08-11"
+updated: "2026-12-10"
 author: curosee-team
 category: parental-education
-image: /media/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans/cover.webp
-imageAlt: The Role of the Parent-Child Relationship in Children's Screen Addiction
-sourceLocale: fr
+image: /media/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans/father-son-laughing-breakfast.webp
+imageAlt: A father and his young son laugh together at a breakfast table, with a laptop open beside them.
+faq:
+  - q: My teen won't talk to me about screens. What can I do?
+    a: "Talk side by side rather than face to face: in the car, on a walk or while cooking. Ask about what they enjoy, not what they do wrong. Share something about your own phone habits first. Keep it short and come back to it another day. Many teens open up when the conversation does not feel like a test."
+  - q: We end up yelling every time screens come up. Where do we start?
+    a: "Pick a calm moment, not the moment you want the device back. Say what you want to change: \"I don't like how we keep fighting about this. Can we make a plan together?\" Agree on one rule at a time and write it down. If you lose your temper, repair afterwards. Saying sorry shows your child how to do it too."
+  - q: Should I play my child's video games with them?
+    a: If you can, yes, now and then. Playing together shows you what the game is like, why they enjoy it and who they play with. It also gives you something to talk about that is not a rule. Let your child be the expert and teach you. You do not need to be good at it.
+sourceLocale: en
 translation:
-  status: machine
-  sourceHash: 206a28d09fd0f2f3
+  status: source
 draft: false
 aliases:
   - /articles/%d8%af%d9%88%d8%b1-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d9%82%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d9%88%d8%a7%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d9%81%d9%8a-%d8%aa
   - /articles/دور-العلاقة-بين-الوالدين-والأطفال-في-ت
+  - /articles/dynamiques-familiales-autour-des-pratiques-decrans-la-relation-parents-enfants-en-question
+  - /articles/parent-child-relationship-and-screen-attachment
 legacy:
   wpId: 363
   wpUrl: https://cms.curosee.com/articles/parental-education/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans/
 ---
 
-In today\\'s world, marked by technological progress, children\\'s screen addiction has become a major concern for parents. This dependence on screens can affect children\\'s physical and mental health. However, it is important to examine the role that the parent-child relationship plays in this issue.
+The calmest screen conversations start with curiosity, not rules. Ask about what your child enjoys, say the limit once and kindly, and stay steady if it explodes. Afterwards, repair. Children accept limits more easily from a parent they feel close to, so connection is the base for every screen rule.
 
-## The parent-child relationship is fundamental to the child\\'s development
+## Key takeaways
 
-It influences their behavior, attitudes and habits, including their consumption of digital media. Several studies have shown a link between parenting style and children\\'s screen addiction.
+- Curious questions about your child's games, videos and friends open more doors than warnings.
+- Say a limit once, clearly and kindly, then follow through without a long debate.
+- When a conversation explodes, calm down first and talk later.
+- Repairing after a fight, including saying sorry, teaches children how to handle conflict.
+- Talking with children about what they see is linked with slightly better outcomes, though the effects in research are small.
 
-Parents who have a warm and open relationship with their children can better guide them in their use of technologies. They can discuss the potential dangers of excessive screen use and establish reasonable limits. In addition, such parents can encourage their children to participate in offline activities, thus promoting a balance between time spent in front of screens and other activities.
+## Why does connection matter more than control?
 
-Conversely, parents who have a distant or conflictual relationship with their children may have difficulty controlling their screen use. Children may turn to screens to escape family tensions or to fill an emotional void. In such cases, screen addiction can be a symptom of underlying problems in the parent-child relationship.
+Rules work better when children feel heard. A large review of 57 studies looked at different ways parents guide media use.[^1] Talking with children about what they see, called "active mediation", was linked with slightly lower aggression and risky behaviour. The effects were small, and these studies show links rather than proof of cause, but they point the same way as everyday experience.
 
-It is important to emphasize that parents\\' behavior has a notable influence on children\\'s screen addiction. Parents who spend a large portion of their time watching television, browsing the Internet or using their smartphones are more likely to have children who imitate these habits. It is a form of behavioral mimicry, where children learn and adopt their parents\\' behaviors, which they perceive as models to follow.
+The American Academy of Pediatrics (AAP) also moved away from screen-time limits alone in 2026. It encourages regular, warm conversation as part of the "5 Cs": the child, the content, calm, what screens crowd out, and communication.[^2][^3]
 
-Therefore, it is essential for parents to lead by example by adopting a balanced and healthy use of screens. This involves setting clear limits, such as establishing screen-free periods and limiting screen time, but also promoting other activities such as reading, sports or board games.
+A 2022 survey of 477 parents of preschoolers in China found that closer parent-child relationships went with less problematic screen use in children.[^4] A survey cannot show which came first. It does suggest that the relationship is worth investing in.
 
-Furthermore, the quality of the relationship between parents and their children is a key factor in the prevention and treatment of screen addiction. Open and sincere communication is essential to detect the early signs of potential screen addiction. Parents must be attentive and listen to their children, ready to discuss their screen consumption habits and take measures to address any problematic situation.
+## How do I start a conversation about screens?
 
-Moreover, parents also have an important role to play in providing emotional support to their children. By helping them develop resilience skills, they will be better able to face the challenges related to excessive screen use. This can involve strengthening their self-esteem, teaching stress management techniques, or encouraging the development of healthy and balanced relationships outside the digital world.
+Begin with what your child likes, not with what worries you. Try one of these openers:
 
-In conclusion, the parent-child relationship is truly at the heart of the problem of children\\'s screen addiction. Parents, through their parenting style, are able to significantly influence their children\\'s relationship with screens. Indeed, they can, through their own behavior towards screens, but also through their communication, instill in their children a balanced and healthy use of these tools. It is therefore essential for parents to understand the importance of their role and to act proactively to prevent screen addiction. This includes education, awareness and dialogue about screen use. By doing so, they will contribute to their children\\'s flourishing in this digital age.
+- "What's the best thing you watched or played this week?"
+- "Can you show me how this game works? I'd like to understand it."
+- "Who do you like playing or chatting with online?"
 
-Reference :
+Then listen more than you talk. Resist the urge to correct or warn straight away.
 
-[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9566204/](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9566204/)
+*For example:*
+
+> **Parent:** What's the best part of that game for you?
+>
+> **Child:** Building stuff with my friends.
+>
+> **Parent:** So it's a bit like playing together, but online?
+>
+> **Child:** Yeah. We made a whole castle.
+
+You now know the game is social. That will help when you talk about limits later.
+
+## How do I set a limit without a fight?
+
+Say it once, clearly, and with warmth. Explain the reason in one sentence. Then follow through.
+
+> **Parent:** I know you want to keep going. The rule is screens off at 7, so we have time to wind down before bed. You can save the game now.
+>
+> **Child:** But I'm in the middle of a level!
+>
+> **Parent:** I hear you. It's hard to stop. Save it, and you can finish it tomorrow after school.
+
+Keep your voice even. You do not need to win the argument; you only need to keep the limit. Our article on [switching off without a meltdown](/articles/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant) has more scripts for younger children.
+
+## What if the conversation explodes?
+
+Sometimes it will. When voices rise, nobody is learning anything.
+
+1. **Pause.** "I'm getting upset. Let's both take five minutes."
+2. **Calm your body first.** Breathe slowly, get a glass of water, step into another room.
+3. **Come back to one point.** "I'm not changing the rule tonight. I do want to hear what feels unfair to you."
+4. **Agree to finish later** if it is still too heated.
+
+## How do we repair after a fight?
+
+Repair is where children learn the most. It shows that people can disagree and still be close.
+
+> **Parent:** I'm sorry I shouted earlier. I was frustrated, but shouting wasn't fair. Can we try again?
+>
+> **Child:** I'm sorry I slammed the door.
+>
+> **Parent:** Thanks. Shall we look at the evening plan together and see what would work better?
+
+Then make one small change together, such as moving the end time or adding a warning. Write it into your family plan; our article on [family screen rules](/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants) shows how.
+
+## How does this change with age?
+
+**Ages 4 to 7:** keep it short and concrete. Sit with them, watch a bit together and name feelings ("That made you laugh!"). Use routines and visual timers rather than long explanations.
+
+**Ages 8 to 12:** ask them to teach you their games and apps. Involve them in making the rules and let them suggest consequences. Talk about ads, in-game purchases and online friends.
+
+**Teens:** treat them as partners. Ask for their view before giving yours. Talk about how apps are designed to keep them scrolling, about sleep, and about what they would do if something online upset them. Agree on rules you will both review.
+
+For a step-by-step approach with more scripts, see our course [Words That Open Doors](/courses/words-that-open-doors).
+
+## Try this offline
+
+**The "show me your world" walk** (10 minutes, ages 6 and up, you need nothing)
+
+1. Go for a short walk or drive together, with both phones left at home or in a bag.
+2. Ask your child to tell you about their favourite game, video or creator.
+3. Ask only curious questions: "What do you like about it?" "Who else plays?"
+4. At the end, thank them for showing you their world.
+
+Printable: conversation-starter cards are coming soon to CuroSee's printables. For now, write three openers from this article on a card and keep it in your pocket.
+
+This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.
+
+[^1]: Collier KM, Coyne SM, Rasmussen EE, et al. (2016). Does parental mediation of media influence child outcomes? A meta-analysis on media time, aggression, substance use, and sexual behavior. *Developmental Psychology*, 52(5), 798-812. https://doi.org/10.1037/dev0000108
+[^2]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
+[^3]: American Academy of Pediatrics (2026). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media. https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/
+[^4]: Li H, Luo W, He H (2022). Association of Parental Screen Addiction with Young Children's Screen Addiction: A Chain-Mediating Model. *International Journal of Environmental Research and Public Health*, 19(19), 12788. https://doi.org/10.3390/ijerph191912788

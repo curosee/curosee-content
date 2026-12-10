@@ -12,7 +12,8 @@ sourceLocale: fr
 translation:
   status: machine
   sourceHash: 07d302cc97e16f54
-draft: false
+draft: true
+draftReason: "Not in the v1 launch set (TASK-024 editorial triage): the topic is outside the family focus (adults, couples, work or sociology), the text is generic and its sources are unverified. Rewrite under the content rules before publishing."
 legacy:
   wpId: 900
   wpUrl: https://cms.curosee.com/articles/screen-exposure/limpact-des-ecrans-sur-la-sante-mentale-des-adultes-entre-dangers-et-bienfaits/

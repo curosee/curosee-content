@@ -1,139 +1,102 @@
 ---
 translationKey: les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation
-title: "Screens at school: is there any downside to their use?"
-description: The integration of screens into the educational environment raises important questions about their impact on children’s learning and health.
+title: "Screens at school and homework: what helps learning"
+description: "Technology can support learning when it has a clear purpose, but a phone nearby often distracts. What research says about phone bans, homework and screens."
 date: "2023-12-21"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation/cover.webp
-imageAlt: "Screens at school: is there any downside to their use?"
+imageAlt: A closed laptop covered in stickers, an open notebook with handwritten study notes and a blue backpack on a wooden floor
 imageCredit: Matt Ragland / Unsplash
-sourceLocale: fr
+faq:
+  - q: Is it OK to listen to music while studying?
+    a: "It depends on the child and the task. Some children settle better with calm, familiar music without lyrics; others focus better in silence, especially when reading or memorising. Often the bigger problem is the device playing the music: on a phone, notifications and the urge to change songs interrupt. A speaker or a downloaded playlist with notifications off works better."
+  - q: Is reading on paper better than reading on a screen?
+    a: "For schoolwork, paper often has a small edge. A review of 54 studies found that people understood texts slightly better on paper than on screens, especially information texts and when reading under time pressure. For stories read at their own pace, the difference disappeared. If your child must read on screen, close other apps and let them take their time."
+  - q: What rules should we have for a school tablet at home?
+    a: "Treat it as a school tool. It lives with other schoolwork, is used for school tasks, and joins the family charging spot at night. Ask the school which settings and filters are already on, and leave them in place. If the tablet is also used for games or videos, agree when, as you would for any other device."
+sourceLocale: en
 translation:
-  status: machine
-  sourceHash: 6c7d773a86398c64
+  status: source
 draft: false
 legacy:
   wpId: 598
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation/
 ---
 
-The integration of screens into the educational environment raises important questions about their impact on children’s learning and health. This article addresses the advantages and disadvantages of introducing the digital world at school, based on recent scientific studies.
+Screens can help learning when a teacher uses them for a clear purpose, and get in the way when they distract. International reports link phones and digital distraction in class with lower results, but whether school phone bans improve wellbeing is not yet clear. At home, keeping the phone in another room during homework is a good start.[^1][^2]
 
-## What are the effects of screen use among children in terms of learning?
+## Key takeaways
 
-### Impact of screen use on children’s learning
+- UNESCO's 2023 global education report found "little robust evidence on digital technology's added value in education".[^1]
+- The same report found that just having a mobile phone nearby distracted students and harmed learning in 14 countries.[^1]
+- In the OECD's PISA 2022 survey, students who were often distracted by other students' devices in maths lessons scored lower. This is a link, not proof of cause.[^2]
+- An English study found that strict school phone policies cut phone use during the school day, but were not linked with better wellbeing.[^3]
+- At home, four simple rules help: phone in another room, one task at a time, a paper plan and regular breaks.
 
-Screens can offer opportunities for interactive learning, but excessive use can harm students’ concentration and engagement. A study by [Digital media: Promoting healthy screen use in school-aged children and adolescents](https://doi.org/10.1093/pch/pxz095) emphasizes the importance of balanced screen use to maximize pedagogical benefits[^1].
+## Do screens help or hurt learning?
 
-### The pedagogical advantages and disadvantages of digital tools at school
+Both, depending on how they are used. Screens can help when they have a clear purpose: a teacher showing a video to explain an idea, practice with instant feedback, or tools like text-to-speech that help some children with reading difficulties.
 
-Digital tools can enrich teaching with interactive and multimedia content. However, it is crucial to integrate them thoughtfully to avoid cognitive overload and distraction.
+Screens hurt when they distract. UNESCO's 2023 report, *Technology in education: A tool on whose terms?*, concluded that there is "little robust evidence on digital technology's added value in education". It added that large international assessments such as PISA "suggest a negative link between excessive ICT use and student performance".[^1]
 
-### Children’s interactions with screens and their impact on learning
+The OECD's PISA 2022 survey of 15-year-olds asked about distraction directly. Across OECD countries, about two in three students said they were distracted by using digital devices in at least some maths lessons. Students who were distracted by other students' devices in some, most or every lesson scored 15 points lower in maths than those who rarely were.[^2] This is a link, and other factors could play a part.
 
-Interaction with screens can stimulate children’s curiosity and autonomy. Nevertheless, unmonitored use can lead to addiction and a decrease in social interaction.
+The Canadian Paediatric Society (2019) suggests four principles for families: healthy management, meaningful screen use, positive modelling, and balanced monitoring of screen time and behaviour.[^4]
 
-### Screens in the classroom: distraction or educational tool?
+## Do school phone bans work?
 
-Screens can be effective educational tools if used strategically, but they can also become sources of problems.
+Phone bans reduce phone use during the school day. Whether they improve wellbeing or grades is not yet clear.
 
-## Impacts on children’s development and physical health related to excessive screen use
+UNESCO's 2023 report found that just having a phone nearby can distract students.[^1] Many countries and schools have since restricted phones. The first careful studies are now coming in. In England, researchers compared 1,227 pupils aged 12 to 15 in 30 secondary schools. Pupils at schools with strict policies used their phones and social media less during school time. But they did not use them less overall, and their mental wellbeing was no different from pupils at schools with relaxed policies.[^3] The authors say school policies need further development.
 
-### How digital use can affect children’s physical and mental health?
+So a school ban can help focus in class, but what happens at home in the evening still matters a great deal.
 
-Excessive screen use can lead to sleep disorders, obesity, and vision problems. The study [Association of Screen Time with Physical and Mental Health Among Children: A Cross-Sectional Study](https://doi.org/10.1177/09731342231168495) highlights these risks[^2].
+## What house rules help with homework on a screen?
 
-### Harmful consequences of excessive screen use on children’s physical health
+Four rules cover most situations.
 
-Children exposed to screens for prolonged periods may suffer from headaches, visual fatigue, and decreased physical performance.
+1. **Phone in another room.** Not face down on the desk: in another room, on silent.
+2. **One screen, one task.** Close other tabs, games and chats. Turn off notifications on the computer or tablet.
+3. **A paper plan first.** Write down the tasks and their order before opening the device. Tick them off as you go.
+4. **Short breaks.** After 20 to 30 minutes of work, take a few minutes to move, drink water or look out of the window. Our article on [why screen breaks help](/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents) explains more.
 
-### Mental health risks for children due to prolonged screen exposure
+For long reading, paper often has a small edge: a review of 54 studies found slightly better understanding of information texts on paper than on screens.[^5]
 
-Excessive exposure to screens can affect children’s mental health, leading to anxiety, depression, and attention disorders.
+## What can I ask my child's school?
 
-### Effects of screens on children’s development and overall well-being
+A short, friendly conversation with a teacher can clear up a lot. You might ask:
 
-Screens can influence children’s cognitive and social development, with both positive and negative effects.
+- How are devices used in class, and for what kind of tasks?
+- What is the phone policy, and how is it explained to students?
+- Which apps and platforms does my child use, and what data do they collect?
+- Can homework be done without a device at home, if needed?
+- How does the school teach online safety and checking whether information is true?
 
-### Advantages and disadvantages of digital tools for children’s leisure
+Older students face extra pressures online. See our article on [how middle-school students use screens](/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite).
 
-Digital tools, such as tablets and computers, offer children enriching educational and recreational opportunities. They stimulate cognitive development and creativity. However, overexposure can lead to negative effects on physical and mental health, as it reduces the time devoted to physical activities and social interactions.
+## What about AI homework tools?
 
-### The relationship between screen use and children’s physical activities
+AI chatbots can explain a topic in a new way, but they can also give wrong answers and do the thinking for your child. Agree on a simple rule: AI is for understanding, not for copying. Afterwards, your child explains the answer in their own words, and always follows the school's rules on AI.
 
-Using screens for leisure can reduce the time spent on physical activities, which are essential for children’s healthy development.
+## Try this offline
 
-## What are the best practices for using screens in the school environment?
+**A 20-minute phone-free homework block with a paper plan.** For ages 8 and up. You need paper, a pencil and a timer that is not a phone, such as a kitchen timer.
 
-### Assessing the advantages and disadvantages of integrating screens into learning activities
+1. Your child's phone goes to another room. Yours goes away too if you are sitting nearby.
+2. Together, write a short plan on paper: two or three tasks, in order.
+3. Set the timer for 20 minutes and start the first task.
+4. When it rings, take a five-minute movement break, then decide together whether to do another block.
 
-It is essential to assess the impact of using technology in class and to find the right balance between the pedagogical benefits of online activities and potential risks.
+Print the [after-school routine chart](/printables) to make the block part of the week. Our [family scheduler](/tools/family-scheduler) can help you plan homework, screens and free time.
 
-### Digital tools and effective pedagogical strategies to minimize the harmful effects of screens
+[^1]: UNESCO (2023). Global Education Monitoring Report 2023: Technology in education: A tool on whose terms? Paris: UNESCO. https://doi.org/10.54676/UZQV8501. Key messages: https://gem-report-2023.unesco.org/
 
-Integrating appropriate pedagogical strategies and using suitable digital technologies can help maximize benefits while minimizing risks. These tools can help a child do their homework, for example.
+[^2]: OECD (2023). PISA 2022 Results (Volume II): Learning During, and From, Disruption. Paris: OECD Publishing. https://doi.org/10.1787/a97db61c-en
 
-### Recommended limits for screen time in the educational environment
+[^3]: Goodyear VA, Randhawa A, Adab P, et al. (2025). School phone policies and their association with mental wellbeing, phone use, and social media use (SMART Schools): a cross-sectional observational study. *The Lancet Regional Health - Europe*, 51, 101211. https://doi.org/10.1016/j.lanepe.2025.101211
 
-It is recommended to limit screen time in schools to prevent negative effects on children’s health and well-being.
+[^4]: Canadian Paediatric Society, Digital Health Task Force (2019). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-408. https://doi.org/10.1093/pch/pxz095
 
-### Digital technologies appropriate to children’s ages in the school environment
-
-It is essential to choose digital devices appropriate to children’s ages. This ensures their online safety and promotes learning suitable to their developmental stage.
-
-### How to help children learn to use screens responsibly at school and at home
-
-To encourage responsible screen use, it is important to teach children good digital practices, both at school and at home. Emphasis should be placed on balancing screen time with other activities.
-
-## What are the challenges and opportunities related to screen use in education?
-
-### Barriers to effective use of digital technologies in the classroom
-
-One of the main challenges is ensuring that digital technologies are used effectively and in a healthy manner.
-
-### Advantages and disadvantages of interactive on-screen content in the learning process
-
-Interactive content can improve student engagement and motivation, but it is important to use it strategically.
-
-### Effects of screen use on children’s social interactions and concentration
-
-Although screens can offer learning opportunities, they also risk decreasing concentration if their use is not well supervised.
-
-### Ways in which screens can also enrich students’ learning and engagement
-
-Screens can enrich the educational experience by offering interactive and multimedia resources.
-
-### Challenges of evaluating digital technologies in the school setting
-
-Evaluating digital technologies in education requires a thoughtful approach so that young children benefit from them.
-
-## What are the best practices to identify and evaluate the impact of screens on children and adolescents?
-
-### Criteria and measures to evaluate the advantages and disadvantages of screens in the educational environment
-
-It is important to establish clear criteria to evaluate the impact of screens on children’s learning and well-being.
-
-### Tools and methods to assess the time children spend in front of screens and its implications
-
-Specific tools and methods should be used to assess screen time and its effects on children.
-
-### Factors to consider when evaluating the effects of screens on children’s learning and well-being
-
-Various factors must be taken into account, such as children’s age, screen content, and the context of use.
-
-### The importance of involving teachers, parents and health professionals in evaluating screens among children
-
-The involvement of teachers, parents, and health professionals is essential for a comprehensive evaluation to promote proper screen use.
-
-## In conclusion,
-
-The use of screens at school presents advantages and disadvantages. The most important thing is to find a balance between integrating digital tools into education and preserving children’s physical and mental health. A moderate and thoughtful approach is necessary to maximize pedagogical benefits while minimizing risks.
-
-Disclaimer
-
-This article is based on scientific research and does not replace the advice of a health or education professional.
-
-[^1]: "Digital media: Promoting healthy screen use in school-aged children and adolescents." [Link](https://doi.org/10.1093/pch/pxz095)
-
-[^2]: "Association of Screen Time with Physical and Mental Health Among Children: A Cross-Sectional Study." [Link](https://doi.org/10.1177/09731342231168495)
+[^5]: Delgado P, Vargas C, Ackerman R, Salmerón L (2018). Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension. *Educational Research Review*, 25, 23-38. https://doi.org/10.1016/j.edurev.2018.09.003

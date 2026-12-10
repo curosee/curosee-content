@@ -1,138 +1,103 @@
 ---
 translationKey: les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation
-title: "Les écrans à l’école : y’a-t-il un inconvénient à leur utilisation ?"
-description: L’intégration des écrans dans le milieu éducatif soulève des questions importantes sur leur impact sur l’apprentissage et la santé des enfants.
+title: "Écrans à l'école et devoirs : ce qui aide vraiment à apprendre"
+description: "La technologie aide à apprendre quand elle a un but clair, mais un téléphone tout proche distrait. Interdictions, devoirs, écrans : ce que dit la recherche."
 date: "2023-12-21"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation/cover.webp
-imageAlt: "Les écrans à l’école : y’a-t-il un inconvénient à leur utilisation ?"
+imageAlt: Un ordinateur portable fermé couvert d'autocollants, un cahier de notes manuscrites et un sac à dos bleu sur un parquet
 imageCredit: Matt Ragland / Unsplash
-sourceLocale: fr
+faq:
+  - q: Peut-on écouter de la musique en travaillant ?
+    a: "Cela dépend de l'enfant et de la tâche. Certains enfants se concentrent mieux avec une musique calme, connue et sans paroles ; d'autres préfèrent le silence, surtout pour lire ou apprendre par cœur. Souvent, le vrai problème est l'appareil qui joue la musique : sur un téléphone, les notifications et l'envie de changer de morceau interrompent. Une enceinte ou une playlist téléchargée, notifications coupées, marche mieux."
+  - q: Lire sur papier vaut-il mieux que lire sur écran ?
+    a: "Pour le travail scolaire, le papier a souvent un léger avantage. Une revue de 54 études a montré que l'on comprenait un peu mieux les textes sur papier que sur écran, surtout les textes documentaires et quand on lit sous la pression du temps. Pour les histoires lues à son rythme, la différence disparaissait. Si votre enfant doit lire sur écran, fermez les autres applis et laissez-lui le temps."
+  - q: Quelles règles pour une tablette de l'école à la maison ?
+    a: "Traitez-la comme un outil scolaire. Elle reste avec les affaires d'école, sert aux tâches scolaires et rejoint le coin de recharge familial la nuit. Demandez à l'école quels réglages et filtres sont déjà activés, et laissez-les en place. Si la tablette sert aussi aux jeux ou aux vidéos, mettez-vous d'accord sur les moments, comme pour tout autre appareil."
+sourceLocale: en
 translation:
-  status: source
+  status: machine
+  sourceHash: 05fb806b7aa06e2c
 draft: false
 legacy:
   wpId: 598
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation/
 ---
 
-L’intégration des écrans dans le milieu éducatif soulève des questions importantes sur leur impact sur l’apprentissage et la santé des enfants. Cet article porte sur les avantages et les inconvénients de l’introduction du monde numérique à l’école, en se basant sur des études scientifiques récentes.
+Les écrans peuvent aider à apprendre quand un enseignant les utilise dans un but précis, et gêner quand ils distraient. Des rapports internationaux associent les téléphones et la distraction numérique en classe à de moins bons résultats, mais on ne sait pas encore si interdire les téléphones à l'école améliore le bien-être. À la maison, laisser le téléphone dans une autre pièce pendant les devoirs est un bon début.[^1][^2]
 
-## Quels sont les effets de l’utilisation des écrans chez les enfants en termes d’apprentissage ?
+## À retenir
 
-### Impact de l’utilisation des écrans sur l’apprentissage des enfants
+- Le rapport mondial de l'UNESCO sur l'éducation (2023) a trouvé « peu de preuves solides de la valeur ajoutée des technologies numériques dans l'éducation ».[^1]
+- Le même rapport a montré que la simple présence d'un téléphone à proximité distrayait les élèves et nuisait à l'apprentissage dans 14 pays.[^1]
+- Dans l'enquête PISA 2022 de l'OCDE, les élèves souvent distraits par les appareils d'autres élèves en cours de maths obtenaient de moins bons scores. C'est un lien, pas une preuve de cause.[^2]
+- Une étude anglaise a montré que des règles strictes sur les téléphones réduisaient leur usage pendant la journée d'école, sans être associées à un meilleur bien-être.[^3]
+- À la maison, quatre règles simples aident : téléphone dans une autre pièce, une tâche à la fois, un plan sur papier et des pauses régulières.
 
-Les écrans peuvent offrir des opportunités d’apprentissage interactif, mais leur utilisation excessive peut nuire à la concentration et à l’engagement des élèves. Une étude de [Digital media: Promoting healthy screen use in school-aged children and adolescents](https://doi.org/10.1093/pch/pxz095) souligne l’importance d’une utilisation équilibrée des écrans pour maximiser les bénéfices pédagogiques[^1].
+## Les écrans aident-ils ou nuisent-ils à l'apprentissage ?
 
-### Les avantages et inconvénients pédagogiques des outils numériques à l’école
+Les deux, selon la façon de les utiliser. Les écrans peuvent aider quand ils ont un but clair : un enseignant qui montre une vidéo pour expliquer une idée, des exercices avec correction immédiate, ou des outils comme la synthèse vocale qui aident certains enfants ayant des difficultés de lecture.
 
-Les outils numériques peuvent enrichir l’enseignement par des contenus interactifs et multimédias. Cependant, il est crucial de les intégrer de manière réfléchie pour éviter la surcharge cognitive et la distraction.
+Les écrans nuisent quand ils distraient. Le rapport 2023 de l'UNESCO, *Les technologies dans l'éducation : qui est aux commandes ?*, conclut qu'il existe « peu de preuves solides de la valeur ajoutée des technologies numériques dans l'éducation ». Il ajoute que les grandes évaluations internationales comme PISA « suggèrent un lien négatif entre un usage excessif des TIC et les performances des élèves ».[^1]
 
-### Les interactions des enfants avec les écrans et leur impact sur l’apprentissage
+L'enquête PISA 2022 de l'OCDE auprès des jeunes de 15 ans a posé directement la question de la distraction. Dans les pays de l'OCDE, environ deux élèves sur trois ont dit être distraits par l'usage d'appareils numériques dans au moins certains cours de maths. Les élèves distraits par les appareils d'autres élèves dans certains cours, la plupart ou tous obtenaient 15 points de moins en maths que ceux qui l'étaient rarement.[^2] C'est un lien, et d'autres facteurs peuvent jouer.
 
-L’interaction avec les écrans peut stimuler la curiosité et l’autonomie des enfants. Néanmoins, une utilisation non encadrée peut entraîner une dépendance et une diminution de l’interaction sociale.
+La Société canadienne de pédiatrie (2019) propose quatre principes aux familles : une gestion saine, un usage des écrans qui a du sens, l'exemple des adultes, et un suivi équilibré du temps d'écran et du comportement.[^4]
 
-### Les écrans en salle de classe : distraction ou outil éducatif ?
+## Les interdictions de téléphone à l'école fonctionnent-elles ?
 
-Les écrans peuvent être des outils éducatifs efficaces s’ils sont utilisés de manière stratégique, mais ils peuvent aussi devenir sources de problèmes.
+Les interdictions réduisent l'usage du téléphone pendant la journée d'école. On ne sait pas encore si elles améliorent le bien-être ou les notes.
 
-## Les impacts sur le développement et la santé physique des enfants liés à l’utilisation excessive des écrans
+Le rapport 2023 de l'UNESCO a montré que la simple présence d'un téléphone peut distraire les élèves.[^1] Depuis, de nombreux pays et établissements ont restreint les téléphones. Les premières études rigoureuses arrivent. En Angleterre, des chercheurs ont comparé 1 227 élèves de 12 à 15 ans dans 30 établissements secondaires. Les élèves des établissements aux règles strictes utilisaient moins leur téléphone et les réseaux sociaux pendant le temps scolaire. Mais ils ne les utilisaient pas moins au total, et leur bien-être mental n'était pas différent de celui des élèves d'établissements aux règles plus souples.[^3] Les auteurs estiment que les politiques scolaires doivent encore évoluer.
 
-### Comment l’utilisation du numérique peut avoir des effets sur la santé physique et mentale des enfants ?
+Une interdiction à l'école peut donc aider la concentration en classe, mais ce qui se passe le soir à la maison compte toujours beaucoup.
 
-Une utilisation excessive des écrans peut entraîner des troubles du sommeil, de l’obésité et des problèmes de vision. L’étude [Association of Screen Time with Physical and Mental Health Among Children: A Cross-Sectional Study](https://doi.org/10.1177/09731342231168495) met en évidence ces risques[^2].
+## Quelles règles à la maison pour les devoirs sur écran ?
 
-### Conséquences néfastes de l’utilisation excessive des écrans sur la santé physique des enfants
+Quatre règles couvrent la plupart des situations.
 
-Les enfants exposés de manière prolongée aux écrans peuvent souffrir de maux de tête, de fatigue visuelle et d’une diminution des performances physiques.
+1. **Le téléphone dans une autre pièce.** Pas retourné sur le bureau : dans une autre pièce, en silencieux.
+2. **Un écran, une tâche.** Fermez les autres onglets, jeux et discussions. Coupez les notifications sur l'ordinateur ou la tablette.
+3. **D'abord un plan sur papier.** Notez les tâches et leur ordre avant d'allumer l'appareil. Cochez-les au fur et à mesure.
+4. **De courtes pauses.** Après 20 à 30 minutes de travail, prenez quelques minutes pour bouger, boire de l'eau ou regarder par la fenêtre. Notre article sur [l'intérêt des pauses d'écran](/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents) en dit plus.
 
-### Les risques liés à la santé mentale des enfants en raison d’une exposition prolongée aux écrans
+Pour les lectures longues, le papier a souvent un léger avantage : une revue de 54 études a montré une compréhension un peu meilleure des textes documentaires sur papier que sur écran.[^5]
 
-L’exposition excessive aux écrans peut affecter la santé mentale des enfants, et entraîner anxiété, dépression et troubles de l’attention.
+## Que puis-je demander à l'école de mon enfant ?
 
-### Les effets des écrans sur le développement des enfants et leur bien-être global
+Une courte conversation bienveillante avec un enseignant peut éclaircir beaucoup de choses. Vous pouvez demander :
 
-Les écrans peuvent influencer le développement cognitif et social des enfants, avec des effets à la fois positifs et négatifs.
+- Comment les appareils sont-ils utilisés en classe, et pour quel type de tâches ?
+- Quelle est la règle sur les téléphones, et comment est-elle expliquée aux élèves ?
+- Quelles applis et plateformes mon enfant utilise-t-il, et quelles données collectent-elles ?
+- Les devoirs peuvent-ils se faire sans appareil à la maison, si besoin ?
+- Comment l'école enseigne-t-elle la sécurité en ligne et la vérification des informations ?
 
-### Les avantages et les inconvénients des outils numériques pour les loisirs des enfants
+Les collégiens font face à des pressions supplémentaires en ligne. Lisez notre article sur [la façon dont les collégiens utilisent les écrans](/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite).
 
-Les outils numériques, comme les tablettes et les ordinateurs, offrent aux enfants des opportunités éducatives et récréatives enrichissantes. Ils stimulent leur développement cognitif et la créativité. Cependant, une surexposition peut entraîner des effets négatifs sur la santé physique et mentale, car celle-ci réduit le temps consacré aux activités physiques et aux interactions sociales.
+## Et les outils d'IA pour les devoirs ?
 
-### La relation entre l’utilisation des écrans et les activités physiques des enfants
+Les chatbots d'IA peuvent expliquer un sujet autrement, mais ils peuvent aussi donner de mauvaises réponses et réfléchir à la place de votre enfant. Convenez d'une règle simple : l'IA sert à comprendre, pas à copier. Ensuite, votre enfant explique la réponse avec ses propres mots, et respecte toujours les règles de l'école sur l'IA.
 
-L’utilisation des écrans pour les loisirs peut réduire le temps consacré aux activités physiques, essentielles au développement sain des enfants.
+## À essayer hors écran
 
-## Quelles sont les meilleures pratiques pour utiliser les écrans en milieu scolaire ?
+**Un bloc de devoirs de 20 minutes sans téléphone, avec un plan sur papier.** À partir de 8 ans. Il vous faut du papier, un crayon et un minuteur qui n'est pas un téléphone, comme un minuteur de cuisine.
 
-### Évaluation des avantages et des inconvénients de l’intégration des écrans dans les activités d’apprentissage
+1. Le téléphone de votre enfant va dans une autre pièce. Le vôtre aussi si vous êtes assis à côté.
+2. Ensemble, écrivez un court plan sur papier : deux ou trois tâches, dans l'ordre.
+3. Réglez le minuteur sur 20 minutes et commencez la première tâche.
+4. Quand il sonne, faites une pause de cinq minutes pour bouger, puis décidez ensemble de faire ou non un autre bloc.
 
-Il est essentiel d’évaluer l’impact de l’utilisation de la technologie en classe et de trouver le bon compromis entre les avantages pédagogiques du recours aux activités en ligne et les risques potentiels.
+Imprimez le [tableau de routine après l'école](/printables) pour intégrer ce bloc à la semaine. Notre [planificateur familial](/tools/family-scheduler) peut vous aider à organiser devoirs, écrans et temps libre.
 
-### Les outils numériques et les stratégies pédagogiques efficaces pour minimiser les effets néfastes des écrans
+[^1]: UNESCO (2023). Global Education Monitoring Report 2023: Technology in education: A tool on whose terms? Paris: UNESCO. https://doi.org/10.54676/UZQV8501. Messages clés (en anglais) : https://gem-report-2023.unesco.org/
 
-L’intégration de stratégies pédagogiques adaptées et l’utilisation des technologies numériques appropriées peuvent aider à maximiser les avantages tout en minimisant les risques. Ces outils peuvent aider un enfant à faire ses devoirs, par exemple.
+[^2]: OECD (2023). PISA 2022 Results (Volume II): Learning During, and From, Disruption. Paris: OECD Publishing. https://doi.org/10.1787/a97db61c-en
 
-### Limites recommandées pour le temps passé devant les écrans en milieu éducatif
+[^3]: Goodyear VA, Randhawa A, Adab P, et al. (2025). School phone policies and their association with mental wellbeing, phone use, and social media use (SMART Schools): a cross-sectional observational study. *The Lancet Regional Health - Europe*, 51, 101211. https://doi.org/10.1016/j.lanepe.2025.101211
 
-Il est recommandé de limiter le temps d’écran en milieu scolaire pour prévenir les effets négatifs sur la santé et le bien-être des enfants.
+[^4]: Canadian Paediatric Society, Digital Health Task Force (2019). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-408. https://doi.org/10.1093/pch/pxz095
 
-### Les technologies numériques adaptées à l’âge des enfants en milieu scolaire
-
-Il est primordial de choisir des appareils numériques adaptées à l’âge des enfants. Cela garantit leur sécurité en ligne et favorise un apprentissage approprié à leur stade de développement.
-
-### Comment aider les enfants à apprendre à faire un usage responsable des écrans en classe et à la maison
-
-Pour encourager un usage responsable des écrans, il est important d’enseigner aux enfants les bonnes pratiques numériques, tant en classe qu’à la maison. Il faudrait mettre l’accent sur l’harmonie entre le temps passé devant les écrans et d’autres activités.
-
-## Quels sont les défis et opportunités liés à l’utilisation des écrans dans l’éducation ?
-
-### Les obstacles à une utilisation efficace des technologies numériques en salle de classe
-
-L’un des principaux défis est de s’assurer que les technologies numériques sont utilisées de manière efficace et saine.
-
-### Les avantages et les inconvénients des contenus interactifs sur écran dans le processus d’apprentissage
-
-Les contenus interactifs peuvent améliorer l’engagement et la motivation des élèves, mais il est important de les utiliser de manière stratégique.
-
-### Les effets de l’utilisation des écrans sur les interactions sociales et la concentration des enfants
-
-Bien que les écrans peuvent offrir des opportunités d’apprentissage, ils risquent également de diminuer et la concentration si leur utilisation n’est pas bien encadrée.
-
-### Les manières dont les écrans peuvent également enrichir l’apprentissage et l’engagement des élèves
-
-Les écrans peuvent enrichir l’expérience éducative en offrant des ressources interactives et multimédias.
-
-### Les défis de l’évaluation des technologies numériques dans le cadre scolaire
-
-L’évaluation des technologies numériques dans l’éducation nécessite une approche réfléchie pour que les jeunes enfants en tirent des bénéfices.
-
-## Quelles sont les meilleures pratiques pour découvrir et évaluer l’impact des écrans sur les enfants et les adolescents ?
-
-### Les critères et mesures pour évaluer les avantages et les inconvénients des écrans en milieu éducatif
-
-Il est important d’établir des critères clairs pour évaluer l’impact des écrans sur l’apprentissage et le bien-être des enfants.
-
-### Les outils et méthodes pour évaluer le temps passé par les enfants devant les écrans et ses implications
-
-Des outils et méthodes spécifiques doivent être utilisés pour évaluer le temps passé devant les écrans et ses effets sur les enfants.
-
-### Les facteurs à considérer lors de l’évaluation des effets des écrans sur l’apprentissage et le bien-être des enfants
-
-Il faut prendre en compte divers facteurs, tels que l’âge des enfants, le contenu des écrans et le contexte d’utilisation.
-
-### L’importance de l’implication des enseignants, des parents et des professionnels de la santé dans l’évaluation des écrans chez les enfants
-
-L’implication des enseignants, des parents et des professionnels de la santé est primordiale pour une évaluation complète pour un bon usage des écrans.
-
-## En conclusion,
-
-L’utilisation des écrans à l’école présente des avantages et des inconvénients. Le plus important est de trouver un équilibre entre l’intégration des outils numériques dans l’éducation et la préservation de la santé physique et mentale des enfants. Une approche modérée et réfléchie est nécessaire pour maximiser les bénéfices pédagogiques tout en minimisant les risques.
-
-Disclaimer
-
-Cet article est basé sur des recherches scientifiques et ne remplace pas les conseils d’un professionnel de la santé ou de l’éducation.
-
-[^1]: « Digital media: Promoting healthy screen use in school-aged children and adolescents. » [Lien](https://doi.org/10.1093/pch/pxz095)
-
-[^2]: « Association of Screen Time with Physical and Mental Health Among Children: A Cross-Sectional Study. » [Lien](https://doi.org/10.1177/09731342231168495)
+[^5]: Delgado P, Vargas C, Ackerman R, Salmerón L (2018). Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension. *Educational Research Review*, 25, 23-38. https://doi.org/10.1016/j.edurev.2018.09.003
