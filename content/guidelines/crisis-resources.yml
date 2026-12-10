@@ -1,0 +1,204 @@
+# Crisis and help resources by country: the single source of truth for "Need help now?" blocks in
+# articles, courses, printables, the footer and the chatbot crisis handoff.
+#
+# Status: SKELETON. TASK-022 (legal and safety) completes it and an owner or legal reviewer signs it
+# off. Until then, only entries marked `verified` may be shown to readers.
+#
+# Rules:
+# - Never show a number that is not `verified` within the last 6 months. Unverified entries stay hidden.
+# - Show the local emergency number first, then the most relevant free helpline, then the
+#   international directory (`international.findahelpline`).
+# - Keep the text short and calm. No fear framing. Add "If someone is in immediate danger, call ..."
+#   before any other line.
+# - A locale is not a country. Spanish readers may be in Spain or Latin America, Arabic readers in
+#   any of 20+ countries, Persian readers in Iran, Afghanistan or the diaspora. When the country is
+#   unknown, show `localeDefaults` (the emergency rule plus the international directory), never another
+#   country's numbers as if they were local.
+# - US numbers may appear in English content only as labelled examples ("In the US: 988").
+#
+# Verification: `verified.date` is when the official URL was opened and the number, hours and cost
+# were read on the page. `method` says how.
+
+schemaVersion: 1
+id: crisis-resources
+lastVerified: 2026-12-10
+reviewEvery: 6 months
+status: skeleton # skeleton -> draft (TASK-022) -> reviewed (owner/legal sign-off)
+
+international:
+  findahelpline:
+    name: Find A Helpline
+    url: https://findahelpline.com
+    description: Free directory of verified helplines by country and topic.
+    countryUrlPattern: https://findahelpline.com/countries/{iso2} # lowercase ISO 3166-1 alpha-2
+    verified:
+      date: 2026-12-10
+      method: Home page and country pages fr, us, es, ir, ma, dz, ae, ca, be, ch, mx, ar returned 200. eg, sa, af returned 404 (no country page).
+
+# Shown when the reader's country is unknown. `emergencyRule` is localized text with no number.
+localeDefaults:
+  en: { emergencyRule: "If someone is in immediate danger, call your local emergency number now.", directory: findahelpline }
+  fr: { emergencyRule: "Si quelqu'un est en danger immédiat, appelez tout de suite le numéro d'urgence local.", directory: findahelpline }
+  es: { emergencyRule: "Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país.", directory: findahelpline }
+  ar: { emergencyRule: "إذا كان أحدٌ في خطر مباشر، اتصلوا فورًا برقم الطوارئ المحلي.", directory: findahelpline }
+  fa: { emergencyRule: "اگر کسی در خطر فوری است، همین حالا با شمارهٔ اورژانس محلی تماس بگیرید.", directory: findahelpline }
+
+countries:
+  FR:
+    name: { en: France, fr: France }
+    locales: [fr]
+    status: verified # entries inside may still be unverified; check each
+    emergency:
+      - number: '112'
+        label: European emergency number, any phone
+      - number: '15'
+        label: SAMU, medical emergency
+      - number: '114'
+        label: Emergency number for deaf, hard-of-hearing and speech-impaired people (SMS, app, web)
+    verifiedEmergency:
+      date: 2026-12-10
+      url: https://www.service-public.gouv.fr/particuliers/vosdroits/F33954
+      method: Official service-public page listing emergency and listening numbers, read on the date.
+    helplines:
+      - id: fr-3114
+        name: 3114, numéro national de prévention du suicide
+        phone: '3114'
+        topics: [suicide, distress, worried-about-someone]
+        hours: 24/7
+        cost: free
+        url: https://3114.fr
+        verified: { date: 2026-12-10, method: 'Official site: "accessible 24h/24 et 7j/7, gratuitement, en France entière".' }
+      - id: fr-119
+        name: 119, Allô Enfance en Danger
+        phone: '119'
+        topics: [child-abuse, child-in-danger]
+        hours: 24/7
+        cost: free from any phone
+        url: https://www.allo119.gouv.fr
+        verified: { date: 2026-12-10, method: Official site read; free from all phones, open day and night. }
+      - id: fr-3018
+        name: 3018, harcèlement et violences numériques (e-Enfance)
+        phone: '3018'
+        topics: [cyberbullying, online-violence, sextortion]
+        audience: Young people up to 25, parents, professionals
+        hours: Every day, 9:00-23:00
+        cost: free, confidential
+        channels: [phone, chat-in-app]
+        url: https://e-enfance.org/le3018/
+        verified: { date: 2026-12-10, method: 'Official page: "Tous les jours de 9 h à 23 h", "Gratuit et confidentiel".' }
+      - id: fr-fil-sante-jeunes
+        name: Fil Santé Jeunes
+        phone: 0800 235 236
+        topics: [teen-health, distress]
+        audience: Ages 12-25
+        hours: Every day, 9:00-23:00
+        cost: free, anonymous
+        url: https://www.filsantejeunes.com
+        verified: { date: 2026-12-10, method: Official site read. }
+
+  US:
+    name: { en: United States }
+    locales: [en, es]
+    status: verified # entries inside may still be unverified; check each
+    emergency:
+      - number: '911'
+        label: Emergency services
+    verifiedEmergency:
+      date: 2026-12-10
+      url: https://www.911.gov
+      method: >-
+        911.gov blocks scripted requests (403). 911 is confirmed as the emergency number on the
+        official 988 and Childhelp pages ("If this is an emergency, call 911").
+    helplines:
+      - id: us-988
+        name: 988 Suicide & Crisis Lifeline
+        phone: '988'
+        sms: '988'
+        topics: [suicide, distress, substance-use, worried-about-someone]
+        hours: 24/7
+        cost: free, confidential
+        channels: [phone, sms, chat]
+        url: https://988lifeline.org
+        verified: { date: 2026-12-10, method: Official site read (call, text or chat; 24/7; free). }
+      - id: us-crisis-text-line
+        name: Crisis Text Line
+        sms: '741741'
+        smsKeyword: { en: HOME, es: HOLA }
+        topics: [distress]
+        hours: 24/7
+        cost: free (message and data rates may apply)
+        url: https://www.crisistextline.org
+        verified: { date: 2026-12-10, method: 'Official site: "Text HOME to 741741", HOLA for Spanish.' }
+      - id: us-childhelp
+        name: Childhelp National Child Abuse Hotline
+        phone: 1-800-422-4453
+        topics: [child-abuse]
+        url: https://www.childhelphotline.org
+        notes: Not a reporting line and not connected to 911. Hours and cost not stated on the home page; confirm in TASK-022.
+        verified: { date: 2026-12-10, method: Official site read (number and purpose only). }
+
+  ES:
+    name: { en: Spain, es: España }
+    locales: [es]
+    status: verified # entries inside may still be unverified; check each
+    emergency:
+      - number: '112'
+        label: Emergencias
+    verifiedEmergency:
+      date: 2026-12-10
+      url: https://www.sanidad.gob.es/linea024/home.htm
+      method: 'Ministry of Health 024 page: "En caso de emergencia vital inminente puede llamar directamente al teléfono de emergencias 112."'
+    helplines:
+      - id: es-024
+        name: Línea 024 de atención a la conducta suicida
+        phone: '024'
+        topics: [suicide, distress, worried-about-someone]
+        hours: 24/7, 365 days
+        cost: free, confidential
+        channels: [phone, chat, sign-language-video]
+        url: https://www.sanidad.gob.es/linea024/home.htm
+        verified: { date: 2026-12-10, method: Official Ministry of Health page read. }
+      - id: es-anar
+        name: Fundación ANAR, Teléfono de Ayuda a Niños y Adolescentes
+        phone: 900 20 20 10
+        topics: [child-in-danger, bullying, distress]
+        audience: Children and teens
+        hours: 24/7
+        cost: free, confidential
+        url: https://www.anar.org
+        verified:
+          date: 2026-12-10
+          method: >-
+            anar.org returns 200 but its contact details render client-side; the number, 24/7 and free
+            were confirmed in ANAR's own annual reports linked from anar.org. Re-check on the live site.
+      - id: es-anar-adults
+        name: Fundación ANAR, Teléfono del Adulto y la Familia
+        phone: 600 50 51 52
+        topics: [parents-worried-about-child]
+        url: https://www.anar.org
+        status: unverified # sources disagree (one ANAR report prints 600 51 51 52); do not show yet
+      - id: es-017
+        name: INCIBE 017, Tu Ayuda en Ciberseguridad
+        phone: '017'
+        topics: [online-safety, cyberbullying, privacy]
+        audience: Minors, families, educators, citizens
+        hours: Every day, 8:00-23:00
+        cost: free, confidential
+        channels: [phone, whatsapp, telegram, web-form]
+        url: https://www.incibe.es/linea-de-ayuda-en-ciberseguridad
+        verified: { date: 2026-12-10, method: Official INCIBE page read (WhatsApp 900 116 117, Telegram @INCIBE017). }
+
+  # ---- Unverified countries: TASK-022 fills and verifies these. Do not show to readers yet. ----
+  BE: { name: { fr: Belgique }, locales: [fr], status: unverified, directory: https://findahelpline.com/countries/be }
+  CH: { name: { fr: Suisse }, locales: [fr], status: unverified, directory: https://findahelpline.com/countries/ch }
+  CA: { name: { en: Canada, fr: Canada }, locales: [en, fr], status: unverified, directory: https://findahelpline.com/countries/ca }
+  GB: { name: { en: United Kingdom }, locales: [en], status: unverified }
+  MX: { name: { es: México }, locales: [es], status: unverified, directory: https://findahelpline.com/countries/mx }
+  AR: { name: { es: Argentina }, locales: [es], status: unverified, directory: https://findahelpline.com/countries/ar }
+  MA: { name: { ar: المغرب, fr: Maroc }, locales: [ar, fr], status: unverified, directory: https://findahelpline.com/countries/ma }
+  DZ: { name: { ar: الجزائر, fr: Algérie }, locales: [ar, fr], status: unverified, directory: https://findahelpline.com/countries/dz }
+  AE: { name: { ar: الإمارات, en: United Arab Emirates }, locales: [ar, en], status: unverified, directory: https://findahelpline.com/countries/ae }
+  EG: { name: { ar: مصر }, locales: [ar], status: unverified, notes: No findahelpline country page on 2026-12-10. }
+  SA: { name: { ar: السعودية }, locales: [ar], status: unverified, notes: No findahelpline country page on 2026-12-10. }
+  IR: { name: { fa: ایران }, locales: [fa], status: unverified, directory: https://findahelpline.com/countries/ir }
+  AF: { name: { fa: افغانستان }, locales: [fa], status: unverified, notes: No findahelpline country page on 2026-12-10. }
