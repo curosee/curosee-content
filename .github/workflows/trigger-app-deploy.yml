@@ -2,11 +2,18 @@ name: Trigger app deploy
 
 # Publishing: the app (curosee/curosee.com) compiles this repo at build time, so merged content goes
 # live only after a rebuild. On every push to main that touches content or media, this validates
-# the content again and then asks the app repo to rebuild production
-# (repository_dispatch `content-published` → its "Deploy to Production (app/content only)").
+# the content again and then starts the app repo's "Deploy to Production (app/content only)"
+# (workflow_dispatch of deploy-prod.yml on its main, forced rebuild).
 #
-# Secret-gated: without the APP_DEPLOY_TOKEN secret the dispatch step is skipped and the run stays
-# green; deploy by hand from the app repo instead. Setup: docs/DEPLOY_TRIGGER.md.
+# Two jobs on purpose:
+# - validate: checkout, npm ci and repo scripts, with NO secrets. Anything they do (install
+#   scripts, GITHUB_ENV/GITHUB_PATH tricks) cannot reach the token.
+# - dispatch: holds APP_DEPLOY_TOKEN and runs only curl. No checkout, no npm, no repo code.
+# The token is a fine-grained PAT with only Actions: read and write on curosee/curosee.com: it can
+# start a workflow already on the app's main, not push code or read secrets (docs/DEPLOY_TRIGGER.md).
+#
+# Secret-gated: without APP_DEPLOY_TOKEN the dispatch job only prints a notice and stays green;
+# deploy by hand from the app repo instead.
 
 on:
   push:
@@ -25,8 +32,8 @@ permissions:
   contents: read
 
 jobs:
-  dispatch:
-    name: Validate and request app deploy
+  validate:
+    name: Validate content
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -47,27 +54,32 @@ jobs:
       - name: Validate content
         run: npm run content:check
 
-      - name: Request deploy (repository_dispatch to curosee/curosee.com)
+  dispatch:
+    name: Request app deploy
+    needs: validate
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
+    # Keep this job to the curl below: no checkout, no setup-node, no npm, no repo scripts.
+    steps:
+      - name: Request deploy (workflow_dispatch of deploy-prod.yml in curosee/curosee.com)
         env:
           APP_DEPLOY_TOKEN: ${{ secrets.APP_DEPLOY_TOKEN }}
-        if: env.APP_DEPLOY_TOKEN != ''
         run: |
-          status=$(curl -sS -o response.txt -w '%{http_code}' -X POST \
+          if [ -z "$APP_DEPLOY_TOKEN" ]; then
+            echo "::notice::APP_DEPLOY_TOKEN is not set: no deploy requested. Run 'Deploy to Production (app/content only)' in curosee/curosee.com to publish."
+            exit 0
+          fi
+          status=$(curl -sS -o "$RUNNER_TEMP/response.txt" -w '%{http_code}' -X POST \
             -H "Accept: application/vnd.github+json" \
             -H "Authorization: Bearer ${APP_DEPLOY_TOKEN}" \
             -H "X-GitHub-Api-Version: 2022-11-28" \
-            https://api.github.com/repos/curosee/curosee.com/dispatches \
-            -d '{"event_type":"content-published"}')
+            https://api.github.com/repos/curosee/curosee.com/actions/workflows/deploy-prod.yml/dispatches \
+            -d '{"ref":"main","inputs":{"ref":"main","rebuild":"true"}}')
           if [ "$status" != "204" ]; then
             echo "::error::Deploy request failed (HTTP $status). Check APP_DEPLOY_TOKEN (docs/DEPLOY_TRIGGER.md)."
-            cat response.txt
+            cat "$RUNNER_TEMP/response.txt"
             exit 1
           fi
           echo "Deploy requested for ${GITHUB_SHA}: see the 'Deploy to Production (app/content only)' runs in curosee/curosee.com." >> "$GITHUB_STEP_SUMMARY"
-
-      - name: No deploy token
-        env:
-          APP_DEPLOY_TOKEN: ${{ secrets.APP_DEPLOY_TOKEN }}
-        if: env.APP_DEPLOY_TOKEN == ''
-        run: |
-          echo "::notice::APP_DEPLOY_TOKEN is not set: no deploy requested. Run 'Deploy to Production (app/content only)' in curosee/curosee.com to publish."
