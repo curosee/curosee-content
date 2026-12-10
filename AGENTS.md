@@ -46,6 +46,12 @@ Frontmatter per locale file. The authoritative definition is the strict zod sche
 
 Do not add fields in content PRs. Schema changes go through the tooling owner (`scripts/`) and the app loader together, and the CMS config in `editor/public/config.yml` in the same PR: any change to a schema in `scripts/lib/` (fields, required, lengths, patterns, options) needs the matching change there. `cd editor && npm ci && npm run check` compares the two, and the `editor` CI job fails when they differ. See `docs/cms-editor.md`.
 
+**Offline activities** (`content/activities/<id>/index.<locale>.md`) use their own frontmatter-only model: translated
+`title`, `summary`, `steps`, `offlineNudge`, `safetyNote`; shared facets (age bands, setting, season, occasions,
+materials from `content/taxonomies/materials.yml`, hazards, pictogram). All 5 locales are required. After any change run
+`npm run activities:build` and commit `data/activities.json` (the app imports it). Child-safety rules are enforced by
+`content:check` (README → "Offline activities"); treat them as a floor, not a substitute for judgment.
+
 Body conventions (articles): answer-first paragraph, `## Key takeaways`, question H2s, `## Try this offline` with a printable suggestion, `## When to get help` where relevant, footnote sources, health disclaimer. Details in `content-writing`; localized heading strings in `glossary.yml` → `headings`.
 
 ## Workflow for agents

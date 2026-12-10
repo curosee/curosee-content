@@ -1,0 +1,74 @@
+{
+  "$id": "https://github.com/curosee/curosee-content/schema/materials.schema.json",
+  "description": "content/taxonomies/materials.yml (activity materials, labels and safety flags)",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "propertyNames": {
+    "type": "string",
+    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+  },
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "labels": {
+        "type": "object",
+        "properties": {
+          "en": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60
+          },
+          "fr": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60
+          },
+          "es": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60
+          },
+          "ar": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60
+          },
+          "fa": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60
+          }
+        },
+        "required": [
+          "en",
+          "fr",
+          "es",
+          "ar",
+          "fa"
+        ],
+        "additionalProperties": false
+      },
+      "under3": {
+        "type": "boolean",
+        "description": "Safe to hand to a child under 3 (no choking, cord or sharp-point risk)"
+      },
+      "sharp": {
+        "description": "Cuts or pokes: needs a safetyNote and active supervision",
+        "type": "boolean"
+      },
+      "food": {
+        "description": "Food item: needs the food-allergy hazard and a safetyNote",
+        "type": "boolean"
+      },
+      "nature": {
+        "description": "Found outdoors (leaves, sticks), not bought",
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "labels",
+      "under3"
+    ],
+    "additionalProperties": false
+  }
+}
