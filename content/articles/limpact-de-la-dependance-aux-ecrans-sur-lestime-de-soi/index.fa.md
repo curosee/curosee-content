@@ -11,7 +11,8 @@ sourceLocale: fr
 translation:
   status: machine
   sourceHash: 2bc29a5476bfcbf2
-draft: false
+draft: true
+draftReason: "Merged into /articles/les-ecrans-et-lestime-de-soi-chez-les-enfants by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/limpact-de-la-dependance-aux-ecrans-sur-lestime-de-soi to the target's aliases."
 legacy:
   wpId: 308
   wpUrl: https://cms.curosee.com/articles/screen-exposure/limpact-de-la-dependance-aux-ecrans-sur-lestime-de-soi/

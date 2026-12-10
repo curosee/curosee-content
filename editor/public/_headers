@@ -1,0 +1,22 @@
+# Response headers for Cloudflare Pages / Netlify style hosts, and for `npm run preview`.
+# deploy/Caddyfile and deploy/nginx.conf send the same ones; `npm run check` compares them.
+# CSP: scripts only from this origin (no CDN); network only to the GitHub API, GitHub status and the auth Worker;
+# images only from this origin, blob:/data: (the CMS shows repository images as blobs) and GitHub avatars.
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' blob: data: https://avatars.githubusercontent.com; media-src blob:; connect-src 'self' blob: data: https://api.github.com https://www.githubstatus.com https://cms-auth.curosee.com; worker-src 'self' blob:; frame-src blob:; manifest-src 'self' blob:; form-action 'self'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'
+  X-Robots-Tag: noindex, nofollow, noarchive
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: same-origin
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  Cross-Origin-Resource-Policy: same-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Strict-Transport-Security: max-age=31536000
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/config.yml
+  Cache-Control: no-cache
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable

@@ -54,7 +54,7 @@ FAQ goes in the frontmatter `faq` field (3-5 questions); the app renders it visi
 Other content types:
 - **Pages** (about, legal): no takeaways or "Try this". Legal texts keep `[PLACEHOLDERS]` until a human fills them.
 - **Activities** (`content/activities/`): 2-3 short steps, materials, minutes, ages. No screens needed to do them.
-- **Pocket-aid cards**: 120 characters or fewer per card, one action per card.
+- **Pocket-aid cards**: 120 characters or fewer per card side (front and back, enforced by `content:check`), one action per card.
 
 ## Evidence and citations
 

@@ -1,0 +1,60 @@
+translationKey: micro-alternatives
+code: S3
+persona: self
+icon: glyph-paint
+title: "En lugar de deslizar"
+description: "Ocho cosas pequeñas para cuando la mano busca el teléfono. Cada una toma cinco minutos o menos, en cualquier lugar y casi sin nada."
+updated: "2026-12-10"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "efc79d6b58296e32"
+cards:
+  - id: s3-01
+    icon: sticker-rainbow
+    ageBands: ["13-17", "adults"]
+    title: "En la fila"
+    front: "¿Toca esperar? Deja que viajen tus ojos, no tu pulgar."
+    back: "Busca cinco cosas del mismo color a tu alrededor. Luego inventa una historia corta sobre una de ellas."
+  - id: s3-02
+    icon: glyph-paint
+    ageBands: ["13-17", "adults"]
+    title: "Dos minutos de dibujo"
+    front: "¿Tienes un lápiz cerca? Dibuja durante dos minutos."
+    back: "Dibuja tu taza, tu mano o lo que ves sin levantar el lápiz. No hace falta que quede bonito."
+  - id: s3-03
+    icon: glyph-book
+    ageBands: ["13-17", "adults"]
+    title: "Una sola página"
+    front: "Lee una página. Solo una. Después para, o sigue."
+    back: "Deja un libro o una revista donde suele estar tu teléfono, en el sofá o junto a la cama. Tómalo primero."
+  - id: s3-04
+    icon: glyph-music
+    ageBands: ["13-17", "adults"]
+    title: "Pausa musical"
+    front: "Una canción, cero pantallas. Escucha o baila."
+    back: "Pon una canción, deja el teléfono boca abajo y sigue un solo instrumento hasta el final. O tararéala y muévete."
+  - id: s3-05
+    icon: glyph-plant
+    ageBands: ["13-17", "adults"]
+    title: "Un minuto verde"
+    front: "Ve a saludar a algo verde."
+    back: "Riega una planta, toca una hoja o mira un árbol por la ventana durante un minuto. Descubre un detalle nuevo."
+  - id: s3-06
+    icon: glyph-ball
+    ageBands: ["13-17", "adults"]
+    title: "Estirar y mirar lejos"
+    front: "Sube los brazos, gira los hombros, mira a lo lejos."
+    back: "Mantén cada gesto durante tres respiraciones lentas. Descansa la vista en el punto más lejano que veas."
+  - id: s3-07
+    icon: glyph-talk
+    ageBands: ["13-17", "adults"]
+    title: "Un saludo de verdad"
+    front: "¿Quieres compañía? Saluda a alguien que conozcas."
+    back: "Pregúntale: “¿Cómo va tu día?”. ¿No hay nadie? Escribe dos líneas en un papel para regalar después."
+  - id: s3-08
+    icon: glyph-sleep
+    ageBands: ["13-17", "adults"]
+    title: "Cerrar el día"
+    front: "El día terminó. Mi teléfono descansa y yo también."
+    back: "Enchufa el teléfono fuera del dormitorio. En un papel, escribe la primera tarea de mañana y un buen momento de hoy."

@@ -1,35 +1,130 @@
 ---
 translationKey: les-ecrans-et-les-troubles-du-sommeil-chez-lenfant
-title: Las pantallas y los trastornos del sueño en el niño
-description: Es primordial considerar las consecuencias de las pantallas en el sueño de los niños y poner en marcha medidas para reducir estos efectos nocivos.
+title: "¿Las pantallas antes de dormir afectan el sueño de los niños?"
+description: "Las pantallas antes de dormir retrasan el sueño, sobre todo por el tiempo que roban y el contenido emocionante. Una última hora sin pantallas ayuda mucho."
 date: "2023-08-03"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant/cover.webp
-imageAlt: Las pantallas y los trastornos del sueño en el niño
+imageAlt: Una persona acostada en una cama blanca, con el edredón subido hasta la nariz y los ojos muy abiertos
 imageCredit: Alexandra Gorn / Unsplash
-sourceLocale: fr
+faq:
+  - q: ¿Basta el modo nocturno para proteger el sueño de mi hijo?
+    a: "El modo nocturno hace la pantalla más cálida y menos brillante, lo que puede ayudar un poco. Pero la mayor parte del efecto de las pantallas sobre el sueño viene del tiempo que ocupan y del contenido emocionante, no solo de la luz. En 2024, un panel de expertos no llegó a un acuerdo sobre si la luz de las pantallas, por sí sola, perjudica el sueño. Apagar antes y sacar los dispositivos del dormitorio importa más."
+  - q: ¿Cuánto tiempo antes de dormir hay que apagar las pantallas?
+    a: "La Academia Estadounidense de Pediatría (2026) sugiere que la hora antes de dormir sea sin pantallas, y CuroSee usa la misma regla para todas las edades. Si una hora te parece un salto grande, empieza con 20 o 30 minutos y adelanta la hora de apagado cada semana. Una rutina tranquila en ese tiempo, como un baño y un cuento, lo hace más fácil."
+  - q: ¿Los audiolibros están bien a la hora de dormir?
+    a: "Por lo general, sí. Un audiolibro, música suave o un cuento para dormir con la pantalla apagada evitan los principales problemas: no hay nada que mirar ni contenido que deslizar. Elige historias tranquilas, pon un temporizador y deja el dispositivo boca abajo o lejos de la cama para que las notificaciones no despierten a tu hijo."
+  - q: ¿Puede mi hijo dormirse con la tele encendida?
+    a: "Es mejor apagarla. Una tele encendida a la hora de dormir añade luz, ruido y contenido emocionante justo cuando el cerebro se está calmando, y puede convertirse en un hábito difícil de dejar. Prueba en su lugar una luz tenue, música suave o un audiolibro con temporizador."
+seo:
+  title: "Pantallas antes de dormir y sueño de los niños"
+sourceLocale: en
 translation:
   status: machine
-  sourceHash: 2d75bb98ceb45c43
-draft: false
+  sourceHash: eb6f57ee6179d82b
+draft: true
+draftReason: "Rewritten health piece (sleep). Publish after a human or owner review of the English source and of each translation (AGENTS.md publishing rule for health pieces)."
 legacy:
   wpId: 80
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant/
 ---
 
-Hoy en día, las pantallas se han vuelto omnipresentes en nuestra sociedad, y su uso excesivo puede tener un impacto significativo en la calidad del sueño de los niños. En este artículo, examinaremos los efectos de las pantallas en el sueño de los niños, los mecanismos subyacentes y daremos consejos prácticos para ayudar a los padres a gestionar esta problemática.
+Las pantallas cerca de la hora de dormir pueden retrasar el sueño de los niños y empeorarlo. La mayor parte del efecto viene del tiempo que ocupan y del contenido emocionante que los mantiene despiertos, no tanto de la luz azul. Apagar las pantallas una hora antes de dormir y cargar los dispositivos fuera del dormitorio son dos cambios sencillos que ayudan a la mayoría de las familias.[^1][^2]
 
-## Efectos de las pantallas en el sueño de los niños :
+## Lo esencial
 
-En primer lugar, es importante comprender que la luz emitida por las pantallas, ya sea de un televisor, una tableta o un teléfono móvil, puede perturbar el ritmo circadiano natural del niño. Nuestro cuerpo tiene un reloj interno que regula nuestro ciclo vigilia-sueño en función de la luz recibida. Cuando los niños están expuestos a la luz azul de las pantallas antes de acostarse, esto puede suprimir la producción de melatonina, una hormona que favorece el sueño, y dificultar el inicio del mismo.
+- En 2024, un consenso de expertos concluyó que el uso de pantallas, y sobre todo lo que los niños ven antes de dormir, puede perjudicar el sueño de niños y adolescentes.[^1]
+- Tener un teléfono o una tableta en el dormitorio por la noche se asocia con un sueño más corto y de peor calidad, incluso cuando no se usa.[^3]
+- La Academia Estadounidense de Pediatría (AAP, 2026) sugiere que el dormitorio y la hora antes de dormir sean zonas sin pantallas.[^2]
+- En un ensayo pequeño, cambiar las pantallas de antes de dormir de niños pequeños por actividades tranquilas fue fácil para las familias y mejoró algo su sueño.[^4]
+- Algunos niños usan pantallas porque no pueden dormir, así que el problema puede ir en ambas direcciones.[^5]
 
-Además, el uso de las pantallas antes de acostarse también puede provocar una estimulación cognitiva y emocional, lo que dificulta pasar a un estado de relajación propicio para dormir. Los videojuegos, las redes sociales y los contenidos multimedia absorbentes pueden provocar excitación mental y emocional, que puede persistir incluso después de apagar la pantalla. Por ello, se recomienda limitar el uso de las pantallas al menos una hora antes de acostarse, para permitir que el niño se relaje y se prepare mentalmente para dormir.
+## ¿Por qué las pantallas antes de dormir afectan el sueño?
 
-Por otra parte, las pantallas también pueden afectar la calidad del sueño al alterar la regularidad de los horarios de acostarse y levantarse. Los niños que pasan demasiado tiempo frente a las pantallas pueden retrasar su hora de acostarse, lo que puede provocar una privación crónica de sueño. Del mismo modo, si el niño utiliza las pantallas nada más despertarse, esto puede perturbar su ritmo circadiano y dificultar conciliar el sueño la noche siguiente. Por tanto, es esencial establecer una rutina de sueño regular, con horarios de acostarse y levantarse coherentes, para ayudar al niño a regular su ciclo vigilia-sueño.
+Las pantallas pueden afectar el sueño de cuatro maneras. Hoy los investigadores creen que las dos primeras son las más importantes.[^5]
 
-Hay que crear un entorno propicio para el sueño. Es importante que la habitación sea tranquila, oscura y fresca, para favorecer el descanso. Las pantallas, debido a su luminosidad y a la estimulación cognitiva que generan, deben estar excluidas del dormitorio. Es preferible crear una zona de relajación sin pantallas, donde el niño pueda leer un libro, escuchar música relajante o practicar ejercicios de relajación antes de acostarse.
+1. **El tiempo que se le quita al sueño.** Un episodio o un nivel más le quita tiempo al sueño. La hora de dormir se retrasa, pero el despertador no.
+2. **El contenido emocionante.** Los juegos, las escenas de miedo, los chats de grupo y los videos que se reproducen uno tras otro mantienen el cerebro alerta. En 2024, un panel de la National Sleep Foundation concluyó que el contenido visto antes de dormir perjudica el sueño de niños y adolescentes.[^1]
+3. **Las notificaciones.** Los mensajes que vibran por la noche pueden despertar a un niño o hacer que siga revisando el teléfono.
+4. **La luz.** Una luz intensa por la noche puede retrasar un poco el reloj interno. El mismo panel no llegó a un acuerdo sobre si la luz de las pantallas, por sí sola, perjudica el sueño.[^1] Por eso el modo nocturno, solo, rara vez resuelve el problema.
 
-Finalmente, como padres, es primordial predicar con el ejemplo. Si desean que su hijo reduzca su tiempo frente a las pantallas y mejore la calidad de su sueño, ustedes también deben mostrarlo limitando su propio uso de las pantallas. Los niños suelen imitar el comportamiento de sus padres, por lo que es importante dar ejemplo estableciendo reglas claras y respetando esos límites.
+## ¿Qué importa más: el dormitorio o la última hora?
 
-En conclusión, las pantallas pueden tener un impacto significativo en el sueño de los niños. Los efectos de la luz azul, la estimulación cognitiva y emocional, así como las alteraciones de los horarios de sueño, pueden contribuir a los trastornos del sueño en la infancia. Los padres deben limitar el uso de las pantallas antes de acostarse, establecer una rutina de sueño regular, crear un entorno propicio para el descanso y predicar con el ejemplo limitando su propio tiempo frente a las pantallas. Al tomar estas medidas, los padres pueden ayudar a sus hijos a mejorar la calidad de su sueño.
+Las dos cosas. Dos hábitos marcan la mayor diferencia: nada de dispositivos en el dormitorio por la noche y una última hora sin pantallas antes de dormir.
+
+- **El dormitorio.** Una revisión de 20 estudios con más de 125 000 niños de 6 a 19 años encontró que usar un teléfono o una tableta a la hora de dormir se asociaba con dormir poco, dormir peor y tener sueño durante el día. El simple hecho de tener el dispositivo en el cuarto por la noche mostraba asociaciones parecidas.[^3] Estos estudios muestran asociaciones, no prueban la causa, pero el patrón fue constante.
+- **La última hora.** La AAP (2026) sugiere empezar con zonas sin pantallas en el dormitorio y en las comidas, "sobre todo una hora antes de dormir".[^2] Las recomendaciones de CuroSee usan la misma regla para todas las edades; nuestra [guía sobre un tiempo de pantalla saludable](/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun) explica el resto.
+
+Un lugar común para cargar los dispositivos, en la cocina o la entrada, ayuda a todos, padres incluidos. Los niños copian lo que ven, como explicamos en [nuestro artículo sobre los hábitos digitales de los padres](/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants).
+
+## ¿Qué ayuda en cada edad?
+
+Lo básico es igual en todas las edades. Lo que cambia es cuánto puede participar tu hijo en el plan.
+
+### Niños pequeños y en edad preescolar
+
+A los niños pequeños les va mejor con una rutina tranquila, igual cada noche. En un ensayo británico con 105 familias de niños de 16 a 30 meses, los padres cambiaron las pantallas de la última hora antes de dormir por una "caja de la hora de dormir" con libros y rompecabezas. Casi todas las familias lo mantuvieron y los niños durmieron un poco mejor. Los autores señalan que todavía hace falta un ensayo más grande.[^4]
+
+- Mantén una rutina corta y predecible: baño, pijama, cuento, abrazo.
+- Apaga también la tele de la habitación, aunque nadie la esté viendo.
+
+### Niños en edad escolar
+
+Los niños en edad escolar pueden ayudar a crear las normas, y así es más fácil cumplirlas.
+
+- Decidan juntos a qué hora terminan las pantallas y dónde pasan la noche los dispositivos.
+- Elige actividades finales tranquilas: leer, dibujar, un baño, hablar del día.
+- Los juegos que no tienen un final natural son los más difíciles de dejar. Los programas con un final claro son más fáciles.
+
+### Adolescentes
+
+Los adolescentes suelen querer acostarse más tarde, y su teléfono es donde están sus amigos. Las normas funcionan mejor cuando entienden los motivos.
+
+- Hablen de lo que el sueño les aporta: ánimo, deporte, concentración en clase.
+- Acuerden una hora en la que los teléfonos van al lugar de carga. Si los padres hacen lo mismo, se siente justo.
+- Sugiere el modo "No molestar" o un modo de descanso para que los mensajes esperen hasta la mañana.
+- Si tu hijo dice que deslizar contenido le ayuda a dormirse, tómalo en serio. Algunos jóvenes usan el teléfono para calmar preocupaciones o pasar el tiempo cuando no pueden dormir.[^5] Prueben juntos otras formas de relajarse, como música o un audiolibro con la pantalla apagada.
+
+## ¿Y si mi hijo necesita ver algo para relajarse?
+
+Muchos niños están acostumbrados a ver un programa antes de dormir, y cambiarlo puede costar al principio. Hazlo paso a paso.
+
+1. Adelanta el programa para que termine al menos una hora antes de apagar la luz.
+2. Elige programas cortos y tranquilos que terminen solos, y desactiva la reproducción automática.
+3. Vean juntos, luego apaga y pasa al mismo paso siguiente cada noche, como el baño o el cuento.
+4. Espera algunas noches de mal humor. Las rutinas nuevas se vuelven más fáciles con la repetición.
+
+## Prueba esto sin pantallas
+
+**Una rutina de 20 minutos y un "estacionamiento" para teléfonos.** A partir de 2 años. Necesitas una lámpara suave, un libro y una canasta o un estante para los dispositivos.
+
+1. Más o menos una hora antes de dormir, todos los dispositivos van al estacionamiento, también los de los padres.
+2. Baja la luz y prepara un baño o un lavado tibio.
+3. Lean un cuento juntos, o deja que los mayores lean solos.
+4. Terminen con cinco minutos de charla tranquila: algo bueno de hoy y algo que les haga ilusión mañana.
+
+Imprime el [cuadro de la rutina antes de dormir](/printables) y deja que tu hijo marque cada paso. Para revisar toda la rutina de la tarde, prueba nuestra [calculadora de riesgo de sueño](/tools/sleep-risk-calculator).
+
+## Cuándo pedir ayuda
+
+Habla con tu médico o con un especialista del sueño si tu hijo:
+
+- ronca fuerte casi todas las noches, o parece hacer pausas al respirar o ahogarse mientras duerme;
+- le cuesta dormirse o mantenerse dormido casi todas las noches desde hace semanas, incluso con una rutina tranquila;
+- tiene mucho sueño durante el día, se duerme en clase, o su ánimo o sus notas se ven afectados.
+
+Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país. Puedes encontrar una línea de ayuda gratuita y confidencial en tu país en [Find A Helpline](https://findahelpline.com).
+
+*Este artículo es información general, no consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.*
+
+[^1]: Hartstein LE, Mathew GM, Reichenberger DA, et al. (2024). The impact of screen use on sleep health across the lifespan: A National Sleep Foundation consensus statement. *Sleep Health*, 10(4), 373-384. https://doi.org/10.1016/j.sleh.2024.05.001
+
+[^2]: Munzer T, et al.; American Academy of Pediatrics (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. Resumen para familias (en inglés): Helping Kids Thrive in a Digital World: AAP Policy Explained. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
+
+[^3]: Carter B, Rees P, Hale L, Bhattacharjee D, Paradkar MS (2016). Association between portable screen-based media device access or use and sleep outcomes: a systematic review and meta-analysis. *JAMA Pediatrics*, 170(12), 1202-1208. https://doi.org/10.1001/jamapediatrics.2016.2341
+
+[^4]: Pickard H, Chu P, Essex C, et al. (2024). Toddler screen use before bed and its effect on sleep and attention: a randomized clinical trial. *JAMA Pediatrics*, 178(12), 1270-1279. https://doi.org/10.1001/jamapediatrics.2024.3997
+
+[^5]: Bauducco S, Pillion M, Bartel K, et al. (2024). A bidirectional model of sleep and technology use: A theoretical review of how much, for whom, and which mechanisms. *Sleep Medicine Reviews*, 76, 101933. https://doi.org/10.1016/j.smrv.2024.101933

@@ -1,149 +1,124 @@
 ---
 translationKey: irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant
-title: "Irritabilidad y pantalla: ¿Cuál es el impacto de la pantalla en un niño pequeño?"
-description: ¿Existe una correlación entre irritabilidad y pantalla? Una pregunta que muchos padres se hacen actualmente.
+title: ¿Por qué mi hijo está tan irritable después de las pantallas? Apagar sin rabietas
+description: Apagar una pantalla es dejar algo divertido a medias, y muchos niños protestan. Un aviso, un final claro y un aterrizaje tranquilo facilitan el momento.
 date: "2023-12-06"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
-image: /media/articles/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant/cover.webp
-imageAlt: "Irritabilidad y pantalla: ¿Cuál es el impacto de la pantalla en un niño pequeño?"
+image: /media/articles/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant/boy-looking-at-laptop.webp
+imageAlt: Un niño con cara seria mira con atención la pantalla de un portátil en casa.
 imageCredit: Thomas Park / Unsplash
-sourceLocale: fr
+faq:
+  - q: ¿Conviene avisar antes de que termine el tiempo de pantalla?
+    a: Sí, y de forma concreta. «Dos minutos más» significa poco para un niño pequeño. «Cuando acabe este episodio, apagamos» o un temporizador visual funcionan mejor. Un estudio con familias de niños de 1 a 5 años encontró que los finales marcados por el propio contenido, como el final de un episodio, iban mejor que los cortes que imponía un adulto a mitad.
+  - q: ¿Está bien usar una tableta para calmar una rabieta?
+    a: De vez en cuando es comprensible, sobre todo en una sala de espera o en un viaje largo. Como costumbre, puede no ayudar. Un estudio con niños de 3 a 5 años encontró que usar a menudo dispositivos para calmarlos se asociaba con más reactividad emocional unos meses después, sobre todo en los niños varones. Los niños también necesitan practicar cómo calmarse con una persona.
+  - q: ¿Deberíamos quitar las pantallas del todo?
+    a: "Normalmente no. Prohibirlas suele trasladar el conflicto a otro sitio. Funcionan mejor las rutinas claras y previsibles: horarios fijos, un final conocido, la reproducción automática desactivada y una actividad tranquila después. Si las peleas al apagar son diarias e intensas, simplifica un tiempo, por ejemplo con un solo rato de pantalla planificado al día, y luego ve ampliando."
+seo:
+  title: ¿Irritable tras las pantallas? Cómo apagar con calma
+sourceLocale: en
 translation:
   status: machine
-  sourceHash: afe249afa855662a
+  sourceHash: 112a7d03338fb62a
 draft: false
 legacy:
   wpId: 505
   wpUrl: https://cms.curosee.com/articles/screen-exposure/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant/
 ---
 
-¿Existe una correlación entre irritabilidad y pantalla? Una pregunta que muchos padres se hacen actualmente. El aumento vertiginoso de la exposición de los niños pequeños a las pantallas suscita una preocupación creciente entre los adultos, los educadores y los profesionales del ámbito médico. En nuestro mundo actual, las pantallas están en todas partes y la cuestión de su influencia en la evolución y el desarrollo de los niños es objeto de numerosas investigaciones y de acalorados debates.
+Muchos niños se enfadan o lloran cuando se apaga la pantalla, porque los sacan de algo divertido a mitad. Es normal y no indica que algo vaya mal. Un aviso claro, un punto final natural y una actividad de «aterrizaje» tranquila hacen que apagar sea mucho más fácil para la mayoría de las familias.
 
-## Una exposición creciente de los niños a las pantallas
+## Lo esencial
 
-Los niños de hoy están expuestos a las pantallas desde una edad muy temprana. Ya sea en el hogar, en la escuela o incluso en lugares públicos, las pantallas forman parte integrante de su entorno cotidiano.
+- Protestar al apagar es habitual: dejar algo agradable cuesta, sobre todo a los niños pequeños.
+- Los finales que marca el propio contenido, como el final de un episodio, suelen ir mejor que un «apaga ya» repentino.
+- Una rutina breve y previsible antes, durante y después de la pantalla evita muchas rabietas.
+- En plena rabieta, mantén la calma, mantén el límite y ayuda a tu hijo a tranquilizarse; las explicaciones, después.
+- Calmar a un niño con un dispositivo de vez en cuando es comprensible, pero como costumbre puede dificultar que aprenda a calmarse.
 
-## Los efectos de la exposición a las pantallas en los niños pequeños
+## ¿Por qué les cuesta tanto a los niños dejar una pantalla?
 
-Según un estudio realizado por John S. Hutton y sus colegas, el uso de pantallas por parte de los niños pequeños se asocia con modificaciones en la integridad de la materia blanca del cerebro, afectando las habilidades lingüísticas y de alfabetización[^1]. Esta investigación subraya la importancia de vigilar y limitar el uso de pantallas en los niños pequeños para preservar su desarrollo cerebral. Los efectos nocivos sobre su salud física también son múltiples y no deben subestimarse.
+Series, juegos y vídeos están hechos para que sigamos mirando. La reproducción automática, el suspense y el «un nivel más» hacen que casi nunca haya un buen momento para parar.
 
-## Las estadísticas de la exposición a las pantallas en los niños pequeños
+Para un niño, tener que parar a mitad puede sentirse como perder algo. Unos investigadores que siguieron a familias con niños de 1 a 5 años observaron que apagar las pantallas solía ser difícil. Las transiciones iban mejor cuando la propia tecnología ofrecía un punto final, como el final de un episodio, que cuando un adulto intervenía a mitad.[^1]
 
-Los niños de 3 a 5 años pasan en promedio varias horas al día frente a las pantallas. Esto tiene implicaciones potenciales sobre su desarrollo cognitivo y conductual.
+El cansancio, el hambre y lo que viene después también cuentan. Apagar los dibujos para ir a la cama cuesta más que para ir al parque.
 
-## Los riesgos para los niños pequeños frente a las pantallas
+## ¿Qué decir antes, durante y después de la pantalla?
 
-La exposición excesiva a las pantallas puede provocar diversos riesgos para los niños pequeños, entre ellos trastornos del sueño, problemas de concentración y un aumento de la irritabilidad. Los niños que pasan mucho tiempo frente a las tabletas y otros dispositivos también sufren los efectos negativos del sedentarismo.
+Una rutina corta, usada igual cada día, hace gran parte del trabajo por ti.
 
-## Los efectos nocivos de las pantallas en el desarrollo del cerebro
+**Antes de empezar**
 
-Las investigaciones muestran que la exposición excesiva a las pantallas puede alterar el desarrollo cerebral de los niños pequeños. Su capacidad para aprender y desarrollar habilidades sociales y emocionales se ve afectada[^2].
+- Acordad el final: «Puedes ver dos episodios y luego toca el baño».
+- Pide a tu hijo que lo repita: «Entonces, ¿qué pasa después de dos episodios?».
+- Di qué viene después y que sea algo que le apetezca.
 
-## Las consecuencias de una sobreexposición a las pantallas en los niños pequeños
+**Cerca del final**
 
-El uso excesivo de las pantallas se asocia con diversos problemas de salud en los niños pequeños, incluyendo la obesidad, los trastornos de la visión y los problemas de conducta[^3].
+- Avisa en relación con el contenido: «Este es el último episodio. Cuando acabe, apagamos».
+- Siéntate cerca en los últimos minutos para estar ahí cuando termine.
+- Nombra la emoción por adelantado: «Cuesta parar cuando algo es divertido. Lo entiendo».
 
-## Los efectos de la luz azul
+**Al final**
 
-La luz azul emitida por las pantallas puede alterar el sueño de los niños pequeños y contribuir al aumento de la irritabilidad[^1]. La exposición antes de acostarse es la más perjudicial.
+- Deja que tu hijo pulse «apagar». Tener una tarea le da algo de control.
+- Pasa directamente a lo siguiente: «Apagado. ¿Quién llega al baño a la pata coja?».
+- Elogia el esfuerzo, no solo el resultado: «Era difícil parar y lo has conseguido».
 
-## ¿Cuál es el vínculo entre irritabilidad y pantalla en los niños?
+Con los mayores, acordad las normas juntos y escribidlas. Nuestro artículo sobre [las normas familiares de pantallas](/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants) y la [herramienta de plan de medios](/tools/media-plan) pueden ayudarte.
 
-La irritabilidad en los niños pequeños es susceptible de verse exacerbada por un uso excesivo de las pantallas. Su estado de ánimo y su comportamiento serán los primeros en verse afectados.
+## ¿Qué hago en plena rabieta?
 
-## Irritabilidad y videojuegos
+Cuando tu hijo ya está alterado, la parte de su cerebro que razona está desbordada por un momento. Las explicaciones largas no llegan.
 
-Los videojuegos, en particular aquellos que son violentos o muy estimulantes, pueden aumentar los niveles de irritabilidad en los niños pequeños. Corresponde a los padres supervisar la naturaleza de estos juegos.
+1. **Mantén la calma y quédate cerca.** Baja la voz y ponte a su altura.
+2. **Mantén el límite con cariño.** «Sé que estás enfadado. La pantalla se acabó por hoy».
+3. **Nombra la emoción.** «Tenías muchas ganas de ver qué pasaba».
+4. **Ofrece consuelo, no un debate.** Un abrazo, un vaso de agua o simplemente sentaros juntos.
+5. **Habladlo más tarde.** Cuando todos estéis tranquilos, pregunta: «¿Qué te ayudaría a parar más fácil la próxima vez?».
 
-## Irritabilidad y trastornos del sueño
+Evita devolver la pantalla para que deje de llorar: enseña que una gran protesta funciona. Nuestro artículo sobre [hablar de pantallas sin discutir](/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans) tiene más frases.
 
-La exposición a las pantallas antes de la hora de acostarse puede perturbar el sueño de los niños pequeños. Esto contribuirá a su irritabilidad y a otros trastornos.
+**¿Y usar un dispositivo para calmarlo?** Un estudio con 422 familias de niños de 3 a 5 años encontró que usar a menudo dispositivos móviles para calmar a un niño alterado se asociaba con más reactividad emocional unos meses después, sobre todo en los niños varones.[^2] Los autores sugieren que podría quitarles oportunidades de practicar otras formas de calmarse. La AAP también anima a ayudar a los niños pequeños a calmarse sin un dispositivo.[^3][^4]
 
-## ¿Cuándo hay que preocuparse?
+## ¿Cómo encontrar puntos finales naturales?
 
-Es importante que los padres vigilen el uso de las pantallas por parte de sus hijos y busquen signos de uso excesivo, a los que deben prestar mucha atención.
+Puedes conseguir que la pantalla te ayude a terminar a tiempo.
 
-## Los signos de un uso abusivo de las pantallas en los niños pequeños
+- **Desactiva la reproducción automática** en las apps de vídeo y streaming, para que un episodio no enlace con el siguiente.
+- **Elige contenidos con un final claro:** un episodio, un corto o un juego con niveles breves.
+- **Evita los feeds infinitos** para los niños pequeños: nunca ofrecen un lugar para parar.
+- **Usa un temporizador visual** que tu hijo pueda ver, en lugar del de tu móvil.
+- **Pon la pantalla antes de algo agradable,** como la merienda o jugar fuera, y no antes de dormir o de los deberes.
 
-Los signos de uso excesivo de las pantallas, como el tiempo pasado frente a ellas, los cambios de comportamiento y los trastornos del sueño, deberían alertar a los adultos.
+## Cuándo pedir ayuda
 
-## Las recomendaciones de los expertos respecto a un buen uso de las pantallas para los niños pequeños
+La mayoría de las protestas se suavizan con el tiempo y una rutina estable. Habla con tu médico o con un profesional de la infancia si:
 
-Los expertos recomiendan limitar el tiempo frente a las pantallas para los niños pequeños y asegurarse de que estén expuestos a contenidos educativos y apropiados para su edad[^5].
+- las rabietas son frecuentes, muy intensas o aparecen en muchas situaciones, no solo con las pantallas;
+- tu hijo se hace daño o hace daño a otros durante los estallidos;
+- notas problemas de sueño, de alimentación, en el colegio o con los amigos;
+- sientes que no puedes con ello.
 
-### ¿Qué recomendaciones para los 0 a 9 años?
+Si te preocupa que el uso de pantallas se haya vuelto difícil de controlar, nuestro artículo sobre [el uso problemático de las pantallas](/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse) explica las señales y los siguientes pasos.
 
-Concretamente, se recomienda a los padres de niños pequeños evitar completamente el uso de pantallas antes de los 3 años. Entre 3 y 6 años, se puede tolerar un uso muy restringido y puntual, aunque lo preferible es abstenerse por completo. Para los niños de 6 a 9 años, el tiempo frente a las pantallas debería limitarse a una hora al día, principalmente con fines educativos y siempre bajo la supervisión de un adulto.
+## Prueba esto sin pantallas
 
-### Una exposición bajo supervisión de 9 a 18 años
+**El ritual de «aterrizaje» de 10 minutos** (10 minutos, de 2 a 10 años, necesitas un temporizador y una merienda o algo de espacio para moverse)
 
-Los niños de 9 a 12 años pueden acceder a contenidos educativos en pantalla, sin conexión a Internet, y siempre deben estar acompañados por un adulto. De 12 a 16 años, se permite un uso controlado de Internet, con seguimiento por parte de un adulto. Finalmente, para los adolescentes de 16 a 18 años, se puede conceder una mayor libertad de acceso a Internet, siempre que el uso sea con fines educativos e informativos, y la supervisión adulta constante ya no sea imprescindible.
+1. Antes de encender, acordad el final y poned juntos un temporizador visual.
+2. Cuando suene, tu hijo pulsa «apagar».
+3. Pasad directamente al aterrizaje: una pequeña merienda en la mesa o un juego de movimiento rápido, como «andar como animales» por la habitación.
+4. Pasad esos 10 minutos juntos, sin móvil, charlando sobre lo que ha visto o jugado.
 
-## El peligro de subestimar las pantallas
+Imprimible: pronto habrá en los imprimibles de CuroSee unas tarjetas de bolsillo para poner límites con calma. Mientras tanto, apunta tus tres frases favoritas de este artículo en una nota adhesiva junto a la tele.
 
-No hay que subestimar el impacto de las pantallas en el desarrollo de los niños pequeños. Los padres tienen el deber de tomar las medidas necesarias para preservar el bienestar de sus pequeños.
+Este artículo es información general, no consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
-## ¿Cómo proteger a los niños pequeños de un uso excesivo de las pantallas?
-
-Los padres pueden proteger a sus hijos estableciendo límites claros sobre el tiempo de exposición a las pantallas. Pueden, por ejemplo, fomentar y promover actividades sin pantallas. Paralelamente, se recomienda que supervisen el contenido al que están expuestos sus pequeños.
-
-## Consejos para limitar el tiempo frente a las pantallas en los niños
-
-Los adultos pueden restringir el tiempo frente a las pantallas estableciendo rutinas. Para ello, pueden fomentar los juegos y las actividades físicas. Cada vez más padres se esfuerzan por pasar tiempo de calidad en familia sin pantallas.
-
-## Alternativas a las pantallas para los niños pequeños
-
-Existen muchas alternativas a las pantallas para los niños pequeños. Tienes los juegos de mesa, las actividades artísticas, el deporte y las salidas al aire libre.
-
-## ¿Cómo ayudar a los padres frente a los efectos de la exposición de sus hijos a las pantallas?
-
-Los padres pueden buscar recursos y consejos para gestionar el tiempo frente a las pantallas de sus hijos y minimizar los efectos negativos de la exposición a las pantallas.
-
-## Recursos disponibles para los padres sobre la gestión del tiempo frente a las pantallas
-
-Existen numerosos recursos en línea e impresos disponibles para ayudar a los padres a gestionar mejor el tiempo frente a las pantallas de sus hijos y a promover hábitos saludables.
-
-## Soluciones para acompañar a los padres cuando su hijo pasa demasiado tiempo frente a las pantallas
-
-Los profesionales de la salud y los educadores pueden desempeñar un papel clave al proporcionar apoyo y consejos a los padres sobre la gestión del uso de pantallas por parte de sus hijos.
-
-## Recordar la importancia de la actividad física
-
-La actividad física es primordial para el desarrollo de los niños pequeños. Además, puede ayudar a contrarrestar los efectos negativos de la sobreexposición a las pantallas.
-
-## ¿Cuáles son los riesgos de una dependencia a las pantallas en los niños pequeños?
-
-La dependencia a las pantallas puede tener consecuencias graves en la salud y el desarrollo de los niños pequeños, como el aumento de peso. También pueden volverse más ansiosos. También existe el riesgo de una actitud pasiva frente al mundo, en particular entre los adolescentes.
-
-## Otras consecuencias de una dependencia a las pantallas en los niños pequeños
-
-Además de causar problemas de salud física y mental, la dependencia a las pantallas también puede provocar dificultades de aprendizaje e impactar los resultados académicos de los niños. Tampoco deben descartarse las dificultades relacionales.
-
-## Medidas a tomar para evitar esta adicción a las pantallas
-
-Los padres pueden tomar diversas medidas para evitar la dependencia a las pantallas en sus hijos. Esto implica la puesta en marcha de restricciones claras, la concienciación sobre las consecuencias nocivas de esta sobreexposición. Los adultos también deben servir de ejemplo, evitando, por ejemplo, estar pendientes de sus smartphones todo el día.
-
-## Cuidado con las falsas buenas respuestas
-
-Es importante no dejarse engañar por soluciones fáciles. Tampoco hay que comprometerse activamente a limitar la exposición de los niños a las pantallas. Habría que promover un buen uso de estos dispositivos y encontrar un buen equilibrio entre el tiempo frente a las pantallas y las demás actividades. Cuidado con no demonizar las pantallas. También es útil fomentar las actividades saludables.
-
-### En conclusión,
-
-El impacto de las pantallas en el desarrollo de los niños pequeños es un tema complejo y multifacético. Es importante que los padres, los educadores y los profesionales de la salud trabajen juntos para comprender este impacto y tomar medidas para proteger a los niños pequeños frente a los riesgos asociados a una exposición excesiva a las pantallas.
-
-**Descargo de responsabilidad**
-
-Este artículo se basa en investigaciones científicas y tiene por objetivo proporcionar información precisa y actualizada. Sin embargo, no sustituye el consejo profesional y debe utilizarse como guía en lugar de prescripción.
-
-## Fuentes
-
-- [Los efectos de la exposición a las pantallas en el comportamiento de los niños](https://www.sciencedirect.com/science/article/abs/pii/S0140197119300145)
-
-[^1]: [Associations Between Screen-Based Media Use and Brain White Matter Integrity in Preschool-Aged Children](https://doi.org/10.1001/jamapediatrics.2019.3869)
-
-[^2]: [Las pantallas y el desarrollo cognitivo en los niños](https://pediatrics.aappublications.org/content/138/5/e20162591)
-
-[^3]: [El uso de las pantallas y las habilidades sociales en los niños](https://www.jahonline.org/article/S1054-139X\(18\)30053-3/fulltext)
-
-[^5]: [Recomendaciones para un uso saludable de las pantallas en los niños](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more)
+[^1]: Hiniker A, Suh H, Cao S, Kientz JA (2016). Screen Time Tantrums: How Families Manage Screen Media Experiences for Toddlers and Preschoolers. *Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems*, 648-660. https://doi.org/10.1145/2858036.2858278
+[^2]: Radesky JS, Kaciroti N, Weeks HM, Schaller A, Miller AL (2023). Longitudinal Associations Between Use of Mobile Devices for Calming and Emotional Reactivity and Executive Functioning in Children Aged 3 to 5 Years. *JAMA Pediatrics*, 177(1), 62-70. https://doi.org/10.1001/jamapediatrics.2022.4793
+[^3]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
+[^4]: American Academy of Pediatrics (2026). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media. https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/

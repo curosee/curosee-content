@@ -13,6 +13,8 @@
 //   (no http:, javascript:, data:, protocol-relative //host); images only as /media/... paths; dangerous raw HTML
 //   (script, iframe, object, embed, style, on*= handlers, javascript: URLs). Other raw HTML outside
 //   ALLOWED_HTML_TAGS is an error in published files. Frontmatter text fields (FAQ, credits) get the same checks.
+// - pocket aids: strict schema, 8 cards per set, every locale, card text limits, script/typography rules
+//   (scripts/lib/pocket-aids.mjs)
 // - media: files under media/ within the budget (warn > 400 KB, fail > 1 MB), allowed extensions, no SVG
 //   (by extension or by content)
 // - redirects: content/redirects.generated.json schema, unique sources, targets exist (warn when a target is
@@ -50,6 +52,7 @@ import { parseFrontmatter } from './lib/frontmatter.mjs';
 import { bodyHash } from './lib/hash.mjs';
 import { duplicateParagraphs, footnotes } from './lib/lint.mjs';
 import { FORBIDDEN_PATTERNS, SUSPICIOUS_PATTERNS, findPatterns } from './lib/patterns.mjs';
+import { POCKET_AIDS_COLLECTION, checkPocketAids } from './lib/pocket-aids.mjs';
 import { classifyHtml, unsafeUrlReason, urlScheme } from './lib/safety.mjs';
 import { SCHEMAS, categoriesSchema, missingLocalesSchema, redirectsSchema } from './lib/schema.mjs';
 
@@ -192,6 +195,10 @@ for (const [collection, byKey] of entries) {
 }
 
 // ---------------------------------------------------------------------------------------------
+// Pocket aids (printable card sets).
+const pocketAids = await checkPocketAids(CONTENT_DIR, { error, warn });
+
+// ---------------------------------------------------------------------------------------------
 // Media files.
 const mediaStats = { files: 0, bytes: 0 };
 for (const file of await walk(MEDIA_DIR)) {
@@ -294,6 +301,15 @@ for (const [collection, byKey] of entries) {
   }
   table[collection] = row;
 }
+if (pocketAids.size) {
+  const row = { keys: pocketAids.size };
+  for (const locale of LOCALES) {
+    const sets = [...pocketAids.values()].flatMap((byLocale) => byLocale.get(locale) ?? []);
+    const drafts = sets.filter((set) => set.draft === true).length;
+    row[locale] = `${sets.length - drafts}/${drafts}`;
+  }
+  table[POCKET_AIDS_COLLECTION] = row;
+}
 console.log('published/draft per locale:');
 console.table(table);
 console.log(`media: ${mediaStats.files} files, ${(mediaStats.bytes / 1024 / 1024).toFixed(2)} MB`);
@@ -336,7 +352,16 @@ function checkBody(entry, published) {
  */
 function checkMarkdown(file, text, where, report, isBody) {
   const at = (node) => (isBody ? ` (body line ${node.position?.start.line ?? '?'})` : ` in ${where}`);
-  visit(markdown.parse(text), (node) => {
+  const tree = markdown.parse(text);
+  // Reference-style images (![alt][ref]) carry no URL themselves: resolve them through the
+  // definitions. CommonMark: the first definition of a (normalized) label wins.
+  /** @type {Map<string, string>} */
+  const definitions = new Map();
+  visit(tree, 'definition', (node) => {
+    const id = normalizeLabel(node.identifier ?? node.label ?? '');
+    if (!definitions.has(id)) definitions.set(id, node.url);
+  });
+  visit(tree, (node) => {
     switch (node.type) {
       case 'heading':
         if (isBody && node.depth === 1) warn(file, 'body contains an H1; the title is the H1, start sections at ##');
@@ -344,6 +369,12 @@ function checkMarkdown(file, text, where, report, isBody) {
       case 'image':
         checkImage(file, node.url, node.alt, report, at(node));
         break;
+      case 'imageReference': {
+        const url = definitions.get(normalizeLabel(node.identifier ?? node.label ?? ''));
+        if (url === undefined) report(file, `image reference [${node.label ?? node.identifier}]${at(node)} has no definition`);
+        else checkImage(file, url, node.alt, report, at(node));
+        break;
+      }
       case 'link':
       case 'definition':
         checkLink(file, node.url, report, at(node));
@@ -354,6 +385,11 @@ function checkMarkdown(file, text, where, report, isBody) {
       default:
     }
   });
+}
+
+/** Normalize a link/image reference label the way CommonMark matches them (case-fold, collapse whitespace). */
+function normalizeLabel(label) {
+  return String(label).replace(/[\t\n\r ]+/g, ' ').trim().toLowerCase().toUpperCase();
 }
 
 /** Security rules shared by links and images (errors even in drafts). Returns true when the URL was rejected. */
