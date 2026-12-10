@@ -1,0 +1,59 @@
+translationKey: calm-limit-setter
+code: P1
+persona: parent
+icon: glyph-phone-basket
+title: "Calm limits"
+description: "Eight kind, firm sentences for ending screen time. Say the front of the card, do the back, and keep the limit with less friction."
+updated: "2026-12-10"
+sourceLocale: en
+translation:
+  status: source
+cards:
+  - id: p1-01
+    icon: glyph-phone-basket
+    ageBands: ["3-5", "6-9", "10-12"]
+    title: "Time’s up"
+    front: "You’d like to keep going, I can see that. Time is up for today. Shall we choose what’s next together?"
+    back: "Get down to eye level, say it once, then wait. Offer two offline choices, such as drawing or helping with dinner."
+  - id: p1-02
+    icon: glyph-board-game
+    ageBands: ["3-5", "6-9", "10-12"]
+    title: "Five-minute bridge"
+    front: "Five more minutes, then we stop. Show me your favorite part before we turn it off."
+    back: "Warn in person, not from another room. Sit with your child for the last minute and ask about the game or video."
+  - id: p1-03
+    icon: sticker-heart
+    ageBands: ["6-9", "10-12", "13-17"]
+    title: "Not a punishment"
+    front: "This isn’t a punishment. Looking after your sleep and your free time is part of my job."
+    back: "Give one short reason and stop there. If your child argues, nod and repeat the same sentence in a soft voice."
+  - id: p1-04
+    icon: sticker-star
+    ageBands: ["6-9", "10-12"]
+    title: "Not today"
+    front: "I’m not saying never. I’m saying not today. Let’s find a time that works for both of us."
+    back: "Write the next screen time on the family calendar together. A clear date makes a “no” easier to hear."
+  - id: p1-05
+    icon: glyph-dinner
+    ageBands: ["3-5", "6-9", "10-12", "13-17"]
+    title: "Dinner is ours"
+    front: "Dinner is our time. All phones rest in the basket, mine too."
+    back: "Put a basket or bowl by the table and drop your own phone in first. Then ask everyone for the best moment of their day."
+  - id: p1-06
+    icon: glyph-sleep
+    ageBands: ["6-9", "10-12", "13-17"]
+    title: "Phones sleep too"
+    front: "Phones sleep outside the bedroom. Shall we say good night to them together?"
+    back: "Set up one charging spot for the whole family, in the kitchen or hallway. Tonight, plug your own phone in first."
+  - id: p1-07
+    icon: glyph-talk
+    ageBands: ["10-12", "13-17"]
+    title: "Your turn to propose"
+    front: "I’d like to hear your idea. What limit would be fair for both of us?"
+    back: "Listen for two minutes without answering. Write down one point you agree on, try it for a week, then talk again."
+  - id: p1-08
+    icon: sticker-rainbow
+    ageBands: ["3-5", "6-9", "10-12", "13-17"]
+    title: "I’m still here"
+    front: "I know this is disappointing. That’s okay. The limit stays, and I’m here with you."
+    back: "Stay close without adding words or new rules. When the storm passes, offer a hug, a glass of water or a short walk."

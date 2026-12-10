@@ -1,91 +1,103 @@
 ---
 translationKey: parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants
-title: Parents, role models for young children's screen use
-description: In this new era where screens are ubiquitous, it is now clear that adults must act as role models in their use of these technologies.
+title: "Your own phone habits: how parents' screen use affects kids"
+description: "Small, repeated phone interruptions during family time matter more than perfection. What research shows, and simple ways to protect the moments that count."
 date: "2024-02-23"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants/cover.webp
-imageAlt: Parents, role models for young children's screen use
+imageAlt: A baby lies on a soft rug reaching up, while an adult nearby looks at a tablet
 imageCredit: Alex Bodini / Unsplash
-sourceLocale: fr
+faq:
+  - q: Is it bad to text while feeding my baby?
+    a: "An occasional message is not a problem. Feeds are one of the times when babies look at your face and answer you with sounds, so try to keep most of them mostly phone-free, especially when your baby is awake and alert. For long night feeds, an audiobook or a podcast keeps your eyes free for your baby."
+  - q: What if I get work emergencies at home?
+    a: "Some jobs need you to be reachable, and that is fine. Make it predictable: set a special ringtone for urgent contacts and silence everything else. When you must answer, tell your child what is happening and when you will be back: \"This is work, I need two minutes, then we finish the puzzle.\" Then come back as promised."
+  - q: Should my kids be allowed to call me out on my phone use?
+    a: "Yes, if you set it up as a friendly family rule, not a trap. Agree on a signal, such as a word or a tap on the table, that anyone can use when someone picks up a phone at a phone-free time. Children usually enjoy reminding adults, and it makes the rules feel fair for everyone."
+sourceLocale: en
 translation:
-  status: machine
-  sourceHash: f3dc5617c70677b9
+  status: source
 draft: false
 legacy:
   wpId: 923
   wpUrl: https://cms.curosee.com/articles/screen-exposure/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants/
 ---
 
-In this new era where screens are ubiquitous, it is now clear that adults must serve as role models in the use of these technologies. Indeed, unconsciously, children mirror their behavior on that of their parents. It is therefore up to the latter to set an example for their little ones so that they adopt healthy practices. This article explains how adults can positively influence their children's habits regarding screens.
+Children notice when a phone pulls your attention away. Research links frequent phone interruptions during time together with more emotional and behaviour difficulties in young children, although the effects are small and can run both ways. You do not need to be perfect. Protecting a few key moments each day is a realistic place to start.[^1][^2]
 
-## Understanding the impact of screens on children
+## Key takeaways
 
-### Effects on cognitive and social development
+- A 2025 review of 21 studies linked parents' technology use around young children with slightly weaker thinking skills, more emotional and behaviour difficulties, and more screen time for the child.[^1]
+- The links are small, and most studies cannot show cause. Stress and challenging behaviour can also lead parents to pick up their phones more.[^2][^4]
+- Parents' own screen habits go hand in hand with their children's screen time.[^3]
+- The American Academy of Pediatrics (AAP, 2026) suggests putting your own phone down during meals and bedtime.[^6]
+- When you slip, a quick, warm repair matters more than guilt.
 
-Exposure to screens is not without consequences for the development of young children. According to Florence Nwankwo and her collaborators (2019)[^1], although technology offers learning opportunities, too much screen time can lead to health problems such as obesity, thus affecting children's physical and cognitive well-being. This study highlights the importance of balancing time spent with these tools and other activities essential to development.
+## What does research show?
 
-### Risks associated with early and excessive use
+Researchers use the word "technoference" for the small interruptions technology causes in time together: a glance at a message mid-story, a call during dinner.
 
-The research by Huilan Xu et al. (2015)[^2] highlights the risks associated with early immersion in the digital world, notably attention and sleep disorders. These findings reveal that parental supervision is crucial to modulate the impact of screens on children, hence the importance of promoting moderate and targeted use.
+- **Interruptions and behaviour.** In a US study of 170 families with children around age 3, parents who found their phone hard to put down reported more interruptions. More interruptions by mothers were linked with more behaviour difficulties reported by both parents. The authors stress that the direction is unclear: a child's difficult behaviour may also push tired parents toward their phones.[^2]
+- **The bigger picture.** A 2025 review pooled 21 studies with 14,900 participants in 10 countries, with children from birth to age 4. Parents' technology use in front of their child was linked with lower thinking skills, more emotional and behaviour difficulties, weaker attachment and more screen time for the child. All the effects were small.[^1]
+- **Children copy habits.** A review of 30 studies found that when parents cut their own screen time, their young children's screen time tended to fall too.[^3]
+- **Stress plays a part.** A Swiss study of 462 families found that young children had more screen time when parents felt more stressed.[^4] Phones and screens are often a coping tool, which is a reason for support, not blame.
 
-## The role of parents in screen use
+These studies mostly show links, not proof of cause. They point in the same direction, though: small, repeated interruptions add up, and small changes can help.
 
-### Parental behavior as a model
+## Which moments matter most?
 
-Parents' media consumption behavior serves as a reference for their little ones. The study by Valérie Brauchli and her coauthors (2023)[^3] illustrates how parental stress and attitudes toward these technologies directly influence children's exposure time. This demonstrates that adults must practice what they preach when it comes to digital habits, so consistency is preferable. According to a study conducted by la faireparterie, in collaboration with the polling institute Gece, 92 % of parents use the Internet every day, and 52 % say they are addicted to their smartphone.
+You do not need a phone-free day. Aim for phone-free moments, the ones where your child is most likely to want your attention.
 
-### Establishing rules for screen use
+1. **Pick-up and coming home.** The first few minutes after school, nursery or work are when children share their news.
+2. **Meals.** Talking at the table is one of the easiest daily chances to connect. Our article on [screens at the dinner table](/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication) has more ideas.
+3. **Play.** Even ten minutes of full attention, following your child's lead, counts.
+4. **Bedtime.** Stories, cuddles and quiet talk are hard to share with a phone in your hand.
+5. **The car or the walk.** Chatting, singing or looking out of the window together. If you drive, the phone stays away anyway.
 
-K. Hesketh and colleagues (2012)[^4] studied how parents perceive their role in managing their children's physical activity and screen time. Their findings show that clear rules and limits on the consumption of these tools are necessary to prevent sedentary behaviors from an early age.
+## Why say out loud what you are doing?
 
-## Strategies for responsible screen use
+Sometimes you really do need your phone. When that happens, tell your child what you are doing and when you will be back: "I'm checking the bus times", "I'm answering Grandma, then I'm all yours."
 
-### Limit screen time and favor alternative activities
+This shows that the phone is a tool you use for a reason, not something that silently takes you away. It also tells your child that they still matter while you are busy.
 
-It is crucial to find the right balance between time spent in front of screens and other enriching activities. Setting clear limits, for example restricting use to specific hours each day, helps better manage consumption of these technologies. This also makes children more responsible for their use. Encouraging them to explore offline hobbies, such as reading, sports, or the arts, can contribute to balanced development and reduce dependence on these devices.
+## What about work phones and single parents?
 
-### Selecting appropriate and educational content
+Some phones cannot go in a drawer: on-call jobs, shift work, a sick relative, messages with a co-parent. If you are the only adult at home, the phone may be your lifeline. The goal is not zero phone. It is predictable phone use.
 
-Choosing age-appropriate content that promotes learning is another key strategy. Parents should be selective about the programs, games, and apps their children are exposed to. Those that stimulate creativity and cognitive development should be prioritized.
+- Give urgent contacts a special ringtone and silence the rest during family time.
+- Check messages at set times, such as after dinner, instead of all evening.
+- Keep the phone in one place, not in your pocket.
+- Be kind to yourself. Research with Australian parents found that many parents of preschoolers felt they had to settle for what worked, even when they knew it was not ideal.[^5] That is a common experience, not a personal failure.
 
-## Talking with children about screens
+## How do I repair it when I get it wrong?
 
-### Open communication about digital media consumption
+Everyone gets pulled into their phone sometimes. What matters is what happens next. Try: "Sorry, I was on my phone when you were telling me about your drawing. Can you show me again?"
 
-Open dialogue about how to use connected devices allows children to understand expectations and limits. When their questions and opinions are valued, it strengthens their autonomy and critical thinking regarding media content. These moments should also be marked by active listening.
+A short, warm repair teaches your child that people come before screens, and that mistakes can be fixed. It works better than guilt, for both of you.
 
-### Media and information education
+## Try this offline
 
-For children, education on how to interact with media must be a priority. Teaching them to question and analyze content contributes to their intellectual development and online safety.
+**A phone basket for the first 15 minutes.** For all ages. You need a basket or a box by the door.
 
-## Parent-child interactions regarding screens
+1. Put the basket where you come in.
+2. When you get home or pick your child up, phones go in for 15 minutes, yours first.
+3. Spend that time on a snack, a chat, or whatever your child wants to show you.
+4. If it works, make it 30 minutes, or add a second basket time at dinner.
 
-### Using screens as shared learning tools
+Print the ["phones are napping" table sign](/printables) for the basket, or a family media agreement with space for parents' own commitments. Our [guide to family screen rules](/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants) can help you agree on the rest, and the [wellbeing dashboard](/tools/wellbeing-dashboard) lets you notice how the change feels.
 
-Moments shared around digital devices can become opportunities for learning and dialogue. Watching an educational program together or playing an interactive game allows parents to pass on values and stimulate the child's curiosity.
+*This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.*
 
-### Establish rules of use together
+[^1]: Toledo-Vargas M, Chong KH, Maddren CI, Howard SJ, Wakefield B, Okely AD (2025). Parental technology use in a child's presence and health and development in the early years: a systematic review and meta-analysis. *JAMA Pediatrics*, 179(7), 730-737. https://doi.org/10.1001/jamapediatrics.2025.0682
 
-Interactions between parents and children are an opportunity to establish family rules for using technology. By discussing limits and explaining their importance, adults demonstrate the value of diversifying activities and encourage thoughtful use of screens.
+[^2]: McDaniel BT, Radesky JS (2018). Technoference: parent distraction with technology and associations with child behavior problems. *Child Development*, 89(1), 100-109. https://doi.org/10.1111/cdev.12822
 
-### Strengthen the family bond
+[^3]: Xu H, Wen LM, Rissel C (2015). Associations of parental influences with physical activity and screen time among young children: a systematic review. *Journal of Obesity*, 2015, 546925. https://doi.org/10.1155/2015/546925
 
-Discussions around screens, when well guided, strengthen family bonds. They provide a common space for exchange and sharing. The parent-child relationship, beyond simply managing screen time, will thus be enriched.
+[^4]: Brauchli V, Sticca F, Edelsbrunner P, von Wyl A, Lannen P (2024). Are screen media the new pacifiers? The role of parenting stress and parental attitudes for children's screen time in early childhood. *Computers in Human Behavior*, 152, 108057. https://doi.org/10.1016/j.chb.2023.108057
 
-## In conclusion
+[^5]: Hesketh KD, Hinkley T, Campbell KJ (2012). Children's physical activity and screen time: qualitative comparison of views of parents of infants and preschool children. *International Journal of Behavioral Nutrition and Physical Activity*, 9, 152. https://doi.org/10.1186/1479-5868-9-152
 
-Parents play a decisive role in managing their children's screen use. With the adoption of responsible practices and the establishment of clear rules, they will guide their little ones toward a balanced and beneficial use of digital technologies.
-
-**Disclaimer**
-
-This article is based on scientific research and aims to inform. For personalized advice, please consult a health professional.
-
-[^1]: Nwankwo, F., et al. (2019). « Evaluation of Children’s Screen Viewing Time and Parental Role in Household Context. » _Global Pediatric Health_. [Link](https://doi.org/10.1177/2333794X19878062)
-
-[^2]: Xu, H., et al. (2015). « Associations of Parental Influences with Physical Activity and Screen Time among Young Children: A Systematic Review. » _Journal of Obesity_. [Link](https://doi.org/10.1155/2015/546925)
-
-[^3]: Brauchli, V., et al. (2023). « Are screen media the new pacifiers? The role of parenting stress and parental attitudes for children’s screen time in early childhood. » _Computers in Human Behavior_. [Link](https://doi.org/10.1016/j.chb.2023.108057)
-
-[^4]: Hesketh, K., et al. (2012). « Children’s physical activity and screen time: qualitative comparison of views of parents of infants and preschool children. » _International Journal of Behavioral Nutrition and Physical Activity_. [Link](https://doi.org/10.1186/1479-5868-9-152)
+[^6]: Munzer T, et al.; American Academy of Pediatrics (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. Parent summary: https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx

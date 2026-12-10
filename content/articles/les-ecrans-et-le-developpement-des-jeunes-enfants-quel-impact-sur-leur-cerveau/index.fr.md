@@ -1,105 +1,124 @@
 ---
 translationKey: les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau
-title: "Les écrans et le développement des jeunes enfants : quel impact sur leur cerveau ?"
-description: L’utilisation des écrans s’est intensifié, avec des conséquences non négligeables sur le développement cérébral des jeunes enfants.
+title: "Écrans, bébés et tout-petits : ce qui compte de 0 à 3 ans"
+description: "L'OMS déconseille les écrans avant 2 ans. Pour les bébés et les tout-petits, les échanges quotidiens avec vous comptent le plus ; les appels vidéo, ça va."
 date: "2024-02-06"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau/cover.webp
-imageAlt: "Les écrans et le développement des jeunes enfants : quel impact sur leur cerveau ?"
+imageAlt: De jeunes enfants assis sur un tapis de classe lèvent la main pour répondre à leur enseignante
 imageCredit: Cdc / Unsplash
-sourceLocale: fr
+faq:
+  - q: Ai-je fait du mal à mon bébé en le laissant regarder la télévision ?
+    a: "C'est très peu probable. Les études trouvent de petits liens en moyenne, pas un effet certain, et aucune habitude ne décide seule de l'avenir d'un enfant. Ce qui compte le plus, c'est la suite : beaucoup de paroles, de jeux et de moments ensemble. Pour changer quelque chose, commencez petit, par exemple en éteignant la télévision quand personne ne la regarde. En cas de doute sur le développement, parlez-en à votre médecin ou à la PMI."
+  - q: Les vidéos pour bébés sont-elles éducatives ?
+    a: "Les bébés apprennent bien plus avec de vraies personnes qu'avec des vidéos. L'Académie américaine de pédiatrie (2026) indique que les bébés de moins de 18 mois apprennent mieux par les interactions réelles, et l'OMS (2019) déconseille les écrans avant 2 ans. Après 2 ans, si votre enfant regarde, un programme calme que vous regardez et commentez ensemble reste la meilleure option."
+  - q: Les appels vidéo sont-ils possibles avec un bébé ou un tout-petit ?
+    a: "Oui. Un appel vidéo avec un grand-parent ou un parent éloigné est une vraie conversation, très différente du visionnage de vidéos. La commission d'experts française (2024) ne condamne pas les appels vidéo courts et occasionnels avec la famille. Gardez votre bébé sur vos genoux et aidez-le à faire coucou, chanter et montrer ses jouets."
+seo:
+  title: "Écrans et tout-petits : ce qui compte de 0 à 3 ans"
+sourceLocale: en
 translation:
-  status: source
+  status: machine
+  sourceHash: d92f7431cea9c85c
 draft: true
-draftReason: "unresolved citations: reference list had duplicate numbers; renumbered by order (verify)"
+draftReason: "Rewritten health and age-guidance piece (ages 0-3). Publish after a human or owner review of the English source and of each translation (AGENTS.md publishing rule for health pieces)."
 legacy:
   wpId: 737
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau/
 ---
 
-L’utilisation des écrans s’est intensifié, avec des conséquences non négligeables sur le développement cérébral des jeunes enfants. Cet article analyse les répercussions de cette surexposition sur leur croissance cognitive, physique, sociale et émotionnelle. Parallèlement, il propose des stratégies pour encadrer cet usage.
+Les bébés et les tout-petits apprennent avec les personnes, le jeu et la parole, pas avec les écrans. L'Organisation mondiale de la santé (OMS, 2019) déconseille les écrans avant 2 ans, et recommande au maximum 1 heure par jour à 2 ans, moins étant mieux. Un appel vidéo occasionnel avec la famille reste possible. Ce que vous pouvez offrir de plus utile, ce sont des échanges de tous les jours.[^1]
 
-## Les effets des écrans sur le développement cognitif et la santé des jeunes enfants
+## À retenir
 
-### Effets cognitifs et les impacts sur le cerveau
+- L'OMS (2019) déconseille les écrans avant 2 ans, et au maximum 1 heure par jour à 2 ans. Les experts français (2024) conseillent d'attendre 3 ans.
+- Dans une étude australienne, plus de temps d'écran allait de pair avec moins de mots et moins de conversations entre parents et tout-petits.[^4]
+- Une revue de 42 études associe plus de temps d'écran à un langage moins développé, et le fait de regarder ensemble à un langage plus riche.[^5]
+- Les appels vidéo avec la famille sont une conversation, pas un visionnage passif : ils restent possibles.
+- Si un écran est parfois allumé, faites court, lent et ensemble. Aucune famille n'est parfaite, et les petits changements comptent.
 
-- **Les effets des écrans sur le cerveau en développement**
+## Que disent les autorités de santé sur les écrans de 0 à 3 ans ?
 
-Les appareils numériques modifient le développement cérébral. La surexposition nuit à la concentration et à l’apprentissage. Elle perturbe également les schémas de sommeil, nécessaires à la consolidation de la mémoire et à l’apprentissage. Les enfants exposés trop longtemps à ces dispositifs présentent des retards dans l’acquisition des compétences cognitives.
+Elles s'accordent pour dire que les personnes passent d'abord, mais elles placent la limite à des endroits différents.
 
-Une étude de Guellai et al. (2022) souligne que les effets de la visualisation des écrans dépendent principalement du contexte de visualisation plutôt que de la quantité[^1]. Les recherches indiquent aussi que cette surconsommation à un jeune âge peut altérer le développement des zones du cerveau impliquées dans la régulation émotionnelle et la prise de décision.
+- **OMS (2019) :** les écrans sont déconseillés avant 1 an et pour les enfants de 1 an. À 2 ans, pas plus d'1 heure par jour de temps assis devant un écran ; moins, c'est mieux. La lecture et les histoires racontées par un adulte sont encouragées.[^1]
+- **Académie américaine de pédiatrie (AAP, 2026) :** pas de limite de temps fixe. Les bébés de moins de 18 mois « apprennent mieux par les interactions réelles ». L'accent est mis sur le fait de regarder ensemble, la qualité des contenus et des moments en famille sans écran.[^2]
+- **Commission d'experts française (2024) :** pas d'écran avant 3 ans. Les appels vidéo courts et occasionnels avec la famille ne sont pas condamnés.[^3]
 
-- **Conséquences de l’usage excessif des écrans sur le développement cognitif**
+Ces positions diffèrent parce que chacune répond à une question différente. L'OMS s'intéresse à l'activité et au sommeil des moins de 5 ans, l'AAP au contexte et à la qualité, et la commission française adopte une approche de précaution. Toutes trois s'accordent sur un point : les jeunes enfants apprennent mieux avec de vraies personnes, le jeu et la conversation.
 
-L’excès d’écran peut altérer le développement cognitif. Celui-ci va réduire la capacité d’attention et la mémoire chez les enfants. Il est aussi susceptible de restreindre le développement des compétences de communication et de résolution de problèmes. Les recherches indiquent une corrélation entre le temps passé devant les écrans et les retards dans le développement du langage et des compétences sociales.
+## Pourquoi les échanges sont-ils l'ingrédient clé ?
 
-### Une surexposition aux écrans peut avoir des conséquences physiques
+Le langage se construit dans la conversation. Votre bébé babille, vous répondez, il vous répond à son tour. Les chercheurs appellent chaque échange un « tour de parole ».
 
-- **Impact des écrans sur la santé physique et le développement physique des tout-petits**
+Une étude australienne a enregistré une journée entière de sons au domicile de 220 familles, tous les six mois, de 12 à 36 mois. Plus de temps d'écran allait de pair avec moins de mots d'adultes, moins de sons de l'enfant et moins de tours de parole. À 36 mois, chaque minute d'écran en plus était associée à environ un tour de parole en moins.[^4] Les auteurs parlent de « technoférence » : la technologie qui s'interpose dans les échanges.
 
-L’interaction excessive avec les appareils connectés réduit le temps consacré à l’activité physique, indispensable au développement moteur. Les jeunes qui passent de longs moments devant un écran risquent davantage de souffrir de troubles physiques, tels que l’obésité. Les enfants doivent se dépenser pour un développement physique sain. Wong (2021) met en lumière les risques de développement à long terme de l’utilisation prolongée des écrans[^2].
+Une revue de 42 études portant sur près de 19 000 enfants trouve une tendance semblable. Plus de temps d'écran et plus de télévision en fond sonore allaient de pair avec un langage moins développé. Les programmes éducatifs et le fait de regarder ensemble allaient de pair avec un langage plus riche, tout comme le fait de commencer les écrans plus tard.[^5] Ces études montrent des liens, pas une preuve que les écrans en sont la cause.
 
-- **Importance de l’activité physique et de la connexion avec l’environnement extérieur**
+Une revue de 2022 sur les trois premières années arrive à la même conclusion : le contexte compte plus que les minutes. Ce que fait l'adulte pendant que l'écran est allumé, l'adéquation du contenu à l'âge de l'enfant et le fait que la télévision soit simplement allumée en fond changent l'effet.[^6] Notre [article sur la télévision en fond sonore](/articles/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant) revient sur ce dernier point.
 
-L’activité physique et les interactions avec l’environnement stimulent le développement moteur et cognitif. Il est recommandé d’encourager les petits à jouer dehors pour une croissance équilibrée et salutaire. La connexion avec la nature et l’exercice en plein air contrbue à une meilleure santé physique. Ils concourent également au bien-être émotionnel et à la réduction du stress chez les enfants.
+## Les appels vidéo, est-ce que ça va ?
 
-### Effets sociaux et émotionnels
+Oui. Un appel vidéo avec un grand-parent ou un parent éloigné est une conversation. Votre enfant voit un visage familier qui lui répond, ce qui n'a rien à voir avec une vidéo qui défile quoi qu'il fasse.
 
-- **Comparaison entre les interactions réelles et virtuelles**
+- Gardez votre bébé sur vos genoux pour participer avec lui.
+- Demandez à la personne au bout du fil de parler à votre enfant en l'appelant par son prénom, de chanter, de faire coucou ou de jouer à « coucou, caché ».
+- Gardez des appels courts et terminez avant que votre enfant ne se fatigue.
 
-Les interactions face à face dans le monde réel favorisent le développement des compétences sociales et émotionnelles. L’exposition aux écrans peut limiter ces interactions capitales. Cette situation risque d’affecter le développement social des enfants.
+## Et si un écran est allumé ? Court, lent et ensemble
 
-- **Conséquences de l’isolement social dû à une surexposition aux écrans**
+Il arrivera qu'un écran soit allumé. C'est la vraie vie, pas un échec. Dans ce cas, trois mots aident.
 
-Les troubles que peuvent causer l’isolement social et le manque d’interactions réelles sont, entre autres, des difficultés émotionnelles et sociales chez les enfants. La communication face à face est indispensable pour le développement émotionnel et social.
+- **Court.** Un épisode court, pas une liste de lecture. Désactivez la lecture automatique pour que ça s'arrête tout seul.
+- **Lent.** Choisissez des programmes calmes, aux histoires simples, aux sons doux et au rythme lent.
+- **Ensemble.** Asseyez-vous avec votre enfant, nommez ce que vous voyez et faites le lien avec la vraie vie : « Un chien ! Comme celui de Mamie. » Regarder ensemble était associé à un langage plus riche.[^5]
 
-## Gestion de l’usage des écrans pour le bon développement et la santé des enfants
+Éteignez la télévision quand personne ne la regarde. La télévision en fond sonore était associée à un langage moins développé dans la même revue.[^5]
 
-### Recommandations et limites pour une bonne utilisation des écrans
+## Mode survie : et si je suis épuisé ?
 
-Il est primordial de suivre les directives sur le temps d’écran recommandé par tranche d’âge. N’oubliez pas, avant 3 ans, c’est zéro exposition. Limiter l’accès à la tablette et les autres outils numériques, et encourager d’autres activités, ne peut être que bénéfique.
+Tous les parents ont des jours où un écran offre dix minutes pour cuisiner, se doucher ou simplement respirer. Cela ne fait pas de vous un mauvais parent. Une étude suisse menée auprès de 462 familles a montré que les jeunes enfants avaient plus de temps d'écran quand le stress parental était plus élevé. Les auteurs estiment que les parents ont besoin d'autres moyens de faire face au stress, pas de reproches.[^7]
 
-### Rôle des parents et des éducateurs pour limiter le temps d’exposition des enfants aux écrans
+- Préparez une « boîte à occupations » d'objets simples et sûrs qui ne sort qu'au moment de cuisiner : cuillères en bois, boîtes en plastique, livres cartonnés.
+- Associez votre tout-petit à la tâche : une casserole et une cuillère par terre, des légumes à laver, un panier de chaussettes à trier.
+- Si vous utilisez un écran, choisissez un seul programme calme, éteignez à la fin et parlez-en ensuite.
+- Demandez de l'aide quand c'est possible. La fatigue est une raison de chercher du soutien, pas un signe d'échec.
 
-Les adultes doivent surveiller de près l’utilisation des appareils numériques et promouvoir une consommation critique des contenus. Des outils pour surveiller le temps d’exposition à ces outils sont également disponibles sur le marché. L’éducation aux médias est indispensable pour développer une compréhension critique des contenus numériques.
+## À essayer hors écran
 
-### L’importance d’un encadrement adéquat
+**Raconter la cuisine : un jeu de paroles de 10 minutes.** De 0 à 3 ans. Il vous faut une casserole, une cuillère en bois et quelques objets de cuisine sans danger.
 
-Un encadrement adéquat de la consommation des médias numériques est primordial pour le développement harmonieux des enfants. Il permet de trouver un juste milieu entre les bénéfices éducatifs et récréatifs de ces outils et les risques de surexposition. Cet encadrement aide à préserver leur santé mentale et physique. Il contribue également à leur croissance cognitive, sociale et émotionnelle.
+1. Installez votre bébé là où il peut vous voir, ou asseyez votre tout-petit par terre avec une casserole et une cuillère.
+2. Dites ce que vous faites en mots courts : « De l'eau dans la casserole. Plouf ! Maintenant la carotte. Une carotte orange. »
+3. Faites une pause et attendez. Répondez à chaque son, mot ou bruit comme s'il faisait partie de la conversation.
+4. Laissez votre tout-petit vous imiter : remuer, taper, vous passer des objets, répéter les mots.
 
-### Alternatives saines aux écrans pour les tout-petits
+Imprimez la [fiche « bébés et tout-petits »](/printables) pour d'autres jeux de paroles du quotidien. Pour d'autres idées de jeux, lisez [comment les écrans influencent le mouvement et le jeu des jeunes enfants](/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant) et notre [guide pour un temps d'écran sain](/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun).
 
-- **Activités favorisant le développement cognitif, physique et social sans écrans**
+## Quand demander de l'aide
 
-Les activités sans écrans stimulent le développement cognitif, physique et social. Les jeux libres et les interactions réelles sont fondamentaux pour une croissance équilibrée. Il est important d’encourager les enfants à explorer, à créer et à interagir avec leur environnement.
+Parlez-en à votre médecin, à votre pédiatre ou à la PMI si :
 
-- **Importance des interactions réelles et du jeu libre**
+- vous vous inquiétez de l'audition de votre enfant, ou s'il ne réagit pas aux voix et aux sons ;
+- votre tout-petit ne commence pas à utiliser des mots, ou semble perdre des mots qu'il utilisait avant ;
+- votre enfant vous regarde rarement, sourit peu en retour, ne pointe pas du doigt ou ne fait pas coucou, ou semble moins intéressé par les personnes que par les objets.
 
-Le jeu libre et les interactions directes avec l’environnement et d’autres personnes sont déterminants pour le bien-être des enfants. Ces activités laissent place à l’imagination, la créativité et développent les compétences sociales.
+Vérifier tôt, c'est toujours possible. Poser une question ne veut pas dire que quelque chose ne va pas.
 
-### Les interactions réelles versus virtuelles
+*Cet article est une information générale et ne remplace pas un avis médical. Si vous êtes inquiet pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.*
 
-Les interactions réelles, contrairement aux virtuelles, jouent un rôle clé dans le développement cognitif des enfants. Elles stimulent la résolution de problèmes, la créativité et l’empathie grâce à des expériences concrètes et des échanges directs. En comparaison, les interactions virtuelles, bien que bénéfiques sous certaines conditions, peuvent manquer de la richesse sensorielle et émotionnelle offerte par les expériences du monde réel.
+[^1]: World Health Organization (2019). Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age. https://www.who.int/publications/i/item/9789241550536. Communiqué (en anglais) : To grow up healthy, children need to sit less and play more (24 avril 2019). https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
 
-## Intégration judicieuse des écrans
+[^2]: Munzer T, et al.; American Academy of Pediatrics (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. Résumé pour les parents (en anglais) : https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 
-### Choisir les contenus adaptés
+[^3]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). Enfants et écrans. À la recherche du temps perdu. Rapport au président de la République, p. 94-95. https://www.vie-publique.fr/files/rapport/pdf/293978.pdf
 
-Il est recommandé d’opter pour des contenus éducatifs et adaptés à l’âge. Ils contribuent positivement à l’épanouissement des tout-petis. Il existe des ressources recommandées qui allient éducation et divertissement.
+[^4]: Brushe ME, Haag DG, Melhuish EC, Reilly S, Gregory T (2024). Screen time and parent-child talk when children are aged 12 to 36 months. *JAMA Pediatrics*, 178(4), 369-375. https://doi.org/10.1001/jamapediatrics.2023.6790
 
-### Équilibrer le temps d’écran avec d’autres activités
+[^5]: Madigan S, McArthur BA, Anhorn C, Eirich R, Christakis DA (2020). Associations between screen use and child language skills: a systematic review and meta-analysis. *JAMA Pediatrics*, 174(7), 665-675. https://doi.org/10.1001/jamapediatrics.2020.0327
 
-Un usage équilibré des médias numériques inclut des périodes d’éducation, de loisirs et de repos. Cet équilibre est fondamental pour des enfants épanouis et sereins.
+[^6]: Guellai B, Somogyi E, Esseily R, Chopin A (2022). Effects of screen exposure on young children's cognitive development: A review. *Frontiers in Psychology*, 13, 923370. https://doi.org/10.3389/fpsyg.2022.923370
 
-## En conclusion,
-
-Une approche équilibrée et consciente de l’utilisation des écrans est vitale pour le développement harmonieux des jeunes enfants. Les parents et les éducateurs jouent un rôle clé dans la gestion de cet usage.
-
-**Disclaimer**
-
-Cet article se base sur des recherches actuelles et vise à informer. Il ne remplace pas les conseils de professionnels de la santé.
-
-[^1]: Guellai, B., Somogyi, E., Esseily, R., & Chopin, A. (2022). _Effects of screen exposure on young children’s cognitive development: A review_. Frontiers in Psychology. [Lire l’article](https://doi.org/10.3389/fpsyg.2022.923370).
-
-[^2]: Wong, A. (2021). _Prolonged Screen Exposure During COVID-19—The Brain Development and Well-Being Concerns of Our Younger Generation_. Frontiers in Public Health. [Lire l’article](https://doi.org/10.3389/fpubh.2021.700401).
+[^7]: Brauchli V, Sticca F, Edelsbrunner P, von Wyl A, Lannen P (2024). Are screen media the new pacifiers? The role of parenting stress and parental attitudes for children's screen time in early childhood. *Computers in Human Behavior*, 152, 108057. https://doi.org/10.1016/j.chb.2023.108057

@@ -10,6 +10,7 @@
   },
   "scripts": {
     "content:check": "node scripts/content-check.mjs",
+    "pocket-aids:hash": "node scripts/pocket-aids-hash.mjs",
     "schema:build": "node scripts/build-json-schema.mjs",
     "activities:build": "node scripts/build-activities.mjs",
     "activities:hash": "node scripts/activities-hash.mjs",

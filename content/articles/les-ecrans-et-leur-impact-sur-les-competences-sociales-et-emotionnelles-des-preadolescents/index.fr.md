@@ -11,7 +11,8 @@ imageCredit: Igor Starkov / Unsplash
 sourceLocale: fr
 translation:
   status: source
-draft: false
+draft: true
+draftReason: "Merged into /articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/les-ecrans-et-leur-impact-sur-les-competences-sociales-et-emotionnelles-des-preadolescents to the target's aliases."
 legacy:
   wpId: 822
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-leur-impact-sur-les-competences-sociales-et-emotionnelles-des-preadolescents/

@@ -12,7 +12,8 @@ sourceLocale: fr
 translation:
   status: machine
   sourceHash: d3e0f39f53d76dd4
-draft: false
+draft: true
+draftReason: "Merged into /articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/consommation-responsable-des-ecrans-chez-les-adultes-en-presence-des-enfants to the target's aliases."
 legacy:
   wpId: 946
   wpUrl: https://cms.curosee.com/articles/screen-exposure/consommation-responsable-des-ecrans-chez-les-adultes-en-presence-des-enfants/

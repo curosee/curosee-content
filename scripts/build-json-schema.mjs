@@ -6,6 +6,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { z } from 'zod';
 import { ROOT } from './lib/config.mjs';
+import { pocketAidSetSchema } from './lib/pocket-aids.mjs';
 import { articleSchema, authorSchema, categoriesSchema, missingLocalesSchema, pageSchema, redirectsSchema } from './lib/schema.mjs';
 import { activitiesDataSchema, activitySchema, materialsSchema } from './lib/activities-schema.mjs';
 
@@ -14,6 +15,7 @@ const outputs = {
   'article.frontmatter': [articleSchema, 'Frontmatter of content/articles/<key>/index.<locale>.md'],
   'page.frontmatter': [pageSchema, 'Frontmatter of content/pages/<key>/index.<locale>.md'],
   'author.frontmatter': [authorSchema, 'Frontmatter of content/authors/<key>/index.<locale>.md'],
+  'pocket-aid-set': [pocketAidSetSchema, 'content/pocket-aids/<key>/index.<locale>.yml'],
   categories: [categoriesSchema, 'content/taxonomies/categories.yml'],
   'missing-locales': [missingLocalesSchema, 'content/missing-locales.yml'],
   redirects: [redirectsSchema, 'content/redirects.generated.json'],
