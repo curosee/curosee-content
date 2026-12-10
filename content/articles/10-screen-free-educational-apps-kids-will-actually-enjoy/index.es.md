@@ -18,7 +18,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: e05e7a4004d41386
+  sourceHash: 4822091715dddbe7
 draft: false
 legacy:
   wpId: 1114
@@ -106,7 +106,7 @@ Tu hijo prepara cinco preguntas para un abuelo, una tía, un tío o un vecino, c
 - **Repite las favoritas.** A los niños les encanta repetir, y cada vez aprenden algo nuevo.
 - **Combínalas con el tiempo de pantalla.** Una actividad corta después de un programa es una rutina fácil de crear.
 
-El aburrimiento también forma parte del proceso. Un poco de tiempo libre suele despertar las mejores ideas, como explicamos en nuestro artículo sobre [las pausas de pantallas en los niños](/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents). Para los más pequeños, mira nuestras [ideas de juego sin pantallas para menores de 5 años](/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant). ¿Quieres un reto para toda la familia? Prueba nuestro [reto sin pantallas](/tools/detox-challenge).
+El aburrimiento también forma parte del proceso. Un poco de tiempo libre suele despertar las mejores ideas, como explicamos en nuestro artículo sobre [las pausas de pantallas en los niños](/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents). ¿Quieres un reto para toda la familia? Prueba nuestro [reto sin pantallas](/tools/detox-challenge).
 
 **Seguridad:** vigila siempre los juegos con agua y mantén los objetos pequeños, como las monedas, lejos de los menores de 3 años.
 

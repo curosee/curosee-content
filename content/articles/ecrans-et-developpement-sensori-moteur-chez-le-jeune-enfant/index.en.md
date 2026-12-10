@@ -7,8 +7,7 @@ updated: "2026-12-10"
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/cover.webp
-imageAlt: A toddler sitting on a wooden floor under a chair, holding a phone
-imageCredit: Charlesdeluvio / Unsplash
+imageAlt: "Illustration of offline play things on a rug: stacked wooden blocks, a pot with a wooden spoon, a ball, crayons with a drawing, and a pile of cushions"
 faq:
   - q: Is drawing on a tablet as good as drawing with crayons?
     a: Not quite. Crayons, chalk and paint ask small hands to grip, press and control a tool, and give children the feel of real materials. A tablet can be fun for a short shared moment, but it does not build the same hand strength. For under-5s, keep real crayons and paper easy to reach and offer them first.
@@ -21,7 +20,8 @@ seo:
 sourceLocale: en
 translation:
   status: source
-draft: false
+draft: true
+draftReason: "Rewritten December 2026 (health and age guidance: WHO 2019 movement guidance, developmental red flags); needs human review of the source and reviewed translations or owner approval of machine translations before publishing"
 legacy:
   wpId: 863
   wpUrl: https://cms.curosee.com/articles/screen-exposure/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/
@@ -53,7 +53,7 @@ Three hours sounds a lot, but it adds up quickly: walking to the shop, dancing i
 
 Play is how young children practise everything at once: balance, strength, hand control, words and feelings. The AAP's 2018 report on play explains that play with adults and other children builds language, thinking and self-control, and that shared play helps regulate children's stress.[^2]
 
-Screens can take the place of this kind of play and of conversation, and researchers are still working out exactly how screen use affects early development.[^3] That is why most experts focus on making sure play, talk and sleep come first. For age-by-age screen guidance, see our [screen-time calculator](/tools/screen-time) and our article on [screens and toddlers](/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants).
+Screens can take the place of this kind of play and of conversation, and researchers are still working out exactly how screen use affects early development.[^3] That is why WHO (2019) puts active play, reading and storytelling with a carer, and good sleep ahead of screen time for under-5s.[^1] For age-by-age screen guidance, see our [screen-time calculator](/tools/screen-time) and our article on [screens and toddlers](/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants).
 
 ## What are 12 offline play ideas for babies, toddlers and preschoolers?
 

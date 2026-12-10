@@ -103,7 +103,7 @@ Your child prepares five questions for a grandparent, aunt, uncle or neighbour, 
 - **Repeat favourites.** Children love doing the same thing again, and they learn something new each time.
 - **Pair it with screen time.** A short activity after a show is an easy routine to build.
 
-Boredom is part of the process too. A little unstructured time often sparks the best ideas, as we explain in our article on [screen breaks for children](/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents). For younger children, see our [offline play ideas for under-5s](/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant). Want a challenge for the whole family? Try our [screen-free challenge](/tools/detox-challenge).
+Boredom is part of the process too. A little unstructured time often sparks the best ideas, as we explain in our article on [screen breaks for children](/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents). Want a challenge for the whole family? Try our [screen-free challenge](/tools/detox-challenge).
 
 **Safety:** always supervise water play, and keep small objects such as coins away from children under 3.
 

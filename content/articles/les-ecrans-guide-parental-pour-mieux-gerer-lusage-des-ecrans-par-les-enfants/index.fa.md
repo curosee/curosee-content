@@ -23,7 +23,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 02a9d3c1d74d037b
+  sourceHash: 38036d741f3d674a
 draft: false
 legacy:
   wpId: 707
@@ -60,7 +60,7 @@ legacy:
 
 ## آیا حرف زدن دربارهٔ صفحه‌نمایش واقعاً کمک می‌کند؟
 
-بله، کمی، و به مرور جمع می‌شود. یک فراتحلیل از ۵۷ پژوهش که در ۲۰۱۶ منتشر شد، سه کار والدین را بررسی کرد: تعیین مرز، گفت‌وگو با بچه‌ها دربارهٔ رسانه و فقط با هم تماشا کردن.[^5] تعیین مرز در مجموع با نتایج کمی بهتر همراه بود. گفت‌وگو دربارهٔ آنچه بچه‌ها می‌بینند با پرخاشگری کمتر و رفتارهای پرخطر کمتر همراه بود. با هم تماشا کردن بدون گفت‌وگو با نتایج بهتر همراه نبود.
+بله، کمی، و به مرور جمع می‌شود. یک فراتحلیل از ۵۷ پژوهش که در ۲۰۱۶ منتشر شد، سه کار والدین را بررسی کرد: تعیین مرز، گفت‌وگو با بچه‌ها دربارهٔ رسانه و فقط با هم تماشا کردن.[^5] تعیین مرز در مجموع با نتایج کمی بهتر همراه بود. گفت‌وگو دربارهٔ آنچه بچه‌ها می‌بینند با پرخاشگری کمتر و رفتارهای پرخطر کمتر همراه بود. با هم تماشا کردن بدون گفت‌وگو با نتایج بهتر همراه نبود و حتی با نتایج کمی بدتر همراه بود.
 
 در عمل یعنی قانون و گفت‌وگو کنار هم بهتر جواب می‌دهند. بپرسید از چه چیز یک بازی خوششان می‌آید، یک تبلیغ چه چیزی می‌خواهد بفروشد یا یک ویدیو چه حسی به آن‌ها داد.
 
@@ -121,7 +121,7 @@ legacy:
 
 [^2]: American Academy of Pediatrics (2026). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 
-[^3]: American Academy of Pediatrics. Media and Children (Family Media Plan). https://www.aap.org/en/patient-care/media-and-children/ (ابزار: https://www.healthychildren.org/MediaUsePlan)
+[^3]: American Academy of Pediatrics. Media and Children (Family Media Plan). https://www.aap.org/en/patient-care/media-and-children/ (ابزار: https://www.healthychildren.org/English/fmp/Pages/MediaPlan.aspx)
 
 [^4]: American Academy of Pediatrics. The 5 Cs of Media Use. https://www.aap.org/5cs
 

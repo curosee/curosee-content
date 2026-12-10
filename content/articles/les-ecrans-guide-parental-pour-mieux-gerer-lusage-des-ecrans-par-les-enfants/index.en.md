@@ -57,7 +57,7 @@ Every plan needs an answer to these five questions. Keep each answer short.
 
 ## Does talking about screens really help?
 
-Yes, a little, and it adds up. A 2016 meta-analysis of 57 studies looked at three things parents do: setting limits, talking with children about media, and simply watching together.[^5] Setting limits was linked to slightly better outcomes overall. Talking about what children see was linked to less aggression and less risky behaviour. Watching together without talking was not linked to better outcomes.
+Yes, a little, and it adds up. A 2016 meta-analysis of 57 studies looked at three things parents do: setting limits, talking with children about media, and simply watching together.[^5] Setting limits was linked to slightly better outcomes overall. Talking about what children see was linked to less aggression and less risky behaviour. Watching together without talking was not linked to better outcomes; it was linked to slightly worse ones.
 
 In practice, that means rules and conversation work best side by side. Ask what they like about a game, what an advert is trying to sell, or how a video made them feel.
 
@@ -118,7 +118,7 @@ Print the Family Media Agreement, or a blank version to fill in your own way, fr
 
 [^2]: American Academy of Pediatrics (2026). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 
-[^3]: American Academy of Pediatrics. Media and Children, including the Family Media Plan. https://www.aap.org/en/patient-care/media-and-children/ (plan tool: https://www.healthychildren.org/MediaUsePlan)
+[^3]: American Academy of Pediatrics. Media and Children, including the Family Media Plan. https://www.aap.org/en/patient-care/media-and-children/ (plan tool: https://www.healthychildren.org/English/fmp/Pages/MediaPlan.aspx)
 
 [^4]: American Academy of Pediatrics. The 5 Cs of Media Use. https://www.aap.org/5cs
 

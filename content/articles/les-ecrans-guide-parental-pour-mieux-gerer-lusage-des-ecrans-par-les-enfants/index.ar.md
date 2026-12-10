@@ -21,7 +21,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 02a9d3c1d74d037b
+  sourceHash: 38036d741f3d674a
 draft: false
 legacy:
   wpId: 707
@@ -58,7 +58,7 @@ legacy:
 
 ## هل يفيد الحديث عن الشاشات حقًا؟
 
-نعم، قليلًا، ويتراكم أثره مع الوقت. درس تحليل شامل لـ57 دراسة نُشر عام 2016 ثلاثة أمور يفعلها الوالدان: وضع الحدود، والحديث مع الأطفال عن وسائل الإعلام، ومجرد المشاهدة معًا.[^5] ارتبط وضع الحدود بنتائج أفضل قليلًا بشكل عام. وارتبط الحديث عمّا يشاهده الأطفال بعدوانية أقل وسلوكيات خطرة أقل. أما المشاهدة معًا من دون حديث فلم ترتبط بنتائج أفضل.
+نعم، قليلًا، ويتراكم أثره مع الوقت. درس تحليل شامل لـ57 دراسة نُشر عام 2016 ثلاثة أمور يفعلها الوالدان: وضع الحدود، والحديث مع الأطفال عن وسائل الإعلام، ومجرد المشاهدة معًا.[^5] ارتبط وضع الحدود بنتائج أفضل قليلًا بشكل عام. وارتبط الحديث عمّا يشاهده الأطفال بعدوانية أقل وسلوكيات خطرة أقل. أما المشاهدة معًا من دون حديث فلم ترتبط بنتائج أفضل، بل ارتبطت بنتائج أسوأ قليلًا.
 
 عمليًا، تعمل القواعد والحوار على أفضل وجه جنبًا إلى جنب. اسألوا أطفالكم عمّا يعجبهم في لعبة ما، وما الذي يحاول إعلان أن يبيعه، وبماذا شعروا بعد مقطع فيديو.
 
@@ -119,7 +119,7 @@ legacy:
 
 [^2]: American Academy of Pediatrics (2026). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 
-[^3]: American Academy of Pediatrics. Media and Children (Family Media Plan). https://www.aap.org/en/patient-care/media-and-children/ (الأداة: https://www.healthychildren.org/MediaUsePlan)
+[^3]: American Academy of Pediatrics. Media and Children (Family Media Plan). https://www.aap.org/en/patient-care/media-and-children/ (الأداة: https://www.healthychildren.org/English/fmp/Pages/MediaPlan.aspx)
 
 [^4]: American Academy of Pediatrics. The 5 Cs of Media Use. https://www.aap.org/5cs
 

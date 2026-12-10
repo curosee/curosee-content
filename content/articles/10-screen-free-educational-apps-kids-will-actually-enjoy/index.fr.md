@@ -18,7 +18,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: e05e7a4004d41386
+  sourceHash: 4822091715dddbe7
 draft: false
 legacy:
   wpId: 1114
@@ -106,7 +106,7 @@ Votre enfant prépare cinq questions pour un grand-parent, une tante, un oncle o
 - **Refaites les activités préférées.** Les enfants adorent refaire la même chose, et ils apprennent quelque chose de nouveau à chaque fois.
 - **Associez-les au temps d'écran.** Une courte activité après un programme est une routine facile à installer.
 
-L'ennui fait aussi partie du processus. Un peu de temps libre fait souvent naître les meilleures idées, comme nous l'expliquons dans notre article sur [les pauses d'écran chez les enfants](/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents). Pour les plus jeunes, voyez nos [idées de jeux sans écran pour les moins de 5 ans](/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant). Envie d'un défi pour toute la famille ? Essayez notre [défi sans écran](/tools/detox-challenge).
+L'ennui fait aussi partie du processus. Un peu de temps libre fait souvent naître les meilleures idées, comme nous l'expliquons dans notre article sur [les pauses d'écran chez les enfants](/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents). Envie d'un défi pour toute la famille ? Essayez notre [défi sans écran](/tools/detox-challenge).
 
 **Sécurité :** surveillez toujours les jeux d'eau, et gardez les petits objets comme les pièces hors de portée des enfants de moins de 3 ans.
 

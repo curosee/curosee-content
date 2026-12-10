@@ -32,7 +32,7 @@ Gaming becomes a problem when it takes over, not simply when the hours are long.
 
 - Most children who play video games, even a lot, do not have a gaming problem.
 - Gaming disorder is a diagnosis made by a professional. It is about loss of control and harm to daily life, not hours alone.
-- Studies estimate that around 2 to 3 percent of players meet the criteria, but estimates vary widely depending on how it is measured.
+- Studies estimate that around 2 to 3 percent of the people studied meet the criteria, but estimates vary widely depending on how it is measured.
 - Games can bring real benefits: problem solving, persistence, fun and friendship.
 - Limits work better when they fit how games are built, such as matches and levels, rather than minutes.
 

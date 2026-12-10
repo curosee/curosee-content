@@ -7,8 +7,7 @@ updated: "2026-12-10"
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/cover.webp
-imageAlt: کودک نوپایی که زیر یک صندلی روی کف چوبی نشسته و گوشی در دست دارد
-imageCredit: Charlesdeluvio / Unsplash
+imageAlt: "تصویرسازی از وسایل بازی بدون صفحه‌نمایش روی یک فرش: مکعب‌های چوبی روی هم، قابلمه و قاشق چوبی، توپ، مداد شمعی و یک نقاشی، و چند کوسن روی هم"
 faq:
   - q: آیا نقاشی روی تبلت به خوبی نقاشی با مداد شمعی است؟
     a: نه کاملاً. مداد شمعی، گچ و رنگ از دست‌های کوچک می‌خواهند ابزاری را بگیرند، فشار دهند و کنترل کنند و حس مواد واقعی را به بچه می‌دهند. تبلت ممکن است برای لحظه‌ای کوتاه و مشترک سرگرم‌کننده باشد، اما دست را به همان شکل قوی نمی‌کند. برای زیر ۵ سال، مداد شمعی و کاغذ واقعی را در دسترس نگه دارید و اول آن‌ها را پیشنهاد دهید.
@@ -21,8 +20,9 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: ddb624857b01cc25
-draft: false
+  sourceHash: f71d09155409121b
+draft: true
+draftReason: "Rewritten December 2026 (health and age guidance: WHO 2019 movement guidance, developmental red flags); needs human review of the source and reviewed translations or owner approval of machine translations before publishing"
 legacy:
   wpId: 863
   wpUrl: https://cms.curosee.com/articles/screen-exposure/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/
@@ -54,7 +54,7 @@ legacy:
 
 کودکان خردسال با بازی همه‌چیز را هم‌زمان تمرین می‌کنند: تعادل، قدرت، کنترل دست، کلمه‌ها و احساس‌ها. گزارش آکادمی اطفال آمریکا دربارهٔ بازی (۲۰۱۸) توضیح می‌دهد که بازی با بزرگ‌ترها و بچه‌های دیگر زبان، فکر کردن و خویشتن‌داری را پرورش می‌دهد و بازی مشترک به تنظیم استرس کودک کمک می‌کند.[^2]
 
-صفحه‌نمایش ممکن است جای این نوع بازی و گفت‌وگو را بگیرد و پژوهشگران هنوز در حال بررسی این هستند که استفاده از صفحه‌نمایش دقیقاً چگونه بر رشد اولیه اثر می‌گذارد.[^3] به همین دلیل بیشتر متخصصان روی این تمرکز می‌کنند که بازی، گفت‌وگو و خواب در اولویت باشند. برای راهنمای صفحه‌نمایش بر اساس سن، [محاسبه‌گر زمان صفحه‌نمایش](/tools/screen-time) و مقالهٔ ما دربارهٔ [صفحه‌نمایش و کودکان نوپا](/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants) را ببینید.
+صفحه‌نمایش ممکن است جای این نوع بازی و گفت‌وگو را بگیرد و پژوهشگران هنوز در حال بررسی این هستند که استفاده از صفحه‌نمایش دقیقاً چگونه بر رشد اولیه اثر می‌گذارد.[^3] به همین دلیل سازمان جهانی بهداشت (۲۰۱۹) بازی فعال، کتاب‌خوانی و قصه‌گویی با یک بزرگسال و خواب کافی را برای کودکان زیر ۵ سال بر زمان صفحه‌نمایش مقدم می‌داند.[^1] برای راهنمای صفحه‌نمایش بر اساس سن، [محاسبه‌گر زمان صفحه‌نمایش](/tools/screen-time) و مقالهٔ ما دربارهٔ [صفحه‌نمایش و کودکان نوپا](/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants) را ببینید.
 
 ## ۱۲ ایدهٔ بازی آفلاین برای نوزادان، نوپاها و کودکان پیش‌دبستانی کدام‌اند؟
 

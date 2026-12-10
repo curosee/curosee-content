@@ -7,8 +7,7 @@ updated: "2026-12-10"
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/cover.webp
-imageAlt: Un tout-petit assis sur un parquet sous une chaise, un téléphone à la main
-imageCredit: Charlesdeluvio / Unsplash
+imageAlt: "Illustration de jeux sans écran sur un tapis : cubes en bois empilés, casserole et cuillère en bois, ballon, crayons et dessin, pile de coussins"
 faq:
   - q: "Dessiner sur une tablette, est-ce aussi bien qu'avec des crayons\_?"
     a: Pas tout à fait. Les crayons, la craie et la peinture demandent aux petites mains de saisir, d'appuyer et de contrôler un outil, et font découvrir de vraies matières. Une tablette peut être amusante pour un court moment partagé, mais elle ne muscle pas la main de la même façon. Avant 5 ans, gardez de vrais crayons et du papier à portée de main et proposez-les en premier.
@@ -21,8 +20,9 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: ddb624857b01cc25
-draft: false
+  sourceHash: f71d09155409121b
+draft: true
+draftReason: "Rewritten December 2026 (health and age guidance: WHO 2019 movement guidance, developmental red flags); needs human review of the source and reviewed translations or owner approval of machine translations before publishing"
 legacy:
   wpId: 863
   wpUrl: https://cms.curosee.com/articles/screen-exposure/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/
@@ -54,7 +54,7 @@ Trois heures, cela paraît beaucoup, mais cela s'additionne vite : marcher jusq
 
 Le jeu permet aux jeunes enfants de tout pratiquer à la fois : l'équilibre, la force, le contrôle de la main, les mots et les émotions. Le rapport de l'Académie américaine de pédiatrie (AAP) sur le jeu (2018) explique que jouer avec des adultes et d'autres enfants développe le langage, la réflexion et la maîtrise de soi, et que le jeu partagé aide à réguler le stress de l'enfant.[^2]
 
-Les écrans peuvent prendre la place de ce type de jeu et des échanges, et les chercheurs étudient encore précisément comment l'usage des écrans influence le développement précoce.[^3] C'est pourquoi la plupart des experts veillent d'abord à ce que le jeu, la parole et le sommeil passent en premier. Pour des repères d'écran par âge, voyez notre [calculateur de temps d'écran](/tools/screen-time) et notre article sur [les écrans et les tout-petits](/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants).
+Les écrans peuvent prendre la place de ce type de jeu et des échanges, et les chercheurs étudient encore précisément comment l'usage des écrans influence le développement précoce.[^3] C'est pourquoi l'OMS (2019) fait passer le jeu actif, la lecture et les histoires partagées avec un adulte, ainsi qu'un bon sommeil, avant le temps d'écran chez les moins de 5 ans.[^1] Pour des repères d'écran par âge, voyez notre [calculateur de temps d'écran](/tools/screen-time) et notre article sur [les écrans et les tout-petits](/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants).
 
 ## Quelles sont 12 idées de jeux sans écran pour bébés, tout-petits et enfants d'âge préscolaire ?
 

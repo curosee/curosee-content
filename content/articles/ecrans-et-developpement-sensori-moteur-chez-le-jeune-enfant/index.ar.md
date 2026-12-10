@@ -7,8 +7,7 @@ updated: "2026-12-10"
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/cover.webp
-imageAlt: طفل صغير يجلس على أرضية خشبية تحت كرسي ويمسك هاتفًا
-imageCredit: Charlesdeluvio / Unsplash
+imageAlt: "رسم توضيحي لألعاب بلا شاشات على سجادة: مكعبات خشبية مكدّسة، وقِدر مع ملعقة خشبية، وكرة، وأقلام تلوين مع رسمة، وكومة وسائد"
 faq:
   - q: هل الرسم على جهاز لوحي جيد مثل الرسم بأقلام التلوين؟
     a: ليس تمامًا. أقلام التلوين والطباشير والألوان المائية تتطلب من الأيدي الصغيرة أن تمسك الأداة وتضغط عليها وتتحكم بها، وتمنح الأطفال إحساس المواد الحقيقية. قد يكون الجهاز اللوحي ممتعًا في لحظة قصيرة مشتركة، لكنه لا يقوّي اليد بالطريقة نفسها. لمن هم دون الخامسة، أبقوا أقلام التلوين والورق الحقيقي في متناول اليد واعرضوها أولًا.
@@ -19,8 +18,9 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: ddb624857b01cc25
-draft: false
+  sourceHash: f71d09155409121b
+draft: true
+draftReason: "Rewritten December 2026 (health and age guidance: WHO 2019 movement guidance, developmental red flags); needs human review of the source and reviewed translations or owner approval of machine translations before publishing"
 legacy:
   wpId: 863
   wpUrl: https://cms.curosee.com/articles/screen-exposure/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/
@@ -52,7 +52,7 @@ legacy:
 
 من خلال اللعب يتدرّب الأطفال الصغار على كل شيء في آن واحد: التوازن والقوة والتحكم باليد والكلمات والمشاعر. يشرح تقرير الأكاديمية الأمريكية لطب الأطفال عن اللعب (2018) أن اللعب مع الكبار ومع أطفال آخرين ينمّي اللغة والتفكير وضبط النفس، وأن اللعب المشترك يساعد على تنظيم توتر الأطفال.[^2]
 
-قد تحلّ الشاشات محلّ هذا النوع من اللعب ومحلّ الحديث، وما زال الباحثون يدرسون كيف يؤثّر استخدام الشاشات بالضبط في النمو المبكر.[^3] لهذا يركّز معظم الخبراء على أن يأتي اللعب والحديث والنوم أولًا. وللإرشادات حول الشاشات بحسب العمر، اطّلعوا على [حاسبة وقت الشاشة](/tools/screen-time) ومقالنا عن [الشاشات والأطفال الصغار](/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants).
+قد تحلّ الشاشات محلّ هذا النوع من اللعب ومحلّ الحديث، وما زال الباحثون يدرسون كيف يؤثّر استخدام الشاشات بالضبط في النمو المبكر.[^3] لهذا تقدّم منظمة الصحة العالمية (2019) اللعب النشط والقراءة ورواية القصص مع شخص بالغ والنوم الجيد على وقت الشاشة للأطفال دون الخامسة.[^1] وللإرشادات حول الشاشات بحسب العمر، اطّلعوا على [حاسبة وقت الشاشة](/tools/screen-time) ومقالنا عن [الشاشات والأطفال الصغار](/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants).
 
 ## ما 12 فكرة لعب بلا شاشات للرضّع والأطفال الصغار وأطفال ما قبل المدرسة؟
 

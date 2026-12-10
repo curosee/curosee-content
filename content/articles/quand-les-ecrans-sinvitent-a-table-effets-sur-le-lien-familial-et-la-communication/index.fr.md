@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 578963175679db7f
+  sourceHash: de0886350784e623
 draft: false
 legacy:
   wpId: 973
@@ -82,7 +82,7 @@ Les ados ont souvent des activités, des devoirs et des amis, et les parents peu
 
 ## Le petit-déjeuner compte-t-il comme repas en famille ?
 
-Oui. Dans la méta-analyse de 2018, le type de repas (petit-déjeuner, déjeuner ou dîner) ne changeait pas le lien entre repas en famille et qualité de l'alimentation.[^2] Si les soirées sont compliquées, un petit-déjeuner de 10 minutes ensemble et sans écran est un excellent début.
+Oui. Dans la méta-analyse de 2018, le type de repas (petit-déjeuner, déjeuner ou dîner) ne changeait pas les liens entre repas en famille et consommation d'aliments sains, consommation d'aliments peu sains ou poids.[^2] Si les soirées sont compliquées, un petit-déjeuner de 10 minutes ensemble et sans écran est un excellent début.
 
 Pour inscrire les repas sans écran dans vos règles familiales, essayez notre [outil de plan média](/tools/media-plan).
 

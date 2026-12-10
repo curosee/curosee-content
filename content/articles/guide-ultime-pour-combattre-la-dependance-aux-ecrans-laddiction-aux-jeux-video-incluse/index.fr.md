@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: a29bdb77ee778d94
+  sourceHash: 90d6bd97e06fcdc1
 draft: true
 draftReason: Rewritten December 2026 (YMYL, gaming disorder); needs human review or owner approval of machine translations before publishing
 legacy:
@@ -33,7 +33,7 @@ Le jeu vidéo devient un problème quand il prend toute la place, pas quand les 
 
 - La plupart des enfants qui jouent aux jeux vidéo, même beaucoup, n'ont pas de problème avec le jeu.
 - Le trouble du jeu vidéo est un diagnostic posé par un professionnel. Il concerne la perte de contrôle et les dégâts sur la vie quotidienne, pas seulement le nombre d'heures.
-- Les études estiment qu'environ 2 à 3 % des joueurs remplissent les critères, mais les estimations varient beaucoup selon la façon de mesurer.
+- Les études estiment qu'environ 2 à 3 % des personnes étudiées remplissent les critères, mais les estimations varient beaucoup selon la façon de mesurer.
 - Les jeux peuvent apporter de vrais bénéfices : résolution de problèmes, persévérance, plaisir et amitié.
 - Les limites fonctionnent mieux quand elles suivent la structure des jeux, comme les parties et les niveaux, plutôt que les minutes.
 
@@ -45,7 +45,7 @@ Partir de ce que votre enfant aime facilite toutes les autres conversations. Dem
 
 ## Quand le jeu vidéo devient-il un problème ?
 
-L'OMS a inscrit le trouble du jeu vidéo dans sa Classification internationale des maladies (CIM-11). Elle décrit un ensemble de comportements en trois parties :[^1]
+L'OMS a inscrit le trouble du jeu vidéo dans sa Classification internationale des maladies (CIM-11). Elle décrit un ensemble de comportements en trois parties :[^1]
 
 1. **Perte de contrôle :** avoir beaucoup de mal à arrêter ou à limiter le jeu.
 2. **Priorité croissante :** le jeu passe avant les autres centres d'intérêt et les activités quotidiennes.

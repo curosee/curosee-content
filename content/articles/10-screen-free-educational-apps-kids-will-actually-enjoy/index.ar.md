@@ -16,7 +16,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: e05e7a4004d41386
+  sourceHash: 4822091715dddbe7
 draft: false
 legacy:
   wpId: 1114
@@ -104,7 +104,7 @@ legacy:
 - **كرّروا الأنشطة المفضّلة.** يحب الأطفال تكرار الشيء نفسه، ويتعلّمون شيئًا جديدًا في كل مرة.
 - **اربطوها بوقت الشاشة.** نشاط قصير بعد برنامج عادة سهلة البناء.
 
-الملل أيضًا جزء من العملية. قليل من الوقت الحرّ كثيرًا ما يولّد أفضل الأفكار، كما نشرح في مقالنا عن [فترات الاستراحة من الشاشات لدى الأطفال](/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents). وللأصغر سنًّا، اطّلعوا على [أفكار اللعب بلا شاشات للأطفال دون الخامسة](/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant). تريدون تحدّيًا للأسرة كلها؟ جرّبوا [تحدّي الأيام بلا شاشات](/tools/detox-challenge).
+الملل أيضًا جزء من العملية. قليل من الوقت الحرّ كثيرًا ما يولّد أفضل الأفكار، كما نشرح في مقالنا عن [فترات الاستراحة من الشاشات لدى الأطفال](/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents). تريدون تحدّيًا للأسرة كلها؟ جرّبوا [تحدّي الأيام بلا شاشات](/tools/detox-challenge).
 
 **السلامة:** راقبوا دائمًا اللعب بالماء، وأبعدوا الأشياء الصغيرة مثل القطع النقدية عن الأطفال دون 3 سنوات.
 

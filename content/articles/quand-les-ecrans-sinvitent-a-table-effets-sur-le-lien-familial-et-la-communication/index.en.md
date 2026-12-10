@@ -81,7 +81,7 @@ Teens often have clubs, homework and friends, and parents may work late or in sh
 
 ## Does breakfast count as a family meal?
 
-Yes. In the 2018 meta-analysis, the type of meal (breakfast, lunch or dinner) did not change the link between family meals and diet quality.[^2] If evenings are hard, a 10-minute screen-free breakfast together is a great start.
+Yes. In the 2018 meta-analysis, the type of meal (breakfast, lunch or dinner) did not change how family meals were linked to eating more healthy food, eating less unhealthy food or body weight.[^2] If evenings are hard, a 10-minute screen-free breakfast together is a great start.
 
 To write screen-free meals into your family rules, try our [media plan tool](/tools/media-plan).
 

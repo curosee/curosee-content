@@ -7,8 +7,7 @@ updated: "2026-12-10"
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/cover.webp
-imageAlt: Un niño pequeño sentado en un suelo de madera bajo una silla, con un móvil en la mano
-imageCredit: Charlesdeluvio / Unsplash
+imageAlt: "Ilustración de juegos sin pantallas sobre una alfombra: bloques de madera apilados, una olla con una cuchara de madera, una pelota, ceras con un dibujo y una pila de cojines"
 faq:
   - q: ¿Dibujar en una tableta es igual de bueno que con ceras?
     a: No del todo. Las ceras, la tiza y la pintura piden a las manos pequeñas agarrar, presionar y controlar una herramienta, y les dan la sensación de materiales reales. Una tableta puede ser divertida en un momento corto y compartido, pero no fortalece la mano de la misma manera. Antes de los 5 años, ten ceras y papel de verdad a mano y ofrécelos primero.
@@ -21,8 +20,9 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: ddb624857b01cc25
-draft: false
+  sourceHash: f71d09155409121b
+draft: true
+draftReason: "Rewritten December 2026 (health and age guidance: WHO 2019 movement guidance, developmental red flags); needs human review of the source and reviewed translations or owner approval of machine translations before publishing"
 legacy:
   wpId: 863
   wpUrl: https://cms.curosee.com/articles/screen-exposure/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/
@@ -54,7 +54,7 @@ Tres horas parecen muchas, pero se suman rápido: ir andando a la tienda, bailar
 
 Jugando, los niños pequeños practican todo a la vez: equilibrio, fuerza, control de la mano, palabras y emociones. El informe de la Academia Estadounidense de Pediatría (AAP) sobre el juego (2018) explica que jugar con adultos y otros niños desarrolla el lenguaje, el pensamiento y el autocontrol, y que el juego compartido ayuda a regular el estrés de los niños.[^2]
 
-Las pantallas pueden ocupar el lugar de este tipo de juego y de la conversación, y los investigadores todavía estudian cómo afecta exactamente su uso al desarrollo temprano.[^3] Por eso la mayoría de los expertos se centran en que el juego, la conversación y el sueño vayan primero. Para pautas de pantallas por edad, consulta nuestra [calculadora de tiempo de pantalla](/tools/screen-time) y nuestro artículo sobre [pantallas y niños pequeños](/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants).
+Las pantallas pueden ocupar el lugar de este tipo de juego y de la conversación, y los investigadores todavía estudian cómo afecta exactamente su uso al desarrollo temprano.[^3] Por eso la OMS (2019) antepone el juego activo, la lectura y los cuentos con un adulto, y un buen sueño, al tiempo de pantalla en los menores de 5 años.[^1] Para pautas de pantallas por edad, consulta nuestra [calculadora de tiempo de pantalla](/tools/screen-time) y nuestro artículo sobre [pantallas y niños pequeños](/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants).
 
 ## ¿Qué 12 ideas de juego sin pantallas hay para bebés, niños pequeños y preescolares?
 

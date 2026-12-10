@@ -23,7 +23,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 02a9d3c1d74d037b
+  sourceHash: 38036d741f3d674a
 draft: false
 legacy:
   wpId: 707
@@ -60,7 +60,7 @@ Todo plan necesita responder a estas cinco preguntas. Que cada respuesta sea cor
 
 ## ¿De verdad ayuda hablar de las pantallas?
 
-Sí, un poco, y suma con el tiempo. Un metaanálisis de 57 estudios publicado en 2016 analizó tres cosas que hacen los padres: poner límites, hablar con los hijos sobre los medios y simplemente ver juntos.[^5] Poner límites se asoció con resultados algo mejores en general. Hablar de lo que ven se asoció con menos agresividad y menos conductas de riesgo. Ver juntos sin hablar no se asoció con mejores resultados.
+Sí, un poco, y suma con el tiempo. Un metaanálisis de 57 estudios publicado en 2016 analizó tres cosas que hacen los padres: poner límites, hablar con los hijos sobre los medios y simplemente ver juntos.[^5] Poner límites se asoció con resultados algo mejores en general. Hablar de lo que ven se asoció con menos agresividad y menos conductas de riesgo. Ver juntos sin hablar no se asoció con mejores resultados, sino con resultados algo peores.
 
 En la práctica, normas y conversación funcionan mejor de la mano. Pregunta qué les gusta de un juego, qué intenta vender un anuncio o cómo les hizo sentir un vídeo.
 
@@ -121,7 +121,7 @@ Imprime el Acuerdo familiar de medios, o una versión en blanco para rellenar a 
 
 [^2]: American Academy of Pediatrics (2026). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 
-[^3]: American Academy of Pediatrics. Media and Children, con el Family Media Plan. https://www.aap.org/en/patient-care/media-and-children/ (herramienta: https://www.healthychildren.org/MediaUsePlan)
+[^3]: American Academy of Pediatrics. Media and Children, con el Family Media Plan. https://www.aap.org/en/patient-care/media-and-children/ (herramienta: https://www.healthychildren.org/English/fmp/Pages/MediaPlan.aspx)
 
 [^4]: American Academy of Pediatrics. The 5 Cs of Media Use. https://www.aap.org/5cs
 

@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: a29bdb77ee778d94
+  sourceHash: 90d6bd97e06fcdc1
 draft: true
 draftReason: Rewritten December 2026 (YMYL, gaming disorder); needs human review or owner approval of machine translations before publishing
 legacy:
@@ -33,7 +33,7 @@ Los videojuegos se convierten en un problema cuando lo ocupan todo, no solo cuan
 
 - La mayoría de los niños que juegan a videojuegos, incluso mucho, no tienen un problema con el juego.
 - El trastorno por videojuegos es un diagnóstico que hace un profesional. Se trata de pérdida de control y de daño en la vida diaria, no solo de horas.
-- Los estudios estiman que alrededor del 2 al 3 % de los jugadores cumple los criterios, pero las cifras varían mucho según cómo se mida.
+- Los estudios estiman que alrededor del 2 al 3 % de las personas estudiadas cumple los criterios, pero las cifras varían mucho según cómo se mida.
 - Los juegos pueden aportar beneficios reales: resolver problemas, perseverar, divertirse y hacer amigos.
 - Los límites funcionan mejor cuando se ajustan a cómo están hechos los juegos, como partidas y niveles, en lugar de minutos.
 
