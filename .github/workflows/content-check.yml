@@ -1,0 +1,39 @@
+name: Content check
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: content-check-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  content-check:
+    name: content:check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - run: npm ci --no-audit --no-fund
+
+      - name: Tooling tests
+        run: npm test
+
+      - name: JSON schemas up to date
+        run: npm run schema:build -- --check
+
+      - name: Validate content (schema, locales, links, images, media budget, residue)
+        run: npm run content:check

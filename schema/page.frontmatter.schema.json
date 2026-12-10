@@ -1,0 +1,126 @@
+{
+  "$id": "https://github.com/curosee/curosee-content/schema/page.frontmatter.schema.json",
+  "description": "Frontmatter of content/pages/<key>/index.<locale>.md",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "translationKey": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300
+    },
+    "updated": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "image": {
+      "type": "string",
+      "pattern": "^\\/media\\/[a-z0-9][a-z0-9/_.-]*\\.(webp|avif|jpe?g|png|svg|gif)$"
+    },
+    "imageAlt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "seo": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 70
+        },
+        "noindex": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "sourceLocale": {
+      "type": "string",
+      "enum": [
+        "en",
+        "fr",
+        "es",
+        "ar",
+        "fa"
+      ]
+    },
+    "translation": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "source",
+            "machine",
+            "reviewed"
+          ]
+        },
+        "sourceHash": {
+          "description": "Hash of the source-locale body this translation was made from (scripts/lib/hash.mjs)",
+          "type": "string",
+          "pattern": "^[0-9a-f]{16}$"
+        },
+        "reviewedBy": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "status"
+      ],
+      "additionalProperties": false
+    },
+    "draft": {
+      "type": "boolean"
+    },
+    "draftReason": {
+      "description": "Why the entry is a draft (required by content:check when draft is true)",
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^\\/[^\\s]*$"
+      }
+    },
+    "legacy": {
+      "type": "object",
+      "properties": {
+        "wpId": {
+          "type": "integer",
+          "exclusiveMinimum": 0,
+          "maximum": 9007199254740991
+        },
+        "wpSlug": {
+          "type": "string",
+          "minLength": 1
+        },
+        "wpUrl": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "translationKey",
+    "title",
+    "description",
+    "sourceLocale",
+    "translation"
+  ],
+  "additionalProperties": false
+}

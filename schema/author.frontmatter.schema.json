@@ -1,0 +1,84 @@
+{
+  "$id": "https://github.com/curosee/curosee-content/schema/author.frontmatter.schema.json",
+  "description": "Frontmatter of content/authors/<key>/index.<locale>.md",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "translationKey": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "role": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "image": {
+      "type": "string",
+      "pattern": "^\\/media\\/[a-z0-9][a-z0-9/_.-]*\\.(webp|avif|jpe?g|png|svg|gif)$"
+    },
+    "sameAs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "sourceLocale": {
+      "type": "string",
+      "enum": [
+        "en",
+        "fr",
+        "es",
+        "ar",
+        "fa"
+      ]
+    },
+    "translation": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "source",
+            "machine",
+            "reviewed"
+          ]
+        },
+        "sourceHash": {
+          "description": "Hash of the source-locale body this translation was made from (scripts/lib/hash.mjs)",
+          "type": "string",
+          "pattern": "^[0-9a-f]{16}$"
+        },
+        "reviewedBy": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "status"
+      ],
+      "additionalProperties": false
+    },
+    "draft": {
+      "type": "boolean"
+    },
+    "draftReason": {
+      "description": "Why the entry is a draft (required by content:check when draft is true)",
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "translationKey",
+    "name",
+    "sourceLocale",
+    "translation"
+  ],
+  "additionalProperties": false
+}

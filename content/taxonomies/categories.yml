@@ -1,0 +1,50 @@
+# Article categories: key -> label per locale. Articles reference the key in frontmatter "category".
+screen-exposure:
+  labels:
+    en: Screen exposure
+    fr: Exposition aux écrans
+    es: Exposición a las pantallas
+    ar: التعرض للشاشات
+    fa: مواجهه با صفحه‌نمایش
+  legacyWpIds:
+    - 25
+    - 53
+    - 58
+parental-education:
+  labels:
+    en: Parenting
+    fr: Éducation parentale
+    es: Educación parental
+    ar: التربية الوالدية
+    fa: فرزندپروری
+  legacyWpIds:
+    - 27
+    - 59
+research-findings:
+  labels:
+    en: Research findings
+    fr: Études scientifiques
+    es: Hallazgos científicos
+    ar: نتائج الأبحاث
+    fa: یافته‌های پژوهشی
+  legacyWpIds:
+    - 29
+    - 64
+screen-time-alternatives:
+  labels:
+    en: Screen-free alternatives
+    fr: Alternatives aux écrans
+    es: Alternativas a las pantallas
+    ar: بدائل الشاشات
+    fa: جایگزین‌های صفحه‌نمایش
+  legacyWpIds:
+    - 26
+workshops:
+  labels:
+    en: Workshops
+    fr: Ateliers
+    es: Talleres
+    ar: ورش العمل
+    fa: کارگاه‌ها
+  legacyWpIds:
+    - 28
