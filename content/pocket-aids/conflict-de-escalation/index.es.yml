@@ -8,7 +8,7 @@ updated: "2026-12-10"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "aa983a62a09bdd70"
+  sourceHash: "9ff18274f997485e"
 cards:
   - id: p3-01
     icon: sticker-leaf
@@ -33,13 +33,13 @@ cards:
     ageBands: ["10-12", "13-17"]
     title: "Un descanso"
     front: "Hagamos una pausa y hablemos en veinte minutos. Yo voy a buscarte."
-    back: "Vayan a habitaciones distintas o sal a caminar un poco. Pon un temporizador de cocina y cumple: vuelve, aunque solo sea para saludar."
+    back: "Vayan a cuartos distintos o salgan a caminar. Pon un temporizador y cumple: vuelve, aunque solo sea para saludar."
   - id: p3-05
     icon: sticker-rainbow
     ageBands: ["3-5", "6-9", "10-12"]
     title: "A salvo"
     front: "Puedes enojarte todo lo que necesites. No voy a dejar que nadie se lastime."
-    back: "Aparta lo que pueda romperse y quédate cerca. Ofrece un cojín para apretar. Si el enojo termina a menudo en golpes, consulta a su médico."
+    back: "Aparta lo frágil y quédate cerca. Dale un cojín para apretar. Si el enojo suele acabar en golpes, consulta a su médico."
   - id: p3-06
     icon: glyph-talk
     ageBands: ["10-12", "13-17"]
@@ -51,10 +51,10 @@ cards:
     ageBands: ["10-12", "13-17"]
     title: "Mañana, con calma"
     front: "Esto es importante y no lo vamos a resolver esta noche. Hablemos mañana, con más descanso."
-    back: "Elige para mañana un momento agradable, como el desayuno o un paseo. Escríbelo en una nota y pégala en el refrigerador."
+    back: "Elige para mañana un momento y un lugar agradables, como el desayuno o un paseo. Anótalo y pégalo en el refrigerador."
   - id: p3-08
     icon: sticker-sun
     ageBands: ["3-5", "6-9", "10-12", "13-17"]
     title: "Hacer las paces"
     front: "Perdón por gritar. Me importas más que cualquier regla sobre pantallas."
-    back: "Discúlpate solo por tu parte, sin “pero”. Después hagan algo pequeño juntos, como preparar una merienda o mirar el cielo."
+    back: "Discúlpate solo por tu parte, sin “pero”. Después compartan algo pequeño, como una merienda o mirar el cielo."

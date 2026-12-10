@@ -27,19 +27,19 @@ cards:
     ageBands: ["13-17", "adults"]
     title: "Une seule page"
     front: "Lisez une page. Une seule. Puis arrêtez, ou continuez."
-    back: "Laissez un livre ou un magazine à la place habituelle de votre téléphone, sur le canapé ou près du lit. Prenez-le en premier."
+    back: "Laissez un livre ou un magazine à la place habituelle du téléphone, sur le canapé ou près du lit. Prenez-le d’abord."
   - id: s3-04
     icon: glyph-music
     ageBands: ["13-17", "adults"]
     title: "Pause chanson"
     front: "Une chanson, zéro écran. Écoutez ou dansez."
-    back: "Lancez une chanson, retournez le téléphone et suivez un seul instrument jusqu’à la fin. Ou fredonnez-la vous-même en bougeant."
+    back: "Lancez une chanson, retournez le téléphone, suivez un seul instrument jusqu’au bout. Ou fredonnez-la en bougeant."
   - id: s3-05
     icon: glyph-plant
     ageBands: ["13-17", "adults"]
     title: "Une minute verte"
     front: "Allez dire bonjour à quelque chose de vert."
-    back: "Arrosez une plante, touchez une feuille ou regardez un arbre par la fenêtre pendant une minute. Repérez un nouveau détail."
+    back: "Arrosez une plante, touchez une feuille ou regardez un arbre par la fenêtre une minute. Repérez un nouveau détail."
   - id: s3-06
     icon: glyph-ball
     ageBands: ["13-17", "adults"]
@@ -51,10 +51,10 @@ cards:
     ageBands: ["13-17", "adults"]
     title: "Un vrai bonjour"
     front: "Envie de compagnie ? Dites bonjour à quelqu’un que vous connaissez."
-    back: "Demandez-lui : « Comment se passe ta journée ? » Personne en vue ? Écrivez deux lignes sur un papier, à offrir plus tard."
+    back: "Demandez-lui : « Comment se passe ta journée ? » Personne en vue ? Écrivez-lui deux lignes, à offrir plus tard."
   - id: s3-08
     icon: glyph-sleep
     ageBands: ["13-17", "adults"]
     title: "Clore la journée"
     front: "La journée est finie. Mon téléphone se repose, et moi aussi."
-    back: "Branchez le téléphone hors de la chambre. Sur un papier, notez la première tâche de demain et un bon moment d’aujourd’hui."
+    back: "Chargez le téléphone hors de la chambre. Sur un papier, notez la première tâche de demain et un bon moment du jour."

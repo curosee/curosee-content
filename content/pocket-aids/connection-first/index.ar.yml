@@ -8,14 +8,14 @@ updated: "2026-12-10"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "e8ab0d493d9cb574"
+  sourceHash: "eba4195adb9d66bf"
 cards:
   - id: p5-01
     icon: glyph-ball
     ageBands: ["3-5", "6-9"]
     title: "عشر دقائق على طريقتك"
     front: "لعشر دقائق، اللعبة من اختيارك وأنا معك."
-    back: "اتركوا هواتفكم في غرفة أخرى واضبطوا مؤقّت المطبخ. اتبعوا طفلكم: لا تعليم ولا تصحيح، لعبٌ فقط."
+    back: "اتركوا هواتفكم في غرفة أخرى واضبطوا مؤقّتًا. اتبعوا طفلكم: لا تعليم ولا تصحيح، لعبٌ فقط."
   - id: p5-02
     icon: glyph-board-game
     ageBands: ["6-9", "10-12", "13-17"]

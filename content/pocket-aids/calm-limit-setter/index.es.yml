@@ -8,7 +8,7 @@ updated: "2026-12-10"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "f4f77b3b8b7f8f07"
+  sourceHash: "a5d2c36855f21e11"
 cards:
   - id: p1-01
     icon: glyph-phone-basket
@@ -21,7 +21,7 @@ cards:
     ageBands: ["3-5", "6-9", "10-12"]
     title: "Cinco minutos más"
     front: "Cinco minutos más y paramos. Muéstrame tu parte favorita antes de apagar."
-    back: "Avisa en persona, no desde otra habitación. Pasa el último minuto a su lado y haz una pregunta sobre el juego o el video."
+    back: "Avisa en persona, no desde otra habitación. Quédate a su lado el último minuto y pregunta por el juego o el video."
   - id: p1-03
     icon: sticker-heart
     ageBands: ["6-9", "10-12", "13-17"]
@@ -33,13 +33,13 @@ cards:
     ageBands: ["6-9", "10-12"]
     title: "Hoy no"
     front: "No digo nunca. Digo hoy no. Busquemos un momento que nos venga bien a los dos."
-    back: "Anota con tu hijo el próximo momento de pantalla en el calendario familiar. Con una fecha clara, un “no” se acepta mejor."
+    back: "Anota con tu hijo el próximo rato de pantalla en el calendario familiar. Con una fecha clara, un “no” se acepta mejor."
   - id: p1-05
     icon: glyph-dinner
     ageBands: ["3-5", "6-9", "10-12", "13-17"]
     title: "La cena es nuestra"
     front: "La cena es nuestro momento. Todos los teléfonos descansan en la cesta, el mío también."
-    back: "Pon una cesta o un tazón junto a la mesa y deja ahí tu teléfono primero. Luego pregunta a cada persona por su mejor momento del día."
+    back: "Pon una cesta o un tazón junto a la mesa y deja tu teléfono primero. Luego pregunta a cada uno su mejor momento del día."
   - id: p1-06
     icon: glyph-sleep
     ageBands: ["6-9", "10-12", "13-17"]
@@ -57,4 +57,4 @@ cards:
     ageBands: ["3-5", "6-9", "10-12", "13-17"]
     title: "Sigo aquí"
     front: "Sé que te molesta, y es normal. El límite no cambia, y yo estoy aquí contigo."
-    back: "Quédate cerca, sin añadir palabras ni reglas nuevas. Cuando pase la tormenta, ofrece un abrazo, un vaso de agua o un paseo corto."
+    back: "Quédate cerca, sin más palabras ni reglas. Cuando pase la tormenta, ofrece un abrazo, un vaso de agua o un paseo corto."

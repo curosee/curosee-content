@@ -8,7 +8,7 @@ updated: "2026-12-10"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "ab2da75b99451d89"
+  sourceHash: "3070fbf51e3c8600"
 cards:
   - id: s1-01
     icon: sticker-leaf
@@ -33,7 +33,7 @@ cards:
     ageBands: ["13-17", "adults"]
     title: "Como una ola"
     front: "Las ganas son como una ola: suben, llegan a lo más alto y pasan. Puedo flotar."
-    back: "Dibuja una ola en el aire con el dedo: inhala cuando sube, exhala cuando baja. Repite hasta que las ganas sean más pequeñas."
+    back: "Dibuja una ola en el aire con el dedo: inhala cuando sube, exhala cuando baja. Repite hasta que las ganas bajen."
   - id: s1-05
     icon: glyph-walk
     ageBands: ["13-17", "adults"]
@@ -45,7 +45,7 @@ cards:
     ageBands: ["13-17", "adults"]
     title: "Poner distancia"
     front: "Si está lejos, es más fácil soltarlo."
-    back: "Guarda el teléfono en otra habitación, un cajón o una bolsa durante diez minutos. Cuéntaselo a alguien, para tener apoyo."
+    back: "Guarda el teléfono en otra habitación, un cajón o una bolsa por diez minutos. Cuéntaselo a alguien, para tener apoyo."
   - id: s1-07
     icon: glyph-puzzle
     ageBands: ["13-17", "adults"]
@@ -57,4 +57,4 @@ cards:
     ageBands: ["13-17", "adults"]
     title: "Volver a empezar"
     front: "Tuve un tropiezo. Es humano. Puedo empezar de nuevo ahora mismo."
-    back: "Deja el teléfono y bebe un vaso de agua, sin regañarte. Si a menudo sientes que no lo controlas, habla con alguien de confianza o un profesional."
+    back: "Déjalo, bebe un poco de agua, sin culparte. Si a menudo se te escapa, habla con alguien de confianza o un profesional."

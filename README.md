@@ -87,6 +87,8 @@ legacy: { wpId: 10, wpUrl: … } # migration provenance
 Printable card sets (printables PR-15): `content/pocket-aids/<key>/index.<locale>.yml`, one YAML file per locale, every
 locale required (a deck prints as a whole, there is no English fallback). Schema: `pocketAidSetSchema` in
 `scripts/lib/pocket-aids.mjs` (JSON Schema copy: `schema/pocket-aid-set.schema.json`).
+The app (printables, TASK-038) reads these YAML files directly; there is no generated data file. Each card side
+(`front`, `back`) is at most 120 characters so body text stays at 12 pt or more on a 95 × 65 mm card in every locale.
 
 ```yaml
 translationKey: calm-limit-setter # == folder name
@@ -105,7 +107,7 @@ cards:                            # exactly 8 (one A4 or Letter sheet, 2 × 4)
     ageBands: ["3-5", "6-9"]      # 3-5 | 6-9 | 10-12 | 13-17 | adults (age of the child, holder or loved one)
     title: "Time’s up"            # ≤ 30 characters
     front: "…"                    # what to say or notice, ≤ 120 characters
-    back: "…"                     # one concrete action, ≤ 220 characters
+    back: "…"                     # one concrete action, ≤ 120 characters
 ```
 
 - All text is one line of plain text (no Markdown, HTML, links or line breaks); it is printed as is.

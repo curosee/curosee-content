@@ -8,14 +8,14 @@ updated: "2026-12-10"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "6dd8bb76fb497cb7"
+  sourceHash: "df4090acafb784cd"
 cards:
   - id: h1-01
     icon: sticker-heart
     ageBands: ["13-17", "adults"]
     title: "Empezar con cariño"
     front: "Extraño pasar tiempo contigo. ¿Tomamos un café o un té esta semana?"
-    back: "Elige un momento tranquilo, lejos de cualquier discusión. Propón algo sencillo, sin mencionar las pantallas en la primera frase."
+    back: "Elige un momento tranquilo, sin discusiones. Propón algo sencillo, sin mencionar las pantallas en la primera frase."
   - id: h1-02
     icon: glyph-talk
     ageBands: ["13-17", "adults"]
@@ -33,7 +33,7 @@ cards:
     ageBands: ["13-17", "adults"]
     title: "Lo que te aporta"
     front: "¿Qué es lo que más te gusta de eso? Me gustaría entender."
-    back: "Busca la necesidad detrás de la pantalla: descansar, estar con amigos, sentirse capaz. Luego repite con tus palabras lo que oíste."
+    back: "Busca la necesidad detrás de la pantalla: descanso, amigos, sentirse capaz. Luego repite con tus palabras lo que oíste."
   - id: h1-05
     icon: sticker-star
     ageBands: ["13-17", "adults"]
@@ -45,13 +45,13 @@ cards:
     ageBands: ["13-17", "adults"]
     title: "A mí también"
     front: "A mí también me cuesta dejar el teléfono. ¿Probamos algo juntos?"
-    back: "Propón un pequeño plan compartido para esta semana, como una comida sin teléfonos o un paseo por la tarde. Y cumple tu parte."
+    back: "Propón un plan compartido esta semana, como una comida sin teléfonos o un paseo por la tarde. Y cumple tu parte."
   - id: h1-07
     icon: sticker-rainbow
     ageBands: ["13-17", "adults"]
     title: "Ofrecer ayuda"
     front: "No tienes que resolver esto sin ayuda. ¿Buscamos apoyo juntos?"
-    back: "Ofrece un paso concreto, como buscar un médico o un psicólogo. Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país."
+    back: "Ofrece un paso, como buscar un médico o un psicólogo. Si hay peligro inmediato, llama al número de emergencias local."
   - id: h1-08
     icon: sticker-sun
     ageBands: ["13-17", "adults"]

@@ -79,7 +79,7 @@ test('a repository without pocket aids is fine', async () => {
 /** @type {[string, (sets: any) => void, RegExp][]} */
 const failures = [
   ['front over 120 characters', (s) => (s.en.cards[0].front = 'a'.repeat(121)), /index\.en\.yml: cards\.0\.front: .*120/],
-  ['back over 220 characters', (s) => (s.fr.cards[7].back = 'a'.repeat(221)), /index\.fr\.yml: cards\.7\.back: .*220/],
+  ['back over 120 characters', (s) => (s.fr.cards[7].back = 'a'.repeat(121)), /index\.fr\.yml: cards\.7\.back: .*120/],
   ['seven cards', (s) => s.es.cards.pop(), /index\.es\.yml: cards: /],
   ['unknown key on a card', (s) => (s.en.cards[0].note = 'x'), /cards\.0: Unrecognized key/],
   ['unknown icon', (s) => LOCALES.forEach((l) => (s[l].cards[0].icon = 'glyph-dragon')), /cards\.0\.icon/],

@@ -32,13 +32,13 @@ cards:
     ageBands: ["10-12", "13-17"]
     title: "Take a break"
     front: "Let’s take a break and talk again in twenty minutes. I’ll come and find you."
-    back: "Go to separate rooms or take a short walk. Set a kitchen timer, then keep your word: go back, even if it’s only to say hello."
+    back: "Go to separate rooms or take a short walk. Set a timer, then keep your word: go back, even just to say hello."
   - id: p3-05
     icon: sticker-rainbow
     ageBands: ["3-5", "6-9", "10-12"]
     title: "Everyone safe"
     front: "You can be as angry as you need. I won’t let anyone get hurt."
-    back: "Move breakable things away and stay close. Offer a pillow to squeeze. If anger often leads to hitting, ask your doctor for support."
+    back: "Move breakables away and stay close. Offer a pillow to squeeze. If anger often leads to hitting, talk to your doctor."
   - id: p3-06
     icon: glyph-talk
     ageBands: ["10-12", "13-17"]
@@ -50,10 +50,10 @@ cards:
     ageBands: ["10-12", "13-17"]
     title: "Tomorrow is fine"
     front: "This matters, and we won’t solve it tonight. Let’s talk tomorrow, when we’re both rested."
-    back: "Choose a pleasant time and place for tomorrow, such as breakfast or a walk. Write it on a note and stick it on the fridge."
+    back: "Pick a pleasant time and place for tomorrow, like breakfast or a walk. Write it on a note and stick it on the fridge."
   - id: p3-08
     icon: sticker-sun
     ageBands: ["3-5", "6-9", "10-12", "13-17"]
     title: "Make up"
     front: "I’m sorry I shouted. You matter more to me than any rule about screens."
-    back: "Say sorry for your part only, with no “but”. Then do one small thing together, such as making a snack or watching the sky."
+    back: "Say sorry for your part only, with no “but”. Then share one small thing, like making a snack or watching the sky."

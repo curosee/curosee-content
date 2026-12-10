@@ -14,7 +14,7 @@ cards:
     ageBands: ["3-5", "6-9"]
     title: "Ten minutes, your way"
     front: "For ten minutes, you choose the game and I’ll follow."
-    back: "Leave your phone in another room and set a kitchen timer. Follow your child’s lead: no teaching, no correcting, just play."
+    back: "Leave your phone in another room and set a timer. Follow your child’s lead: no teaching, no correcting, just play."
   - id: p5-02
     icon: glyph-board-game
     ageBands: ["6-9", "10-12", "13-17"]

@@ -8,14 +8,14 @@ updated: "2026-12-10"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "6dd8bb76fb497cb7"
+  sourceHash: "df4090acafb784cd"
 cards:
   - id: h1-01
     icon: sticker-heart
     ageBands: ["13-17", "adults"]
     title: "Commencer par le lien"
     front: "Nos moments ensemble me manquent. On prend un café ou un thé cette semaine ?"
-    back: "Choisissez un moment calme, loin de toute dispute. Proposez quelque chose de simple, sans parler d’écrans dans la première phrase."
+    back: "Choisissez un moment calme, loin des disputes. Proposez une chose simple, sans parler d’écrans dès la première phrase."
   - id: h1-02
     icon: glyph-talk
     ageBands: ["13-17", "adults"]
@@ -27,34 +27,34 @@ cards:
     ageBands: ["13-17", "adults"]
     title: "Ce que j’ai remarqué"
     front: "Je te sens avec moins d’énergie ces temps-ci. Comment ça va, vraiment ?"
-    back: "Parlez d’une seule chose que vous avez vue, sans « toujours » ni « jamais ». Puis gardez le silence et comptez jusqu’à dix dans votre tête."
+    back: "Parlez d’une seule chose vue, sans « toujours » ni « jamais ». Puis taisez-vous et comptez jusqu’à dix dans votre tête."
   - id: h1-04
     icon: glyph-board-game
     ageBands: ["13-17", "adults"]
     title: "Ce que ça t’apporte"
     front: "Qu’est-ce qui te plaît le plus là-dedans ? J’aimerais comprendre."
-    back: "Cherchez le besoin derrière l’écran : se reposer, voir des amis, réussir quelque chose. Puis redites avec vos mots ce que vous avez entendu."
+    back: "Cherchez le besoin derrière l’écran : repos, amis, se sentir capable. Puis reformulez ce que vous avez entendu."
   - id: h1-05
     icon: sticker-star
     ageBands: ["13-17", "adults"]
     title: "De zéro à dix"
     front: "De 0 à 10, à quel point ton temps d’écran te convient-il ?"
-    back: "Dites merci pour la réponse, puis demandez : « Qu’est-ce qui ajouterait un point ? » Laissez la personne chercher, sans donner de conseils."
+    back: "Dites merci, puis demandez : « Qu’est-ce qui ajouterait un point ? » Laissez chercher, sans donner de conseils."
   - id: h1-06
     icon: glyph-phone-basket
     ageBands: ["13-17", "adults"]
     title: "Moi aussi"
     front: "Moi aussi, j’ai du mal à poser mon téléphone. On essaie quelque chose ensemble ?"
-    back: "Proposez un petit projet commun cette semaine, comme un repas sans téléphone ou une marche le soir. Puis tenez votre part."
+    back: "Proposez un petit projet commun cette semaine : un repas sans téléphone ou une marche le soir. Et tenez votre part."
   - id: h1-07
     icon: sticker-rainbow
     ageBands: ["13-17", "adults"]
     title: "Proposer de l’aide"
     front: "Tu n’as pas à gérer ça sans aide. On cherche du soutien ensemble ?"
-    back: "Proposez une étape concrète, comme trouver un médecin ou un psychologue. Si quelqu’un est en danger immédiat, appelez tout de suite le numéro d’urgence local."
+    back: "Proposez une étape, comme voir un médecin ou un psychologue. En cas de danger immédiat, appelez les urgences locales."
   - id: h1-08
     icon: sticker-sun
     ageBands: ["13-17", "adults"]
     title: "La porte reste ouverte"
     front: "Pas besoin de répondre maintenant. Je tiens à toi, et je suis là quand tu voudras en parler."
-    back: "Arrêtez-vous là et faites ensemble quelque chose d’ordinaire. Prenez soin de vous aussi : dites à un proche comment vous vous sentez."
+    back: "Arrêtez-vous là et faites ensemble une chose ordinaire. Prenez soin de vous : dites à un proche comment vous allez."

@@ -17,7 +17,7 @@ export const CARDS_PER_SET = 8;
 /** Card text budget: body text stays at 12 pt or more on a 95 x 65 mm card in every locale. */
 export const CARD_TITLE_MAX = 30;
 export const CARD_FRONT_MAX = 120;
-export const CARD_BACK_MAX = 220;
+export const CARD_BACK_MAX = 120;
 
 /** Who holds the card. The code prefix follows it (P1 parent, S1 self, H1 supporter). */
 export const PERSONAS = /** @type {const} */ (['parent', 'self', 'supporter']);

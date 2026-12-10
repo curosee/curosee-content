@@ -8,26 +8,26 @@ updated: "2026-12-10"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "e8ab0d493d9cb574"
+  sourceHash: "eba4195adb9d66bf"
 cards:
   - id: p5-01
     icon: glyph-ball
     ageBands: ["3-5", "6-9"]
     title: "Diez minutos a tu manera"
     front: "Durante diez minutos, tú eliges el juego y yo te sigo."
-    back: "Deja tu teléfono en otra habitación y pon un temporizador de cocina. Sigue a tu hijo: sin enseñar, sin corregir, solo jugar."
+    back: "Deja tu teléfono en otra habitación y pon un temporizador. Sigue a tu hijo: sin enseñar, sin corregir, solo jugar."
   - id: p5-02
     icon: glyph-board-game
     ageBands: ["6-9", "10-12", "13-17"]
     title: "Muéstrame tu mundo"
     front: "Enséñame algo que te encante de internet. De verdad quiero entenderlo."
-    back: "Haz dos preguntas con curiosidad, sin juzgar. Luego busquen una versión sin pantallas: dibujar el personaje o construir el escenario."
+    back: "Haz dos preguntas con curiosidad, sin juzgar. Luego busquen una versión sin pantallas: dibujar al personaje o su mundo."
   - id: p5-03
     icon: glyph-dinner
     ageBands: ["6-9", "10-12", "13-17"]
     title: "Tres preguntas pequeñas"
     front: "¿Qué fue lo bueno de hoy? ¿Qué fue difícil? ¿Qué esperas con ganas?"
-    back: "Pregunta en la cena o al acostarse, con los teléfonos lejos. Empieza tú: cuenta un momento pequeño y verdadero de tu día."
+    back: "Pregunta en la cena o al acostarse, con los teléfonos lejos. Empieza tú: cuenta un momento pequeño y real de tu día."
   - id: p5-04
     icon: glyph-cooking
     ageBands: ["6-9", "10-12", "13-17"]
@@ -45,7 +45,7 @@ cards:
     ageBands: ["3-5", "6-9", "10-12", "13-17"]
     title: "Una hora sin pantallas"
     front: "Este fin de semana, tomemos todos una hora sin pantallas. ¿Qué te encantaría hacer?"
-    back: "Cada persona escribe una idea en un papel. Saquen uno al azar, apaguen todas las pantallas durante una hora y háganlo juntos."
+    back: "Cada uno escribe una idea en un papel. Saquen uno al azar, apaguen las pantallas una hora y háganlo juntos."
   - id: p5-07
     icon: glyph-book
     ageBands: ["3-5", "6-9"]

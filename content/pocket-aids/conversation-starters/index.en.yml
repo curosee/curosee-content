@@ -32,13 +32,13 @@ cards:
     ageBands: ["13-17", "adults"]
     title: "What it gives you"
     front: "What do you enjoy most about it? I’d like to understand."
-    back: "Listen for the need behind the screen: rest, friends, feeling good at something. Then say back what you heard in your own words."
+    back: "Look for the need behind the screen: rest, friends, feeling capable. Then repeat what you heard in your own words."
   - id: h1-05
     icon: sticker-star
     ageBands: ["13-17", "adults"]
     title: "Zero to ten"
     front: "From 0 to 10, how happy are you with your screen time?"
-    back: "Say thanks for the answer, then ask, “What would make it one point higher?” Let the person find out, without giving tips."
+    back: "Say thanks, then ask, “What would make it one point higher?” Let them find the answer, without giving tips."
   - id: h1-06
     icon: glyph-phone-basket
     ageBands: ["13-17", "adults"]
@@ -50,7 +50,7 @@ cards:
     ageBands: ["13-17", "adults"]
     title: "Offer help"
     front: "You don’t have to handle this alone. Shall we look for support together?"
-    back: "Offer one concrete step, such as finding a doctor or counselor. If someone is in immediate danger, call your local emergency number now."
+    back: "Offer one step, like finding a doctor or counselor. If anyone is in immediate danger, call your local emergency number."
   - id: h1-08
     icon: sticker-sun
     ageBands: ["13-17", "adults"]

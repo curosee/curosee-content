@@ -8,14 +8,14 @@ updated: "2026-12-10"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "ab2da75b99451d89"
+  sourceHash: "3070fbf51e3c8600"
 cards:
   - id: s1-01
     icon: sticker-leaf
     ageBands: ["13-17", "adults"]
     title: "Une pause"
     front: "Mon téléphone m’attire. Je peux attendre trente secondes et simplement observer."
-    back: "Posez le téléphone face cachée et comptez lentement trente secondes. Inutile de lutter contre l’envie, regardez-la passer."
+    back: "Posez le téléphone face cachée, comptez lentement trente secondes. Inutile de lutter : regardez l’envie passer."
   - id: s1-02
     icon: glyph-talk
     ageBands: ["13-17", "adults"]
@@ -33,7 +33,7 @@ cards:
     ageBands: ["13-17", "adults"]
     title: "Comme une vague"
     front: "Une envie, c’est comme une vague : elle monte, elle culmine, elle passe. Je peux flotter."
-    back: "Dessinez une vague en l’air du bout du doigt : inspirez quand elle monte, soufflez quand elle descend. Répétez jusqu’à ce que l’envie diminue."
+    back: "Dessinez une vague du doigt : inspirez quand elle monte, soufflez quand elle descend, jusqu’à ce que l’envie baisse."
   - id: s1-05
     icon: glyph-walk
     ageBands: ["13-17", "adults"]
@@ -45,16 +45,16 @@ cards:
     ageBands: ["13-17", "adults"]
     title: "Prendre de la distance"
     front: "Hors de portée, c’est plus facile de lâcher prise."
-    back: "Rangez votre téléphone dans une autre pièce, un tiroir ou un sac pendant dix minutes. Dites-le à quelqu’un, pour avoir du soutien."
+    back: "Rangez le téléphone dans une autre pièce, un tiroir ou un sac, dix minutes. Dites-le à quelqu’un pour être soutenu."
   - id: s1-07
     icon: glyph-puzzle
     ageBands: ["13-17", "adults"]
     title: "Choisir exprès"
     front: "Si je prends mon téléphone, c’est mon choix. Pour quoi faire ?"
-    back: "Avant de le déverrouiller, dites votre raison tout haut : une seule chose, et combien de temps. Ensuite, reposez le téléphone."
+    back: "Avant de déverrouiller, dites votre raison tout haut : une seule chose, et combien de temps. Puis reposez le téléphone."
   - id: s1-08
     icon: sticker-sun
     ageBands: ["13-17", "adults"]
     title: "Recommencer"
     front: "J’ai craqué. C’est humain. Je peux recommencer tout de suite."
-    back: "Posez le téléphone et buvez un verre d’eau, sans reproches. Si vous perdez souvent le contrôle, parlez-en à un proche ou à un professionnel."
+    back: "Posez-le, buvez un peu d’eau, sans reproche. Si cela vous échappe souvent, parlez-en à un proche ou à un professionnel."

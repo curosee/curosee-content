@@ -8,7 +8,7 @@ updated: "2026-12-10"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "aa983a62a09bdd70"
+  sourceHash: "9ff18274f997485e"
 cards:
   - id: p3-01
     icon: sticker-leaf
@@ -21,7 +21,7 @@ cards:
     ageBands: ["3-5", "6-9"]
     title: "Nommer l’émotion"
     front: "Tu es très en colère que le jeu soit fini. C’est difficile. Je suis là."
-    back: "Mettez-vous à sa hauteur, nommez une émotion, puis gardez le silence. Laissez votre enfant vous corriger. Rien à résoudre pour l’instant."
+    back: "À sa hauteur, nommez une émotion, puis taisez-vous. Votre enfant peut vous corriger. Rien à résoudre pour l’instant."
   - id: p3-03
     icon: glyph-music
     ageBands: ["6-9", "10-12", "13-17"]
@@ -33,28 +33,28 @@ cards:
     ageBands: ["10-12", "13-17"]
     title: "Faire une pause"
     front: "On fait une pause et on en reparle dans vingt minutes. C’est moi qui viendrai te voir."
-    back: "Allez chacun dans une pièce ou marchez un peu. Réglez un minuteur de cuisine, puis tenez parole : revenez, ne serait-ce que pour dire un mot."
+    back: "Allez chacun dans une pièce ou marchez un peu. Réglez un minuteur, puis tenez parole : revenez, même pour dire un mot."
   - id: p3-05
     icon: sticker-rainbow
     ageBands: ["3-5", "6-9", "10-12"]
     title: "En sécurité"
     front: "Tu as le droit d’être très en colère. Je ne laisserai personne se faire mal."
-    back: "Éloignez les objets fragiles et restez tout près. Proposez un coussin à serrer. Si la colère finit souvent en coups, parlez-en à son médecin."
+    back: "Éloignez ce qui casse, restez près. Offrez un coussin à serrer. Si la colère finit souvent en coups, voyez son médecin."
   - id: p3-06
     icon: glyph-talk
     ageBands: ["10-12", "13-17"]
     title: "Ce que j’ai compris"
     front: "Raconte-moi ta version. Je vais la redire pour vérifier que j’ai bien compris."
-    back: "Écoutez jusqu’au bout, puis dites : « Pour toi, le plus dur, c’est… » Demandez si c’est bien ça avant de donner votre avis."
+    back: "Écoutez jusqu’au bout, puis dites : « Pour toi, le plus dur, c’est… » Vérifiez avant de donner votre avis."
   - id: p3-07
     icon: sticker-moon
     ageBands: ["10-12", "13-17"]
     title: "Demain, au calme"
     front: "C’est important, et on ne va pas le régler ce soir. Parlons-en demain, après une bonne nuit."
-    back: "Choisissez pour demain un moment agréable, comme le petit déjeuner ou une balade. Écrivez-le sur un mot et collez-le sur le frigo."
+    back: "Choisissez un moment et un lieu agréables pour demain : petit déjeuner, balade… Notez-le et collez-le au frigo."
   - id: p3-08
     icon: sticker-sun
     ageBands: ["3-5", "6-9", "10-12", "13-17"]
     title: "Se réconcilier"
     front: "Pardon d’avoir crié. Tu comptes plus pour moi que toutes les règles sur les écrans."
-    back: "Excusez-vous pour votre part seulement, sans « mais ». Puis faites une petite chose ensemble, comme préparer un goûter ou regarder le ciel."
+    back: "Excusez-vous pour votre part seulement, sans « mais ». Puis partagez un petit moment : un goûter, ou regarder le ciel."
