@@ -104,7 +104,7 @@ Las preocupaciones también pueden aparecer como estrés o ansiedad. Nuestro [ar
 3. Añadan algunas cualidades que no tengan nada que ver con el cuerpo: amable, divertido, curioso, valiente.
 4. Intercambien las hojas y añadan una cualidad que ven en el otro.
 
-Imprime la [hoja "mapa de fortalezas"](/printables) y déjala donde tu hijo la vea.
+Imprime la [hoja "tarjeta de fortalezas"](/printables) y déjala donde tu hijo la vea.
 
 *Este artículo es información general, no consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.*
 
