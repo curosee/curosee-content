@@ -19,8 +19,9 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: f1a9d9101e8161d1
-draft: false
+  sourceHash: 0975cd154895314a
+draft: true
+draftReason: Rewritten age-guidance piece (WHO, AAP and French commission table for ages 10 to 14, plus sleep advice) (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
   wpId: 769
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/
@@ -44,7 +45,7 @@ Les trois grandes références s'accordent : il n'existe pas de nombre d'heures
 |---|---|
 | **OMS (2020)** | Limiter les écrans de loisir ; aucun chiffre donné.[^1] |
 | **AAP (2026)** | Aucun âge sûr unique pour un premier téléphone ; jugez si votre enfant est prêt. Gardez la chambre et l'heure avant le coucher sans écran, et soyez attentif aux applis conçues pour faire défiler sans fin.[^2] |
-| **Commission d'experts sur l'exposition des jeunes aux écrans (2024)** | Pas de téléphone avant 11 ans ; à partir de 11 ans, un téléphone sans Internet ; à partir de 13 ans, Internet mais sans réseaux sociaux ; réseaux sociaux à partir de 15 ans.[^3] |
+| **Commission d'experts sur l'exposition des jeunes aux écrans (2024)** | Pas de téléphone avant 11 ans ; à partir de 11 ans, un téléphone sans Internet ; à partir de 13 ans, Internet mais sans réseaux sociaux ; à partir de 15 ans, accès aux réseaux sociaux éthiques.[^3] |
 
 Elles diffèrent parce qu'elles regardent des questions différentes. L'OMS s'intéresse à l'activité physique et au sommeil, l'AAP au contexte et à la conception des applis, et la commission française adopte une approche prudente, par étapes. Chacune est un point de départ raisonnable. Notre article sur [l'âge du premier téléphone](/articles/la-france-veut-reguler-le-temps-decran-des-enfants) va plus loin. Ce guide porte sur la vie après l'arrivée du téléphone.
 

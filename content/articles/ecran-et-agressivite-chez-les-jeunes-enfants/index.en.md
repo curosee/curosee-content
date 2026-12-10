@@ -19,7 +19,8 @@ faq:
 sourceLocale: en
 translation:
   status: source
-draft: false
+draft: true
+draftReason: Rewritten piece on child aggression with a When to get help section (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
   wpId: 556
   wpUrl: https://cms.curosee.com/articles/screen-exposure/ecran-et-agressivite-chez-les-jeunes-enfants/
@@ -96,7 +97,9 @@ Some anger and rough play are normal, especially in young children. Talk to your
 - seems unable to calm down, even with help;
 - shows a sudden change in behaviour after a stressful event.
 
-Tell the school or nursery too, so you can work together. If anyone is in immediate danger, use our [help page](/pages/help) to find emergency and support services in your country.
+Tell the school or nursery too, so you can work together.
+
+If someone is in immediate danger, call your local emergency number now. Our [help page](/pages/help) lists emergency and support services in your country. You can find a free, confidential helpline in your country at [Find A Helpline](https://findahelpline.com).
 
 ## Try this offline
 

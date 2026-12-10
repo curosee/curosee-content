@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 99802935b34197b8
+  sourceHash: 661a4acf7bdd5f07
 draft: true
 draftReason: Rewritten safety piece (bullying, sextortion, self-harm signpost; TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
@@ -93,7 +93,7 @@ Dile a tu hijo, antes de que pase nada: "Si alguna vez alguien te amenaza por in
 - **La policía:** ante amenazas de violencia, imágenes sexuales de un menor, exigencias de dinero o un adulto que intenta quedar con tu hijo.
 - **Un médico o psicólogo:** si tu hijo parece muy triste, ansioso o retraído durante más de un par de semanas.
 
-Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy. Quédate con él y consulta nuestra [página de ayuda](/pages/help), que recoge los servicios de urgencia y apoyo de tu país.
+Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país. Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy. Quédate con él y consulta nuestra [página de ayuda](/pages/help), que recoge los servicios de urgencia y apoyo de tu país. Puedes encontrar una línea de ayuda gratuita y confidencial en tu país en [Find A Helpline](https://findahelpline.com).
 
 ## Prueba esto sin pantallas
 

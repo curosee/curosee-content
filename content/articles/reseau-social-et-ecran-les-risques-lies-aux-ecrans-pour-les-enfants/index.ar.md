@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 99802935b34197b8
+  sourceHash: 661a4acf7bdd5f07
 draft: true
 draftReason: Rewritten safety piece (bullying, sextortion, self-harm signpost; TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
@@ -93,7 +93,7 @@ legacy:
 - **الشرطة:** عند التهديد بالعنف، أو وجود صور جنسية لطفل، أو المطالبة بالمال، أو محاولة شخص بالغ لقاء طفلكم.
 - **طبيب أو أخصائي نفسي:** إن بدا طفلكم حزينًا جدًّا أو قلقًا أو منطويًا لأكثر من أسبوعين.
 
-إن تحدّث طفلكم عن إيذاء نفسه أو عن عدم رغبته في الحياة، فاطلبوا المساعدة اليوم. ابقوا معه واستخدموا [صفحة المساعدة](/pages/help) لدينا، التي تعرض خدمات الطوارئ والدعم في بلدكم.
+إذا كان أحدٌ في خطر مباشر، اتصلوا فورًا برقم الطوارئ المحلي. إن تحدّث طفلكم عن إيذاء نفسه أو عن عدم رغبته في الحياة، فاطلبوا المساعدة اليوم. ابقوا معه واستخدموا [صفحة المساعدة](/pages/help) لدينا، التي تعرض خدمات الطوارئ والدعم في بلدكم. يمكنكم العثور على خط مساعدة مجاني وسرّي في بلدكم عبر [Find A Helpline](https://findahelpline.com).
 
 ## جرّبوا هذا بعيدًا عن الشاشات
 

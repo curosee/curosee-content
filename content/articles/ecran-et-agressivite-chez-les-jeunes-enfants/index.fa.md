@@ -1,7 +1,7 @@
 ---
 translationKey: ecran-et-agressivite-chez-les-jeunes-enfants
 title: آیا بازی‌ها و ویدئوهای خشن کودکان را پرخاشگر می‌کنند؟
-description: پژوهش‌ها ارتباطی کوچک و محل اختلاف میان بازی‌های خشن و رفتار پرخاشگرانه می‌یابند و شاهد محکمی ندارند که این بازی‌ها خشونت واقعی ایجاد کنند. چه کمک می‌کند.
+description: پژوهش‌ها ارتباطی کوچک و محل اختلاف میان بازی‌های خشن و رفتار پرخاشگرانه می‌یابند و شاهد محکمی ندارند که آن‌ها خشونت واقعی ایجاد کنند. ببینید چه کمک می‌کند.
 date: "2023-12-13"
 updated: "2026-12-10"
 author: curosee-team
@@ -19,8 +19,9 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 9b453025d6f9f4a4
-draft: false
+  sourceHash: e4d49d90e20fc7c4
+draft: true
+draftReason: Rewritten piece on child aggression with a When to get help section (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
   wpId: 556
   wpUrl: https://cms.curosee.com/articles/screen-exposure/ecran-et-agressivite-chez-les-jeunes-enfants/
@@ -97,7 +98,9 @@ legacy:
 - به نظر می‌رسد حتی با کمک نمی‌تواند آرام شود؛
 - پس از یک رویداد پرتنش، رفتارش ناگهان تغییر می‌کند.
 
-به مدرسه یا مهدکودک هم خبر بدهید تا با هم کار کنید. اگر کسی در خطر فوری است، از [صفحهٔ کمک](/pages/help) ما برای یافتن خدمات اورژانس و حمایتی کشورتان استفاده کنید.
+به مدرسه یا مهدکودک هم خبر بدهید تا با هم کار کنید.
+
+اگر کسی در خطر فوری است، همین حالا با شمارهٔ اورژانس محلی تماس بگیرید. [صفحهٔ کمک](/pages/help) ما خدمات اورژانس و حمایتی کشور شما را فهرست کرده است. می‌توانید یک خط کمک رایگان و محرمانه در کشورتان را در [Find A Helpline](https://findahelpline.com) پیدا کنید.
 
 ## این را آفلاین امتحان کنید
 

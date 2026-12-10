@@ -19,8 +19,9 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: f1a9d9101e8161d1
-draft: false
+  sourceHash: 0975cd154895314a
+draft: true
+draftReason: Rewritten age-guidance piece (WHO, AAP and French commission table for ages 10 to 14, plus sleep advice) (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
   wpId: 769
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/
@@ -44,7 +45,7 @@ legacy:
 |---|---|
 | **سازمان جهانی بهداشت (۲۰۲۰)** | زمان تفریحی پای صفحه‌نمایش محدود شود؛ عددی تعیین نشده است.[^1] |
 | **آکادمی اطفال آمریکا (۲۰۲۶)** | سن امن واحدی برای نخستین گوشی وجود ندارد؛ آمادگی فرزندتان را بسنجید. اتاق خواب و یک ساعت پیش از خواب را بدون صفحه‌نمایش نگه دارید و مراقب برنامه‌هایی باشید که برای پیمایش بی‌پایان طراحی شده‌اند.[^2] |
-| **کمیسیون کارشناسان فرانسه دربارهٔ صفحه‌نمایش‌ها (۲۰۲۴)** | پیش از ۱۱ سالگی گوشی نباشد؛ از ۱۱ سالگی گوشی بدون اینترنت؛ از ۱۳ سالگی اینترنت اما بدون شبکه‌های اجتماعی؛ شبکه‌های اجتماعی از ۱۵ سالگی.[^3] |
+| **کمیسیون کارشناسان فرانسه دربارهٔ صفحه‌نمایش‌ها (۲۰۲۴)** | پیش از ۱۱ سالگی گوشی نباشد؛ از ۱۱ سالگی گوشی بدون اینترنت؛ از ۱۳ سالگی اینترنت اما بدون شبکه‌های اجتماعی؛ از ۱۵ سالگی شبکه‌های اجتماعی، فقط آن‌هایی که طراحی اخلاقی دارند.[^3] |
 
 تفاوتشان به این دلیل است که به پرسش‌های متفاوتی نگاه می‌کنند. سازمان جهانی بهداشت بر فعالیت بدنی و خواب تمرکز دارد، آکادمی آمریکا بر شرایط و طراحی برنامه‌ها، و کمیسیون فرانسه رویکردی محتاطانه و مرحله‌به‌مرحله دارد. هر کدام نقطهٔ شروع معقولی است. مقالهٔ ما دربارهٔ [سن مناسب برای نخستین گوشی](/articles/la-france-veut-reguler-le-temps-decran-des-enfants) عمیق‌تر به این موضوع می‌پردازد. این راهنما دربارهٔ زندگی پس از رسیدن گوشی است.
 

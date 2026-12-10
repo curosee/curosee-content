@@ -21,7 +21,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: f16dc8cb774baf4b
+  sourceHash: 0181df0abeff48b3
 draft: true
 draftReason: Rewritten mental-health piece (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
@@ -100,7 +100,7 @@ Parlez-en à votre médecin traitant, au pédiatre de votre enfant ou à un psyc
 - votre enfant semble très triste, anxieux ou en colère la plupart du temps ;
 - vous sentez que vous n'arrivez plus à en parler avec lui.
 
-Si votre enfant parle de se faire du mal, ou si vous pensez qu'il est en danger, demandez de l'aide immédiatement. Notre [page d'aide](/pages/help) indique les services d'urgence et de soutien de votre pays.
+Si quelqu'un est en danger immédiat, appelez tout de suite le numéro d'urgence local. Si votre enfant parle de se faire du mal, ou si vous pensez qu'il est en danger, demandez de l'aide immédiatement. Notre [page d'aide](/pages/help) indique les services d'urgence et de soutien de votre pays. Vous pouvez trouver une ligne d'écoute gratuite et confidentielle dans votre pays sur [Find A Helpline](https://findahelpline.com).
 
 ## À essayer hors écran
 

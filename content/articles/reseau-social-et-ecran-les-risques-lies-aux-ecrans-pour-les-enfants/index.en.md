@@ -92,7 +92,7 @@ Tell your child, before anything happens: "If someone ever threatens you online,
 - **Police:** for threats of violence, sexual images of a child, demands for money, or an adult trying to meet your child.
 - **Doctor or psychologist:** if your child seems very sad, anxious or withdrawn for more than a couple of weeks.
 
-If your child talks about hurting themselves or not wanting to be alive, get help today. Stay with them and use our [help page](/pages/help), which lists emergency and support services in your country.
+If someone is in immediate danger, call your local emergency number now. If your child talks about hurting themselves or not wanting to be alive, get help today. Stay with them and use our [help page](/pages/help), which lists emergency and support services in your country. You can find a free, confidential helpline in your country at [Find A Helpline](https://findahelpline.com).
 
 ## Try this offline
 

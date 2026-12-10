@@ -21,7 +21,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 99802935b34197b8
+  sourceHash: 661a4acf7bdd5f07
 draft: true
 draftReason: Rewritten safety piece (bullying, sextortion, self-harm signpost; TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
@@ -95,7 +95,7 @@ Dites à votre enfant, avant que quoi que ce soit n'arrive : « Si un jour que
 - **La police :** en cas de menaces de violence, d'images sexuelles d'un enfant, de demandes d'argent, ou si un adulte cherche à rencontrer votre enfant.
 - **Un médecin ou un psychologue :** si votre enfant semble très triste, anxieux ou replié sur lui depuis plus de deux semaines.
 
-Si votre enfant parle de se faire du mal ou de ne plus vouloir vivre, demandez de l'aide aujourd'hui. Restez avec lui et consultez notre [page d'aide](/pages/help), qui indique les services d'urgence et de soutien de votre pays.
+Si quelqu'un est en danger immédiat, appelez tout de suite le numéro d'urgence local. Si votre enfant parle de se faire du mal ou de ne plus vouloir vivre, demandez de l'aide aujourd'hui. Restez avec lui et consultez notre [page d'aide](/pages/help), qui indique les services d'urgence et de soutien de votre pays. Vous pouvez trouver une ligne d'écoute gratuite et confidentielle dans votre pays sur [Find A Helpline](https://findahelpline.com).
 
 ## À essayer hors écran
 

@@ -21,8 +21,9 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 9b453025d6f9f4a4
-draft: false
+  sourceHash: e4d49d90e20fc7c4
+draft: true
+draftReason: Rewritten piece on child aggression with a When to get help section (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
   wpId: 556
   wpUrl: https://cms.curosee.com/articles/screen-exposure/ecran-et-agressivite-chez-les-jeunes-enfants/
@@ -99,7 +100,9 @@ Algo de enfado y de juego brusco es normal, sobre todo en niños pequeños. Habl
 - parece incapaz de calmarse, incluso con ayuda;
 - cambia de conducta de repente después de un acontecimiento estresante.
 
-Avisa también al colegio o a la guardería, para trabajar juntos. Si alguien está en peligro inmediato, usa nuestra [página de ayuda](/pages/help) para encontrar los servicios de urgencia y apoyo de tu país.
+Avisa también al colegio o a la guardería, para trabajar juntos.
+
+Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país. Nuestra [página de ayuda](/pages/help) recoge los servicios de urgencia y apoyo de tu país. Puedes encontrar una línea de ayuda gratuita y confidencial en tu país en [Find A Helpline](https://findahelpline.com).
 
 ## Prueba esto sin pantallas
 

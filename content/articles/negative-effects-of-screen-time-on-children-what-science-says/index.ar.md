@@ -19,7 +19,8 @@ sourceLocale: en
 translation:
   status: machine
   sourceHash: fd6d6fd3497264f1
-draft: false
+draft: true
+draftReason: Rewritten health piece on sleep, mood, attention and WHO/AAP age guidance (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
   wpId: 1110
   wpUrl: https://cms.curosee.com/articles/parental-education/negative-effects-of-screen-time-on-children-what-science-says/

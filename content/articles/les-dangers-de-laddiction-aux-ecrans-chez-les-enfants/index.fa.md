@@ -21,7 +21,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: f16dc8cb774baf4b
+  sourceHash: 0181df0abeff48b3
 draft: true
 draftReason: Rewritten mental-health piece (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
@@ -100,7 +100,7 @@ legacy:
 - فرزندتان بیشتر وقت‌ها بسیار غمگین، مضطرب یا عصبانی به نظر می‌رسد؛
 - احساس می‌کنید دیگر نمی‌توانید دربارهٔ این موضوع با او حرف بزنید.
 
-اگر فرزندتان از آسیب زدن به خودش حرف می‌زند، یا فکر می‌کنید در خطر است، فوراً کمک بگیرید. [صفحهٔ کمک](/pages/help) ما خدمات اورژانس و حمایتی کشور شما را فهرست کرده است.
+اگر کسی در خطر فوری است، همین حالا با شمارهٔ اورژانس محلی تماس بگیرید. اگر فرزندتان از آسیب زدن به خودش حرف می‌زند، یا فکر می‌کنید در خطر است، فوراً کمک بگیرید. [صفحهٔ کمک](/pages/help) ما خدمات اورژانس و حمایتی کشور شما را فهرست کرده است. می‌توانید یک خط کمک رایگان و محرمانه در کشورتان را در [Find A Helpline](https://findahelpline.com) پیدا کنید.
 
 ## این را آفلاین امتحان کنید
 

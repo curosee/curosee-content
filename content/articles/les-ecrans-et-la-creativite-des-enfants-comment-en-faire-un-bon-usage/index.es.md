@@ -7,7 +7,7 @@ updated: "2026-12-10"
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/children-playing-with-toys.webp
-imageAlt: Dos niños pequeños juegan con coches de juguete y piezas de construcción en el suelo del salón mientras su padre los mira.
+imageAlt: Dos niños pequeños juegan con bloques de construcción y coches de juguete en el suelo del salón, mientras un hombre sentado detrás de ellos lanza una pelota al aire.
 imageCredit: Mick Haupt / Unsplash
 faq:
   - q: ¿Dibujar en una tableta es creativo?

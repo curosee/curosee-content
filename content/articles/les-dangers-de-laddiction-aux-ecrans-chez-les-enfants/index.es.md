@@ -21,7 +21,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: f16dc8cb774baf4b
+  sourceHash: 0181df0abeff48b3
 draft: true
 draftReason: Rewritten mental-health piece (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
@@ -100,7 +100,7 @@ Habla con tu médico de familia, con el pediatra de tu hijo o con un psicólogo 
 - tu hijo parece muy triste, ansioso o enfadado gran parte del tiempo;
 - sientes que ya no podéis hablar del tema.
 
-Si tu hijo habla de hacerse daño, o crees que está en peligro, pide ayuda de inmediato. Nuestra [página de ayuda](/pages/help) recoge los servicios de urgencia y apoyo de tu país.
+Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país. Si tu hijo habla de hacerse daño, o crees que está en peligro, pide ayuda de inmediato. Nuestra [página de ayuda](/pages/help) recoge los servicios de urgencia y apoyo de tu país. Puedes encontrar una línea de ayuda gratuita y confidencial en tu país en [Find A Helpline](https://findahelpline.com).
 
 ## Prueba esto sin pantallas
 

@@ -7,7 +7,7 @@ updated: "2026-12-10"
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/children-playing-with-toys.webp
-imageAlt: صبيّان صغيران يلعبان بسيارات ألعاب وقطع بناء على أرضية غرفة الجلوس بينما يراقبهما والدهما.
+imageAlt: صبيّان صغيران يلعبان بقطع البناء وسيارات الألعاب على أرضية غرفة الجلوس، بينما يرمي رجلٌ جالس خلفهما كرةً في الهواء.
 imageCredit: Mick Haupt / Unsplash
 faq:
   - q: هل الرسم على الجهاز اللوحي نشاط إبداعي؟

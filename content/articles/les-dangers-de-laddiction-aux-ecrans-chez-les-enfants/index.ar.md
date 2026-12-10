@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: f16dc8cb774baf4b
+  sourceHash: 0181df0abeff48b3
 draft: true
 draftReason: Rewritten mental-health piece (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
@@ -98,7 +98,7 @@ legacy:
 - بدا طفلكم حزينًا جدًّا أو قلقًا أو غاضبًا معظم الوقت؛
 - شعرتم أنكم لم تعودوا قادرين على الحديث معه في الأمر.
 
-إن تحدّث طفلكم عن إيذاء نفسه، أو ظننتم أنه في خطر، فاطلبوا المساعدة فورًا. تعرض [صفحة المساعدة](/pages/help) لدينا خدمات الطوارئ والدعم في بلدكم.
+إذا كان أحدٌ في خطر مباشر، اتصلوا فورًا برقم الطوارئ المحلي. إن تحدّث طفلكم عن إيذاء نفسه، أو ظننتم أنه في خطر، فاطلبوا المساعدة فورًا. تعرض [صفحة المساعدة](/pages/help) لدينا خدمات الطوارئ والدعم في بلدكم. يمكنكم العثور على خط مساعدة مجاني وسرّي في بلدكم عبر [Find A Helpline](https://findahelpline.com).
 
 ## جرّبوا هذا بعيدًا عن الشاشات
 

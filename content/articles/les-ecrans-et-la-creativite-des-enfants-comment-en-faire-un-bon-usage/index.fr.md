@@ -7,7 +7,7 @@ updated: "2026-12-10"
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/children-playing-with-toys.webp
-imageAlt: Deux petits garçons jouent avec des voitures et des pièces de construction sur le sol du salon, sous le regard de leur père.
+imageAlt: Deux petits garçons jouent avec des briques et des voitures miniatures sur le sol du salon, tandis qu'un homme assis derrière eux lance une balle en l'air.
 imageCredit: Mick Haupt / Unsplash
 faq:
   - q: "Dessiner sur une tablette, est-ce créatif\_?"

@@ -19,8 +19,9 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 9b453025d6f9f4a4
-draft: false
+  sourceHash: e4d49d90e20fc7c4
+draft: true
+draftReason: Rewritten piece on child aggression with a When to get help section (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
   wpId: 556
   wpUrl: https://cms.curosee.com/articles/screen-exposure/ecran-et-agressivite-chez-les-jeunes-enfants/
@@ -97,7 +98,9 @@ legacy:
 - يبدو عاجزًا عن الهدوء، حتى مع المساعدة؛
 - يتغيّر سلوكه فجأة بعد حدث مُجهِد.
 
-أخبروا المدرسة أو الحضانة أيضًا، لتعملوا معًا. إن كان أحد في خطر فوري، فاستخدموا [صفحة المساعدة](/pages/help) لدينا للعثور على خدمات الطوارئ والدعم في بلدكم.
+أخبروا المدرسة أو الحضانة أيضًا، لتعملوا معًا.
+
+إذا كان أحدٌ في خطر مباشر، اتصلوا فورًا برقم الطوارئ المحلي. تعرض [صفحة المساعدة](/pages/help) لدينا خدمات الطوارئ والدعم في بلدكم. يمكنكم العثور على خط مساعدة مجاني وسرّي في بلدكم عبر [Find A Helpline](https://findahelpline.com).
 
 ## جرّبوا هذا بعيدًا عن الشاشات
 

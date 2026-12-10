@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 99802935b34197b8
+  sourceHash: 661a4acf7bdd5f07
 draft: true
 draftReason: Rewritten safety piece (bullying, sextortion, self-harm signpost; TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
@@ -93,7 +93,7 @@ legacy:
 - **پلیس:** برای تهدید به خشونت، تصویرهای جنسی از کودک، درخواست پول، یا تلاش یک بزرگسال برای دیدار با فرزندتان.
 - **پزشک یا روان‌شناس:** اگر فرزندتان بیش از دو هفته بسیار غمگین، مضطرب یا گوشه‌گیر به نظر می‌رسد.
 
-اگر فرزندتان از آسیب زدن به خود یا نخواستن زندگی حرف می‌زند، همین امروز کمک بگیرید. کنارش بمانید و از [صفحهٔ کمک](/pages/help) ما استفاده کنید که خدمات اورژانس و حمایتی کشور شما را فهرست کرده است.
+اگر کسی در خطر فوری است، همین حالا با شمارهٔ اورژانس محلی تماس بگیرید. اگر فرزندتان از آسیب زدن به خود یا نخواستن زندگی حرف می‌زند، همین امروز کمک بگیرید. کنارش بمانید و از [صفحهٔ کمک](/pages/help) ما استفاده کنید که خدمات اورژانس و حمایتی کشور شما را فهرست کرده است. می‌توانید یک خط کمک رایگان و محرمانه در کشورتان را در [Find A Helpline](https://findahelpline.com) پیدا کنید.
 
 ## این را آفلاین امتحان کنید
 

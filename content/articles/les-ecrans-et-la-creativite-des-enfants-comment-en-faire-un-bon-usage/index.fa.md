@@ -7,7 +7,7 @@ updated: "2026-12-10"
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/children-playing-with-toys.webp
-imageAlt: دو پسربچه روی زمین اتاق نشیمن با ماشین‌های اسباب‌بازی و قطعه‌های ساختنی بازی می‌کنند و پدرشان تماشایشان می‌کند.
+imageAlt: دو پسربچه روی زمین اتاق نشیمن با قطعه‌های ساختنی و ماشین‌های اسباب‌بازی بازی می‌کنند و مردی که پشت سرشان نشسته توپی را به هوا می‌اندازد.
 imageCredit: Mick Haupt / Unsplash
 faq:
   - q: آیا نقاشی روی تبلت خلاقانه است؟

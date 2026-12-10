@@ -21,8 +21,9 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 9b453025d6f9f4a4
-draft: false
+  sourceHash: e4d49d90e20fc7c4
+draft: true
+draftReason: Rewritten piece on child aggression with a When to get help section (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
   wpId: 556
   wpUrl: https://cms.curosee.com/articles/screen-exposure/ecran-et-agressivite-chez-les-jeunes-enfants/
@@ -99,7 +100,9 @@ Un peu de colère et des jeux brusques sont normaux, surtout chez les jeunes enf
 - semble incapable de se calmer, même avec de l'aide ;
 - change brusquement de comportement après un événement stressant.
 
-Prévenez aussi l'école ou la crèche, pour agir ensemble. Si quelqu'un est en danger immédiat, consultez notre [page d'aide](/pages/help) pour trouver les services d'urgence et de soutien de votre pays.
+Prévenez aussi l'école ou la crèche, pour agir ensemble.
+
+Si quelqu'un est en danger immédiat, appelez tout de suite le numéro d'urgence local. Notre [page d'aide](/pages/help) indique les services d'urgence et de soutien de votre pays. Vous pouvez trouver une ligne d'écoute gratuite et confidentielle dans votre pays sur [Find A Helpline](https://findahelpline.com).
 
 ## À essayer hors écran
 

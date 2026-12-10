@@ -99,7 +99,7 @@ Talk to your family doctor, your child's paediatrician or a psychologist if:
 - your child seems very sad, anxious or angry much of the time;
 - you feel you can no longer talk with your child about it.
 
-If your child talks about hurting themselves, or you think they are in danger, get help straight away. Our [help page](/pages/help) lists emergency and support services in your country.
+If someone is in immediate danger, call your local emergency number now. If your child talks about hurting themselves, or you think they are in danger, get help straight away. Our [help page](/pages/help) lists emergency and support services in your country. You can find a free, confidential helpline in your country at [Find A Helpline](https://findahelpline.com).
 
 ## Try this offline
 

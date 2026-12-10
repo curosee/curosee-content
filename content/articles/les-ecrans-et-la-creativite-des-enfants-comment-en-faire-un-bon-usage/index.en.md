@@ -7,7 +7,7 @@ updated: "2026-12-10"
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/children-playing-with-toys.webp
-imageAlt: Two young boys play with toy cars and building pieces on a living-room floor while their father watches.
+imageAlt: Two young boys play with toy bricks and cars on a living-room floor while a man sitting behind them tosses a ball in the air.
 imageCredit: Mick Haupt / Unsplash
 faq:
   - q: Is drawing on a tablet creative?

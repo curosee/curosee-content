@@ -19,8 +19,9 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: f1a9d9101e8161d1
-draft: false
+  sourceHash: 0975cd154895314a
+draft: true
+draftReason: Rewritten age-guidance piece (WHO, AAP and French commission table for ages 10 to 14, plus sleep advice) (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
   wpId: 769
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/
@@ -44,7 +45,7 @@ legacy:
 |---|---|
 | **منظمة الصحة العالمية (2020)** | الحدّ من الشاشات الترفيهية؛ دون تحديد رقم.[^1] |
 | **الأكاديمية الأمريكية لطب الأطفال (2026)** | لا يوجد عمر آمن واحد لأول هاتف؛ قدّروا مدى استعداد طفلكم. أبقوا غرفة النوم والساعة التي تسبق النوم بلا شاشات، وانتبهوا إلى التطبيقات المصمَّمة لإبقاء الأطفال يتصفّحون.[^2] |
-| **لجنة الخبراء الفرنسية المعنية بالشاشات (2024)** | لا هاتف قبل 11 سنة؛ من 11، هاتف بلا إنترنت؛ من 13، إنترنت بلا شبكات تواصل اجتماعي؛ شبكات التواصل من 15.[^3] |
+| **لجنة الخبراء الفرنسية المعنية بالشاشات (2024)** | لا هاتف قبل 11 سنة؛ من 11، هاتف بلا إنترنت؛ من 13، إنترنت بلا شبكات تواصل اجتماعي؛ من 15، شبكات التواصل ذات التصميم الأخلاقي فقط.[^3] |
 
 تختلف لأنها تنظر إلى أسئلة مختلفة. تركّز منظمة الصحة العالمية على النشاط البدني والنوم، والأكاديمية الأمريكية على السياق وتصميم التطبيقات، بينما تتبنّى اللجنة الفرنسية نهجًا حذرًا ومتدرّجًا. أيّ منها نقطة انطلاق معقولة. يتعمّق مقالنا عن [العمر المناسب لأول هاتف](/articles/la-france-veut-reguler-le-temps-decran-des-enfants) أكثر. أما هذا الدليل فيتناول الحياة بعد وصول الهاتف.
 

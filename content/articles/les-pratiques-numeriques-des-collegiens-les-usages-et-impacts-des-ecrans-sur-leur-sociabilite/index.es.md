@@ -19,8 +19,9 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: f1a9d9101e8161d1
-draft: false
+  sourceHash: 0975cd154895314a
+draft: true
+draftReason: Rewritten age-guidance piece (WHO, AAP and French commission table for ages 10 to 14, plus sleep advice) (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
   wpId: 769
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/
@@ -44,7 +45,7 @@ Las tres principales referencias coinciden en que no hay un número de horas dia
 |---|---|
 | **OMS (2020)** | Limitar las pantallas de ocio; no da cifras.[^1] |
 | **AAP (2026)** | No hay una edad segura única para el primer móvil; valora si tu hijo está preparado. Mantén el dormitorio y la hora antes de dormir sin pantallas, y vigila las apps diseñadas para seguir deslizando.[^2] |
-| **Comisión de expertos francesa sobre las pantallas (2024)** | Nada de móvil antes de los 11; desde los 11, un móvil sin internet; desde los 13, internet pero sin redes sociales; redes sociales desde los 15.[^3] |
+| **Comisión de expertos francesa sobre las pantallas (2024)** | Nada de móvil antes de los 11; desde los 11, un móvil sin internet; desde los 13, internet pero sin redes sociales; desde los 15, redes sociales, pero solo plataformas con un diseño ético.[^3] |
 
 Difieren porque se fijan en preguntas distintas. La OMS se centra en la actividad física y el sueño, la AAP en el contexto y el diseño de las apps, y la comisión francesa adopta un enfoque prudente y por etapas. Cualquiera de ellas es un punto de partida razonable. Nuestro artículo sobre [la edad del primer móvil](/articles/la-france-veut-reguler-le-temps-decran-des-enfants) va más allá. Esta guía trata de la vida después de que llega el móvil.
 

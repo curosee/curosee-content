@@ -19,7 +19,8 @@ faq:
 sourceLocale: en
 translation:
   status: source
-draft: false
+draft: true
+draftReason: Rewritten age-guidance piece (WHO, AAP and French commission table for ages 10 to 14, plus sleep advice) (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
   wpId: 769
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/
@@ -43,7 +44,7 @@ The three main bodies agree that there is no daily number of hours for this age,
 |---|---|
 | **WHO (2020)** | Limit recreational screen time; no number given.[^1] |
 | **AAP (2026)** | No single safe age for a first phone; judge your child's readiness. Keep bedrooms and the hour before bed screen-free, and watch for apps designed to keep children scrolling.[^2] |
-| **French expert commission (2024)** | No phone before 11; from 11, a phone without internet; from 13, internet but no social media; social media from 15.[^3] |
+| **French expert commission (2024)** | No phone before 11; from 11, a phone without internet; from 13, internet but no social media; from 15, social media, but only platforms with an ethical design.[^3] |
 
 They differ because they look at different questions. WHO focuses on activity and sleep, the AAP on context and design, and the French commission takes a careful, step-by-step view. Any of them is a reasonable starting point. Our article on [the right age for a first phone](/articles/la-france-veut-reguler-le-temps-decran-des-enfants) goes further. This guide is about life after the phone arrives.
 
