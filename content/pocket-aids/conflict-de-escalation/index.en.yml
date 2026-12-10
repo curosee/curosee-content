@@ -1,0 +1,59 @@
+translationKey: conflict-de-escalation
+code: P3
+persona: parent
+icon: sticker-leaf
+title: "When tempers rise"
+description: "Eight lines and moves for heated moments about screens. Slow down first, listen next, and look for a solution later, together."
+updated: "2026-12-10"
+sourceLocale: en
+translation:
+  status: source
+cards:
+  - id: p3-01
+    icon: sticker-leaf
+    ageBands: ["3-5", "6-9", "10-12", "13-17"]
+    title: "Pause first"
+    front: "I’m getting upset too. I’m going to take three slow breaths before I speak."
+    back: "Put both feet on the floor and breathe out slowly, three times. Your calm helps your child find theirs."
+  - id: p3-02
+    icon: sticker-heart
+    ageBands: ["3-5", "6-9"]
+    title: "Name the feeling"
+    front: "You’re really angry that the game is over. That’s hard. I’m here."
+    back: "Get down to eye level, name one feeling, then stay quiet. Let your child correct you. There’s nothing to fix yet."
+  - id: p3-03
+    icon: glyph-music
+    ageBands: ["6-9", "10-12", "13-17"]
+    title: "A quieter voice"
+    front: "I want to hear you, and I can’t when we shout. Shall we both turn the volume down?"
+    back: "Sit down and lower your voice until it’s almost a whisper. Wait until your shoulders drop before you go on."
+  - id: p3-04
+    icon: glyph-walk
+    ageBands: ["10-12", "13-17"]
+    title: "Take a break"
+    front: "Let’s take a break and talk again in twenty minutes. I’ll come and find you."
+    back: "Go to separate rooms or take a short walk. Set a kitchen timer, then keep your word: go back, even if it’s only to say hello."
+  - id: p3-05
+    icon: sticker-rainbow
+    ageBands: ["3-5", "6-9", "10-12"]
+    title: "Everyone safe"
+    front: "You can be as angry as you need. I won’t let anyone get hurt."
+    back: "Move breakable things away and stay close. Offer a pillow to squeeze. If anger often leads to hitting, ask your doctor for support."
+  - id: p3-06
+    icon: glyph-talk
+    ageBands: ["10-12", "13-17"]
+    title: "What I heard"
+    front: "Tell me your side. I’ll say it back, so you can check I understood."
+    back: "Listen to the end, then say, “So for you, the hardest part is…” Ask if that’s right before you share your own view."
+  - id: p3-07
+    icon: sticker-moon
+    ageBands: ["10-12", "13-17"]
+    title: "Tomorrow is fine"
+    front: "This matters, and we won’t solve it tonight. Let’s talk tomorrow, when we’re both rested."
+    back: "Choose a pleasant time and place for tomorrow, such as breakfast or a walk. Write it on a note and stick it on the fridge."
+  - id: p3-08
+    icon: sticker-sun
+    ageBands: ["3-5", "6-9", "10-12", "13-17"]
+    title: "Make up"
+    front: "I’m sorry I shouted. You matter more to me than any rule about screens."
+    back: "Say sorry for your part only, with no “but”. Then do one small thing together, such as making a snack or watching the sky."

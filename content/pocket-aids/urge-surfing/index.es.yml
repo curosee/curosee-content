@@ -1,0 +1,60 @@
+translationKey: urge-surfing
+code: S1
+persona: self
+icon: sticker-rainbow
+title: "Surfear las ganas"
+description: "Ocho pasos cortos para cuando el teléfono te llama. Nota las ganas, deja que suban y pasen, y luego elige lo que de verdad quieres."
+updated: "2026-12-10"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "ab2da75b99451d89"
+cards:
+  - id: s1-01
+    icon: sticker-leaf
+    ageBands: ["13-17", "adults"]
+    title: "Una pausa"
+    front: "El teléfono me llama. Puedo esperar treinta segundos y solo observar."
+    back: "Pon el teléfono boca abajo y cuenta treinta segundos, despacio. No hace falta luchar contra las ganas, solo míralas."
+  - id: s1-02
+    icon: glyph-talk
+    ageBands: ["13-17", "adults"]
+    title: "Ponerle palabra"
+    front: "¿Qué siento ahora: aburrimiento, cansancio, soledad, estrés u otra cosa?"
+    back: "Di la palabra en voz baja o escríbela en un papel. Luego completa la frase: “Lo que de verdad necesito es…”."
+  - id: s1-03
+    icon: sticker-heart
+    ageBands: ["13-17", "adults"]
+    title: "En el cuerpo"
+    front: "¿Dónde siento estas ganas? ¿En las manos, el pecho, el estómago?"
+    back: "Pon una mano en ese lugar y suelta el aire despacio, cinco veces. Nota qué cambia, aunque sea un poco."
+  - id: s1-04
+    icon: sticker-rainbow
+    ageBands: ["13-17", "adults"]
+    title: "Como una ola"
+    front: "Las ganas son como una ola: suben, llegan a lo más alto y pasan. Puedo flotar."
+    back: "Dibuja una ola en el aire con el dedo: inhala cuando sube, exhala cuando baja. Repite hasta que las ganas sean más pequeñas."
+  - id: s1-05
+    icon: glyph-walk
+    ageBands: ["13-17", "adults"]
+    title: "Moverme un poco"
+    front: "Todo mi cuerpo quiere moverse, no solo mi pulgar."
+    back: "Levántate, estira los brazos hacia arriba y camina hasta una ventana. Nombra tres cosas que veas afuera."
+  - id: s1-06
+    icon: glyph-phone-basket
+    ageBands: ["13-17", "adults"]
+    title: "Poner distancia"
+    front: "Si está lejos, es más fácil soltarlo."
+    back: "Guarda el teléfono en otra habitación, un cajón o una bolsa durante diez minutos. Cuéntaselo a alguien, para tener apoyo."
+  - id: s1-07
+    icon: glyph-puzzle
+    ageBands: ["13-17", "adults"]
+    title: "Elegir a propósito"
+    front: "Si tomo el teléfono, es mi decisión. ¿Para qué?"
+    back: "Antes de desbloquearlo, di tu motivo en voz alta: una sola cosa y cuánto tiempo. Cuando termines, vuelve a dejarlo."
+  - id: s1-08
+    icon: sticker-sun
+    ageBands: ["13-17", "adults"]
+    title: "Volver a empezar"
+    front: "Tuve un tropiezo. Es humano. Puedo empezar de nuevo ahora mismo."
+    back: "Deja el teléfono y bebe un vaso de agua, sin regañarte. Si a menudo sientes que no lo controlas, habla con alguien de confianza o un profesional."

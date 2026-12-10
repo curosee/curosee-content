@@ -1,0 +1,60 @@
+translationKey: calm-limit-setter
+code: P1
+persona: parent
+icon: glyph-phone-basket
+title: "Límites con calma"
+description: "Ocho frases amables y firmes para terminar el tiempo de pantalla. Di el frente de la tarjeta, haz el reverso y mantén el límite con menos tensión."
+updated: "2026-12-10"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "f4f77b3b8b7f8f07"
+cards:
+  - id: p1-01
+    icon: glyph-phone-basket
+    ageBands: ["3-5", "6-9", "10-12"]
+    title: "Se acabó el tiempo"
+    front: "Veo que te gustaría seguir. Por hoy terminamos. ¿Elegimos juntos qué hacer ahora?"
+    back: "Ponte a su altura, dilo una sola vez y espera. Ofrece dos opciones sin pantallas, como dibujar o ayudar con la cena."
+  - id: p1-02
+    icon: glyph-board-game
+    ageBands: ["3-5", "6-9", "10-12"]
+    title: "Cinco minutos más"
+    front: "Cinco minutos más y paramos. Muéstrame tu parte favorita antes de apagar."
+    back: "Avisa en persona, no desde otra habitación. Pasa el último minuto a su lado y haz una pregunta sobre el juego o el video."
+  - id: p1-03
+    icon: sticker-heart
+    ageBands: ["6-9", "10-12", "13-17"]
+    title: "No es un castigo"
+    front: "Esto no es un castigo. Cuidar tu sueño y tu tiempo libre es parte de mi trabajo."
+    back: "Da una sola razón, corta, y detente ahí. Si tu hijo discute, asiente y repite la misma frase con voz suave."
+  - id: p1-04
+    icon: sticker-star
+    ageBands: ["6-9", "10-12"]
+    title: "Hoy no"
+    front: "No digo nunca. Digo hoy no. Busquemos un momento que nos venga bien a los dos."
+    back: "Anota con tu hijo el próximo momento de pantalla en el calendario familiar. Con una fecha clara, un “no” se acepta mejor."
+  - id: p1-05
+    icon: glyph-dinner
+    ageBands: ["3-5", "6-9", "10-12", "13-17"]
+    title: "La cena es nuestra"
+    front: "La cena es nuestro momento. Todos los teléfonos descansan en la cesta, el mío también."
+    back: "Pon una cesta o un tazón junto a la mesa y deja ahí tu teléfono primero. Luego pregunta a cada persona por su mejor momento del día."
+  - id: p1-06
+    icon: glyph-sleep
+    ageBands: ["6-9", "10-12", "13-17"]
+    title: "Los teléfonos duermen"
+    front: "Los teléfonos duermen fuera del dormitorio. ¿Les damos juntos las buenas noches?"
+    back: "Prepara un solo lugar de carga para toda la familia, en la cocina o el pasillo. Esta noche, enchufa primero tu teléfono."
+  - id: p1-07
+    icon: glyph-talk
+    ageBands: ["10-12", "13-17"]
+    title: "Te toca proponer"
+    front: "Quiero oír tu idea. ¿Qué límite sería justo para los dos?"
+    back: "Escucha dos minutos sin responder. Anota un punto en el que estén de acuerdo, pruébenlo una semana y vuelvan a hablar."
+  - id: p1-08
+    icon: sticker-rainbow
+    ageBands: ["3-5", "6-9", "10-12", "13-17"]
+    title: "Sigo aquí"
+    front: "Sé que te molesta, y es normal. El límite no cambia, y yo estoy aquí contigo."
+    back: "Quédate cerca, sin añadir palabras ni reglas nuevas. Cuando pase la tormenta, ofrece un abrazo, un vaso de agua o un paseo corto."

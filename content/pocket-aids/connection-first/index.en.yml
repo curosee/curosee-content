@@ -1,0 +1,59 @@
+translationKey: connection-first
+code: P5
+persona: parent
+icon: sticker-heart
+title: "Connection first"
+description: "Eight small ideas to enjoy time with your child before you talk about screens. Most take ten minutes or less and need nothing special."
+updated: "2026-12-10"
+sourceLocale: en
+translation:
+  status: source
+cards:
+  - id: p5-01
+    icon: glyph-ball
+    ageBands: ["3-5", "6-9"]
+    title: "Ten minutes, your way"
+    front: "For ten minutes, you choose the game and I’ll follow."
+    back: "Leave your phone in another room and set a kitchen timer. Follow your child’s lead: no teaching, no correcting, just play."
+  - id: p5-02
+    icon: glyph-board-game
+    ageBands: ["6-9", "10-12", "13-17"]
+    title: "Show me your world"
+    front: "Teach me about something you love online. I really want to understand it."
+    back: "Ask two curious questions, without judging. Then look for an offline version: draw the character or build the scene."
+  - id: p5-03
+    icon: glyph-dinner
+    ageBands: ["6-9", "10-12", "13-17"]
+    title: "Three small questions"
+    front: "What was good today? What was hard? What are you looking forward to?"
+    back: "Ask at dinner or bedtime, with phones out of reach. Go first: share one small, true moment from your own day."
+  - id: p5-04
+    icon: glyph-cooking
+    ageBands: ["6-9", "10-12", "13-17"]
+    title: "You’re the chef"
+    front: "Tonight you run the kitchen and I help. What shall we make?"
+    back: "Let your child pick a dish and lead one step: washing, stirring or setting the table. Music on, screens off."
+  - id: p5-05
+    icon: glyph-walk
+    ageBands: ["10-12", "13-17"]
+    title: "Walk and talk"
+    front: "Come for a short walk with me. We can talk, or just walk."
+    back: "Leave the phones at home. Walk side by side: it can be easier to talk when no one is looking at you."
+  - id: p5-06
+    icon: glyph-tent
+    ageBands: ["3-5", "6-9", "10-12", "13-17"]
+    title: "One hour unplugged"
+    front: "This weekend, let’s take one hour off screens, all of us. What would you love to do?"
+    back: "Everyone writes one idea on a slip of paper. Draw one, turn every screen off for an hour and do it together."
+  - id: p5-07
+    icon: glyph-book
+    ageBands: ["3-5", "6-9"]
+    title: "Story time"
+    front: "Choose a book or a family story. I’ll do all the voices."
+    back: "Settle under a blanket, with a flashlight if you like. No book? Tell a story from your own childhood."
+  - id: p5-08
+    icon: sticker-heart
+    ageBands: ["6-9", "10-12", "13-17"]
+    title: "A kind note"
+    front: "I noticed something great about you today, and I wrote it down."
+    back: "Write one true sentence, such as “I loved your patience today.” Slip it into a school bag, a shoe or a pocket."

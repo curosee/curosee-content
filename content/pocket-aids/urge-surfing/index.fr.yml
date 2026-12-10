@@ -1,0 +1,60 @@
+translationKey: urge-surfing
+code: S1
+persona: self
+icon: sticker-rainbow
+title: "Surfer sur l’envie"
+description: "Huit gestes courts pour quand votre téléphone vous attire. Remarquez l’envie, laissez-la monter et passer, puis choisissez pour de bon."
+updated: "2026-12-10"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "ab2da75b99451d89"
+cards:
+  - id: s1-01
+    icon: sticker-leaf
+    ageBands: ["13-17", "adults"]
+    title: "Une pause"
+    front: "Mon téléphone m’attire. Je peux attendre trente secondes et simplement observer."
+    back: "Posez le téléphone face cachée et comptez lentement trente secondes. Inutile de lutter contre l’envie, regardez-la passer."
+  - id: s1-02
+    icon: glyph-talk
+    ageBands: ["13-17", "adults"]
+    title: "Mettre un mot"
+    front: "Qu’est-ce que je ressens : ennui, fatigue, solitude, stress ou autre chose ?"
+    back: "Dites le mot tout bas ou écrivez-le sur un papier. Puis complétez la phrase : « Ce dont j’ai vraiment besoin, c’est… »"
+  - id: s1-03
+    icon: sticker-heart
+    ageBands: ["13-17", "adults"]
+    title: "Dans le corps"
+    front: "Où est-ce que je sens cette envie ? Dans les mains, la poitrine, le ventre ?"
+    back: "Posez une main à cet endroit et soufflez lentement, cinq fois. Remarquez ce qui change, même un peu."
+  - id: s1-04
+    icon: sticker-rainbow
+    ageBands: ["13-17", "adults"]
+    title: "Comme une vague"
+    front: "Une envie, c’est comme une vague : elle monte, elle culmine, elle passe. Je peux flotter."
+    back: "Dessinez une vague en l’air du bout du doigt : inspirez quand elle monte, soufflez quand elle descend. Répétez jusqu’à ce que l’envie diminue."
+  - id: s1-05
+    icon: glyph-walk
+    ageBands: ["13-17", "adults"]
+    title: "Bouger un peu"
+    front: "C’est tout mon corps qui veut bouger, pas seulement mon pouce."
+    back: "Levez-vous, étirez les bras vers le haut et marchez jusqu’à une fenêtre. Nommez trois choses que vous voyez dehors."
+  - id: s1-06
+    icon: glyph-phone-basket
+    ageBands: ["13-17", "adults"]
+    title: "Prendre de la distance"
+    front: "Hors de portée, c’est plus facile de lâcher prise."
+    back: "Rangez votre téléphone dans une autre pièce, un tiroir ou un sac pendant dix minutes. Dites-le à quelqu’un, pour avoir du soutien."
+  - id: s1-07
+    icon: glyph-puzzle
+    ageBands: ["13-17", "adults"]
+    title: "Choisir exprès"
+    front: "Si je prends mon téléphone, c’est mon choix. Pour quoi faire ?"
+    back: "Avant de le déverrouiller, dites votre raison tout haut : une seule chose, et combien de temps. Ensuite, reposez le téléphone."
+  - id: s1-08
+    icon: sticker-sun
+    ageBands: ["13-17", "adults"]
+    title: "Recommencer"
+    front: "J’ai craqué. C’est humain. Je peux recommencer tout de suite."
+    back: "Posez le téléphone et buvez un verre d’eau, sans reproches. Si vous perdez souvent le contrôle, parlez-en à un proche ou à un professionnel."

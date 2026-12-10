@@ -1,0 +1,60 @@
+translationKey: connection-first
+code: P5
+persona: parent
+icon: sticker-heart
+title: "Le lien d’abord"
+description: "Huit idées simples pour profiter d’un moment avec votre enfant avant de parler d’écrans. Souvent, dix minutes suffisent, sans rien de spécial."
+updated: "2026-12-10"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "e8ab0d493d9cb574"
+cards:
+  - id: p5-01
+    icon: glyph-ball
+    ageBands: ["3-5", "6-9"]
+    title: "Dix minutes à ta façon"
+    front: "Pendant dix minutes, tu choisis le jeu et je te suis."
+    back: "Laissez votre téléphone dans une autre pièce et réglez un minuteur de cuisine. Suivez votre enfant : sans leçon, sans correction, juste du jeu."
+  - id: p5-02
+    icon: glyph-board-game
+    ageBands: ["6-9", "10-12", "13-17"]
+    title: "Montre-moi ton univers"
+    front: "Apprends-moi quelque chose que tu aimes en ligne. J’ai vraiment envie de comprendre."
+    back: "Posez deux questions curieuses, sans juger. Puis cherchez une version hors écran : dessiner le personnage ou construire le décor."
+  - id: p5-03
+    icon: glyph-dinner
+    ageBands: ["6-9", "10-12", "13-17"]
+    title: "Trois petites questions"
+    front: "Qu’est-ce qui t’a plu aujourd’hui ? Qu’est-ce qui était difficile ? De quoi as-tu hâte ?"
+    back: "Posez-les au dîner ou au coucher, téléphones hors de portée. Commencez par vous : racontez un petit moment vrai de votre journée."
+  - id: p5-04
+    icon: glyph-cooking
+    ageBands: ["6-9", "10-12", "13-17"]
+    title: "Aux fourneaux"
+    front: "Ce soir, tu diriges la cuisine et moi, j’aide. On prépare quoi ?"
+    back: "Laissez votre enfant choisir un plat et diriger une étape : laver, mélanger ou mettre la table. Musique allumée, écrans éteints."
+  - id: p5-05
+    icon: glyph-walk
+    ageBands: ["10-12", "13-17"]
+    title: "Marcher et parler"
+    front: "Viens faire un petit tour avec moi. On peut parler, ou juste marcher."
+    back: "Laissez les téléphones à la maison. Marchez côte à côte : c’est parfois plus facile de parler quand personne ne nous regarde."
+  - id: p5-06
+    icon: glyph-tent
+    ageBands: ["3-5", "6-9", "10-12", "13-17"]
+    title: "Une heure débranchée"
+    front: "Ce week-end, on s’offre une heure sans écran, tous ensemble. De quoi aurais-tu envie ?"
+    back: "Chacun écrit une idée sur un papier. Tirez-en une au sort, éteignez tous les écrans pendant une heure et lancez-vous ensemble."
+  - id: p5-07
+    icon: glyph-book
+    ageBands: ["3-5", "6-9"]
+    title: "L’heure de l’histoire"
+    front: "Choisis un livre ou une histoire de famille. Je fais toutes les voix."
+    back: "Installez-vous sous une couverture, avec une lampe de poche si vous voulez. Pas de livre ? Racontez un souvenir d’enfance."
+  - id: p5-08
+    icon: sticker-heart
+    ageBands: ["6-9", "10-12", "13-17"]
+    title: "Un petit mot doux"
+    front: "J’ai remarqué quelque chose de super chez toi aujourd’hui, et je l’ai écrit."
+    back: "Écrivez une phrase vraie, comme « J’ai adoré ta patience aujourd’hui ». Glissez-la dans un cartable, une chaussure ou une poche."

@@ -1,0 +1,59 @@
+translationKey: micro-alternatives
+code: S3
+persona: self
+icon: glyph-paint
+title: "Instead of scrolling"
+description: "Eight tiny things to do when your hand reaches for the phone. Each takes five minutes or less, anywhere, with almost nothing."
+updated: "2026-12-10"
+sourceLocale: en
+translation:
+  status: source
+cards:
+  - id: s3-01
+    icon: sticker-rainbow
+    ageBands: ["13-17", "adults"]
+    title: "Waiting in line"
+    front: "Waiting? Let your eyes travel instead of your thumb."
+    back: "Find five things of the same color around you. Then invent a short story about one of them."
+  - id: s3-02
+    icon: glyph-paint
+    ageBands: ["13-17", "adults"]
+    title: "Two-minute drawing"
+    front: "Got a pen nearby? Draw for two minutes."
+    back: "Draw your cup, your hand or the view without lifting the pen. It doesn’t need to look good."
+  - id: s3-03
+    icon: glyph-book
+    ageBands: ["13-17", "adults"]
+    title: "Just one page"
+    front: "Read one page. Only one. Then stop, or keep going."
+    back: "Leave a book or magazine where your phone usually sits, such as the sofa or your bedside. Reach for it first."
+  - id: s3-04
+    icon: glyph-music
+    ageBands: ["13-17", "adults"]
+    title: "Song break"
+    front: "One song, no screen. Listen or dance."
+    back: "Start a song, turn the phone face down and follow one instrument to the end. Or hum it yourself and move."
+  - id: s3-05
+    icon: glyph-plant
+    ageBands: ["13-17", "adults"]
+    title: "Green minute"
+    front: "Go and say hello to something green."
+    back: "Water a plant, touch a leaf or watch a tree through the window for one minute. Spot one new detail."
+  - id: s3-06
+    icon: glyph-ball
+    ageBands: ["13-17", "adults"]
+    title: "Stretch and look far"
+    front: "Raise your arms, roll your shoulders, look far away."
+    back: "Hold each one for three slow breaths. Let your eyes rest on the farthest thing you can see."
+  - id: s3-07
+    icon: glyph-talk
+    ageBands: ["13-17", "adults"]
+    title: "A real hello"
+    front: "Want company? Say hello to someone you know."
+    back: "Ask them, “How’s your day going?” No one around? Write two lines on paper to give someone later."
+  - id: s3-08
+    icon: glyph-sleep
+    ageBands: ["13-17", "adults"]
+    title: "Close the day"
+    front: "The day is done. My phone can rest, and so can I."
+    back: "Plug the phone in outside the bedroom. On paper, write tomorrow’s first task and one good moment from today."

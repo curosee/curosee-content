@@ -1,0 +1,60 @@
+translationKey: conversation-starters
+code: H1
+persona: supporter
+icon: glyph-talk
+title: "Abrir la conversación"
+description: "Ocho maneras amables de hablar de pantallas con alguien que te importa. Haz una pregunta, escucha bien y deja la puerta abierta."
+updated: "2026-12-10"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "6dd8bb76fb497cb7"
+cards:
+  - id: h1-01
+    icon: sticker-heart
+    ageBands: ["13-17", "adults"]
+    title: "Empezar con cariño"
+    front: "Extraño pasar tiempo contigo. ¿Tomamos un café o un té esta semana?"
+    back: "Elige un momento tranquilo, lejos de cualquier discusión. Propón algo sencillo, sin mencionar las pantallas en la primera frase."
+  - id: h1-02
+    icon: glyph-talk
+    ageBands: ["13-17", "adults"]
+    title: "Preguntar primero"
+    front: "Me gustaría hablarte de algo. ¿Es buen momento?"
+    back: "Si dice que no, responde “Gracias por decírmelo” y pregunta cuándo sería mejor. Esperar es una muestra de respeto."
+  - id: h1-03
+    icon: sticker-leaf
+    ageBands: ["13-17", "adults"]
+    title: "Lo que noté"
+    front: "Últimamente te noto con poca energía. ¿Cómo estás, de verdad?"
+    back: "Menciona una sola cosa que viste, sin “siempre” ni “nunca”. Luego guarda silencio y cuenta hasta diez en tu mente."
+  - id: h1-04
+    icon: glyph-board-game
+    ageBands: ["13-17", "adults"]
+    title: "Lo que te aporta"
+    front: "¿Qué es lo que más te gusta de eso? Me gustaría entender."
+    back: "Busca la necesidad detrás de la pantalla: descansar, estar con amigos, sentirse capaz. Luego repite con tus palabras lo que oíste."
+  - id: h1-05
+    icon: sticker-star
+    ageBands: ["13-17", "adults"]
+    title: "De cero a diez"
+    front: "Del 0 al 10, ¿qué tan a gusto estás con tu tiempo de pantalla?"
+    back: "Agradece la respuesta y pregunta: “¿Qué lo subiría un punto?”. Deja que la persona lo descubra, sin darle consejos."
+  - id: h1-06
+    icon: glyph-phone-basket
+    ageBands: ["13-17", "adults"]
+    title: "A mí también"
+    front: "A mí también me cuesta dejar el teléfono. ¿Probamos algo juntos?"
+    back: "Propón un pequeño plan compartido para esta semana, como una comida sin teléfonos o un paseo por la tarde. Y cumple tu parte."
+  - id: h1-07
+    icon: sticker-rainbow
+    ageBands: ["13-17", "adults"]
+    title: "Ofrecer ayuda"
+    front: "No tienes que resolver esto sin ayuda. ¿Buscamos apoyo juntos?"
+    back: "Ofrece un paso concreto, como buscar un médico o un psicólogo. Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país."
+  - id: h1-08
+    icon: sticker-sun
+    ageBands: ["13-17", "adults"]
+    title: "La puerta queda abierta"
+    front: "No hace falta que respondas ahora. Me importas y estoy aquí cuando quieras hablar."
+    back: "Detente ahí y hagan juntos algo cotidiano. Cuídate también: cuéntale a alguien de confianza cómo te sientes."
