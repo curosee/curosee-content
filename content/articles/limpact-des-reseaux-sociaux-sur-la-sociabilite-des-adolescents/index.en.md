@@ -1,103 +1,114 @@
 ---
 translationKey: limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents
-title: The impact of social media on adolescents' sociability
-description: In a world where technology is evolving rapidly, social media have become an essential part of adolescents' lives.
+title: "Social media and teen friendships: benefits, risks and balance"
+description: "Social media helps many teens stay close to friends and find support, but it can also bring comparison and exclusion. It depends on who, what and when."
 date: "2024-02-06"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents/cover.webp
-imageAlt: The impact of social media on adolescents' sociability
+imageAlt: A teenager holds a smartphone showing a screen of app icons, with a laptop on the desk behind
 imageCredit: Arpad Czapp / Unsplash
-sourceLocale: fr
+faq:
+  - q: Are online friends real friends?
+    a: "They can be. Many teens have friends they know mostly online, through games, hobbies or communities, and these friendships can be supportive. Ask about them as you would about any friend. Agree on basic safety: no personal details or photos for people they have not met, and any meeting in person only with your knowledge, in a public place, with an adult nearby."
+  - q: My teen is shy. Is social media good or bad for them?
+    a: "It can be a gentle way in. Some shy teens find it easier to start a conversation by message and then feel more confident in person. Watch whether online contact leads to more connection or replaces it. Encourage small offline steps, like inviting one friend to do something they both enjoy."
+  - q: Should I follow my teen on social media?
+    a: "It depends on their age and on trust. For younger teens, the American Psychological Association (2023) advises adult monitoring, balanced with their need for privacy, with more freedom as they grow. Ask your teen rather than doing it secretly, and agree on what following means, such as no public comments and no screenshots."
+seo:
+  title: "Social media and teen friendships: benefits and risks"
+sourceLocale: en
 translation:
-  status: machine
-  sourceHash: 1ff36b6d2c0a62fc
+  status: source
 draft: false
 legacy:
   wpId: 744
   wpUrl: https://cms.curosee.com/articles/screen-exposure/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents/
 ---
 
-In a world where technology evolves at high speed, social networks have become an essential part of adolescents' lives. These digital platforms offer unique opportunities for connection and self-expression. However, they also involve challenges and risks for the well-being of young users.
+Social media can be good and bad for teen friendships. It depends on who is using it, what they do there and when. It helps many teens stay in touch and find support, especially those who feel different. It can also bring comparison, exclusion and lost sleep. Talking with your teen helps more than banning it or ignoring it.[^1][^2]
 
-## Overview of social networks and their role among adolescents
+## Key takeaways
 
-Social networks, such as Instagram, Snapchat and TikTok, have established themselves as central spaces for adolescents' social interaction. They allow young people to share moments of their lives, express their opinions and connect with people who have similar interests. The algorithms of these platforms play a major role in how content is presented to users. They influence what users see and promote engaging content. However, constant exposure to idealized images and narratives on social networks can have a negative impact on adolescents' self-esteem, leading them to unfavorable social comparisons (Li, Shen, & Zhang, 2023)[^1].
+- The American Psychological Association (APA, 2023) says social media is not inherently good or bad for young people; effects depend on the teen and their situation.[^1]
+- The US National Academies (2024) found not enough evidence that social media causes changes in teen health across the population, and listed real benefits, such as support for teens who feel alone.[^2]
+- The US Surgeon General (2023) warned that social media may help some young people but can also carry a serious risk of harm.[^3]
+- A large UK study found that the link between social media and life satisfaction changes with age, and differs for girls and boys.[^4]
+- Time with friends offline still matters, and parents can make room for it.
 
-### The growing importance of social networks in adolescents' lives
+## Is social media good or bad for teen friendships?
 
-The integration of these platforms into adolescents' daily lives reflects a significant transformation in their modes of communication and socialization. These digital tools facilitate access to a vast online community. In addition, they influence the way young people perceive themselves and the world around them.
+Both, depending on three things.
 
-According to a 2022 survey conducted by Diplomeo in collaboration with BDE, 78% of adolescents who own a mobile phone also have a social media account, while 40% of young people aged 16 to 25 spend on average between 3 and 5 hours on them daily.
+- **Who:** a confident teen with good friends offline may use it very differently from a teen who feels lonely or anxious. The APA (2023) says effects depend on each teen's personal and psychological characteristics and social circumstances.[^1]
+- **What:** chatting with close friends, making things together and following hobbies is different from endless scrolling through strangers' highlights.
+- **When:** late at night it can replace sleep. During homework or family meals it can replace other things that matter.
 
-## Impact of social networks on adolescents' mental health
+The National Academies (2024) concluded there is not enough evidence to say social media causes changes in teen health across the population. They also noted that research often cannot tell which comes first: social media affecting wellbeing, or wellbeing affecting how teens use social media.[^2]
 
-### Effects on self-esteem and feelings of loneliness
+## How can social media help friendships?
 
-Overexposure to idealized images and narratives online can negatively impact adolescents' self-esteem, leading them to unfavorable social comparisons. Likewise, although these platforms represent opportunities for connection, they can also contribute to feelings of loneliness and isolation for some young people.
+- **Staying in touch.** It keeps friendships going after a move, a change of school or across countries, and it connects teens with family far away.[^2]
+- **Finding support.** The National Academies note that young people coping with bereavement, serious illness or mental health problems may find support online that they do not have offline. LGBTQ+ teens may find help or community.[^2]
+- **Shared interests.** A teen who loves an unusual hobby may find others who share it, which can build confidence.
 
-### Adolescents' mental health in the face of social media consumption
+## How can it hurt?
 
-Overuse of social networks has been associated with various psychological problems, such as anxiety and depression. Adolescents are particularly vulnerable to the effects of this overexposure, which underscores the need for moderate and mindful use (Aisyah et al., 2023)[^2].
+- **Comparison.** Social media can encourage unhealthy comparisons with others.[^2] Our article on [social media, body image and self-esteem](/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants) has practical steps.
+- **Exclusion and conflict.** Seeing photos of a party you were not invited to, or being left out of a group chat, can hurt. So can mean comments. Read more about the [risks of social media and online bullying](/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants).
+- **Time.** Social media can take time that could go to sleep, exercise, studying or other activities.[^2]
 
-### Fear of missing out (FOMO) and its influence
+A large UK study followed more than 17,000 young people aged 10 to 21. At certain ages, higher social media use predicted lower life satisfaction a year later: around 11 to 13 for girls and 14 to 15 for boys, and again around 19 for both. It also worked the other way: lower life satisfaction predicted more social media use later.[^4] These findings are based on self-reports and show patterns, not certain cause.
 
-The FOMO phenomenon, exacerbated by these platforms, pushes adolescents to stay glued to their screens for fear of missing important events or interactions. This pressure can lead to stress and anxiety. It may impact their overall well-being. Moreover, cyberbullying is a major challenge on these media with a deep impact on young people's psychology. Studies have shown that teachers play an important role in managing this scourge by offering decision-making models to help guide students in handling these situations (Zhao et al., 2022)[^3].
+Many families notice that the pressure to keep up can be intense, a feeling often called FOMO (fear of missing out). Our article on [social media and stress](/articles/les-reseaux-sociaux-pour-le-maintien-du-lien-social-ou-source-de-stress) looks at it in more detail.
 
-## Adolescents' socialization in the digital age
+## Is chatting better than scrolling?
 
-### Comparison of online and offline socialization
+Maybe, but the evidence is mixed. A popular idea is that "active" use, such as messaging friends or creating posts, is good for wellbeing, while "passive" scrolling is bad. A review of 40 studies found that most did not support this simple split.[^5] What seems to matter more is the content, the people involved and how a teen is feeling at the time.
 
-These types of platforms offer new spaces for socialization. They give young people the possibility to stay in touch, exchange information and provide emotional support to their friends. Nevertheless, they do not replace face-to-face interactions. Indeed, the latter are fundamental for the development of social and emotional skills. A balance between the two forms of socialization is necessary for healthy adolescent development.
+So instead of judging the app, ask your teen how specific uses make them feel.
 
-### Social media as places of socialization: advantages and challenges
+## What can I ask my teen?
 
-Social networks also foster a sense of belonging, especially for young people who feel marginalized in their immediate environment. However, they also present challenges to be addressed, such as cyberbullying and peer pressure, which can have negative consequences on mental health (Aulia, Nurhidayani, & Afriona, 2019)[^4].
+Pick a relaxed moment, such as a car ride or cooking together. Listen more than you talk.
 
-### Impact on social relationships and isolation
+1. "Who do you talk to most online?"
+2. "What's the best thing about it? And the most annoying?"
+3. "How do you usually feel after scrolling for a while?"
+4. "Has anything happened online that upset you or a friend?"
+5. "What would you miss if you took a break for a weekend?"
 
-The use of these digital platforms influences the quality of adolescents' social relationships, with varied effects on their sense of connection and isolation. Using social networks in a balanced way is therefore necessary to promote healthy relationships and avoid social isolation.
+If you want to explore further, see how [middle-school students use screens with friends](/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite).
 
-## Positive and negative effects of social media use
+## How do we keep offline anchors?
 
-### Benefits of connectivity and online support
+Offline time with friends does not have to compete with phones. It just needs space.
 
-Social media can play a positive role in adolescents' lives. They help maintain social ties, as they facilitate communication with peers. They also provide a space for self-expression and self-discovery. Users can use them as a means of mutual support.
+- Make your home a welcoming place for friends, with snacks and a bit of privacy.
+- Help with lifts to clubs, sport, music or volunteering.
+- Keep some family times phone-free, such as dinner, and do the same yourself.
+- Respect your teen's privacy, and agree on safety rules together rather than checking secretly.
 
-### Risks related to overexposure and inappropriate use
+## Try this offline
 
-However, excessive or inappropriate use of these tools among children and young people can lead to risks for their mental health and well-being. They are not immune to inappropriate content, potential cyberbullying and compulsive use of the platforms.
+**One friend, one bowl, 45 minutes.** For ages 11 and up. You need snacks and an activity: a board game, baking, a ball, or a walk.
 
-### Strategies to balance the effects
+1. Suggest your teen invites one friend over.
+2. When they arrive, everyone's phones go in a bowl for 45 minutes, including yours if you are joining in.
+3. Offer an activity, then step back and let them lead.
+4. Afterwards, ask your teen what they enjoyed, without making a point about phones.
 
-It is important to adopt strategies to balance the effects of social networks on adolescents. This includes, among other things, setting usage limits, promoting offline activities and providing social media education. These different solutions help develop a critical and conscious use of these tools.
+Print the [conversation cards](/printables) for family dinners or car rides.
 
-## The role of parents and media education by adults
+*This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.*
 
-### How parents can help manage use of these tools
+[^1]: American Psychological Association (2023). Health advisory on social media use in adolescence. https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use
 
-Parents play a key role in managing their children's use of these platforms. For example, they can establish clear rules such as setting a number of hours per day on social networks and screens. Open discussions about online experiences should be encouraged. Education about potential risks and responsible online behaviors is also crucial.
+[^2]: National Academies of Sciences, Engineering, and Medicine (2024). Social Media and Adolescent Health. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396
 
-### Good practices for healthy use of these networks
+[^3]: Office of the US Surgeon General (2023). Social Media and Youth Mental Health: The U.S. Surgeon General's Advisory. https://www.hhs.gov/sites/default/files/sg-youth-mental-health-social-media-advisory.pdf
 
-It is important to encourage good practices for healthy use of social networks, such as awareness of privacy management, recognition and prevention of cyberbullying, and valuing face-to-face interactions.
+[^4]: Orben A, Przybylski AK, Blakemore SJ, Kievit RA (2022). Windows of developmental sensitivity to social media. *Nature Communications*, 13, 1649. https://doi.org/10.1038/s41467-022-29296-3
 
-### Importance of social media education for adolescents and their families
-
-This education is fundamental to help adolescents and their families navigate the digital landscape in a safe and responsible way. It includes learning digital literacy, understanding the impact of these platforms on mental health and developing skills for a critical use of these tools.
-
-## In conclusion
-
-Social networks have a profound impact on adolescents' sociability. They offer both opportunities and challenges. A balanced approach that involves conscious and moderate use, as well as active support from parents and educators, is essential to maximize benefits and minimize the risks associated with these digital media.
-
-**Disclaimer**
-
-This article provides an overview based on general research and should not replace professional advice. For specific concerns, please consult a specialist.
-
-[^1]: Li, X., Shen, H., & Zhang, Z. (2023). Fabricating Salacious Rumors on the Internet exists among Adolescents Affect the Emotions, Mental Health, and Well-being of Bystanders or Spreaders. _Journal of Emotional and Behavioral Disorders_. [https://dx.doi.org/10.54097/ehss.v22i.13353](https://doi.org/10.54097/ehss.v22i.13353)
-
-[^2]: Aisyah, F., Juliansyah, D., Salamah, U., Utama, M. A., Falah, O. K., & Miati, A. (2023). PENGARUH MEDIA SOSIAL TERHADAP KESEHATAN MENTAL PADA REMAJA. _Journal of Education and Learning_. [https://dx.doi.org/10.61994/educate.v1i1.114](https://doi.org/10.61994/educate.v1i1.114)
-
-[^3]: Zhao, H.-b., Weng, H., Weng, Q., Huang, Z., & Lee, K. C. S. (2022). Teachers’ management of cyberbullying on China’s social media sites: A case study in Shandong Province, China. _Cognition and Communication_. [https://dx.doi.org/10.1080/2331186X.2022.2127502](https://doi.org/10.1080/2331186X.2022.2127502)
-
-[^4]: Aulia, P., Nurhidayani, W., & Afriona, V. (2019). The Correlation of Assertive Behavior and Online Gaming Addiction with Cyberbullying Behavior at Social Media in Adolescents in Padang City. _Journal of Cyberpsychology, Behavior, and Social Networking_. [https://dx.doi.org/10.1515/9783110679977-018](https://doi.org/10.1515/9783110679977-018)
+[^5]: Valkenburg PM, van Driel II, Beyens I (2022). The associations of active and passive social media use with well-being: A critical scoping review. *New Media & Society*, 24(2), 530-549. https://doi.org/10.1177/14614448211065425

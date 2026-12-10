@@ -1,100 +1,101 @@
 ---
 translationKey: les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation
-title: Les jeux vidéo et leur impact sur l’isolement et la socialisation
-description: Dans un monde numérique en constante évolution, les jeux vidéo jouent un rôle significatif dans les modes de socialisation contemporains.
+title: "Les jeux vidéo nuisent-ils aux amitiés ? Bien jouer ensemble"
+description: "Pour bien des enfants, le jeu vidéo est une vie sociale avec leurs amis. Comment le garder sympa et sûr, et l'équilibrer avec du temps hors écran."
 date: "2024-02-12"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation/cover.webp
-imageAlt: Les jeux vidéo et leur impact sur l’isolement et la socialisation
+imageAlt: Un jeune tient une tablette et joue à un jeu de course de voitures, assis à un bureau
 imageCredit: Onur Binay / Unsplash
-sourceLocale: fr
+faq:
+  - q: Mon fils ne joue qu'en ligne. A-t-il de vrais amis ?
+    a: "C'est tout à fait possible. Jouer ensemble en ligne est souvent une vraie amitié, surtout s'il joue avec les mêmes personnes, leur parle et parle d'elles. Intéressez-vous à eux. S'il ne joue qu'avec des inconnus, semble seul ou ne voit plus personne en vrai, aidez-le à créer un lien hors ligne, par exemple en invitant un ami de jeu à la maison ou en s'inscrivant à un club."
+  - q: À quel âge peut-on jouer à des jeux coopératifs ?
+    a: "Les jeux coopératifs, où les joueurs s'entraident au lieu de s'affronter, conviennent à beaucoup d'âges. De nombreux jeux de société coopératifs simples sont conçus pour les jeunes enfants, et la boîte indique l'âge. Pour les jeux vidéo, vérifiez la classification par âge, comme PEGI en Europe, et essayez le jeu vous-même d'abord. Jouer en coopération dans la même pièce est une façon facile de commencer."
+  - q: Que doit faire mon enfant si des inconnus lui parlent dans le chat vocal ?
+    a: "Pour les plus jeunes, réglez le chat sur « amis seulement », ou désactivez-le. Pour les plus grands, convenez de règles : ne jamais donner d'informations personnelles, ne jamais passer sur une appli privée avec quelqu'un qu'il ne connaît pas, et vous prévenir si quelque chose semble bizarre. Entraînez-vous ensemble à couper le son, bloquer et signaler. Promettez-lui que vous en parler ne lui fera pas perdre le jeu, pour qu'il continue à se confier."
+sourceLocale: en
 translation:
-  status: source
+  status: machine
+  sourceHash: 01eb197523ea908b
 draft: false
 legacy:
   wpId: 798
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation/
 ---
 
-Dans un monde numérique en constante évolution, les jeux vidéo jouent un rôle significatif dans les modes de socialisation contemporains. Cet article explore comment ces divertissements influencent à la fois l’isolement et la socialisation, s’appuyant sur des recherches scientifiques pour éclairer le sujet.
+Pour la plupart des enfants, les jeux vidéo ne nuisent pas aux amitiés. Beaucoup jouent avec des amis, en ligne ou côte à côte sur le canapé, et discutent, s'organisent et rient ensemble. Certains chercheurs estiment que les jeux peuvent aussi apporter des bénéfices sociaux. Ce qui compte le plus : avec qui votre enfant joue, la sécurité dans le chat vocal, et du temps gardé pour les amis et la famille hors écran.[^1]
 
-## Les interactions sociales dans les jeux vidéo
+## À retenir
 
-Les jeux vidéo offrent un espace nouveau pour l’interaction sociale et l’engagement civique. Leur accès est également facilité par une variété de caractéristiques structurelles et communautaires. Jackson Schwalb, dans son étude sur la socialisation et l’engagement civique dans le champ virtuel des jeux vidéo, utilise la théorie de la pratique de Bourdieu pour analyser comment les jeux vidéo peuvent faciliter l’engagement social et civique, ainsi que produire diverses formes de capital utilisables dans le monde virtuel et réel \[[Schwalb, 2021](https://doi.org/10.30707/etd2021.20211012065806201920.999957)\][^1].
+- Beaucoup de jeux sont désormais sociaux : les enfants jouent avec des amis, en équipe, et discutent en jouant.[^1]
+- Une revue publiée dans *American Psychologist* a avancé que jouer aux jeux vidéo pourrait avoir des bénéfices cognitifs, motivationnels, émotionnels et sociaux, et a appelé à davantage de recherches.[^1]
+- Jouer dans la même pièce, en ligne avec des amis ou seul apporte des bénéfices différents, et demande d'être attentif à des choses différentes.
+- Quelques règles simples pour le chat vocal et une porte ouverte pour en parler rendent le jeu en ligne plus sûr.
+- Jouer avec votre enfant, même dix minutes, est l'un des meilleurs moyens de comprendre ses jeux.
 
-### Les jeux de vidéo et la socialisation
+## Le jeu vidéo est-il une vie sociale pour les enfants ?
 
-La perception et l’exposition aux jeux de hasard, aux jeux d’argent et aux jeux vidéo chez les préadolescents et leurs parents révèlent différentes dynamiques de socialisation. Cette étude met en évidence la normalisation culturelle précoce des jeux dans un contexte familial. Ceci souligne l’importance de la médiation parentale pour prévenir les dérives \[[Zaman et al., 2020](https://doi.org/10.4309/JGI.2021.46.13)\][^2].
+Pour beaucoup d'enfants, oui. Les amis se retrouvent dans un jeu après l'école, comme les générations précédentes se retrouvaient au parc. Ils s'organisent, mènent le groupe à tour de rôle, résolvent des problèmes ensemble et partagent des blagues. Les jeux donnent aussi aux enfants des sujets de conversation à l'école.
 
-### Multijoueurs et socialisation
+Une revue très citée de Granic et ses collègues (2014) a avancé que la recherche s'était surtout intéressée aux méfaits et qu'un regard plus équilibré était nécessaire. Les auteurs notaient que les jeux sont devenus « de plus en plus complexes, variés, réalistes et sociaux », et résumaient les premiers indices de bénéfices, y compris sociaux.[^1] Ils précisaient aussi que d'autres recherches étaient nécessaires. Les jeux ne sont ni bons ni mauvais en eux-mêmes. C'est la façon de jouer, avec qui et combien de temps, qui fait la différence.
 
-La dimension sociale du jeu vidéo se traduit à travers des jeux multijoueurs en ligne qui créent des communautés soudées. Ces plateformes encouragent la collaboration et l’échange entre les joueurs issus de différents horizons. Une socialisation riche et diversifiée est alors instaurée.
+Si vous craignez que le jeu soit devenu difficile à arrêter, notre article sur [les jeux en ligne et les relations familiales](/articles/dependance-aux-jeux-en-ligne-et-relations-familiales) traite de l'usage problématique. Cet article parle du côté convivial du jeu.
 
-## Jeux vidéo et isolement social
+## Seul, en ligne ou sur le canapé : quelle différence ?
 
-Les jeux vidéo contribuent à la socialisation. Néanmoins, ils peuvent aussi conduire à un isolement social si leur usage n’est pas équilibré. Une utilisation excessive peut mener à la solitude. Il est alors primordial de mettre en place un encadrement adéquat.
+| Type de jeu | Ce qu'il apporte | Ce qui demande de l'attention |
+| --- | --- | --- |
+| Seul | Se détendre, des histoires, résoudre des énigmes à son rythme | Le jeu qui remplace toutes les autres activités |
+| En ligne avec des amis | Garder le contact, le travail d'équipe, des projets communs | Les soirées tardives, les inconnus, les messages méchants |
+| Dans la même pièce (coopération sur canapé) | Rire ensemble, attendre son tour, s'amuser en famille | Les disputes pour jouer : fixez les règles avant |
 
-### Isolement social et jeux vidéo
+Un mélange est sain. Jouer sur le canapé est le moyen le plus simple pour les parents et les frères et sœurs de participer.
 
-L’isolement social peut être à la fois une cause et une conséquence de l’usage intensif des jeux vidéo. Les jeunes qui utilisent leur console comme échappatoire peuvent aggraver leur situation sans une supervision ou une surveillance appropriée.
+## Quelles sont les bases de la sécurité dans le chat vocal ?
 
-### Jeux vidéo en ligne comme solution à l’isolement
+Les chats vocaux et écrits sont l'endroit où l'amitié et les risques se rencontrent. Quelques habitudes font une grande différence.
 
-L’utilisation des jeux en ligne s’est révélée être un moyen efficace pour maintenir les connexions sociales. Ces plateformes deviennent des espaces où se tissent de nouvelles relations et se consolident des communautés. Elles fournissent alors un appui émotionnel vital en cas d’isolement.
+- **Vérifiez les réglages.** Regardez la classification par âge et les options de chat. Pour les plus jeunes, réglez le chat sur « amis seulement », ou désactivez-le.
+- **Jouez dans les pièces communes.** Les plus jeunes jouent mieux dans le salon que seuls dans leur chambre.
+- **Gardez les informations personnelles pour soi.** Pas de nom complet, d'école, d'adresse, de photos ni de mots de passe.
+- **Couper le son, bloquer, signaler.** Entraînez-vous ensemble pour que votre enfant sache le faire vite.
+- **Convenez du moment où il doit vous prévenir.** Si quelqu'un est méchant, pose des questions personnelles, propose des cadeaux ou de la monnaie virtuelle, ou veut passer sur une appli privée, votre enfant vous le dit. Promettez-lui que vous en parler ne lui fera pas perdre le jeu.
 
-### Quels types de jeux vidéo favorisent la socialisation ?
+Pour en savoir plus, lisez notre article sur [le cyberharcèlement et les autres risques](/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants).
 
-Les jeux de rôle en ligne (MMORPG) et les plateformes multijoueurs sont particulièrement efficaces pour encourager la socialisation. Ils constituent des espaces pour interagir et collaborer avec les autres joueurs sur des objectifs communs.
+## Que puis-je demander à mon joueur ?
 
-### Les jeux en ligne comme moyen de créer du lien social pendant le confinement
+Montrez de l'intérêt avant de fixer des règles. Essayez ces cinq questions.
 
-Le confinement a mis en évidence la pratique du jeu vidéo comme outil pour maintenir les liens sociaux, en particulier pendant les périodes de confinement strict. Cette période a également vu l’émergence de nouvelles pratiques ludiques. Les familles et amis éloignés géographiquement se sont retrouvés autour de jeux en ligne. Des souvenirs communs sont créés malgré la distance. La popularité des jeux vidéo a connu une augmentation significative, passant de 44 % de joueurs en 2018 à 53 % durant cette période, d’après l’étude sur les pratiques culturelles menée par le Credoc.
+1. « Avec qui tu joues ? »
+2. « Tu peux me montrer comment ça marche ? »
+3. « C'est quoi ton meilleur moment dans ce jeu ? »
+4. « Il y a des joueurs qui gâchent le jeu des autres ? Tu fais quoi dans ce cas ? »
+5. « C'est quand, un bon moment pour arrêter sans perdre ta progression ? »
 
-### Les jeux de rôle en ligne et les interactions sociales
+La dernière question vous aide à vous mettre d'accord sur des moments d'arrêt qui ont du sens dans le jeu, au lieu de couper votre enfant en pleine partie.
 
-Les MMORPG permettent de développer des compétences sociales et de leadership. Les gamers sont encouragés à travailler ensemble pour atteindre des objectifs complexes. Ces environnements virtuels servent également de terrains d’expérimentation pour des stratégies de communication et de résolution de conflits. Ces dernières sont fondamentales dans la vie réelle.
+## Comment équilibrer jeux vidéo et moments en vrai ?
 
-## Les jeux en ligne et les liens familiaux
+- **Arrêter à des pauses naturelles.** Convenez d'un nombre de parties ou de niveaux, pas seulement de minutes.
+- **Protéger certains moments.** Gardez les repas et l'heure avant le coucher sans jeux.
+- **Faire venir les amis.** Invitez un ami de jeu à la maison pour jouer ensemble en vrai, puis faire autre chose.
+- **Faire de la place à d'autres plaisirs partagés.** Une soirée jeux en famille montre que jouer ensemble n'a pas besoin d'écran.
 
-Les jeux en ligne peuvent renforcer les liens familiaux. En effet, ils procurent des moments de partage et de compréhension mutuelle entre les membres de la famille. Ils permettent aux parents de s’immerger dans les univers préférés de leurs enfants. Ils aident ainsi à mieux comprendre les intérêts et passions de ces derniers.
+Vous cherchez de bons jeux à essayer ensemble ? Notre [outil de recommandation de contenus](/tools/content-recommender) peut proposer des idées selon l'âge et les centres d'intérêt.
 
-### Impacts des jeux vidéo sur les relations familiales
+## À essayer hors écran
 
-Jouer en famille peut améliorer les relations intergénérationnelles. Cela favorise également l’apprentissage mutuel. Les barrières générationnelles tombent. Les jeux deviennent un sujet de conversation commun qui renforce les liens familiaux.
+**Une soirée jeux en famille où votre enfant explique les règles.** À partir de 5 ans. Environ 45 minutes. Il vous faut un jeu de société ou de cartes, idéalement coopératif, et un goûter.
 
-### Quand le jeu vidéo rassemble les membres d’une même famille
+1. Laissez votre enfant choisir le jeu, ou apporter un jeu qu'il connaît de l'école ou de chez des amis.
+2. Votre enfant explique les règles à tout le monde. Posez des questions et laissez-le être l'expert.
+3. Jouez une partie, puis échangez les rôles pour que quelqu'un d'autre aide le plus jeune joueur.
+4. Terminez en demandant : « C'était quoi, le meilleur moment ? » Puis choisissez le jeu de la semaine prochaine.
 
-Les sessions en famille peuvent transformer les jeux vidéo en outils de rapprochement, car ils proposent des expériences communes enrichissantes. Ces moments partagés autour du jeu favorisent l’émergence d’une culture familiale unique, où chacun, quel que soit son âge. Chacun y trouve sa place et contribue à la dynamique de groupe.
+Imprimez [l'invitation à la soirée jeux et la feuille de score](/printables), ou un plateau vierge pour inventer votre propre jeu ensemble.
 
-### Comment prévenir les dérives en matière de jeux en ligne ?
-
-Il est primordial de surveiller le temps passé sur les jeux vidéo en ligne et de promouvoir un usage équilibré pour éviter les dérives potentielles. Fixer des limites claires et encourager des activités hors écran sont des stratégies recommandées. L’implication des parents dans le choix des jeux et la compréhension des contenus permet également de guider les jeunes joueurs vers une pratique saine et enrichissante.
-
-## Les autres effets des jeux vidéo
-
-Au-delà de la socialisation, les jeux vidéo ont un impact sur divers aspects de la vie des joueurs. Ils stimulent la créativité, améliorent les capacités de résolution de problèmes et peuvent même accroître l’attention et la concentration. Ces effets bénéfiques contribuent à un développement personnel riche et varié. Toutefois, un usage excessif peut également entraîner des effets négatifs, tels que la dépendance, des troubles du sommeil, une sédentarité accrue. Les impacts sur la santé mentale comme l’anxiété et la dépression ne sont pas à écrater. Une pratique modérée et consciente est donc indispensable pour éviter ces conséquences indésirables.
-
-### Impact des jeux vidéo sur la santé physique
-
-Leur impact sur la santé physique varie en fonction de la nature des jeux et de la manière dont ils sont consommés. Certains jeux, notamment ceux qui requièrent une activité physique, peuvent stimuler l’exercice et contribuer à une meilleure forme physique. Cependant, une pratique excessive peut entraîner une sédentarité préjudiciable à la santé physique.
-
-### Les jeux en ligne et le bien-être des jeunes
-
-Les jeux en ligne offrent aux jeunes une échappatoire, un moyen de se détendre et de se divertir. Ils peuvent également servir de support à l’expression de soi et à l’affirmation de son identité au sein de communautés bienveillantes. Toutefois, il est important de veiller à ce que cette pratique reste équilibrée pour ne pas affecter négativement le bien-être mental.
-
-### Les jeux vidéo et les performances scolaires des enfants
-
-L’effet des jeux vidéo sur les performances scolaires des enfants est sujet à débat. Bien utilisés, certains jeux peuvent développer des compétences utiles à l’apprentissage, comme la logique, la stratégie ou encore la gestion des ressources. Néanmoins, un usage non régulé peut impacter le temps consacré aux devoirs et à la lecture, ce qui risque d’influencer négativement les résultats scolaires.
-
-## En conclusion
-
-Les jeux vidéo ont un impact complexe sur l’isolement et la socialisation. Ils offrent des opportunités précieuses de connexion et d’interaction, mais nécessitent une approche réfléchie pour pouvoir bénéficier de leurs bienfaits et ne pas tomber dans l’addiction.
-
-**Disclaimer**
-
-Cet article est destiné à des fins éducatives et ne remplace pas les conseils d’un professionnel de la santé.
-
-[^1]: Schwalb, Jackson. « Socialization and Civic Engagement in the Virtual Field of Video Games. » 2021. [Lien vers l’étude](https://doi.org/10.30707/etd2021.20211012065806201920.999957).
-
-[^2]: Zaman, B., Mechelen, M., De Cock, R., & Huyghe, Jonathan. « Perceptions of and Exposure to Games of Chance, Gambling, and Video Gaming: Self-Reports of Preadolescents and Parents. » 2020. [Lien vers l’étude](https://doi.org/10.4309/JGI.2021.46.13).
+[^1]: Granic I, Lobel A, Engels RCME (2014). The benefits of playing video games. *American Psychologist*, 69(1), 66-78. https://doi.org/10.1037/a0034857

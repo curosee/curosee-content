@@ -1,101 +1,124 @@
 ---
 translationKey: comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants
-title: How to manage screen use and content for young children?
-description: With the omnipresence of screens and the risks of their children being overexposed, many parents have questions about their little ones' use of these…
+title: "How to choose good videos and apps for ages 2 to 6"
+description: "What children watch, and with whom, matters as much as how long. A 60-second check to pick calm, kind, ad-free videos and apps for ages 2 to 6."
 date: "2024-02-20"
+updated: "2026-12-10"
 author: curosee-team
 category: parental-education
 image: /media/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants/cover.webp
-imageAlt: How to manage screen use and content for young children?
+imageAlt: A boy in red glasses raises a finger as he talks to someone on a laptop at a table
 imageCredit: Ahmed Hindawi / Unsplash
-sourceLocale: fr
+faq:
+  - q: Is YouTube Kids safe for young children?
+    a: "Apps made for children filter a lot, but no filter is perfect, and autoplay and suggestions can still lead to videos you would not choose. Treat any video app as safer, not safe: set it to your child's age, switch off autoplay and search where you can, choose episodes in advance, and stay in the same room while your child watches."
+  - q: Are educational apps better than cartoons?
+    a: "Not automatically. \"Educational\" on a label is often a marketing word. An app that invites your child to create, think and talk, ends by itself and has no ads can be a good choice. A quiz with endless rewards may not be. A large review found that what young children watch, and whether an adult joins in, matter for outcomes, not only how long."
+  - q: Is it OK to leave cartoons on in the background?
+    a: "It is better to switch them off. A large review linked background TV with weaker thinking skills in young children, possibly because it pulls attention away from play and talk. If nobody is actually watching, turn it off. If you like some sound in the house, try music instead."
+sourceLocale: en
 translation:
-  status: machine
-  sourceHash: 35909851ab8fa4ff
+  status: source
 draft: false
 legacy:
   wpId: 886
   wpUrl: https://cms.curosee.com/articles/parental-education/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants/
 ---
 
-With the omnipresence of screens and the risks of their children being overexposed, many parents ask questions about their little ones' use of these technologies. Warning campaigns with various recommendations are regularly disseminated to help them correctly navigate the rather murky waters of the digital world. The aim of this article is also to advise parents on effectively managing screen use and the content to which their young children are exposed.
+Good videos and apps for young children are slow, kind and made for their age, have no ads, and end by themselves. How they are used matters too: watching together is linked with better outcomes than watching alone. Use the 60-second check below, switch off autoplay and stay close. At this age, less screen time is still better.[^1][^2]
 
-## The effects of screens on young children
+## Key takeaways
 
-### Ambivalent effects
+- A review of 100 studies found that the context of screen use, such as content, background TV and watching together, is linked with young children's development, not only the number of minutes.[^1]
+- Watching together was linked with better thinking skills. Background TV and content meant for older children were linked with worse outcomes.[^1]
+- WHO (2019) says up to 1 hour a day for ages 2 to 4, and less is better. French experts (2024) advise against screens until age 6, except occasional quality viewing with an adult.[^2][^3]
+- Autoplay, endless feeds and targeted ads are not designed with children's wellbeing in mind.[^4]
+- A quick quality check, a few settings and a few questions while you watch go a long way.
 
-Early exposure to screens has both positive and negative effects on young children. Denis Fougère points out in his study, [_"Is earlier better? The effects of care and early stimulation settings for young children on their cognitive and non-cognitive development"_](https://doi.org/10.3917/INSO.192.0076)[^1], that qualitative interactions, including those facilitated by screens, contribute to the cognitive and non-cognitive development of toddlers. However, the emphasis should be on the quality and relevance of the content as well as on moderation of screen time.
+## How much screen time is OK for ages 2 to 6?
 
-### Impact of screen exposure on social interactions
+The three main bodies give different answers, because they look at different questions.
 
-The COVID-19 pandemic highlighted the challenges associated with increased exposure to digital media among young children. Neil Chanchlani, Francine Buchanan and Peter Gill, in their article [_"The indirect effects of COVID-19 on the health of children and young people"_](https://doi.org/10.1503/cmaj.201008-f)[^2], discuss the potential consequences of this increased exposure, notably on social interactions and the emotional development of young children.
+- **WHO (2019):** for ages 2 to 4, no more than 1 hour a day of sitting and watching; less is better. From age 5, limit recreational screen time, with no number given.[^2]
+- **American Academy of Pediatrics (AAP, 2026):** no fixed time limit. Focus on quality content, watching together, a family media plan, and screen-free bedrooms and mealtimes.[^4]
+- **French expert commission (2024):** advises against screens until age 6, or at least strongly limited, occasional use of educational quality, with an adult.[^3]
 
-### Advice to limit screen time
+WHO looks at activity and sleep, the AAP at context and quality, and the French commission takes a precautionary view. All three agree that play, books and time together come first at this age. Whichever you follow, the advice below helps you make the screen time you do have better. Read more in our [article on screens for ages 0 to 3](/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau).
 
-It is essential to limit children's exposure time. Catherine Collombet, in her study on [_"Social inequalities in access to childcare for young children. A European comparison"_](https://doi.org/10.3406/CAF.2018.3289)[^3], highlights the importance of equitable access to quality educational content, suggesting that parents play an active role in choosing content for their children.
+## What does the AAP mean by the "5 Cs"?
 
-### Recommendations for screen use in toddlers
+The AAP's 5 Cs of media use are a simple way to think about screens with your child.[^5]
 
-Current recommendations suggest favoring screen-free activities, especially for babies under 2 years old. It is also recommended to limit exposure for older children by choosing educational and interactive content.
+- **Child:** your child's age, temperament and how they react to screens.
+- **Content:** what they watch or play, and who made it.
+- **Calm:** whether screens have become the main way your child calms down, and what else can help.
+- **Crowding out:** what screen time replaces, such as sleep, play, outdoor time or talk.
+- **Communication:** talking together about what they see.
 
-## Appropriate content for young children
+## How can I check a video or app in 60 seconds?
 
-Content appropriate to the child's age and development should take precedence. Educational apps and programs specifically designed for young children are beneficial if used in moderation and under adult supervision.
+Watch or play it yourself for one minute before your child does. Look for six things.
 
-### Recommended educational apps dedicated to early childhood
+1. **Slow.** A calm pace, gentle sounds, no constant flashing or shouting.
+2. **Kind.** Characters treat each other well and solve problems without mocking or violence.
+3. **Interactive.** It invites your child to think, talk, sing or move. For apps, open-ended play like drawing or building beats endless taps for rewards.
+4. **Ends by itself.** A clear ending, with no autoplay, endless levels or "come back tomorrow" streaks.
+5. **No ads.** No adverts, no in-app purchases, no pop-ups asking to pay or keep watching.
+6. **Fits the age.** Made for young children, with nothing scary or meant for older kids.
 
-Many educational apps that promote learning and skill development in young children are available. Parents should look for software that encourages interaction, creativity and thinking rather than passive consumption of programs.
+If it fails two or more, look for something else. Our [content recommender](/tools/content-recommender) can suggest ideas to start from.
 
-### The role of parents in choosing digital content
+## How do I switch off autoplay and ads?
 
-Parents have a key role to play in selecting digital programming for their children. They should ensure that it is not only educational but also age-appropriate and aligned with their family values.
+Settings differ by app and device, but the steps are similar.
 
-### How screens can influence children's development
+1. Set up a child profile or kids' mode with your child's age.
+2. In the app's settings, find "autoplay" or "play next" and turn it off.
+3. Choose or download specific episodes in advance, instead of letting the app suggest the next one.
+4. In the device settings, turn off in-app purchases and ask for a password for any download.
+5. For downloaded shows, airplane mode often stops suggestions and ads from loading.
+6. When the episode ends, the device goes back to its place.
 
-Screen exposure can significantly influence the cognitive, emotional and social development of young children. Parents should be aware of the potential impact of these media and strive to provide a balanced environment where off-screen activities are valued.
+## What can I ask while we watch together?
 
-## Using screens in the academic field
+Watching together works best when you talk. Three simple questions are enough.
 
-Connected devices are a valuable tool in the academic field. Indeed, they offer opportunities for interactive and engaging learning. However, their use must be carefully planned and integrated into a broader educational framework.
+- "What do you think will happen next?"
+- "How do you think she feels? Why?"
+- "Shall we try that ourselves later?"
 
-### The role of screens in schooling
+Afterwards, link the show to real life: the bus you saw, the cake you could bake, the friend who was sad.
 
-As screens are increasingly integrated into schooling, it is important to maintain a balance between digital learning and traditional teaching methods. This harmonization ensures holistic development of children and adolescents. According to a Médiamétrie report published in 2017, young people in France spend more hours annually on screens than in formal education: they spend 1,200 hours in front of screens compared to 900 hours in a school setting.
+## What are the red flags?
 
-### Digital education vs traditional teaching
+Think again about a show, app or habit if you notice:
 
-Digital education offers new learning possibilities, but should not entirely replace traditional teaching. In-person interactions and hands-on experiences remain fundamental to a child's development.
+- your child is very upset or angry every time it ends;
+- content that scares them, or that they copy in hurtful ways;
+- adverts, or characters pushing toys and products;
+- endless rewards, countdowns or "keep going" prompts;
+- chat, comments or contact with strangers;
+- screens taking the place of sleep, meals or outdoor play.
 
-## Good practices for healthy screen use in children
+A TV left on in the background is a quieter red flag. It was linked with weaker thinking skills in the same review.[^1] Our [article on background TV](/articles/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant) explains more.
 
-To ensure healthy use of connected devices, parents should establish clear limits, encourage regular breaks and promote enriching alternative activities for the healthy growth and well-being of young children.
+## Try this offline
 
-### Alternative activities to screen use for children under 2
+**Play the story: 15 minutes after a show.** For ages 2 to 6. You need a few toys, soft toys or puppets (socks work).
 
-For children under 2, adults should favor activities that stimulate human interaction and sensory development. This can include reading, board games, and outdoor activities.
+1. When the show ends, switch off and say, "Let's play the story!"
+2. Your child chooses who plays which character.
+3. Act out what happened, then change the ending together.
+4. Ask one question: "What would you do?"
 
-### The impact of screen use during meals on children
+Print the [content checklist](/printables) to keep next to the TV or tablet. For more ideas that get young children moving, read [how screens affect movement and play](/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant).
 
-Using screens at the table risks hindering family communication and healthy eating habits. Meals should be privileged moments for exchange and sharing within the family, without digital distraction.
+[^1]: Mallawaarachchi S, Burley J, Mavilidi M, et al. (2024). Early childhood screen use contexts and cognitive and psychosocial outcomes: a systematic review and meta-analysis. *JAMA Pediatrics*, 178(10), 1017-1026. https://doi.org/10.1001/jamapediatrics.2024.2620
 
-### Video games suitable for young children for limited use
+[^2]: World Health Organization (2019). Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age. https://www.who.int/publications/i/item/9789241550536. News release: https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
 
-Choosing age-appropriate and time-limited video games can be an enriching activity for children, provided it is integrated into a broader range of activities. They should then contribute positively to the child's development, for example by encouraging problem-solving, creativity, or teamwork.
+[^3]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). Enfants et écrans. À la recherche du temps perdu. Report to the President of the French Republic, p. 94. https://www.vie-publique.fr/files/rapport/pdf/293978.pdf
 
-### The role of parents in managing video games
+[^4]: Munzer T, et al.; American Academy of Pediatrics (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. Parent summary: https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 
-Parents must also ensure that time spent on these games does not replace essential growth activities such as direct social interactions, physical play and outdoor activities.
-
-## In conclusion
-
-In good practice, screens should serve intelligence. Modern parents as well as educators now have the duty to learn and teach children to use these technologies intelligently. Managing screen time for young children, the use of these tools and the content are practical means that will help achieve this goal. They should also enrich their learning environment with a variety of activities for their well-being.
-
-**Disclaimer**
-
-This article is based on research and studies available up to April 2023. Parents are encouraged to consult health and education professionals for advice tailored to their personal situation.
-
-[^1]: Fougère, D. (Date of publication not specified). Is earlier better? The effects of care and early stimulation settings for young children on their cognitive and non-cognitive development. [DOI](https://doi.org/10.3917/INSO.192.0076)
-
-[^2]: Chanchlani, N., Buchanan, F., & Gill, P. (2021). The indirect effects of COVID-19 on the health of children and young people. [DOI](https://doi.org/10.1503/cmaj.201008-f)
-
-[^3]: Collombet, C. (Date of publication not specified). Social inequalities in access to childcare for young children. A European comparison. [DOI](https://doi.org/10.3406/CAF.2018.3289)
+[^5]: American Academy of Pediatrics, Center of Excellence on Social Media and Youth Mental Health. The 5 Cs of Media Use. https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/5cs-of-media-use/

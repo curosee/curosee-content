@@ -1,101 +1,125 @@
 ---
 translationKey: comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants
-title: ¿Cómo gestionar el uso de las pantallas y el contenido en los niños pequeños?
-description: Con la omnipresencia de las pantallas y los riesgos de sobreexposición de sus hijos, muchos padres se preguntan por el uso que hacen sus pequeños de estas…
+title: "Cómo elegir buenos videos y apps para niños de 2 a 6 años"
+description: "Lo que ven los niños, y con quién, importa tanto como el tiempo. Una revisión de 60 segundos para elegir videos y apps tranquilos, amables y sin anuncios."
 date: "2024-02-20"
+updated: "2026-12-10"
 author: curosee-team
 category: parental-education
 image: /media/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants/cover.webp
-imageAlt: ¿Cómo gestionar el uso de las pantallas y el contenido en los niños pequeños?
+imageAlt: Un niño con gafas rojas levanta un dedo mientras habla con alguien en una computadora portátil sobre una mesa
 imageCredit: Ahmed Hindawi / Unsplash
-sourceLocale: fr
+faq:
+  - q: ¿Es seguro YouTube Kids para niños pequeños?
+    a: "Las apps hechas para niños filtran mucho, pero ningún filtro es perfecto, y la reproducción automática y las sugerencias pueden llevar a videos que tú no elegirías. Trata cualquier app de videos como más segura, no segura: ajústala a la edad de tu hijo, desactiva la reproducción automática y la búsqueda si puedes, elige los episodios de antemano y quédate en la misma habitación."
+  - q: ¿Las apps educativas son mejores que los dibujos animados?
+    a: "No siempre. \"Educativo\" en una etiqueta suele ser un argumento de venta. Una app que invita a tu hijo a crear, pensar y hablar, que termina sola y no tiene anuncios puede ser una buena opción. Un juego de preguntas con recompensas infinitas, quizá no. Una gran revisión encontró que lo que ven los niños pequeños, y si un adulto participa, importa, no solo cuánto tiempo."
+  - q: ¿Está bien dejar dibujos animados de fondo?
+    a: "Es mejor apagarlos. Una gran revisión asoció la tele de fondo con peores habilidades de pensamiento en niños pequeños, quizá porque quita atención al juego y a la conversación. Si nadie la está viendo de verdad, apágala. Si te gusta tener algo de sonido en casa, prueba con música."
+sourceLocale: en
 translation:
   status: machine
-  sourceHash: 35909851ab8fa4ff
+  sourceHash: b5aed7d97617615c
 draft: false
 legacy:
   wpId: 886
   wpUrl: https://cms.curosee.com/articles/parental-education/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants/
 ---
 
-Con la omnipresencia de las pantallas y los riesgos de sobreexposición de sus hijos, muchos padres se cuestionan el uso de estas tecnologías por parte de los pequeños. Se difunden regularmente campañas de advertencia con distintas recomendaciones para ayudarles a navegar correctamente en las aguas bastante turbias de lo digital. El objetivo de este artículo es también aconsejar a los padres para gestionar de manera eficaz el uso de las pantallas y el contenido al que están expuestos sus niños pequeños.
+Los buenos videos y apps para niños pequeños son lentos, amables, pensados para su edad, sin anuncios, y terminan solos. Cómo se usan también importa: ver juntos se asocia con mejores resultados que ver a solas. Usa la revisión de 60 segundos de abajo, desactiva la reproducción automática y quédate cerca. A esta edad, menos pantalla sigue siendo mejor.[^1][^2]
 
-## Los efectos de las pantallas en los niños pequeños
+## Lo esencial
 
-### Efectos ambivalentes
+- Una revisión de 100 estudios encontró que el contexto del uso de pantallas, como el contenido, la tele de fondo y ver juntos, está relacionado con el desarrollo de los niños pequeños, no solo la cantidad de minutos.[^1]
+- Ver juntos se asoció con mejores habilidades de pensamiento. La tele de fondo y el contenido pensado para niños mayores se asociaron con peores resultados.[^1]
+- La OMS (2019) recomienda como máximo 1 hora al día entre los 2 y los 4 años, y cuanto menos, mejor. Los expertos franceses (2024) desaconsejan las pantallas antes de los 6, salvo un uso ocasional, de calidad y acompañado.[^2][^3]
+- La reproducción automática, los contenidos infinitos y los anuncios dirigidos no están diseñados pensando en el bienestar de los niños.[^4]
+- Una revisión rápida de calidad, algunos ajustes y unas pocas preguntas mientras ven algo marcan una gran diferencia.
 
-La exposición temprana a las pantallas tiene efectos tanto positivos como negativos en los pequeños. Denis Fougère señala en su estudio, [_«¿Cuánto antes es mejor? Los efectos de los dispositivos de acogida y estimulación de los niños pequeños en su desarrollo cognitivo y no cognitivo»_](https://doi.org/10.3917/INSO.192.0076)[^1], que las interacciones cualitativas, incluidas las facilitadas por pantallas, contribuyen al desarrollo cognitivo y no cognitivo de los más pequeños. Sin embargo, hay que poner el énfasis en la calidad y la pertinencia del contenido así como en la moderación del tiempo frente a la pantalla.
+## ¿Cuánto tiempo de pantalla está bien de 2 a 6 años?
 
-### Impacto de la exposición a las pantallas en las interacciones sociales
+Los tres grandes organismos dan respuestas distintas, porque miran preguntas distintas.
 
-La pandemia de COVID-19 puso de manifiesto los desafíos relacionados con el aumento de la exposición a los medios digitales en los niños pequeños. Neil Chanchlani, Francine Buchanan y Peter Gill, en su artículo [_«Los efectos indirectos de la COVID-19 en la salud de niños y jóvenes»_](https://doi.org/10.1503/cmaj.201008-f)[^2], discuten las posibles consecuencias de este aumento de la exposición, en particular sobre las interacciones sociales y el desarrollo emocional de los pequeños.
+- **OMS (2019):** de 2 a 4 años, no más de 1 hora al día sentados frente a una pantalla; cuanto menos, mejor. A partir de los 5, limitar las pantallas de ocio, sin una cifra concreta.[^2]
+- **Academia Estadounidense de Pediatría (AAP, 2026):** sin un límite de tiempo fijo. Se centra en la calidad del contenido, en ver juntos, en un plan familiar de medios y en dormitorios y comidas sin pantallas.[^4]
+- **Comisión de expertos francesa (2024):** desaconseja las pantallas antes de los 6 años o, al menos, un uso muy limitado, ocasional, con contenido de calidad educativa y acompañado por un adulto.[^3]
 
-### Consejos para limitar el tiempo frente a las pantallas
+La OMS mira la actividad y el sueño, la AAP el contexto y la calidad, y la comisión francesa adopta una postura de precaución. Los tres coinciden en que el juego, los libros y el tiempo juntos van primero a esta edad. Sigas la postura que sigas, los consejos de abajo te ayudan a mejorar el tiempo de pantalla que sí tienes. Lee más en nuestro [artículo sobre las pantallas de 0 a 3 años](/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau).
 
-Es indispensable limitar el tiempo de exposición de los niños. Catherine Collombet, en su estudio sobre [_«Las desigualdades sociales en el acceso a las modalidades de acogida de los niños pequeños. Una comparación europea»_](https://doi.org/10.3406/CAF.2018.3289)[^3], pone de relieve la importancia del acceso equitativo a contenidos educativos de calidad, sugiriendo que los padres juegan un papel activo en la elección de los contenidos de sus hijos.
+## ¿Qué son las "5 C" de la AAP?
 
-### Recomendaciones para el uso de pantallas en los más pequeños
+Las 5 C del uso de medios de la AAP son una forma sencilla de pensar en las pantallas con tu hijo.[^5]
 
-Las recomendaciones actuales sugieren priorizar actividades sin pantalla, sobre todo para los bebés menores de 2 años. También se recomienda limitar esta exposición para los niños mayores, eligiendo contenidos educativos e interactivos.
+- **Child (el niño):** la edad de tu hijo, su temperamento y cómo reacciona a las pantallas.
+- **Content (el contenido):** lo que ve o juega, y quién lo creó.
+- **Calm (la calma):** si las pantallas se han vuelto la forma principal de calmar a tu hijo, y qué más puede ayudar.
+- **Crowding out (lo que se desplaza):** lo que reemplaza el tiempo de pantalla, como el sueño, el juego, el aire libre o la conversación.
+- **Communication (la comunicación):** hablar juntos de lo que ve.
 
-## Los contenidos adecuados para los niños pequeños
+## ¿Cómo revisar un video o una app en 60 segundos?
 
-Deben primar los contenidos adecuados a la edad y al desarrollo del niño. Las aplicaciones educativas y los programas diseñados específicamente para los niños pequeños son beneficiosos si se usan de manera moderada y bajo la supervisión de un adulto.
+Mírala o pruébala tú durante un minuto antes que tu hijo. Busca seis cosas.
 
-### Aplicaciones educativas recomendadas dedicadas a la primera infancia
+1. **Lento.** Un ritmo tranquilo, sonidos suaves, sin destellos ni gritos constantes.
+2. **Amable.** Los personajes se tratan bien y resuelven los problemas sin burlas ni violencia.
+3. **Interactivo.** Invita a tu hijo a pensar, hablar, cantar o moverse. En las apps, el juego abierto, como dibujar o construir, es mejor que tocar sin fin para ganar premios.
+4. **Termina solo.** Un final claro, sin reproducción automática, niveles infinitos ni rachas de "vuelve mañana".
+5. **Sin anuncios.** Sin publicidad, sin compras dentro de la app, sin ventanas que pidan pagar o seguir viendo.
+6. **Adecuado para la edad.** Hecho para niños pequeños, sin nada que dé miedo ni pensado para niños mayores.
 
-Hay numerosas aplicaciones educativas que fomentan el aprendizaje y el desarrollo de habilidades en los niños pequeños. Los padres deben buscar software que fomente la interacción, la creatividad y el pensamiento, en lugar del consumo pasivo de programas.
+Si falla en dos puntos o más, busca otra cosa. Nuestro [recomendador de contenidos](/tools/content-recommender) puede darte ideas para empezar.
 
-### El papel de los padres en la elección de contenidos digitales
+## ¿Cómo desactivo la reproducción automática y los anuncios?
 
-Los padres desempeñan un papel clave en la elección de las programaciones digitales para sus hijos. Deben asegurarse de que estas sean no solo educativas, sino también adecuadas a la edad del niño y alineadas con sus valores familiares.
+Los ajustes cambian según la app y el dispositivo, pero los pasos son parecidos.
 
-### Cómo las pantallas pueden influir en el desarrollo de los niños
+1. Crea un perfil infantil o activa el modo niños con la edad de tu hijo.
+2. En los ajustes de la app, busca "reproducción automática" o "reproducir siguiente" y desactívala.
+3. Elige o descarga episodios concretos de antemano, en lugar de dejar que la app sugiera el siguiente.
+4. En los ajustes del dispositivo, desactiva las compras dentro de apps y pide una contraseña para cualquier descarga.
+5. Con los programas descargados, el modo avión suele impedir que se carguen sugerencias y anuncios.
+6. Cuando termina el episodio, el dispositivo vuelve a su sitio.
 
-La exposición a las pantallas puede influir de manera significativa en el desarrollo cognitivo, emocional y social de los pequeños. Los padres deben ser conscientes del impacto potencial de estos medios y esforzarse por proporcionar un entorno equilibrado donde se valoren las actividades fuera de la pantalla.
+## ¿Qué puedo preguntar mientras vemos algo juntos?
 
-## Usar las pantallas en el ámbito académico
+Ver juntos funciona mejor cuando se habla. Bastan tres preguntas sencillas.
 
-Los dispositivos conectados son una herramienta valiosa en el ámbito académico. En efecto, ofrecen oportunidades de aprendizaje interactivo y atractivo. Sin embargo, su uso debe planificarse cuidadosamente e integrarse en un marco educativo más amplio.
+- "¿Qué crees que va a pasar ahora?"
+- "¿Cómo crees que se siente ella? ¿Por qué?"
+- "¿Lo probamos nosotros después?"
 
-### El papel de las pantallas en la escolaridad
+Después, relaciona el programa con la vida real: el autobús que vieron, el pastel que podrían hacer, el amigo que estaba triste.
 
-A medida que las pantallas se integran cada vez más en la escolaridad, es importante mantener un equilibrio entre el aprendizaje digital y los métodos de enseñanza tradicionales. Esta armonización garantiza un desarrollo holístico de los niños y adolescentes. Según un informe de Médiamétrie publicado en 2017, los jóvenes en Francia dedican más horas anuales a las pantallas que a la educación formal: pasan 1200 horas frente a las pantallas frente a 900 horas en un entorno escolar.
+## ¿Cuáles son las señales de alerta?
 
-### Educación digital vs enseñanza tradicional
+Replantéate un programa, una app o un hábito si notas:
 
-La educación digital ofrece nuevas posibilidades de aprendizaje, pero no debería reemplazar por completo la enseñanza tradicional. Las interacciones en persona y las experiencias prácticas siguen siendo fundamentales en el desarrollo del niño.
+- que tu hijo se enfada o se altera mucho cada vez que termina;
+- contenido que le da miedo o que imita de forma hiriente;
+- anuncios, o personajes que empujan a comprar juguetes y productos;
+- recompensas infinitas, cuentas atrás o mensajes de "sigue jugando";
+- chat, comentarios o contacto con desconocidos;
+- pantallas que ocupan el lugar del sueño, las comidas o el juego al aire libre.
 
-## Buenas prácticas para un uso saludable de las pantallas en los niños
+Una tele encendida de fondo es una señal más discreta. Se asoció con peores habilidades de pensamiento en la misma revisión.[^1] Nuestro [artículo sobre la tele de fondo](/articles/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant) lo explica mejor.
 
-Para asegurar un uso saludable de los dispositivos conectados, los padres deben establecer límites claros, fomentar pausas regulares y promover actividades alternativas enriquecedoras para un buen crecimiento y bienestar de los pequeños.
+## Prueba esto sin pantallas
 
-### Actividades alternativas al uso de pantallas para niños menores de 2 años
+**Jugar la historia: 15 minutos después de un programa.** De 2 a 6 años. Necesitas algunos juguetes, peluches o títeres (unos calcetines sirven).
 
-Para los niños menores de 2 años, los adultos deben priorizar actividades que estimulen la interacción humana y el desarrollo sensorial. Esto puede ser la lectura, los juegos de mesa y las actividades al aire libre.
+1. Cuando termine el programa, apaga y di: "¡Vamos a jugar la historia!".
+2. Tu hijo elige quién hace de cada personaje.
+3. Representen lo que pasó y luego cambien el final juntos.
+4. Haz una pregunta: "¿Tú qué habrías hecho?".
 
-### El impacto del uso de pantallas durante las comidas en los niños
+Imprime la [lista de revisión de contenidos](/printables) para tenerla junto a la tele o la tableta. Para más ideas que hagan moverse a los niños pequeños, lee [cómo las pantallas afectan el movimiento y el juego](/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant).
 
-El uso de pantallas en la mesa puede obstaculizar la comunicación familiar y los hábitos alimentarios saludables. Las comidas deben ser momentos privilegiados para el intercambio y la convivencia familiar, sin distracciones digitales.
+[^1]: Mallawaarachchi S, Burley J, Mavilidi M, et al. (2024). Early childhood screen use contexts and cognitive and psychosocial outcomes: a systematic review and meta-analysis. *JAMA Pediatrics*, 178(10), 1017-1026. https://doi.org/10.1001/jamapediatrics.2024.2620
 
-### Videojuegos adaptados a los niños pequeños para un uso limitado
+[^2]: World Health Organization (2019). Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age. https://www.who.int/publications/i/item/9789241550536. Nota de prensa (en inglés): https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
 
-Elegir videojuegos adecuados a la edad y limitados en tiempo puede ser una actividad enriquecedora para los niños, siempre que se integre en un abanico más amplio de actividades. Deben entonces contribuir positivamente al desarrollo del niño, fomentando por ejemplo la resolución de problemas, la creatividad o el trabajo en equipo.
+[^3]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). Enfants et écrans. À la recherche du temps perdu. Informe al presidente de la República Francesa, p. 94. https://www.vie-publique.fr/files/rapport/pdf/293978.pdf
 
-### El papel de los padres en la gestión de los videojuegos
+[^4]: Munzer T, et al.; American Academy of Pediatrics (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. Resumen para familias (en inglés): https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 
-Los padres también deben velar porque el tiempo dedicado a estos juegos no sustituya a actividades esenciales para el crecimiento como las interacciones sociales directas, el juego físico y las actividades al aire libre.
-
-## En conclusión
-
-En la buena práctica, las pantallas deberían estar al servicio de la inteligencia. Los padres modernos así como los educadores tienen ahora el deber de aprender y enseñar a los niños a usar de manera inteligente estas tecnologías. Gestionar el tiempo frente a las pantallas en los niños pequeños, el uso de estas herramientas y el contenido son medios prácticos que contribuirán a alcanzar este objetivo. También deben enriquecer su entorno de aprendizaje con una variedad de actividades para su bienestar.
-
-**Aviso**
-
-Este artículo se basa en investigaciones y estudios disponibles hasta abril de 2023. Se anima a los padres a consultar a profesionales de la salud y la educación para obtener consejos adaptados a su situación personal.
-
-[^1]: Fougère, D. (Fecha de publicación no especificada). ¿Cuánto antes es mejor? Los efectos de los dispositivos de acogida y estimulación de los niños pequeños en su desarrollo cognitivo y no cognitivo. [DOI](https://doi.org/10.3917/INSO.192.0076)
-
-[^2]: Chanchlani, N., Buchanan, F., & Gill, P. (2021). Los efectos indirectos de la COVID-19 en la salud de niños y jóvenes. [DOI](https://doi.org/10.1503/cmaj.201008-f)
-
-[^3]: Collombet, C. (Fecha de publicación no especificada). Las desigualdades sociales en el acceso a las modalidades de acogida de los niños pequeños. Una comparación europea. [DOI](https://doi.org/10.3406/CAF.2018.3289)
+[^5]: American Academy of Pediatrics, Center of Excellence on Social Media and Youth Mental Health. The 5 Cs of Media Use. https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/5cs-of-media-use/
