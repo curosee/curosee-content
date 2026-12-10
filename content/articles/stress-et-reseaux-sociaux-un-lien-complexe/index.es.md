@@ -1,16 +1,24 @@
 ---
 translationKey: stress-et-reseaux-sociaux-un-lien-complexe
-title: "Estrés y redes sociales: un vínculo complejo"
-description: El uso intensivo de las redes sociales puede aumentar el estrés debido a la presión de la conectividad constante, la comparación social negativa y los…
+title: "El FOMO y la presión de estar siempre conectado: cómo aliviarla"
+description: El FOMO es la preocupación de que otros se diviertan sin ti. Las rachas y las alertas lo aumentan. Unos ajustes y horarios claros para responder ayudan.
 date: "2023-08-10"
+updated: "2026-12-10"
 author: curosee-team
 category: research-findings
-image: /media/articles/stress-et-reseaux-sociaux-un-lien-complexe/cover.webp
-imageAlt: "Estrés y redes sociales: un vínculo complejo"
-sourceLocale: fr
+image: /media/articles/stress-et-reseaux-sociaux-un-lien-complexe/phone-social-app-icons.webp
+imageAlt: Un smartphone sobre una mesa muestra en pantalla los iconos de varias apps de mensajería y redes sociales.
+faq:
+  - q: ¿Es mejor desactivar las notificaciones o borrar las apps?
+    a: "Empieza por las notificaciones. Desactivar las alertas de todo salvo las llamadas y mensajes de la familia cercana y los amigos suele traer gran parte del alivio, sin aislar a tu hijo. Si una app le sigue dejando peor, probad un descanso de una o dos semanas y ved cómo se siente. Deja que decida él: una decisión propia tiene más probabilidades de durar."
+  - q: ¿Qué hacemos con las rachas?
+    a: "Las rachas premian abrir la app cada día, así que perder una puede sentirse como fallarle a un amigo. Habladlo abiertamente: es la app la que cuenta los días, no la amistad. Algunos amigos acuerdan dejar las rachas juntos, o pausarlas en vacaciones o exámenes. Tu hijo también puede avisar a sus amigos de que estará desconectado un tiempo."
+  - q: ¿Cómo puede mi hijo decir a sus amigos que no contestará enseguida?
+    a: "Breve y amable, hablando de sus hábitos y no de los amigos. Por ejemplo: «Por las noches dejo el móvil, contesto por la mañana. Si es urgente, llámame». Muchos amigos sienten la misma presión y se alegran de que alguien lo diga primero. Acordar horarios de respuesta en grupo ayuda a todos."
+sourceLocale: en
 translation:
   status: machine
-  sourceHash: 2cf348b202f5d8b5
+  sourceHash: 5d7fdae354578116
 draft: false
 aliases:
   - /articles/%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%88%d8%a7%d8%b5%d9%84-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9
@@ -27,48 +35,81 @@ legacy:
   wpUrl: https://cms.curosee.com/articles/research-findings/stress-et-reseaux-sociaux-un-lien-complexe/
 ---
 
-La era digital ha visto la aparición de numerosas redes sociales que han transformado radicalmente nuestra forma de comunicarnos, de compartir información y de socializar. Sin embargo, el uso excesivo de estas plataformas también se ha asociado con un aumento del estrés. Este artículo explorará la compleja relación entre el estrés y las redes sociales.
+El FOMO, del inglés «fear of missing out» (miedo a perderse algo), es la preocupación de que otros se estén divirtiendo o haciendo planes sin ti. Las redes sociales y las apps de mensajería pueden aumentarlo con rachas, alertas y el «visto». Puedes aliviarlo reduciendo las notificaciones, acordando horarios de respuesta con los amigos y planificando tiempo sin conexión que resulte agradable, no un castigo.
 
-## Las redes sociales están en todas partes
+## Lo esencial
 
-Facebook, Instagram, Twitter, Snapchat – los nombres son familiares para casi todo el mundo. Estas plataformas nos permiten mantenernos conectados con nuestros amigos y nuestra familia, compartir nuestros pensamientos y experiencias y aprender sobre diversos temas. Sin embargo, esta conexión permanente puede tener un coste para nuestro bienestar mental.
+- El FOMO es una sensación común, no un trastorno: es el impulso de seguir conectado para no perderse nada.
+- Funciones como las rachas, las confirmaciones de lectura y las insignias están pensadas para que vuelvas, y pueden alimentar el FOMO.
+- Desactivar la mayoría de las notificaciones es un primer paso sencillo que no aísla a tu hijo de sus amigos.
+- Acordar horarios de respuesta con los amigos quita gran parte de la presión de contestar al momento.
+- Los padres también sienten FOMO, y mostrar tus propios hábitos sin conexión ayuda más que sermonear.
 
-## Redes sociales y estrés: el vínculo
+## ¿Qué es el FOMO?
 
-Varios estudios han mostrado que el uso intensivo de las redes sociales puede aumentar el nivel de estrés. Existen varias razones para ello. En primer lugar, las redes sociales pueden crear la presión de estar siempre "conectado" y de responder rápidamente a los mensajes. En segundo lugar, pueden llevar a los usuarios a compararse negativamente con los demás, lo que puede provocar sentimientos de insuficiencia o de envidia. Por último, las redes sociales también pueden ser una fuente de conflictos y de acoso.
+Los investigadores describen el FOMO como una preocupación persistente de que otros puedan estar viviendo experiencias gratificantes sin ti, junto con un fuerte deseo de seguir conectado a lo que hacen.[^1] Ese trabajo de 2013, realizado con adultos y jóvenes adultos, creó además el primer cuestionario para medirlo.
 
-1- La presión de la conectividad constante :
+El FOMO no es del todo negativo. El contacto en línea ayuda a muchos jóvenes a mantener sus amistades, sobre todo cuando los amigos viven lejos o cuando un niño se siente aislado donde vive. El problema empieza cuando la presión por estar al día se come el sueño, el ánimo o el tiempo cara a cara.
 
-En nuestro mundo hiperconectado, es fácil sentir la obligación de comprobar constantemente nuestras cuentas de redes sociales. Esto puede crear la presión de estar siempre disponible y ser reactivo, lo que puede conducir a una sensación de estrés. Además, la expectativa de responder rápidamente a los mensajes también puede perturbar nuestra capacidad de concentrarnos en otras tareas.
+## ¿Por qué las apps aumentan el FOMO?
 
-2- La comparación social :
+Muchas apps tienen funciones que premian mirar a menudo:
 
-Las redes sociales suelen estar llenas de imágenes de vidas perfectas, viajes exóticos y éxitos profesionales. Esto puede llevar a algunos usuarios a compararse negativamente con los demás, lo que puede generar sentimientos de insuficiencia y estrés. Es importante recordar que las personas tienden a compartir los mejores aspectos de su vida en las redes sociales, y que esas imágenes no reflejan necesariamente la realidad.
+- **Las rachas** cuentan cuántos días seguidos se han escrito dos personas, así que saltarse un día puede sentirse como fallar a un amigo.
+- **Las confirmaciones de lectura** y el «visto» muestran cuándo se ha leído un mensaje, lo que presiona para responder al instante.
+- **Las insignias y los puntos rojos** avisan de que hay algo nuevo esperando.
+- **Los feeds infinitos y las historias que desaparecen** hacen sentir que hay que mirar ya o perderlo para siempre.
 
-3- Los conflictos y el acoso en línea :
+Ver los mejores momentos de los demás también puede hacer que tu vida parezca menos emocionante, aunque todo el mundo comparte solo lo mejor.
 
-Desafortunadamente, las redes sociales también pueden ser una plataforma para conflictos y acoso. Las discusiones en línea pueden volverse rápidamente estresantes y agotadoras, y el ciberacoso puede tener un impacto significativo en el bienestar mental de la persona afectada.
+## ¿Cómo bajamos el ruido?
 
-## Internet & Miedo a perderse algo
+Cinco ajustes marcan una gran diferencia, y la mayoría de los adolescentes pueden cambiarlos en pocos minutos:
 
-Este estudio ([https://www.sciencedirect.com/science/article/pii/S235285321730007X](https://www.sciencedirect.com/science/article/pii/S235285321730007X)) explora de qué manera el "miedo a perderse algo" (FoMO: Fear of Missing Out) puede generar un uso problemático de Internet. Los investigadores descubrieron que síntomas psicológicos negativos como la depresión o la ansiedad social pueden llevar a los individuos a recurrir a Internet como refugio. Además, cuando estas personas experimentan una fuerte FoMO, se vuelven aún más susceptibles a desarrollar un uso problemático de Internet.
+1. **Notificaciones desactivadas** para todo salvo llamadas y mensajes de la familia cercana y los amigos.
+2. **Confirmaciones de lectura desactivadas** cuando la app lo permita, para sentir menos presión por contestar al instante.
+3. **Tiempo de descanso o modo concentración** por la tarde-noche y la noche, para que el móvil esté en silencio mientras duerme.
+4. **Pantalla de inicio ordenada:** saca las redes sociales de la primera pantalla, para que abrirlas sea una elección y no un acto reflejo.
+5. **Insignias desactivadas,** para que los puntos rojos dejen de llamar la atención.
 
-El estudio revela también que la FoMO y el uso de Internet para evitar las dificultades de la vida real pueden actuar ambos como "mediadores", amplificando la influencia de los síntomas psicológicos sobre el uso problemático de Internet.
+¿Ayuda reducir? Un pequeño estudio con 143 universitarios encontró que limitar las redes sociales a unos 10 minutos por app al día durante tres semanas redujo la soledad y el bajo ánimo frente a un grupo que las usó como siempre.[^2] Fue un estudio pequeño con estudiantes, no con niños, así que tómalo como una pista y no como una prueba. Curiosamente, ambos grupos sintieron menos ansiedad y menos FOMO, quizá solo por prestar atención a su uso.
 
-Además, los investigadores observaron que los aspectos sociales del uso de Internet desempeñan un papel crucial. Por ejemplo, las personas que se sienten solas o que tienen dificultades para interactuar socialmente en la vida real pueden sentirse particularmente atraídas por el uso de Internet, ya que les permite conectarse con otros con mayor facilidad.
+Si tu hijo quiere un reto, nuestra [herramienta de reto detox](/tools/detox-challenge) ayuda a planificar un descanso corto juntos.
 
-El estudio sugiere que las intervenciones dirigidas a ayudar a las personas con un uso problemático de Internet deberían tener en cuenta estos factores. Por ejemplo, podrían ayudar a los individuos a desarrollar mejores habilidades sociales en la vida real o a identificar estrategias para gestionar su FoMO.
+## ¿Cómo pueden los amigos acordar horarios de respuesta?
 
-## Gestión del estrés relacionado con las redes sociales
+Gran parte de la presión viene de adivinar qué esperan los amigos. Decirlo en voz alta ayuda a todos. Tu hijo podría proponer esto a su grupo:
 
-Es importante tomar medidas para gestionar el estrés relacionado con las redes sociales. Esto puede incluir limitar el tiempo que se pasa en estas plataformas, establecer límites para la disponibilidad en línea y recordar que las imágenes perfectas que vemos no siempre representan con precisión la realidad. Además, si eres víctima de acoso en línea, es importante denunciar el incidente a la plataforma correspondiente y buscar apoyo.
+> **Adolescente:** ¿Acordamos que nadie tenga que contestar después de las 21:00? Siempre siento que tengo que responder enseguida.
+>
+> **Amiga:** Igual. Miro el móvil en la cama todo el rato.
+>
+> **Adolescente:** Entonces, después de las 21:00 contestamos por la mañana. Si es urgente, llamamos.
 
-Es importante señalar que las redes sociales no son intrínsecamente malas. Pueden utilizarse de manera positiva para mantener el contacto con las personas cercanas, compartir momentos de alegría, aprender y concienciar sobre diversas causas importantes. El reto es usarlas de forma equilibrada y consciente.
+Muchos jóvenes se alivian cuando alguien lo dice primero. Si a tu hijo le cuesta, ayúdale a practicar qué decir.
 
-Las redes sociales tienen muchas ventajas, pero también pueden contribuir a aumentar el estrés. Es importante comprender esta compleja relación y tomar medidas para proteger nuestro bienestar mental. Al fin y al cabo, el propósito de estas plataformas es ayudarnos a mantenernos conectados, no estresarnos.
+## ¿Los padres también sienten FOMO?
 
-Referencias :
+Sí. Los mensajes del trabajo, los grupos familiares y las noticias pueden atraer a los adultos al móvil con la misma fuerza. Los niños se fijan más en lo que hacemos que en lo que decimos.
 
-[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6465981/](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6465981/)
+- Deja el móvil en las comidas y por la noche, y di por qué: «Dejo el móvil para estar aquí de verdad».
+- Cuéntale a tu hijo cuando te tomas un descanso y cómo te sentiste.
+- Comparte una vez en que te perdiste algo y no pasó nada.
 
-[https://www.sciencedirect.com/science/article/pii/S235285321730007X](https://www.sciencedirect.com/science/article/pii/S235285321730007X)
+Si la preocupación o el bajo ánimo parecen ir más allá del FOMO, nuestro artículo sobre [pantallas, ansiedad y bajo ánimo](/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes) explica qué ayuda y cuándo buscar apoyo. Nuestro artículo sobre [las pantallas y la autoestima](/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants) trata la comparación y la confianza.
+
+## Prueba esto sin pantallas
+
+**La «hora JOMO»** (la alegría de perderse algo; 1 hora, desde los 10 años, no necesitas nada)
+
+1. Cada miembro de la familia elige una hora esta semana para estar sin conexión, con el móvil en otra habitación.
+2. Elegid algo que no habríais hecho de otro modo: cocinar algo nuevo, dibujar, llamar a un abuelo, jugar al fútbol.
+3. Después, compartid una cosa que disfrutasteis y otra que creíais que echaríais de menos y no fue así.
+4. Decidid juntos si lo convertís en un hábito semanal.
+
+Imprimible: pronto habrá en los imprimibles de CuroSee unas tarjetas de bolsillo para «surfear las ganas», con formas rápidas de dejar pasar el impulso de mirar el móvil. Mientras tanto, escribe «Lo noto, respiro, espero 10 minutos» en una nota adhesiva junto al cargador.
+
+Este artículo es información general, no consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
+
+[^1]: Przybylski AK, Murayama K, DeHaan CR, Gladwell V (2013). Motivational, emotional, and behavioral correlates of fear of missing out. *Computers in Human Behavior*, 29(4), 1841-1848. https://doi.org/10.1016/j.chb.2013.02.014
+[^2]: Hunt MG, Marx R, Lipson C, Young J (2018). No More FOMO: Limiting Social Media Decreases Loneliness and Depression. *Journal of Social and Clinical Psychology*, 37(10), 751-768. https://doi.org/10.1521/jscp.2018.37.10.751
