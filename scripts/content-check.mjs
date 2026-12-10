@@ -17,6 +17,9 @@
 //   (scripts/lib/pocket-aids.mjs)
 // - media: files under media/ within the budget (warn > 400 KB, fail > 1 MB), allowed extensions, no SVG
 //   (by extension or by content)
+// - activities: content/activities/<id>/index.<locale>.md strict schema, shared fields identical across locales, all
+//   locales present, stale sourceHash, safety rules (materials safe under 3, hazards need a safetyNote and active
+//   supervision), no screen or alcohol/pork words, locale typography, catalog balance (scripts/lib/activities.mjs)
 // - redirects: content/redirects.generated.json schema, unique sources, targets exist (warn when a target is
 //   a draft in every locale)
 // - crisis resources: content/guidelines/crisis-resources.yml schema and cross-checks (scripts/lib/crisis.mjs);
@@ -58,6 +61,7 @@ import { CRISIS_FILE, loadCrisis, withNumbersSection } from './lib/crisis.mjs';
 import { POCKET_AIDS_COLLECTION, checkPocketAids } from './lib/pocket-aids.mjs';
 import { classifyHtml, unsafeUrlReason, urlScheme } from './lib/safety.mjs';
 import { SCHEMAS, categoriesSchema, missingLocalesSchema, redirectsSchema } from './lib/schema.mjs';
+import { catalogStats, loadActivities, loadMaterials, validateActivities } from './lib/activities.mjs';
 
 const { values: args } = parseArgs({ options: { strict: { type: 'boolean', default: false }, quiet: { type: 'boolean', default: false } } });
 
@@ -237,6 +241,20 @@ for (const file of await walk(MEDIA_DIR)) {
 }
 
 // ---------------------------------------------------------------------------------------------
+// Offline activities (content/activities, content/taxonomies/materials.yml): scripts/lib/activities.mjs.
+const activitiesDir = path.join(CONTENT_DIR, 'activities');
+let activityReport = null;
+if (existsSync(activitiesDir)) {
+  const materialsFile = path.join(CONTENT_DIR, 'taxonomies', 'materials.yml');
+  const loaded = await loadActivities(CONTENT_DIR);
+  const mats = loaded.entries.size ? await loadMaterials(materialsFile) : { materials: null, issues: [] };
+  const found = [...loaded.issues, ...mats.issues];
+  if (loaded.entries.size) found.push(...validateActivities({ entries: loaded.entries, materials: mats.materials, materialsFile, activitiesDir }));
+  for (const i of found) (i.level === 'error' ? error : warn)(i.file, i.message);
+  if (loaded.entries.size) activityReport = catalogStats(loaded.entries);
+}
+
+// ---------------------------------------------------------------------------------------------
 // Redirects.
 const redirectsFile = path.join(CONTENT_DIR, 'redirects.generated.json');
 if (existsSync(redirectsFile)) {
@@ -327,6 +345,11 @@ if (pocketAids.size) {
 }
 console.log('published/draft per locale:');
 console.table(table);
+if (activityReport) {
+  const { total, ...facets } = activityReport;
+  console.log(`activities: ${total} published`);
+  for (const [facet, counts] of Object.entries(facets)) console.log(`  ${facet}: ${Object.entries(counts).map(([k, n]) => `${k} ${n}`).join(', ')}`);
+}
 console.log(`media: ${mediaStats.files} files, ${(mediaStats.bytes / 1024 / 1024).toFixed(2)} MB`);
 console.log(`${errors.length} error(s), ${warnings.length} warning(s)`);
 process.exit(errors.length || (args.strict && warnings.length) ? 1 : 0);

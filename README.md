@@ -15,15 +15,17 @@ content/
   pages/<key>/index.<locale>.md      # about, privacy, terms, cookie, legal-notice
   authors/<key>/index.<locale>.md
   guidelines/                        # sources of truth (e.g. screen-time.yml) with citations
-  activities/                        # offline activity catalog
+  activities/<id>/index.<locale>.md  # offline activity catalog (frontmatter only, see below)
   pocket-aids/                       # printable card sets
   taxonomies/categories.yml          # category key -> label per locale
+  taxonomies/materials.yml           # activity materials: labels per locale + safety flags
   missing-locales.yml                # translations known to be missing (per collection and key)
   redirects.generated.json           # old WordPress / old SPA URLs -> new paths (read by the app)
 media/
   articles/<key>/…                   # images, WebP, ≤ 1 MB each (target ≤ 400 KB, ≤ 2000 px)
   pages/<key>/…
-schema/                              # JSON Schemas generated from scripts/lib/schema.mjs
+data/activities.json                 # generated activity data the app imports (npm run activities:build)
+schema/                              # JSON Schemas generated from scripts/lib/schema.mjs and activities-schema.mjs
 scripts/                             # migration and validation tooling
 ```
 
@@ -82,6 +84,35 @@ legacy: { wpId: 10, wpUrl: … } # migration provenance
 - `status: 410` has `to: null`. A trailing `*` in `from` matches the rest of the path; exact entries win.
 - `target` names the content entry (`{ collection, key }`) so the app can follow later slug changes.
 
+## Offline activities
+
+60 screen-free family activities (visuals.md §4.3, PRN-09) drive the printable card decks, the "offline next step" on
+tool results, lessons and articles, and the activity generator.
+
+- **Files:** `content/activities/<id>/index.<locale>.md`, frontmatter only. All 5 locales are required (no
+  `missing-locales.yml` entries). Schema: `scripts/lib/activities-schema.mjs` (strict zod) →
+  `schema/activity.frontmatter.schema.json`.
+- **Translated fields:** `title` (≤ 60), `summary` (30-180), `steps` (3-6, ≤ 220 each), `offlineNudge` (≤ 140; the only
+  field that may mention screens or phones, to put them away), `safetyNote` (≤ 220, present in every locale or none).
+- **Shared fields** (identical in every locale; `content:check` fails on drift): `ageBands` (`0-2`, `3-5`, `6-8`,
+  `9-12`, `13-17`), `durationMin`/`durationMax` (minutes), `setting` (`indoor`/`outdoor`/`both`), `season` (`any` or
+  `spring`/`summer`/`autumn`/`winter`, by the family's own climate), `occasions` (`rainy-day`, `bedtime`, `dinner`,
+  `car`, `weekend`, `morning`, `after-school`, `waiting`), `energy`, `who`, `prep`, `supervision`, `skills` (≤ 4),
+  `materials` (keys of `content/taxonomies/materials.yml`), `hazards`, `glyph` (pictogram), `pairsWith` (screen-time
+  categories the activity replaces: `social`, `video`, `gaming`, `browsing`).
+- **Safety rules (errors):** ages `0-2` only with materials marked `under3: true` and `supervision: active`, and never with
+  `heat`/`sharp` hazards; any hazard needs a `safetyNote` and `supervision: active`; sharp materials need the `sharp` hazard
+  and food materials the `food-allergy` hazard. No open flames. Materials are common household items only: add new ones
+  to `materials.yml` with their flags and 5 labels.
+- **Language rules:** no screen words outside `offlineNudge`, no alcohol or pork in any locale, Persian ی/ک (errors);
+  Persian digits, Arabic punctuation and French non-breaking spaces (warnings).
+- **Catalog balance:** each age band needs ≥ 12 activities (error); indoor/outdoor, occasions and seasonal counts are
+  warnings. `content:check` prints the facet counts.
+- **Translations:** `translation.sourceHash` covers the translated fields of the source file. After editing the source,
+  update the translations, then `npm run activities:hash -- --write <id>`.
+- **App data:** `npm run activities:build` writes `data/activities.json` (sorted by id, no timestamps, published only;
+  `glyphAvailable: false` marks pictograms not drawn yet). CI fails when it is out of date.
+
 ### Pocket aids
 
 Printable card sets (printables PR-15): `content/pocket-aids/<key>/index.<locale>.yml`, one YAML file per locale, every
@@ -124,8 +155,10 @@ cards:                            # exactly 8 (one A4 or Letter sheet, 2 × 4)
 npm ci
 npm run content:check     # schema, locales, links, images, media budget, forbidden residue (CI on every PR)
 npm test                  # tooling tests
-npm run schema:build      # regenerate schema/*.schema.json after editing scripts/lib/schema.mjs, crisis.mjs or pocket-aids.mjs
+npm run schema:build      # regenerate schema/*.schema.json after editing scripts/lib/schema.mjs, crisis.mjs, pocket-aids.mjs or activities-schema.mjs
 npm run help:build        # rewrite the "help lines by country" section of content/pages/help/ from crisis-resources.yml
+npm run activities:build  # regenerate data/activities.json after editing content/activities or materials.yml
+npm run activities:hash   # print (or --write) translation sourceHash values for activities
 npm run pocket-aids:hash -- <set> [locale…]   # record the source hash in up-to-date pocket-aid translations
 ```
 
