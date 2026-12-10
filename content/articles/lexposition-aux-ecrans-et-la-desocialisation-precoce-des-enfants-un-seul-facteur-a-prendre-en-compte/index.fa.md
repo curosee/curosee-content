@@ -12,7 +12,8 @@ sourceLocale: fr
 translation:
   status: machine
   sourceHash: f3bee520e54f1eff
-draft: false
+draft: true
+draftReason: "Merged into /articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/lexposition-aux-ecrans-et-la-desocialisation-precoce-des-enfants-un-seul-facteur-a-prendre-en-compte to the target's aliases."
 legacy:
   wpId: 762
   wpUrl: https://cms.curosee.com/articles/screen-exposure/lexposition-aux-ecrans-et-la-desocialisation-precoce-des-enfants-un-seul-facteur-a-prendre-en-compte/

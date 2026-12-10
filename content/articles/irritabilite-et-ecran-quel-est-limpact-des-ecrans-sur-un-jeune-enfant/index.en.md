@@ -1,149 +1,123 @@
 ---
 translationKey: irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant
-title: "Irritability and screens: What is the impact of screens on a young child?"
-description: Is there a correlation between irritability and screen time? A question many parents are asking right now.
+title: Why is my child so irritable after screens? How to switch off without a meltdown
+description: Stopping a screen means leaving something fun mid-flow, so many children protest. A warning, a clear end point and a calm landing make switch-off easier.
 date: "2023-12-06"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
-image: /media/articles/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant/cover.webp
-imageAlt: "Irritability and screens: What is the impact of screens on a young child?"
+image: /media/articles/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant/boy-looking-at-laptop.webp
+imageAlt: A boy with a serious face looks closely at a laptop screen at home.
 imageCredit: Thomas Park / Unsplash
-sourceLocale: fr
+faq:
+  - q: Should I give a warning before screen time ends?
+    a: Yes, and make it concrete. "Two more minutes" means little to a young child. "When this episode ends, we turn it off" or a visual timer works better. A study of families with children aged 1 to 5 found that endings marked by the technology itself, such as the end of an episode, went more smoothly than endings a parent imposed mid-flow.
+  - q: Is it OK to use a tablet to calm a tantrum?
+    a: Now and then, it is understandable, especially in a waiting room or on a long trip. As a regular habit, it may not help. A study of children aged 3 to 5 found that frequent use of devices to calm upset children was linked with more emotional reactivity months later, especially in boys. Children also need practice calming down with a person.
+  - q: Should we remove screens altogether?
+    a: "Usually not. Banning screens often moves the conflict elsewhere. Clear, predictable routines tend to work better: set times, a known end point, autoplay off and a calm activity afterwards. If switch-off fights are daily and intense, simplify for a while, for example one planned screen session a day, and build back up."
+seo:
+  title: Irritable after screens? How to switch off calmly
+sourceLocale: en
 translation:
-  status: machine
-  sourceHash: afe249afa855662a
+  status: source
 draft: false
 legacy:
   wpId: 505
   wpUrl: https://cms.curosee.com/articles/screen-exposure/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant/
 ---
 
-Is there a correlation between irritability and screens? A question that many parents are currently asking. The skyrocketing exposure of young children to screens is raising growing concern among adults, educators and those in the medical field. In our world today, screens are everywhere and the question of their influence on children’s growth and development is the subject of much research and heated discussion.
+Many children get cross or tearful when a screen goes off because they are pulled out of something fun in the middle of it. That is normal and not a sign that something is wrong. A clear warning, a natural end point and a calm "landing" activity make switching off much easier for most families.
 
-## Increasing exposure of children to screens
+## Key takeaways
 
-Children today are exposed to screens from a very young age. Whether at home, at school or even in public places, screens are an integral part of their daily environment.
+- Protest at switch-off is common: stopping something enjoyable is hard, especially for young children.
+- Endings that come from the content itself, like the end of an episode, tend to go better than a sudden "off now".
+- A short, predictable routine before, during and after screen time prevents many meltdowns.
+- In the middle of a meltdown, stay calm, keep the limit and help your child settle; teaching comes later.
+- Using a device to calm a child now and then is understandable, but as a habit it may get in the way of learning to calm down.
 
-## The effects of screen exposure on young children
+## Why is stopping a screen so hard for children?
 
-According to a study conducted by John S. Hutton and his colleagues, young children's use of screens is associated with changes in brain white matter integrity, affecting language and literacy skills[^1]. This research highlights the importance of monitoring and limiting screen use in young children to preserve their brain development. The harmful effects on their physical health are also numerous and should not be overlooked.
+Shows, games and videos are made to keep us watching. Autoplay, cliffhangers and "one more level" mean there is rarely a natural place to stop.
 
-## Statistics on screen exposure among young children
+For a child, being asked to stop mid-flow can feel like losing something. Researchers who followed families with children aged 1 to 5 found that switching screens off was often painful. Transitions went better when the technology itself gave a stopping point, such as the end of an episode, than when a parent stepped in mid-flow.[^1]
 
-Children aged 3 to 5 spend on average several hours a day in front of screens. This has potential implications for their cognitive and behavioral development.
+Tiredness, hunger and what comes next also matter. Turning off a cartoon to go to bed is harder than turning it off to go to the park.
 
-## Risks to young children from screens
+## What can I say before, during and after screen time?
 
-Excessive screen exposure can lead to various risks for young children, including sleep disorders, attention problems and increased irritability. Children who spend a lot of time on tablets and other devices also suffer from the negative effects of sedentary behaviour.
+A short routine, used the same way every day, does a lot of the work for you.
 
-## Harmful effects of screens on brain development
+**Before you start**
 
-Research shows that excessive screen exposure can alter the brain development of young children. Their ability to learn and to develop social and emotional skills is then affected[^2].
+- Agree on the end point: "You can watch two episodes, then it's bath time."
+- Ask your child to repeat it back: "So, what happens after two episodes?"
+- Say what comes next and make it something they can look forward to.
 
-## Consequences of overexposure to screens in young children
+**Near the end**
 
-Excessive screen use is associated with various health problems in young children, including obesity, vision disorders and behavioral problems[^3].
+- Give a warning tied to the content: "This is the last episode. When it ends, we switch off."
+- Sit nearby for the last minutes so you are there when it ends.
+- Name the feeling in advance: "It's hard to stop when it's fun. I get it."
 
-## Effects of blue light
+**At the end**
 
-The blue light emitted by screens can disrupt young children’s sleep and contribute to increased irritability[^1]. Exposure before bedtime is the most harmful.
+- Let your child press "off" themselves. Having a job gives them some control.
+- Move straight into the next activity: "Off it goes. Let's see who can hop to the bathroom."
+- Praise the effort, not just the result: "That was a tough stop, and you did it."
 
-## What is the link between irritability and screens in children?
+For older children, agree the rules together and write them down. Our article on [family screen rules](/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants) and the [media plan tool](/tools/media-plan) can help you set this up.
 
-Irritability in young children is likely to be exacerbated by excessive use of screens. Their mood and behavior will be the first to be affected.
+## What do I do in the middle of a meltdown?
 
-## Irritability and video games
+When your child is already upset, the thinking part of their brain is offline for a moment. Long explanations do not land.
 
-Video games, especially those that are violent or highly stimulating, can increase levels of irritability in young children. It is up to parents to monitor the nature of these games.
+1. **Stay calm and close.** Lower your voice and get down to their level.
+2. **Keep the limit, kindly.** "I know you're angry. The screen is finished for today."
+3. **Name the feeling.** "You really wanted to see what happened next."
+4. **Offer comfort, not a debate.** A hug, a glass of water, or simply sitting together.
+5. **Talk about it later.** Once everyone is calm, ask: "What would make stopping easier next time?"
 
-## Irritability and sleep disorders
+Avoid giving the screen back to stop the crying. It teaches that a big protest works. Our article on [talking about screens without fighting](/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans) has more scripts.
 
-Screen exposure before bedtime can disrupt young children's sleep. This will contribute to their irritability and other disorders.
+**What about using a device to calm a child?** A study of 422 families with children aged 3 to 5 found that frequent use of mobile devices to calm upset children was linked with more emotional reactivity a few months later, especially among boys.[^2] The authors suggest it may take away chances to practise other ways of calming down. The AAP also encourages helping young children learn to calm without a device.[^3][^4]
 
-## When should you worry?
+## How do I find natural stopping points?
 
-It is important for parents to monitor their children's screen use and to look for signs of excessive use, to which they should be very attentive.
+You can make the screen help you end on time.
 
-## Signs of abusive screen use in young children
+- **Turn off autoplay** on video and streaming apps, so one episode does not roll into the next.
+- **Choose content with a clear end:** a single episode, a short film or a game with short levels.
+- **Avoid open-ended feeds** for young children, since they never offer a place to stop.
+- **Use a visual timer** your child can see, rather than a timer on your phone.
+- **Plan screens before something pleasant,** such as a snack or outdoor play, rather than before bedtime or homework.
 
-Signs of excessive screen use, such as time spent in front of screens, behavioral changes and sleep disturbances, should alert adults.
+## When to get help
 
-## Experts' recommendations for proper screen use for young children
+Most switch-off protests ease with time and a steady routine. Talk to your doctor or a child health professional if:
 
-Experts recommend limiting screen time for young children and ensuring that they are exposed to age-appropriate educational content[^5].
+- meltdowns are frequent, very intense or happen in many situations, not only with screens;
+- your child hurts themselves or others during outbursts;
+- you notice problems with sleep, eating, school or friendships;
+- you feel unable to cope.
 
-### What recommendations for 0 to 9 years?
+If you are worried that screen use itself has become hard to control, our article on [problematic screen use](/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse) explains the signs and next steps.
 
-Concretely, it is recommended that parents of young children avoid screen use completely before the age of 3. Between 3 and 6 years old, very restricted and occasional use may be tolerated, although it is preferable to abstain entirely. For children aged 6 to 9, screen time should be limited to one hour per day, mainly for educational purposes and always under adult supervision.
+## Try this offline
 
-### Monitored exposure from 9 to 18 years
+**The 10-minute "landing" ritual** (10 minutes, ages 2 to 10, you need a timer and a snack or some space to move)
 
-Children aged 9 to 12 can access educational screen content without an internet connection, and must always be accompanied by an adult. From 12 to 16 years, controlled internet use is allowed, with adult supervision. Finally, for adolescents aged 16 to 18, greater freedom of internet access may be granted, provided that use is for educational and informational purposes, and constant adult supervision is no longer indispensable.
+1. Before the screen goes on, agree on the end point and set a visual timer together.
+2. When the timer rings, your child presses "off".
+3. Go straight to the landing: a small snack at the table or a quick movement game, like "animal walks" across the room.
+4. Spend the 10 minutes together, without your phone, and chat about what they watched or played.
 
-## The danger of taking screens lightly
+Printable: calm-limit pocket cards for parents are coming soon to CuroSee's printables. Until then, write your three favourite phrases from this article on a sticky note by the TV.
 
-The impact of screens on young children's development should not be underestimated. Parents have a duty to take the necessary measures to preserve the well-being of their little ones.
+This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.
 
-## How to protect young children from excessive screen use?
-
-Parents can protect their children by establishing clear limits on screen exposure time. They can, for example, encourage and promote off-screen activities. At the same time, they are advised to monitor the content to which their little ones are exposed.
-
-## Tips to limit children's screen time
-
-Adults can restrict screen time by establishing routines. To do this, they can encourage games and physical activities. More and more parents are striving to spend quality family time without screens.
-
-## Alternatives to screens for young children
-
-There are many alternatives to screens for young children. You have board games, artistic activities, sports and outdoor outings.
-
-## How to help parents face the effects of their children's screen exposure?
-
-Parents can seek resources and advice to manage their children's screen time and minimize the negative effects of screen exposure.
-
-## Resources available to parents regarding screen time management
-
-There are many online and printed resources available to help parents better manage their children's screen time and promote healthy habits.
-
-## Solutions to support parents when their child spends too much time in front of screens
-
-Health professionals and educators can play a key role by providing support and advice to parents on managing their children's screen use.
-
-## Remind the importance of physical activity
-
-Physical activity is essential for the development of young children. It can also help counterbalance the negative effects of screen overexposure.
-
-## What are the risks of screen addiction in young children?
-
-Screen addiction can have serious consequences for the health and development of young children, such as weight gain. They may also become more anxious. A passive attitude toward the world is also to be feared, especially among adolescents.
-
-## Other consequences of screen addiction in young children
-
-In addition to causing physical and mental health problems, screen addiction may also lead to learning difficulties and impact children's academic performance. Relational difficulties should not be ruled out either.
-
-## Measures to prevent screen addiction
-
-Parents can take various measures to prevent screen addiction in their children. This includes implementing clear restrictions, raising awareness of the harmful consequences of overexposure. Adults must also serve as role models, avoiding, for example, being glued to their smartphones all day long.
-
-## Beware of false good answers
-
-It is important not to be deceived by easy solutions. One should also not actively engage in limiting children's exposure to screens. Instead, good use of these devices should be promoted and a balance found between screen time and other activities. Be careful not to demonize screens. It is also useful to encourage healthy activities.
-
-### In conclusion,
-
-The impact of screens on the development of young children is a complex and multifaceted topic. It is important for parents, educators and health professionals to work together to understand this impact and take measures to protect young children from the risks associated with excessive screen exposure.
-
-**Disclaimer**
-
-This article is based on scientific research and aims to provide accurate and up-to-date information. However, it does not replace professional advice and should be used as a guide rather than a prescription.
-
-## Sources
-
-- [Effects of screen exposure on children's behavior](https://www.sciencedirect.com/science/article/abs/pii/S0140197119300145)
-
-[^1]: [Associations Between Screen-Based Media Use and Brain White Matter Integrity in Preschool-Aged Children](https://doi.org/10.1001/jamapediatrics.2019.3869)
-
-[^2]: [Screens and cognitive development in children](https://pediatrics.aappublications.org/content/138/5/e20162591)
-
-[^3]: [Screen use and social skills in children](https://www.jahonline.org/article/S1054-139X\(18\)30053-3/fulltext)
-
-[^5]: [Recommendations for healthy screen use in children](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more)
+[^1]: Hiniker A, Suh H, Cao S, Kientz JA (2016). Screen Time Tantrums: How Families Manage Screen Media Experiences for Toddlers and Preschoolers. *Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems*, 648-660. https://doi.org/10.1145/2858036.2858278
+[^2]: Radesky JS, Kaciroti N, Weeks HM, Schaller A, Miller AL (2023). Longitudinal Associations Between Use of Mobile Devices for Calming and Emotional Reactivity and Executive Functioning in Children Aged 3 to 5 Years. *JAMA Pediatrics*, 177(1), 62-70. https://doi.org/10.1001/jamapediatrics.2022.4793
+[^3]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
+[^4]: American Academy of Pediatrics (2026). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media. https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/
