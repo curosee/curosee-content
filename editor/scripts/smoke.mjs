@@ -17,6 +17,17 @@ import { chromium } from 'playwright';
 import { parseEntry, stable } from './lib/content-compare.mjs';
 import { createEditorServer } from './serve.mjs';
 
+// Optional booleans whose default is false: the CMS writes `false` when it saves an entry that
+// left them out. Same meaning for the site, so compare them as absent.
+const DEFAULT_FALSE = [['seo', 'noindex']];
+function normalizeDefaults(data) {
+  const copy = structuredClone(data);
+  for (const [parent, key] of DEFAULT_FALSE) {
+    if (copy[parent] && copy[parent][key] === false) delete copy[parent][key];
+  }
+  return copy;
+}
+
 const EDITOR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const REPO = path.resolve(process.env.CONTENT_ROOT ?? path.join(EDITOR, '..'));
 const config = yaml.load(readFileSync(path.join(EDITOR, 'public/config.yml'), 'utf8'));
@@ -184,7 +195,7 @@ try {
       const after = parseEntry(Buffer.from(addition.contents, 'base64').toString('utf8'), 'yaml-frontmatter');
       const old = parseEntry(blob(before.sha).toString(), 'yaml-frontmatter');
       const expected = addition.path.endsWith('/index.en.md') ? { ...old.data, title: `${old.data.title} (smoke)` } : old.data;
-      if (stable(after.data) !== stable(expected)) fail(`${addition.path}: frontmatter changed beyond the edit:\n  before ${stable(expected)}\n  after  ${stable(after.data)}`);
+      if (stable(normalizeDefaults(after.data)) !== stable(normalizeDefaults(expected))) fail(`${addition.path}: frontmatter changed beyond the edit:\n  before ${stable(expected)}\n  after  ${stable(after.data)}`);
       else if (after.body.trim() !== old.body.trim()) fail(`${addition.path}: body changed`);
       else ok(`${addition.path}: only the intended change`);
     }
