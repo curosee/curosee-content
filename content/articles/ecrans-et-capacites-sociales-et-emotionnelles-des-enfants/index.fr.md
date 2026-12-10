@@ -15,6 +15,10 @@ draft: false
 legacy:
   wpId: 41
   wpUrl: https://cms.curosee.com/articles/screen-exposure/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants/
+aliases:
+  - /articles/lisolement-social-menace-t-il-les-enfants-surexposes-aux-ecrans
+  - /articles/omnipresence-des-ecrans-a-lere-du-numerique-conseils-pour-developper-les-habiletes-sociales-des-enfants
+  - /articles/omnipresence-des-ecrans-preserver-les-competences-sociales-des-enfants-dans-un-monde-numerique
 ---
 
 L’utilisation croissante des écrans, tels que les téléviseurs, les smartphones, les tablettes et les jeux vidéo, a suscité des préoccupations quant à son impact sur le développement social et émotionnel des enfants. Cet article examine les principaux effets négatifs de l’utilisation des écrans, tels que l’isolement social, les troubles de l’attention et les difficultés émotionnelles, tout en abordant des solutions pour minimiser ces conséquences.

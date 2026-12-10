@@ -16,6 +16,9 @@ draft: false
 legacy:
   wpId: 893
   wpUrl: https://cms.curosee.com/articles/screen-exposure/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite/
+aliases:
+  - /articles/le-role-des-parents-face-aux-ecrans-chez-les-adolescents-pour-construire-un-tissu-social-solide
+  - /articles/les-ecrans-et-ladolescent-trouver-lequilibre-dans-lutilisation-et-la-socialisation
 ---
 
 في عالمنا الحديث، أصبحت الشاشات جزءًا لا يتجزأ من حياة الشباب. يمكن أن يكون الإفراط في استخدام هذه التقنيات مصدرًا لمشاكل نفسية وجسدية. لذا، فإن الاحتياط والوقاية أمران ضروريان لتجنب الانحرافات المحتملة المرتبطة بهذا التعرض المفرط. فيما يلي وسائل مختلفة لتعزيز استخدام متوازن للشاشات بالإضافة إلى استراتيجيات لمرافقة الشباب نحو استخدام مستقل وآمن لهذه الأجهزة.

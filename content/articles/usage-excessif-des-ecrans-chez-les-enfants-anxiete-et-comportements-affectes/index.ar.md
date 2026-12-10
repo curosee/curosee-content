@@ -16,6 +16,8 @@ draft: false
 legacy:
   wpId: 496
   wpUrl: https://cms.curosee.com/articles/screen-exposure/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/
+aliases:
+  - /articles/les-dangers-de-la-depression-causee-par-lusage-des-ecrans-chez-les-enfants
 ---
 
 يمكن أن تؤدي التعرض المفرط للشاشات إلى إحداث القلق لدى الأطفال. في الواقع، أصبحت الألواح الإلكترونية وغيرها من الأجهزة منتشرة في حياتنا اليومية، مع ما ينطوي عليه ذلك من آثار سلبية. بالإضافة إلى ذلك، قد يؤدي الاستخدام المفرط إلى مشكلات صحية متنوعة، بما في ذلك اضطرابات سلوكية والقلق. في هذا المقال، سنفصّل المخاطر المرتبطة بالتعرض المفرط للشاشات والإجراءات التي يمكن للآباء اتخاذها لحماية أطفالهم[^1].

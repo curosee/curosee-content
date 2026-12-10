@@ -15,6 +15,13 @@ draft: false
 aliases:
   - /articles/%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%88%d8%a7%d8%b5%d9%84-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9
   - /articles/الضغط-النفسي-و-شبكات-التواصل-الاجتماع
+  - /articles/les-reseaux-sociaux-pour-le-maintien-du-lien-social-ou-source-de-stress
+  - /articles/le-stress-et-lutilisation-des-ecrans-comprendre-et-gerer-limpact-sur-notre-bien-etre
+  - /articles/limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux
+  - /articles/%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88%d8%a7%d9%84%d8%b9%d9%88%d8%a7%d9%85%d9%84-%d8%a7%d9%84%d8%af%d9%8a%d9%85%d9%88%d8%ba%d8%b1
+  - /articles/تأثير-الضغط-النفسي-والعوامل-الديموغر
+  - /articles/psychological-stress-and-social-media
+  - /articles/psychological-stress-demographics-and-social-media-use
 legacy:
   wpId: 332
   wpUrl: https://cms.curosee.com/articles/research-findings/stress-et-reseaux-sociaux-un-lien-complexe/

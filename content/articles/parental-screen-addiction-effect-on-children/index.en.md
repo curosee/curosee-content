@@ -12,7 +12,7 @@ translation:
   status: machine
   sourceHash: b181ad50d0d4253d
 draft: true
-draftReason: "duplicate: Arabic WP original of effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants (content.md H4)"
+draftReason: "Merged into /articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/parental-screen-addiction-effect-on-children to the target's aliases."
 legacy:
   wpId: 407
   wpSlug: تأثير-إدمان-الوالدين-على-الشاشات-على-إ

@@ -15,6 +15,8 @@ draft: false
 legacy:
   wpId: 496
   wpUrl: https://cms.curosee.com/articles/screen-exposure/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/
+aliases:
+  - /articles/les-dangers-de-la-depression-causee-par-lusage-des-ecrans-chez-les-enfants
 ---
 
 Une surexposition aux écrans peut être source d’anxiété chez les enfants. En effet, tablettes et autres appareils sont devenus omniprésents dans notre vie quotidienne, avec les effets négatifs que cela implique. En outre, un usage excessif peut entraîner divers problèmes de santé, y compris des troubles comportementaux et de l’anxiété. Dans cet article, nous décortiquerons les dangers associés à une exposition excessive aux écrans et les mesures que les parents peuvent prendre pour protéger leurs enfants[^1].

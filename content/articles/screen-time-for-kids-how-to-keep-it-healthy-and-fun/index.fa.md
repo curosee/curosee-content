@@ -13,6 +13,9 @@ draft: false
 legacy:
   wpId: 1022
   wpUrl: https://cms.curosee.com/articles/parental-education/screen-time-for-kids-how-to-keep-it-healthy-and-fun/
+aliases:
+  - /articles/conseils-pour-une-meilleure-utilisation-des-ecrans-chez-les-jeunes-et-les-enfants
+  - /articles/medias-numeriques-promotion-dune-utilisation-saine-chez-les-jeunes-enfants-et-les-adolescents
 ---
 
 **زمان استفاده از صفحه‌نمایش بر خواب، فعالیت بدنی و مهارت‌های اجتماعی-هیجانی تأثیر می‌گذارد و این تأثیر با سن متفاوت است.** سازمان جهانی بهداشت (WHO, 2019) هشدار می‌دهد که استفاده کم‌تحرک از صفحه‌نمایش بازی فعال و خواب را—به‌ویژه در دوران خردسالی—کاهش می‌دهد، در حالی که آکادمی آمریکایی اطفال (AAP, 2016; تأیید شده 2022) به خانواده‌ها توصیه می‌کند برای کودکان ۶ سال و بالاتر به‌جای تعیین اعداد روزانه سخت، از یک **طرح رسانه‌ای خانوادگی** استفاده کنند که صفحه‌ها را با خواب، تکالیف مدرسه و تعامل رو در رو متعادل نماید.

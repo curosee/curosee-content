@@ -13,6 +13,9 @@ draft: false
 legacy:
   wpId: 1022
   wpUrl: https://cms.curosee.com/articles/parental-education/screen-time-for-kids-how-to-keep-it-healthy-and-fun/
+aliases:
+  - /articles/conseils-pour-une-meilleure-utilisation-des-ecrans-chez-les-jeunes-et-les-enfants
+  - /articles/medias-numeriques-promotion-dune-utilisation-saine-chez-les-jeunes-enfants-et-les-adolescents
 ---
 
 **وقت الشاشة يؤثر على النوم والنشاط البدني والمهارات الاجتماعية-العاطفية، وتأثيره يختلف باختلاف العمر.** منظمة الصحة العالمية (2019) تحذر من أن الاستخدام الجالس للشاشات يقلل من اللعب النشط والنوم—خاصة في مرحلة الطفولة المبكرة—بينما تنصح الأكاديمية الأمريكية لطب الأطفال (2016؛ مؤكدة 2022) العائلات باستبدال الأرقام اليومية الجامدة للأطفال فوق 6 سنوات بـ **خطة وسائل إعلام عائلية** توازن بين الشاشات والنوم والواجبات المدرسية والتفاعل وجهًا لوجه.

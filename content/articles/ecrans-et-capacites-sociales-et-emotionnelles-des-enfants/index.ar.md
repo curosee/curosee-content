@@ -16,6 +16,10 @@ draft: false
 legacy:
   wpId: 41
   wpUrl: https://cms.curosee.com/articles/screen-exposure/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants/
+aliases:
+  - /articles/lisolement-social-menace-t-il-les-enfants-surexposes-aux-ecrans
+  - /articles/omnipresence-des-ecrans-a-lere-du-numerique-conseils-pour-developper-les-habiletes-sociales-des-enfants
+  - /articles/omnipresence-des-ecrans-preserver-les-competences-sociales-des-enfants-dans-un-monde-numerique
 ---
 
 ازدياد استخدام الشاشات، مثل التلفزيونات والهواتف الذكية والأجهزة اللوحية وألعاب الفيديو، أثار مخاوف بشأن تأثيره على التطور الاجتماعي والعاطفي للأطفال. تفحص هذه المقالة الآثار السلبية الرئيسية لاستخدام الشاشات، مثل العزلة الاجتماعية واضطرابات الانتباه والصعوبات العاطفية، مع تناول حلول لتقليل هذه العواقب.

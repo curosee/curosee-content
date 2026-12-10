@@ -12,6 +12,9 @@ draft: false
 legacy:
   wpId: 1022
   wpUrl: https://cms.curosee.com/articles/parental-education/screen-time-for-kids-how-to-keep-it-healthy-and-fun/
+aliases:
+  - /articles/conseils-pour-une-meilleure-utilisation-des-ecrans-chez-les-jeunes-et-les-enfants
+  - /articles/medias-numeriques-promotion-dune-utilisation-saine-chez-les-jeunes-enfants-et-les-adolescents
 ---
 
 **Screen time influences sleep, physical activity, and social-emotional skills, and its impact varies by age.** WHO (2019) warns that sedentary screen use reduces active play and sleep—especially in early childhood—while the AAP (2016; reaffirmed 2022) advises families to replace rigid daily numbers for 6+ with a **Family Media Plan** balancing screens with sleep, schoolwork, and face-to-face interaction.

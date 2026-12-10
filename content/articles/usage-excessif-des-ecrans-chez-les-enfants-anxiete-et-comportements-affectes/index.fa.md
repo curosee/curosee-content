@@ -16,6 +16,8 @@ draft: false
 legacy:
   wpId: 496
   wpUrl: https://cms.curosee.com/articles/screen-exposure/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/
+aliases:
+  - /articles/les-dangers-de-la-depression-causee-par-lusage-des-ecrans-chez-les-enfants
 ---
 
 تماس بیش از حد با صفحه‌نمایش‌ها می‌تواند منبع اضطراب در کودکان باشد. در واقع، تبلت‌ها و سایر دستگاه‌ها در زندگی روزمره ما همه‌جا حاضر شده‌اند، با پیامدهای منفی که این حضور به همراه دارد. علاوه بر این، استفادهٔ بیش از حد می‌تواند منجر به مشکلات متعددی در سلامت، از جمله اختلالات رفتاری و اضطراب شود. در این مقاله، خطرات مرتبط با قرارگیری بیش از حد در معرض صفحه‌نمایش و اقداماتی که والدین می‌توانند برای محافظت از فرزندانشان انجام دهند را بررسی خواهیم کرد[^1].

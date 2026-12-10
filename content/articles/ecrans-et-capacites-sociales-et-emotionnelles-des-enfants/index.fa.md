@@ -16,6 +16,10 @@ draft: false
 legacy:
   wpId: 41
   wpUrl: https://cms.curosee.com/articles/screen-exposure/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants/
+aliases:
+  - /articles/lisolement-social-menace-t-il-les-enfants-surexposes-aux-ecrans
+  - /articles/omnipresence-des-ecrans-a-lere-du-numerique-conseils-pour-developper-les-habiletes-sociales-des-enfants
+  - /articles/omnipresence-des-ecrans-preserver-les-competences-sociales-des-enfants-dans-un-monde-numerique
 ---
 
 استفاده فزاینده از صفحه‌نمایش‌ها، مانند تلویزیون‌ها، تلفن‌های هوشمند، تبلت‌ها و بازی‌های ویدئویی، نگرانی‌هایی را دربارهٔ تأثیر آن بر رشد اجتماعی و عاطفی کودکان برانگیخته است. این مقاله به بررسی پیامدهای منفی اصلی استفاده از صفحه‌نمایش، مانند انزوای اجتماعی، اختلالات توجه و مشکلات عاطفی، می‌پردازد و در عین حال راه‌حل‌هایی برای کاهش این پیامدها مطرح می‌کند.

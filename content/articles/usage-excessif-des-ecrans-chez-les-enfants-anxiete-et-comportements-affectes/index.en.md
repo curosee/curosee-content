@@ -16,6 +16,8 @@ draft: false
 legacy:
   wpId: 496
   wpUrl: https://cms.curosee.com/articles/screen-exposure/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/
+aliases:
+  - /articles/les-dangers-de-la-depression-causee-par-lusage-des-ecrans-chez-les-enfants
 ---
 
 Overexposure to screens can be a source of anxiety in children. Indeed, tablets and other devices have become omnipresent in our daily lives, with the negative effects that implies. In addition, excessive use can lead to various health problems, including behavioral disorders and anxiety. In this article, we will break down the dangers associated with excessive screen exposure and the measures parents can take to protect their children[^1].

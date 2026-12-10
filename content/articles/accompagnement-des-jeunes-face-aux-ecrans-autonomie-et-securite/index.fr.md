@@ -15,6 +15,9 @@ draft: false
 legacy:
   wpId: 893
   wpUrl: https://cms.curosee.com/articles/screen-exposure/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite/
+aliases:
+  - /articles/le-role-des-parents-face-aux-ecrans-chez-les-adolescents-pour-construire-un-tissu-social-solide
+  - /articles/les-ecrans-et-ladolescent-trouver-lequilibre-dans-lutilisation-et-la-socialisation
 ---
 
 Dans notre monde moderne, les écrans sont devenus partie intégrante de la vie des jeunes. La surconsommation de ces technologies peut être source de problèmes mentaux et physique. La précaution et la prévention sont donc de rigueur pour éviter les éventuelles dérives liées à cette surexposition. Voici différents moyens de promouvoir un usage équilibré des écrans ainsi que des stratégies pour accompagner les jeunes vers une utilisation autonome et sécurisée de ces dispositifs.

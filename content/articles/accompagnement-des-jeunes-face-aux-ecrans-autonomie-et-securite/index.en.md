@@ -16,6 +16,9 @@ draft: false
 legacy:
   wpId: 893
   wpUrl: https://cms.curosee.com/articles/screen-exposure/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite/
+aliases:
+  - /articles/le-role-des-parents-face-aux-ecrans-chez-les-adolescents-pour-construire-un-tissu-social-solide
+  - /articles/les-ecrans-et-ladolescent-trouver-lequilibre-dans-lutilisation-et-la-socialisation
 ---
 
 In our modern world, screens have become an integral part of young people's lives. Overconsumption of these technologies can be a source of mental and physical problems. Precaution and prevention are therefore necessary to avoid potential abuses linked to this overexposure. Here are different ways to promote balanced screen use as well as strategies to support young people toward an autonomous and safe use of these devices.
