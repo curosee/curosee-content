@@ -70,6 +70,8 @@ export const KNOWN_APP_ROUTES = [
   '/privacy',
   '/terms',
   '/cookie',
+  '/legal-notice',
+  '/help',
   '/login',
   '/register',
   '/dashboard',

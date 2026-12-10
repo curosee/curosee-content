@@ -1,0 +1,923 @@
+{
+  "$id": "https://github.com/curosee/curosee-content/schema/crisis-resources.schema.json",
+  "description": "content/guidelines/crisis-resources.yml (cross-checks such as known label keys are in scripts/lib/crisis.mjs)",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "number",
+      "const": 2
+    },
+    "id": {
+      "type": "string",
+      "const": "crisis-resources"
+    },
+    "lastVerified": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "reviewEvery": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "reviewed"
+      ]
+    },
+    "international": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https:\\/\\/(?![^/?#]*@)[^\\s\\\\]+$"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "countryUrlPattern": {
+            "type": "string",
+            "minLength": 1
+          },
+          "verified": {
+            "type": "object",
+            "properties": {
+              "date": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https:\\/\\/(?![^/?#]*@)[^\\s\\\\]+$"
+              },
+              "method": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "date",
+              "url",
+              "method"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "name",
+          "url",
+          "description",
+          "verified"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "localeDefaults": {
+      "type": "object",
+      "properties": {
+        "en": {
+          "type": "object",
+          "properties": {
+            "emergencyRule": {
+              "type": "string",
+              "minLength": 1
+            },
+            "directory": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "emergencyRule",
+            "directory"
+          ],
+          "additionalProperties": false
+        },
+        "fr": {
+          "type": "object",
+          "properties": {
+            "emergencyRule": {
+              "type": "string",
+              "minLength": 1
+            },
+            "directory": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "emergencyRule",
+            "directory"
+          ],
+          "additionalProperties": false
+        },
+        "es": {
+          "type": "object",
+          "properties": {
+            "emergencyRule": {
+              "type": "string",
+              "minLength": 1
+            },
+            "directory": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "emergencyRule",
+            "directory"
+          ],
+          "additionalProperties": false
+        },
+        "ar": {
+          "type": "object",
+          "properties": {
+            "emergencyRule": {
+              "type": "string",
+              "minLength": 1
+            },
+            "directory": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "emergencyRule",
+            "directory"
+          ],
+          "additionalProperties": false
+        },
+        "fa": {
+          "type": "object",
+          "properties": {
+            "emergencyRule": {
+              "type": "string",
+              "minLength": 1
+            },
+            "directory": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "emergencyRule",
+            "directory"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "en",
+        "fr",
+        "es",
+        "ar",
+        "fa"
+      ],
+      "additionalProperties": false
+    },
+    "localeCountries": {
+      "type": "object",
+      "properties": {
+        "en": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$"
+          }
+        },
+        "fr": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$"
+          }
+        },
+        "es": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$"
+          }
+        },
+        "ar": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$"
+          }
+        },
+        "fa": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$"
+          }
+        }
+      },
+      "required": [
+        "en",
+        "fr",
+        "es",
+        "ar",
+        "fa"
+      ],
+      "additionalProperties": false
+    },
+    "labels": {
+      "type": "object",
+      "properties": {
+        "numbersHeading": {
+          "type": "object",
+          "properties": {
+            "en": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fr": {
+              "type": "string",
+              "minLength": 1
+            },
+            "es": {
+              "type": "string",
+              "minLength": 1
+            },
+            "ar": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fa": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "en",
+            "fr",
+            "es",
+            "ar",
+            "fa"
+          ],
+          "additionalProperties": false
+        },
+        "numbersIntro": {
+          "type": "object",
+          "properties": {
+            "en": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fr": {
+              "type": "string",
+              "minLength": 1
+            },
+            "es": {
+              "type": "string",
+              "minLength": 1
+            },
+            "ar": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fa": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "en",
+            "fr",
+            "es",
+            "ar",
+            "fa"
+          ],
+          "additionalProperties": false
+        },
+        "emergency": {
+          "type": "object",
+          "properties": {
+            "en": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fr": {
+              "type": "string",
+              "minLength": 1
+            },
+            "es": {
+              "type": "string",
+              "minLength": 1
+            },
+            "ar": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fa": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "en",
+            "fr",
+            "es",
+            "ar",
+            "fa"
+          ],
+          "additionalProperties": false
+        },
+        "noHelpline": {
+          "type": "object",
+          "properties": {
+            "en": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fr": {
+              "type": "string",
+              "minLength": 1
+            },
+            "es": {
+              "type": "string",
+              "minLength": 1
+            },
+            "ar": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fa": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "en",
+            "fr",
+            "es",
+            "ar",
+            "fa"
+          ],
+          "additionalProperties": false
+        },
+        "service": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fr": {
+                "type": "string",
+                "minLength": 1
+              },
+              "es": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fa": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "en",
+              "fr",
+              "es",
+              "ar",
+              "fa"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "topic": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fr": {
+                "type": "string",
+                "minLength": 1
+              },
+              "es": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fa": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "en",
+              "fr",
+              "es",
+              "ar",
+              "fa"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "hours": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fr": {
+                "type": "string",
+                "minLength": 1
+              },
+              "es": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fa": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "en",
+              "fr",
+              "es",
+              "ar",
+              "fa"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "cost": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fr": {
+                "type": "string",
+                "minLength": 1
+              },
+              "es": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fa": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "en",
+              "fr",
+              "es",
+              "ar",
+              "fa"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "text": {
+          "type": "object",
+          "properties": {
+            "en": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fr": {
+              "type": "string",
+              "minLength": 1
+            },
+            "es": {
+              "type": "string",
+              "minLength": 1
+            },
+            "ar": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fa": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "en",
+            "fr",
+            "es",
+            "ar",
+            "fa"
+          ],
+          "additionalProperties": false
+        },
+        "textNumber": {
+          "type": "object",
+          "properties": {
+            "en": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fr": {
+              "type": "string",
+              "minLength": 1
+            },
+            "es": {
+              "type": "string",
+              "minLength": 1
+            },
+            "ar": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fa": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "en",
+            "fr",
+            "es",
+            "ar",
+            "fa"
+          ],
+          "additionalProperties": false
+        },
+        "chat": {
+          "type": "object",
+          "properties": {
+            "en": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fr": {
+              "type": "string",
+              "minLength": 1
+            },
+            "es": {
+              "type": "string",
+              "minLength": 1
+            },
+            "ar": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fa": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "en",
+            "fr",
+            "es",
+            "ar",
+            "fa"
+          ],
+          "additionalProperties": false
+        },
+        "area": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fr": {
+                "type": "string",
+                "minLength": 1
+              },
+              "es": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fa": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "en",
+              "fr",
+              "es",
+              "ar",
+              "fa"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "numbersHeading",
+        "numbersIntro",
+        "emergency",
+        "noHelpline",
+        "service",
+        "topic",
+        "hours",
+        "cost",
+        "text",
+        "textNumber",
+        "chat",
+        "area"
+      ],
+      "additionalProperties": false
+    },
+    "countries": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fr": {
+                "type": "string",
+                "minLength": 1
+              },
+              "es": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fa": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "en",
+              "fr",
+              "es",
+              "ar",
+              "fa"
+            ],
+            "additionalProperties": false
+          },
+          "emergency": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "number": {
+                  "type": "string",
+                  "pattern": "^[*#+]?[\\d][\\d -]*$"
+                },
+                "service": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "number",
+                "service"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "verifiedEmergency": {
+            "type": "object",
+            "properties": {
+              "date": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https:\\/\\/(?![^/?#]*@)[^\\s\\\\]+$"
+              },
+              "method": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "date",
+              "url",
+              "method"
+            ],
+            "additionalProperties": false
+          },
+          "helplines": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-z]{2}-[a-z0-9-]+$"
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "phone": {
+                  "type": "string",
+                  "pattern": "^[*#+]?[\\d][\\d -]*$"
+                },
+                "sms": {
+                  "type": "string",
+                  "pattern": "^[*#+]?[\\d][\\d -]*$"
+                },
+                "smsKeyword": {
+                  "type": "object",
+                  "propertyNames": {
+                    "type": "string",
+                    "enum": [
+                      "en",
+                      "fr",
+                      "es",
+                      "ar",
+                      "fa"
+                    ]
+                  },
+                  "additionalProperties": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "chatUrl": {
+                  "type": "string",
+                  "pattern": "^https:\\/\\/(?![^/?#]*@)[^\\s\\\\]+$"
+                },
+                "area": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "topics": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "audience": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "hours": {
+                  "type": "object",
+                  "properties": {
+                    "days": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "from": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "to": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "days"
+                  ],
+                  "additionalProperties": false
+                },
+                "cost": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "url": {
+                  "type": "string",
+                  "pattern": "^https:\\/\\/(?![^/?#]*@)[^\\s\\\\]+$"
+                },
+                "notes": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "status": {
+                  "type": "string",
+                  "enum": [
+                    "verified",
+                    "unverified"
+                  ]
+                },
+                "verified": {
+                  "type": "object",
+                  "properties": {
+                    "date": {
+                      "type": "string",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                    },
+                    "url": {
+                      "type": "string",
+                      "pattern": "^https:\\/\\/(?![^/?#]*@)[^\\s\\\\]+$"
+                    },
+                    "method": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "date",
+                    "url",
+                    "method"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "id",
+                "name",
+                "topics",
+                "status"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "name",
+          "emergency",
+          "helplines"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "id",
+    "lastVerified",
+    "reviewEvery",
+    "status",
+    "international",
+    "localeDefaults",
+    "localeCountries",
+    "labels",
+    "countries"
+  ],
+  "additionalProperties": false
+}

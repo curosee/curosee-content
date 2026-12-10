@@ -1,9 +1,3 @@
 # Translations known to be missing. content:check fails when a locale file is missing and not listed here.
-pages:
-  about:
-    locales:
-      - en
-      - es
-      - ar
-      - fa
-    reason: WordPress only had the French text; the page is rewritten in 5 locales by TASK-022
+# Format: <collection>: { <key>: { locales: [<locale>, ...], reason: <why> } }
+{}
