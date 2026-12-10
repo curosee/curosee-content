@@ -1,88 +1,124 @@
 ---
 translationKey: accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite
-title: "Accompagnement des jeunes face aux écrans : autonomie et sécurité"
-description: Dans notre monde moderne, les écrans sont devenus partie intégrante de la vie des jeunes.
+title: "Contrôle parental, surveillance et confiance\_: plus de liberté de 10 à 17 ans"
+description: Le contrôle parental aide, mais ne remplace pas le dialogue. Dites à votre enfant ce que vous voyez, et donnez-lui plus de liberté à mesure qu'il est prêt.
 date: "2024-02-21"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
-image: /media/articles/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite/cover.webp
-imageAlt: "Accompagnement des jeunes face aux écrans : autonomie et sécurité"
-imageCredit: Eliott Reyna / Unsplash
-sourceLocale: fr
+image: /media/articles/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite/parents-daughter-laptop-table.webp
+imageAlt: Deux parents et leur fille, assis à une table, regardent ensemble un ordinateur portable en montrant l'écran.
+imageCredit: Sofatutor / Unsplash
+faq:
+  - q: "Dois-je lire les messages de mon ado\_?"
+    a: "En routine, cela fait souvent plus de mal que de bien\_: les ados ont besoin d'un peu d'intimité, et découvrir qu'un parent lit leurs messages peut abîmer la confiance. Il est plus juste de convenir de ce que vous vérifierez et pourquoi, et de lui demander de venir vous voir si quelque chose d'inquiétant arrive. Si vous avez une raison sérieuse de craindre pour sa sécurité, la sécurité passe d'abord\_; dites-le-lui ensuite et faites-vous aider par un professionnel."
+  - q: "Le partage de position est-il une bonne idée\_?"
+    a: Il peut l'être, s'il est transparent et convenu ensemble. Beaucoup de familles l'utilisent pour des raisons pratiques, comme rentrer en sécurité ou se retrouver. Parlez du moment où vous regarderez, par exemple seulement en cas de retard, et de la réciprocité. Revoyez-le quand votre ado grandit. Le suivi secret se retourne souvent contre vous quand il est découvert.
+  - q: "Et si mon enfant contourne le contrôle parental\_?"
+    a: "La plupart des enfants déterminés y arrivent\_: traitez-le comme une conversation, pas comme un crime. Restez calme et demandez ce qu'il cherchait à faire et pourquoi la règle lui semblait injuste. Réparez l'accord ensemble, avec une étape claire et une date de bilan. Si cela se répète, la règle n'est peut-être plus adaptée à son âge, ou autre chose se passe qui mérite d'être compris."
+seo:
+  title: Contrôle parental et confiance de 10 à 17 ans
+sourceLocale: en
 translation:
-  status: source
+  status: machine
+  sourceHash: 8bb03fc4a3dbc6c9
 draft: false
+aliases:
+  - /articles/le-role-des-parents-face-aux-ecrans-chez-les-adolescents-pour-construire-un-tissu-social-solide
+  - /articles/les-ecrans-et-ladolescent-trouver-lequilibre-dans-lutilisation-et-la-socialisation
 legacy:
   wpId: 893
   wpUrl: https://cms.curosee.com/articles/screen-exposure/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite/
 ---
 
-Dans notre monde moderne, les écrans sont devenus partie intégrante de la vie des jeunes. La surconsommation de ces technologies peut être source de problèmes mentaux et physique. La précaution et la prévention sont donc de rigueur pour éviter les éventuelles dérives liées à cette surexposition. Voici différents moyens de promouvoir un usage équilibré des écrans ainsi que des stratégies pour accompagner les jeunes vers une utilisation autonome et sécurisée de ces dispositifs.
+Le contrôle parental peut aider, surtout quand un enfant découvre un appareil ou une appli, mais il ne remplace pas le dialogue. Soyez transparent sur ce que vous pouvez voir et pourquoi. Puis donnez plus de liberté pas à pas, à mesure que votre enfant montre qu'il s'en sort, et continuez à en parler en grandissant.
 
-## Comment promouvoir un bon usage des écrans chez les jeunes ?
+## À retenir
 
-### Le bon usage des écrans
+- Le contrôle parental est un soutien, pas un substitut au dialogue ; la plupart des enfants déterminés savent le contourner.
+- Dites à votre enfant quels réglages vous utilisez et ce que vous voyez, pour ne pas briser la confiance plus tard.
+- Augmentez la liberté selon la maturité : encadrer, puis partager, puis prendre du recul.
+- La surveillance secrète abîme souvent la confiance ; l'exception est une crainte sérieuse et précise pour la sécurité de votre enfant.
+- Quand la confiance est rompue, réparez-la avec un plan clair plutôt qu'une longue interdiction.
 
-Jean-François Céci, dans son travail sur l’apprentissage du et par le numérique, souligne l’importance d’éduquer les jeunes générations à un usage judicieux du numérique, en intégrant le numérique de manière constructive dans l’éducation ([Apprentissage du et par le numérique](https://scholar.google.com/))[^1]. Il s’agit de trouver un équilibre entre l’utilisation bénéfique des écrans dans la vie quotidienne et la promotion d’activités alternatives saines. Selon un sondage Ipsos réalisée en janvier 2023, les enfants passent pourtant 1h19 par jour en moyenne devant un écran en semaine et 2h07 le weekend.
+## Que peut faire le contrôle parental, et que ne peut-il pas faire ?
 
-### Utiliser les écrans de manière équilibrée
+**Il peut :**
+- filtrer une partie des contenus pour adultes et bloquer les achats ;
+- programmer des temps d'arrêt, par exemple la nuit, et limiter certaines applis ;
+- montrer quelles applis sont utilisées et combien de temps ;
+- réduire les notifications qui ramènent sans cesse vers l'écran.
 
-L’équilibre dans l’usage des médias numériques implique de définir des moments sans écran. Les activités qui stimulent la créativité, l’interaction sociale et le développement physique des jeunes seront alors privilégiées. Il est également bénéfique d’instaurer des routines quotidiennes où les technologies sont délibérément mises de côté. Des moments de qualité en famille ou des périodes de calme propices à la détente et à la réflexion personnelle seront alors institués. Cela soulignera l’importance du relationnel pour un bon développement des compétences sociales.
+**Il ne peut pas :**
+- tout bloquer : les filtres laissent passer des choses et bloquent aussi des sites utiles ;
+- apprendre à votre enfant quoi faire quand quelque chose le bouleverse ;
+- arrêter la pression des amis, ou les contacts de personnes que votre enfant connaît ;
+- suivre chaque nouvelle appli ou astuce de contournement.
 
-### Les outils numériques pour accompagner les jeunes
+C'est pourquoi la recherche sur l'accompagnement parental insiste aussi sur le dialogue. Une synthèse de 2016 portant sur 57 études a montré que poser des limites était associé à des résultats un peu meilleurs dans l'ensemble, et que parler des médias avec les enfants était associé à moins d'agressivité et de comportements à risque. Tous les effets étaient faibles.[^1] L'Académie américaine de pédiatrie (AAP) recommande aussi un dialogue régulier et rappelle que les temps d'arrêt et les réglages de notifications existent sur la plupart des téléphones.[^2][^3]
 
-Des outils numériques éducatifs, sélectionnés avec soin, enrichissent l’apprentissage. Des compétences clés chez les jeunes seront développées, à condition que leur utilisation soit encadrée et intentionnelle. L’intégration de ces dispositifs dans un cadre pédagogique réfléchi permet non seulement de diversifier les méthodes d’apprentissage mais aussi de préparer les jeunes à surfer de manière critique et créative sur les vagues du numérique.
+Les fabricants tiennent leurs propres guides à jour. Utilisez-les plutôt que des tutoriels qui vieillissent vite :
 
-## Quels sont les dangers d’une surexposition aux écrans chez les enfants et les adolescents ?
+- [Apple : contrôle parental sur iPhone et iPad](https://support.apple.com/en-us/105121)
+- [Google Family Link pour Android](https://support.google.com/families/answer/7101025)
+- [Paramètres familiaux Xbox](https://www.xbox.com/en-US/family-hub)
+- [Contrôle parental PlayStation](https://www.playstation.com/en-us/support/account/ps5-parental-controls-spending-limits/)
+- [Contrôle parental Nintendo Switch](https://www.nintendo.com/us/switch/parental-controls/)
 
-### Les risques pour la santé des jeunes
+## Quelle liberté donner à mon enfant ?
 
-Une longue exposition aux écrans est associée à divers risques pour la santé, tels que les troubles du sommeil, l’obésité et les problèmes de vision. Ces dangers potentiels nécessitent une vigilance accrue de la part des parents et des éducateurs. Les activités physiques régulières et les loisirs hors écran servent à contrebalancer ces effets et à promouvoir un mode de vie plus sain.
+L'âge est un repère, mais la maturité compte davantage. Deux enfants du même âge peuvent en être à des étapes très différentes. Utilisez ces trois étapes pour chaque nouvel appareil, appli ou jeu.
 
-### Les effets de la surconsommation des écrans sur le développement
+| Étape | Quand elle convient | À quoi elle ressemble |
+|---|---|---|
+| **Encadrer** | Nouvel appareil, appli ou jeu ; enfants plus jeunes | Appareil utilisé dans les pièces communes, contrôle activé, installation faite ensemble, points réguliers |
+| **Partager** | Maîtrise les bases, vous prévient quand quelque chose ne va pas | Certains contrôles assouplis, limites convenues, vous connaissez les applis et les amis, moments ouverts « montre-moi » |
+| **Prendre du recul** | Fait preuve de bon jugement dans la durée | Votre ado gère ses propres réglages, vous gardez les règles de sommeil et restez disponible pour parler |
 
-Durant l’adolescence, une consommation excessive des dispositifs numériques impacte parfois négativement le développement cognitif et émotionnel des jeunes. Leur capacité à interagir efficacement dans des environnements non numériques sera alors limitée. Il est important d’encourager les plus jeunes à développer des compétences sociales en dehors des écrans, à travers des interactions en face à face et des activités de groupe.
+Passez à l'étape suivante ensemble et fixez une date de bilan. Revenez en arrière un temps si les choses se passent mal, puis réessayez. Pour un premier téléphone, notre [article sur l'âge du téléphone](/articles/la-france-veut-reguler-le-temps-decran-des-enfants) compare les repères français aux autres conseils. Inscrivez vos étapes dans un plan familial avec l'[outil de plan média](/tools/media-plan).
 
-### Prévenir et gérer l’addiction aux écrans chez les adolescents
+## Faut-il surveiller son enfant en secret ?
 
-Il est primordial de reconnaître les signes d’une utilisation problématique des appareils connectés. Adopter des stratégies préventives pour éviter l’addiction, telles que la mise en place de limites claires d’utilisation et la promotion d’intérêts diversifiés s’avère alors nécessaire. La participation à des activités enrichissantes qui offrent des gratifications dans le monde réel peut réduire le risque de dépendance à ces outils.
+En général, non. Les ados ont besoin d'un peu d'intimité pour grandir. S'ils découvrent une surveillance cachée, beaucoup cessent de parler de leurs problèmes à leurs parents, c'est-à-dire l'inverse de ce qui les protège.
 
-## Comment protéger les enfants des dangers liés à Internet, aux réseaux sociaux et aux jeux vidéo ?
+Une meilleure approche :
 
-### Mettre en place des règles et des limites d’utilisation des écrans
+1. **Dites ce que vous utilisez.** « Ton téléphone a un temps d'arrêt à partir de 21 h et je vois quelles applis tu télécharges. »
+2. **Dites pourquoi.** « Ce n'est pas pour t'espionner. C'est pour que tu dormes assez et qu'il n'y ait pas de dépenses surprises. »
+3. **Convenez de ce que vous ne ferez pas.** « Je ne lirai pas tes conversations. »
+4. **Convenez de ce qui se passe en cas de problème.** « Si quelqu'un en ligne te met mal à l'aise, viens me voir. Tu ne perdras pas ton téléphone parce que tu me l'as dit. »
 
-L’établissement de règles claires et cohérentes concernant le temps passé devant les écrans et les types de contenus accessibles est fondamental pour protéger les jeunes. Les parents devront personnaliser ces règles en fonction de l’âge, de la maturité et des besoins individuels de leurs enfants ou de leurs adolescents.
+**L'exception de sécurité.** Si vous avez une raison sérieuse et précise de craindre pour la sécurité de votre enfant, par exemple des signes qu'un adulte le contacte de façon inquiétante, des menaces ou des signes d'automutilation, la sécurité passe d'abord. Vous devrez peut-être regarder. Dites-le à votre enfant dès que possible, expliquez pourquoi et faites-vous aider par un professionnel ou les autorités compétentes.
 
-Le psychiatre Serge Tisseron a construit en 2008 la règle des 3-6-9-12, pour aider les adultes, en particulier les parents. Celle-ci indique que, pas d’écran avant trois ans, pas de console de jeu personnelle avant six ans, pas d’Internet accompagné avant neuf ans et pas d’Internet seul avant douze ans (ou avant l’entrée au collège)
+## Que faire quand la confiance est rompue ?
 
-### Prévenir le cyberharcèlement et les dangers des réseaux sociaux
+Cela arrivera : une règle non respectée, un contrôle contourné, un secret découvert. Voyez-y une occasion de reconstruire.
 
-L’éducation des enfants et des adolescents sur les risques du cyberharcèlement est fondamentale. Les encourager à adopter un comportement respectueux en ligne sont des étapes clés pour sécuriser leur expérience numérique. La mise en place d’un environnement de confiance où les jeunes se sentent à l’aise de partager leurs expériences en ligne avec les adultes peut aider à identifier et à repérer rapidement les problèmes de cyberharcèlement.
+1. **Calmez-vous d'abord.** Parlez quand vous pouvez le faire sans crier.
+2. **Comprenez avant de décider.** « Qu'est-ce qui s'est passé ? Qu'est-ce que tu espérais ? »
+3. **Nommez l'impact.** « Quand tu as désactivé le temps d'arrêt, j'ai eu l'impression de ne plus pouvoir compter sur notre plan. »
+4. **Convenez d'un plan de réparation.** Un pas en arrière clair (par exemple, le téléphone se recharge dans la cuisine pendant deux semaines), ce qu'il faut pour le regagner, et une date de bilan.
+5. **Tenez le bilan.** Si tout se passe bien, rendez la liberté comme promis.
 
-### Accompagner les jeunes dans un usage responsable des jeux vidéo
+Notre article [Comment parler des écrans sans se disputer](/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans) propose des phrases pour ces conversations.
 
-Les jeux vidéo, lorsqu’ils sont utilisés de manière responsable, offrent des perspectives d’apprentissage et de développement. Toutefois, les adultes doivent surveiller leurs contenus et encourager les jeunes à réfléchir de manière critique sur les messages et les valeurs véhiculés à travers leurs expériences ludiques.
+## Quand demander de l'aide
 
-## Quel rôle les parents et les professionnels peuvent-ils jouer dans l’accompagnement des jeunes face aux écrans ?
+Demandez de l'aide tout de suite si vous voyez des signes qu'un adulte manipule ou menace votre enfant, que quelqu'un fait pression sur lui à propos d'images, ou que votre enfant pourrait se faire du mal. Restez calme, ne supprimez pas les messages, ne transférez aucune image et contactez la police ou un professionnel. Si quelqu'un est en danger immédiat, appelez tout de suite le numéro d'urgence local. Vous trouverez des lignes d'écoute gratuites et vérifiées dans votre pays sur [Find A Helpline](https://findahelpline.com).
 
-### Conseils pour sensibiliser les parents à l’importance du contrôle parental
+## À essayer hors écran
 
-Les parents doivent être informés des outils de contrôle parental disponibles et incités à dialoguer ouvertement avec leurs enfants sur leur consommation numérique. L’utilisation de ces instruments ne devrait pas remplacer le dialogue et la confiance, mais plutôt servir de complément à une éducation numérique consciente et réfléchie.
+**La discussion « échelle de liberté » en 20 minutes** (20 minutes, de 10 à 17 ans, il faut une feuille et un crayon)
 
-### Collaboration entre parents, enseignants et professionnels de la santé
+1. Dessinez une échelle à trois barreaux : encadrer, partager, prendre du recul.
+2. Votre enfant choisit une liberté qu'il aimerait, par exemple une nouvelle appli ou une heure de coupure plus tardive.
+3. Ensemble, notez à côté une responsabilité qui va avec, comme laisser le téléphone hors de la chambre la nuit.
+4. Fixez une date de bilan dans deux à quatre semaines et écrivez-la sur la feuille.
 
-Une approche collaborative qui implique parents, enseignants et professionnels de la santé est nécessaire pour développer des stratégies cohérentes d’accompagnement des jeunes face. Cette collaboration peut également offrir un réseau de soutien plus large pour les adolescents. Elle leur fournira les ressources nécessaires pour naviguer dans le monde numérique de manière sûre et éthique.
+Fiche à imprimer : notre accord familial sur les écrans arrive bientôt dans les fiches à imprimer de CuroSee. En attendant, affichez votre échelle sur le frigo et signez-la ensemble.
 
-### Encourager le dialogue et le partage d’expérience pour une meilleure gestion des écrans
+Cet article est une information générale, pas un avis médical ou juridique. Si vous êtes inquiet pour la sécurité de votre enfant, parlez-en à un professionnel qualifié.
 
-Le dialogue entre parents et enfants sur les expériences numériques, ainsi que le partage de conseils et de stratégies entre familles, contribuent à une gestion plus efficace de la consommation des appareils connectés. Les forums communautaires, les ateliers éducatifs et les groupes de soutien peuvent être des espaces précieux pour échanger des idées et des expériences. Cela renforcera la résilience des jeunes face aux défis du numérique.
-
-## En conclusion
-
-L’accompagnement des jeunes dans leur utilisation des écrans nécessite une approche équilibrée qui intègre l’éducation, la prévention et le dialogue. La mise en place de stratégies basées sur la recherche et la collaboration, permet de promouvoir une utilisation des écrans qui favorise l’autonomie et la sécurité des jeunes.
-
-**Disclaimer**
-
-Cet article se base sur des études et des données disponibles jusqu’à la date de sa rédaction. Les parents et les éducateurs sont encouragés à rester informés des dernières recherches pour adapter leurs approches à l’évolution du paysage numérique.
-
-[^1]: Céci, J.-F. « Apprentissage du et par le numérique : la formation des jeunes générations à un juste usage du numérique. » [Lien](https://scholar.google.com/)
+[^1]: Collier KM, Coyne SM, Rasmussen EE, et al. (2016). Does parental mediation of media influence child outcomes? A meta-analysis on media time, aggression, substance use, and sexual behavior. *Developmental Psychology*, 52(5), 798-812. https://doi.org/10.1037/dev0000108
+[^2]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
+[^3]: American Academy of Pediatrics (2026). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media. https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/

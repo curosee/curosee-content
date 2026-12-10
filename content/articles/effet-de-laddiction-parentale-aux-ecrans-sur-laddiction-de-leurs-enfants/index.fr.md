@@ -10,7 +10,8 @@ imageAlt: Effet de l’addiction parentale aux écrans sur l’addiction de leur
 sourceLocale: fr
 translation:
   status: source
-draft: false
+draft: true
+draftReason: "Merged into /articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants to the target's aliases."
 aliases:
   - /articles/%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a5
   - /articles/تأثير-إدمان-الوالدين-على-الشاشات-على-إ
