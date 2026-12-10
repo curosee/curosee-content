@@ -1,7 +1,7 @@
 ---
 translationKey: les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite
 title: "Les écrans au collège\_: guide pour les parents (10-14 ans)"
-description: Le téléphone est arrivé ? Misez sur des règles pour les groupes, des devoirs sans alertes, pas de téléphone dans la chambre la nuit et une activité hors écran.
+description: "Le téléphone est arrivé\_? Misez sur des règles pour les groupes, des devoirs sans alertes, pas de téléphone dans la chambre la nuit et une activité hors écran."
 date: "2024-02-08"
 updated: "2026-12-10"
 author: curosee-team

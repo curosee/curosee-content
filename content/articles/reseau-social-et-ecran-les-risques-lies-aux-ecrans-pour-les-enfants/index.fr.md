@@ -2,7 +2,7 @@
 translationKey: reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants
 title: "Cyberharcèlement et risques en ligne\_: comment protéger votre enfant"
 seo:
-  title: "Cyberharcèlement : comment protéger votre enfant"
+  title: "Cyberharcèlement\_: comment protéger votre enfant"
 description: Si votre enfant est harcelé ou menacé en ligne, restez calme, gardez les preuves et ne confisquez pas son téléphone. Que faire dans les 24 premières heures.
 date: "2023-12-18"
 updated: "2026-12-10"

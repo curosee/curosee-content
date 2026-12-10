@@ -2,7 +2,7 @@
 translationKey: ecran-et-agressivite-chez-les-jeunes-enfants
 title: "Jeux vidéo et vidéos violents rendent-ils les enfants agressifs\_?"
 seo:
-  title: Les jeux violents rendent-ils les enfants agressifs ?
+  title: "Les jeux violents rendent-ils les enfants agressifs\_?"
 description: Les études trouvent un lien faible et débattu entre jeux violents et agressivité, et aucune preuve solide qu'ils causent une vraie violence. Voici ce qui aide.
 date: "2023-12-13"
 updated: "2026-12-10"
