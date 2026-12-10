@@ -1,113 +1,104 @@
 ---
 translationKey: les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage
-title: "Les écrans et la créativité des enfants : comment en faire un bon usage ?"
-description: Une surexposition aux écrans aurait-elle un impact sur la créativité des enfants ? Nous allons essayer de répondre à cette question dans cet article.
+title: "«\_Je m'ennuie\_!\_» Écrans, ennui et créativité"
+description: L'ennui est une pause, pas un problème. Quelques minutes sans écran poussent souvent l'enfant à inventer ses propres jeux. Quoi dire et comment s'organiser.
 date: "2023-12-06"
+updated: "2026-12-10"
 author: curosee-team
-category: screen-exposure
-image: /media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/cover.webp
-imageAlt: "Les écrans et la créativité des enfants : comment en faire un bon usage ?"
+category: screen-time-alternatives
+image: /media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/children-playing-with-toys.webp
+imageAlt: Deux petits garçons jouent avec des voitures et des pièces de construction sur le sol du salon, sous le regard de leur père.
 imageCredit: Mick Haupt / Unsplash
-sourceLocale: fr
+faq:
+  - q: "Dessiner sur une tablette, est-ce créatif\_?"
+    a: "Oui, si votre enfant crée quelque chose. Dessiner, construire, composer de la musique ou réaliser un petit film sur tablette sont des activités créatives. La différence se situe entre faire et seulement regarder. Le dessin sur papier ajoute le toucher et un peu de désordre, que beaucoup d'enfants apprécient\_: mieux vaut proposer les deux. Limitez les publicités et les achats intégrés, qui coupent l'élan."
+  - q: "Les jeux vidéo, comme Minecraft, sont-ils créatifs\_?"
+    a: Ils peuvent l'être. Construire des mondes, résoudre des énigmes et inventer des histoires dans des jeux comme Minecraft font appel à l'imagination et à la planification. Certains jeux consistent surtout à collecter des récompenses en répétant les mêmes actions, ce qui est moins créatif. Demandez à votre enfant de vous montrer ce qu'il a construit, et proposez-lui de prolonger l'idée hors écran, par exemple en dessinant une carte ou en la construisant avec des cubes.
+  - q: "Combien de temps faut-il à un enfant qui s'ennuie pour trouver quoi faire\_?"
+    a: Il n'y a pas de durée fixe, cela dépend de l'âge et de l'humeur. Beaucoup de familles constatent que les enfants se lancent dans quelque chose en une dizaine de minutes, si les adultes restent calmes et ne dégainent pas un écran. Les plus jeunes peuvent avoir besoin d'une petite idée de départ ou d'une boîte de matériel. Cela devient généralement plus facile avec l'habitude.
+sourceLocale: en
 translation:
-  status: source
-draft: true
-draftReason: off-topic and unsupported opening claim (added sugar and creativity, sourced from a nutrition paper); near-duplicate of 472 (content.md B2, H4)
+  status: machine
+  sourceHash: 63a19a3952507828
+draft: false
 legacy:
   wpId: 470
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/
 ---
 
-Une surexposition aux écrans aurait-elle un impact sur la créativité des enfants ? Nous allons essayer de répondre à cette question dans cet article. En effet, de nos jours, il est presque impossible d’imaginer un monde sans écrans. De la salle de classe à la maison, les tablettes, smartphones et ordinateurs sont devenus des outils courants dans la vie quotidienne des adultes, mais aussi des enfants. Si ces technologies offrent des avantages indéniables, elles soulèvent également des préoccupations quant à leur impact sur le développement créatif des enfants. Comment les écrans influencent-ils la créativité des jeunes esprits ? Et comment pouvons-nous, en tant que parents, éducateurs et membres de la société, guider nos enfants vers un usage équilibré et bénéfique des écrans ? Cet article explore ces questions et propose des stratégies pour encourager la créativité loin des écrans.
+L'ennui est une pause, pas un problème. Il est inconfortable, et un écran le fait disparaître en quelques secondes, mais quelques minutes d'ennui poussent souvent les enfants à inventer leurs propres jeux. Les recherches sur l'ennui et la créativité sont peu nombreuses, et la plupart portent sur des adultes. Les preuves en faveur du jeu libre sont bien plus solides, et l'ennui est souvent le point de départ du jeu.
 
-## Impact des écrans sur la créativité des enfants
+## À retenir
 
-Selon une étude récente, la consommation excessive de sucre ajouté est associée à une diminution de la créativité chez les enfants préadolescents[^1]. De plus, une autre étude a montré que la majorité des enfants sont exposés aux écrans pendant les repas, ce qui est un facteur de risque d’obésité[^2]. L’obésité peut à son tour affecter la créativité et le bien-être général de l’enfant.
+- S'ennuyer est normal et sans danger ; inutile d'y remédier tout de suite.
+- De bonnes études montrent que le jeu aide la réflexion, le langage et la maîtrise de soi des enfants.
+- Les écrans peuvent être créatifs quand les enfants fabriquent, et pas seulement regardent.
+- Un coin de matériel simple et ouvert permet de dire plus facilement oui au jeu.
+- Attendre 10 minutes avant de prendre un écran laisse le temps aux idées d'arriver.
 
-## Quels sont les effets des écrans sur les enfants ?
+## L'ennui est-il mauvais pour les enfants ?
 
-Les écrans peuvent avoir des effets variés sur les enfants, allant de la distraction à la réduction du temps passé à des activités créatives comme le dessin, la lecture ou le jeu en plein air. De plus, la surexposition aux écrans est susceptible d’entraîner une fatigue oculaire, des troubles du sommeil et une diminution de l’attention.
+Non. L'ennui, c'est l'envie de faire quelque chose sans encore savoir quoi. C'est désagréable, c'est pourquoi les enfants se plaignent, mais ce n'est pas nocif.
 
-## Comment les écrans peuvent avoir un impact négatif sur la créativité des enfants ?
+Certains chercheurs pensent que l'ennui peut faire naître de nouvelles idées. Dans deux petites études portant sur 170 adultes au total, les personnes qui avaient d'abord fait une tâche ennuyeuse d'écriture ou de lecture réussissaient ensuite mieux des tests de créativité.[^1] Il s'agissait d'études en laboratoire avec des adultes, et on ne sait pas dans quelle mesure cela s'applique aux enfants. On ne peut donc pas promettre que l'ennui rend les enfants plus créatifs. Ce qu'on peut dire, c'est que l'ennui précède souvent le jeu.
 
-Les écrans peuvent limiter le temps que les enfants passent à explorer leur environnement, à interagir avec d’autres enfants et à participer à des activités créatives. Une étude a montré que les comportements d’exploration des enfants sont essentiels à la créativité[^3]. Lorsque les enfants passent trop de temps devant les écrans, ils peuvent manquer les diverses opportunités d’exploration et de jeu créatif.
+## Pourquoi le jeu compte-t-il autant ?
 
-## Encourager la créativité loin de l’écran chez les jeunes enfants
+Le jeu est la façon dont les jeunes enfants apprennent. L'Académie américaine de pédiatrie (AAP, 2018) décrit le jeu avec les parents et les autres enfants comme une occasion unique de développer des compétences sociales, émotionnelles, intellectuelles, langagières et de maîtrise de soi.[^2] Il renforce aussi le lien entre les enfants et les adultes qui s'occupent d'eux.
 
-### Des espaces de jeu et d’exploration libres
+Explorer semble compter aussi. Dans une étude portant sur 130 enfants, ceux qui essayaient des choses avec des objets du quotidien, volontairement et encore et encore, avaient plus de chances de résoudre un problème délicat : sortir une balle d'un bocal.[^3] L'étude ne portait pas sur les écrans, mais elle montre pourquoi bricoler avec les mains vaut la peine qu'on y consacre du temps.
 
-Il est nécessaire de fournir aux enfants des espaces où ils sont libres de jouer et d’explorer librement, sans la distraction des écrans. Cela peut inclure des aires de jeu extérieures, des coins lecture ou des zones d’art.
+Pour les plus jeunes, notre article sur [les écrans, le mouvement et le jeu des jeunes enfants](/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant) va plus loin.
 
-### Encourager la lecture
+## Que répondre quand mon enfant dit « Je m'ennuie » ?
 
-La lecture est une excellente façon de stimuler l’imagination des enfants. Les parents devraient encourager la lecture en fournissant une variété de livres adaptés à l’âge de l’enfant et en instaurant des moments de lecture réguliers.
+Vous n'êtes pas obligé de le divertir. Essayez l'une de ces phrases :
 
-### Pratiquer des activités créatives
+1. **« Je t'entends. L'ennui, ça veut dire qu'une idée arrive. On va voir ce que tu trouves. »** Puis continuez ce que vous faisiez.
+2. **« Tu peux piocher un papier dans le bocal à idées, ou inventer quelque chose de nouveau. »** Cela offre un choix sans écran.
+3. **« Je ne suis pas chargé de t'amuser, mais je peux t'aider. De quoi as-tu besoin ? »** Proposez du ruban adhésif, une boîte ou une cuillère, pas un programme.
 
-Des activités comme le dessin, la peinture, la musique ou la danse vont aider à développer la créativité des enfants. Il est important d’encourager ces activités dès le plus jeune âge.
+Restez chaleureux et calme. Le but est de montrer que l'ennui n'est pas grave, pas de gagner une dispute.
 
-### Explorer la nature
+## Les écrans peuvent-ils aussi être créatifs ?
 
-Passer du temps à l’extérieur et explorer la nature contribuent stimuler la créativité des enfants. Les promenades en forêt, les visites à la plage ou les pique-niques dans le parc sont des occasions pour les enfants de se connecter avec la nature. Cela les aide également à prendre conscience du monde qui les entoure.
+Oui. Ce qui compte, c'est de savoir si votre enfant fabrique quelque chose ou se contente de regarder.
 
-## Créativité et estime de soi chez les enfants d’âge scolaire
+| Surtout regarder | Surtout faire |
+|---|---|
+| Faire défiler des vidéos courtes | Réaliser un petit film ou une histoire en stop-motion |
+| Regarder d'autres personnes jouer | Construire un monde ou un niveau de jeu |
+| Dessins animés en lecture automatique | Dessiner, peindre ou écrire une BD dans une appli |
+| Suivre les tendances | Composer de la musique ou apprendre à coder |
 
-La créativité est étroitement liée à l’estime de soi chez les enfants. Les enfants qui se sentent confiants dans leurs capacités créatives sont plus susceptibles de prendre des risques, d’essayer de nouvelles choses et de développer leur imagination.
+Les applis de création comptent quand même comme du temps d'écran : gardez un œil sur l'équilibre et le sommeil. Notre [outil de recommandation de contenus](/tools/content-recommender) peut suggérer des applis et des programmes créatifs adaptés à l'âge de votre enfant.
 
-## Enfants face aux écrans, le bon développement de leur créativité est-il compromis?
+## Comment installer un coin « oui » ?
 
-L’utilisation excessive des écrans risque de compromettre le développement de la créativité des enfants. Cependant, avec une utilisation modérée et consciente, les écrans avec un bon usage, peuvent être un outil précieux pour compléter et enrichir les expériences créatives des enfants.
+Un coin « oui », c'est une étagère ou une boîte d'objets que votre enfant peut utiliser sans demander. Il fait du jeu le choix le plus facile.
 
-## Comment choisir la meilleure tablette éducative lorsque l’écran devient omniprésent ?
+- Papier, carton, ruban adhésif, ciseaux adaptés à son âge, crayons
+- Cartons, rouleaux, ficelle, pinces à linge
+- Cubes, figurines, vieux tissus pour les cabanes et les déguisements
+- Quelques livres et une loupe
 
-Lors du choix d’une tablette éducative pour les enfants, il est conseillé de rechercher des applications qui encouragent la créativité, la capacité à résoudre des problèmes et la pensée critique.
+Changez quelques objets toutes les deux semaines environ, pour que le coin paraisse nouveau. Attendez-vous à un peu de désordre ; ranger ensemble peut faire partie du jeu.
 
-## Groupes d’âge affectés par l’utilisation des écrans
+## Qu'est-ce que la règle des 10 minutes ?
 
-### Les nourrissons et les tout petits
+Quand votre enfant dit « Je m'ennuie », convenez d'attendre 10 minutes avant tout écran. Montrez-lui le coin « oui » ou le bocal à idées, puis prenez du recul. Beaucoup de familles constatent que les enfants se lancent dans quelque chose pendant ce temps, et parfois l'écran est oublié. Sinon, ce n'est pas grave non plus. Cela devient plus facile avec l'habitude. Pour d'autres idées de moments sans écran, lisez notre article sur [les pauses d'écran chez les enfants d'âge scolaire](/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents).
 
-Avant 3 ans, les nourrissons et les jeunes enfants ne doivent absolument pas être exposés aux écrans. À cet âge, les interactions face à face et le jeu physique sont essentiels pour le développement.
+## À essayer hors écran
 
-### Les enfants plus âgés
+**Fabriquer ensemble un bocal à idées** (20 minutes, de 4 à 12 ans, il vous faut un bocal ou une boîte, du papier et un stylo)
 
-Entre 3 et 6 ans, seules quelques minutes d’exposition par jour sont tolérables. Néanmoins, la recommandation reste toujours le zéro écran.
+1. Découpez une vingtaine de petits papiers.
+2. À tour de rôle, écrivez ou dessinez une idée par papier : construire une cabane, inventer une danse, dessiner la carte d'une île imaginaire, fabriquer un bateau en papier, organiser une chasse au trésor.
+3. Pliez les papiers et mettez-les dans le bocal.
+4. La prochaine fois que quelqu'un s'ennuie, il pioche un papier. Il a le droit d'en changer une fois.
 
-### Les enfants d’âge scolaire
+Fiche à imprimer : des papiers pour le bocal à idées des jours de pluie seront bientôt disponibles dans les fiches à imprimer de CuroSee. Des papiers écrits à la main font très bien l'affaire aujourd'hui.
 
-Entre 6 et 9 ans, la durée de l’exposition aux écrans pour les enfants doit être limitée à une heure par jour. Ces séances doivent être utilisées à des fins éducatives. Il incombe aux parents de surveiller et de fixer des limites quant à leur utilisation. Une interaction humaine est également à privilégier tout le long, voire même, avant ou après chaque session.
-
-### Les préadolescents
-
-De 9 à 12 ans, ce sera de l’écran éducatif sans Internet, toujours sous la supervision d’un adulte. mais il est recommandé d’équilibrer le temps d’écran avec d’autres activités.
-
-### Les adolescents
-
-Entre 12 et 16 ans, un accès à Internet est possible de manière limitée bien sûr, et toujours sous le contrôle d’un adulte.
-
-### Les jeunes
-
-A partir de 16 ans jusqu’à 18 ans, un peu plus de liberté d’accès à Internet est permis. La présence d’un adulte durant la navigation n’est plus obligatoire. Néanmoins, cela reste dans le cadre d’une approche éducative et informative qui va contribuer à les aider dans leur apprentissage.
-
-## Exemples de bonnes pratiques pour l’utilisation des écrans chez les enfants
-
-### L’app éducative et sportive
-
-Il existe de nombreuses applications éducatives qui vont aider les enfants à apprendre tout en s’amusant. De plus, les applications sportives peuvent les encourager à être actifs. Ils ont besoin de se dépenser.
-
-### Les jeux physiques comme alternative à l’exposition aux écrans
-
-Les jeux physiques, tels que les jeux de société, les puzzles ou les jeux de construction, sont d’excellentes alternatives aux écrans. Ils contribuent aussi au bon développement du cerveau de l’enfant.
-
-## En conclusion,
-
-Les écrans font désormais partie intégrante de notre quotidien. Il est alors de la responsabilité des parents et des éducateurs de veiller à ce que leur utilisation soit bénéfique pour le développement des enfants. En faisant des choix éclairés et en équilibrant le temps d’écran avec d’autres activités, il est possible de garantir que la créativité et l’imagination des enfants ne soient pas compromises. Il est donc important de trouver cet équilibre pour assurer le développement sain et créatif des enfants.
-
-**Disclaimer :**
-
-Les informations fournies dans cet article sont basées sur des recherches scientifiques et sont destinées à des fins éducatives. Il est toujours recommandé de consulter un professionnel de la santé ou de l’éducation pour des conseils spécifiques.
-
-[^1]: [Added sugar and dietary fiber consumption are associated with creativity in preadolescent children](https://doi.org/10.1080/1028415X.2018.1558003)
-
-[^2]: [The Impact of Digital Screen Time on Dietary Habits and Physical Activity in Children and Adolescents](https://doi.org/10.3390/nu14142985)
-
-[^3]: [Examining the impact of children’s exploration behaviors on creativity.](https://doi.org/10.1016/j.jecp.2021.105091)
+[^1]: Mann S, Cadman R (2014). Does Being Bored Make Us More Creative? *Creativity Research Journal*, 26(2), 165-173. https://doi.org/10.1080/10400419.2014.901073
+[^2]: Yogman M, Garner A, Hutchinson J, Hirsh-Pasek K, Golinkoff RM; AAP Committee on Psychosocial Aspects of Child and Family Health; Council on Communications and Media (2018). The Power of Play: A Pediatric Role in Enhancing Development in Young Children. *Pediatrics*, 142(3), e20182058. https://doi.org/10.1542/peds.2018-2058
+[^3]: Evans NS, Todaro RD, Schlesinger MA, Golinkoff RM, Hirsh-Pasek K (2021). Examining the impact of children's exploration behaviors on creativity. *Journal of Experimental Child Psychology*, 207, 105091. https://doi.org/10.1016/j.jecp.2021.105091

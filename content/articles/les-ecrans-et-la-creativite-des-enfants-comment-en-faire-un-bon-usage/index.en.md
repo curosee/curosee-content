@@ -1,114 +1,103 @@
 ---
 translationKey: les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage
-title: "Screens and children's creativity: how to make good use of them?"
-description: Could overexposure to screens have an impact on children's creativity? We will try to answer that question in this article.
+title: I'm bored! Screens, boredom and creativity
+description: Boredom is a pause, not a problem. A few minutes without a screen often lead children to invent their own play. Here is what to say and how to set it up.
 date: "2023-12-06"
+updated: "2026-12-10"
 author: curosee-team
-category: screen-exposure
-image: /media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/cover.webp
-imageAlt: "Screens and children's creativity: how to make good use of them?"
+category: screen-time-alternatives
+image: /media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/children-playing-with-toys.webp
+imageAlt: Two young boys play with toy cars and building pieces on a living-room floor while their father watches.
 imageCredit: Mick Haupt / Unsplash
-sourceLocale: fr
+faq:
+  - q: Is drawing on a tablet creative?
+    a: Yes, if your child is making something. Drawing, building, composing music or making a short film on a tablet are all creative. The difference is between making and only watching. Drawing on paper adds touch and mess, which many children enjoy, so it helps to offer both. Limit ads and in-app purchases, which interrupt the flow.
+  - q: Is gaming creative, for example Minecraft?
+    a: It can be. Building worlds, solving puzzles and inventing stories in games like Minecraft use imagination and planning. Some games are mostly about collecting rewards and repeating the same actions, which is less creative. Ask your child to show you what they built, and suggest moving the idea offline, for example drawing a map or building it with blocks.
+  - q: How long until a bored child finds something to do?
+    a: There is no fixed time, and it depends on age and mood. Many families find that children settle into something within about 10 minutes if adults stay calm and do not jump in with a screen. Younger children may need a small starting idea or a box of materials. It usually gets easier with practice.
+sourceLocale: en
 translation:
-  status: machine
-  sourceHash: c8ff30ae80b88040
-draft: true
-draftReason: off-topic and unsupported opening claim (added sugar and creativity, sourced from a nutrition paper); near-duplicate of 472 (content.md B2, H4)
+  status: source
+draft: false
 legacy:
   wpId: 470
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/
 ---
 
-Could excessive screen exposure have an impact on children's creativity? We will try to answer this question in this article. Indeed, nowadays it is almost impossible to imagine a world without screens. From the classroom to the home, tablets, smartphones and computers have become common tools in the daily lives of adults, but also of children. While these technologies offer undeniable advantages, they also raise concerns about their impact on children's creative development. How do screens influence the creativity of young minds? And how can we, as parents, educators and members of society, guide our children toward a balanced and beneficial use of screens? This article explores these questions and proposes strategies to encourage creativity away from screens.
+Boredom is a pause, not a problem. It feels uncomfortable, and a screen ends it in seconds, but a few minutes of boredom often push children to invent their own play. Research on boredom and creativity is thin, and most of it involves adults. The evidence for free play is much stronger, and boredom is often where play begins.
 
-## Impact of screens on children's creativity
+## Key takeaways
 
-According to a recent study, excessive consumption of added sugar is associated with a decrease in creativity in preadolescent children[^1]. Moreover, another study showed that the majority of children are exposed to screens during meals, which is a risk factor for obesity[^2]. Obesity can in turn affect a child's creativity and overall well-being.
+- Feeling bored is normal and safe; you don't need to fix it straight away.
+- Good evidence shows that play helps children's thinking, language and self-control.
+- Screens can be creative when children make things, not only watch.
+- A corner of simple, open-ended materials makes it easier to say yes to play.
+- Waiting 10 minutes before reaching for a screen gives ideas time to arrive.
 
-## What are the effects of screens on children?
+## Is boredom bad for children?
 
-Screens can have varied effects on children, ranging from distraction to reducing the time spent on creative activities such as drawing, reading, or outdoor play. In addition, excessive screen exposure is likely to cause eye strain, sleep disturbances, and reduced attention.
+No. Boredom is the feeling of wanting something to do and not finding it yet. It is unpleasant, which is why children complain, but it is not harmful.
 
-## How can screens negatively impact children's creativity?
+Some researchers think boredom can spark new ideas. In two small studies with 170 adults in total, people who first did a dull writing or reading task then did better on creativity tests.[^1] These were lab studies with adults, and we don't know how well it applies to children. So we cannot promise that boredom makes children more creative. What we can say is that boredom often comes just before play.
 
-Screens can limit the time children spend exploring their environment, interacting with other children, and participating in creative activities. A study has shown that children's exploration behaviors are essential to creativity[^3]. When children spend too much time in front of screens, they may miss various opportunities for exploration and creative play.
+## Why does play matter so much?
 
-## Encouraging creativity away from screens in young children
+Play is how young children learn. The American Academy of Pediatrics (AAP, 2018) describes play with parents and other children as a unique chance to build social, emotional, thinking, language and self-control skills.[^2] It also strengthens the bond between children and the adults who care for them.
 
-### Free play and exploration spaces
+Exploring seems to matter too. In a study of 130 children, those who tried things out with everyday objects, on purpose and again and again, were more likely to solve a tricky problem: getting a ball out of a jar.[^3] The study was not about screens, but it shows why hands-on fiddling is worth time.
 
-It is necessary to provide children with spaces where they are free to play and explore without the distraction of screens. This can include outdoor play areas, reading nooks, or art zones.
+For younger children, our article on [screens and young children's movement and play](/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant) goes further.
 
-### Encourage reading
+## What can I say when my child says "I'm bored"?
 
-Reading is an excellent way to stimulate children's imagination. Parents should encourage reading by providing a variety of age-appropriate books and establishing regular reading times.
+You don't have to entertain them. Try one of these:
 
-### Practice creative activities
+1. **"I hear you. Boredom means an idea is on its way. Let's see what you come up with."** Then carry on with what you were doing.
+2. **"You can pick a slip from the boredom jar, or invent something new."** This gives a choice without a screen.
+3. **"I'm not in charge of fun, but I can be your helper. What do you need?"** Offer tape, a box or a spoon, not a plan.
 
-Activities such as drawing, painting, music or dance help develop children's creativity. It is important to encourage these activities from a very young age.
+Stay warm and calm. The aim is to show that boredom is fine, not to win an argument.
 
-### Explore nature
+## Can screens be creative too?
 
-Spending time outdoors and exploring nature helps stimulate children's creativity. Walks in the woods, visits to the beach, or picnics in the park are opportunities for children to connect with nature. They also help them become aware of the world around them.
+Yes. What matters is whether your child is making something or only watching.
 
-## Creativity and self-esteem in school-age children
+| Mostly watching | Mostly making |
+|---|---|
+| Scrolling short videos | Making a short film or stop-motion story |
+| Watching others play games | Building a world or a game level |
+| Autoplay cartoons | Drawing, painting or writing a comic in an app |
+| Following trends | Composing music or learning to code |
 
-Creativity is closely linked to self-esteem in children. Children who feel confident in their creative abilities are more likely to take risks, try new things, and develop their imagination.
+Making apps still count as screen time, so keep an eye on balance and sleep. Our [content recommender](/tools/content-recommender) can suggest creative apps and programmes for your child's age.
 
-## Children and screens: is the proper development of their creativity compromised?
+## How do I set up a "yes" corner?
 
-Excessive use of screens may compromise the development of children's creativity. However, with moderate and mindful use, screens can be a valuable tool to complement and enrich children's creative experiences.
+A "yes" corner is a shelf or box of things your child can use without asking. It makes play the easy choice.
 
-## How to choose the best educational tablet when screens become ubiquitous?
+- Paper, card, tape, scissors suited to their age, crayons
+- Cardboard boxes, tubes, string, pegs
+- Blocks, toy figures, old fabric for dens and dress-up
+- A few books and a magnifying glass
 
-When choosing an educational tablet for children, it is advisable to look for apps that encourage creativity, problem-solving skills, and critical thinking.
+Rotate a few items every couple of weeks, so it feels new. Expect some mess; tidying up together can be part of the game.
 
-## Age groups affected by screen use
+## What is the 10-minute rule?
 
-### Infants and toddlers
+When your child says "I'm bored", agree to wait 10 minutes before any screen. Point to the "yes" corner or the boredom jar, then step back. Many families find that children settle into something within that time, and sometimes the screen is forgotten. If not, that's fine too. It gets easier with practice. For more ideas for screen-free time, see our article on [screen breaks for school-age children](/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents).
 
-Before age 3, infants and young children should absolutely not be exposed to screens. At this age, face-to-face interactions and physical play are essential for development.
+## Try this offline
 
-### Older children
+**Make a boredom jar together** (20 minutes, ages 4 to 12, you need a jar or box, paper and a pen)
 
-Between ages 3 and 6, only a few minutes of exposure per day are tolerable. Nevertheless, the recommendation remains zero screen time.
+1. Cut paper into about 20 slips.
+2. Take turns writing or drawing one idea per slip: build a den, invent a dance, draw a map of a made-up island, make a paper boat, a treasure hunt.
+3. Fold the slips and put them in the jar.
+4. Next time someone is bored, they pick a slip. They can swap once.
 
-### School-age children
+Printable: boredom-jar slips for rainy days will soon be in CuroSee's printables. Handwritten slips work just as well today.
 
-Between ages 6 and 9, children's screen exposure should be limited to one hour per day. These sessions should be used for educational purposes. It is the parents' responsibility to monitor and set limits on their use. Human interaction is also to be prioritized throughout, and even before or after each session.
-
-### Preadolescents
-
-From 9 to 12 years old, this should be educational screen time without Internet, always under adult supervision. However, it is recommended to balance screen time with other activities.
-
-### Adolescents
-
-Between 12 and 16 years old, limited Internet access is possible, of course, and always under adult supervision.
-
-### Young adults
-
-From 16 to 18 years old, slightly more freedom of Internet access is allowed. The presence of an adult during browsing is no longer mandatory. Nevertheless, this remains within the framework of an educational and informative approach that will help them in their learning.
-
-## Examples of good practices for children's screen use
-
-### The educational and sports app
-
-There are many educational apps that help children learn while having fun. In addition, sports apps can encourage them to be active. They need to expend energy.
-
-### Physical games as an alternative to screen exposure
-
-Physical games, such as board games, puzzles, or construction toys, are excellent alternatives to screens. They also contribute to the healthy development of the child's brain.
-
-## In conclusion,
-
-Screens are now an integral part of our daily lives. It is therefore the responsibility of parents and educators to ensure that their use is beneficial for children's development. By making informed choices and balancing screen time with other activities, it is possible to ensure that children's creativity and imagination are not compromised. It is therefore important to find this balance to ensure children's healthy and creative development.
-
-**Disclaimer :**
-
-The information provided in this article is based on scientific research and is intended for educational purposes. It is always recommended to consult a health or education professional for specific advice.
-
-[^1]: [Added sugar and dietary fiber consumption are associated with creativity in preadolescent children](https://doi.org/10.1080/1028415X.2018.1558003)
-
-[^2]: [The Impact of Digital Screen Time on Dietary Habits and Physical Activity in Children and Adolescents](https://doi.org/10.3390/nu14142985)
-
-[^3]: [Examining the impact of children's exploration behaviors on creativity.](https://doi.org/10.1016/j.jecp.2021.105091)
+[^1]: Mann S, Cadman R (2014). Does Being Bored Make Us More Creative? *Creativity Research Journal*, 26(2), 165-173. https://doi.org/10.1080/10400419.2014.901073
+[^2]: Yogman M, Garner A, Hutchinson J, Hirsh-Pasek K, Golinkoff RM; AAP Committee on Psychosocial Aspects of Child and Family Health; Council on Communications and Media (2018). The Power of Play: A Pediatric Role in Enhancing Development in Young Children. *Pediatrics*, 142(3), e20182058. https://doi.org/10.1542/peds.2018-2058
+[^3]: Evans NS, Todaro RD, Schlesinger MA, Golinkoff RM, Hirsh-Pasek K (2021). Examining the impact of children's exploration behaviors on creativity. *Journal of Experimental Child Psychology*, 207, 105091. https://doi.org/10.1016/j.jecp.2021.105091
