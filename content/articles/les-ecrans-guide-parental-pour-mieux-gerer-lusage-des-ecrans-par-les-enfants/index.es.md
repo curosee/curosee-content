@@ -1,133 +1,126 @@
 ---
 translationKey: les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants
-title: "Las pantallas : guía parental para gestionar mejor el uso de las pantallas por parte de los niños"
-description: La era digital ha transformado la manera en que nuestros hijos interactúan con el mundo.
+title: "Normas de pantallas que funcionan: el plan familiar de medios"
+description: Las normas de pantallas duran cuando toda la familia las escribe junta. Cinco decisiones, una reunión de 20 minutos y un plan para los tropiezos.
 date: "2024-01-24"
+updated: "2026-12-10"
 author: curosee-team
-category: screen-exposure
+category: parental-education
 image: /media/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants/cover.webp
-imageAlt: "Las pantallas : guía parental para gestionar mejor el uso de las pantallas por parte de los niños"
+imageAlt: Dos padres y un niño pequeño se ríen juntos mientras miran una tableta en la cama
 imageCredit: Surface / Unsplash
-sourceLocale: fr
+faq:
+  - q: ¿Y si los padres no están de acuerdo con las normas de pantallas?
+    a: Hablen primero sin los niños delante y pónganse de acuerdo en las dos o tres normas que más les importan a ambos, como no usar el móvil en la mesa o cargar los dispositivos fuera de los dormitorios. El resto puede ser más flexible. Los niños se adaptan bien a pequeñas diferencias de estilo, pero les cuesta cuando los adultos se contradicen delante de ellos.
+  - q: ¿Cuántas normas de pantallas debería tener una familia?
+    a: Menos de las que crees. Entre tres y cinco normas claras se recuerdan y se cumplen mejor que una lista larga. Empieza por dónde no se usan pantallas, cuándo se apagan y qué pasa si alguien se salta una norma. Podrás añadir más cuando las primeras se hayan convertido en hábito.
+  - q: ¿Conviene usar el tiempo de pantalla como premio?
+    a: Puede funcionar de vez en cuando, pero convertir las pantallas en el premio o el castigo principal las hace aún más deseadas y lleva a negociar cada día. Muchas familias encuentran más tranquilo que los momentos de pantalla sean previsibles y estén en el plan, y que los premios sean una salida al parque, un juego juntos o elegir la cena.
+  - q: ¿Cómo llevar las normas de pantallas entre dos casas?
+    a: Busca unas pocas bases comunes con la otra casa, como cargar los dispositivos fuera del dormitorio por la noche y no usar el móvil en la mesa, y acepta que otros detalles cambien. Explica con calma a tu hijo que cada casa tiene sus normas. Evita pedirle que lleve mensajes o que cuente lo que pasa en la otra casa; habla directamente con el otro progenitor cuando puedas.
+sourceLocale: en
 translation:
   status: machine
-  sourceHash: 6fd2de246528a4fb
+  sourceHash: 02a9d3c1d74d037b
 draft: false
 legacy:
   wpId: 707
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants/
 ---
 
-La era digital ha transformado la manera en que nuestros hijos interactúan con el mundo. Aquí hay estrategias positivas para gestionar el uso de las pantallas por parte de los niños que ayudarán a los padres a navegar este aspecto importante de la educación moderna.
+Las normas de pantallas funcionan cuando toda la familia las crea junta, las pone por escrito y acuerda de antemano qué pasa cuando alguien se las salta. La Academia Estadounidense de Pediatría (AAP, 2026) recomienda un plan familiar de medios basado en los valores de tu familia, en lugar de un único límite de tiempo. Empieza por cinco decisiones: dónde, cuándo, qué, con quién y qué hacer si fallamos.[^1][^2]
 
-## ¿Cómo gestionar el uso de las pantallas por parte de los niños?
+## Lo esencial
 
-### Control parental para limitar el acceso a las pantallas
+- Las normas que los niños ayudan a escribir, y que incluyen también a los padres, se cumplen mejor que las impuestas.
+- Un buen plan responde a cinco preguntas: dónde, cuándo, qué, con quién y qué pasa cuando alguien falla.
+- Poner límites claros y hablar con los niños sobre lo que ven se asocian con resultados algo mejores.
+- Los tropiezos son normales. Una forma tranquila y acordada de volver a empezar funciona mejor que un castigo.
+- Revisa el plan cada pocos meses, porque lo que sirve a los 6 años no servirá a los 12.
 
-Según un estudio de Fitzpatrick et al. (2022)[^1], el uso de herramientas de control parental es esencial para regular el acceso a contenidos inapropiados y limitar el tiempo de exposición. Esto contribuye a crear un entorno digital seguro para los niños. Aplicaciones dedicadas ya están disponibles en algunas plataformas.
+## ¿Qué es un plan familiar de medios y por qué funciona?
 
-### Recomendaciones para limitar el tiempo frente a las pantallas
+Un plan familiar de medios es un acuerdo breve y por escrito sobre cómo usa las pantallas cada persona de la casa. La AAP propone un plan que se ajuste a las necesidades de salud, estudio y diversión de cada hijo y de toda la familia, que se sigue en conjunto y se cambia cuando haga falta.[^3]
 
-Lo mejor es establecer límites claros sobre el tiempo dedicado a los medios digitales. Esta táctica permite equilibrar las actividades en línea con otros aspectos importantes del desarrollo, como el juego físico, la lectura y las interacciones sociales.
+La política de 2026 de la AAP se aleja de un número fijo de horas. Pide a las familias que se fijen en la calidad, el contexto y la conversación.[^1][^2] Sus «5 C» (en inglés) resumen en qué pensar: tu **hijo**, el **contenido**, cómo se **calma**, qué puede **desplazar** la pantalla (sueño, juego, tiempo juntos) y la **comunicación**.[^4]
 
-### Ayudar a los adolescentes a compartir lo que saben sobre las pantallas
+Un plan funciona porque convierte las discusiones diarias en una sola decisión tomada con calma. Cuando la norma está en la nevera, recuerdas algo que acordaron entre todos, en lugar de inventar un límite sobre la marcha.
 
-Los adultos deberían alentar a los adolescentes a hablar sobre lo que ven y aprenden en los soportes digitales. Se trata de un medio eficaz para comprender y guiar su experiencia digital.
+## ¿Cuáles son las cinco decisiones de un plan familiar de medios?
 
-## ¿Cuáles son las estrategias para familiarizar a los niños con las pantallas?
+Todo plan necesita responder a estas cinco preguntas. Que cada respuesta sea corta.
 
-### Asegurar un vínculo en torno a las pantallas para intercambios educativos
+1. **¿Dónde?** Elige lugares sin pantallas. La AAP (2026) dice que los dormitorios y las comidas son buenos puntos de partida, sobre todo en la hora antes de dormir.[^2] Un lugar familiar para cargar los dispositivos fuera de los dormitorios lo facilita a todos.
+2. **¿Cuándo?** Decide cuándo se apagan: en las comidas, durante los deberes, la hora antes de dormir y quizá una mañana o una tarde del fin de semana. Para orientaciones por edad, nuestra [calculadora de tiempo de pantalla](/tools/screen-time) muestra lo que dicen la OMS, la AAP y los expertos franceses.
+3. **¿Qué?** Decidan juntos qué aplicaciones, juegos y programas están bien y quién elige. Para los más pequeños, la AAP aconseja dispositivos familiares compartidos en lugar de tabletas personales, porque facilitan usarlos juntos.[^2]
+4. **¿Con quién?** Decide cuándo ven o juegan juntos y con quién puede hablar o jugar tu hijo en línea.
+5. **¿Y si fallamos?** Acuerden ya en familia qué pasa cuando alguien se salta una norma, para no tener que decidirlo en pleno enfado. Por ejemplo: «Hacemos una pausa, el dispositivo vuelve al cargador y lo intentamos mañana».
 
-Grané et al. (2023)[^2] subrayan la importancia de utilizar las pantallas como herramientas educativas para reforzar los lazos familiares y favorecer el aprendizaje, a través de actividades como ver documentales educativos o jugar a juegos estimulantes.
+## ¿De verdad ayuda hablar de las pantallas?
 
-### Proteger a nuestros hijos de contenidos inapropiados en las pantallas
+Sí, un poco, y suma con el tiempo. Un metaanálisis de 57 estudios publicado en 2016 analizó tres cosas que hacen los padres: poner límites, hablar con los hijos sobre los medios y simplemente ver juntos.[^5] Poner límites se asoció con resultados algo mejores en general. Hablar de lo que ven se asoció con menos agresividad y menos conductas de riesgo. Ver juntos sin hablar no se asoció con mejores resultados.
 
-La supervisión y la discusión de los contenidos que ven los niños son obligatorias para protegerlos de los efectos nocivos de ciertos medios digitales.
+En la práctica, normas y conversación funcionan mejor de la mano. Pregunta qué les gusta de un juego, qué intenta vender un anuncio o cómo les hizo sentir un vídeo.
 
-### Padres desbordados por la gestión de las pantallas
+## ¿Cómo escribir el plan juntos en 20 minutos?
 
-Se deberían proporcionar recursos y apoyo a los padres para ayudarles a gestionar el uso de estos medios en su familia. Esto puede incluir talleres, guías en línea y consejos de expertos.
+Que la primera reunión sea corta y ligera. Siempre se pueden añadir cosas después.
 
-### ¿Cuáles son las técnicas para lograr que se acepten las reglas de limitación del tiempo de exposición?
+1. **Empezar por lo que ya funciona** (2 minutos). Nombra un buen hábito con las pantallas que ya tenga tu familia.
+2. **Repasar las cinco preguntas** (10 minutos). Cada persona propone una norma, también los adultos. Un padre puede elegir «nada de móvil durante el cuento de la noche».
+3. **Ponerlo por escrito** (5 minutos). Usa las palabras de tu hijo. Los más pequeños pueden hacer un dibujo junto a cada norma.
+4. **Firmar y poner fecha de revisión** (3 minutos). Colócalo donde todos lo vean y elige una fecha dentro de unos tres meses.
 
-Para lograr que se acepten las reglas de limitación del tiempo de exposición, lo mejor es :
+Si prefieres rellenarlo en pantalla, nuestra [herramienta de plan de medios](/tools/media-plan) sigue los mismos pasos. Para organizar la semana, prueba el [planificador familiar](/tools/family-scheduler).
 
-- Establecer reglas claras y coherentes.
-- Involucrar a los niños en la creación de estas reglas.
-- Utilizar herramientas de seguimiento del tiempo de pantalla.
+## ¿Cómo hacer más fácil apagar la pantalla?
 
-Estas estrategias, respaldadas por investigaciones, ayudan a reforzar la comprensión y la aceptación de los límites de exposición en los pequeños.
+La mayoría de las peleas llegan en el momento de apagar. Los finales previsibles ayudan.
 
-### ¿Por qué no demonizar las pantallas?
+- Acuerden el punto de parada antes de empezar: «dos episodios» o «el final de este nivel», mejor que una hora que cae en mitad de un programa.
+- Avisa unos minutos antes del final y luego cumple con calma lo acordado.
+- Ten preparado lo siguiente, como una merienda, el baño o un juego, para tener algo hacia lo que ir.
+- Desactiva la reproducción automática cuando puedas, para que el siguiente episodio no empiece solo.
 
-Aunque estos dispositivos pueden presentar riesgos, también ofrecen oportunidades de aprendizaje y desarrollo. No obstante, también es importante comprender su impacto en el comportamiento, la salud mental y el desarrollo cognitivo de los niños.
+## ¿Qué hacer cuando el plan deja de funcionar?
 
-## ¿Cuáles son los efectos de las pantallas en los niños y adolescentes?
+Todas las familias tropiezan. Tómalo como información, no como un fracaso.
 
-### La influencia de las pantallas en el comportamiento de los adolescentes
+- **Mantén la calma.** Usa el paso «y si fallamos» que acordaron. Evita los sermones largos.
+- **Busquen la causa juntos.** ¿La norma no estaba clara? ¿Estaban todos cansados? ¿Llegó un juego nuevo?
+- **Cambia una sola cosa.** Ajusta una norma en lugar de empezar de cero.
+- **Reparar en equipo.** Si fuiste tú quien se saltó una norma, dilo. Los niños aprenden mucho viendo cómo [usan las pantallas los padres](/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants).
 
-Los adolescentes son particularmente sensibles a las influencias de los medios digitales. Comprender esta influencia puede ayudar a los padres a guiarlos hacia un uso responsable de estas herramientas.
+## ¿Cómo funciona un plan en familias reconstituidas o con los abuelos?
 
-### La manera en que los niños pasan su tiempo en las pantallas
+Los niños suelen pasar de una casa o de un cuidador a otro. La coherencia perfecta casi nunca es posible, y no pasa nada.
 
-Examinar cómo y por qué los niños utilizan estos medios puede ayudar a orientar su uso hacia actividades más positivas y enriquecedoras.
+- **Acordar unas pocas bases.** Cargar los dispositivos fuera del dormitorio y guardar los móviles en las comidas son buenas normas comunes. Las [comidas familiares sin pantallas](/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication) son un punto de partida sencillo.
+- **Compartir el plan.** Da una copia a los abuelos, a quien cuide a los niños y a la otra casa, y explica por qué esas normas son importantes para ti.
+- **Aceptar alguna diferencia.** «En casa de la abuela las normas son un poco distintas» es algo que la mayoría de los niños entiende.
+- **No pongas a tu hijo en medio.** Habla directamente con los demás adultos, no a través de él.
 
-### Los riesgos y las recomendaciones relacionados con la adicción a las pantallas
+## Prueba esto sin pantallas
 
-Para gestionar los riesgos relacionados con esta adicción en los niños, es importante, entre otras cosas :
+Organiza una reunión familiar de 20 minutos con papel y bolígrafos, sin pantallas en la mesa.
 
-- Reconocer los signos de un uso excesivo.
-- Establecer un equilibrio entre el tiempo de pantalla y otras actividades.
-- Consultar a profesionales de la salud si es necesario.
+1. Siéntense juntos y pregunta: «¿Qué nos encanta de nuestras pantallas y qué nos estorba?».
+2. Cada persona, también los adultos, propone una norma para el plan familiar.
+3. Escriban las normas en una sola hoja. Los pequeños pueden dibujarlas.
+4. Todos firman y pegan la hoja en la nevera con una fecha de revisión.
 
-Estas medidas ayudan a prevenir este trastorno y a fomentar un uso sano y equilibrado de la tecnología.
+**Tiempo:** 20 minutos. **Edades:** a partir de 4 años (los más pequeños pueden dibujar). **Necesitas:** papel y bolígrafos.
 
-### Los efectos del uso excesivo de las pantallas en la salud física y mental de los niños
+Imprime el Acuerdo familiar de medios, o una versión en blanco para rellenar a su manera, desde nuestros [imprimibles](/printables).
 
-Un uso excesivo de estos dispositivos puede tener consecuencias negativas en la salud física y mental. Esto afecta, entre otras cosas, el sueño, la atención y la ansiedad.
+## Fuentes
 
-## Uso de las pantallas en pedagogía
+[^1]: Munzer T, et al. (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. Pediatrics, 157(2). https://doi.org/10.1542/peds.2025-075320
 
-### Los efectos negativos de una sobreexposición a las pantallas en el rendimiento escolar
+[^2]: American Academy of Pediatrics (2026). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 
-Esta sobreexposición de los niños puede provocar una disminución de la concentración en clase, un retraso en el desarrollo de las habilidades cognitivas, alteraciones del sueño, una reducción del tiempo dedicado a los deberes y una influencia negativa en el comportamiento en clase.
+[^3]: American Academy of Pediatrics. Media and Children, con el Family Media Plan. https://www.aap.org/en/patient-care/media-and-children/ (herramienta: https://www.healthychildren.org/MediaUsePlan)
 
-### Un buen uso de las pantallas en el entorno pedagógico
+[^4]: American Academy of Pediatrics. The 5 Cs of Media Use. https://www.aap.org/5cs
 
-Los usos de los medios digitales en el entorno escolar son múltiples. De hecho, pueden ser herramientas pedagógicas eficaces cuando se utilizan de manera apropiada y equilibrada.
-
-### El papel de los educadores para un buen uso de los medios digitales
-
-Los educadores desempeñan un papel esencial. Pueden ayudar a los jóvenes a desarrollar habilidades críticas respecto a los medios, a comprender las implicaciones de la sobreutilización de estas herramientas y a fomentar prácticas digitales responsables.
-
-### Recomendaciones en cuanto a la exposición a las pantallas desde la primera infancia
-
-Para los niños más pequeños, las recomendaciones varían según su grupo de edad. Entre 3 y 6 años, se admite que los niños tengan unos minutos de exposición a las pantallas al día, aunque la recomendación principal sigue siendo cero pantallas. De 6 a 9 años, la duración de la exposición debe limitarse a una hora al día, con fines educativos, con vigilancia parental e interacción humana.
-
-De 9 a 12 años, las pantallas educativas sin acceso a Internet son apropiadas bajo supervisión. Para los adolescentes de 12 a 16 años, un acceso limitado a Internet es posible bajo control adulto, mientras que los jóvenes de 16 a 18 años pueden tener más libertad, pero siempre en un marco educativo e informativo.
-
-## Impactos de las pantallas en la vida familiar
-
-### Los efectos negativos de una sobreexposición a los medios digitales en la vida familiar
-
-Un uso excesivo de las pantallas corre el riesgo de perturbar el equilibrio familiar y reducir el tiempo dedicado a las interacciones familiares.
-
-### ¿Cómo promover relaciones familiares saludables frente a las pantallas?
-
-Fomentar actividades familiares fuera de las pantallas y establecer momentos sin pantallas puede reforzar los lazos familiares y favorecer una comunicación sana.
-
-### ¿Por qué privilegiar actividades familiares fuera de las pantallas?
-
-Las actividades fuera de pantalla ofrecen oportunidades de desarrollo, creatividad e interacción que son esenciales para el bienestar familiar.
-
-## En conclusión,
-
-La educación positiva sobre las pantallas es un desafío para los padres modernos, pero con las estrategias adecuadas y un enfoque equilibrado, es posible aprovechar las ventajas de las pantallas minimizando sus riesgos.
-
-**Descargo de responsabilidad**
-
-Este artículo se basa en investigaciones científicas y estudios actuales, pero no sustituye el asesoramiento profesional.
-
-[^1]: Fitzpatrick, C., Almeida, M. L., Harvey, E., Garon-Carrier, G., Berrigan, F., & Asbridge, M. (2022). An examination of bedtime media and excessive screen time by Canadian preschoolers during the COVID-19 pandemic. BMC Pediatrics. [Enlace](https://doi.org/10.1186/s12887-022-03280-8)
-
-[^2]: Grané, M., Suárez, R., & Sabando, D. (2023). It depends on you. Family beliefs of digital technologies as a regulator of children’s screen use. Digital Education Review. [Enlace](https://doi.org/10.1344/der.2023.43.151-171)
+[^5]: Collier KM, Coyne SM, Rasmussen EE, et al. (2016). Does parental mediation of media influence child outcomes? A meta-analysis on media time, aggression, substance use, and sexual behavior. Developmental Psychology, 52(5). https://doi.org/10.1037/dev0000108

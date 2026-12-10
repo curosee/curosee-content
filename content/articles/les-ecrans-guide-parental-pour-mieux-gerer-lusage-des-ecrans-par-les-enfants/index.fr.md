@@ -1,132 +1,126 @@
 ---
 translationKey: les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants
-title: "Les écrans : guide parental pour mieux gérer l’usage des écrans par les enfants"
-description: L’ère numérique a transformé la manière dont nos enfants interagissent avec le monde.
+title: "Des règles d'écran qui tiennent : le plan média familial"
+description: Les règles d'écran durent quand toute la famille les écrit ensemble. Cinq décisions, 20 minutes de réunion et un plan en cas d'écart suffisent.
 date: "2024-01-24"
+updated: "2026-12-10"
 author: curosee-team
-category: screen-exposure
+category: parental-education
 image: /media/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants/cover.webp
-imageAlt: "Les écrans : guide parental pour mieux gérer l’usage des écrans par les enfants"
+imageAlt: Deux parents et un jeune enfant rient ensemble en regardant une tablette au lit
 imageCredit: Surface / Unsplash
-sourceLocale: fr
+faq:
+  - q: Et si les parents ne sont pas d'accord sur les règles d'écran ?
+    a: Discutez-en d'abord sans les enfants et mettez-vous d'accord sur les deux ou trois règles qui comptent le plus pour vous deux, par exemple pas de téléphone à table ou des appareils qui se rechargent hors des chambres. Laissez le reste plus souple. Les enfants s'adaptent bien à de petites différences de style, mais ils vivent mal que les adultes se contredisent devant eux.
+  - q: Combien de règles d'écran faut-il dans une famille ?
+    a: Moins que vous ne le pensez. Trois à cinq règles claires se retiennent et se respectent mieux qu'une longue liste. Commencez par les lieux sans écran, les moments où l'on éteint et ce qui se passe en cas d'écart. Vous pourrez en ajouter plus tard, quand les premières seront devenues des habitudes.
+  - q: Faut-il utiliser le temps d'écran comme récompense ?
+    a: Cela peut marcher de temps en temps, mais faire des écrans la récompense ou la punition principale les rend encore plus précieux et entraîne des négociations quotidiennes. Beaucoup de familles trouvent plus apaisant que les moments d'écran soient prévisibles et inscrits dans le plan, et que les récompenses soient une sortie au parc, un jeu ensemble ou le choix du dîner.
+  - q: Comment gérer les règles d'écran entre deux maisons ?
+    a: "Visez quelques bases communes, comme la recharge hors des chambres la nuit et pas de téléphone à table, et acceptez que d'autres détails diffèrent. Expliquez calmement à votre enfant que chaque maison a ses règles. Évitez de lui demander de transmettre des messages ou de raconter ce qui se passe chez l'autre parent : parlez-lui directement quand c'est possible."
+sourceLocale: en
 translation:
-  status: source
+  status: machine
+  sourceHash: 02a9d3c1d74d037b
 draft: false
 legacy:
   wpId: 707
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants/
 ---
 
-L’ère numérique a transformé la manière dont nos enfants interagissent avec le monde. Voici des stratégies positives pour gérer l’utilisation des écrans chez eux qui aideront les parents à naviguer dans cet aspect important de l’éducation moderne.
+Les règles d'écran tiennent quand toute la famille les construit ensemble, les écrit et décide à l'avance de ce qui se passe en cas d'écart. L'Académie américaine de pédiatrie (AAP, 2026) recommande un plan média familial fondé sur les valeurs de votre famille plutôt qu'une limite de temps unique. Commencez par cinq décisions : où, quand, quoi, avec qui, et que faire si l'on dérape.[^1][^2]
 
-## Comment gérer l’usage des écrans par les enfants ?
+## À retenir
 
-### Contrôle parental pour limiter l’accès aux écrans
+- Les règles que les enfants aident à écrire, et qui concernent aussi les parents, sont plus faciles à respecter que des règles imposées.
+- Un bon plan répond à cinq questions : où, quand, quoi, avec qui, et que se passe-t-il en cas d'écart.
+- Fixer des limites claires et parler avec les enfants de ce qu'ils regardent sont tous deux associés à des effets légèrement meilleurs.
+- Les écarts sont normaux. Une façon calme et convenue de repartir fonctionne mieux qu'une punition.
+- Revoyez le plan tous les quelques mois : ce qui marche à 6 ans ne marchera pas à 12 ans.
 
-Selon une étude de Fitzpatrick et al. (2022)[^1], l’utilisation d’outils de contrôle parental est essentielle pour réguler l’accès aux contenus inappropriés et limiter le temps d’exposition. Cela contribue à créer un environnement numérique sûr pour les enfants. Des applications dédiées sont déjà disponibles sur certaines plateformes.
+## Qu'est-ce qu'un plan média familial, et pourquoi ça marche ?
 
-### Les recommandations pour limiter le temps passé devant les écrans
+Un plan média familial est un accord court et écrit sur la façon dont chacun utilise les écrans à la maison. L'AAP propose un plan adapté aux besoins de santé, d'apprentissage et de loisirs de chaque enfant et de toute la famille, que l'on suit ensemble et que l'on ajuste au besoin.[^3]
 
-Le mieux est de fixer des limites claires sur le temps passé devant les médias numériques. Cette tactique permet d’équilibrer les activités en ligne avec d’autres aspects importants du développement, comme le jeu physique, la lecture et les interactions sociales.
+La politique 2026 de l'AAP s'éloigne d'un nombre d'heures unique. Elle invite les familles à regarder plutôt la qualité, le contexte et le dialogue.[^1][^2] Ses « 5 C » (en anglais) résument les points à considérer : votre **enfant**, le **contenu**, la façon dont votre enfant se **calme**, ce que les écrans peuvent **évincer** (sommeil, jeu, temps ensemble) et la **communication**.[^4]
 
-### Aider les adolescents à partager leurs savoirs autour des écrans
+Un plan fonctionne parce qu'il transforme les disputes quotidiennes en une seule décision prise au calme. Quand la règle est sur le frigo, vous rappelez un accord commun au lieu d'inventer une limite sur le moment.
 
-Les adultes devraient encourager les adolescents à parler de ce qu’ils voient et apprennent sur les supports numériques. Il s’agit d’un moyen efficace de comprendre et de guider leur expérience numérique.
+## Quelles sont les cinq décisions d'un plan média familial ?
 
-## Quelles sont les stratégies pour apprivoiser les écrans chez les enfants ?
+Chaque plan doit répondre à ces cinq questions. Gardez chaque réponse courte.
 
-### Assurer un lien autour des écrans pour des échanges éducatifs
+1. **Où ?** Choisissez des lieux sans écran. Selon l'AAP (2026), les chambres et les repas sont de bons points de départ, surtout dans l'heure qui précède le coucher.[^2] Un coin de recharge familial hors des chambres facilite les choses pour tout le monde.
+2. **Quand ?** Décidez des moments sans écran : repas, devoirs, l'heure avant le coucher, et peut-être une matinée ou un après-midi le week-end. Pour les repères par âge, notre [calculateur de temps d'écran](/tools/screen-time) présente les positions de l'OMS, de l'AAP et des experts français.
+3. **Quoi ?** Mettez-vous d'accord sur les applis, jeux et programmes autorisés, et sur qui choisit. Pour les plus jeunes, l'AAP conseille des appareils familiaux partagés plutôt que des tablettes personnelles, car ils facilitent l'usage à plusieurs.[^2]
+4. **Avec qui ?** Décidez quand vous regardez ou jouez ensemble, et avec qui votre enfant peut parler ou jouer en ligne.
+5. **Et si l'on dérape ?** Convenez dès maintenant de ce qui se passe quand quelqu'un enfreint une règle, pour ne pas avoir à décider sous le coup de l'énervement. Par exemple : « On fait une pause, l'appareil retourne au coin de recharge et on réessaie demain. »
 
-Grané et al. (2023)[^2] soulignent l’importance d’utiliser les écrans comme outils éducatifs pour renforcer les liens familiaux et favoriser l’apprentissage, à travers des activités comme regarder des documentaires éducatifs ou jouer à des jeux stimulants.
+## Parler des écrans, est-ce que ça aide vraiment ?
 
-### Protéger nos enfants des contenus inappropriés sur les écrans
+Oui, un peu, et cela compte sur la durée. Une méta-analyse de 57 études publiée en 2016 a examiné trois attitudes des parents : fixer des limites, parler des médias avec les enfants et simplement regarder ensemble.[^5] Fixer des limites était associé à des effets globalement un peu meilleurs. Parler de ce que voient les enfants était associé à moins d'agressivité et moins de comportements à risque. Regarder ensemble sans en parler n'était pas associé à de meilleurs effets.
 
-La surveillance et la discussion des contenus visionnés par les enfants sont obligatoires pour les protéger des effets néfastes de certains médias numériques.
+Concrètement, règles et dialogue fonctionnent mieux ensemble. Demandez ce qui leur plaît dans un jeu, ce qu'une publicité cherche à vendre ou ce qu'une vidéo leur a fait ressentir.
 
-### Des parents dépassés par la gestion des écrans
+## Comment écrire le plan ensemble en 20 minutes ?
 
-Des ressources et du soutien devraient être fournis aux parents pour les aider à gérer l’utilisation de ces médias dans leur famille. Cela peut inclure des ateliers, des guides en ligne et des conseils d’experts.
+Gardez la première réunion courte et légère. Vous pourrez toujours compléter plus tard.
 
-### Quelles sont les techniques pour faire accepter les règles de limitation des temps d’exposition ?
+1. **Partez de ce qui marche déjà** (2 minutes). Citez une bonne habitude d'écran que votre famille a déjà.
+2. **Passez les cinq questions en revue** (10 minutes). Chacun propose une règle, adultes compris. Un parent peut choisir « pas de téléphone pendant l'histoire du soir ».
+3. **Écrivez-le** (5 minutes). Utilisez les mots de votre enfant. Les plus jeunes peuvent dessiner à côté de chaque règle.
+4. **Signez et fixez une date de bilan** (3 minutes). Affichez le plan bien en vue et choisissez une date dans environ trois mois.
 
-Pour faire accepter les règles de limitation du temps d’exposition, le mieux est :
+Si vous préférez le remplir sur écran, notre [outil de plan média](/tools/media-plan) reprend les mêmes étapes. Pour organiser la semaine, essayez le [planificateur familial](/tools/family-scheduler).
 
-- D’établir des règles claires et cohérentes.
-- D’impliquer les enfants dans la création de ces règles.
-- D’utiliser des outils de suivi du temps d’écran.
+## Comment faciliter la fin des écrans ?
 
-Ces stratégies, soutenues par des recherches, aident à renforcer la compréhension et l’acceptation des limites d’exposition chez les petits.
+La plupart des conflits éclatent au moment d'éteindre. Des fins prévisibles aident.
 
-### Pourquoi ne pas diaboliser les écrans ?
+- Convenez du point d'arrêt avant de commencer : « deux épisodes » ou « la fin de ce niveau », plutôt qu'une heure qui tombe au milieu d'un programme.
+- Prévenez quelques minutes avant la fin, puis tenez calmement ce qui a été dit.
+- Préparez la suite (un goûter, le bain, un jeu) pour avoir quelque chose vers quoi aller.
+- Désactivez la lecture automatique quand c'est possible, pour que l'épisode suivant ne démarre pas tout seul.
 
-Bien que ces dispositifs puissent présenter des risques, ils offrent également des opportunités d’apprentissage et de développement. Néanmoins, il est aussi important de comprendre leur impact sur le comportement, la santé mentale et le développement cognitif des petits.
+## Que faire quand le plan ne fonctionne plus ?
 
-## Quels sont les effets des écrans sur les enfants et les adolescents ?
+Toutes les familles connaissent des écarts. Voyez-les comme une information, pas comme un échec.
 
-### L’influence des écrans sur le comportement des adolescents
+- **Restez calme.** Appliquez l'étape « et si l'on dérape » prévue. Évitez les longs sermons.
+- **Cherchez la cause ensemble.** La règle était-elle floue ? Tout le monde était-il fatigué ? Un nouveau jeu est-il arrivé ?
+- **Changez une seule chose.** Ajustez une règle au lieu de tout recommencer.
+- **Réparez en équipe.** Si vous avez vous-même enfreint une règle, dites-le. Les enfants apprennent beaucoup en observant comment [les parents utilisent les écrans](/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants).
 
-Les adolescents sont particulièrement sensibles aux influences des médias numériques. Comprendre cette influence peut aider les parents à les guider vers une utilisation responsable de ces outils.
+## Comment faire avec une famille recomposée ou les grands-parents ?
 
-### La manière dont les enfants passent leur temps sur les écrans
+Les enfants passent souvent d'une maison ou d'une personne à l'autre. Une cohérence parfaite est rarement possible, et ce n'est pas grave.
 
-Examiner comment et pourquoi les enfants utilisent ces médias peut aider à orienter leur utilisation vers des activités plus positives et enrichissantes.
+- **Mettez-vous d'accord sur quelques bases.** La recharge hors des chambres et les téléphones rangés à table sont de bonnes règles communes. Les [repas en famille sans écran](/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication) sont un point de départ simple.
+- **Partagez le plan.** Donnez-en une copie aux grands-parents, à la baby-sitter et à l'autre maison, et expliquez pourquoi ces règles comptent pour vous.
+- **Acceptez quelques différences.** « Chez Mamie, les règles sont un peu différentes » : la plupart des enfants le comprennent.
+- **Ne mettez pas l'enfant au milieu.** Parlez directement aux autres adultes plutôt que par son intermédiaire.
 
-### Les risques et les recommandations liés à l’addiction aux écrans
+## À essayer hors écran
 
-Pour gérer les risques liés à cette addiction chez les enfants, il est important, entre autres :
+Organisez une réunion de famille de 20 minutes avec du papier et des stylos, sans écran sur la table.
 
-- De reconnaître les signes d’une utilisation excessive.
-- D’établir un équilibre entre le temps d’écran et d’autres activités.
-- De consulter des professionnels de la santé si nécessaire.
+1. Asseyez-vous ensemble et demandez : « Qu'est-ce qu'on aime dans nos écrans, et qu'est-ce qui nous gêne ? »
+2. Chacun, adultes compris, propose une règle pour le plan familial.
+3. Écrivez les règles sur une seule feuille. Les petits peuvent les dessiner.
+4. Tout le monde signe, et vous collez la feuille sur le frigo avec une date de bilan.
 
-Ces mesures aident à prévenir ce trouble et à encourager un usage sain et équilibré de la technologie.
+**Durée :** 20 minutes. **Âges :** dès 4 ans (les plus jeunes peuvent dessiner). **Matériel :** du papier et des stylos.
 
-### Les effets de la surutilisation des écrans sur la santé physique et mentale des enfants
+Imprimez l'Accord média familial, ou une version vierge à remplir à votre façon, depuis nos [ressources à imprimer](/printables).
 
-Une utilisation excessive de ces appareils peut avoir des conséquences négatives sur la santé physique et mentale. Cela concerne, entre autres, le sommeil, l’attention et l’anxiété.
+## Sources
 
-## Utilisation des écrans en pédagogie
+[^1]: Munzer T, et al. (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. Pediatrics, 157(2). https://doi.org/10.1542/peds.2025-075320
 
-### Les effets négatifs d’une surexposition aux écrans sur les performances scolaires
+[^2]: American Academy of Pediatrics (2026). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 
-Cette surexposition des enfants peut entraîner une baisse de la concentration en classe, un retard dans le développement des compétences cognitives, des perturbations du sommeil, une diminution du temps consacré aux devoirs et une influence négative sur le comportement en classe.
+[^3]: American Academy of Pediatrics. Media and Children, avec le Family Media Plan. https://www.aap.org/en/patient-care/media-and-children/ (outil : https://www.healthychildren.org/MediaUsePlan)
 
-### Un bon usage des écrans en milieu pédagogique
+[^4]: American Academy of Pediatrics. The 5 Cs of Media Use. https://www.aap.org/5cs
 
-Les usages des médias numériques en milieu scolaire sont multiples. En effet, ils peuvent être des outils pédagogiques efficaces lorsqu’ils sont utilisés de manière appropriée et équilibrée.
-
-### Le rôle des éducateurs pour un bon usage des médias numériques
-
-Les éducateurs jouent un rôle essentiel. Ils peuvent aider les jeunes à développer des compétences critiques en matière de médias, à comprendre les enjeux de la surutilisation de ces outils et à encourager des pratiques numériques responsables.
-
-### Les recommandations en termes d’exposition aux écrans dès la petite enfance
-
-Pour les enfants plus âgés, les recommandations varient en fonction de leur groupe d’âge. Entre 3 et 6 ans, il est toléré que les enfants aient quelques minutes d’exposition aux écrans par jour, bien que le zéro écran reste la recommandation principale. De 6 à 9 ans, la durée d’exposition doit être limitée à une heure par jour, à des fins éducatives, avec une surveillance parentale et une interaction humaine.
-
-De 9 à 12 ans, les écrans éducatifs sans accès à Internet sont appropriés sous supervision. Pour les adolescents de 12 à 16 ans, un accès limité à Internet est possible sous contrôle adulte, tandis que les jeunes de 16 à 18 ans peuvent avoir plus de liberté, mais toujours dans un cadre éducatif et informatif.
-
-## Impacts des écrans sur la vie de famille
-
-### Les effets négatifs d’une surexposition aux médias numériques sur la vie de famille
-
-Une utilisation excessive des écrans risque de perturber l’équilibre familial et réduire le temps consacré aux interactions familiales.
-
-### Comment promouvoir des relations familiales saines face aux écrans ?
-
-Encourager des activités familiales hors écran et établir des moments sans écran peut renforcer les liens familiaux et favoriser une communication saine.
-
-### Pourquoi privilégier des activités en famille hors écran ?
-
-Les activités hors écran offrent des opportunités de développement, de créativité et d’interaction qui sont essentielles au bien-être familial.
-
-## En conclusion,
-
-L’éducation positive des écrans est un défi pour les parents modernes, mais avec les bonnes stratégies et une approche équilibrée, il est possible de tirer parti des avantages des écrans tout en minimisant leurs risques.
-
-**Disclaimer**
-
-Cet article est basé sur des recherches scientifiques et des études actuelles, mais ne remplace pas les conseils professionnels.
-
-[^1]: Fitzpatrick, C., Almeida, M. L., Harvey, E., Garon-Carrier, G., Berrigan, F., & Asbridge, M. (2022). An examination of bedtime media and excessive screen time by Canadian preschoolers during the COVID-19 pandemic. BMC Pediatrics. [Lien](https://doi.org/10.1186/s12887-022-03280-8)
-
-[^2]: Grané, M., Suárez, R., & Sabando, D. (2023). It depends on you. Family beliefs of digital technologies as a regulator of children’s screen use. Digital Education Review. [Lien](https://doi.org/10.1344/der.2023.43.151-171)
+[^5]: Collier KM, Coyne SM, Rasmussen EE, et al. (2016). Does parental mediation of media influence child outcomes? A meta-analysis on media time, aggression, substance use, and sexual behavior. Developmental Psychology, 52(5). https://doi.org/10.1037/dev0000108

@@ -1,140 +1,125 @@
 ---
 translationKey: la-france-veut-reguler-le-temps-decran-des-enfants
-title: Francia quiere regular el tiempo de pantalla de los niños
-description: En Francia, las pantallas, debido a su omnipresencia, están ahora en la mira de las altas esferas del Estado.
+title: ¿A qué edad el primer móvil y las redes sociales?
+description: No hay una edad única para el primer móvil. Lo que proponen la AAP y los expertos franceses, lo que dice la ley y cómo saber si tu hijo está preparado.
 date: "2024-01-26"
+updated: "2026-12-10"
 author: curosee-team
-category: screen-exposure
+category: parental-education
 image: /media/articles/la-france-veut-reguler-le-temps-decran-des-enfants/cover.webp
-imageAlt: Francia quiere regular el tiempo de pantalla de los niños
+imageAlt: Estudiantes de secundaria trabajan con ordenadores en un aula mientras habla un profesor
 imageCredit: Catgirlmutant / Unsplash
-sourceLocale: fr
+faq:
+  - q: ¿Los 10 años son demasiado pronto para un móvil?
+    a: Depende de para qué lo necesite y de su madurez. Los expertos franceses (2024) proponen no tener móvil antes de los 11, y la AAP (2026) dice que ninguna edad ha demostrado ser segura. Si tu hijo de 10 años necesita poder llamarte, un móvil básico o un reloj que solo llame y envíe mensajes cubre la seguridad sin abrirle todo internet.
+  - q: ¿Los 13 años son la edad legal para las redes sociales?
+    a: No en todas partes. Muchas aplicaciones fijan los 13 años como mínimo en sus condiciones de uso. En la Unión Europea, la edad a la que un niño puede consentir el uso de sus datos sin sus padres es de 16 años por defecto, y cada país puede fijarla entre 13 y 16. Australia obliga a las plataformas a mantener a los menores de 16 fuera de las grandes redes sociales. Las normas cambian a menudo, así que consulta las de tu país.
+  - q: ¿Es un reloj inteligente un buen primer paso en lugar de un móvil?
+    a: Puede serlo. Un reloj o un móvil básico que solo llama, envía mensajes y comparte la ubicación permite a los niños practicar la responsabilidad con menos riesgos. Comprueba qué puede hacer realmente el dispositivo antes de comprarlo, porque algunos relojes tienen cámara, chats o tienda de aplicaciones. Decidan juntos quién puede contactar a tu hijo y cuándo se apaga.
+  - q: ¿Y WhatsApp u otras aplicaciones de mensajería?
+    a: Las aplicaciones de mensajería parecen inofensivas, pero los grupos traen los mismos problemas que las redes sociales, como mensajes de madrugada, presión por responder y comentarios hirientes. Consulta la edad mínima que fija la aplicación en sus condiciones para tu país. Acuerda con tu hijo con quién puede chatear, silencia los grupos por la noche y habla de qué hacer si un mensaje le hace daño.
+sourceLocale: en
 translation:
   status: machine
-  sourceHash: f2d2a2eca6d947ca
+  sourceHash: "6500396658716007"
 draft: true
-draftReason: outdated news item (January 2024 press conference date to verify; omits the April 2024 commission report) (content.md M7)
+draftReason: Rewritten December 2026; the legal section (France, EU, Australia, as of December 2026) and the age guidance need an owner check and human review before publishing
 legacy:
   wpId: 697
   wpUrl: https://cms.curosee.com/articles/screen-exposure/la-france-veut-reguler-le-temps-decran-des-enfants/
 ---
 
-En Francia, las pantallas, debido a su omnipresencia, están ahora en el punto de mira de las altas esferas estatales. Emmanuel Macron, el martes 6 de enero pasado, durante una rueda de prensa, dedicó buena parte de su intervención a este tema. Entonces subrayó la importancia de regular el tiempo de pantalla de los niños. Previamente consultó a una comisión de expertos. Esta última fue entonces mandatada por él para proporcionar recomendaciones de aquí al próximo mes de marzo.
+No hay una única edad adecuada para el primer móvil. La Academia Estadounidense de Pediatría (AAP, 2026) dice que los estudios no señalan una edad segura concreta y propone fijarse en la madurez de tu hijo. Los expertos franceses (2024) proponen etapas: sin móvil antes de los 11, móvil sin internet desde los 11, internet sin redes sociales desde los 13 y redes sociales desde los 15.[^1][^2]
 
-## Emmanuel Macron defiende su postura
+## Lo esencial
 
-### Un tema ampliamente abordado durante la rueda de prensa
+- Ningún estudio ha encontrado una edad única y segura para el primer móvil. La madurez importa más que el cumpleaños.
+- Los expertos franceses (2024) proponen etapas entre los 11 y los 15 años. Son recomendaciones, no leyes.
+- Las leyes sobre la edad para usar redes sociales cambian rápido en Europa y en otros lugares, así que consulta las normas actuales de tu país.
+- Empieza poco a poco: un móvil básico, una tableta familiar compartida y normas acordadas antes de cualquier smartphone propio.
+- Si todos sus amigos ya tienen uno, habla con otras familias. Casi nunca eres la única que duda.
 
-El Presidente francés defendió la importancia de regular el tiempo de pantalla para el futuro de las sociedades y las democracias. Para ello, se basó en las recomendaciones de los expertos.
+## ¿Qué dicen los expertos en salud sobre el primer móvil?
 
-### En Francia, el diagnóstico es bastante alarmante
+Las principales referencias coinciden en algo: no hay una edad mágica. Difieren en cuánta prudencia aconsejan. La OMS no da una edad para el móvil ni para las redes sociales; sus directrices de 2020 piden limitar el tiempo de pantalla recreativo entre los 5 y los 17 años.[^3]
 
-Durante su intervención, el señor Macron expresó su inquietud por el impacto de las pantallas en los niños. Entonces subrayó la necesidad de actuar.
+| Fuente | Primer móvil | Redes sociales |
+|---|---|---|
+| AAP (2026) | Ninguna edad ha demostrado ser segura. Ten en cuenta cuánto entiende tu hijo del mundo digital. Retrasa los dispositivos personales y prefiere los compartidos.[^2] | Atención a los diseños que empujan a seguir deslizando, a la falta de sueño y a la presión del grupo. Hablen de ello a menudo.[^2] |
+| Comisión de expertos francesa (2024) | Sin móvil antes de los 11. Desde los 11, móvil sin internet. Desde los 13, móvil con internet.[^1] | Sin redes sociales antes de los 15. Desde los 15, solo en plataformas diseñadas de forma ética.[^1] |
 
-### Expertos al rescate
+Difieren porque responden a preguntas distintas. La AAP se centra en el contexto de cada niño y en el diseño de las aplicaciones. La comisión francesa adopta una visión de precaución y fija etapas claras. En ambos casos, empezar más tarde y paso a paso es una opción razonable.
 
-Se formó una comisión compuesta por una decena de expertos, entre los cuales médicos – psiquiatra, neurólogo, epidemiólogo – y profesores de derecho. Fue creada para elaborar, durante cierto tiempo, una doctrina consensuada sobre el uso de las pantallas. Después se abrirá un debate público.
+## ¿Qué dice la ley sobre la edad para las redes sociales?
 
-### ¿Cuál es la misión de estos expertos?
+Las leyes avanzan rápido. Esta es la situación en diciembre de 2026. Consulta las fuentes oficiales de tu país antes de decidir.
 
-En el caso de Francia, la misión de los expertos incluye la evaluación de la eficacia de los dispositivos de regulación y la propuesta de herramientas digitales adecuadas. También se les encargará fijar la edad mínima de acceso a las pantallas, así como un tiempo máximo de consulta.
+- **Francia:** en 2026, el Parlamento aprobó una ley que habría prohibido las redes sociales a los menores de 15 años. El 14 de agosto de 2026, el Consejo Constitucional anuló esa prohibición por considerarla demasiado general. No hay ninguna prohibición general en vigor.[^4]
+- **Unión Europea:** según el RGPD, los niños pueden consentir el uso de sus datos a partir de los 16 años por defecto, y cada país puede fijar esa edad entre los 13 y los 16.[^5] En septiembre de 2026, la Comisión Europea propuso la EU KIDS Act: sin redes sociales antes de los 13, cuentas gestionadas por un adulto entre los 13 y los 14, y cuenta propia desde los 15. Es una propuesta, todavía no es ley.[^6]
+- **Australia:** desde el 10 de diciembre de 2025, las grandes redes sociales deben tomar medidas razonables para impedir que los menores de 16 años tengan una cuenta.[^7]
 
-## Los dispositivos existen, pero ¿qué pasa con su aplicación?
+Muchas aplicaciones también fijan los 13 años como edad mínima en sus propias condiciones. Es una norma de la empresa. No significa que un niño esté preparado a los 13.
 
-En Francia, distintos dispositivos de control parental están disponibles en el mercado. No obstante, su aplicación sigue siendo un desafío. Según un estudio de S. Khan et al. (2022)[^1], existe una correlación entre el aumento del tiempo de pantalla y los efectos negativos sobre la salud física de los niños.
+## ¿Cómo saber si tu hijo está preparado para un móvil?
 
-### Las plataformas se han hecho cargo de esta responsabilidad legal sobre las aplicaciones
+Fíjate en lo que hace tu hijo, no solo en su edad. Puede estar preparado cuando:
 
-Las plataformas digitales desempeñan un papel clave en la regulación del tiempo de pantalla. Ofrecen aplicaciones como « Family Link » de Google. Éstas permiten a los padres limitar el tiempo de pantalla y acceder a ciertos contenidos.
+- sabe explicar para qué necesita un móvil (ir solo al colegio, avisar al salir de una actividad);
+- suele cumplir las normas acordadas en casa, como dejar un juego cuando se le pide;
+- te cuenta cuando algo en internet le preocupa;
+- entiende que las fotos y los mensajes pueden llegar más allá de la persona a la que los envió;
+- puede apartar un dispositivo para los deberes, las comidas y el sueño con solo un recordatorio.
 
-### Responsabilidad legal: ¿recae sobre las aplicaciones o sobre los padres?
+Si la mayoría de estos puntos aún no están ahí, no pasa nada. Solo significa que el momento adecuado llegará más tarde, o que el primer dispositivo debe ser más sencillo.
 
-La responsabilidad se comparte entre las aplicaciones y los padres. El estudio de Sathyanarayana Kondati et al. (2022)[^2] sugiere que los padres deben encontrar un equilibrio en el uso de la tecnología para reducir sus efectos nocivos.
+## ¿Cuál es una buena forma de empezar?
 
-### Tiempo pasado frente a las pantallas
+Un primer móvil no tiene por qué ser un smartphone. Los pasos pequeños permiten practicar.
 
-El tiempo pasado frente a las pantallas tiene un impacto significativo en la salud mental y física de los niños. El estudio de A. Munsamy et al. (2022)[^3] pone de manifiesto los efectos de la sedentariedad y del comportamiento ligado a las pantallas.
+1. **Acuerda las normas primero.** Escribe dónde duerme el móvil por la noche, cuándo se apaga y a quién puede contactar tu hijo. Nuestra [herramienta de plan de medios](/tools/media-plan) puede ayudarte.
+2. **Empieza por lo básico.** Un móvil o un reloj que solo llame y envíe mensajes cubre la mayoría de las necesidades de seguridad.
+3. **Usa una tableta familiar compartida** para juegos y vídeos antes que un dispositivo personal.
+4. **Deja los móviles fuera de los dormitorios por la noche.** Un lugar familiar para cargarlos ayuda a que todos duerman.
+5. **Añade funciones una a una.** Internet, luego una aplicación de mensajería y quizá después las redes sociales, cada vez tras una conversación y un periodo de prueba.
 
-### Exposición de los niños a las pantallas
+[El control parental funciona mejor cuando es abierto y acordado](/articles/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite), no secreto. Explica qué puedes ver y por qué, y suavízalo a medida que crece la confianza.
 
-La exposición a las pantallas varía según la edad de los niños. Esto requiere recomendaciones adaptadas. La comisión de expertos reunida por Macron trabajará en propuestas concretas para un uso apropiado de las pantallas.
+## ¿Y si todos sus amigos ya tienen uno?
 
-## Las pantallas y la juventud
+Sentirse excluido es real y doloroso a esta edad. Tómatelo en serio.
 
-La juventud de hoy está confrontada a una sobreexposición a las pantallas. Macron subrayó la necesidad de un consenso científico para orientar la próxima consulta pública sobre este tema.
+- **Escucha primero.** Pregunta qué echa de menos: ¿el grupo de chat, los juegos, las fotos?
+- **Busca otra vía.** Una tableta familiar o el móvil de un adulto pueden mantenerle en el grupo de clase durante un tiempo.
+- **Habla con otras familias.** Muchas comparten las mismas dudas. Ponerse de acuerdo en grupo para esperar, o para empezar con móviles básicos, lo facilita para todos los niños.
+- **Da una fecha o una etapa.** «Cuando empieces secundaria» se acepta mejor que «todavía no».
 
-### El buen uso de las pantallas por los niños
+El paso a [secundaria](/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite) es un momento habitual para el primer móvil. También es un buen momento para hablar de [los mensajes hirientes y los riesgos en internet](/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants) antes de que ocurran.
 
-El buen uso de las pantallas por parte de los niños pasa por una educación digital, para evitar cualquier forma de desvío. Esta responsabilidad recae principalmente en los padres y en los educadores.
+## Prueba esto sin pantallas
 
-### Limitación del tiempo de pantalla
+Haz una «entrevista de preparación para el móvil» con tu hijo, en papel, antes de decidir nada.
 
-La comisión de expertos podría contemplar restricciones o prohibiciones relativas al tiempo de pantalla, en función de la edad de los niños.
+1. Siéntense en un lugar tranquilo con una hoja de papel. Explica que es una conversación, no un examen.
+2. Hagan tres preguntas por turnos: «¿Para qué quieres un móvil?», «¿Qué harías si un mensaje te molestara?» y «¿Dónde debería dormir el móvil por la noche?».
+3. Anota sus respuestas con sus palabras y luego añade tus propias preocupaciones.
+4. Acuerden juntos un siguiente paso: un móvil básico, un mes de prueba o una fecha para volver a hablarlo.
 
-### Los jóvenes frente a las pantallas
+**Tiempo:** 15 minutos. **Edades:** de 9 a 14 años. **Necesitas:** papel y un bolígrafo.
 
-Los jóvenes son particularmente vulnerables a los efectos de las pantallas. La comisión se centrará en el impacto de los medios digitales en su salud mental y física.
+Imprime la lista de preparación y un acuerdo para el primer móvil, para firmar juntos, desde nuestros [imprimibles](/printables).
 
-### Los científicos comienzan a abogar por un buen uso de las pantallas
+## Fuentes
 
-Los científicos subrayan la importancia de un uso equilibrado de las pantallas. Deben tenerse en cuenta las necesidades de desarrollo de los niños.
+[^1]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (30 de abril de 2024). Enfants et écrans. À la recherche du temps perdu. Informe al presidente de la República Francesa, propuesta 13, p. 101. https://www.vie-publique.fr/rapport/293978-exposition-des-enfants-aux-ecrans-rapport-au-president-de-la-republique
 
-### Animar a los jóvenes a apagar los teléfonos en las aulas
+[^2]: American Academy of Pediatrics (2026). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx. Declaración: Munzer T, et al. (2026). Digital Ecosystems, Children, and Adolescents. Pediatrics. https://doi.org/10.1542/peds.2025-075320
 
-Se anima a los jóvenes a reducir su tiempo de pantalla, especialmente en clase, para favorecer su bienestar y su desarrollo.
+[^3]: Organización Mundial de la Salud (2020). WHO guidelines on physical activity and sedentary behaviour. https://www.who.int/publications/i/item/9789240015128
 
-## Las regulaciones vigentes y herramientas a disposición de los padres
+[^4]: Conseil constitutionnel (14 de agosto de 2026). Décision n° 2026-911 DC. https://www.conseil-constitutionnel.fr/decision/2026/2026911DC.htm
 
-En Francia, el Presidente Macron, durante su quinquenio, ya ha puesto en marcha diferentes soluciones para establecer un mejor control del tiempo de pantalla de los niños, a saber :
+[^5]: Reglamento (UE) 2016/679 (Reglamento General de Protección de Datos), artículo 8. https://eur-lex.europa.eu/eli/reg/2016/679/oj
 
-- la prohibición del teléfono móvil en el colegio,
-- la responsabilización de los difusores de contenidos,
-- el control de los padres sobre los teléfonos.
+[^6]: Comisión Europea (17 de septiembre de 2026). EU KIDS Act to restrict social media platforms' access to children in the EU. Comunicado IP/26/1890. https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1890
 
-### Reglamento europeo sobre el tiempo de pantalla de los menores
-
-La regulación europea podría desempeñar un papel en la definición de los límites del tiempo de pantalla para los menores en Francia.
-
-### Control parental y las aulas
-
-El control parental y las políticas en las aulas son imprescindibles para limitar la exposición de los niños a las pantallas.
-
-### Las plataformas y la regulación del tiempo de pantalla
-
-Se anima a las plataformas digitales a participar activamente en la regulación del tiempo de pantalla.
-
-### Las aplicaciones y su impacto en el tiempo de pantalla
-
-Las aplicaciones pueden tener un impacto significativo en el tiempo de pantalla. También requieren una regulación adecuada.
-
-## Los usos y las buenas prácticas en términos de restricción para educar mejor a los niños y adolescentes
-
-### Educación de los niños para el uso responsable de las pantallas
-
-Es crucial educar a los niños y adolescentes sobre las buenas prácticas y los usos responsables de las pantallas. Esta educación es necesaria para el desarrollo sano de los niños.
-
-### Buen uso de las pantallas para nuestros hijos
-
-Las opiniones de los expertos ayudarán a definir un buen uso de los medios digitales adaptado a los niños.
-
-### El tiempo de pantalla recomendado por los expertos
-
-Los expertos proporcionarán recomendaciones sobre el tiempo de pantalla aconsejado para distintos grupos de edad. Estos profesionales deberían determinar el número de minutos por día durante el cual un niño puede estar expuesto a las pantallas.
-
-### Consejos para limitar el tiempo frente a las pantallas
-
-Se propondrán consejos prácticos para ayudar a los padres a limitar el tiempo de pantalla de sus hijos.
-
-## En conclusión,
-
-La regulación del tiempo de pantalla de los niños es un desafío importante para su bienestar y su desarrollo. Las iniciativas de Emmanuel Macron y las recomendaciones de los expertos desempeñarán un papel clave en este proceso.
-
-**Descargo de responsabilidad**
-
-Este artículo se basa en investigaciones científicas y declaraciones públicas. Tiene como objetivo informar y no constituye un consejo médico.
-
-[^1]: Khan, S., Dkhar, S., Quansar, R., & Haq, I. (2022). Increase in screen-time for children during COVID times and its effects. [Enlace](https://go.gale.com/ps/i.do?id=GALE%7CA757705848&sid=sitemap&v=2.1&it=r&p=HRCA&sw=w&userGroupName=anon%7E124ae91f&aty=open-web-entry)
-
-[^2]: Kondati, S., L., N., Thiruneelan, L.S., Solomon, H., Swaminathan, J., & Rani A., A. (2022). Awareness Among Parents Working in the Healthcare Sector on Screen Addiction and Its Impact on Children and Adolescents. [Enlace](https://ijcrr.com/uploads/4608_pdf.pdf)
-
-[^3]: Munsamy, A., Chetty, V., & Ramlall, S. (2022). Screen-based behaviour in children is more than meets the eye. [Enlace](https://safpj.co.za/index.php/safpj/article/download/5374/7209)
+[^7]: eSafety Commissioner, Australia. Social media age restrictions. https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions. Ley: Online Safety Amendment (Social Media Minimum Age) Act 2024. https://www.legislation.gov.au/C2024A00127/latest/text
