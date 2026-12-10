@@ -1,124 +1,129 @@
 ---
 translationKey: negative-effects-of-screen-time-on-children-what-science-says
-title: "Effets négatifs du temps d'écran chez les enfants : ce que dit la science"
-description: Les écrans sont omniprésents dans la vie familiale aujourd'hui, de la télévision aux tablettes et aux smartphones.
+title: "Quels effets ont les écrans sur les enfants\_? Ce que dit la science"
+seo:
+  title: "Effets des écrans sur les enfants\_: ce que dit la science"
+description: Les études associent l'usage intensif des écrans à de petits écarts de sommeil, de langage, d'humeur et de forme. Ce qu'ils remplacent compte le plus.
 date: "2025-09-10"
+updated: "2026-12-10"
 author: curosee-team
 category: parental-education
+image: /media/articles/negative-effects-of-screen-time-on-children-what-science-says/children-laughing-and-dancing.webp
+imageAlt: Trois petites filles en tenues colorées rient et dansent ensemble.
+faq:
+  - q: "Les écrans abîment-ils le cerveau des enfants\_?"
+    a: Rien ne montre qu'un usage ordinaire des écrans abîme le cerveau. Les grandes études trouvent de petits liens entre un usage intensif et l'humeur, l'attention ou le sommeil, sans pouvoir prouver une cause. Une étude portant sur près de 12 000 enfants de 9 et 10 ans (Paulich, 2021) a trouvé des liens modestes et conclu que le temps d'écran avait peu de chances d'être directement nocif. Le revenu familial comptait davantage.
+  - q: "Les écrans causent-ils un TDAH\_?"
+    a: "Aucune étude ne montre que les écrans causent un trouble du déficit de l'attention avec ou sans hyperactivité (TDAH). Une étude chez des adolescents (Ra, 2018) a associé un usage numérique très fréquent à une légère hausse des symptômes d'inattention deux ans plus tard. Les enfants qui ont du mal à se concentrer peuvent aussi être plus attirés par les écrans\_: le lien va donc dans les deux sens. Si l'attention de votre enfant vous inquiète, parlez-en à votre médecin."
+  - q: "Les contenus éducatifs sont-ils différents\_?"
+    a: Oui, le contenu et le contexte comptent. Une revue de 100 études sur des enfants de moins de 6 ans (2024) a montré que regarder ensemble était associé à de meilleures capacités de réflexion, alors que la télévision en fond sonore et les contenus destinés à des enfants plus âgés étaient associés à de moins bons résultats. Des programmes calmes, adaptés à l'âge et dont vous parlez ensemble sont le meilleur usage des écrans pour les petits.
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 3942b397165f5b1e
-draft: true
-draftReason: 3 duplicated paragraph(s) (paste error)
+  sourceHash: fd6d6fd3497264f1
+draft: false
 legacy:
   wpId: 1110
   wpUrl: https://cms.curosee.com/articles/parental-education/negative-effects-of-screen-time-on-children-what-science-says/
 ---
 
-Les écrans sont omniprésents dans la vie familiale aujourd'hui, des téléviseurs aux tablettes et smartphones. Selon l'**Organisation mondiale de la santé (OMS)**, même **les enfants de moins de 2 ans** sont de plus en plus exposés aux médias numériques, ce qui suscite des inquiétudes quant au développement de la petite enfance.
+Les études associent un usage intensif des écrans à de petites différences de sommeil, de langage, d'humeur et de forme physique chez les enfants. La plupart montrent un lien, pas la preuve que les écrans en sont la cause, et les effets sont en général modestes. Ce que les écrans remplacent (sommeil, jeu, échanges) et ce que les enfants regardent comptent plus que le nombre exact de minutes.
 
-Des recherches publiées dans le **Journal of the American Medical Association (JAMA)** ont montré que le temps d'écran est associé à un développement cognitif et à une attention réduits chez les enfants d'âge préscolaire.
+## À retenir
 
-L'**American Academy of Pediatrics (AAP)** met en garde contre les risques pour la santé, tandis que **Common Sense Media** souligne les défis émotionnels et sociaux. Cet article explore les effets sur le développement, la santé physique et le plan émotionnel — et la façon dont les parents peuvent limiter l'utilisation des écrans pour retrouver un équilibre.
+- La plupart des études montrent que l'usage des écrans et certaines difficultés vont ensemble, pas que les écrans les provoquent.
+- Quand un effet est trouvé, il est généralement faible et va souvent dans les deux sens.
+- Les liens les plus nets concernent le sommeil, le langage chez les tout-petits et le temps passé assis.
+- Le contenu et le contexte comptent : regarder ensemble aide, la télévision en fond sonore et les contenus pour plus grands, non.
+- Protéger le sommeil, le jeu et les échanges fait plus de bien que compter les minutes.
 
-## Développement cérébral et capacité d'attention – Quelle quantité d'écran est excessive ?
+## Que veut dire « associé à », et pourquoi est-ce important ?
 
-Les écrans sont omniprésents dans la vie familiale aujourd'hui, des téléviseurs aux tablettes et smartphones. Selon l'**Organisation mondiale de la santé (OMS)**, même **les enfants de moins de 2 ans** sont de plus en plus exposés aux médias numériques, ce qui suscite des inquiétudes quant au développement de la petite enfance.
+La plupart des études sur les écrans suivent des enfants dans le temps et cherchent des tendances. Si les gros utilisateurs d'écrans dorment moins, on dit que les deux sont « associés ». Cela ne dit pas ce qui vient en premier, ni si autre chose, comme une période stressante ou un foyer très occupé, explique les deux.
 
-Des recherches publiées dans le **Journal of the American Medical Association (JAMA)** ont montré que le temps d'écran est associé à un développement cognitif et à une attention réduits chez les enfants d'âge préscolaire.
+Une grande revue publiée en 2025 a rassemblé 117 études de long terme portant sur près de 300 000 enfants.[^1] Plus d'écrans était suivi d'un peu plus de difficultés émotionnelles et de comportement. Mais l'inverse était vrai aussi : les enfants qui allaient déjà mal utilisaient ensuite davantage les écrans. Les deux effets étaient faibles. Les jeux vidéo montraient des liens plus forts que les autres usages.
 
-L'**American Academy of Pediatrics (AAP)** met en garde contre les risques pour la santé, tandis que **Common Sense Media** souligne les défis émotionnels et sociaux. Cet article explore les effets sur le développement, la santé physique et le plan émotionnel — et la façon dont les parents peuvent limiter l'utilisation des écrans pour retrouver un équilibre.
+Quand vous lisez « les écrans provoquent X », cherchez donc le mot « associé ». Il veut souvent dire « va un peu de pair avec ».
 
-## Risques pour la santé physique d'un temps d'écran excessif
+## Quel est l'effet des écrans sur le sommeil ?
 
-Les recherches ont **montré qu'un temps d'écran excessif** affecte négativement la **santé des enfants** de multiples façons. Une **étude JAMA** a rapporté que des **heures de temps d'écran** plus élevées sont associées à un risque accru d'obésité, à une mauvaise posture et à une fatigue visuelle parmi les **enfants d'âge scolaire et les adolescents**.
+Le sommeil montre l'un des liens les plus nets. Une revue de 20 études portant sur plus de 125 000 enfants et adolescents a associé l'usage d'un téléphone ou d'une tablette au coucher à un sommeil plus court, de moins bonne qualité, et à plus de fatigue dans la journée.[^2] Le simple fait d'avoir un appareil dans la chambre, même sans s'en servir, était associé à moins de sommeil.
 
-L'**American Academy of Pediatrics (AAP)** souligne également que le **temps d'écran sédentaire** réduit les occasions de jeu actif, de sommeil et d'habitudes saines. Ces **effets négatifs** démontrent pourquoi l'**utilisation des écrans** devrait être équilibrée avec une activité physique et des pauses régulières.
+Il s'agissait d'études « photographiques », à un moment donné : elles montrent une tendance, pas une preuve. Les contenus excitants et l'envie de continuer semblent compter plus que la lumière de l'écran. Notre article sur [les écrans et le sommeil](/articles/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant) propose des idées pratiques pour le coucher.
 
-### Sedentarité liée aux écrans et obésité
+## Les écrans ont-ils un effet sur le langage et le développement ?
 
-Le fait de rester assis longtemps pendant les **activités sur écran** implique plus de **temps sédentaire** et moins de mouvement. L'**Organisation mondiale de la santé (OMS)** note que **les enfants qui passent** trop de temps devant un **écran de télévision** ou un appareil présentent un risque accru d'obésité.
+Pour les bébés et les tout-petits, le temps passé avec des personnes compte le plus. Une étude japonaise portant sur plus de 7 000 enfants a associé 4 heures d'écran ou plus par jour à 1 an à un risque plus élevé de retard de communication à 2 et 4 ans.[^3] Seuls 4 enfants sur 100 environ en étaient à ce niveau.
 
-Ceci est particulièrement vrai pour les **enfants plus âgés** qui remplacent les jeux en plein air par des divertissements numériques. L'**association entre le temps d'écran** et la prise de poids non saine met en évidence les **risques d'une utilisation excessive des écrans** tant pour les **enfants que pour les adolescents**, ce qui rend crucial de **réduire l'exposition aux écrans** et d'encourager le jeu actif.
+Une étude canadienne portant sur environ 2 400 enfants a montré que plus d'écrans à 2 et 3 ans était suivi de scores légèrement plus bas à un bilan de développement, un ou deux ans plus tard.[^4] Là encore, l'effet était faible.
 
-### Posture, sommeil et fatigue oculaire
+Une explication probable est simple : une heure d'écran est souvent une heure sans échanges. Pour aller plus loin, lisez nos articles sur [les écrans et le développement des jeunes enfants](/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau) et sur [les écrans et les apprentissages](/articles/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants).
 
-L'**impact du temps d'écran** s'étend à la posture, au sommeil et à la vision. Une mauvaise ergonomie pendant le **temps passé devant les écrans** provoque souvent des problèmes de cou, de dos et d'épaules chez les **enfants et les adolescents**.
+## Les écrans ont-ils un effet sur l'humeur et le comportement ?
 
-Par ailleurs, **le temps d'écran et le sommeil** sont liés : les **National Institutes of Health** rapportent que le **temps passé à regarder** des appareils avant le coucher perturbe la **durée du sommeil** et la qualité du repos.
+Les liens avec l'humeur et le comportement existent, mais ils sont faibles et vont dans les deux sens.[^1] Un enfant anxieux ou seul peut se tourner vers les écrans pour se réconforter. De longues heures d'écran peuvent ensuite prendre la place de ce qui aide, comme les amis et le jeu dehors.
 
-**L'exposition aux écrans** provoque également une fatigue oculaire numérique, avec des maux de tête et une vision floue devenant courants. Ces résultats soulignent l'importance de **limites sur le temps d'écran** et d'apprendre aux enfants à faire des pauses lors du **visionnage d'écrans**.
+Une étude américaine portant sur près de 12 000 enfants de 9 et 10 ans n'a trouvé que des liens modestes entre le temps d'écran et l'humeur, le comportement, le sommeil et les résultats scolaires. Le revenu familial était plus fortement lié à chacun de ces aspects.[^11] Chez les adolescents, un usage numérique très fréquent a été associé à une légère hausse des symptômes d'inattention deux ans plus tard.[^12]
 
-## Effets émotionnels et sociaux du temps d'écran sur les enfants et les adolescents
+Si votre enfant semble replié sur lui, irritable ou inquiet, regardez l'ensemble de sa vie, pas seulement l'écran. Notre article sur [les écrans, l'anxiété et le comportement](/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes) explique à quoi être attentif.
 
-Les **effets du temps d'écran** ne sont pas seulement physiques — ils affectent aussi les émotions et les relations. Selon **Common Sense Media**, une **utilisation excessive des écrans** peut nuire à l'empathie, à la communication et à la **qualité des interactions entre enfants** et parents.
+## Les écrans ont-ils un effet sur le corps ?
 
-Les **effets négatifs des écrans** sur le comportement social se manifestent tant chez les **enfants de moins de 18 ans** que chez les **enfants d'âge scolaire et les adolescents**. Ces défis soulignent l'importance d'un **temps d'écran équilibré** pour protéger la santé mentale et encourager des liens familiaux plus solides.
+Les écrans, c'est souvent rester assis. Une revue de 235 études sur des enfants d'âge scolaire a associé plus de temps d'écran à un poids moins favorable à la santé et à une moins bonne condition physique.[^5] La qualité de ces données allait de très faible à moyenne : l'ampleur de l'effet reste donc incertaine.
 
-### Bien-être émotionnel et dépendance aux écrans
+La réponse n'est pas d'interdire les écrans, mais de continuer à bouger. L'Organisation mondiale de la santé (OMS, 2020) demande de limiter les écrans de loisir entre 5 et 17 ans et de viser un jeu actif chaque jour.[^6]
 
-Des études dans **Paediatr Child Health** ont montré que le **temps d'écran est associé** à des risques plus élevés d'anxiété, d'irritabilité et même de dépression chez les **enfants et les adolescents**. L'abus peut se transformer en **dépendance aux écrans**, où l'enfant recherche constamment une stimulation numérique.
+## Qu'est-ce que les écrans font de bien ?
 
-L'**exposition excessive aux écrans** perturbe souvent les routines quotidiennes, réduisant le **temps de sommeil** et limitant les connexions dans le monde réel. De tels **effets chez les enfants** montrent que les **conséquences négatives** des **activités prolongées devant les écrans** ne sont pas seulement comportementales mais aussi émotionnelles, ce qui rend vital pour les parents de **limiter l'utilisation des écrans** et de donner l'exemple d'un **usage sain des écrans**.
+Les écrans ne sont pas qu'un risque. Ils peuvent aider les enfants à apprendre, à créer, à garder le contact avec la famille éloignée et à se détendre après une longue journée.
 
-### Retards sociaux et problèmes de développement du langage
+Une revue de 100 études sur des enfants de moins de 6 ans (2024) a montré que le contexte compte autant que le temps.[^7] Regarder ensemble était associé à de meilleures capacités de réflexion. La télévision en fond sonore, les contenus destinés à des enfants plus âgés et l'usage du téléphone par les parents pendant les routines, comme les repas, étaient associés à de moins bons résultats.
 
-L'**American Academy of Pediatrics (AAP)** souligne que **l'exposition précoce aux écrans** et un **temps excessif devant les écrans** contribuent à des **effets négatifs sur le développement du langage**. Pour les **enfants plus jeunes** que l'âge préscolaire, passer **trop de temps** devant un **écran** peut entraver les **compétences linguistiques de tous les enfants**.
+La Société canadienne de pédiatrie (2019) propose quatre principes pour les enfants d'âge scolaire : encadrer l'usage, lui donner du sens, montrer l'exemple et garder un œil sur la façon dont les choses se passent.[^8]
 
-Des recherches dans **BMC Public Health** ont constaté que **l'exposition aux médias d'écran** réduit les occasions pour les **jeunes enfants d'apprendre** par la conversation, impactant **leurs compétences**.
+## Qu'est-ce qui compte plus que le nombre de minutes ?
 
-Ces **effets d'une utilisation excessive des écrans** limitent **le développement des jeunes enfants**, retardant le langage, la confiance sociale et le **développement global de l'enfant**.
+L'Académie américaine de pédiatrie (AAP, 2026) a abandonné les limites de temps fixes. Elle invite les familles à regarder plutôt la qualité, le contexte et le dialogue.[^9] Pour les moins de 5 ans, l'OMS (2019) donne encore des chiffres : pas d'écran avant 2 ans et au maximum 1 heure par jour entre 2 et 4 ans.[^10] Notre [guide du temps d'écran selon l'âge](/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun) compare tous ces conseils.
 
-![Effets négatifs du temps d'écran sur les enfants](/media/articles/negative-effects-of-screen-time-on-children-what-science-says/image-7af33a3c.webp)
+Quatre questions aident à tout âge :
 
-## Quelle quantité est excessive ? Directives pour un usage sain des écrans
+1. **Sommeil :** les écrans sont-ils hors de la chambre la nuit, et votre enfant dort-il assez ?
+2. **Mouvement :** votre enfant bouge-t-il et joue-t-il activement chaque jour ?
+3. **Les autres :** reste-t-il du temps pour la famille, les amis et la discussion ?
+4. **Contenu :** ce qu'il regarde est-il adapté à son âge, et en ressort-il calme ?
 
-Les parents se demandent souvent : **quelle quantité est excessive** lorsqu'il s'agit du **temps d'écran des enfants** ? L'**American Academy of Pediatrics (AAP)** recommande aucune **exposition aux écrans avant 12 mois**, et un **temps d'écran très limité pour les jeunes enfants**, en particulier les **enfants de moins de 2 ans**. Pour les **enfants d'âge préscolaire**, une seule heure quotidienne de **médias d'écran de haute qualité** est recommandée, le co-visionnage étant encouragé pour soutenir le **développement dans un monde numérique**.
+## Que sait-on, et avec quelle certitude ?
 
-Les **National Institutes of Health** ajoutent que le **temps d'écran devrait être limité** pour les **enfants d'âge scolaire et les adolescents**, en équilibrant les **activités sur écran** avec le jeu en plein air, la socialisation et un **temps de sommeil** adéquat.
+| Domaine | Ce que montrent les études | Niveau de certitude |
+|---|---|---|
+| Sommeil | Usage d'un appareil au coucher associé à un sommeil plus court et moins bon | Assez sûr : liens constants, mais surtout des études à un moment donné |
+| Langage des tout-petits | Usage intensif associé à une communication plus lente | Moyennement sûr : études de long terme, effets faibles |
+| Humeur et comportement | Petits liens dans les deux sens, plus forts pour les jeux vidéo | Moyennement sûr : nombreuses études de long terme, effets faibles |
+| Corps et forme | Plus d'écrans associé à un poids et une forme moins favorables | Moins sûr : qualité des données de très faible à moyenne |
+| Contexte | Regarder ensemble aide ; fond sonore et contenus pour plus grands, non | Moyennement sûr : une grande revue, effets faibles à moyens |
 
-Les experts insistent sur le fait que les **limites du temps d'écran** doivent varier selon l'**âge des enfants**, et que le **temps d'écran chez les jeunes enfants** doit privilégier l'apprentissage interactif plutôt que le **visionnage passif**. Fixer des limites aide à réduire l'**impact du temps d'écran** sur l'attention, la santé et les **résultats chez les enfants**.
+## À essayer hors écran
 
-Les parents peuvent favoriser des **habitudes d'écran saines** en surveillant le **temps d'écran total**, en guidant **l'utilisation des écrans**, et en mettant l'accent sur la **limitation du temps d'écran** comme partie intégrante des routines quotidiennes. En pratiquant une **utilisation réfléchie des écrans chez les enfants**, les familles peuvent trouver le bon équilibre pour soutenir un **développement positif des enfants**.
+**La semaine « qu'ont remplacé les écrans ? »** (5 minutes par jour pendant une semaine, tous âges, il vous faut une feuille et un stylo)
 
-## Conseils pratiques pour les parents afin de réduire l'exposition aux écrans
+1. Tracez un tableau simple avec les 7 jours et trois colonnes : écrans, sommeil, et temps avec les autres ou de jeu.
+2. Chaque soir, notez à peu près combien votre enfant en a eu. Pas besoin d'être précis.
+3. En fin de semaine, regardez ensemble : quels jours les écrans ont-ils pris la place du sommeil ou du jeu ?
+4. Choisissez un petit changement pour la semaine suivante, comme des repas sans écran ou pas d'appareil dans la chambre.
 
-Les experts s'accordent à dire que **réduire le temps d'écran** ne consiste pas à éliminer la technologie mais à trouver un équilibre. L'**Organisation mondiale de la santé (OMS)** met l'accent sur le fait que **les enfants ont besoin** de jeu actif, d'interaction et de repos en complément d'une **utilisation modérée des écrans**.
+Fiche à imprimer : un journal hebdomadaire écrans et sommeil sera bientôt disponible dans les fiches à imprimer de CuroSee. Une feuille sur le frigo fait très bien l'affaire dès ce soir.
 
-En établissant des routines cohérentes et en créant des **limites de temps d'écran**, les parents peuvent améliorer les **résultats chez les enfants** tout en minimisant les **effets négatifs d'une surexposition aux écrans**. Des stratégies réfléchies peuvent aider à remplacer le **temps d'écran sédentaire** par des alternatives plus saines qui profitent au **développement de l'enfant** et à la **santé globale des enfants**.
+Cet article donne des informations générales et ne remplace pas un avis médical. Si vous vous inquiétez pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
-![Effets négatifs du temps d'écran sur les enfants](/media/articles/negative-effects-of-screen-time-on-children-what-science-says/image-160c573e.webp)
-
-### Limiter l'utilisation des écrans et instaurer de meilleures habitudes
-
-Pour encourager des habitudes saines, les familles devraient **limiter l'exposition aux écrans** en définissant des règles autour des appareils. L'**American Academy of Pediatrics (AAP)** conseille que le **temps d'écran soit limité** pour favoriser un meilleur sommeil, le jeu et l'apprentissage.
-
-Les parents peuvent instaurer des zones sans appareils — comme pendant les repas ou avant le coucher — pour **réduire la dépendance aux écrans**. Limiter le **temps passé devant les écrans** diminue également l'**exposition prolongée aux écrans**, assurant plus d'activité physique et moins de **temps sédentaire**.
-
-Établir ces habitudes tôt favorise le **développement des jeunes enfants** et crée des routines durables d'un **usage sain des écrans**.
-
-### Temps en famille et exemple d'un usage sain des écrans
-
-Les **effets des médias d'écran** sont étroitement liés à la **qualité des interactions entre les enfants** et les aidants. Des études dans **BMC Public Health** ont montré qu'un **temps en famille** accru et des conversations aident à renforcer le **développement du langage** et les liens émotionnels.
-
-Pour instaurer cet équilibre, les parents devraient **utiliser les écrans** de manière réfléchie, co-voir le contenu et **parler ouvertement à votre enfant** de ce qu'il regarde. Lorsque les adultes **donnent l'exemple d'un usage sain des écrans**, les **enfants qui passent** du temps avec eux apprennent des habitudes positives.
-
-Cette approche partagée réduit les **risques d'une dépendance excessive aux écrans** et favorise le développement de **compétences pour les enfants** à différents stades de croissance.
-
-## Conclusion
-
-Les **effets négatifs du temps d'écran** sont clairs — ils affectent le **développement de l'enfant**, la **santé des enfants**, le sommeil et les compétences sociales. Les recherches ont **montré que le temps d'écran** influence à la fois le **développement cognitif** et le bien-être émotionnel, en particulier concernant les **effets d'une surexposition aux écrans** chez les **enfants et les adolescents**.
-
-Pourtant, ces risques peuvent être réduits en **limitant le temps d'écran**, en encourageant le jeu en plein air et en renforçant le **temps en famille**. La technologie elle-même n'est pas l'ennemie ; une **utilisation réfléchie des écrans** aide à assurer de meilleurs **résultats chez les enfants** et soutient une croissance équilibrée dans le monde numérique d'aujourd'hui.
-
-**Ressources :**
-
-- American Academy of Pediatrics (AAP). (2016, reaffirmed 2022). _Les médias et les jeunes esprits ; L'utilisation des médias chez les enfants d'âge scolaire et les adolescents._ Pediatrics, 138(5). https://doi.org/10.1542/peds.2016-2591
-- Strasburger, V. C., Hogan, M. J., Mulligan, D. A., Ameenuddin, N., Christakis, D. A., Cross, C., … & Media Committee, American Academy of Pediatrics. (2013). _Les enfants, les adolescents et les médias._ Pediatrics, 132(5), 958–961. https://doi.org/10.1542/peds.2013-2656
-- Organisation mondiale de la santé (OMS). (2019). _Lignes directrices sur l'activité physique, le comportement sédentaire et le sommeil pour les enfants de moins de 5 ans._ Genève : Organisation mondiale de la santé. https://www.who.int/publications/i/item/9789241550536
-- Madigan, S., Browne, D., Racine, N., Mori, C., & Tough, S. (2023). _Association entre le temps d'écran à l'âge de 1 an et les retards de développement de la communication et de la résolution de problèmes aux âges de 2 et 4 ans._ JAMA Pediatrics, 177(8), 808–815. https://doi.org/10.1001/jamapediatrics.2023.2008
-- Common Sense Media. (2021). _Le bilan Common Sense : Utilisation des médias par les préadolescents et les adolescents, 2021._ San Francisco, CA: Common Sense Media. https://www.commonsensemedia.org/research
-- Mayo Clinic Health System. (n.d.). _Les enfants et le temps d'écran : comment guider votre enfant._ Mayo Clinic Health System. Consulté en 2024, depuis https://www.mayoclinichealthsystem.org
-- Tremblay, M. S., Carson, V., & Chaput, J. P. (2017). _Comportements sédentaires basés sur les écrans et indicateurs de santé chez les enfants et jeunes d'âge scolaire : une revue systématique._ Applied Physiology, Nutrition, and Metabolism, 41(6), S240–S265. https://doi.org/10.1139/apnm-2015-0630
-- Canadian Paediatric Society. (2017). _Temps d'écran et jeunes enfants : promouvoir la santé et le développement dans un monde numérique._ Paediatrics & Child Health, 22(8), 461–468. https://doi.org/10.1093/pch/pxx123
+[^1]: Vasconcellos RP, et al. (2025). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
+[^2]: Carter B, Rees P, Hale L, Bhattacharjee D, Paradkar MS (2016). Association Between Portable Screen-Based Media Device Access or Use and Sleep Outcomes: A Systematic Review and Meta-analysis. *JAMA Pediatrics*, 170(12), 1202-1208. https://doi.org/10.1001/jamapediatrics.2016.2341
+[^3]: Takahashi I, et al. (2023). Screen Time at Age 1 Year and Communication and Problem-Solving Developmental Delay at 2 and 4 Years. *JAMA Pediatrics*, 177(10), 1039-1046. https://doi.org/10.1001/jamapediatrics.2023.3057
+[^4]: Madigan S, Browne D, Racine N, Mori C, Tough S (2019). Association Between Screen Time and Children's Performance on a Developmental Screening Test. *JAMA Pediatrics*, 173(3), 244-250. https://doi.org/10.1001/jamapediatrics.2018.5056
+[^5]: Carson V, et al. (2016). Systematic review of sedentary behaviour and health indicators in school-aged children and youth: an update. *Applied Physiology, Nutrition, and Metabolism*, 41(6 Suppl 3), S240-S265. https://doi.org/10.1139/apnm-2015-0630
+[^6]: World Health Organization (2020). *WHO guidelines on physical activity and sedentary behaviour*. https://www.who.int/publications/i/item/9789240015128
+[^7]: Mallawaarachchi S, et al. (2024). Early Childhood Screen Use Contexts and Cognitive and Psychosocial Outcomes: A Systematic Review and Meta-analysis. *JAMA Pediatrics*, 178(10), 1017-1026. https://doi.org/10.1001/jamapediatrics.2024.2620
+[^8]: Canadian Paediatric Society, Digital Health Task Force (2019). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-408. https://doi.org/10.1093/pch/pxz095
+[^9]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
+[^10]: World Health Organization (2019). *Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age*. https://www.who.int/publications/i/item/9789241550536
+[^11]: Paulich KN, Ross JM, Lessem JM, Hewitt JK (2021). Screen time and early adolescent mental health, academic, and social outcomes in 9- and 10- year old children: Utilizing the Adolescent Brain Cognitive Development (ABCD) Study. *PLOS ONE*, 16(9), e0256591. https://doi.org/10.1371/journal.pone.0256591
+[^12]: Ra CK, et al. (2018). Association of Digital Media Use With Subsequent Symptoms of Attention-Deficit/Hyperactivity Disorder Among Adolescents. *JAMA*, 320(3), 255-263. https://doi.org/10.1001/jama.2018.8931
