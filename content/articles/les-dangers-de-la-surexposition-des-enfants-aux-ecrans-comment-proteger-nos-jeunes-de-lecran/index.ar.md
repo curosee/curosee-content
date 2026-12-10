@@ -12,7 +12,8 @@ sourceLocale: fr
 translation:
   status: machine
   sourceHash: bb0b51433b2a293e
-draft: false
+draft: true
+draftReason: "Merged into /articles/negative-effects-of-screen-time-on-children-what-science-says by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/les-dangers-de-la-surexposition-des-enfants-aux-ecrans-comment-proteger-nos-jeunes-de-lecran to the target's aliases."
 legacy:
   wpId: 569
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-dangers-de-la-surexposition-des-enfants-aux-ecrans-comment-proteger-nos-jeunes-de-lecran/

@@ -336,7 +336,16 @@ function checkBody(entry, published) {
  */
 function checkMarkdown(file, text, where, report, isBody) {
   const at = (node) => (isBody ? ` (body line ${node.position?.start.line ?? '?'})` : ` in ${where}`);
-  visit(markdown.parse(text), (node) => {
+  const tree = markdown.parse(text);
+  // Reference-style images (![alt][ref]) carry no URL themselves: resolve them through the
+  // definitions. CommonMark: the first definition of a (normalized) label wins.
+  /** @type {Map<string, string>} */
+  const definitions = new Map();
+  visit(tree, 'definition', (node) => {
+    const id = normalizeLabel(node.identifier ?? node.label ?? '');
+    if (!definitions.has(id)) definitions.set(id, node.url);
+  });
+  visit(tree, (node) => {
     switch (node.type) {
       case 'heading':
         if (isBody && node.depth === 1) warn(file, 'body contains an H1; the title is the H1, start sections at ##');
@@ -344,6 +353,12 @@ function checkMarkdown(file, text, where, report, isBody) {
       case 'image':
         checkImage(file, node.url, node.alt, report, at(node));
         break;
+      case 'imageReference': {
+        const url = definitions.get(normalizeLabel(node.identifier ?? node.label ?? ''));
+        if (url === undefined) report(file, `image reference [${node.label ?? node.identifier}]${at(node)} has no definition`);
+        else checkImage(file, url, node.alt, report, at(node));
+        break;
+      }
       case 'link':
       case 'definition':
         checkLink(file, node.url, report, at(node));
@@ -354,6 +369,11 @@ function checkMarkdown(file, text, where, report, isBody) {
       default:
     }
   });
+}
+
+/** Normalize a link/image reference label the way CommonMark matches them (case-fold, collapse whitespace). */
+function normalizeLabel(label) {
+  return String(label).replace(/[\t\n\r ]+/g, ' ').trim().toLowerCase().toUpperCase();
 }
 
 /** Security rules shared by links and images (errors even in drafts). Returns true when the URL was rejected. */

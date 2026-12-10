@@ -1,35 +1,117 @@
 ---
 translationKey: ecrans-et-capacites-sociales-et-emotionnelles-des-enfants
-title: Pantallas y capacidades sociales y emocionales de los niños
-description: Este artículo pone de manifiesto las consecuencias negativas del uso excesivo de las pantallas sobre las capacidades sociales y emocionales de los niños.
+title: ¿Las pantallas dañan las habilidades sociales de los niños? Cómo reforzarlas
+description: Las pantallas se asocian con efectos sociales y emocionales pequeños, en ambos sentidos. Los niños aprenden habilidades sociales jugando y hablando con otros.
 date: "2023-08-03"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
-image: /media/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants/cover.webp
-imageAlt: Pantallas y capacidades sociales y emocionales de los niños
-imageCredit: John Schnobrich / Unsplash
-sourceLocale: fr
+image: /media/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants/children-classroom-craft-table.webp
+imageAlt: Unos niños, sentados uno al lado del otro en una mesa larga de manualidades en un aula, dibujan y cogen rotuladores de cajas compartidas.
+imageCredit: Cdc / Unsplash
+faq:
+  - q: ¿Pueden las pantallas hacer que un niño sea autista?
+    a: No. No hay pruebas sólidas de que las pantallas causen autismo, que es una diferencia del desarrollo con raíces sobre todo genéticas. A algunos niños autistas les atraen las pantallas, y mucho tiempo de pantalla puede significar menos ocasiones de practicar hablar y jugar, así que conviene equilibrar. Si tu hijo no responde a su nombre, casi no señala ni comparte la atención, o pierde palabras o habilidades, habla con tu pediatra.
+  - q: Mi hijo es hijo único. ¿Importan más las pantallas?
+    a: "No necesariamente. Los hijos únicos desarrollan sus habilidades sociales como los demás: con sus padres, la familia, los amigos, la guardería o el colegio, las actividades y las quedadas. Lo importante es que las pantallas no desplacen esas ocasiones. Invitar a un amigo, apuntarse a una actividad o jugar contigo a un juego de mesa es buena práctica."
+  - q: ¿Las videollamadas con primos o abuelos cuentan como tiempo de pantalla?
+    a: Usan una pantalla, pero son distintas de ver algo a solas. Una videollamada es una conversación real, con turnos, caras y emociones, sobre todo cuando un adulto ayuda a un niño pequeño a participar. Muchas familias las usan para seguir cerca de parientes que viven lejos. Disfrutadlas y mantened también mucho juego cara a cara.
+seo:
+  title: ¿Dañan las pantallas las habilidades sociales infantiles?
+sourceLocale: en
 translation:
   status: machine
-  sourceHash: b08c946649af19d0
+  sourceHash: 801b1830ad11e75e
 draft: false
+aliases:
+  - /articles/lisolement-social-menace-t-il-les-enfants-surexposes-aux-ecrans
+  - /articles/omnipresence-des-ecrans-a-lere-du-numerique-conseils-pour-developper-les-habiletes-sociales-des-enfants
+  - /articles/omnipresence-des-ecrans-preserver-les-competences-sociales-des-enfants-dans-un-monde-numerique
 legacy:
   wpId: 41
   wpUrl: https://cms.curosee.com/articles/screen-exposure/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants/
 ---
 
-El uso creciente de las pantallas, tales como los televisores, los smartphones, las tabletas y los videojuegos, ha suscitado inquietudes sobre su impacto en el desarrollo social y emocional de los niños. Este artículo examina los principales efectos negativos del uso de las pantallas, como el aislamiento social, los trastornos de la atención y las dificultades emocionales, a la vez que aborda soluciones para minimizar estas consecuencias.
+Las pantallas por sí solas no arruinan las habilidades sociales, pero la investigación relaciona el uso intenso con efectos sociales y emocionales pequeños, en ambos sentidos. Los niños aprenden a leer caras, esperar su turno y manejar sus emociones practicando con otras personas. La mejor protección es mucho juego, conversación y tiempo compartido, sin que las pantallas los desplacen.
 
-## Consecuencias del uso de las pantallas en las capacidades sociales y emocionales de los niños :
+## Lo esencial
 
-1. Aislamiento social : El uso excesivo de las pantallas puede provocar aislamiento social en los niños. Pasar largas horas frente a una pantalla limita las interacciones cara a cara con los iguales y los adultos, lo cual es esencial para el desarrollo de las habilidades sociales. Los niños pueden volverse menos propensos a participar en actividades sociales, a establecer relaciones interpersonales y a desarrollar habilidades de comunicación no verbal. El aislamiento social puede generar sentimientos de soledad, tristeza y ansiedad en los niños, perjudicando así su desarrollo emocional.
-2. Trastornos de la atención : El uso excesivo de las pantallas también está relacionado con trastornos de la atención en los niños. Los estímulos visuales y auditivos constantes de las pantallas demandan intensamente la atención de los niños, dificultando su concentración en tareas que requieren una atención sostenida. Estos trastornos de la atención pueden afectar el rendimiento escolar de los niños y su capacidad para concentrarse en entornos no digitales. Además, los videojuegos y las aplicaciones interactivas pueden fomentar una gratificación instantánea, lo que puede dar lugar a una disminución de la paciencia y de la capacidad para diferir la satisfacción, habilidades importantes para el desarrollo emocional de los niños.
-3. Dificultades emocionales : El uso excesivo de las pantallas también puede conducir a dificultades emocionales en los niños. Los contenidos mediáticos violentos o inadecuados pueden tener un impacto negativo en el desarrollo emocional de los niños, aumentando los riesgos de conductas agresivas, miedos y ansiedad. Además, las redes sociales pueden exponer a los niños a situaciones de ciberacoso, lo que puede provocar problemas de autoestima, confianza en sí mismos y depresión. Los niños que pasan demasiado tiempo frente a las pantallas también pueden desarrollar una dependencia de los medios, lo que puede afectar negativamente su bienestar emocional.
+- Los estudios a largo plazo encuentran relaciones pequeñas entre el uso de pantallas y problemas sociales y emocionales posteriores, y entre esos problemas y un mayor uso de pantallas después.
+- Las habilidades sociales crecen con la práctica: conversar, jugar, respetar turnos y reconciliarse tras una discusión.
+- Las pantallas pueden estorbar cuando sustituyen esos momentos, por ejemplo en las comidas, al acostarse o durante el juego.
+- Las pantallas también pueden ayudar: videollamadas en familia, juegos compartidos y programas que dan pie a conversar.
+- Los niños tímidos necesitan práctica suave, no presión; los pasos pequeños funcionan mejor.
 
-## Algunas soluciones y recomendaciones :
+## ¿Qué necesitan los niños para practicar habilidades sociales?
 
-Para minimizar las consecuencias negativas del uso de las pantallas en las capacidades sociales y emocionales de los niños, es esencial establecer límites claros en cuanto al tiempo de pantalla y fomentar un equilibrio entre las actividades digitales y no digitales. Se recomienda limitar el tiempo de pantalla a cantidades razonables, teniendo en cuenta la edad y la etapa de desarrollo de cada niño. Fomentar las interacciones cara a cara, promover actividades al aire libre, incentivar la lectura y los juegos creativos son también recomendaciones importantes para preservar las habilidades sociales y emocionales de los niños.
+Las habilidades sociales y emocionales incluyen reconocer emociones, decir lo que necesitas, esperar tu turno, unirte a un juego, compartir, resolver desacuerdos y calmarte. Los niños las aprenden haciéndolas, una y otra vez, con personas que les responden.
 
-La regla 3-6-9-12[\*](https://afpa.org/content/uploads/2017/06/3-6-9-12_tisseron.pdf), desarrollada por el psicoanalista Serge Tisseron, es una guía valiosa para el uso de las pantallas por parte de los niños. Esta regla recomienda no exponer a los niños menores de 3 años a las pantallas, limitar a 1 hora por día el uso de pantallas para los niños de 3 a 6 años, a 2 horas para los niños de 6 a 9 años, y a 3 horas para los niños de 9 a 12 años. Al respetar esta regla, ayudamos a nuestros hijos a preservar su desarrollo, su salud y su equilibrio emocional. Es esencial promover actividades variadas y de calidad para permitirles crecer armónicamente.
+Esa práctica ocurre en momentos corrientes: charlar en la cena, jugar a imaginar, discutir las reglas de un juego y reconciliarse, ayudar a un niño más pequeño o contarle el día a un padre. Cada uno es una pequeña lección para entender a los demás y hacerse entender.
 
-El uso excesivo de las pantallas puede tener consecuencias perjudiciales en las capacidades sociales y emocionales de los niños. El aislamiento social, los trastornos de la atención y las dificultades emocionales se encuentran entre los principales efectos negativos observados. Es esencial concienciar a los padres, educadores y a la sociedad en su conjunto sobre los riesgos asociados a un uso excesivo de las pantallas. Al limitar el tiempo de pantalla, fomentar las interacciones en persona y promover la sensibilización emocional, podemos ayudar a los niños a desarrollar competencias sociales y emocionales sanas para su vida futura.
+## ¿Dónde estorban las pantallas y dónde ayudan?
+
+**Lo que dice la investigación.** Una revisión de 2025 de 117 estudios a largo plazo, con más de 290 000 niños, encontró efectos pequeños en ambos sentidos. El uso de pantallas predecía problemas emocionales y sociales más adelante, y esos problemas predecían más uso de pantallas después. Las relaciones fueron más fuertes con los videojuegos que con otros usos.[^1] Es decir, las pantallas pueden sumar dificultades, y los niños que lo están pasando mal también pueden recurrir más a ellas.
+
+En los más pequeños, el contexto importa. En un estudio en el que 210 cuidadoras de niños de 12 a 36 meses llevaron un diario de un día, los niños señalados con riesgo de retraso social y emocional tenían unas seis veces más probabilidades de tener una pantalla encendida en cinco o más rutinas diarias, como las comidas, la hora de dormir o el juego.[^2] Fue una pequeña instantánea en un momento concreto, así que no puede demostrar causa, pero sugiere por dónde empezar: las rutinas en las que los niños, si no, hablarían e interactuarían.
+
+**Donde las pantallas suelen estorbar:**
+- en las comidas, cuando sustituyen a la conversación (mira nuestro artículo sobre [las pantallas en la mesa](/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication));
+- al acostarse, cuando le quitan horas al sueño, lo que afecta al ánimo del día siguiente;
+- cuando siempre hay un programa de fondo mientras juegan;
+- cuando el móvil de un padre interrumpe a menudo el tiempo juntos.
+
+**Donde las pantallas pueden ayudar:**
+- videollamadas que mantienen a los niños cerca de familiares y amigos que viven lejos;
+- juegos compartidos, en el sofá o en línea con amigos que conocen (nuestro artículo sobre [videojuegos y amistad](/articles/les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation) analiza ambas caras);
+- programas e historias que veis juntos y comentáis después;
+- para algunos niños, comunidades en línea que les ayudan a sentirse menos solos.
+
+Para bebés y niños pequeños, nuestro artículo sobre [las pantallas y el desarrollo temprano](/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau) trata los primeros años con más detalle.
+
+## ¿Y los niños tímidos?
+
+La timidez es un temperamento, no un problema que arreglar. Algunos niños tímidos encuentran en las pantallas un refugio cómodo, y a otros les resulta más fácil conectar primero en línea. Las dos cosas se entienden.
+
+- **Empieza por poco.** Un solo amigo en casa es más fácil que una fiesta.
+- **Preparadlo juntos.** Practicad cómo saludar o pedir unirse a un juego.
+- **Aprovecha los intereses comunes.** Un niño al que le encanta un juego o una serie puede conectar con un amigo a través de eso, y luego jugar también sin pantallas.
+- **Elogia el esfuerzo, no el resultado.** «Has saludado a la niña nueva, has sido valiente.»
+- **No le pongas etiquetas.** Evita decir «es que es tímida» delante de ella.
+
+## Cinco hábitos que construyen habilidades sociales
+
+1. **Comidas sin pantallas** la mayoría de los días, con una pregunta sencilla como «¿Qué te ha hecho reír hoy?»
+2. **Poner nombre a las emociones** en el día a día: «Pareces decepcionado. ¿Es porque se ha acabado la partida?»
+3. **Jugar juntos,** también a juegos de mesa en los que hay que esperar, perder y ganar con deportividad.
+4. **Ver juntos y hablar** de cómo se sentían los personajes y qué podrían haber hecho.
+5. **Hacer sitio a los amigos:** quedadas, actividades, deporte o tiempo con los primos.
+
+Anotad vuestros momentos sin pantallas, como las comidas y las quedadas, en un plan familiar con nuestra [herramienta de plan de medios](/tools/media-plan).
+
+## Cuándo pedir ayuda
+
+Habla con tu pediatra, la enfermera de pediatría o el profesorado si tu hijo:
+
+- pierde palabras, habilidades o interés por las personas que antes tenía;
+- casi no mira a los ojos, no responde a su nombre o no señala ni comparte la atención, sobre todo antes de los tres años;
+- tiene mucha dificultad para hacer o mantener amigos;
+- parece muy ansioso, retraído o triste durante semanas;
+- se altera mucho o se pone agresivo a menudo cuando se acaban las pantallas.
+
+Estas señales no significan que la causa sean las pantallas, pero merecen una mirada más atenta.
+
+## Prueba esto sin pantallas
+
+**Mímica de emociones** (10 minutos, de 4 a 10 años, necesitas papel y lápiz, o nada)
+
+1. Escribid o dibujad emociones en papelitos: alegre, triste, enfadado, asustado, sorprendido, orgulloso, aburrido, preocupado.
+2. Por turnos, cada uno saca una y la representa solo con la cara y el cuerpo.
+3. Todos adivinan. Luego hablad: «¿Cuándo te sentiste así por última vez? ¿Qué te ayudó?»
+4. Con los mayores, añadid emociones más difíciles como celoso, avergonzado o aliviado.
+
+Imprimible: nuestras tarjetas para iniciar conversaciones estarán pronto en los imprimibles de CuroSee. Mientras tanto, vuestros papelitos de emociones son un buen juego de preguntas para la cena.
+
+Este artículo es información general, no consejo médico. Si te preocupa el desarrollo de tu hijo, habla con tu pediatra o con un profesional cualificado.
+
+[^1]: Vasconcellos RP, Sanders T, Lonsdale C, Parker P, et al. (2025). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
+[^2]: Raman S, Guerrero-Duby S, McCullough JL, et al. (2017). Screen Exposure During Daily Routines and a Young Child's Risk for Having Social-Emotional Delay. *Clinical Pediatrics*, 56(13), 1244-1253. https://doi.org/10.1177/0009922816684600

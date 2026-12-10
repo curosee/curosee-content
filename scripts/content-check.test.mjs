@@ -117,6 +117,32 @@ test('missing images, external images, broken internal links and unmatched footn
   assert.match(out, /footnote \[\^9\] has no definition/);
 });
 
+test('reference-style images are resolved through their definitions (first definition wins)', () => {
+  const body = [
+    'External ![a][ext] and missing ![b][Missing   File] and duplicate ![c][dup].',
+    '',
+    '[ext]: https://example.com/a.jpg',
+    '[missing file]: /media/articles/sample/nope.webp',
+    '[dup]: /media/articles/sample/first.webp',
+    '[DUP]: /media/articles/sample/second.webp',
+  ].join('\n');
+  const { code, out } = run(fixture((root) => write(root, 'content/articles/sample/index.en.md', article('en', {}, body))));
+  assert.equal(code, 1);
+  assert.match(out, /external image https:\/\/example\.com\/a\.jpg/);
+  assert.match(out, /image \/media\/articles\/sample\/nope\.webp does not exist in media/);
+  assert.match(out, /image \/media\/articles\/sample\/first\.webp does not exist in media/);
+  assert.doesNotMatch(out, /second\.webp does not exist/);
+});
+
+test('reference-style images with unsafe or non-media URLs fail, even in drafts', () => {
+  const body = '![x][svg]\n\n[svg]: /media/articles/sample/evil.svg';
+  const { code, out } = run(
+    fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', { draft: 'true', draftReason: 'wip' }, body))),
+  );
+  assert.equal(code, 1);
+  assert.match(out, /image \/media\/articles\/sample\/evil\.svg.*must be a \/media\/\.\.\. path/);
+});
+
 test('media over the 1 MB budget fails', () => {
   const { code, out } = run(
     fixture((root) => {

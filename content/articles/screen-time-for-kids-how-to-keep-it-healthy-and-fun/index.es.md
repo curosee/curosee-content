@@ -1,149 +1,112 @@
 ---
 translationKey: screen-time-for-kids-how-to-keep-it-healthy-and-fun
-title: "Tiempo de pantalla para niños: cómo mantenerlo saludable y divertido"
-description: El tiempo de pantalla influye en el sueño, la actividad física y las habilidades socioemocionales, y su impacto varía según la edad.
+title: ¿Cuánto tiempo de pantalla es adecuado? Guía por edades
+description: La OMS aconseja nada de pantallas antes de los 2 años y hasta 1 hora al día de 2 a 4. Desde los 5, ningún organismo fija una cifra. Esto es lo que importa.
 date: "2025-09-10"
+updated: "2026-12-10"
 author: curosee-team
 category: parental-education
+image: /media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/girl-cheering-at-laptop.webp
+imageAlt: Una niña sonriente levanta los brazos frente a un portátil, con estanterías llenas de libros detrás.
+imageCredit: Annie Spratt / Unsplash
+faq:
+  - q: ¿Dos horas de pantalla al día son demasiado?
+    a: Depende de la edad. Entre los 2 y los 4 años, la OMS (2019) aconseja como máximo 1 hora al día de pantalla sentados, así que 2 horas superan esa cifra. Desde los 5 años, ningún gran organismo de salud fija una cantidad diaria. En lugar de contar, fíjate en si tu hijo duerme bien, se mueve cada día, juega sin pantallas y disfruta del tiempo en familia.
+  - q: ¿Las videollamadas con la familia cuentan como tiempo de pantalla?
+    a: "Una videollamada en directo no es como ver vídeos: tu hijo habla y reacciona ante una persona real. La comisión de expertos francesa (2024) no se opone a videollamadas cortas y ocasionales, por ejemplo con los abuelos, incluso para los más pequeños. Que sean breves y quédate cerca para ayudar a tu hijo a participar."
+  - q: ¿Cuentan los deberes en pantalla?
+    a: La OMS (2020) pide limitar las pantallas de ocio, es decir, las que se usan para divertirse. Las tareas escolares son otra necesidad. Aun así, los días largos frente a una pantalla cansan la vista y el cuerpo, así que añade pausas para moverse y, si puedes, deja la hora antes de dormir sin pantallas.
+  - q: ¿Y si ya estamos muy por encima de las recomendaciones?
+    a: No estás fallando, y la mayoría de las familias están igual. Elige un cambio pequeño en lugar de un gran recorte, como comidas sin pantallas o cargar los dispositivos fuera del dormitorio. Añade una actividad sin pantallas que le guste a tu hijo. Los pasos pequeños que se mantienen ayudan más que las normas estrictas que se abandonan en una semana.
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 6567c26635a6ba4e
-draft: false
+  sourceHash: 1e9101a6b512af8a
+draft: true
+draftReason: "Age-guidance piece (health and safety) rewritten in TASK-024: needs a human review of the source and reviewed translations, or explicit owner approval of machine translations, before publishing."
+aliases:
+  - /articles/conseils-pour-une-meilleure-utilisation-des-ecrans-chez-les-jeunes-et-les-enfants
+  - /articles/medias-numeriques-promotion-dune-utilisation-saine-chez-les-jeunes-enfants-et-les-adolescents
 legacy:
   wpId: 1022
   wpUrl: https://cms.curosee.com/articles/parental-education/screen-time-for-kids-how-to-keep-it-healthy-and-fun/
 ---
 
-**El tiempo frente a la pantalla influye en el sueño, la actividad física y las habilidades socioemocionales, y su impacto varía según la edad.** La OMS (2019) advierte que el uso sedentario de pantallas reduce el juego activo y el sueño —especialmente en la primera infancia—, mientras que la AAP (2016; reafirmada en 2022) aconseja a las familias sustituir números diarios rígidos para mayores de 6 años por un **Plan Familiar de Medios** que equilibre las pantallas con el sueño, las tareas escolares y la interacción cara a cara.
+No existe un número de horas ideal para todos los niños. La OMS (2019) aconseja nada de pantallas antes de los 2 años y como máximo 1 hora al día entre los 2 y los 4.[^1] Para los niños de 5 años en adelante, ningún gran organismo de salud fija un límite diario. Lo que más importa es que las pantallas dejen espacio para el sueño, el movimiento, el juego y la familia.
 
-Common Sense Media (2021) muestra un uso intensivo—alrededor de **8.5 horas para los adolescentes** y **5.5 horas para niños de 8 a 12 años**—subrayando la necesidad de límites claros y apropiados para la edad.
+## Lo esencial
 
-## Cómo afecta el tiempo de pantalla a niños y adolescentes
+- Solo la OMS da cifras diarias, y solo para menores de 5 años: nada de pantallas antes de los 2, y hasta 1 hora al día de los 2 a los 4.
+- La OMS, la Academia Estadounidense de Pediatría (AAP) y los expertos franceses difieren en los detalles porque cada uno responde a una pregunta distinta.
+- Desde los 5 años, ningún organismo fija un límite diario; fíjate en el sueño, el movimiento, el juego y el tipo de contenido.
+- Para bebés y niños pequeños, lo que más cuenta es el tiempo con personas, la conversación y el juego.
+- Un plan familiar hecho entre todos, con dormitorios y comidas sin pantallas, funciona a cualquier edad.
 
-El impacto del **tiempo de pantalla en niños y adolescentes** es una preocupación creciente para padres y expertos en salud. La **Academia Americana de Pediatría (AAP, 2016; reafirmada en 2022)** enfatiza que el **tiempo de pantalla de los niños** debe vigilarse cuidadosamente para apoyar un desarrollo saludable.
+## ¿Cuánto tiempo de pantalla se recomienda a cada edad?
 
-La **Organización Mundial de la Salud (OMS, 2019)** destaca que el tiempo excesivo que **los niños pasan frente a una pantalla** reduce la actividad física y la calidad del sueño, especialmente en **los niños más pequeños**.
+Tres organismos de confianza dan consejos. Coinciden en lo esencial, pero no en cada detalle. Aquí los tienes uno al lado del otro.
 
-![tiempo que los niños pasan diariamente leyendo](/media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/image-99774da2.webp)
+| Edad | OMS | AAP (2026) | Comisión de expertos francesa (2024) |
+|---|---|---|---|
+| Menos de 1 año | Nada de pantallas (2019) | Sin límite de tiempo; los bebés aprenden mejor de las interacciones reales | Nada de pantallas antes de los 3 años |
+| 1 año | Nada de pantallas estando sentado (2019) | Sin límite de tiempo; prioridad al juego y la conversación | Nada de pantallas antes de los 3 años |
+| 2 años | Hasta 1 hora al día, cuanto menos mejor (2019) | Sin límite de tiempo; buen contenido visto juntos | Nada de pantallas antes de los 3 años |
+| 3-4 años | Hasta 1 hora al día, cuanto menos mejor (2019) | Sin límite de tiempo; buen contenido, verlo juntos, comidas y dormitorios sin pantallas | Evitar hasta los 6, o uso ocasional, educativo y acompañado |
+| 5 años | Limitar las pantallas de ocio; sin cifra (2020) | Sin límite de tiempo; un plan familiar de medios | Evitar hasta los 6, o uso ocasional, educativo y acompañado |
+| 6-10 años | Limitar las pantallas de ocio; sin cifra (2020) | Sin límite de tiempo; dormitorios, comidas y la hora antes de dormir sin pantallas | Uso moderado y supervisado; sin teléfono propio antes de los 11 |
+| 11-14 años | Limitar las pantallas de ocio; sin cifra (2020) | Sin límite de tiempo; no hay una edad única para el primer teléfono | Desde los 11, teléfono sin internet; desde los 13, con internet pero sin redes sociales |
+| 15-17 años | Limitar las pantallas de ocio; sin cifra (2020) | Sin límite de tiempo; proteger el sueño y vigilar las apps diseñadas para seguir deslizando | Redes sociales desde los 15, idealmente en plataformas sin diseño adictivo |
 
-**Common Sense Media (2021) informa que los adolescentes (13–18) promedian alrededor de 8.5 horas diarias y los niños (8–12) alrededor de 5.5 horas, fuera del tiempo escolar.**
+Fuentes: OMS 2019 y 2020,[^1][^2] AAP 2026,[^3] comisión de expertos francesa 2024.[^4]
 
-Los padres deben centrarse en cuánto **tiempo frente a la pantalla para los niños** es realmente saludable, ya que un estudio reciente **encontró** fuertes vínculos entre la **relación entre el tiempo frente a la pantalla** y el desarrollo del niño.
+**¿Por qué difieren?** La OMS se centra en la actividad física y el sueño de los niños pequeños. La AAP mira el contenido, el contexto y el diseño de las apps, y dejó de dar límites de tiempo en 2026. La comisión francesa adopta una visión prudente, por etapas, con edades para el teléfono y las redes sociales. Seguir cualquiera de ellas es una opción razonable.
 
-Los expertos también subrayan que, a medida que el niño crece, la cantidad de tiempo frente a la pantalla debe ajustarse a sus necesidades, reforzando que el equilibrio es clave.
+## ¿Por qué es mejor menos pantalla para bebés y niños pequeños?
 
-### Impacto del tiempo de pantalla en la salud infantil
+Los niños pequeños aprenden el lenguaje, las emociones y a resolver problemas con personas. La conversación de ida y vuelta, el juego y los libros les dan una práctica que una pantalla no puede dar.
 
-Las investigaciones muestran que el **tiempo de pantalla en la salud de los niños** puede influir tanto en los resultados de **salud física como mental**. La **AAP (2016, 2022)** encontró que el **tiempo excesivo frente a la pantalla** está relacionado con la obesidad, la alteración del sueño y un rendimiento escolar reducido.
+Un estudio japonés con más de 7.000 niños encontró que más tiempo de pantalla al año de edad se asociaba con una mayor probabilidad de retrasos en comunicación y resolución de problemas a los 2 y 4 años.[^5] Este tipo de estudio muestra una relación, no la prueba de que las pantallas causaran los retrasos. Aun así, coincide con lo que dicen los tres organismos: a esta edad, las personas van primero.
 
-Un **estudio en JAMA Pediatrics (Madigan et al., 2023)** reveló que el **uso de pantallas** en edades tempranas—desde **el año de edad**—se asoció con retrasos del desarrollo a los **2 años** y a los **4 años**. La **OMS (2019)** también advierte que demasiado **tiempo en pantallas** puede desplazar la actividad física vital.
+Si usas pantallas con un niño pequeño, que sea poco tiempo, con contenido tranquilo y mirando juntos. Nuestro artículo sobre [las pantallas y el desarrollo de los más pequeños](/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau) profundiza más.
 
-Estos hallazgos subrayan la importancia de **reducir el tiempo de pantalla** y gestionar la **cantidad de tiempo dedicada a ver** medios diariamente.
+## ¿Qué preguntas sirven más que «cuántas horas»?
 
-Organizaciones de salud, incluida la **Mayo Clinic Health System**, advierten que el **uso de pantallas** en la primera etapa de la vida moldea el bienestar a largo plazo. Es vital **hablar con su hijo** sobre cuánto **tiempo pasan los niños** diariamente en dispositivos, y supervisar dónde **pasa** la mayoría del tiempo con pantallas.
+Para niños en edad escolar y adolescentes, el reloj dice poco. La AAP propone mirar el conjunto: el niño, el contenido, su calma, lo que las pantallas desplazan y cómo habláis de ello.[^6] Cuatro preguntas cotidianas ayudan:
 
-![tiempo que los niños pasan diariamente en dispositivos](/media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/image-daf7c9ce.webp)
+1. **Sueño:** ¿duerme lo suficiente y las pantallas están fuera del dormitorio por la noche? Nuestro [artículo sobre el sueño](/articles/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant) explica por qué importa la hora antes de dormir.
+2. **Movimiento:** ¿se mueve y juega activamente cada día? La OMS (2020) sugiere una media de 60 minutos de actividad al día de los 5 a los 17 años.[^2]
+3. **Juego y personas:** ¿queda tiempo para amigos, familia, aficiones e incluso para aburrirse?
+4. **Contenido:** ¿lo que ve o juega es adecuado para su edad, y termina tranquilo o alterado?
 
-### Efectos de pasar demasiado tiempo frente a las pantallas
+Si la respuesta es casi siempre sí, el número exacto de minutos importa menos. Si no, cambia una cosa cada vez. Puedes leer más sobre [lo que dice la investigación acerca de los efectos negativos](/articles/negative-effects-of-screen-time-on-children-what-science-says).
 
-Los **efectos de demasiado tiempo de pantalla** van más allá de la salud física y afectan el **desarrollo social** y el bienestar emocional. Según **expertos de la AAP (Strasburger et al., 2013)**, la gran dependencia de los **medios en pantalla** puede afectar negativamente la capacidad de atención, las relaciones y la autorregulación en **niños y adolescentes**.
+## ¿Cómo poner normas de pantallas que funcionen?
 
-Una encuesta de **Common Sense Media (2021)** confirmó que el **aumento del tiempo de pantalla** entre **niños en edad escolar** a menudo reemplaza la interacción familiar cara a cara. Estudios revisados por la **OMS (2019)** también destacan que los **niños menores de 5 años** necesitan juego activo en lugar de prolongado **tiempo viendo** medios digitales.
+Las normas funcionan mejor cuando los niños ayudan a crearlas y los adultos también las cumplen.
 
-En conjunto, estos hallazgos muestran por qué los padres deben establecer reglas claras de **tiempo de pantalla**.
+- **Haced un plan familiar juntos.** Nuestra [herramienta de plan de medios](/tools/media-plan) te guía por dispositivos, horarios y lugares.
+- **Mira en qué se va el tiempo.** La [calculadora de tiempo de pantalla](/tools/screen-time) muestra un día típico de un vistazo, para hablarlo con calma.
+- **Empieza por lugares y momentos sin pantallas.** Los dormitorios, las comidas y la hora antes de dormir son un buen primer paso a cualquier edad.[^3]
+- **Prefiere dispositivos compartidos para los más pequeños.** Una tableta familiar en el salón facilita ver contenido juntos.
+- **Planifica el primer teléfono.** No hay una edad que sirva para todos. El [artículo sobre el primer teléfono](/articles/la-france-veut-reguler-le-temps-decran-des-enfants) compara las etapas francesas con otros consejos.
+- **Revisa el plan a medida que crecen.** Una norma para un niño de 7 años no sirve para uno de 14.
 
-Cuando **los niños en edad escolar** regresan **a casa desde la escuela**, su **tiempo total frente a la pantalla** a menudo aumenta, lo que genera preocupación sobre el equilibrio entre el juego y el **tiempo con medios**. Las investigaciones muestran que hay límites claros por **edad** que ayudan a guiar a las familias, asegurando que el **resto del tiempo** se dedique a la interacción social, la lectura o el juego al aire libre.
+## Prueba esto sin pantallas
 
-## Orientación de expertos (AAP y OMS) — Qué aplicar en casa
+**La lista de cambio de 20 minutos** (unos 20 minutos, desde los 4 años, necesitas papel y lápiz)
 
-Las autoridades de salud globales destacan de forma consistente la importancia de establecer **límites de tiempo de pantalla** para niños y adolescentes. La **Academia Americana de Pediatría (AAP, 2016; reafirmada en 2022)** ofrece orientaciones claras sobre el uso de **medios en pantalla**, enfatizando que el **tiempo de pantalla de los niños** debe ser apropiado para la edad y supervisado.
+1. Sentaos juntos y pregunta: «¿Qué te encanta hacer cuando no hay pantallas?».
+2. Apunta 10 ideas que elija tu hijo, desde construir una cabaña hasta cocinar o jugar a la pelota.
+3. Pega la lista en la nevera.
+4. La próxima vez que termine un rato de pantalla, tu hijo elige una idea de la lista.
 
-De manera similar, la **Organización Mundial de la Salud (OMS, 2019)** recomienda restringir el **uso de pantallas** para **niños menores de 5 años**, centrando la atención en el juego activo. Estas guías ayudan a los padres a gestionar de forma responsable la **cantidad de tiempo que los niños pasan viendo** medios digitales.
+Imprimible: nuestro acuerdo familiar en blanco estará pronto en los imprimibles de CuroSee. Esta noche, una hoja de papel en la nevera sirve igual.
 
-![niños y pantalla](/media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/image-f093cc80.webp)
+Este artículo es información general, no consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
-La **Academia Americana de Pediatría desaconseja el uso de medios** para **niños menores de 18 meses**, excepto para **videollamadas**. Para **niños de 2 a 5 años**, recomiendan limitar el **tiempo de pantalla a aproximadamente 1 hora por día** de programación de alta calidad.
-
-Para **niños en edad escolar**, la AAP enfatiza reglas consistentes de **tiempo de pantalla** y la co-visualización para asegurar que el contenido apoye el **desarrollo saludable** (AAP, 2016; reafirmada en 2022).
-
-La AAP ha establecido límites claros para los **18 meses de edad, niños de 2 años**, y **niños de 2 a 5 años**, asegurándose de que las familias entiendan cuándo el **tiempo de pantalla es apropiado**. También subrayan la importancia de guiar cómo un **niño usa** los dispositivos, animando a los padres a **permitir que su hijo** aprenda con contenido de calidad en lugar de ver de forma pasiva.
-
-La **Academia Americana de Psiquiatría Infantil y Adolescente** aconseja a las familias crear acuerdos compartidos sobre el **uso del tiempo de pantalla**. Sus recomendaciones enfatizan equilibrar los **medios digitales** con el juego no digital, limitar el tiempo de pantalla no educativo y fomentar la interacción cara a cara para **niños y adolescentes**.
-
-Este enfoque favorece mejores resultados de **salud física y mental**, reduciendo los **impactos negativos del tiempo excesivo frente a pantallas** (Strasburger et al., 2013).
-
-## Establecer límites saludables de tiempo de pantalla según la edad del niñoEstablecer límites de tiempo de pantalla es una de las maneras más eficaces de asegurar el desarrollo saludable de un niño. La Academia Americana de Pediatría (AAP, 2016; reafirmada en 2022) apunta que la cantidad de tiempo dedicada a ver medios digitales debe depender de la edad y el nivel de madurez del niño.La Organización Mundial de la Salud (OMS, 2019) subraya que para niños menores de 5 años, el tiempo de pantalla es apropiado solo en periodos cortos y controlados. Las pautas claras ayudan a los padres a gestionar el tiempo de pantalla de su hijo y crear un equilibrio saludable
-
-### ¿Cuánto tiempo de pantalla es apropiado?
-
-La AAP recomienda que **los niños de 2 a 5 años** limiten el **tiempo de pantalla a aproximadamente 1 hora por día** de contenido de alta calidad, mientras que **los niños en edad escolar** deberían seguir reglas consistentes de **tiempo de pantalla** con énfasis en el equilibrio.
-
-La **OMS (2019)** añade que **los niños más pequeños** necesitan más juego físico que **tiempo dedicado a ver** pantallas. La evidencia de **Madigan et al. (2023, JAMA Pediatrics)** muestra que el **aumento temprano del tiempo de pantalla** puede afectar la comunicación y las habilidades de resolución de problemas a los **2 y 4 años**.
-
-### Gestionando el tiempo de pantalla de su hijo en casa
-
-Los padres pueden **gestionar el tiempo de pantalla de su hijo** estableciendo límites sobre los **medios en pantalla** en el **dormitorio del niño**, usando controles parentales y co-visualizando el contenido. La **AAP (2016, 2022)** aconseja a las familias **limitar el tiempo de pantalla no educativo** y centrarse en crear rutinas saludables.
-
-Las encuestas de **Common Sense Media (2021)** revelan que cuando **padres y niños** siguen acuerdos sobre el **tiempo de pantalla**, los niños tienen menos probabilidades de experimentar los **impactos negativos del tiempo excesivo frente a pantallas**, favoreciendo la salud **física y mental** a largo plazo.
-
-Para **niños de 2 a 5 años** y **niños en edad escolar**, los expertos destacan que los padres deben gestionar la **cantidad de tiempo dedicada** a los dispositivos con reglas claras de **tiempo de pantalla**. Este equilibrio asegura que el **tiempo de pantalla del niño** respalde el aprendizaje y el juego, ayudando a los padres a **gestionar el tiempo de pantalla de su hijo** de manera efectiva a lo largo del día.
-
-![hable con su hijo sobre las pantallas](/media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/image-d8cf81b3.webp)
-
-## Diferentes tipos de pantallas y su impacto
-
-El **tipo de pantalla** que usan los niños puede influir en los **efectos del tiempo de pantalla** en su desarrollo. Mientras que **ver televisión** a menudo conduce a un consumo pasivo, **las tablets y los teléfonos inteligentes** fomentan la participación interactiva pero pueden aumentar la distracción.
-
-La **Academia Americana de Pediatría (AAP, 2016; reafirmada en 2022)** enfatiza que **el impacto del tiempo de pantalla** varía según el contenido y el contexto. La **Organización Mundial de la Salud (OMS, 2019)** añade que la exposición prolongada a **dispositivos electrónicos** a una edad temprana puede desplazar el juego activo y reducir la calidad del sueño.
-
-### Ver TV vs. tablets y teléfonos inteligentes
-
-Las investigaciones muestran que el **tiempo dedicado a ver** televisión suele ser más pasivo, mientras que el uso de **tablets** y **teléfonos inteligentes** permite el aprendizaje interactivo. Sin embargo, los **niños de 2 a 5 años** que pasan demasiado tiempo en estos dispositivos enfrentan desafíos con la concentración y el sueño.
-
-Según **Common Sense Media (2021), los niños de hoy** a menudo realizan multitarea en múltiples pantallas, aumentando el **tiempo total de medios**. La **AAP (2016, 2022)** aconseja a los padres **limitar el tiempo de pantalla** en el **dormitorio del niño** para fomentar hábitos más saludables y reducir el uso excesivo.
-
-### Medios en pantalla y medios digitales: usos positivos y negativos
-
-No todos los **medios en pantalla** son perjudiciales—el **tiempo de pantalla puede ser educativo** cuando los padres guían a los niños hacia contenido de calidad. Una **revisión sistemática y metaanálisis** ha mostrado tanto asociaciones **positivas como negativas** entre el uso de **medios digitales** y los resultados de aprendizaje.
-
-Según **Strasburger et al. (2013, AAP)**, el uso excesivo de **medios** puede dañar la atención y el **desarrollo social**, mientras que un uso equilibrado del **tiempo de pantalla** apoya habilidades como la resolución de problemas. La **OMS (2019)** enfatiza la importancia de limitar el **tiempo de pantalla no educativo** para promover un **desarrollo saludable** en general.
-
-## Consejos prácticos para reducir el uso de pantallas
-
-A los padres a menudo les cuesta gestionar la **cantidad de tiempo que se pasa frente a una pantalla**, pero las estrategias prácticas pueden ayudar. La **Academia Americana de Pediatría (AAP, 2016; reafirmada en 2022)** recomienda establecer **reglas de tiempo de pantalla** que se ajusten a la **edad** y las necesidades de desarrollo del **niño**.
-
-La **Organización Mundial de la Salud (OMS, 2019)** anima a las familias a **reducir el uso de pantallas** promoviendo el juego activo. Según **Common Sense Media (2021)**, cuando **padres y niños** trabajan juntos, pueden crear con éxito rutinas que equilibren el **tiempo de medios** con actividades no digitales.
-
-### Reglas de tiempo de pantalla para padres y niños
-
-Establezca reglas consistentes de **tiempo de pantalla**, como no usar dispositivos en las comidas y límites en el **tiempo que los niños pasan viendo televisión**. La **AAP (2016, 2022)** sugiere acuerdos compartidos entre **padres y niños** para reducir conflictos y promover hábitos de **tiempo de pantalla saludables**.
-
-### Alternativas saludables para reducir las pantallas
-
-Anime a **los niños de hoy** a sustituir el **tiempo de medios** por actividades fuera de línea como rompecabezas, deportes o lectura. La **OMS (2019)** destaca que reemplazar el **tiempo de pantalla de los niños** por juego físico favorece el **desarrollo saludable** y mejora la calidad del sueño.
-
-### Fomentar hábitos saludables frente a las pantallasPermitir que su hijo tome decisiones dentro de límites establecidos enseña equilibrio. Según Strasburger et al. (2013, AAP), cuando los padres animan a su hijo a combinar los medios digitales con el juego fuera de línea, se reducen los impactos negativos del tiempo excesivo frente a pantallas.
-
-## El equilibrio: padres y niños juntos
-
-Encontrar el equilibrio en el **tiempo de pantalla de los niños** requiere la participación activa tanto de padres como de niños. La **Academia Americana de Pediatría (AAP, 2016; reafirmada en 2022)** enfatiza que los padres deben modelar comportamientos saludables mientras los niños aprenden a autorregularse.
-
-La **Organización Mundial de la Salud (OMS, 2019)** destaca que las rutinas familiares que reducen la **cantidad de tiempo que se pasa frente a la pantalla** mejoran la **salud física y mental**. Las encuestas de **Common Sense Media (2021)** muestran que cuando las familias cooperan, reducen los **impactos negativos** del **tiempo excesivo frente a pantallas**.
-
-### Padres y niños: responsabilidad compartida por un tiempo de pantalla saludableLos niños y sus padres comparten la responsabilidad de gestionar el tiempo de medios. Según Strasburger et al. (2013, AAP), cuando padres y niños establecen límites de uso de pantallas juntos, el impacto del tiempo de pantalla es más positivo.
-
-**Common Sense Media (2021)** informa que los niños son más propensos a seguir las **reglas de tiempo de pantalla** si ven a los padres reducir su propio **tiempo en pantallas**, creando rutinas digitales más saludables para toda la familia.
-
-## ConclusiónLas pantallas forman parte de la infancia; la estructura las hace seguras. La OMS (2019) recomienda no tiempo sedentario frente a pantallas en la infancia y limitar su uso en los años preescolares, mientras que la AAP (2016; reafirmada en 2022) enfatiza un Plan Familiar de Medios para los niños en edad escolar y adolescentes. La evidencia vincula el uso mal gestionado con alteraciones del sueño, riesgo de obesidad y retrasos del desarrollo (Madigan et al., 2023).
-
-El camino a seguir no es la eliminación sino la **gestión**: establezca límites por edad, mantenga los dispositivos fuera de los dormitorios, co-visualice contenido de alta calidad y sustituya los momentos de inactividad por **juego activo, lectura y tiempo social fuera de línea.
-
-Recursos:**
-
-- American Academy of Pediatrics (AAP). (2016, reaffirmed 2022). Media and young minds; Media use in school-aged children and adolescents. Pediatrics, 138(5). https://doi.org/10.1542/peds.2016-2591
-- Strasburger, V. C., Hogan, M. J., Mulligan, D. A., Ameenuddin, N., Christakis, D. A., Cross, C., … & Media Committee, American Academy of Pediatrics. (2013). Children, adolescents, and the media. Pediatrics, 132(5), 958–961. https://doi.org/10.1542/peds.2013-2656
-- World Health Organization (WHO). (2019). Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age. Geneva: World Health Organization. https://www.who.int/publications/i/item/9789241550536
-- Madigan, S., Browne, D., Racine, N., Mori, C., & Tough, S. (2023). Association between screen time at age 1 year and communication and problem-solving developmental delays at ages 2 and 4 years. JAMA Pediatrics, 177(8), 808–815. https://doi.org/10.1001/jamapediatrics.2023.2008
-- Common Sense Media. (2021). The Common Sense census: Media use by tweens and teens, 2021. San Francisco, CA: Common Sense Media. https://www.commonsensemedia.org/research
-- Mayo Clinic Health System. (n.d.). Children and screen time: How to guide your child. Mayo Clinic Health System. Retrieved 2024, from https://www.mayoclinichealthsystem.org
+[^1]: World Health Organization (2019). *Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age*. https://www.who.int/publications/i/item/9789241550536
+[^2]: World Health Organization (2020). *WHO guidelines on physical activity and sedentary behaviour*. https://www.who.int/publications/i/item/9789240015128
+[^3]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
+[^4]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). *Enfants et écrans. À la recherche du temps perdu*. https://www.vie-publique.fr/rapport/293978-exposition-des-enfants-aux-ecrans-rapport-au-president-de-la-republique
+[^5]: Takahashi I, et al. (2023). Screen Time at Age 1 Year and Communication and Problem-Solving Developmental Delay at 2 and 4 Years. *JAMA Pediatrics*, 177(10), 1039-1046. https://doi.org/10.1001/jamapediatrics.2023.3057
+[^6]: American Academy of Pediatrics (2026). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media (las «5 C»: Child, Content, Calm, Crowding Out, Communication). https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/
