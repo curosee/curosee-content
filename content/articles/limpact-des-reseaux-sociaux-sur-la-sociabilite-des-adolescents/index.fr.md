@@ -1,102 +1,115 @@
 ---
 translationKey: limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents
-title: L’impact des réseaux sociaux sur la sociabilité des adolescents
-description: Dans un monde où la technologie évolue à grande vitesse, les réseaux sociaux sont devenus un élément incontournable de la vie des adolescents.
+title: "Réseaux sociaux et amitiés des ados : bénéfices, risques et équilibre"
+description: "Les réseaux sociaux aident bien des ados à rester proches de leurs amis, mais apportent aussi comparaison et exclusion. Tout dépend de qui, quoi et quand."
 date: "2024-02-06"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents/cover.webp
-imageAlt: L’impact des réseaux sociaux sur la sociabilité des adolescents
+imageAlt: Un adolescent tient un smartphone affichant des icônes d'applis, avec un ordinateur portable sur le bureau derrière
 imageCredit: Arpad Czapp / Unsplash
-sourceLocale: fr
+faq:
+  - q: Les amis en ligne sont-ils de vrais amis ?
+    a: "Ils peuvent l'être. Beaucoup d'ados ont des amis qu'ils connaissent surtout en ligne, grâce aux jeux, aux loisirs ou à des communautés, et ces amitiés peuvent être soutenantes. Intéressez-vous à eux comme à n'importe quel ami. Mettez-vous d'accord sur quelques règles de sécurité : pas d'informations personnelles ni de photos pour des personnes jamais rencontrées, et toute rencontre en vrai seulement avec votre accord, dans un lieu public, avec un adulte à proximité."
+  - q: Mon ado est timide. Les réseaux sociaux sont-ils bons ou mauvais pour lui ?
+    a: "Ils peuvent être une porte d'entrée en douceur. Certains ados timides trouvent plus facile d'engager la conversation par message, puis se sentent plus à l'aise en vrai. Observez si le contact en ligne mène à plus de lien ou s'il le remplace. Encouragez de petits pas hors ligne, comme inviter un ami à faire une activité qu'ils aiment tous les deux."
+  - q: Dois-je suivre mon ado sur les réseaux sociaux ?
+    a: "Cela dépend de son âge et de la confiance entre vous. Pour les plus jeunes ados, l'Association américaine de psychologie (2023) conseille une supervision adulte, équilibrée avec leur besoin d'intimité, et plus de liberté à mesure qu'ils grandissent. Demandez-lui plutôt que de le faire en secret, et convenez de ce que « suivre » veut dire, par exemple pas de commentaires publics ni de captures d'écran."
+seo:
+  title: "Réseaux sociaux et amitiés des ados : bénéfices et risques"
+sourceLocale: en
 translation:
-  status: source
+  status: machine
+  sourceHash: 4944b19d080ee941
 draft: false
 legacy:
   wpId: 744
   wpUrl: https://cms.curosee.com/articles/screen-exposure/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents/
 ---
 
-Dans un monde où la technologie évolue à grande vitesse, les réseaux sociaux sont devenus un élément incontournable de la vie des adolescents. Ces plateformes numériques proposent des opportunités uniques de connexion et d’expression de soi. Toutefois, elles comportent également des défis et des risques pour le bien-être des jeunes utilisateurs.
+Les réseaux sociaux peuvent faire du bien comme du mal aux amitiés des ados. Tout dépend de qui les utilise, de ce qu'il y fait et de quand. Ils aident beaucoup d'ados à garder le contact et à trouver du soutien, surtout ceux qui se sentent différents. Ils peuvent aussi apporter comparaison, exclusion et manque de sommeil. Parler avec votre ado aide plus que d'interdire ou d'ignorer.[^1][^2]
 
-## Présentation des réseaux sociaux et leur rôle chez les adolescents
+## À retenir
 
-Les réseaux sociaux, tels que Instagram, Snapchat et TikTok, se sont imposés comme des espaces centraux pour l’interaction sociale des adolescents. Ils permettent aux jeunes de partager des moments de leur vie, d’exprimer leurs opinions et de se connecter avec des personnes ayant des intérêts similaires. Les algorithmes de ces plateformes jouent un rôle prépondérant dans la manière dont le contenu est présenté aux utilisateurs. Ils influencent ce qu’ils voient et mettent en avant des contenus engageants. Cependant, la constante exposition à des images et des récits idéalisés sur les réseaux sociaux peut avoir un impact négatif sur l’estime de soi des adolescents, les conduisant à des comparaisons sociales défavorables (Li, Shen, & Zhang, 2023)[^1].
+- L'Association américaine de psychologie (APA, 2023) estime que les réseaux sociaux ne sont ni bons ni mauvais en soi pour les jeunes ; leurs effets dépendent de l'ado et de sa situation.[^1]
+- Les Académies nationales américaines (2024) n'ont pas trouvé assez de preuves que les réseaux sociaux changent la santé des ados à l'échelle de la population, et ont relevé de vrais bénéfices, comme le soutien aux ados qui se sentent seuls.[^2]
+- Le Surgeon General des États-Unis, plus haute autorité de santé publique du pays, a averti en 2023 que les réseaux sociaux peuvent aider certains jeunes, mais présentent aussi un risque réel de préjudice.[^3]
+- Une grande étude britannique a montré que le lien entre réseaux sociaux et satisfaction de vie change avec l'âge, et diffère entre filles et garçons.[^4]
+- Le temps passé avec les amis hors ligne compte toujours, et les parents peuvent lui faire de la place.
 
-### L’importance croissante des réseaux sociaux dans la vie des adolescents
+## Les réseaux sociaux sont-ils bons ou mauvais pour les amitiés des ados ?
 
-L’intégration de ces plateformes dans le quotidien des adolescents reflète une transformation significative de leurs modes de communication et de socialisation. Ces outils numériques facilitent l’accès à une vaste communauté en ligne. En outre, ils influencent la perception que les jeunes ont d’eux-mêmes et du monde qui les entoure.
+Les deux, selon trois choses.
 
-Selon une enquête de 2022 menée par Diplomeo en collaboration avec BDE, 78% des adolescents possédant un téléphone portable détiennent également un compte sur les réseaux sociaux, tandis que 40% des jeunes âgés de 16 à 25 ans y consacrent en moyenne entre 3 et 5 heures quotidiennement.
+- **Qui :** un ado sûr de lui, avec de bons amis hors ligne, peut les utiliser très différemment d'un ado qui se sent seul ou anxieux. L'APA (2023) précise que les effets dépendent des caractéristiques personnelles et psychologiques de chaque ado et de son contexte social.[^1]
+- **Quoi :** discuter avec des amis proches, créer ensemble et suivre ses passions, ce n'est pas la même chose que faire défiler sans fin les meilleurs moments d'inconnus.
+- **Quand :** tard le soir, ils peuvent remplacer le sommeil. Pendant les devoirs ou les repas en famille, ils peuvent prendre la place d'autres choses importantes.
 
-## Impact des réseaux sociaux sur la santé mentale des adolescents
+Les Académies nationales (2024) ont conclu qu'il n'y a pas assez de preuves pour dire que les réseaux sociaux changent la santé des ados à l'échelle de la population. Elles notent aussi que la recherche ne permet souvent pas de savoir ce qui vient en premier : les réseaux sociaux qui influencent le bien-être, ou le bien-être qui influence la façon dont les ados utilisent les réseaux sociaux.[^2]
 
-### Effets sur l’estime de soi et le sentiment de solitude
+## Comment les réseaux sociaux peuvent-ils aider les amitiés ?
 
-La surexposition à des images et des récits idéalisés en ligne peut avoir un impact négatif sur l’estime de soi des adolescents, les conduisant à des comparaisons sociales défavorables. De même, bien que ces plateformes représentent des occasions de connexion, elles peuvent également contribuer à un sentiment de solitude et d’isolement chez certains jeunes.
+- **Garder le contact.** Ils permettent aux amitiés de continuer après un déménagement, un changement d'école ou d'un pays à l'autre, et relient les ados à la famille éloignée.[^2]
+- **Trouver du soutien.** Les Académies nationales notent que les jeunes qui vivent un deuil, une maladie grave ou des problèmes de santé mentale peuvent trouver en ligne un soutien qu'ils n'ont pas hors ligne. Les ados LGBTQ+ peuvent y trouver de l'aide ou une communauté.[^2]
+- **Des centres d'intérêt partagés.** Un ado passionné par un loisir peu courant peut trouver d'autres personnes qui le partagent, ce qui renforce la confiance en soi.
 
-### La santé mentale des adolescents face à la consommation des médias sociaux
+## Comment peuvent-ils faire du mal ?
 
-La surutilisation des réseaux sociaux a été associée à divers problèmes psychologiques, tels que l’anxiété et la dépression. Les adolescents sont particulièrement vulnérables aux effets de cette surexposition, ce qui souligne la nécessité d’une utilisation modérée et consciente (Aisyah et al., 2023)[^2].
+- **La comparaison.** Les réseaux sociaux peuvent encourager des comparaisons malsaines avec les autres.[^2]
+- **L'exclusion et les conflits.** Voir les photos d'une fête où l'on n'était pas invité, ou être exclu d'une conversation de groupe, peut faire mal. Les commentaires méchants aussi.
+- **Le temps.** Les réseaux sociaux peuvent prendre du temps qui pourrait aller au sommeil, au sport, aux études ou à d'autres activités.[^2]
 
-### La peur de manquer quelque chose (FOMO) et son influence
+Une grande étude britannique a suivi plus de 17 000 jeunes de 10 à 21 ans. À certains âges, un usage plus important des réseaux sociaux prédisait une satisfaction de vie plus faible un an plus tard : vers 11-13 ans pour les filles et 14-15 ans pour les garçons, puis de nouveau vers 19 ans pour les deux. L'inverse était vrai aussi : une satisfaction de vie plus faible prédisait plus d'usage des réseaux sociaux ensuite.[^4] Ces résultats reposent sur ce que les jeunes déclarent eux-mêmes et montrent des tendances, pas une cause certaine.
 
-Le phénomène du FOMO, exacerbé par ces plateformes, pousse les adolescents à rester scotchés à leurs écrans, de peur de manquer des événements ou des interactions importantes. Cette pression peut entraîner stress et anxiété. Cela risque d’impacter sur leur bien-être général. De plus, le cyberharcèlement constitue un défi majeur sur ces médias avec un impact profond sur la psychologie des jeunes. Des études ont montré que les enseignants jouent un rôle important dans la gestion de ce fléau, en proposant des modèles de prise de décision pour aider à guider les étudiants dans la gestion de ces situations (Zhao et al., 2022)[^3].
+Beaucoup de familles remarquent que la pression de rester dans le coup peut être forte, un sentiment souvent appelé FOMO (la peur de rater quelque chose). Notre article sur [les réseaux sociaux et le stress](/articles/stress-et-reseaux-sociaux-un-lien-complexe) l'aborde plus en détail.
 
-## Socialisation des adolescents à l’ère numérique
+## Discuter vaut-il mieux que faire défiler ?
 
-### Comparaison de la socialisation en ligne et hors ligne
+Peut-être, mais les preuves sont partagées. Une idée répandue veut que l'usage « actif », comme écrire à des amis ou créer des publications, soit bon pour le bien-être, et que le défilement « passif » soit mauvais. Une revue de 40 études a montré que la plupart ne confirmaient pas cette séparation simple.[^5] Ce qui semble compter davantage, c'est le contenu, les personnes concernées et l'état d'esprit de l'ado sur le moment.
 
-Ce type de plateforme propose de nouveaux espaces pour la socialisation. Ils donnent la possibilité aux jeunes de rester en contact, d’échanger des informations et de fournir un soutien émotionnel à leurs amis. Néanmoins, ils ne remplacent pas les interactions en face à face. En effet, ces dernières sont fondamentales pour le développement des compétences sociales et émotionnelles. L’équilibre entre les deux formes de socialisation est nécessaire pour le développement sain des adolescents.
+Plutôt que de juger l'appli, demandez donc à votre ado comment il se sent avec tel ou tel usage.
 
-### Les médias sociaux comme lieux de socialisation : avantages et défis
+## Que puis-je demander à mon ado ?
 
-Les réseaux sociaux permettent également d’induire un sentiment d’appartenance, surtout pour les jeunes qui se sentent marginalisés dans leur environnement immédiat. Cependant, ils présentent également des challenges à relever, tels que le cyberharcèlement et la pression des pairs, qui peuvent avoir des conséquences négatives sur la santé mentale (Aulia, Nurhidayani, & Afriona, 2019)[^4].
+Choisissez un moment détendu, comme un trajet en voiture ou une séance de cuisine ensemble. Écoutez plus que vous ne parlez.
 
-### Impact sur les relations sociales et l’isolement
+1. « À qui tu parles le plus en ligne ? »
+2. « Qu'est-ce qui est le mieux ? Et le plus agaçant ? »
+3. « Comment tu te sens d'habitude après avoir fait défiler un moment ? »
+4. « Il s'est passé quelque chose en ligne qui t'a fait de la peine, à toi ou à un ami ? »
+5. « Qu'est-ce qui te manquerait si tu faisais une pause un week-end ? »
 
-L’usage de ces plateformes numériques influence la qualité des relations sociales des adolescents, avec des effets variés sur leur sentiment de connexion et d’isolement. Utiliser les réseaux de manière équilibrée est donc nécessaire pour promouvoir des relations saines et éviter l’isolement social.
+Pour aller plus loin, découvrez comment [les collégiens utilisent les écrans avec leurs amis](/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite).
 
-## Les effets positifs et négatifs de l’utilisation des réseaux sociaux
+## Comment garder des repères hors ligne ?
 
-### Les bénéfices de la connectivité et du soutien en ligne
+Le temps hors ligne avec les amis n'a pas besoin de concurrencer le téléphone. Il lui faut juste de la place.
 
-Les médias sociaux peuvent jouer un rôle positif dans la vie des adolescents. Ils aident à maintenir un lien social, car ils facilitent la communication avec leurs pairs. Ils constituent également un espace pour l’expression de soi et la découverte de soi. Les utilisateurs peuvent s’en servir en guise de support pour l’entraide.
+- Faites de votre maison un lieu accueillant pour les amis, avec de quoi grignoter et un peu d'intimité.
+- Aidez pour les trajets vers les clubs, le sport, la musique ou le bénévolat.
+- Gardez certains moments en famille sans téléphone, comme le dîner, et faites de même.
+- Respectez l'intimité de votre ado, et convenez ensemble des règles de sécurité plutôt que de vérifier en secret.
 
-### Les risques liés à la surexposition et à l’usage inapproprié
+## À essayer hors écran
 
-Cependant, une utilisation excessive ou inappropriée de ces outils chez les enfants et les jeunes peut entraîner des risques pour leur santé mentale et leur bien-être. Ils ne sont pas à l’abri de contenus inappropriés, d’un éventuel cyberharcèlement et d’une utilisation compulsive des plateformes.
+**Un ami, un saladier, 45 minutes.** À partir de 11 ans. Il vous faut de quoi grignoter et une activité : un jeu de société, de la pâtisserie, un ballon ou une balade.
 
-### Stratégies pour équilibrer les effets
+1. Proposez à votre ado d'inviter un ami à la maison.
+2. À leur arrivée, tous les téléphones vont dans un saladier pendant 45 minutes, y compris le vôtre si vous participez.
+3. Proposez une activité, puis prenez du recul et laissez-les mener.
+4. Ensuite, demandez à votre ado ce qu'il a aimé, sans faire de remarque sur les téléphones.
 
-Il est important d’adopter des stratégies pour équilibrer les effets des réseaux sociaux sur les adolescents. Cela passe, entre autres, par la mise en place de limites d’utilisation, la promotion d’activités hors ligne et l’éducation aux médias sociaux. Ces différentes solutions aident à développer une utilisation critique et consciente de ces outils.
+Imprimez les [cartes de conversation](/printables) pour les dîners en famille ou les trajets en voiture.
 
-## Le rôle des parents et l’éducation aux médias sociaux par les adultes
+*Cet article est une information générale et ne remplace pas un avis médical. Si vous êtes inquiet pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.*
 
-### Comment les parents peuvent aider à gérer l’utilisation de ces outils
+[^1]: American Psychological Association (2023). Health advisory on social media use in adolescence. https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use
 
-Les parents jouent un rôle clé dans la gestion de l’utilisation de ces plateformes par leurs enfants. Ils peuvent, par exemple, établir des règles claires comme fixer le nombre d’heures par jour sur les réseaux sociaux et les écrans. Les discussions ouvertes sur les expériences en ligne sont à encourager. Une éducation sur les risques potentiels et les comportements responsables en ligne est aussi déterminante.
+[^2]: National Academies of Sciences, Engineering, and Medicine (2024). Social Media and Adolescent Health. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396
 
-### Les bonnes pratiques pour une utilisation saine de ces réseaux
+[^3]: Office of the US Surgeon General (2023). Social Media and Youth Mental Health: The U.S. Surgeon General's Advisory. https://www.hhs.gov/sites/default/files/sg-youth-mental-health-social-media-advisory.pdf
 
-Il est important d’encourager les bonnes pratiques pour une utilisation saine des réseaux sociaux, telles que la sensibilisation à la gestion de la vie privée, la reconnaissance et la prévention du cyberharcèlement, et la valorisation des interactions en face à face.
+[^4]: Orben A, Przybylski AK, Blakemore SJ, Kievit RA (2022). Windows of developmental sensitivity to social media. *Nature Communications*, 13, 1649. https://doi.org/10.1038/s41467-022-29296-3
 
-### Importance de l’éducation aux médias sociaux pour les adolescents et leurs familles
-
-Cette éducation est fondamentale pour aider les adolescents et leurs familles à naviguer dans le paysage numérique de manière sûre et responsable. Cela comprend l’apprentissage de la littératie numérique, la compréhension de l’impact de ces plateformes sur la santé mentale et le développement de compétences pour une utilisation critique de ces outils.
-
-## En conclusion
-
-Les réseaux sociaux ont un impact profond sur la sociabilité des adolescents. Ils offrent à la fois des opportunités et des défis. Une approche équilibrée qui implique une utilisation consciente et modérée, ainsi qu’un soutien actif des parents et des éducateurs, est primordiale pour maximiser les bénéfices. Elle minimise également les risques associés à ces supports numériques.
-
-**Disclaimer**
-
-Cet article fournit une vue d’ensemble basée sur des recherches générales et ne doit pas se substituer à des conseils professionnels. Pour des préoccupations spécifiques, veuillez consulter un spécialiste.
-
-[^1]: Li, X., Shen, H., & Zhang, Z. (2023). Fabricating Salacious Rumors on the Internet exists among Adolescents Affect the Emotions, Mental Health, and Well-being of Bystanders or Spreaders. _Journal of Emotional and Behavioral Disorders_. [https://dx.doi.org/10.54097/ehss.v22i.13353](https://doi.org/10.54097/ehss.v22i.13353)
-
-[^2]: Aisyah, F., Juliansyah, D., Salamah, U., Utama, M. A., Falah, O. K., & Miati, A. (2023). PENGARUH MEDIA SOSIAL TERHADAP KESEHATAN MENTAL PADA REMAJA. _Journal of Education and Learning_. [https://dx.doi.org/10.61994/educate.v1i1.114](https://doi.org/10.61994/educate.v1i1.114)
-
-[^3]: Zhao, H.-b., Weng, H., Weng, Q., Huang, Z., & Lee, K. C. S. (2022). Teachers’ management of cyberbullying on China’s social media sites: A case study in Shandong Province, China. _Cognition and Communication_. [https://dx.doi.org/10.1080/2331186X.2022.2127502](https://doi.org/10.1080/2331186X.2022.2127502)
-
-[^4]: Aulia, P., Nurhidayani, W., & Afriona, V. (2019). The Correlation of Assertive Behavior and Online Gaming Addiction with Cyberbullying Behavior at Social Media in Adolescents in Padang City. _Journal of Cyberpsychology, Behavior, and Social Networking_. [https://dx.doi.org/10.1515/9783110679977-018](https://doi.org/10.1515/9783110679977-018)
+[^5]: Valkenburg PM, van Driel II, Beyens I (2022). The associations of active and passive social media use with well-being: A critical scoping review. *New Media & Society*, 24(2), 530-549. https://doi.org/10.1177/14614448211065425

@@ -1,92 +1,106 @@
 ---
 translationKey: parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants
-title: "الآباء: قدوة في استخدام الشاشات للأطفال الصغار"
-description: في هذا العصر الجديد حيث أصبحت الشاشات حاضرة في كل مكان، بات من الواضح أن على البالغين أن يكونوا نموذجاً في كيفية استخدام هذه التقنيات.
+title: "عاداتكم مع الهاتف: كيف يؤثّر استخدام الوالدين للشاشات على الأطفال"
+description: "المقاطعات الصغيرة المتكرّرة بسبب الهاتف أهمّ من الكمال. ماذا تقول الأبحاث، وكيف تحمون اللحظات التي تهمّ أطفالكم أكثر من غيرها."
 date: "2024-02-23"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants/cover.webp
-imageAlt: "الآباء: قدوة في استخدام الشاشات للأطفال الصغار"
+imageAlt: رضيع مستلقٍ على سجادة ناعمة يمدّ يديه إلى الأعلى، بينما ينظر شخص بالغ بجانبه إلى جهاز لوحي
 imageCredit: Alex Bodini / Unsplash
-sourceLocale: fr
+faq:
+  - q: هل من السيئ كتابة الرسائل أثناء إرضاع طفلي أو إطعامه؟
+    a: "رسالة من حين لآخر لا تشكّل مشكلة. أوقات الرضاعة من اللحظات التي ينظر فيها الرُّضّع إلى وجوهكم ويردّون عليكم بأصوات، لذا حاولوا أن تكون معظمها بلا هاتف، خاصة عندما يكون طفلكم مستيقظًا ومنتبهًا. وفي الرضعات الليلية الطويلة، يترك لكم كتاب صوتي أو بودكاست أعينكم حرّة لطفلكم."
+  - q: ماذا لو واجهتُ حالات طارئة في العمل وأنا في البيت؟
+    a: "بعض الأعمال تتطلّب أن تكونوا متاحين، ولا بأس في ذلك. اجعلوا الأمر متوقَّعًا: خصّصوا نغمة خاصة لجهات الاتصال العاجلة واكتموا الباقي. وعندما يجب أن تردّوا، أخبروا طفلكم بما يحدث ومتى ستعودون: \"هذا من العمل، أحتاج دقيقتين، ثم نكمل اللغز.\" ثم عودوا كما وعدتم."
+  - q: هل أسمح لأطفالي بتنبيهي إلى استخدامي للهاتف؟
+    a: "نعم، إن جعلتموها قاعدة عائلية لطيفة وليست فخًّا. اتفقوا على إشارة، مثل كلمة أو نقرة خفيفة على الطاولة، يستخدمها أي فرد عندما يُمسك أحدهم هاتفه في وقت بلا شاشات. يحبّ الأطفال عادةً تذكير الكبار، وهذا يجعل القاعدة عادلة للجميع."
+seo:
+  title: "استخدام الوالدين للهاتف وتأثيره على الأطفال"
+sourceLocale: en
 translation:
   status: machine
-  sourceHash: f3dc5617c70677b9
-draft: true
-draftReason: "translation is largely untranslated French (content.md H3); possibly untranslated: 91% Latin script in the ar text"
+  sourceHash: 38e3f5225da63219
+draft: false
 legacy:
   wpId: 923
   wpUrl: https://cms.curosee.com/articles/screen-exposure/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants/
 ---
 
-في هذا العصر الجديد حيث تغدو الشاشات متواجدة في كل مكان، أصبح من الواضح أن على البالغين أن يكونوا قدوة في كيفية استخدام هذه التقنيات. فبالفعل، ينسخ الأطفال سلوك والديهم بشكل بالغ غير واعٍ. وبذلك، تقع على عاتق هؤلاء الأخيرين مسؤولية إعطاء المثال لصغارهم، لكي يتبنوا ممارسات صحية. يشرح هذا المقال كيف يمكن للكبار أن يؤثروا إيجابياً في عادات أطفالهم تجاه الشاشات.
+يلاحظ الأطفال عندما يشغل الهاتف انتباهكم عنهم. تربط الأبحاث بين المقاطعات المتكرّرة بسبب الهاتف أثناء الوقت المشترك وبين صعوبات عاطفية وسلوكية أكثر لدى الأطفال الصغار، مع أن هذه الآثار صغيرة وقد تسير في الاتجاهين. لستم بحاجة إلى أن تكونوا مثاليين. حماية بعض اللحظات المهمة كل يوم بداية واقعية.[^1][^2]
 
-## Comprendre l’impact des écrans sur les enfants
+## أبرز النقاط
 
-### Effets sur le développement cognitif et social
+- ربطت مراجعة عام 2025 لـ21 دراسة بين استخدام الوالدين للتكنولوجيا بحضور أطفالهم الصغار وبين مهارات تفكير أضعف قليلًا، وصعوبات عاطفية وسلوكية أكثر، ووقت شاشة أطول لدى الطفل.[^1]
+- هذه الارتباطات صغيرة، ومعظم الدراسات لا تستطيع إثبات السبب. فالضغط والسلوك الصعب قد يدفعان الوالدين أيضًا إلى استخدام هواتفهم أكثر.[^2][^4]
+- تسير عادات الوالدين مع الشاشات جنبًا إلى جنب مع وقت الشاشة لدى أطفالهم.[^3]
+- تقترح الأكاديمية الأمريكية لطب الأطفال (AAP، 2026) أن يضع الوالدان هواتفهم جانبًا أثناء الوجبات ووقت النوم.[^6]
+- عندما تخطئون، يكون الإصلاح السريع والدافئ أهمّ من الشعور بالذنب.
 
-L’exposition aux écrans n’est pas sans conséquences sur le développement des jeunes enfants. Selon Florence Nwankwo et ses collaborateurs (2019)[^1], même si la technologie offre des opportunités d’apprentissage, trop de temps devant un écran peut entraîner des problèmes de santé tels que l’obésité, affectant ainsi le bien-être physique et cognitif des enfants. Cette étude souligne l’importance d’un équilibre entre le temps passé devant ces outils et d’autres activités essentielles au développement.
+## ماذا تُظهر الأبحاث؟
 
-### Risques liés à une utilisation précoce et excessive
+يستخدم الباحثون مصطلح "التداخل التقني" لوصف المقاطعات الصغيرة التي تسبّبها التكنولوجيا أثناء الوقت المشترك: نظرة إلى رسالة في منتصف قصة، أو مكالمة أثناء العشاء.
 
-Les recherches de Huilan Xu et al. (2015)[^2] mettent en lumière les risques associés à une immersion précoce dans le monde numérique, notamment les troubles de l’attention et du sommeil. Celles-ci révèlent que l’encadrement parental est capital pour moduler l’impact des écrans sur les enfants, d’où l’intérêt de favoriser une utilisation modérée et ciblée.
+- **المقاطعات والسلوك.** في دراسة أمريكية شملت 170 عائلة لديها أطفال في نحو الثالثة، أبلغ الآباء والأمهات الذين يصعب عليهم ترك الهاتف عن مقاطعات أكثر. وارتبطت المقاطعات الأكثر من جانب الأمهات بصعوبات سلوكية أكثر بحسب الوالدين كليهما. ويؤكّد الباحثون أن اتجاه العلاقة غير واضح: فقد يدفع سلوك الطفل الصعب الوالدين المتعبين أيضًا نحو هواتفهم.[^2]
+- **الصورة الأشمل.** جمعت مراجعة عام 2025 نتائج 21 دراسة شملت 14900 مشارك في 10 دول، مع أطفال من الولادة حتى سنّ الرابعة. ارتبط استخدام الوالدين للتكنولوجيا أمام الطفل بمهارات تفكير أضعف، وصعوبات عاطفية وسلوكية أكثر، وتعلّق أضعف، ووقت شاشة أطول لدى الطفل. وكانت كل هذه الآثار صغيرة.[^1]
+- **الأطفال يقلّدون العادات.** وجدت مراجعة لـ30 دراسة أنه عندما يقلّل الوالدان وقت الشاشة الخاص بهم، يميل وقت الشاشة لدى أطفالهم الصغار إلى الانخفاض أيضًا.[^3]
+- **للضغط دور.** وجدت دراسة سويسرية شملت 462 عائلة أن الأطفال الصغار كانوا يقضون وقتًا أطول أمام الشاشات عندما يشعر والداهم بضغط أكبر.[^4] كثيرًا ما تكون الهواتف والشاشات وسيلة للتأقلم، وهذا سبب لتقديم الدعم لا اللوم.
 
-## Le rôle des parents dans l’usage des écrans
+تُظهر هذه الدراسات في الغالب ارتباطات، لا دليلًا على السبب. لكنها تشير إلى الاتجاه نفسه: المقاطعات الصغيرة المتكرّرة تتراكم، والتغييرات الصغيرة يمكن أن تساعد.
 
-### Le comportement des parents en tant que modèle
+## ما اللحظات الأكثر أهمية؟
 
-Le comportement des parents en matière de consommation des médias sert de référence pour leurs petits. L’étude de Valérie Brauchli et ses coauteurs (2023)[^3] illustre comment le stress parental et les attitudes envers ces technologies influencent directement le temps d’exposition des enfants. Cela démontre que les adultes doivent pratiquer ce qu’ils prêchent en matière d’habitudes numériques, mieux vaut donc faire preuve de cohérence. Selon une étude menée par la faireparterie, en collaboration avec l’institut de sondage Gece, 92 % des parents utilisent Internet tous les jours, 52 % se déclarent être accro à leur smartphone.
+لا تحتاجون إلى يوم كامل بلا هاتف. استهدفوا لحظات بلا هاتف، وهي اللحظات التي يرغب فيها طفلكم في انتباهكم أكثر من غيرها.
 
-### Établir des règles d’utilisation des écrans
+1. **لحظة اللقاء والعودة إلى البيت.** الدقائق الأولى بعد المدرسة أو الحضانة أو العمل هي الوقت الذي يحكي فيه الأطفال أخبارهم.
+2. **الوجبات.** الحديث على المائدة من أسهل الفرص اليومية للتواصل. ويقدّم مقالنا عن [الشاشات على مائدة الطعام](/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication) أفكارًا إضافية.
+3. **اللعب.** حتى عشر دقائق من الانتباه الكامل، مع اتّباع ما يقترحه طفلكم، لها قيمة.
+4. **وقت النوم.** يصعب مشاركة القصص والأحضان والأحاديث الهادئة والهاتف في اليد.
+5. **السيارة أو المشي.** الحديث أو الغناء أو النظر من النافذة معًا. وإن كنتم تقودون، فالهاتف بعيد على أي حال.
 
-K. Hesketh et ses collègues (2012)[^4] ont étudié comment les parents perçoivent leur rôle dans la gestion de l’activité physique et du temps d’écran de leurs enfants. Leurs découvertes montrent que des règles claires et des limites dans la consommation de ces outils sont nécessaires pour prévenir les comportements sédentaires dès le bas âge.
+## لماذا تقولون بصوت عالٍ ما تفعلونه؟
 
-## Stratégies pour un usage responsable des écrans
+أحيانًا تحتاجون إلى الهاتف فعلًا. عندها أخبروا طفلكم بما تفعلونه ومتى ستعودون: "أتحقّق من موعد الحافلة"، "أردّ على جدّتك، ثم أنا لك كلّي."
 
-### Limiter le temps d’écran et privilégier les activités alternatives
+هذا يُظهر أن الهاتف أداة تستخدمونها لسبب ما، لا شيئًا يأخذكم بعيدًا في صمت. ويقول لطفلكم أيضًا إنه ما زال مهمًّا حتى وأنتم مشغولون.
 
-Il est capital de trouver un juste milieu entre le temps passé devant les écrans et d’autres activités enrichissantes. Fixer des limites claires, comme de telle heure à telle heure par jour uniquement, aide à mieux gérer la consommation de ces technologies. Cela responsabilise également les enfants sur leur usage. Encourager ces derniers à explorer des loisirs hors ligne, comme la lecture, le sport ou les arts, peut contribuer à un développement équilibré et à une réduction de la dépendance à ces dispositifs.
+## ماذا عن هواتف العمل والوالد الوحيد؟
 
-### Sélection de contenus adaptés et éducatifs
+بعض الهواتف لا يمكن وضعها في درج: المناوبات، والعمل بنظام الورديات، وقريب مريض، والرسائل مع الوالد الآخر. وإن كنتم البالغ الوحيد في البيت، فقد يكون الهاتف طوق نجاتكم. الهدف ليس صفر هاتف، بل استخدامًا متوقَّعًا.
 
-Choisir des contenus adaptés à l’âge et qui favorisent l’apprentissage constitue une autre stratégie clé. Les parents doivent être sélectifs quant aux programmes, jeux et applications auxquels leurs enfants sont exposés. Ceux qui stimulent la créativité et le développement cognitif sont à privilégier.
+- خصّصوا نغمة خاصة لجهات الاتصال العاجلة، واكتموا الباقي أثناء الوقت العائلي.
+- تفقّدوا الرسائل في أوقات محدّدة، مثلًا بعد العشاء، بدلًا من طوال المساء.
+- اتركوا الهاتف في مكان واحد، لا في جيبكم.
+- كونوا لطفاء مع أنفسكم. وجد بحث مع آباء وأمهات في أستراليا أن كثيرًا من والدي أطفال ما قبل المدرسة شعروا بأنهم مضطرّون إلى الاكتفاء بما ينجح معهم، حتى وهم يعرفون أنه ليس مثاليًا.[^5] هذه تجربة شائعة، وليست فشلًا شخصيًا.
 
-## Dialoguer avec les enfants sur les écrans
+## كيف أُصلح الأمر عندما أخطئ؟
 
-### Communication ouverte sur la consommation des médias numériques
+ينشغل الجميع بهواتفهم أحيانًا. المهم هو ما يحدث بعد ذلك. جرّبوا: "آسف، كنت على هاتفي وأنت تحدّثني عن رسمتك. هل تريني إياها من جديد؟"
 
-Un dialogue ouvert sur la façon d’utiliser les appareils connectés permet aux enfants de comprendre les attentes et les limites. Lorsque leurs questions et leurs opinions sont valorisées, cela renforce leur autonomie et leur esprit critique face aux contenus médiatiques. Ces moments doivent également être marqués par une écoute active.
+الإصلاح القصير والدافئ يعلّم طفلكم أن الناس قبل الشاشات، وأن الأخطاء يمكن إصلاحها. وهو أنفع من الشعور بالذنب، لكم وله.
 
-### Éducation aux médias et à l’information
+## جرّبوا هذا بعيدًا عن الشاشات
 
-Chez les enfants, l’éducation sur la manière d’interagir avec les médias doit être une priorité. Les enseigner à questionner et à analyser les contenus contribue à leur développement intellectuel et à leur sécurité en ligne.
+**سلّة للهواتف في أول 15 دقيقة.** لكل الأعمار. تحتاجون إلى سلّة أو صندوق قرب الباب.
 
-## Les interactions parent-enfant face aux écrans
+1. ضعوا السلّة عند المدخل.
+2. عندما تعودون إلى البيت أو تستلمون طفلكم، تذهب الهواتف إلى السلّة لمدة 15 دقيقة، وهاتفكم أولًا.
+3. اقضوا هذا الوقت في وجبة خفيفة أو حديث أو في مشاهدة ما يريد طفلكم أن يريكم إياه.
+4. إن نجحت الفكرة، اجعلوها 30 دقيقة، أو أضيفوا وقت سلّة ثانيًا عند العشاء.
 
-### Utiliser les écrans comme outils d’apprentissage partagé
+اطبعوا [لافتة الطاولة "الهواتف في قيلولة"](/printables) للسلّة، أو اتفاقًا عائليًا حول الشاشات فيه مكان لالتزامات الوالدين. ويمكن أن يساعدكم [دليلنا لقواعد الشاشات في العائلة](/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants) على الاتفاق على الباقي، وتتيح لكم [لوحة الرفاه](/tools/wellbeing-dashboard) ملاحظة أثر التغيير.
 
-Les moments partagés autour des dispositifs numériques peuvent devenir des opportunités d’apprentissage et de dialogue. Regarder ensemble un programme éducatif ou jouer à un jeu interactif permet aux parents de transmettre des valeurs et de stimuler la curiosité de l’enfant.
+*هذه المقالة معلومات عامة وليست نصيحة طبية. إذا كنتم قلقين على طفلكم، فتحدّثوا إلى طبيبكم أو إلى مختص مؤهّل.*
 
-### Établir des règles d’utilisation ensemble
+[^1]: Toledo-Vargas M, Chong KH, Maddren CI, Howard SJ, Wakefield B, Okely AD (2025). Parental technology use in a child's presence and health and development in the early years: a systematic review and meta-analysis. *JAMA Pediatrics*, 179(7), 730-737. https://doi.org/10.1001/jamapediatrics.2025.0682
 
-Les interactions, entre parents et enfants, sont l’occasion d’établir des règles d’utilisation des technologies en famille. En discutant des limites et en expliquant leur importance, les adultes montrent l’importance de diversifier les activités et encouragent une utilisation réfléchie des écrans.
+[^2]: McDaniel BT, Radesky JS (2018). Technoference: parent distraction with technology and associations with child behavior problems. *Child Development*, 89(1), 100-109. https://doi.org/10.1111/cdev.12822
 
-### Renforcer le lien familial
+[^3]: Xu H, Wen LM, Rissel C (2015). Associations of parental influences with physical activity and screen time among young children: a systematic review. *Journal of Obesity*, 2015, 546925. https://doi.org/10.1155/2015/546925
 
-Les échanges autour des écrans, lorsqu’elles sont bien orientées, renforcent les liens familiaux. Elles constituent un espace commun pour l’échange et le partage. La relation parent-enfant, au-delà de la simple gestion du temps d’écran, sera alors enrichie.
+[^4]: Brauchli V, Sticca F, Edelsbrunner P, von Wyl A, Lannen P (2024). Are screen media the new pacifiers? The role of parenting stress and parental attitudes for children's screen time in early childhood. *Computers in Human Behavior*, 152, 108057. https://doi.org/10.1016/j.chb.2023.108057
 
-## En conclusion
+[^5]: Hesketh KD, Hinkley T, Campbell KJ (2012). Children's physical activity and screen time: qualitative comparison of views of parents of infants and preschool children. *International Journal of Behavioral Nutrition and Physical Activity*, 9, 152. https://doi.org/10.1186/1479-5868-9-152
 
-Les parents ont un rôle déterminant dans la gestion de l’utilisation des écrans par leurs enfants. Avec l’adoption de pratiques responsables et l’établissement de règles claires، ils guideront leurs petits vers un usage équilibré et bénéfique des technologies numériques.
-
-**إخلاء المسؤولية**
-
-هذا المقال يستند إلى أبحاث علمية ويهدف إلى الإعلام. للحصول على نصائح مخصصة، يرجى استشارة متخصص في الرعاية الصحية.
-
-[^1]: Nwankwo, F., et al. (2019). « Evaluation of Children’s Screen Viewing Time and Parental Role in Household Context. » _Global Pediatric Health_. [رابط](https://doi.org/10.1177/2333794X19878062)
-
-[^2]: Xu, H., et al. (2015). « Associations of Parental Influences with Physical Activity and Screen Time among Young Children: A Systematic Review. » _Journal of Obesity_. [رابط](https://doi.org/10.1155/2015/546925)
-
-[^3]: Brauchli, V., et al. (2023). « Are screen media the new pacifiers? The role of parenting stress and parental attitudes for children’s screen time in early childhood. » _Computers in Human Behavior_. [رابط](https://doi.org/10.1016/j.chb.2023.108057)
-
-[^4]: Hesketh, K., et al. (2012). « Children’s physical activity and screen time: qualitative comparison of views of parents of infants and preschool children. » _International Journal of Behavioral Nutrition and Physical Activity_. [رابط](https://doi.org/10.1186/1479-5868-9-152)
+[^6]: Munzer T, et al.; American Academy of Pediatrics (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. ملخّص للأهل (بالإنجليزية): https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx

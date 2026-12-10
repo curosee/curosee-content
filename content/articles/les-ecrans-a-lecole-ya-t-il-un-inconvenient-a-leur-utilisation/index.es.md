@@ -1,139 +1,103 @@
 ---
 translationKey: les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation
-title: "Las pantallas en la escuela: ¿hay algún inconveniente en su uso?"
-description: La integración de las pantallas en el entorno educativo plantea preguntas importantes sobre su impacto en el aprendizaje y la salud de los niños.
+title: "Pantallas en el colegio y deberes: qué ayuda a aprender"
+description: "La tecnología ayuda a aprender cuando tiene un propósito claro, pero un teléfono cerca suele distraer. Qué dice la investigación sobre prohibiciones y deberes."
 date: "2023-12-21"
+updated: "2026-12-10"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation/cover.webp
-imageAlt: "Las pantallas en la escuela: ¿hay algún inconveniente en su uso?"
+imageAlt: Una computadora portátil cerrada con pegatinas, un cuaderno con apuntes a mano y una mochila azul en un suelo de madera
 imageCredit: Matt Ragland / Unsplash
-sourceLocale: fr
+faq:
+  - q: ¿Está bien escuchar música mientras estudia?
+    a: "Depende del niño y de la tarea. Algunos niños se concentran mejor con música tranquila, conocida y sin letra; otros prefieren el silencio, sobre todo para leer o memorizar. A menudo, el problema mayor es el aparato que reproduce la música: en un teléfono, las notificaciones y las ganas de cambiar de canción interrumpen. Un altavoz o una lista descargada con las notificaciones desactivadas funciona mejor."
+  - q: ¿Es mejor leer en papel que en pantalla?
+    a: "Para las tareas escolares, el papel suele tener una pequeña ventaja. Una revisión de 54 estudios encontró que se entendían un poco mejor los textos en papel que en pantalla, sobre todo los textos informativos y al leer con prisa. En los cuentos leídos al propio ritmo, la diferencia desaparecía. Si tu hijo tiene que leer en pantalla, cierra las demás apps y dale tiempo."
+  - q: ¿Qué normas poner para la tableta del colegio en casa?
+    a: "Trátala como una herramienta escolar. Se guarda con las demás cosas del colegio, se usa para tareas escolares y por la noche va al punto de carga familiar. Pregunta al colegio qué ajustes y filtros ya están activados, y déjalos como están. Si la tableta también se usa para juegos o videos, acuerden cuándo, como con cualquier otro dispositivo."
+sourceLocale: en
 translation:
   status: machine
-  sourceHash: 6c7d773a86398c64
+  sourceHash: 05fb806b7aa06e2c
 draft: false
 legacy:
   wpId: 598
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation/
 ---
 
-La integración de las pantallas en el ámbito educativo plantea preguntas importantes sobre su impacto en el aprendizaje y la salud de los niños. Este artículo trata sobre las ventajas y desventajas de la introducción del mundo digital en la escuela, basándose en estudios científicos recientes.
+Las pantallas pueden ayudar a aprender cuando un docente las usa con un propósito claro, y estorbar cuando distraen. Informes internacionales relacionan los teléfonos y la distracción digital en clase con peores resultados, pero aún no está claro si prohibir los teléfonos en el colegio mejora el bienestar. En casa, dejar el teléfono en otra habitación durante los deberes es un buen comienzo.[^1][^2]
 
-## ¿Cuáles son los efectos del uso de pantallas en los niños en términos de aprendizaje?
+## Lo esencial
 
-### Impacto del uso de pantallas en el aprendizaje de los niños
+- El informe mundial de la UNESCO sobre educación (2023) encontró "pocas pruebas sólidas del valor añadido de la tecnología digital en la educación".[^1]
+- El mismo informe encontró que solo tener un teléfono cerca distraía a los estudiantes y perjudicaba el aprendizaje en 14 países.[^1]
+- En la encuesta PISA 2022 de la OCDE, los estudiantes que a menudo se distraían con los dispositivos de otros en clase de matemáticas obtenían peores puntuaciones. Es una relación, no una prueba de causa.[^2]
+- Un estudio inglés encontró que las normas estrictas sobre teléfonos reducían su uso durante la jornada escolar, pero no se asociaban con un mayor bienestar.[^3]
+- En casa ayudan cuatro normas sencillas: teléfono en otra habitación, una tarea cada vez, un plan en papel y pausas regulares.
 
-Las pantallas pueden ofrecer oportunidades de aprendizaje interactivo, pero su uso excesivo puede perjudicar la concentración y el compromiso de los alumnos. Un estudio de [Medios digitales: Promover el uso saludable de pantallas en niños y adolescentes en edad escolar](https://doi.org/10.1093/pch/pxz095) subraya la importancia de un uso equilibrado de las pantallas para maximizar los beneficios pedagógicos[^1].
+## ¿Las pantallas ayudan o perjudican el aprendizaje?
 
-### Las ventajas y desventajas pedagógicas de las herramientas digitales en la escuela
+Las dos cosas, según cómo se usen. Las pantallas pueden ayudar cuando tienen un propósito claro: un docente que muestra un video para explicar una idea, ejercicios con corrección inmediata, o herramientas como la lectura en voz alta que ayudan a algunos niños con dificultades de lectura.
 
-Las herramientas digitales pueden enriquecer la enseñanza mediante contenidos interactivos y multimedia. Sin embargo, es crucial integrarlas de manera reflexiva para evitar la sobrecarga cognitiva y la distracción.
+Las pantallas perjudican cuando distraen. El informe de 2023 de la UNESCO, *Tecnología en la educación: ¿una herramienta en los términos de quién?*, concluyó que hay "pocas pruebas sólidas del valor añadido de la tecnología digital en la educación". Añadió que grandes evaluaciones internacionales como PISA "sugieren una relación negativa entre el uso excesivo de las TIC y el rendimiento de los estudiantes".[^1]
 
-### Las interacciones de los niños con las pantallas y su impacto en el aprendizaje
+La encuesta PISA 2022 de la OCDE a jóvenes de 15 años preguntó directamente por la distracción. En los países de la OCDE, unos dos de cada tres estudiantes dijeron distraerse con dispositivos digitales en al menos algunas clases de matemáticas. Los estudiantes que se distraían con los dispositivos de otros en algunas, la mayoría o todas las clases obtenían 15 puntos menos en matemáticas que quienes rara vez se distraían.[^2] Es una relación, y pueden influir otros factores.
 
-La interacción con las pantallas puede estimular la curiosidad y la autonomía de los niños. No obstante, un uso sin supervisión puede provocar dependencia y una disminución de la interacción social.
+La Sociedad Canadiense de Pediatría (2019) propone cuatro principios para las familias: una gestión saludable, un uso de pantallas con sentido, el ejemplo positivo de los adultos y un seguimiento equilibrado del tiempo de pantalla y del comportamiento.[^4]
 
-### Las pantallas en el aula: ¿distracción o herramienta educativa?
+## ¿Funcionan las prohibiciones de teléfonos en el colegio?
 
-Las pantallas pueden ser herramientas educativas eficaces si se usan de manera estratégica, pero también pueden convertirse en fuentes de problemas.
+Las prohibiciones reducen el uso del teléfono durante la jornada escolar. Aún no está claro si mejoran el bienestar o las notas.
 
-## Los impactos en el desarrollo y la salud física de los niños relacionados con el uso excesivo de pantallas
+El informe de 2023 de la UNESCO encontró que solo tener un teléfono cerca puede distraer a los estudiantes.[^1] Desde entonces, muchos países y centros han restringido los teléfonos. Ya están llegando los primeros estudios rigurosos. En Inglaterra, unos investigadores compararon a 1227 alumnos de 12 a 15 años en 30 centros de secundaria. Los alumnos de centros con normas estrictas usaban menos el teléfono y las redes sociales durante el horario escolar. Pero no los usaban menos en total, y su bienestar mental no era distinto del de los alumnos de centros con normas más flexibles.[^3] Los autores señalan que las políticas escolares necesitan seguir desarrollándose.
 
-### ¿Cómo puede el uso de lo digital afectar la salud física y mental de los niños?
+Así que una prohibición en el colegio puede ayudar a concentrarse en clase, pero lo que pasa en casa por la tarde sigue importando mucho.
 
-Un uso excesivo de las pantallas puede provocar trastornos del sueño, obesidad y problemas de visión. El estudio [Asociación del tiempo frente a la pantalla con la salud física y mental entre niños: un estudio transversal](https://doi.org/10.1177/09731342231168495) pone de manifiesto estos riesgos[^2].
+## ¿Qué normas en casa ayudan con los deberes en pantalla?
 
-### Consecuencias nocivas del uso excesivo de pantallas en la salud física de los niños
+Cuatro normas cubren la mayoría de las situaciones.
 
-Los niños expuestos durante largos periodos a las pantallas pueden sufrir dolores de cabeza, fatiga visual y una disminución del rendimiento físico.
+1. **El teléfono en otra habitación.** No boca abajo en el escritorio: en otra habitación, en silencio.
+2. **Una pantalla, una tarea.** Cierra otras pestañas, juegos y chats. Desactiva las notificaciones en la computadora o la tableta.
+3. **Primero, un plan en papel.** Escribe las tareas y su orden antes de encender el dispositivo. Táchalas a medida que avanzas.
+4. **Pausas cortas.** Después de 20 a 30 minutos de trabajo, tómate unos minutos para moverte, beber agua o mirar por la ventana. Nuestro artículo sobre [por qué ayudan las pausas de pantalla](/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents) lo explica mejor.
 
-### Los riesgos relacionados con la salud mental de los niños debido a una exposición prolongada a las pantallas
+Para lecturas largas, el papel suele tener una pequeña ventaja: una revisión de 54 estudios encontró una comprensión algo mejor de los textos informativos en papel que en pantalla.[^5]
 
-La exposición excesiva a las pantallas puede afectar la salud mental de los niños y provocar ansiedad, depresión y trastornos de la atención.
+## ¿Qué puedo preguntar en el colegio de mi hijo?
 
-### Los efectos de las pantallas en el desarrollo de los niños y su bienestar global
+Una conversación corta y amable con un docente puede aclarar mucho. Puedes preguntar:
 
-Las pantallas pueden influir en el desarrollo cognitivo y social de los niños, con efectos tanto positivos como negativos.
+- ¿Cómo se usan los dispositivos en clase, y para qué tipo de tareas?
+- ¿Cuál es la norma sobre teléfonos, y cómo se explica a los alumnos?
+- ¿Qué apps y plataformas usa mi hijo, y qué datos recogen?
+- ¿Se pueden hacer los deberes sin dispositivo en casa, si hace falta?
+- ¿Cómo enseña el colegio la seguridad en línea y a comprobar si una información es cierta?
 
-### Las ventajas y desventajas de las herramientas digitales para el ocio de los niños
+Los alumnos mayores afrontan presiones añadidas en línea. Lee nuestro artículo sobre [cómo usan las pantallas los estudiantes de secundaria](/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite).
 
-Las herramientas digitales, como las tabletas y los ordenadores, ofrecen a los niños oportunidades educativas y recreativas enriquecedoras. Estimulan su desarrollo cognitivo y la creatividad. Sin embargo, una sobreexposición puede provocar efectos negativos en la salud física y mental, ya que reduce el tiempo dedicado a las actividades físicas y a las interacciones sociales.
+## ¿Y las herramientas de IA para los deberes?
 
-### La relación entre el uso de pantallas y las actividades físicas de los niños
+Los chatbots de IA pueden explicar un tema de otra manera, pero también pueden dar respuestas erróneas y pensar por tu hijo. Acuerden una norma sencilla: la IA sirve para entender, no para copiar. Después, tu hijo explica la respuesta con sus propias palabras, y sigue siempre las normas del colegio sobre la IA.
 
-El uso de pantallas para el ocio puede reducir el tiempo dedicado a las actividades físicas, esenciales para el desarrollo saludable de los niños.
+## Prueba esto sin pantallas
 
-## ¿Cuáles son las mejores prácticas para usar las pantallas en el entorno escolar?
+**Un bloque de deberes de 20 minutos sin teléfono, con un plan en papel.** A partir de 8 años. Necesitas papel, un lápiz y un temporizador que no sea un teléfono, como uno de cocina.
 
-### Evaluación de las ventajas y desventajas de la integración de pantallas en las actividades de aprendizaje
+1. El teléfono de tu hijo va a otra habitación. El tuyo también si te sientas cerca.
+2. Juntos, escriban un plan corto en papel: dos o tres tareas, en orden.
+3. Pon el temporizador en 20 minutos y empiecen la primera tarea.
+4. Cuando suene, hagan una pausa de cinco minutos para moverse y luego decidan juntos si hacen otro bloque.
 
-Es esencial evaluar el impacto del uso de la tecnología en la clase y encontrar el equilibrio adecuado entre las ventajas pedagógicas de recurrir a actividades en línea y los riesgos potenciales.
+Imprime el [cuadro de rutina después del colegio](/printables) para que el bloque forme parte de la semana. Nuestro [planificador familiar](/tools/family-scheduler) puede ayudarte a organizar deberes, pantallas y tiempo libre.
 
-### Las herramientas digitales y las estrategias pedagógicas eficaces para minimizar los efectos nocivos de las pantallas
+[^1]: UNESCO (2023). Global Education Monitoring Report 2023: Technology in education: A tool on whose terms? Paris: UNESCO. https://doi.org/10.54676/UZQV8501. Mensajes clave (en inglés): https://gem-report-2023.unesco.org/
 
-La integración de estrategias pedagógicas adaptadas y el uso de tecnologías digitales apropiadas pueden ayudar a maximizar los beneficios y minimizar los riesgos. Estas herramientas pueden ayudar a un niño a hacer sus deberes, por ejemplo.
+[^2]: OECD (2023). PISA 2022 Results (Volume II): Learning During, and From, Disruption. Paris: OECD Publishing. https://doi.org/10.1787/a97db61c-en
 
-### Límites recomendados para el tiempo frente a las pantallas en el entorno educativo
+[^3]: Goodyear VA, Randhawa A, Adab P, et al. (2025). School phone policies and their association with mental wellbeing, phone use, and social media use (SMART Schools): a cross-sectional observational study. *The Lancet Regional Health - Europe*, 51, 101211. https://doi.org/10.1016/j.lanepe.2025.101211
 
-Se recomienda limitar el tiempo de pantalla en el entorno escolar para prevenir los efectos negativos en la salud y el bienestar de los niños.
+[^4]: Canadian Paediatric Society, Digital Health Task Force (2019). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-408. https://doi.org/10.1093/pch/pxz095
 
-### Las tecnologías digitales adecuadas a la edad de los niños en el entorno escolar
-
-Es primordial escoger dispositivos digitales adecuados a la edad de los niños. Esto garantiza su seguridad en línea y favorece un aprendizaje apropiado a su etapa de desarrollo.
-
-### Cómo ayudar a los niños a aprender a hacer un uso responsable de las pantallas en clase y en casa
-
-Para fomentar un uso responsable de las pantallas, es importante enseñar a los niños las buenas prácticas digitales, tanto en clase como en casa. Se debe poner énfasis en la armonía entre el tiempo frente a las pantallas y otras actividades.
-
-## ¿Cuáles son los desafíos y oportunidades relacionados con el uso de pantallas en la educación?
-
-### Los obstáculos para un uso eficaz de las tecnologías digitales en el aula
-
-Uno de los principales desafíos es asegurarse de que las tecnologías digitales se utilicen de manera eficaz y saludable.
-
-### Las ventajas y desventajas de los contenidos interactivos en pantalla en el proceso de aprendizaje
-
-Los contenidos interactivos pueden mejorar el compromiso y la motivación de los alumnos, pero es importante usarlos de manera estratégica.
-
-### Los efectos del uso de pantallas en las interacciones sociales y la concentración de los niños
-
-Aunque las pantallas pueden ofrecer oportunidades de aprendizaje, también corren el riesgo de disminuir la concentración si su uso no está bien supervisado.
-
-### Las maneras en que las pantallas también pueden enriquecer el aprendizaje y el compromiso de los alumnos
-
-Las pantallas pueden enriquecer la experiencia educativa al ofrecer recursos interactivos y multimedia.
-
-### Los desafíos de la evaluación de las tecnologías digitales en el contexto escolar
-
-La evaluación de las tecnologías digitales en la educación requiere un enfoque reflexivo para que los niños pequeños obtengan beneficios.
-
-## ¿Cuáles son las mejores prácticas para descubrir y evaluar el impacto de las pantallas en niños y adolescentes?
-
-### Los criterios y medidas para evaluar las ventajas y desventajas de las pantallas en el entorno educativo
-
-Es importante establecer criterios claros para evaluar el impacto de las pantallas en el aprendizaje y el bienestar de los niños.
-
-### Las herramientas y métodos para evaluar el tiempo que los niños pasan frente a las pantallas y sus implicaciones
-
-Deben utilizarse herramientas y métodos específicos para evaluar el tiempo que los niños pasan frente a las pantallas y sus efectos.
-
-### Los factores a considerar al evaluar los efectos de las pantallas en el aprendizaje y el bienestar de los niños
-
-Hay que tener en cuenta diversos factores, como la edad de los niños, el contenido de las pantallas y el contexto de uso.
-
-### La importancia de la implicación de los docentes, los padres y los profesionales de la salud en la evaluación de las pantallas en los niños
-
-La implicación de los docentes, los padres y los profesionales de la salud es primordial para una evaluación completa y un buen uso de las pantallas.
-
-## En conclusión,
-
-El uso de pantallas en la escuela presenta ventajas y desventajas. Lo más importante es encontrar un equilibrio entre la integración de las herramientas digitales en la educación y la preservación de la salud física y mental de los niños. Es necesario un enfoque moderado y reflexivo para maximizar los beneficios pedagógicos minimizando los riesgos.
-
-Descargo de responsabilidad
-
-Este artículo se basa en investigaciones científicas y no sustituye el consejo de un profesional de la salud o de la educación.
-
-[^1]: « Medios digitales: Promover el uso saludable de pantallas en niños y adolescentes en edad escolar. » [Enlace](https://doi.org/10.1093/pch/pxz095)
-
-[^2]: « Asociación del tiempo frente a la pantalla con la salud física y mental entre niños: un estudio transversal. » [Enlace](https://doi.org/10.1177/09731342231168495)
+[^5]: Delgado P, Vargas C, Ackerman R, Salmerón L (2018). Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension. *Educational Research Review*, 25, 23-38. https://doi.org/10.1016/j.edurev.2018.09.003
