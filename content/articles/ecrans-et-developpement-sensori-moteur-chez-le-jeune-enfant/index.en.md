@@ -1,91 +1,119 @@
 ---
 translationKey: ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant
-title: Screens and sensorimotor development in young children
-description: Nowadays, with the proliferation of screens, it is almost impossible to prevent children from watching television or using a smartphone, tablet, etc.
+title: "Play that builds bodies and brains: offline ideas for under-5s"
+description: Babies and young children grow strong bodies and brains through everyday play. WHO movement advice by age, plus 12 free play ideas for small homes.
 date: "2024-02-19"
+updated: "2026-12-10"
 author: curosee-team
-category: screen-exposure
+category: screen-time-alternatives
 image: /media/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/cover.webp
-imageAlt: Screens and sensorimotor development in young children
+imageAlt: A toddler sitting on a wooden floor under a chair, holding a phone
 imageCredit: Charlesdeluvio / Unsplash
-sourceLocale: fr
+faq:
+  - q: Is drawing on a tablet as good as drawing with crayons?
+    a: Not quite. Crayons, chalk and paint ask small hands to grip, press and control a tool, and give children the feel of real materials. A tablet can be fun for a short shared moment, but it does not build the same hand strength. For under-5s, keep real crayons and paper easy to reach and offer them first.
+  - q: Is tummy time still needed once my baby can roll?
+    a: Yes, floor time stays important. WHO (2019) recommends that babies are physically active several times a day, especially through floor play. For babies who are not yet moving around, that includes at least 30 minutes of tummy time spread through the day while awake. Once they crawl, let them explore the floor freely.
+  - q: My child only wants screens. How do I get them to play?
+    a: Start by playing with them rather than sending them to play. Sit on the floor, begin something simple like a cushion tower, and let them join. Keep screens out of sight during play times so they are not a constant option. Short, regular play moments every day work better than one long session.
+seo:
+  title: Offline play ideas for under-5s that build body and brain
+sourceLocale: en
 translation:
-  status: machine
-  sourceHash: 5dde7c4ee4f905a3
+  status: source
 draft: false
 legacy:
   wpId: 863
   wpUrl: https://cms.curosee.com/articles/screen-exposure/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/
 ---
 
-Nowadays, with the multiplication of screens, it is almost impossible to prevent children from watching television, smartphones, tablets, etc. This overexposure has multiple consequences. This observation raises many questions, particularly in terms of its impact on their sensorimotor development.
+Babies and young children build strong bodies and brains through everyday play: crawling, climbing, pouring, squeezing and pretending. WHO (2019) recommends at least 180 minutes of varied physical activity a day for children aged 1 to 4, and plenty of floor play for babies. You don't need toys or a big home: cushions, pots and a little time are enough.[^1]
 
-## Understanding sensorimotor development in young children
+## Key takeaways
 
-Sensorimotor development refers to the process by which children learn to use their senses (sight, hearing, touch, taste, and smell) together with their motor abilities to explore and understand the world around them. This development is crucial in the early years of life and generally unfolds in several stages, from birth to around two years of age. Nevertheless, this process continues throughout childhood.
+- Young children learn through their bodies and senses. Movement and hands-on play support both physical and mental development.
+- WHO (2019) recommends at least 3 hours of varied activity a day for children aged 1 to 4, spread through the day.
+- Babies need floor time every day, including tummy time while awake.
+- Everyday objects make the best toys: cushions, boxes, wooden spoons, water and paper.
+- Play with a parent or carer also builds language, self-control and a close bond.
 
-### Key stages of sensorimotor development
+## How much movement do under-5s need?
 
-Children's sensorimotor development follows a natural progression, from sensory discovery to the mastery of complex movements. This period is fundamental for cognitive and physical development.
+WHO's 2019 guideline for children under 5 sets out how much activity young children need. It also says children should not be held still, for example in a pushchair or high chair, for more than one hour at a time.[^1]
 
-### The importance of physical and social interactions
+| Age | WHO (2019) recommends |
+|---|---|
+| Under 1 year | Active several times a day, especially through floor play. For babies not yet moving around, at least 30 minutes of tummy time spread through the day while awake. |
+| 1 to 2 years | At least 180 minutes of varied physical activity a day, at any intensity, spread through the day. More is better. |
+| 3 to 4 years | At least 180 minutes a day, including at least 60 minutes of moderate-to-vigorous (energetic) play. More is better. |
 
-Interactions with the environment and with others play a crucial role in sensorimotor development. They encourage exploration, curiosity, and learning through play.
+Three hours sounds a lot, but it adds up quickly: walking to the shop, dancing in the kitchen, climbing on cushions and playing in the park all count. When children are sitting still, WHO encourages reading and storytelling with a carer.[^1]
 
-## What are the effects of screens on young children's sensorimotor development?
+## Why does hands-on play matter so much?
 
-### Screens and their influence on children's attention
+Play is how young children practise everything at once: balance, strength, hand control, words and feelings. The AAP's 2018 report on play explains that play with adults and other children builds language, thinking and self-control, and that shared play helps regulate children's stress.[^2]
 
-Screens affect children's attention capacity. These technologies thus reduce their time interacting with the real world, which is necessary for the development of their senses and motor skills. This reduction in interactions can limit opportunities for experiential learning, which are essential for balanced growth. A study by [Sandra V García and Tatiana Dias de Carvalho (2022)](https://doi.org/10.5546/aap.2022.eng.340)[^1] points out that screen use among toddlers and preschool-age children can come at the expense of activities that promote sensorimotor and social development.
+Screens can take the place of this kind of play and of conversation, and researchers are still working out exactly how screen use affects early development.[^3] That is why most experts focus on making sure play, talk and sleep come first. For age-by-age screen guidance, see our [screen-time calculator](/tools/screen-time) and our article on [screens and toddlers](/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants).
 
-### How are social interactions affected by screen exposure?
+## What are 12 offline play ideas for babies, toddlers and preschoolers?
 
-Excessive exposure to digital media limits opportunities for direct social exchanges, which are necessary for language development and social skills. This can lead to a decrease in empathy and conflict-resolution skills among younger children. Research by [Dr. Aleem Ali and Ayesha Inam (2023)](https://doi.org/10.33422/ejbs.v6i3.1091)[^2] shows a link between the duration of screen exposure and difficulties in language, behavior, and social competence in children.
+Pick one idea from each column over the week. Each takes 5 to 15 minutes.
 
-### The educational impact of screens on sensorimotor development
+| Age | Big moves | Small hands | Senses | Pretend |
+|---|---|---|---|---|
+| 0-1 | Tummy time on a blanket, with a toy just out of reach | Holding and shaking a wooden spoon or a soft cloth | A basket of safe textures: a scarf, a sponge, crinkly paper | Peekaboo and copying each other's faces |
+| 1-2 | Crawling over and through a cushion path | Posting large lids into a box with a slot | Pouring water between cups at bath time | Feeding a teddy with a spoon |
+| 3-5 | Animal walks: hop like a frog, crawl like a bear, walk like a crab | Rolling and squashing playdough | A walk to collect leaves, stones and sticks | Building a den and playing house, shop or doctor |
 
-Although some educational content can be beneficial, nothing replaces active learning and physical interactions. Physical engagement in learning activities stimulates memory and information retention more effectively. Time spent on exploratory activities is also reduced. The role of caregivers in the use of these tools is critical to mitigate negative effects on neurolinguistic development, as demonstrated by [Guilherme Requião Radel Neto et al.](https://doi.org/10.5327/1516-3180.141s1.382)[^3].
+## What if we live in a small flat or it's raining?
 
-### Alternative activities that promote sensorimotor development
+You don't need a garden or a big living room to move.
 
-Playful and educational activities without screens, such as construction games, art activities, and outings in nature, stimulate the five senses and motor skills. These pastimes also encourage the development of creativity and imagination.
+- **Dance party:** put on music and freeze when it stops.
+- **Cushion islands:** lay cushions on the floor and jump or step from one to the next.
+- **Tape roads:** stick masking tape on the floor as a road for toy cars or a line to walk along.
+- **Stairs and corridors:** climbing stairs together or racing to the end of the corridor count as activity.
+- **Kitchen helper:** stirring, pouring and washing vegetables build hand skills.
 
-## How to address the challenges related to young children's screen use?
+For older children, our list of [screen-free learning activities](/articles/10-screen-free-educational-apps-kids-will-actually-enjoy) has more ideas, and our article on [screen breaks](/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents) explains why a little boredom is useful.
 
-### Factors to consider when exposing children to screens
+## How do you keep play safe?
 
-It is essential to limit screen time. It is also important to choose content appropriate to the child's age and well-being. Establishing screen-free times, notably during meals and before bedtime, promotes richer family interactions. According to a survey conducted by Toluna-Harris Interactive for the e-Enfance/3018 Association, the average age at which children begin using the internet is 5 years and 10 months, and they browse the web alone from 6 years and 10 months.
+- Keep small objects, coins, button batteries, magnets and balloons away from children under 3, as they can cause choking or serious injury.
+- Always stay with a child near water, even a few centimetres in a bowl or bath.
+- Do tummy time only when your baby is awake and you are watching.
+- Check that furniture used for climbing is stable and that cushions cannot slide on a hard floor.
 
-### Consequences of excessive screen exposure in young children
+## When to get help
 
-Overexposure can lead to a reduction in social interactions. It is therefore necessary to establish a balance between screen time and physical and social activities. Studies, such as that by [D. Hermawati et al. (2018)](https://doi.org/10.5582/irdr.2018.01007)[^4], associate early and excessive screen exposure with autistic-like symptoms, language delays, and attention disorders.
+Children develop at different speeds, and a wide range is normal. Talk to your doctor, health visitor or paediatrician if:
 
-### What is the relationship between screens and children's psychomotor development?
+- your child loses a skill they already had, such as sitting, walking or using words;
+- one side of the body seems much weaker or used much less than the other;
+- your child seems very stiff or very floppy;
+- you are worried about how your child moves compared with other children of the same age.
 
-Connected devices are likely to disrupt psychomotor development. Indeed, they limit diverse sensory and motor experiences that are essential for harmonious growth. The variety of stimuli is crucial to stimulate all aspects of a child's development.
+Asking early is never a waste of time. It is often reassuring, and if support is needed, it can start sooner.
 
-## What do clinical observations teach us about screen use in young children?
+## Try this offline
 
-### Behaviors observed in children exposed to digital media
+Build a 15-minute cushion obstacle course in your living room.
 
-Clinical observations reveal a correlation between early and intensive exposure to digital devices and various developmental problems, such as behavioral disorders. These findings underscore the importance of monitoring and moderating the use of these technologies from an early age.
+1. Lay out cushions, a blanket over two chairs as a tunnel, and a line of tape or string on the floor.
+2. Show your child the route: climb over the cushions, crawl through the tunnel, walk along the line.
+3. Let them try it, then time it for fun, or add a new challenge like carrying a teddy.
+4. Swap roles: your child designs the next course for you.
 
-### Learning disrupted by intensive screen use
+**Time:** 15 minutes. **Ages:** 1 to 5 (for babies, a single cushion to crawl over is enough). **You need:** cushions, a blanket, two chairs, tape or string.
 
-Intensive use of digital devices sometimes disrupts natural learning processes. Indeed, it deprives young children of concrete and interactive experiences. Learning through direct experience is irreplaceable for cognitive development and the well-being of young children.
+Print the "Ages 3-5" activity cards to keep ideas on the fridge, from our [printables](/printables).
 
-## In conclusion
+This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.
 
-Screen exposure in young children requires particular attention from parents, educators, and health professionals. It is crucial to promote responsible practices and encourage enriching off-screen activities to support optimal sensorimotor development in children.
+## Sources
 
-**Disclaimer**
+[^1]: World Health Organization (2019). Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age. https://www.who.int/publications/i/item/9789241550536. Summary: https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
 
-This article aims to inform and raise awareness about the effects of screen exposure in young children. It is based on current scientific studies but does not replace the advice of a healthcare professional.
+[^2]: Yogman M, Garner A, Hutchinson J, Hirsh-Pasek K, Golinkoff RM, et al. (2018). The Power of Play: A Pediatric Role in Enhancing Development in Young Children. Pediatrics, 142(3). https://doi.org/10.1542/peds.2018-2058
 
-[^1]: García, S. V., & Dias de Carvalho, T. (2022). Screen use among toddlers and preschool children. [Link](https://doi.org/10.5546/aap.2022.eng.340)
-
-[^2]: Ali, A., & Inam, A. (2023). Screen Exposure and Child Development: A Contextual Analysis of Pandemic. [Link](https://doi.org/10.33422/ejbs.v6i3.1091)
-
-[^3]: Radel Neto, G. R., Nasser de Mello, N. F., da Silva, G. P., Rolim, T. A., & de Souza Pimenta, M. (n.d.). The impact of caregiver interaction with preschool children exposed inappropriately to screens on neurolinguistic development: a literature review. [Link](https://doi.org/10.5327/1516-3180.141s1.382)
-
-[^4]: Hermawati, D., Rahmadi, F. A., Sumekar, T. A., & Winarni, T. (2018). Early electronic screen exposure and autistic-like symptoms. [Link](https://doi.org/10.5582/irdr.2018.01007)
+[^3]: García SV, Dias de Carvalho T (2022). Screen use among toddlers and preschool children. Archivos Argentinos de Pediatría, 120(5). https://doi.org/10.5546/aap.2022.eng.340

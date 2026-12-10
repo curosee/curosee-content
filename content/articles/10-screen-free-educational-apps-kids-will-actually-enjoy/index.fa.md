@@ -8,7 +8,7 @@ category: screen-time-alternatives
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 7c777dd525e35359
+  sourceHash: e05e7a4004d41386
 draft: true
 draftReason: "likely hallucinated citation (Madigan et al. 2023 title belongs to Takahashi et al.) and self-contradictory, keyword-stuffed headline (content.md B2); possibly untranslated: 16% Latin script in the fa text"
 legacy:
