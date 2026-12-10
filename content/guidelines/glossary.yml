@@ -1,0 +1,160 @@
+# CuroSee termbase: one approved translation per concept, shared by articles, pages, courses,
+# printables and the app UI (curosee/curosee.com messages/*.json, see its ui-copy skill).
+#
+# Status: AI-drafted (TASK-017). fr/es/ar/fa terms need a native reviewer. When a reviewer changes a
+# term, update it here first, then fix the content in a separate PR.
+#
+# Use: translate the concept with the term below, every time. Do not alternate synonyms for
+# "variety". If no term fits the sentence, keep the meaning and note it in the PR.
+# `avoid` lists wording we do not use in any locale (usually fear framing or wrong clinical terms).
+
+schemaVersion: 1
+id: glossary
+lastUpdated: 2026-12-10
+status: needs-native-review
+
+# Never translated, never transliterated, never inflected. Wrap in <bdi> inside RTL text when the
+# term is Latin script and sits next to punctuation or numbers.
+doNotTranslate:
+  - CuroSee # brand: capital C, capital S, one word. Never "Curosee", "curosee" or "Curo See".
+  - YouTube
+  - TikTok
+  - Instagram
+  - Snapchat
+  - WhatsApp
+  - Roblox
+  - Minecraft
+  - Fortnite
+  - Sveltia # editor only
+  - ICD-11 # keep the code; translate the name around it
+
+# Organizations: localized name on first mention, then the short form.
+organizations:
+  WHO:
+    en: World Health Organization (WHO)
+    fr: Organisation mondiale de la santé (OMS)
+    es: Organización Mundial de la Salud (OMS)
+    ar: منظمة الصحة العالمية
+    fa: سازمان جهانی بهداشت
+  AAP:
+    en: American Academy of Pediatrics (AAP)
+    fr: Académie américaine de pédiatrie (AAP)
+    es: Academia Estadounidense de Pediatría (AAP)
+    ar: الأكاديمية الأمريكية لطب الأطفال (AAP)
+    fa: آکادمی اطفال آمریکا (AAP)
+  FR-commission:
+    en: French expert commission on screens (2024)
+    fr: commission d'experts sur l'exposition des jeunes aux écrans (2024)
+    es: comisión de expertos francesa sobre las pantallas (2024)
+    ar: لجنة الخبراء الفرنسية المعنية بالشاشات (2024)
+    fa: کمیسیون کارشناسان فرانسه دربارهٔ صفحه‌نمایش‌ها (۲۰۲۴)
+
+terms:
+  screen-time:
+    en: screen time
+    fr: temps d'écran
+    es: tiempo de pantalla
+    ar: وقت الشاشة
+    fa: زمان صفحه‌نمایش
+    note: The app UI currently says "زمان صفحه" in fa; align it when the UI copy is next edited.
+  recreational-screen-time:
+    en: recreational screen time
+    fr: écrans de loisir
+    es: pantallas de ocio
+    ar: الشاشات الترفيهية
+    fa: زمان تفریحی پای صفحه‌نمایش
+  co-viewing:
+    en: watching together (co-viewing)
+    fr: regarder ensemble
+    es: ver juntos
+    ar: المشاهدة معًا
+    fa: تماشای مشترک
+  family-media-plan:
+    en: family media plan
+    fr: plan média familial
+    es: plan familiar de medios
+    ar: خطة إعلامية عائلية
+    fa: برنامهٔ رسانه‌ای خانواده
+  screen-free-zone:
+    en: screen-free zone
+    fr: zone sans écran
+    es: zona sin pantallas
+    ar: منطقة خالية من الشاشات
+    fa: محدودهٔ بدون صفحه‌نمایش
+  problematic-screen-use:
+    en: problematic screen use
+    fr: usage problématique des écrans
+    es: uso problemático de las pantallas
+    ar: الاستخدام الإشكالي للشاشات
+    fa: استفادهٔ مشکل‌ساز از صفحه‌نمایش
+    avoid: [screen addiction, addiction aux écrans, adicción a las pantallas, إدمان الشاشات, اعتیاد به صفحه‌نمایش]
+    note: '"Addiction" only when quoting a source. The clinical term is gaming disorder (below).'
+  gaming-disorder:
+    en: gaming disorder (ICD-11)
+    fr: trouble du jeu vidéo (CIM-11)
+    es: trastorno por videojuegos (CIE-11)
+    ar: اضطراب الألعاب (ICD-11)
+    fa: اختلال بازی (ICD-11)
+    note: A clinical diagnosis made by a professional. Never suggest a reader or child "has" it.
+  digital-wellbeing:
+    en: digital wellbeing
+    fr: bien-être numérique
+    es: bienestar digital
+    ar: الرفاه الرقمي
+    fa: سلامت دیجیتال
+  offline-time:
+    en: time offline
+    fr: temps hors écran
+    es: tiempo sin pantallas
+    ar: وقت بلا شاشات
+    fa: زمان آفلاین
+  wind-down-routine:
+    en: wind-down routine
+    fr: rituel du coucher
+    es: rutina para relajarse antes de dormir
+    ar: روتين الاسترخاء قبل النوم
+    fa: روال آرام‌شدن پیش از خواب
+  parental-controls:
+    en: parental controls
+    fr: contrôle parental
+    es: control parental
+    ar: أدوات الرقابة الأبوية
+    fa: کنترل والدین
+  social-media:
+    en: social media
+    fr: réseaux sociaux
+    es: redes sociales
+    ar: وسائل التواصل الاجتماعي
+    fa: شبکه‌های اجتماعی
+  printable:
+    en: printable
+    fr: fiche à imprimer
+    es: imprimible
+    ar: ورقة للطباعة
+    fa: برگهٔ چاپی
+  sticker-chart:
+    en: sticker chart
+    fr: tableau à gommettes
+    es: tabla de pegatinas
+    ar: جدول الملصقات
+    fa: جدول برچسب
+
+# Reserved section headings. The app or tooling may detect them, so use exactly these strings
+# (sentence case) in the locale file. Course labels are rendered by the app from messages/*.json;
+# in course Markdown keep the English token (see the course-authoring skill).
+headings:
+  key-takeaways: { en: Key takeaways, fr: À retenir, es: Lo esencial, ar: أبرز النقاط, fa: نکته‌های کلیدی }
+  try-this: { en: Try this offline, fr: À essayer hors écran, es: Prueba esto sin pantallas, ar: جرّبوا هذا بعيدًا عن الشاشات, fa: این را آفلاین امتحان کنید }
+  when-to-get-help: { en: When to get help, fr: Quand demander de l'aide, es: Cuándo pedir ayuda, ar: متى تطلبون المساعدة, fa: چه زمانی کمک بگیریم }
+  sources: { en: Sources, fr: Sources, es: Fuentes, ar: المصادر, fa: منابع }
+  learning-goal: { en: Learning Goal, fr: Objectif, es: Objetivo, ar: هدف التعلّم, fa: هدف یادگیری }
+  key-takeaway: { en: Key Takeaway, fr: À retenir, es: Idea clave, ar: الفكرة الأساسية, fa: نکتهٔ کلیدی }
+  exercise: { en: Exercise, fr: Exercice, es: Ejercicio, ar: تمرين, fa: تمرین }
+
+# Wording we never use, in any locale (translate the idea, then check it is not here).
+avoid:
+  - '"The dangers of..." and other fear headlines'
+  - '"destroying", "rewiring your child''s brain", "digital heroin", "zombie"'
+  - '"dopamine detox" or "dopamine reset" as a medical claim'
+  - '"blue light ruins sleep" (the evidence points to timing and content, not blue light alone)'
+  - '"bad parent", "lazy", "addicted kid" and any label for a child or parent'
