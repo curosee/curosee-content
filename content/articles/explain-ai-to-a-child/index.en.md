@@ -40,11 +40,11 @@ At breakfast, your 7-year-old has been chatting to the smart speaker and asks: "
 
 ## When it doesn't work
 
-- **"But it's nice to me. It's my friend."** Ask what they like about it, without laughing, and repeat: "It's kind because it was made to sound kind. Your friends choose to be kind."
+- **"But it's nice to me. It's my friend."** Ask what they like about it, without laughing, and repeat: "It's kind because it was made to sound kind. Your friends choose to be kind." If it has become a daily friend, see [my child has an AI friend](/articles/child-has-an-ai-friend).
 - **"It said something scary or rude."** Thank them for telling you, and look at it together. If it was sexual, don't screenshot or share it: close it, and tell your child it isn't their fault.
 - **They still talk to it as if it were alive.** Keep repeating the same sentence, calmly; it may take many breakfasts. If the AI is inside a talking toy, see [AI toys](/articles/ai-toys-for-children).
-- **"Can I use it for my homework?"** Not in primary school. From about 11, only with you beside them, to explain, never to write: [screens and homework](/articles/screens-and-homework).
-- **"Can I have it on my tablet?"** Not on their own: ChatGPT's minimum age, for example, is 13.[^3] Use it together, on your account.
+- **"Can I use it for my homework?"** Not in primary school. From about 11, only with you beside them, to explain, never to write: [screens and homework](/articles/screens-and-homework) and [AI for homework](/articles/ai-for-homework).
+- **"Can I have it on my tablet?"** Not on their own: ChatGPT's minimum age, for example, is 13.[^3] Use it together, on your account ([is ChatGPT safe for kids?](/articles/is-chatgpt-safe-for-kids)).
 
 More screen-free games for this age: our [activity cards for ages 6 to 9](/printables/activity-cards-ages-6-9), free to print.
 
