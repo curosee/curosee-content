@@ -11,8 +11,7 @@ seo:
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: New article, being checked
+draft: false
 ---
 
 Print [our 30-day chart](/print/sticker-chart-30) and hang it by the kitchen door. Each day of Ramadan, your child pulls one small job from a bowl, does it, and draws a star in that day's box. It's made for the hour before iftar, when the soup needs you and the cartoon feels like your only helper.
