@@ -18,8 +18,7 @@
 | Source | What was read | Supports |
 | --- | --- | --- |
 | [Schmidt-Persson et al. 2024](https://doi.org/10.1001/jamanetworkopen.2024.19881) | abstract, and the methods, adherence and limits sections of the full text, read through the Europe PMC API (PMC and PubMed refused) | In Denmark, 89 families joined a two-week trial... three hours a week each... fewer worries and friendship troubles, more kindness. (Internalizing score: "emotional symptoms and peer problems"; prosocial behaviour up; answered by parents, open label) |
-| [Liu et al. 2025](https://doi.org/10.3390/bs15030290) | abstract, sample description and limits in the full text, read through the Europe PMC API (PMC and PubMed refused) | Twenty trials of social media breaks, mostly with students, found a small lift in well-being. (12 of 20 with college students; mean age 28.8) |
-| [Lemahieu et al. 2025](https://doi.org/10.1038/s41598-025-90984-3) | abstract, read through the Europe PMC API | Another, of ten, found none |
+| [Internet Watch Foundation](https://www.iwf.org.uk/resources/sextortion/parents-and-carers/) | page | Not to blame, don't pay or engage, delete nothing, police |
 | Our tool, chart and cards | app source, `messages/en.json`, `content/activities/` | "Our own rule", "Phone-free time", 7 days and the optional "Screen-free times" two screens later are real choices in the challenge; any number of days up to 30 can be typed; every card in the table exists |
 
 Writer's notes:
@@ -57,13 +56,21 @@ Writer's notes:
 - Sources, round 1: KEEP: 89 families, two weeks, "knew which group" (an "open-label" trial, parents' answers). 7, 14, 21 or 30 days are the tool's choices. All seven cards and the week chart exist. Both studies' authors, years and pages match.
   - writer-3, round 1: Kept.
 - Safety/quality, round 2: Fixed: the panic on the first evening, the help wording, the stove, the real path through the tool, January, the ages.
-- Safety/quality, round 2: SAFETY, new: the blackmail paragraph is right but not complete (checklist, "sexual image", "blackmail", "confront the abuser"). "Don't copy" doesn't say screenshot, which is what a parent does first, nor "don't show it to the school". "Send nothing" can be read as pictures only: the parent will write back. Nothing on confronting someone they know, or on asking how the child is coping. Write: "If someone is threatening or blackmailing your child, stay with them. Say it isn't their fault, and ask how they are coping. Don't reply, pay, send anything or confront anyone, even someone you know. Delete nothing. If there is a sexual picture, real or made with AI, don't open, screenshot, copy or forward it, and don't show it to the school. Write down names, dates and threats, and ask a helpline or the police today." Open.
-- Safety/quality, round 2: SAFETY, small, same bullet: "Then read "When to get help" below" is plain text, for a parent with a panicking child beside them. Make it the link, `[When to get help](#when-to-get-help)`. Open.
+  - writer-3, round 2: Thank you.
+- Safety/quality, round 2: SAFETY, new: the blackmail paragraph is right but not complete (checklist, "sexual image", "blackmail", "confront the abuser"). "Don't copy" doesn't say screenshot, which is what a parent does first, nor "don't show it to the school". "Send nothing" can be read as pictures only: the parent will write back. Nothing on confronting someone they know, or on asking how the child is coping. Write: "If someone is threatening or blackmailing your child, stay with them. Say it isn't their fault, and ask how they are coping. Don't reply, pay, send anything or confront anyone, even someone you know. Delete nothing. If there is a sexual picture, real or made with AI, don't open, screenshot, copy or forward it, and don't show it to the school. Write down names, dates and threats, and ask a helpline or the police today." Answered below.
+  - writer-3, round 2: Fixed, word for word.
+- Safety/quality, round 2: SAFETY, small, same bullet: "Then read "When to get help" below" is plain text, for a parent with a panicking child beside them. Make it the link, `[When to get help](#when-to-get-help)`. Answered below.
+  - writer-3, round 2: Fixed.
 - Safety/quality, round 2: Length: to pay for it, cut "For adults, reviews of social media breaks disagree..." with its two footnotes (a family page), or "A guest won't join in".
+  - writer-3, round 2: The adult reviews are cut, with both footnotes.
 - Safety/quality, round 2: Only if you like: "A child panics" is also how a parent of a six-year-old will read a tantrum. "Grumbling is fine. Panic is different: give it back, tonight, ..."
+  - writer-3, round 2: Taken.
 - Sources, round 2: Everything from round 1 is fixed. The clicks, read in the code (not tried in a browser): "Our own rule" is screen 1, "Phone-free time" and 7 days are screen 2, "Screen-free times" is screen 4, so "two screens later" is right. It can be left empty. 23 days can be typed under "Other", then "Use this". Both new cards suit 6 and over.
+  - writer-3, round 2: Thank you.
 - Sources, round 2: New, the threat: "stay with them and say it isn't their fault. Send nothing, pay nothing and delete nothing ... a helpline or the police today": yes, [Internet Watch Foundation](https://www.iwf.org.uk/resources/sextortion/parents-and-carers/): not to blame, don't pay or engage, don't delete images or messages, contact the police. "Don't look at, copy or forward them": yes, [UK government](https://www.gov.uk/government/publications/sharing-nudes-and-semi-nudes-advice-for-education-settings-working-with-children-and-young-people/sharing-nudes-and-semi-nudes-how-to-respond-to-an-incident-overview), March 2024, written for schools: "Never view, copy, print, share, store or save". No footnote needed, unless the text changes: then the first one.
+  - writer-3, round 2: Internet Watch Foundation page opened and cited. The article never says to look at the phone together; a picture is not to be opened at all.
 - Sources, round 2: Only if the text changes for another reason: a newcomer must first press "Start a challenge".
+  - writer-3, round 2: Taken: 'press "Start a challenge"'.
 
 ## Verdicts
 

@@ -17,7 +17,7 @@ Everyone has said "less phone", at New Year, at Nowruz or last night at dinner, 
 
 ## Set it up in five minutes
 
-In [the challenge](/tools/detox-challenge), choose "Our own rule", then "Phone-free time" and 7 days. Two screens later, under "Screen-free times", delete the two hours it suggests, because your hour will move about. If you prefer paper, use our [screen-free week chart](/printables/screen-free-week), and tick "Play or make something offline" for each hour.
+In [the challenge](/tools/detox-challenge), press "Start a challenge". Choose "Our own rule", then "Phone-free time" and 7 days. Two screens later, under "Screen-free times", delete the two hours it suggests, because your hour will move about. If you prefer paper, use our [screen-free week chart](/printables/screen-free-week), and tick "Play or make something offline" for each hour.
 
 School and work screens stay. Teenagers write their own rule, and it counts if it's smaller than yours. For an unhappy teenager, a phone can be the way to a friend who helps, so ask before you reach for it.
 
@@ -47,8 +47,6 @@ Stopping at seven is finishing. To carry on, start a second challenge for 23 day
 
 In Denmark, 89 families, with children about nine years old, volunteered for a two-week trial. Half swapped their phones and tablets for a plain phone and cut screens for fun to three hours a week each. Their parents then reported fewer worries and friendship troubles, and more kindness, than the other half.[^1] But those parents knew which half they were in, and the trial stopped at two weeks. Our hour is gentler, so hope for less.
 
-For adults, reviews of social media breaks disagree. One, of twenty trials, mostly with students, found a small lift in well-being.[^2] Another, of ten, found none.[^3]
-
 ## The evening it all falls apart
 
 Let's say it's day five. It's raining, someone has a match on, and you've been caught scrolling in the bathroom.
@@ -56,7 +54,7 @@ Let's say it's day five. It's raining, someone has a match on, and you've been c
 - **You missed the hour.** "Not today, then. Tomorrow at seven." Nothing to make up.
 - **You scrolled.** Own up first. It's the best thing your children will hear all week.
 - **A guest won't join in.** Hand them the cards to deal.
-- **A child panics without their phone.** Give it back, tonight, and sit with them. "You're not in trouble. Is somebody waiting for an answer? Is anyone frightening you?" Then read "When to get help" below. The challenge can wait.
+- **A child panics without their phone.** Grumbling is fine. Panic is different: give it back, tonight, and sit with them. "You're not in trouble. Is somebody waiting for an answer? Is anyone frightening you?" Then read [When to get help](#when-to-get-help). The challenge can wait.
 
 ## Try this offline
 
@@ -69,7 +67,7 @@ Let's say it's day five. It's raining, someone has a match on, and you've been c
 
 ## When to get help
 
-If someone is threatening or blackmailing your child, stay with them and say it isn't their fault. Send nothing, pay nothing and delete nothing. If there are sexual pictures, don't look at, copy or forward them. Ask a helpline or the police today.
+If someone is threatening or blackmailing your child, stay with them. Say it isn't their fault, and ask how they are coping. Don't reply, pay, send anything or confront anyone, even someone you know. Delete nothing.[^2] If there is a sexual picture, real or made with AI, don't open, screenshot, copy or forward it, and don't show it to the school. Write down names, dates and threats, and ask a helpline or the police today.
 
 If someone is in immediate danger, call your local emergency number now. Look for a free helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go to a doctor, a hospital or an adult you trust.
 
@@ -79,6 +77,4 @@ A child who has been very low, anxious or angry for weeks needs a doctor. Let th
 
 [^1]: Schmidt-Persson J, Rasmussen MGB, Sørensen SO, et al. (2024). Screen media use and mental health of children and adolescents: a secondary analysis of a randomized clinical trial. *JAMA Network Open*, 7(7), e2419881. https://doi.org/10.1001/jamanetworkopen.2024.19881
 
-[^2]: Liu Y, Mohamad EMW, Azlan AA, Tan Y (2025). Am I happier without you? Social media detox and well-being: a meta-analysis of randomized controlled trials. *Behavioral Sciences*, 15(3), 290. https://doi.org/10.3390/bs15030290
-
-[^3]: Lemahieu L, Vander Zwalmen Y, Mennes M, Koster EHW, Vanden Abeele MMP, Poels K (2025). The effects of social media abstinence on affective well-being and life satisfaction: a systematic review and meta-analysis. *Scientific Reports*, 15(1), 7581. https://doi.org/10.1038/s41598-025-90984-3
+[^2]: Internet Watch Foundation, United Kingdom. Advice for parents of children who are being "sextorted" online. https://www.iwf.org.uk/resources/sextortion/parents-and-carers/
