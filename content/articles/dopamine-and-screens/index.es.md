@@ -1,7 +1,7 @@
 ---
 translationKey: dopamine-and-screens
 title: "¿Las pantallas inundan de dopamina el cerebro de los niños?"
-description: "Los videojuegos liberan dopamina, igual que una comida favorita. En qué fallan la idea de la «inundación» y el «detox de dopamina», y qué ayuda de verdad."
+description: 'Los videojuegos liberan dopamina, igual que una comida favorita. En qué fallan la idea de la "inundación" y el "detox de dopamina", y qué ayuda de verdad.'
 date: "2026-12-11"
 updated: "2026-12-11"
 author: curosee-team
@@ -31,7 +31,7 @@ Una buena comida hace algo parecido. En un estudio canadiense, siete voluntarios
 
 Un estudio europeo escaneó a 154 chicos y chicas de catorce años. Los que jugaban a menudo tenían más materia gris en una zona de recompensa, y su cerebro reaccionaba con más fuerza al perder en un juego de recompensas.[^5]
 
-Era una foto fija, así que no puede decir si jugar moldeó esos cerebros o si esos adolescentes se sentían atraídos por los videojuegos, y los autores sugieren que el cerebro quizá se adapta a lo que hace a menudo.[^5]
+Era una foto fija, así que no permite saber si jugar moldeó esos cerebros o si esos adolescentes se sentían atraídos por los videojuegos, y los autores sugieren que el cerebro quizá se adapta a lo que hace a menudo.[^5]
 
 ## El "a lo mejor" que los mantiene mirando
 
@@ -50,7 +50,7 @@ Lo que sí puede hacer un descanso es mostrarte qué estaba haciendo la pantalla
 | Lo que has oído | Lo que muestran las pruebas | Lo que significa esta noche |
 | --- | --- | --- |
 | "Las pantallas inundan el cerebro de dopamina" | Un juego liberó dopamina en ocho hombres dentro de un escáner. Una comida favorita también[^3][^4] | Fíjate en lo que el juego le enseña a desear a tu hijo |
-| "Es como la cocaína" | El estudio de 1998 comparó el tamaño de un resultado del escáner con inyecciones de anfetamina. No estudió la cocaína[^3] | En casa, deja fuera las palabras de drogas. Describe lo que pasa |
+| "Es como la cocaína" | El estudio de 1998 comparó el tamaño de un resultado del escáner con inyecciones de anfetamina. No estudió la cocaína[^3] | En casa, deja fuera las palabras de drogas. En su lugar, describe lo que pasa |
 | "Un detox de dopamina reinicia el cerebro" | Un descanso no reinicia la dopamina ni borra un hábito[^2] | Usa un descanso para ver qué estaba haciendo la pantalla |
 | "El cerebro de los que juegan es distinto" | Una foto fija de 154 adolescentes. Causa desconocida, y quizá adaptación[^5] | Vigila el sueño, la escuela y los amigos, no los escáneres cerebrales |
 | "Las apps se basan en recompensas" | En monos, las células de dopamina aumentaban más su actividad cuando la recompensa era 50-50[^6] | Desactiva las notificaciones y la reproducción automática |
