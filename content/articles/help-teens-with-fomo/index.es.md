@@ -20,7 +20,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 9ac8e633c5c9369e
+  sourceHash: 519625c6a8c73dc8
 draft: false
 aliases:
   - /articles/%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%88%d8%a7%d8%b5%d9%84-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9
@@ -42,8 +42,6 @@ El FOMO, del inglés «fear of missing out» (miedo a perderse algo), es la preo
 
 ## Lo esencial
 
-- El FOMO es una sensación común, no un trastorno: es el impulso de seguir conectado para no perderse nada.
-- Funciones como las rachas, las confirmaciones de lectura y las insignias premian mirar a menudo, y eso puede alimentar el FOMO.
 - Desactivar la mayoría de las notificaciones es un primer paso sencillo que no aísla a tu hijo de sus amigos.
 - Acordar horarios de respuesta con los amigos puede quitar parte de la presión de contestar al momento.
 - Los padres también sienten FOMO, y mostrar tus propios hábitos sin conexión quizá ayude más que sermonear.
@@ -52,7 +50,7 @@ El FOMO, del inglés «fear of missing out» (miedo a perderse algo), es la preo
 
 Los investigadores describen el FOMO como una preocupación persistente de que otros puedan estar viviendo experiencias gratificantes sin ti, junto con un fuerte deseo de seguir conectado a lo que hacen.[^1] Ese trabajo de 2013, realizado con adultos y jóvenes adultos, creó además el primer cuestionario para medirlo.
 
-El FOMO no es del todo negativo. El contacto en línea ayuda a muchos jóvenes a mantener sus amistades, sobre todo cuando los amigos viven lejos o cuando un niño se siente aislado donde vive. El problema empieza cuando la presión por estar al día se come el sueño, el ánimo o el tiempo cara a cara.
+El problema empieza cuando la presión por estar al día se come el sueño, el ánimo o el tiempo cara a cara.
 
 ## ¿Por qué las apps aumentan el FOMO?
 
@@ -62,8 +60,6 @@ Muchas apps tienen funciones que premian mirar a menudo:
 - **Las confirmaciones de lectura** y el «visto» muestran cuándo se ha leído un mensaje, lo que presiona para responder al instante.
 - **Las insignias y los puntos rojos** avisan de que hay algo nuevo esperando.
 - **Los feeds infinitos y las historias que desaparecen** hacen sentir que hay que mirar ya o perderlo para siempre.
-
-Ver los mejores momentos de los demás también puede hacer que tu vida parezca menos emocionante, aunque todo el mundo comparte solo lo mejor.
 
 ## ¿Cómo bajamos el ruido?
 
@@ -75,7 +71,7 @@ Prueben estos cinco ajustes. La mayoría se cambian en pocos minutos:
 4. **Pantalla de inicio ordenada:** saca las redes sociales de la primera pantalla, para que abrirlas sea una elección y no un acto reflejo.
 5. **Insignias desactivadas,** para que los puntos rojos dejen de llamar la atención.
 
-¿Ayuda reducir? Un pequeño estudio con 143 universitarios encontró que limitar las redes sociales a unos 10 minutos por app al día durante tres semanas redujo la soledad y el bajo ánimo frente a un grupo que las usó como siempre.[^2] Fue un estudio pequeño con estudiantes, no con niños, así que tómalo como una pista y no como una prueba. Curiosamente, ambos grupos sintieron menos ansiedad y menos FOMO, quizá solo por prestar atención a su uso.
+¿Ayuda reducir? Un pequeño estudio con 143 universitarios encontró que limitar las redes sociales a unos 10 minutos por app al día durante tres semanas redujo la soledad y el bajo ánimo frente a un grupo que las usó como siempre.[^2] Tómalo como una pista y no como una prueba. Curiosamente, ambos grupos sintieron menos ansiedad y menos FOMO, quizá solo por prestar atención a su uso.
 
 Si tu hijo quiere un reto, nuestra [herramienta de reto detox](/tools/detox-challenge) ayuda a planificar un descanso corto juntos.
 
@@ -95,11 +91,10 @@ Una excepción, a cualquier hora: si un amigo habla de hacerse daño, tu hijo de
 
 ## ¿Los padres también sienten FOMO?
 
-Sí. Los mensajes del trabajo, los grupos familiares y las noticias pueden atraer a los adultos al móvil con la misma fuerza. Los niños se fijan más en lo que hacemos que en lo que decimos.
+Sí. Los mensajes del trabajo, los grupos familiares y las noticias pueden atraer a los adultos al móvil con la misma fuerza.
 
 - Deja el móvil en las comidas y por la noche, y di por qué: «Dejo el móvil para estar aquí de verdad».
 - Cuéntale a tu hijo cuando te tomas un descanso y cómo te sentiste.
-- Comparte una vez en que te perdiste algo y no pasó nada.
 
 Si la preocupación o el bajo ánimo parecen ir más allá del FOMO, nuestro artículo sobre [pantallas, ansiedad y bajo ánimo](/articles/screens-anxiety-and-low-mood) explica qué ayuda y cuándo buscar apoyo. Nuestro artículo sobre [las pantallas y la autoestima](/articles/social-media-and-body-image) trata la comparación y la confianza.
 

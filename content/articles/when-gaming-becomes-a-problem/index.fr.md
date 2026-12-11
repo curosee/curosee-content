@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: a3b10a20a3c3e4c9
+  sourceHash: b983648078c82ef4
 draft: true
 draftReason: Rewritten December 2026 (YMYL, gaming disorder); needs human review or owner approval of machine translations before publishing
 aliases:
@@ -95,7 +95,7 @@ Ajoutez ces règles à votre plan familial avec notre [outil de plan média](/to
 
 ## Quand demander de l'aide
 
-**Si votre enfant frappe, menace ou casse des objets quand le jeu s'arrête, mettez d'abord tout le monde en sécurité, puis demandez de l'aide.** Ne le frappez pas en retour.[^7] Si vous sentez que vous pourriez vous-même faire du mal à votre enfant, assurez-vous qu'il est en sécurité, changez de pièce et appelez quelqu'un de confiance. Si le changement est soudain, demandez-lui avec douceur si quelqu'un le harcèle ou lui fait du mal.
+**Si votre enfant frappe, menace ou casse des objets quand le jeu s'arrête, mettez d'abord tout le monde en sécurité, puis demandez de l'aide.** Ne le frappez pas en retour.[^7] Si vous sentez que vous pourriez vous-même faire du mal à votre enfant, assurez-vous qu'il est en sécurité, changez de pièce et appelez quelqu'un de confiance. Si ce comportement est nouveau ou soudain, demandez-lui avec douceur si quelqu'un le harcèle ou lui fait du mal.
 
 Si quelqu'un rencontré dans un jeu le menace, ou lui demande des photos, des secrets ou de l'argent, [lisez quoi faire maintenant](/articles/child-cyberbullied-what-to-do).
 

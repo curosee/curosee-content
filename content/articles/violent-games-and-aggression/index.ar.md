@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 9ab1f81aa1fad868
+  sourceHash: 108dcc5422401e19
 draft: true
 draftReason: Rewritten piece on child aggression with a When to get help section (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 aliases:
@@ -36,7 +36,6 @@ legacy:
 - تختلف الدراسات: بعضها يجد زيادة صغيرة في السلوك العدواني، وبعضها لا يجد شيئًا.
 - العدوانية (سلوك يهدف إلى الإيذاء أو الإزعاج) ليست هي العنف، وقليل جدًّا من الأبحاث فحص ما إذا كانت الألعاب تؤدي إلى عنف قاتل.
 - قليل جدًّا من الأبحاث درس الأطفال دون 10 سنوات، وهم الأكثر ميلًا إلى تقليد ما يرونه.
-- قبل أي منع، نبدأ نحن بتصنيفات العمر واللعب المشترك والحديث بعد ذلك.
 - إن كان طفلكم يؤذي الآخرين كثيرًا، فانظروا إلى الصورة كاملة واطلبوا المساعدة. وإن كان أحد يتعرّض للأذى الآن، فاجعلوا الجميع في أمان أولًا.
 
 ## ماذا تقول الأبحاث؟
@@ -47,13 +46,9 @@ legacy:
 - **لا صلة.** لم تجد دراسة أُجريت في عام 2019 على 1004 مراهقين بريطانيين في سنّ 14 و15 عامًا، سُجّلت خطة تحليلها مسبقًا، أي صلة بين لعب الألعاب العنيفة والسلوك العدواني كما وصفه آباؤهم أو مقدّمو الرعاية.[^2]
 - **رأي المختصّين.** تعدّ الجمعية الأمريكية لعلم النفس (APA، 2020) الصلة بين الألعاب العنيفة والسلوك العدواني موثوقة، وترى في هذه الألعاب عامل خطر واحدًا بين عوامل كثيرة. كما تحذّر من أن تحميل ألعاب الفيديو مسؤولية العنف، مثل حوادث إطلاق النار الجماعي، "ليس سليمًا علميًا".[^3]
 
-مجموع وقت الشاشة مسألة مختلفة عن المحتوى العنيف. وجدت دراسة أمريكية شملت نحو 12000 طفل في سنّ 9 و10 سنوات أن وقت الشاشة الأطول إجمالًا ارتبط بمشكلات سلوكية أكثر قليلًا. كانت الصلات متواضعة، وكان لدخل الأسرة أثر أكبر. ولم تقِس الدراسة المحتوى العنيف.[^4]
-
 ## ما الفرق بين العدوانية والعنف؟
 
-يستخدم علماء النفس كلمة "العدوانية" للسلوك الذي يهدف إلى إيذاء شخص أو إزعاجه، من دفعة إلى تعليق جارح. أما العنف فهو الطرف الأقصى، مثل الأذى الجسدي الخطير. تشير الجمعية الأمريكية لعلم النفس إلى أن الأبحاث درست العدوانية اليومية، وأن القليل جدًّا منها فحص ما إذا كانت الألعاب العنيفة تسبّب عنفًا قاتلًا.[^3]
-
-لذلك، حين يقول عنوان صحفي إن "الألعاب تجعل الأطفال عنيفين"، فإن الأبحاث قاست في الغالب شيئًا أخفّ، وبآثار صغيرة.
+يستخدم علماء النفس كلمة "العدوانية" للسلوك الذي يهدف إلى إيذاء شخص أو إزعاجه، من دفعة إلى تعليق جارح. أما العنف فهو الطرف الأقصى، مثل الأذى الجسدي الخطير.
 
 ## الأطفال الصغار يقلّدون ما يرونه. ماذا أفعل؟
 
@@ -77,8 +72,6 @@ legacy:
 | من 12-13 سنة | PEGI 12: عنف أوضح ضد شخصيات خيالية | Teen (13+): عنف، ودماء قليلة جدًّا |
 | من 16-17 سنة | PEGI 16: عنف يبدو واقعيًا | Mature (17+): عنف شديد، ودماء ومشاهد دموية |
 | 18 سنة | PEGI 18: عنف فظّ | Adults Only (18+) |
-
-منذ يونيو 2026، ينظر PEGI أيضًا إلى طريقة البيع والتواصل في الألعاب الجديدة. فهو يمنح تلقائيًا تصنيف 16 للألعاب التي تبيع محتوى عشوائيًا مثل صناديق الغنائم، و12 للعروض محدودة المدة، و18 للدردشة التي لا تتيح الحظر ولا الإبلاغ. وتنتقل بعض الألعاب الأقدم التي فيها صناديق غنائم إلى تصنيف 16 أيضًا.[^7]
 
 قد تتغيّر الألعاب على الإنترنت مع الوقت وتتضمّن محتوى يصنعه لاعبون آخرون، فتحقّقوا من التصنيف الحالي والعبوا قليلًا بأنفسكم. لمعرفة المزيد عن الألعاب، اطّلعوا على [دليلنا عن ألعاب الفيديو والتوازن مع الشاشات](/articles/when-gaming-becomes-a-problem).
 
@@ -123,19 +116,13 @@ legacy:
 3. حين تتوقّف الموسيقى، يتجمّد الجميع كالتماثيل. ومن يتجمّد آخرًا يختار الحركة التالية.
 4. اختموا بثلاثة أنفاس بطيئة معًا، ثم نشاط هادئ.
 
-اللعب الخشن بقواعد واضحة طريقة ممتعة للتدرّب على التوقّف عند الطلب.
-
-ويمكنكم أيضًا رسم بطاقات للتهدئة: "تنفّس ببطء"، "اضغط على وسادة"، "اطلب حضنًا".
-
 هذا المقال معلومات عامة وليس نصيحة طبية. إن كنتم قلقين على طفلكم، تحدّثوا إلى طبيبكم أو إلى مختصّ مؤهّل.
 
 [^1]: Prescott AT, Sargent JD, Hull JG (2018). Metaanalysis of the relationship between violent video game play and physical aggression over time. *Proceedings of the National Academy of Sciences*, 115(40), 9882-9888. https://doi.org/10.1073/pnas.1611617114
 [^2]: Przybylski AK, Weinstein N (2019). Violent video game engagement is not associated with adolescents' aggressive behaviour: evidence from a registered report. *Royal Society Open Science*, 6(2), 171474. https://doi.org/10.1098/rsos.171474
 [^3]: American Psychological Association (2020). APA Resolution on Violent Video Games (February 2020 revision to the 2015 resolution). https://www.apa.org/about/policy/resolution-violent-video-games.pdf
-[^4]: Paulich KN, Ross JM, Lessem JM, Hewitt JK (2021). Screen time and early adolescent mental health, academic, and social outcomes in 9- and 10- year old children: Utilizing the Adolescent Brain Cognitive Development (ABCD) Study. *PLOS ONE*, 16(9), e0256591. https://doi.org/10.1371/journal.pone.0256591
 [^5]: PEGI. What do the labels mean? https://pegi.info/what-do-the-labels-mean
 [^6]: ESRB. Ratings guide. https://www.esrb.org/ratings-guide/
-[^7]: PEGI (2026). PEGI expands age rating criteria with interactive risk categories. https://pegi.info/news/pegi-expands-age-rating-criteria-interactive-risk-categories and PEGI updates age ratings of existing games with paid random items. https://pegi.info/news/pegi-updates-age-ratings-existing-games-paid-random-items
 
 [^8]: American Academy of Pediatrics (HealthyChildren.org). Where we stand: spanking. https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Where-We-Stand-Spanking.aspx
 

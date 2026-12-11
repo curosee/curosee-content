@@ -35,7 +35,6 @@ Violent games may slightly raise everyday aggression, such as pushing or hitting
 - Studies disagree: some find a small rise in aggressive behaviour, others find none.
 - Aggression (behaviour meant to hurt or upset) is not the same as violence, and too little research has looked at whether games lead to deadly violence.
 - Very little research has looked at children under 10, who are most likely to copy what they see.
-- We would start with age ratings, playing together and talking afterwards, before any ban.
 - If your child often hurts others, look at the whole picture and ask for help. If someone is getting hurt now, make everyone safe first.
 
 ## What does the research say?
@@ -46,13 +45,9 @@ Researchers have argued about this for decades. Here are both sides.
 - **No link.** A 2019 study of 1,004 British teens aged 14 and 15, with the analysis plan registered in advance, found no link between playing violent games and aggressive behaviour reported by their parents or carers.[^2]
 - **The professional view.** The American Psychological Association (APA, 2020) calls the link between violent games and aggressive behaviour reliable, and violent game use one risk factor among many. It also warns that blaming violence, such as mass shootings, on video games "is not scientifically sound".[^3]
 
-Total screen time is a different question from violent content. A US study of nearly 12,000 children aged 9 and 10 found that more screen time overall was linked with slightly more behaviour problems. The links were modest, and family income mattered more. The study did not measure violent content.[^4]
-
 ## What is the difference between aggression and violence?
 
-Psychologists use "aggression" for behaviour meant to hurt or upset someone, from a shove to a nasty comment. Violence is the extreme end, such as serious physical harm. The APA notes that research has looked at everyday aggression, and that too little research has examined whether violent games cause deadly violence.[^3]
-
-So when a headline says "games make kids violent", the research usually measured something milder, with small effects.
+Psychologists use "aggression" for behaviour meant to hurt or upset someone, from a shove to a nasty comment. Violence is the extreme end, such as serious physical harm.
 
 ## Young children copy what they see. What can I do?
 
@@ -76,8 +71,6 @@ Ratings describe what is in a game, not how hard it is. Europe mostly uses PEGI 
 | From 12-13 | PEGI 12: more graphic violence against fantasy characters | Teen (13+): violence, minimal blood |
 | From 16-17 | PEGI 16: violence that looks realistic | Mature (17+): intense violence, blood and gore |
 | 18 | PEGI 18: gross violence | Adults Only (18+) |
-
-Since June 2026, PEGI also looks at how new games sell and connect. It gives 16 by default to games with paid random items such as loot boxes, 12 to limited-time offers, and 18 to chat with no way to block or report. Some older games with loot boxes are moving up to 16 too.[^7]
 
 Online games can change over time and include content made by other players, so check the current rating and play a little yourself. For more on games, see our [guide to gaming and screen balance](/articles/when-gaming-becomes-a-problem).
 
@@ -122,19 +115,13 @@ If your child talks about hurting themselves or not wanting to be alive, get hel
 3. When the music stops, everyone freezes like a statue. The last one to freeze picks the next move.
 4. End with three slow breaths together, then a calm activity.
 
-Rough play with clear rules is a fun way to practise stopping when asked.
-
-You can also draw your own calm-down cards: "breathe slowly", "squeeze a pillow", "ask for a hug".
-
 This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.
 
 [^1]: Prescott AT, Sargent JD, Hull JG (2018). Metaanalysis of the relationship between violent video game play and physical aggression over time. *Proceedings of the National Academy of Sciences*, 115(40), 9882-9888. https://doi.org/10.1073/pnas.1611617114
 [^2]: Przybylski AK, Weinstein N (2019). Violent video game engagement is not associated with adolescents' aggressive behaviour: evidence from a registered report. *Royal Society Open Science*, 6(2), 171474. https://doi.org/10.1098/rsos.171474
 [^3]: American Psychological Association (2020). APA Resolution on Violent Video Games (February 2020 revision to the 2015 resolution). https://www.apa.org/about/policy/resolution-violent-video-games.pdf
-[^4]: Paulich KN, Ross JM, Lessem JM, Hewitt JK (2021). Screen time and early adolescent mental health, academic, and social outcomes in 9- and 10- year old children: Utilizing the Adolescent Brain Cognitive Development (ABCD) Study. *PLOS ONE*, 16(9), e0256591. https://doi.org/10.1371/journal.pone.0256591
 [^5]: PEGI. What do the labels mean? https://pegi.info/what-do-the-labels-mean
 [^6]: ESRB. Ratings guide. https://www.esrb.org/ratings-guide/
-[^7]: PEGI (2026). PEGI expands age rating criteria with interactive risk categories. https://pegi.info/news/pegi-expands-age-rating-criteria-interactive-risk-categories and PEGI updates age ratings of existing games with paid random items. https://pegi.info/news/pegi-updates-age-ratings-existing-games-paid-random-items
 
 [^8]: American Academy of Pediatrics (HealthyChildren.org). Where we stand: spanking. https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Where-We-Stand-Spanking.aspx
 

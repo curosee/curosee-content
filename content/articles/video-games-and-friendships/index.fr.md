@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 1a957eef572b03ac
+  sourceHash: 242897f4b1b1f9c6
 draft: false
 aliases:
   - /articles/les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation
@@ -33,21 +33,17 @@ Les jeux vidéo peuvent nourrir les amitiés, et ils peuvent aussi prendre leur 
 ## À retenir
 
 - Beaucoup de jeux sont désormais sociaux : les enfants jouent avec des amis, en équipe, et discutent en jouant.[^1]
-- Les études vont dans les deux sens : une revue de 2014 soutenait que les jeux peuvent avoir des bénéfices sociaux,[^1] et une revue de 2025 a associé le jeu vidéo à davantage de problèmes émotionnels et de comportement.[^2]
-- Jouer dans la même pièce, en ligne avec des amis ou seul apporte des bénéfices différents, et demande d'être attentif à des choses différentes.
 - Si quelqu'un, dans un jeu, demande des photos ou des secrets, envoie des cadeaux ou veut passer sur une appli privée, demandez de l'aide le jour même.
 - Quelques règles simples pour le chat vocal et une porte ouverte pour en parler peuvent rendre le jeu en ligne plus sûr.
 - Jouer avec votre enfant, même dix minutes, est l'un des meilleurs moyens de comprendre ses jeux.
 
 ## Le jeu vidéo est-il une vie sociale pour les enfants ?
 
-Pour beaucoup d'enfants, oui. Les amis se retrouvent dans un jeu après l'école, comme les générations précédentes se retrouvaient au parc. Ils s'organisent, mènent le groupe à tour de rôle, résolvent des problèmes ensemble et partagent des blagues. Les jeux donnent aussi aux enfants des sujets de conversation à l'école.
+Pour beaucoup d'enfants, oui. Les amis se retrouvent dans un jeu après l'école, comme les générations précédentes se retrouvaient au parc. Les jeux donnent aussi aux enfants des sujets de conversation à l'école.
 
 Une revue très citée de Granic et ses collègues (2014) a avancé que la recherche s'était surtout intéressée aux méfaits et qu'un regard plus équilibré était nécessaire. Les auteurs notaient que les jeux sont devenus « de plus en plus complexes, variés, réalistes et sociaux », et résumaient les premiers indices de bénéfices, y compris sociaux.[^1] Ils précisaient aussi que d'autres recherches étaient nécessaires.
 
 Des recherches plus récentes sont plus préoccupantes. Une revue de 2025 a réuni des études à long terme portant sur près de 300 000 enfants. Ceux qui jouaient davantage avaient ensuite tendance à présenter plus de problèmes émotionnels et de comportement, et ceux qui avaient déjà ces problèmes avaient tendance à jouer davantage par la suite. Ces deux liens étaient plus forts pour le jeu vidéo que pour les autres usages des écrans.[^2] Cette revue ne portait pas sur l'amitié en particulier, et de telles études ne peuvent pas dire avec certitude ce qui cause quoi.
-
-Nous regarderions surtout comment, avec qui et combien de temps votre enfant joue.
 
 Cet article parle du côté convivial du jeu, pas du jeu devenu difficile à arrêter. Pour cela, lisez [quand le jeu vidéo devient un problème](/articles/when-gaming-becomes-a-problem).
 
@@ -58,8 +54,6 @@ Cet article parle du côté convivial du jeu, pas du jeu devenu difficile à arr
 | Seul | Se détendre, des histoires, résoudre des énigmes à son rythme | Le jeu qui remplace toutes les autres activités |
 | En ligne avec des amis | Garder le contact, le travail d'équipe, des projets communs | Les soirées tardives, les inconnus, les messages méchants |
 | Dans la même pièce (coopération sur canapé) | Rire ensemble, attendre son tour, s'amuser en famille | Les disputes pour jouer : fixez les règles avant |
-
-Un mélange est sain. Jouer sur le canapé est le moyen le plus simple pour les parents et les frères et sœurs de participer.
 
 ## Quelles sont les bases de la sécurité dans le chat vocal ?
 
@@ -81,14 +75,11 @@ Montrez de l'intérêt avant de fixer des règles. Essayez ces cinq questions.
 4. « Il y a des joueurs qui gâchent le jeu des autres ? Tu fais quoi dans ce cas ? »
 5. « C'est quand, un bon moment pour arrêter sans perdre ta progression ? »
 
-La dernière question vous aide à vous mettre d'accord sur des moments d'arrêt qui ont du sens dans le jeu, au lieu de couper votre enfant en pleine partie.
-
 ## Comment équilibrer jeux vidéo et moments en vrai ?
 
 - **Arrêter à des pauses naturelles.** Convenez d'un nombre de parties ou de niveaux, pas seulement de minutes.
 - **Protéger certains moments.** Gardez les repas et l'heure avant le coucher sans jeux.
 - **Faire venir les amis.** Invitez à la maison un ami que votre enfant connaît déjà en vrai, comme un camarade de classe, pour jouer ensemble en vrai, puis faire autre chose.
-- **Faire de la place à d'autres plaisirs partagés.** Une soirée jeux en famille montre que jouer ensemble n'a pas besoin d'écran.
 
 Vous cherchez de bons jeux à essayer ensemble ? Notre [outil de recommandation de contenus](/tools/content-recommender) peut proposer des idées selon l'âge et les centres d'intérêt.
 
@@ -101,7 +92,11 @@ Demandez de l'aide le jour même si quelqu'un, dans un jeu, fait l'une de ces ch
 - il envoie des cadeaux, de la monnaie de jeu ou des cartes cadeaux ;
 - il veut passer sur une appli privée, ou le rencontrer.
 
-Restez avec votre enfant et gardez votre calme. Dites-lui que ce n'est pas sa faute et qu'il n'aura pas d'ennuis. Si quelqu'un le menace, demandez-lui comment il tient le coup, et demandez-lui directement s'il pense à se faire du mal. Ne payez pas, n'envoyez plus rien et n'effacez rien. Ne répondez pas à cette personne et ne l'affrontez pas, même si vous la connaissez. Gardez les pseudos et les messages, mais ne capturez, ne copiez, ne transférez et ne montrez jamais à personne une image sexuelle. Bloquez et signalez le compte, mais pas encore si c'est peut-être quelqu'un que vous connaissez : cela pourrait le prévenir.[^4] Puis contactez la police ou un service de protection de l'enfance. Si en parler à la police ou à la famille peut mettre votre enfant en danger, commencez par un médecin, un enseignant, un autre adulte de confiance ou une ligne d'écoute. Notre article sur [le harcèlement et les menaces en ligne](/articles/child-cyberbullied-what-to-do) détaille chaque étape.
+Restez avec votre enfant et gardez votre calme. Dites-lui que ce n'est pas sa faute et qu'il n'aura pas d'ennuis. Si quelqu'un le menace, demandez-lui comment il tient le coup, et demandez-lui directement s'il pense à se faire du mal.
+
+Ne payez pas, n'envoyez plus rien et n'effacez rien. Ne répondez pas à cette personne et ne l'affrontez pas, même si vous la connaissez. Gardez les pseudos et les messages, mais ne capturez, ne copiez, ne transférez et ne montrez jamais à personne une image sexuelle.
+
+Si c'est un inconnu, bloquez et signalez le compte. Si c'est peut-être quelqu'un que vous connaissez, ne le bloquez pas encore : cela peut aggraver les choses.[^4] Dans les deux cas, contactez aujourd'hui la police ou un service de protection de l'enfance. Si en parler à la police ou à la famille peut mettre votre enfant en danger, commencez par un médecin, un enseignant, un autre adulte de confiance ou une ligne d'écoute. Notre article sur [le harcèlement et les menaces en ligne](/articles/child-cyberbullied-what-to-do) détaille chaque étape.
 
 Si quelqu'un est en danger immédiat, appelez tout de suite le numéro d'urgence local. Cherchez une ligne d'écoute gratuite sur [Find A Helpline](https://findahelpline.com). S'il n'y en a pas pour votre pays, adressez-vous à un médecin, à un hôpital ou à un adulte de confiance.
 

@@ -20,7 +20,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 33f0fbdd0de63594
+  sourceHash: 5a2cd0a1cdaeb808
 draft: true
 draftReason: "Rewritten mental-health piece (body image). Publish after a human or owner review of the English source and of each translation (AGENTS.md publishing rule for health pieces)."
 aliases:
@@ -30,7 +30,7 @@ legacy:
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-lestime-de-soi-chez-les-enfants/
 ---
 
-Las redes sociales pueden influir en cómo los niños y adolescentes se sienten con su cuerpo, sobre todo por la comparación con fotos retocadas y con filtros. No afectan a todos los niños por igual. Puedes ayudar ordenando su contenido juntos, hablando de cómo se fabrican las imágenes y elogiando lo que hace tu hijo más que su aspecto.[^1][^2]
+Las redes sociales pueden influir en cómo los niños y adolescentes se sienten con su cuerpo, a menudo por la comparación con fotos retocadas y con filtros. No afectan a todos los niños por igual. Puedes ayudar ordenando su contenido juntos, hablando de cómo se fabrican las imágenes y elogiando lo que hace tu hijo más que su aspecto.[^1][^2]
 
 ## Lo esencial
 
@@ -53,8 +53,10 @@ El efecto depende del niño. Un adolescente que sigue a sus amigos, sus aficione
 
 Muchas imágenes en internet están retocadas, filtradas, posadas o elegidas entre muchas tomas. Algunas muestran productos que a la persona le pagan por promocionar. Los niños necesitan saberlo, con palabras sencillas, desde pequeños.
 
+Sáltate los dos juegos siguientes si tu hijo ya está descontento con su aspecto o ha cambiado su forma de comer.
+
 - Miren juntos algunas publicaciones y jueguen a "encuentra el retoque": luz cambiada, fondo ordenado, ángulo perfecto.
-- Enseña un filtro en tu propia cara o en la foto de un objeto. Sáltate estos dos juegos si tu hijo ya está descontento con su aspecto o ha cambiado su forma de comer.
+- Enseña un filtro en tu propia cara o en la foto de un objeto.
 - Pregunta: "¿Quién hizo esta imagen? ¿Por qué la publicaron? ¿Qué quieren que sienta o que compre?"
 
 ## ¿Cómo ordenar el contenido juntos en 10 minutos?
@@ -67,7 +69,7 @@ Siéntense uno al lado del otro y recorre el contenido de tu hijo con él, no po
 4. Usen "no me interesa" en las publicaciones centradas en la apariencia, para que la app muestre menos.
 5. Si la app lo permite, oculten el número de "me gusta" durante una semana y vean qué cambia.
 
-Si encuentran publicaciones sobre dietas extremas o sobre hacerse daño, mantén la calma y no le eches la culpa a tu hijo. Pregúntale con cariño cómo está, y directamente si está pensando en hacerse daño. Si es así, o si estás preocupado, busca ayuda hoy y quédate con él. Si no, habla igualmente pronto con un médico. Después, denuncia las publicaciones.
+Si encuentran publicaciones sobre dietas extremas o sobre hacerse daño, mantén la calma y no le eches la culpa a tu hijo. Pregúntale con cariño cómo está, y directamente si está pensando en hacerse daño. Si es así, o si estás preocupado, busca ayuda hoy y quédate con él. Si no, habla igualmente pronto con un médico. Después, denuncia las publicaciones. Si hay imágenes sexuales, no las abras, no las copies ni las envíes.
 
 Tu adolescente sigue siendo dueño de su cuenta. Tú estás para ayudar, no para inspeccionar. Para saber más sobre el equilibrio, lee nuestro artículo sobre [las redes sociales y las amistades adolescentes](/articles/social-media-and-teen-friendships).
 
@@ -91,7 +93,9 @@ Para encontrar las palabras, mira nuestro curso [Palabras que abren puertas](/co
 
 ## Cuándo pedir ayuda
 
-**Si tu hijo se desmaya, o rechaza toda comida o toda bebida, ve ahora a urgencias. Si adelgaza rápido o no come casi nada, acude a un médico ese mismo día.**[^4] Mientras tanto, no obligues a tu hijo a comer por la fuerza, ni lo amenaces ni lo castigues por la comida.[^6]
+**Si tu hijo se desmaya, o rechaza toda comida o toda bebida, ve ahora a urgencias. Si adelgaza rápido o no come casi nada, acude a un médico ese mismo día.**[^4]
+
+No obligues a tu hijo a comer por la fuerza,[^6] y no lo culpes, amenaces ni castigues por la comida.
 
 Los problemas con la comida pueden afectar a niños de cualquier talla, chicas y chicos. No esperes a que un niño parezca delgado.[^5]
 

@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 5dcbb3900b4b547e
+  sourceHash: 871261d6e8c43d24
 draft: true
 draftReason: Rewritten safety piece (bullying, sextortion, self-harm signpost; TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 aliases:
@@ -66,7 +66,7 @@ Estas señales pueden tener otras causas. Un amable "Te noto un poco decaído ú
 
 1. **Escucha y dale las gracias por contártelo.** Habla a solas con tu hijo. Dile con claridad que no es culpa suya. Si sientes rabia, sal un minuto de la habitación: nunca le grites, le pegues ni lo avergüences por lo que pasó.
 2. **Pregúntale cómo lo está llevando.** Si habla de hacerse daño o de no querer vivir, busca ayuda hoy y quédate con él.
-3. **No le quites el móvil como castigo.** Puede aislarlo de los amigos que lo apoyan. Si alguien lo está amenazando, miren juntos las amenazas, sobre todo esta noche: tu hijo sostiene el móvil y te las enseña. No pidas ver una imagen sexual ni registres sus otros mensajes.
+3. **No le quites el móvil como castigo.** Puede aislarlo de los amigos que lo apoyan. Si alguien lo está amenazando, miren juntos las amenazas, sobre todo esta noche: tu hijo sostiene el móvil y te las enseña. No pidas ver una imagen sexual ni registres sus otros mensajes. Si hay imágenes sexuales, no las abras, no las copies ni las envíes.
 4. **Guarda las pruebas.** Haz capturas que muestren mensajes, nombres de usuario, fechas y horas. Guárdalas en un lugar seguro. **Excepción: nunca captures, copies, reenvíes ni muestres a nadie una imagen sexual de un menor, aunque sea falsa o esté hecha con IA.** Eso difunde la imagen y puede ser delito, incluso para un padre o una madre.[^6] Anota los nombres de usuario, las fechas y las amenazas, deja los mensajes donde están y pregunta a la policía o a un servicio de protección de menores qué hacer.
 5. **No respondas ni te vengues.** Contestar suele empeorar las cosas.
 6. **Bloquea y denuncia** cuando las pruebas estén a salvo. Usa las herramientas de denuncia de la app o del juego. Nuestro artículo sobre [control parental y ajustes de seguridad](/articles/parental-controls-and-trust) muestra dónde encontrarlas.
@@ -88,14 +88,14 @@ En internet, algunas personas se hacen pasar por otras para engañar a los niño
 
 Dile a tu hijo, antes de que pase nada: "Si alguna vez alguien te amenaza por internet, ven a contármelo. No te vas a meter en un lío, hayas enviado lo que hayas enviado." Si ocurre:
 
-1. **Quédate con tu hijo.** Dile: "No es culpa tuya y lo vamos a resolver juntos." Pregúntale cómo lo está llevando, y pregúntale directamente si está pensando en hacerse daño. El miedo y la vergüenza pueden hacer creer a un menor que no hay salida.[^10] Por eso, díselo en voz alta: "Esto tiene salida y yo me quedo contigo." Si lo menciona, o si estás preocupado, busca ayuda hoy y no lo dejes solo.
+1. **Quédate con tu hijo.** Dile: "No es culpa tuya y lo vamos a resolver juntos." Pregúntale cómo lo está llevando, y pregúntale directamente si está pensando en hacerse daño. El miedo y la vergüenza pueden hacer creer a un menor que no hay salida.[^10] Por eso, díselo en voz alta: "Esto tiene salida y yo me quedo contigo." Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy y quédate con él. Haz lo mismo si estás preocupado.
 2. **No pagues** ni envíes nada más, aunque tu hijo ya lo haya hecho. Pagar rara vez detiene las amenazas.[^3]
 3. **No copies la imagen.** Nada de capturas ni reenvíos, y no la muestres al colegio ni a la familia, aunque sea falsa o esté hecha con IA. Anota mejor los nombres de usuario, las fechas y las amenazas.
 4. **No borres** los mensajes ni la cuenta. Déjalos como prueba.[^9]
 5. **Si es un desconocido, bloquea y denuncia** la cuenta en la plataforma, y denúnciala a la policía o a un servicio de protección de menores. Si puede ser alguien que conoces, o si eso puede poner en peligro a tu hijo, lee lo que sigue antes de hacer nada.
 6. **Pide la retirada.** El servicio Take It Down, del National Center for Missing & Exploited Children (Estados Unidos), es gratuito y puede ayudar a frenar la difusión, en las plataformas participantes, de imágenes íntimas tomadas antes de los 18 años. Tu hijo no tiene que dar su nombre y la imagen se queda en su dispositivo.[^4] Nunca descargues la imagen ni pidas que te la envíen para usar este servicio.
 
-**¿Es alguien que conoces, quizá un familiar?** No te enfrentes a esa persona ni la avises. No respondas ni bloquees todavía su cuenta: podría darse cuenta de que lo sabes.[^11] Mantén a tu hijo lejos de ella sin decirle a esa persona por qué, y contacta hoy con la policía o con un servicio de protección de menores. Si vive con ustedes, lee antes el apartado siguiente.
+**¿Es alguien que conoces, quizá un familiar?** No te enfrentes a esa persona ni la avises. No respondas ni bloquees todavía su cuenta: bloquearla de inmediato puede empeorar las cosas.[^11] Mantén a tu hijo lejos de ella sin decirle a esa persona por qué, y contacta hoy con la policía o con un servicio de protección de menores. Si vive con ustedes, lee antes el apartado siguiente.
 
 ## ¿Y si contarlo no es seguro?
 
@@ -106,7 +106,7 @@ En algunas familias y lugares, contarlo a los parientes, al colegio o a la polic
 - **Lo privado sigue siendo privado.** Puedes pedir ayuda sin decir si a tu hijo le gustan los chicos o las chicas, ni que en la imagen aparecen dos chicos o dos chicas. Pero si aparece un adulto, o si alguien obligó a tu hijo, dilo.
 - **Si alguien de casa puede hacer daño a tu hijo,** no dejes que vea lo que has descubierto. Lleva primero a tu hijo a un lugar seguro y pide ayuda desde un teléfono que esa persona no pueda revisar.[^12]
 
-**¿Eres tú a quien le está pasando esto?** No es culpa tuya, hayas enviado lo que hayas enviado. Esto tiene salida. **Si piensas en hacerte daño o no quieres vivir, díselo ahora a alguien y quédate con esa persona, o llama al número de emergencias de tu país.**
+**¿Eres tú a quien le está pasando esto?** No es culpa tuya, hayas enviado lo que hayas enviado. Esto tiene salida. **Si piensas en hacerte daño o no quieres vivir, díselo ahora a alguien con quien te sientas a salvo y quédate con esa persona, o llama al número de emergencias de tu país.**
 
 No pagues, no envíes nada más, no borres nada y no le enseñes la imagen a nadie, ni siquiera para pedir ayuda. Cuéntaselo hoy a un adulto con quien te sientas a salvo: un médico, un profesor o una línea de ayuda gratuita en [Find A Helpline](https://findahelpline.com). Si tu casa no es segura, elige a alguien de fuera. Si el primero no te ayuda, cuéntaselo a otro.
 

@@ -21,7 +21,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 5dcbb3900b4b547e
+  sourceHash: 871261d6e8c43d24
 draft: true
 draftReason: Rewritten safety piece (bullying, sextortion, self-harm signpost; TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 aliases:
@@ -68,7 +68,7 @@ Ces signes peuvent avoir d'autres causes. Un simple « Tu as l'air un peu trist
 
 1. **Écoutez-le et remerciez-le de vous en parler.** Parlez seul à seul avec lui. Dites clairement que ce n'est pas sa faute. Si la colère monte, sortez une minute de la pièce : ne criez jamais sur un enfant, ne le frappez pas et ne lui faites pas honte pour ce qui s'est passé.
 2. **Demandez-lui comment il tient le coup.** S'il parle de se faire du mal ou de ne plus vouloir vivre, demandez de l'aide aujourd'hui et restez avec lui.
-3. **Ne confisquez pas le téléphone pour le punir.** Cela peut le couper des amis qui le soutiennent. Si quelqu'un le menace, regardez les menaces ensemble, surtout ce soir : c'est votre enfant qui tient le téléphone et vous les montre. Ne demandez pas à voir une image sexuelle et ne fouillez pas ses autres messages.
+3. **Ne confisquez pas le téléphone pour le punir.** Cela peut le couper des amis qui le soutiennent. Si quelqu'un le menace, regardez les menaces ensemble, surtout ce soir : c'est votre enfant qui tient le téléphone et vous les montre. Ne demandez pas à voir une image sexuelle et ne fouillez pas ses autres messages. S'il y a des images sexuelles, ne les ouvrez pas, ne les copiez pas et ne les envoyez pas.
 4. **Gardez les preuves.** Faites des captures d'écran qui montrent les messages, les pseudos, les dates et les heures. Rangez-les en lieu sûr. **Exception : ne capturez, ne copiez, ne transférez et ne montrez jamais à personne une image sexuelle d'un enfant, même fausse ou créée par une IA.** Cela diffuse l'image et peut être un délit, même pour un parent.[^6] Notez les pseudos, les dates et les menaces, laissez les messages où ils sont, et demandez à la police ou à un service de protection de l'enfance ce qu'il faut faire.
 5. **Ne répondez pas, ne ripostez pas.** Répondre aggrave généralement les choses.
 6. **Bloquez et signalez,** une fois les preuves à l'abri. Utilisez les outils de signalement de l'appli ou du jeu. Notre article sur [le contrôle parental et les réglages de sécurité](/articles/parental-controls-and-trust) montre où les trouver.
@@ -90,14 +90,14 @@ En ligne, certaines personnes se font passer pour quelqu'un d'autre afin de pié
 
 Dites à votre enfant, avant que quoi que ce soit n'arrive : « Si un jour quelqu'un te menace en ligne, viens me voir. Tu n'auras pas d'ennuis, quoi que tu aies envoyé. » Si cela arrive :
 
-1. **Restez avec votre enfant.** Dites-lui : « Ce n'est pas ta faute, et nous allons régler ça ensemble. » Demandez-lui comment il tient le coup, et demandez-lui directement s'il pense à se faire du mal. La peur et la honte peuvent faire croire à un enfant qu'il n'y a pas d'issue.[^10] Alors dites-le à voix haute : « Il y a une issue, et je reste avec toi. » S'il en parle, ou si vous êtes inquiet, demandez de l'aide aujourd'hui et ne le laissez pas seul.
+1. **Restez avec votre enfant.** Dites-lui : « Ce n'est pas ta faute, et nous allons régler ça ensemble. » Demandez-lui comment il tient le coup, et demandez-lui directement s'il pense à se faire du mal. La peur et la honte peuvent faire croire à un enfant qu'il n'y a pas d'issue.[^10] Alors dites-le à voix haute : « Il y a une issue, et je reste avec toi. » Si votre enfant parle de se faire du mal ou de ne plus vouloir vivre, demandez de l'aide aujourd'hui et restez avec lui. Faites de même si vous êtes inquiet.
 2. **Ne payez pas** et n'envoyez plus rien, même si votre enfant l'a déjà fait. Payer arrête rarement les menaces.[^3]
 3. **Ne copiez pas l'image.** Pas de capture d'écran, pas de transfert, ne la montrez ni à l'école ni à la famille, même si elle est fausse ou créée par une IA. Notez plutôt les pseudos, les dates et les menaces.
 4. **N'effacez pas** les messages ni le compte. Laissez-les comme preuves.[^9]
 5. **Si c'est un inconnu, bloquez et signalez** le compte sur la plateforme, et signalez-le à la police ou à un service de protection de l'enfance. Si c'est peut-être quelqu'un que vous connaissez, ou si cela peut mettre votre enfant en danger, lisez la suite avant d'agir.
 6. **Demandez le retrait.** Le service Take It Down, géré par le National Center for Missing & Exploited Children (États-Unis), est gratuit et peut aider à empêcher la diffusion, sur les plateformes participantes, d'images intimes prises avant 18 ans. Votre enfant n'a pas à donner son nom, et l'image reste sur son appareil.[^4] Ne téléchargez jamais l'image, et ne demandez à personne de vous l'envoyer, pour utiliser ce service.
 
-**C'est quelqu'un que vous connaissez, voire un proche ?** Ne l'affrontez pas et ne le prévenez pas. Ne répondez pas et ne bloquez pas encore son compte : il pourrait comprendre que vous savez.[^11] Tenez votre enfant loin de lui sans lui dire pourquoi, et contactez aujourd'hui la police ou un service de protection de l'enfance. S'il vit avec vous, lisez d'abord la partie suivante.
+**C'est quelqu'un que vous connaissez, voire un proche ?** Ne l'affrontez pas et ne le prévenez pas. Ne répondez pas et ne bloquez pas encore son compte : bloquer tout de suite peut aggraver les choses.[^11] Tenez votre enfant loin de cette personne, sans dire pourquoi à celle-ci, et contactez aujourd'hui la police ou un service de protection de l'enfance. S'il vit avec vous, lisez d'abord la partie suivante.
 
 ## Et si en parler est dangereux ?
 
@@ -108,7 +108,7 @@ Dans certaines familles et certains milieux, en parler aux proches, à l'école 
 - **Gardez privé ce qui est privé.** Vous pouvez demander de l'aide sans dire si votre enfant aime les garçons ou les filles, ni que l'image montre deux garçons ou deux filles. Mais si un adulte y apparaît, ou si quelqu'un a forcé votre enfant, dites-le.
 - **Si quelqu'un à la maison risque de faire du mal à votre enfant,** ne le laissez pas voir ce que vous avez découvert. Mettez d'abord votre enfant en lieu sûr, et appelez à l'aide depuis un téléphone que cette personne ne peut pas consulter.[^12]
 
-**C'est toi, le jeune à qui cela arrive ?** Ce n'est pas ta faute, quoi que tu aies envoyé. Il y a une issue. **Si tu penses à te faire du mal ou si tu ne veux plus vivre, dis-le tout de suite à quelqu'un et reste avec cette personne, ou appelle le numéro d'urgence local.**
+**C'est toi, le jeune à qui cela arrive ?** Ce n'est pas ta faute, quoi que tu aies envoyé. Il y a une issue. **Si tu penses à te faire du mal ou si tu ne veux plus vivre, dis-le tout de suite à quelqu'un avec qui tu te sens en sécurité et reste avec cette personne, ou appelle le numéro d'urgence local.**
 
 Ne paie pas, n'envoie plus rien, n'efface rien et ne montre l'image à personne, même pour demander de l'aide. Parles-en aujourd'hui à un adulte avec qui tu te sens en sécurité : un médecin, un enseignant, ou une ligne d'écoute gratuite sur [Find A Helpline](https://findahelpline.com). Si ta maison n'est pas sûre, choisis quelqu'un d'extérieur. Si le premier ne t'aide pas, parles-en à un autre.
 

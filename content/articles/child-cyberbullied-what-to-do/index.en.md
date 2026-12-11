@@ -65,7 +65,7 @@ These signs can have other causes too. A gentle "You've seemed a bit down lately
 
 1. **Listen and thank them for telling you.** Talk alone with your child. Say clearly that it is not their fault. If you feel angry, step out for a minute: never shout at, hit or shame a child over what happened.
 2. **Ask how they are coping.** If they talk about hurting themselves or not wanting to be alive, get help today and stay with them.
-3. **Do not take the phone away as a punishment.** It can cut them off from friends who support them. If someone is threatening them, look at the threats together, especially tonight: your child holds the phone and shows you. Do not ask to see a sexual image, and do not search their other messages.
+3. **Do not take the phone away as a punishment.** It can cut them off from friends who support them. If someone is threatening them, look at the threats together, especially tonight: your child holds the phone and shows you. Do not ask to see a sexual image, and do not search their other messages. If there are sexual pictures, don't open, copy or send them.
 4. **Save the evidence.** Take screenshots that show messages, usernames, dates and times. Store them somewhere safe. **Exception: never screenshot, copy, forward or show anyone a sexual image of a child, even a fake or AI-made one.** It spreads the image and can be a crime, even for a parent.[^6] Note usernames, dates and threats, leave the messages where they are, and ask the police or a child-protection service what to do.
 5. **Do not reply or hit back.** Answering usually makes things worse.
 6. **Block and report,** once the evidence is safe. Use the reporting tools in the app or game. Our article on [parental controls and online safety settings](/articles/parental-controls-and-trust) shows where to find them.
@@ -87,14 +87,14 @@ Some people online pretend to be someone else in order to trick or harm children
 
 Tell your child, before anything happens: "If someone ever threatens you online, come to me. You will not be in trouble, whatever you sent." If it happens:
 
-1. **Stay with your child.** Say: "This is not your fault, and we will sort it out together." Ask how they are coping, and ask directly whether they are thinking of hurting themselves. Fear and shame can make a child feel there is no way out.[^10] So say it aloud: "There is a way out, and I'm staying with you." If they mention it, or you are worried, get help today and do not leave them alone.
+1. **Stay with your child.** Say: "This is not your fault, and we will sort it out together." Ask how they are coping, and ask directly whether they are thinking of hurting themselves. Fear and shame can make a child feel there is no way out.[^10] So say it aloud: "There is a way out, and I'm staying with you." If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them. Do the same if you are worried.
 2. **Do not pay** and do not send anything more, even if your child already has. Paying rarely stops the threats.[^3]
 3. **Do not copy the image.** No screenshots, no forwarding, no showing it to the school or family, even if it is fake or made with AI. Write down the usernames, dates and threats instead.
 4. **Do not delete** the messages or the account. Leave them as evidence.[^9]
 5. **If it is a stranger, block and report** the account on the platform, and report it to the police or a child-protection service. If it may be someone you know, or if this could put your child in danger, read on before you do anything.
 6. **Ask for removal.** The Take It Down service, run by the US National Center for Missing & Exploited Children, is free and can help stop nude or sexual images taken before age 18 from being shared on participating platforms. Your child does not have to give a name, and the image stays on their device.[^4] Never download the picture, or ask anyone to send it, to use this service.
 
-**Is it someone you know, even a relative?** Do not confront or warn them. Do not reply, and do not block their account yet: it could show them that you know.[^11] Keep your child away from them without telling them why, and contact the police or a child-protection service today. If they live with you, read the next section first.
+**Is it someone you know, even a relative?** Do not confront or warn them. Do not reply, and do not block their account yet: blocking straight away can make things worse.[^11] Keep your child away from that person, without telling the person why, and contact the police or a child-protection service today. If they live with you, read the next section first.
 
 ## What if telling someone is not safe?
 
@@ -105,7 +105,7 @@ In some families and places, telling relatives, the school or the police can put
 - **Keep private what is private.** You can ask for help without saying whether your child likes boys or girls, or that the picture shows two boys or two girls. But if an adult is in it, or someone forced your child, say so.
 - **If someone at home may hurt your child,** do not let them see what you found. Get your child to a safe place first, and call for help from a phone they cannot check.[^12]
 
-**Are you the young person this is happening to?** It is not your fault, whatever you sent. There is a way out of this. **If you think about hurting yourself or not wanting to be alive, tell someone now and stay with them, or call your local emergency number.**
+**Are you the young person this is happening to?** It is not your fault, whatever you sent. There is a way out of this. **If you think about hurting yourself or not wanting to be alive, tell someone you feel safe with now and stay with them, or call your local emergency number.**
 
 Do not pay, do not send more, do not delete anything, and do not show the picture to anyone, even to get help. Today, tell an adult you feel safe with: a doctor, a teacher, or a free helpline at [Find A Helpline](https://findahelpline.com). If home is not safe, choose someone outside it. If the first one doesn't help, tell another.
 

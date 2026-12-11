@@ -20,7 +20,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 33f0fbdd0de63594
+  sourceHash: 5a2cd0a1cdaeb808
 draft: true
 draftReason: "Rewritten mental-health piece (body image). Publish after a human or owner review of the English source and of each translation (AGENTS.md publishing rule for health pieces)."
 aliases:
@@ -30,7 +30,7 @@ legacy:
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-lestime-de-soi-chez-les-enfants/
 ---
 
-Les réseaux sociaux peuvent influencer la façon dont les enfants et les ados perçoivent leur corps, surtout à travers la comparaison avec des photos retouchées et filtrées. Ils n'agissent pas de la même façon sur tous les enfants. Vous pouvez aider en faisant le tri dans leur fil ensemble, en parlant de la façon dont les images sont fabriquées, et en complimentant ce que fait votre enfant plutôt que son apparence.[^1][^2]
+Les réseaux sociaux peuvent influencer la façon dont les enfants et les ados perçoivent leur corps, souvent à travers la comparaison avec des photos retouchées et filtrées. Ils n'agissent pas de la même façon sur tous les enfants. Vous pouvez aider en faisant le tri dans leur fil ensemble, en parlant de la façon dont les images sont fabriquées, et en complimentant ce que fait votre enfant plutôt que son apparence.[^1][^2]
 
 ## À retenir
 
@@ -53,8 +53,10 @@ L'effet dépend de l'enfant. Un ado qui suit ses amis, ses passions et des compt
 
 Beaucoup d'images en ligne sont retouchées, filtrées, posées, ou choisies parmi de nombreuses prises. Certaines montrent des produits que la personne est payée pour promouvoir. Les enfants ont besoin de le savoir, avec des mots simples, dès le plus jeune âge.
 
+Laissez de côté les deux jeux ci-dessous si votre enfant est déjà malheureux de son apparence ou si sa façon de manger a changé.
+
 - Regardez quelques publications ensemble et jouez à « trouve la retouche » : lumière modifiée, décor rangé, angle parfait.
-- Montrez un filtre sur votre propre visage ou sur la photo d'un objet. Évitez ces deux jeux si votre enfant est déjà malheureux de son apparence ou si sa façon de manger a changé.
+- Montrez un filtre sur votre propre visage ou sur la photo d'un objet.
 - Demandez : « Qui a fait cette image ? Pourquoi l'a-t-on publiée ? Qu'est-ce qu'on veut me faire ressentir ou acheter ? »
 
 ## Comment faire le tri dans le fil ensemble en 10 minutes ?
@@ -67,7 +69,7 @@ Asseyez-vous côte à côte et parcourez le fil de votre enfant avec lui, pas à
 4. Utilisez « pas intéressé » sur les publications centrées sur l'apparence, pour que l'appli en montre moins.
 5. Si l'appli le permet, masquez le nombre de « j'aime » pendant une semaine et voyez ce que ça change.
 
-Si vous tombez sur des publications qui parlent de régimes extrêmes ou de se faire du mal, restez calme et ne faites pas de reproches à votre enfant. Demandez-lui doucement comment il va, et directement s'il pense à se faire du mal. Si c'est le cas, ou si vous êtes inquiet, demandez de l'aide aujourd'hui et restez avec lui. Sinon, parlez-en quand même vite à un médecin. Signalez ensuite les publications.
+Si vous tombez sur des publications qui parlent de régimes extrêmes ou de se faire du mal, restez calme et ne faites pas de reproches à votre enfant. Demandez-lui doucement comment il va, et directement s'il pense à se faire du mal. Si c'est le cas, ou si vous êtes inquiet, demandez de l'aide aujourd'hui et restez avec lui. Sinon, parlez-en quand même vite à un médecin. Signalez ensuite les publications. S'il y a des images sexuelles, ne les ouvrez pas, ne les copiez pas et ne les envoyez pas.
 
 Votre ado reste maître de son compte. Vous êtes là pour aider, pas pour inspecter. Pour en savoir plus sur l'équilibre, lisez notre article sur [les réseaux sociaux et les amitiés des ados](/articles/social-media-and-teen-friendships).
 
@@ -91,7 +93,9 @@ Pour trouver les mots, découvrez notre cours [Des mots qui ouvrent des portes](
 
 ## Quand demander de l'aide
 
-**Si votre enfant s'évanouit, ou refuse toute nourriture ou toute boisson, allez tout de suite aux urgences. S'il maigrit vite ou ne mange presque rien, consultez un médecin le jour même.**[^4] En attendant, ne forcez pas votre enfant à manger, ne le menacez pas et ne le punissez pas à cause de la nourriture.[^6]
+**Si votre enfant s'évanouit, ou refuse toute nourriture ou toute boisson, allez tout de suite aux urgences. S'il maigrit vite ou ne mange presque rien, consultez un médecin le jour même.**[^4]
+
+Ne nourrissez pas votre enfant de force.[^6] Ne lui faites pas de reproches, ne le menacez pas et ne le punissez pas à cause de la nourriture.
 
 Les problèmes alimentaires peuvent toucher des enfants de toute corpulence, filles et garçons. N'attendez pas qu'un enfant ait l'air maigre.[^5]
 

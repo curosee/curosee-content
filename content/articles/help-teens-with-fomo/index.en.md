@@ -39,8 +39,6 @@ FOMO, or "fear of missing out", is the worry that others are having fun or makin
 
 ## Key takeaways
 
-- FOMO is a common feeling, not a disorder: it is the urge to stay connected so you do not miss out.
-- App features such as streaks, read receipts and badges reward checking often, which can feed FOMO.
 - Turning off most notifications is a simple first step that does not cut your teen off from friends.
 - Agreeing on reply times with friends can take away some of the pressure to answer at once.
 - Parents feel FOMO too, and showing your own offline habits may help more than a lecture.
@@ -49,7 +47,7 @@ FOMO, or "fear of missing out", is the worry that others are having fun or makin
 
 Researchers describe FOMO as a pervasive worry that others might be having rewarding experiences without you, together with a strong desire to stay continually connected with what they are doing.[^1] That 2013 work, carried out with adults and young adults, also created the first questionnaire to measure it.
 
-FOMO is not all bad. Online contact helps many young people keep friendships alive, especially when friends live far away or when a child feels isolated where they live. The problem starts when the pressure to keep up takes over sleep, mood or time with people face to face.
+The problem starts when the pressure to keep up takes over sleep, mood or time with people face to face.
 
 ## Why do apps make FOMO louder?
 
@@ -59,8 +57,6 @@ Many apps include features that reward checking often:
 - **Read receipts** and "seen" ticks show when a message has been read, which creates pressure to reply at once.
 - **Badges and red dots** signal that something new is waiting.
 - **Endless feeds and stories that disappear** make it feel as if you must look now or miss it forever.
-
-Seeing other people's best moments can also make your own life feel less exciting, even though everyone shares their highlights.
 
 ## How can we turn down the noise?
 
@@ -72,7 +68,7 @@ Try these five settings. Most take only a few minutes to change:
 4. **Home screen tidy-up:** move social apps off the first screen, so opening them becomes a choice, not a reflex.
 5. **Badges off,** so red dots stop calling for attention.
 
-Can cutting back help? A small study of 143 university students found that limiting social media to about 10 minutes per app per day for three weeks reduced loneliness and low mood compared with a group who used it as usual.[^2] It was a small study of students, not children, so treat it as a hint rather than proof. Interestingly, both groups felt less anxious and less FOMO, perhaps simply because they were paying attention to their use.
+Can cutting back help? A small study of 143 university students found that limiting social media to about 10 minutes per app per day for three weeks reduced loneliness and low mood compared with a group who used it as usual.[^2] Treat it as a hint rather than proof. Interestingly, both groups felt less anxious and less FOMO, perhaps simply because they were paying attention to their use.
 
 If your teen wants a challenge, our [detox challenge tool](/tools/detox-challenge) helps plan a short break together.
 
@@ -92,11 +88,10 @@ One exception, at any hour: if a friend talks about hurting themselves, your tee
 
 ## Do parents feel FOMO too?
 
-Yes. Work messages, family groups and the news can pull adults back to the phone just as strongly. Children notice what we do more than what we say.
+Yes. Work messages, family groups and the news can pull adults back to the phone just as strongly.
 
 - Put your own phone away at meals and in the evening, and say why: "I'm putting my phone down so I can be here."
 - Tell your teen when you are taking a break, and how it felt.
-- Share a time you missed something and it turned out fine.
 
 If worry or low mood seems to go beyond FOMO, our article on [screens, anxiety and low mood](/articles/screens-anxiety-and-low-mood) explains what helps and when to get support. Our article on [screens and self-esteem](/articles/social-media-and-body-image) looks at comparison and confidence.
 

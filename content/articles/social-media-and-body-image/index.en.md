@@ -29,7 +29,7 @@ legacy:
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-lestime-de-soi-chez-les-enfants/
 ---
 
-Social media can affect how children and teens feel about their bodies, mostly through comparison with edited and filtered pictures. It does not affect every child in the same way. You can help by cleaning up their feed together, talking about how pictures are made, and praising what your child does rather than how they look.[^1][^2]
+Social media can affect how children and teens feel about their bodies, often through comparison with edited and filtered pictures. It does not affect every child in the same way. You can help by cleaning up their feed together, talking about how pictures are made, and praising what your child does rather than how they look.[^1][^2]
 
 ## Key takeaways
 
@@ -52,8 +52,10 @@ The effect depends on the child. A teen who follows friends, hobbies and funny a
 
 Many pictures online are edited, filtered, posed or taken many times before one is chosen. Some show products the person is paid to promote. Children need to know this, in plain words, from an early age.
 
+Skip the two games below if your child is already unhappy with how they look or their eating has changed.
+
 - Look at a few posts together and play "spot the edit": changed light, a tidied background, a perfect angle.
-- Show a filter on your own face or on a photo of an object. Skip both games if your child is already unhappy with how they look or their eating has changed.
+- Show a filter on your own face or on a photo of an object.
 - Ask: "Who made this picture? Why did they post it? What do they want me to feel or buy?"
 
 ## How can you clean the feed together in 10 minutes?
@@ -66,7 +68,7 @@ Sit side by side and go through your child's feed with them, not for them. This 
 4. Use "not interested" on posts that push appearance, so the app shows fewer of them.
 5. If the app allows it, hide like counts for a week and see how it feels.
 
-If you come across posts about extreme dieting or self-harm, stay calm and do not blame your child. Ask gently how they are, and ask directly whether they are thinking of hurting themselves. If they are, or you are worried, get help today and stay with them. If not, still talk to a doctor soon. Then report the posts.
+If you come across posts about extreme dieting or self-harm, stay calm and do not blame your child. Ask gently how they are, and ask directly whether they are thinking of hurting themselves. If they are, or you are worried, get help today and stay with them. If not, still talk to a doctor soon. Then report the posts. If there are sexual pictures, don't open, copy or send them.
 
 Your teen stays in charge of their account. You are a helper, not an inspector. For more on balance, read our article on [social media and teen friendships](/articles/social-media-and-teen-friendships).
 
@@ -90,7 +92,9 @@ For help finding the words, see our course [Words That Open Doors](/courses/word
 
 ## When to get help
 
-**If your child faints, or refuses all food or all drink, go to a hospital emergency department now. If they are losing weight fast or eating almost nothing, see a doctor the same day.**[^4] Meanwhile, do not force-feed, threaten or punish your child over food.[^6]
+**If your child faints, or refuses all food or all drink, go to a hospital emergency department now. If they are losing weight fast or eating almost nothing, see a doctor the same day.**[^4]
+
+Do not force-feed your child,[^6] and do not blame, threaten or punish them over food.
 
 Eating problems can affect children of any size, girls and boys. You do not need to wait until a child looks thin.[^5]
 

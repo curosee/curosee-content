@@ -94,7 +94,7 @@ Add these rules to your family plan with our [media plan tool](/tools/media-plan
 
 ## When to get help
 
-**If your child hits, threatens or breaks things when gaming stops, make everyone safe first, then ask for help.** Do not hit back.[^7] If you feel close to hurting your child yourself, make sure they are safe, step into another room and call someone you trust. If the change is sudden, ask gently whether someone is bullying or hurting them.
+**If your child hits, threatens or breaks things when gaming stops, make everyone safe first, then ask for help.** Do not hit back.[^7] If you feel close to hurting your child yourself, make sure they are safe, step into another room and call someone you trust. If this behaviour is new or sudden, ask gently whether someone is bullying or hurting them.
 
 If someone they met in a game threatens them, or asks for photos, secrets or money, [read what to do now](/articles/child-cyberbullied-what-to-do).
 

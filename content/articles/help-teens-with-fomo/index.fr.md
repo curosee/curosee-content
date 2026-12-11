@@ -20,7 +20,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 9ac8e633c5c9369e
+  sourceHash: 519625c6a8c73dc8
 draft: false
 aliases:
   - /articles/%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%88%d8%a7%d8%b5%d9%84-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9
@@ -42,8 +42,6 @@ Le FOMO, de l'anglais « fear of missing out » (la peur de rater quelque chos
 
 ## À retenir
 
-- Le FOMO est un ressenti courant, pas un trouble : c'est l'envie de rester connecté pour ne rien rater.
-- Les séries de jours, les accusés de lecture et les pastilles récompensent le fait de vérifier souvent, ce qui peut nourrir le FOMO.
 - Couper la plupart des notifications est un premier pas simple qui n'isole pas votre ado de ses amis.
 - Se mettre d'accord sur des horaires de réponse entre amis peut enlever une partie de la pression.
 - Les parents ressentent aussi le FOMO, et montrer vos propres habitudes hors ligne aide peut-être plus qu'un sermon.
@@ -52,7 +50,7 @@ Le FOMO, de l'anglais « fear of missing out » (la peur de rater quelque chos
 
 Les chercheurs décrivent le FOMO comme une inquiétude diffuse que d'autres vivent peut-être des moments agréables sans vous, avec un fort désir de rester connecté en permanence à ce qu'ils font.[^1] Ce travail de 2013, mené auprès d'adultes et de jeunes adultes, a aussi créé le premier questionnaire pour le mesurer.
 
-Le FOMO n'a pas que des inconvénients. Le contact en ligne aide beaucoup de jeunes à entretenir leurs amitiés, surtout quand les amis vivent loin ou quand un enfant se sent isolé là où il vit. Le problème commence quand la pression de suivre empiète sur le sommeil, l'humeur ou le temps passé ensemble en vrai.
+Le problème commence quand la pression de suivre empiète sur le sommeil, l'humeur ou le temps passé ensemble en vrai.
 
 ## Pourquoi les applis amplifient-elles le FOMO ?
 
@@ -62,8 +60,6 @@ Beaucoup d'applis ont des fonctions qui récompensent le fait de vérifier souve
 - **Les accusés de lecture** et les « vu » montrent qu'un message a été lu, ce qui pousse à répondre tout de suite.
 - **Les pastilles et points rouges** signalent que quelque chose de nouveau attend.
 - **Les fils sans fin et les stories éphémères** donnent l'impression qu'il faut regarder maintenant ou rater pour toujours.
-
-Voir les meilleurs moments des autres peut aussi faire paraître sa propre vie moins excitante, alors que chacun ne partage que ses temps forts.
 
 ## Comment baisser le volume ?
 
@@ -75,7 +71,7 @@ Essayez ces cinq réglages. La plupart ne prennent que quelques minutes :
 4. **Écran d'accueil rangé :** déplacez les réseaux sociaux hors du premier écran, pour que les ouvrir devienne un choix, pas un réflexe.
 5. **Pastilles désactivées,** pour que les points rouges cessent d'appeler.
 
-Réduire peut-il aider ? Une petite étude auprès de 143 étudiants a montré que limiter les réseaux sociaux à environ 10 minutes par appli et par jour pendant trois semaines réduisait la solitude et la déprime par rapport à un groupe qui les utilisait comme d'habitude.[^2] C'était une petite étude chez des étudiants, pas des enfants : voyez-y une piste plutôt qu'une preuve. Fait intéressant, les deux groupes ressentaient moins d'anxiété et de FOMO, peut-être simplement parce qu'ils prêtaient attention à leur usage.
+Réduire peut-il aider ? Une petite étude auprès de 143 étudiants a montré que limiter les réseaux sociaux à environ 10 minutes par appli et par jour pendant trois semaines réduisait la solitude et la déprime par rapport à un groupe qui les utilisait comme d'habitude.[^2] Voyez-y une piste plutôt qu'une preuve. Fait intéressant, les deux groupes ressentaient moins d'anxiété et de FOMO, peut-être simplement parce qu'ils prêtaient attention à leur usage.
 
 Si votre ado veut relever un défi, notre [outil de défi détox](/tools/detox-challenge) aide à planifier une courte pause ensemble.
 
@@ -95,11 +91,10 @@ Une exception, à toute heure : si un ami parle de se faire du mal, votre ado d
 
 ## Les parents ressentent-ils aussi le FOMO ?
 
-Oui. Les messages du travail, les groupes de famille et l'actualité peuvent tout autant ramener les adultes vers leur téléphone. Les enfants remarquent ce que nous faisons plus que ce que nous disons.
+Oui. Les messages du travail, les groupes de famille et l'actualité peuvent tout autant ramener les adultes vers leur téléphone.
 
 - Rangez votre téléphone aux repas et le soir, et dites pourquoi : « Je pose mon téléphone pour être vraiment là. »
 - Dites à votre ado quand vous faites une pause, et ce que ça vous a fait.
-- Racontez une fois où vous avez raté quelque chose et où tout s'est bien passé.
 
 Si l'inquiétude ou la déprime semblent aller au-delà du FOMO, notre article sur [les écrans, l'anxiété et la déprime](/articles/screens-anxiety-and-low-mood) explique ce qui aide et quand chercher du soutien. Notre article sur [les écrans et l'estime de soi](/articles/social-media-and-body-image) aborde la comparaison et la confiance en soi.
 

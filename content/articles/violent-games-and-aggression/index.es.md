@@ -21,7 +21,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 9ab1f81aa1fad868
+  sourceHash: 108dcc5422401e19
 draft: true
 draftReason: Rewritten piece on child aggression with a When to get help section (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 aliases:
@@ -38,7 +38,6 @@ Los juegos violentos quizá aumenten un poco la agresividad cotidiana, como empu
 - Los estudios no se ponen de acuerdo: algunos hallan un pequeño aumento de la conducta agresiva y otros ninguno.
 - La agresividad (una conducta que busca herir o molestar) no es lo mismo que la violencia, y muy pocos estudios han examinado si los juegos llevan a una violencia mortal.
 - Muy pocas investigaciones han estudiado a niños menores de 10 años, que son los que más tienden a imitar lo que ven.
-- Antes de prohibir, nosotros empezaríamos por las calificaciones por edad, jugar juntos y hablar después.
 - Si tu hijo hace daño a otros a menudo, mira la situación en su conjunto y pide ayuda. Si alguien está saliendo herido ahora, primero pon a todos a salvo.
 
 ## ¿Qué dicen los estudios?
@@ -49,13 +48,9 @@ Los investigadores llevan décadas discutiéndolo. Estas son las dos posturas.
 - **Ninguna relación.** Un estudio de 2019 con 1004 adolescentes británicos de 14 y 15 años, con el plan de análisis registrado de antemano, no encontró relación entre jugar a juegos violentos y la conducta agresiva descrita por sus padres o cuidadores.[^2]
 - **La opinión profesional.** La Asociación Estadounidense de Psicología (APA, 2020) considera fiable la relación entre juegos violentos y conducta agresiva, y ve en esos juegos un factor de riesgo entre muchos otros. También advierte que culpar a los videojuegos de la violencia, como los tiroteos masivos, "no es científicamente sólido".[^3]
 
-El tiempo total de pantalla es una cuestión distinta del contenido violento. Un estudio estadounidense con casi 12 000 niños de 9 y 10 años encontró que más tiempo de pantalla en total se relacionaba con algo más de problemas de conducta. Las relaciones eran modestas, y los ingresos familiares pesaban más. El estudio no midió el contenido violento.[^4]
-
 ## ¿Qué diferencia hay entre agresividad y violencia?
 
-Los psicólogos llaman "agresividad" a la conducta que busca herir o molestar a alguien, desde un empujón hasta un comentario cruel. La violencia es el extremo, como un daño físico grave. La APA señala que la investigación se ha centrado en la agresividad cotidiana, y que hay muy pocos estudios sobre si los juegos violentos causan violencia mortal.[^3]
-
-Así que, cuando un titular dice que "los juegos vuelven violentos a los niños", la investigación suele haber medido algo más leve y con efectos pequeños.
+Los psicólogos llaman "agresividad" a la conducta que busca herir o molestar a alguien, desde un empujón hasta un comentario cruel. La violencia es el extremo, como un daño físico grave.
 
 ## Los niños pequeños imitan lo que ven. ¿Qué puedo hacer?
 
@@ -79,8 +74,6 @@ Las calificaciones describen el contenido de un juego, no su dificultad. En Euro
 | Desde 12-13 | PEGI 12: violencia más explícita contra personajes de fantasía | Teen (13+): violencia, muy poca sangre |
 | Desde 16-17 | PEGI 16: violencia de aspecto realista | Mature (17+): violencia intensa, sangre y escenas sangrientas |
 | 18 | PEGI 18: violencia extrema | Adults Only (18+) |
-
-Desde junio de 2026, PEGI también mira cómo venden y conectan los juegos nuevos. Da por defecto un 16 a los que venden contenido aleatorio, como las cajas botín, un 12 a las ofertas por tiempo limitado y un 18 a los chats sin forma de bloquear ni denunciar. Algunos juegos anteriores con cajas botín también pasan a 16.[^7]
 
 Los juegos en línea pueden cambiar con el tiempo e incluir contenido creado por otros jugadores, así que comprueba la calificación actual y juega un poco tú. Para saber más sobre juegos, consulta nuestra [guía sobre videojuegos y equilibrio con las pantallas](/articles/when-gaming-becomes-a-problem).
 
@@ -125,19 +118,13 @@ Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy y quéda
 3. Cuando la música se para, todos se quedan quietos como estatuas. El último en quedarse quieto elige el siguiente movimiento.
 4. Terminen con tres respiraciones lentas juntos y luego una actividad tranquila.
 
-El juego brusco con normas claras es una forma divertida de practicar parar cuando se pide.
-
-También pueden dibujar sus propias tarjetas para calmarse: "respira despacio", "aprieta un cojín", "pide un abrazo".
-
 Este artículo ofrece información general y no sustituye el consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
 [^1]: Prescott AT, Sargent JD, Hull JG (2018). Metaanalysis of the relationship between violent video game play and physical aggression over time. *Proceedings of the National Academy of Sciences*, 115(40), 9882-9888. https://doi.org/10.1073/pnas.1611617114
 [^2]: Przybylski AK, Weinstein N (2019). Violent video game engagement is not associated with adolescents' aggressive behaviour: evidence from a registered report. *Royal Society Open Science*, 6(2), 171474. https://doi.org/10.1098/rsos.171474
 [^3]: American Psychological Association (2020). APA Resolution on Violent Video Games (February 2020 revision to the 2015 resolution). https://www.apa.org/about/policy/resolution-violent-video-games.pdf
-[^4]: Paulich KN, Ross JM, Lessem JM, Hewitt JK (2021). Screen time and early adolescent mental health, academic, and social outcomes in 9- and 10- year old children: Utilizing the Adolescent Brain Cognitive Development (ABCD) Study. *PLOS ONE*, 16(9), e0256591. https://doi.org/10.1371/journal.pone.0256591
 [^5]: PEGI. What do the labels mean? https://pegi.info/what-do-the-labels-mean
 [^6]: ESRB. Ratings guide. https://www.esrb.org/ratings-guide/
-[^7]: PEGI (2026). PEGI expands age rating criteria with interactive risk categories. https://pegi.info/news/pegi-expands-age-rating-criteria-interactive-risk-categories and PEGI updates age ratings of existing games with paid random items. https://pegi.info/news/pegi-updates-age-ratings-existing-games-paid-random-items
 
 [^8]: American Academy of Pediatrics (HealthyChildren.org). Where we stand: spanking. https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Where-We-Stand-Spanking.aspx
 

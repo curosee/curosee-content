@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 1a957eef572b03ac
+  sourceHash: 242897f4b1b1f9c6
 draft: false
 aliases:
   - /articles/les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation
@@ -35,21 +35,17 @@ Los videojuegos pueden alimentar las amistades y también quitarles sitio. Mucho
 ## Lo esencial
 
 - Muchos juegos son hoy sociales: los niños juegan con amigos, en equipo, y hablan mientras juegan.[^1]
-- Los estudios apuntan en los dos sentidos: una revisión de 2014 sostuvo que los juegos pueden tener beneficios sociales,[^1] y otra de 2025 relacionó los videojuegos con más problemas emocionales y de conducta.[^2]
-- Jugar en la misma habitación, en línea con amigos o a solas aporta beneficios distintos y pide atención a cosas distintas.
 - Si alguien en un juego pide fotos o secretos, envía regalos o quiere pasar a una app privada, pide ayuda ese mismo día.
 - Unas normas sencillas para el chat de voz y una puerta abierta para hablar pueden hacer el juego en línea más seguro.
 - Jugar con tu hijo, aunque sean diez minutos, es una de las mejores formas de entender sus juegos.
 
 ## ¿Los videojuegos son vida social para los niños?
 
-Para muchos niños, sí. Los amigos se encuentran en un juego después del colegio como las generaciones anteriores se encontraban en el parque. Hacen planes, se turnan para dirigir, resuelven problemas juntos y comparten bromas. Los juegos también les dan algo de qué hablar en el colegio.
+Para muchos niños, sí. Los amigos se encuentran en un juego después del colegio como las generaciones anteriores se encontraban en el parque. Los juegos también les dan algo de qué hablar en el colegio.
 
 Una revisión muy citada de Granic y sus colegas (2014) sostuvo que la investigación se había centrado sobre todo en los daños y que hacía falta una mirada más equilibrada. Los autores señalaron que los juegos se han vuelto "cada vez más complejos, diversos, realistas y sociales", y resumieron los primeros indicios de beneficios, también sociales.[^1] También dijeron que hacía falta más investigación.
 
 La investigación más reciente preocupa más. Una revisión de 2025 reunió estudios a largo plazo con casi 300 000 niños. Los que jugaban más tendían a tener después más problemas emocionales y de conducta, y los que ya tenían esos problemas tendían a jugar más después. Los dos vínculos eran más fuertes con los videojuegos que con otros usos de las pantallas.[^2] La revisión no trataba de la amistad en particular, y estudios así no pueden aclarar del todo qué causa qué.
-
-Nosotros nos fijaríamos en cómo, con quién y cuánto tiempo juega tu hijo.
 
 Este artículo trata del lado amistoso del juego, no del juego que se ha vuelto difícil de dejar. Para eso, lee [cuándo se convierten los videojuegos en un problema](/articles/when-gaming-becomes-a-problem).
 
@@ -60,8 +56,6 @@ Este artículo trata del lado amistoso del juego, no del juego que se ha vuelto 
 | A solas | Relajarse, historias, resolver acertijos al propio ritmo | Que el juego sustituya a todas las demás actividades |
 | En línea con amigos | Mantener el contacto, trabajo en equipo, planes compartidos | Trasnochar, desconocidos, mensajes crueles |
 | En la misma habitación (cooperativo en el sofá) | Reír juntos, esperar turnos, diversión en familia | Peleas por los turnos: acuerden las normas antes |
-
-Una mezcla es sana. Jugar en el sofá es la forma más fácil de que padres y hermanos se sumen.
 
 ## ¿Cuáles son las bases de la seguridad en el chat de voz?
 
@@ -83,14 +77,11 @@ Muestra interés antes de poner normas. Prueba estas cinco preguntas.
 4. "¿Alguien les arruina el juego a los demás? ¿Qué haces entonces?"
 5. "¿Cuándo es un buen momento para parar sin perder lo que llevas?"
 
-La última pregunta les ayuda a acordar puntos de parada que tengan sentido en el juego, en lugar de cortar a tu hijo a mitad de partida.
-
 ## ¿Cómo equilibrar los juegos con el tiempo cara a cara?
 
 - **Terminar en pausas naturales.** Acuerden un número de partidas o niveles, no solo minutos.
 - **Proteger algunos momentos.** Mantén las comidas y la hora antes de dormir sin juegos.
 - **Traer a los amigos a casa.** Invita a un amigo que tu hijo ya conozca en persona, como un compañero de clase, a jugar juntos y luego hacer otra cosa.
-- **Hacer sitio a otras diversiones compartidas.** Una noche de juegos en familia demuestra que jugar juntos no necesita pantalla.
 
 ¿Buscas buenos juegos para probar juntos? Nuestro [recomendador de contenidos](/tools/content-recommender) puede sugerir ideas según la edad y los intereses.
 
@@ -103,7 +94,11 @@ Pide ayuda ese mismo día si alguien en un juego hace alguna de estas cosas. Pue
 - le envía regalos, dinero del juego o tarjetas regalo;
 - quiere pasar a una app privada o encontrarse con él.
 
-Quédate con tu hijo y mantén la calma. Dile que no es culpa suya y que no se va a meter en un lío. Si alguien lo amenaza, pregúntale cómo lo está llevando, y pregúntale directamente si está pensando en hacerse daño. No pagues, no envíes nada más y no borres nada. No respondas a esa persona ni te enfrentes a ella, aunque la conozcas. Guarda los nombres de usuario y los mensajes, pero nunca captures, copies, reenvíes ni muestres a nadie una imagen sexual. Bloquea y denuncia la cuenta, pero todavía no si puede ser alguien que conoces: podría ponerlo sobre aviso.[^4] Después contacta con la policía o con un servicio de protección de menores. Si contarlo a la policía o a la familia puede poner en peligro a tu hijo, empieza por un médico, un profesor, otro adulto de confianza o una línea de ayuda. Nuestro artículo sobre [ciberacoso y amenazas en internet](/articles/child-cyberbullied-what-to-do) explica cada paso.
+Quédate con tu hijo y mantén la calma. Dile que no es culpa suya y que no se va a meter en un lío. Si alguien lo amenaza, pregúntale cómo lo está llevando, y pregúntale directamente si está pensando en hacerse daño.
+
+No pagues, no envíes nada más y no borres nada. No respondas a esa persona ni te enfrentes a ella, aunque la conozcas. Guarda los nombres de usuario y los mensajes, pero nunca captures, copies, reenvíes ni muestres a nadie una imagen sexual.
+
+Si es un desconocido, bloquea y denuncia la cuenta. Si puede ser alguien que conoces, no la bloquees todavía: eso puede empeorar las cosas.[^4] En ambos casos, contacta hoy con la policía o con un servicio de protección de menores. Si contarlo a la policía o a la familia puede poner en peligro a tu hijo, empieza por un médico, un profesor, otro adulto de confianza o una línea de ayuda. Nuestro artículo sobre [ciberacoso y amenazas en internet](/articles/child-cyberbullied-what-to-do) explica cada paso.
 
 Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país. Busca una línea de ayuda gratuita en [Find A Helpline](https://findahelpline.com). Si no hay ninguna para tu país, acude a un médico, a un hospital o a un adulto de confianza.
 

@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: a3b10a20a3c3e4c9
+  sourceHash: b983648078c82ef4
 draft: true
 draftReason: Rewritten December 2026 (YMYL, gaming disorder); needs human review or owner approval of machine translations before publishing
 aliases:
@@ -95,7 +95,7 @@ Añade estas normas a tu plan familiar con nuestra [herramienta de plan de medio
 
 ## Cuándo pedir ayuda
 
-**Si tu hijo pega, amenaza o rompe cosas cuando se acaba el juego, primero pon a todos a salvo y después pide ayuda.** No le devuelvas el golpe.[^7] Si sientes que tú mismo podrías hacer daño a tu hijo, asegúrate de que está a salvo, vete a otra habitación y llama a alguien de confianza. Si el cambio es repentino, pregúntale con cariño si alguien lo acosa o le hace daño.
+**Si tu hijo pega, amenaza o rompe cosas cuando se acaba el juego, primero pon a todos a salvo y después pide ayuda.** No le devuelvas el golpe.[^7] Si sientes que tú mismo podrías hacer daño a tu hijo, asegúrate de que está a salvo, vete a otra habitación y llama a alguien de confianza. Si este comportamiento es nuevo o repentino, pregúntale con cariño si alguien lo acosa o le hace daño.
 
 Si alguien que conoció en un juego lo amenaza, o le pide fotos, secretos o dinero, [lee qué hacer ahora](/articles/child-cyberbullied-what-to-do).
 
