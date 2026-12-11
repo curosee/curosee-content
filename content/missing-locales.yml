@@ -4,15 +4,27 @@ articles:
   ai-toys-for-children:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
+  are-baby-videos-good-for-babies:
+    locales: [fr, es, ar, fa]
+    reason: translation pending, due two weeks after publishing
+  baby-watched-tv-by-accident:
+    locales: [fr, es, ar, fa]
+    reason: translation pending, due two weeks after publishing
   bedtime-by-age:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
+  calm-cartoons-for-toddlers:
+    locales: [fr, es, ar, fa]
+    reason: translation pending, due two weeks after publishing
   family-digital-detox-plan:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
   family-games-yalda-nowruz:
     locales: [fr, es, ar]
     reason: due 2027-01-01
+  get-toddler-off-phone:
+    locales: [fr, es, ar, fa]
+    reason: translation pending, due two weeks after publishing
   partner-always-on-phone:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
