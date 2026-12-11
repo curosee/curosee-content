@@ -28,6 +28,9 @@ articles:
   do-screens-cause-adhd:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
+  do-screens-cause-autism:
+    locales: [fr, es, fa]
+    reason: due 2026-12-25
   family-digital-detox-plan:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
