@@ -34,6 +34,9 @@ articles:
   do-screens-cause-autism:
     locales: [fr, es, fa]
     reason: due 2026-12-25
+  dopamine-and-screens:
+    locales: [fr, ar, fa]
+    reason: due 2026-12-25
   family-digital-detox-plan:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
@@ -57,6 +60,9 @@ articles:
     reason: due 2026-12-25
   kids-bypassing-screen-limits:
     locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
+  parental-controls-android-and-iphone:
+    locales: [fr, ar, fa]
     reason: due 2026-12-25
   partner-always-on-phone:
     locales: [fr, es, ar, fa]
@@ -102,6 +108,9 @@ articles:
     reason: due 2026-12-25
   teen-wont-get-off-phone:
     locales: [fr, es, fa]
+    reason: due 2026-12-25
+  tiktok-age-and-risks:
+    locales: [fr, ar, fa]
     reason: due 2026-12-25
   toddler-wont-eat-without-screen:
     locales: [fr, es, ar, fa]
