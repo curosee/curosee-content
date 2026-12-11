@@ -26,6 +26,27 @@
 
 | Source | What was read | Supports |
 | --- | --- | --- |
+| [DeLoache et al. (2010), Psychological Science](https://doi.org/10.1177/0956797610384145) | abstract read (Europe PMC; full text paywalled) | 12- to 18-month-olds, popular word-learning DVD several times a week for a month at home, learned no more words than a control group; most learning in a no-video condition where parents taught the words in daily activities; parents who liked the DVD overestimated what their child learned. Sample size not in the abstract, so not given. "Children who never saw it" = the control group |
+| [Strouse & Samson (2021), Child Development](https://doi.org/10.1111/cdev.13429) | abstract read (Europe PMC) | 59 reports (122 effect sizes), ages 0-6; children learn less from video than face to face, about half a standard deviation; deficit shrinks with age; authors flag "potential quality and publication bias issues" that may inflate it |
+| [EYSTAG (2026), Screen use by children aged under 5](https://www.gov.uk/government/publications/screen-use-by-children-aged-under-5) ([PDF](https://assets.publishing.service.gov.uk/media/69c53daf4a06660f085442a7/EYSTAG_report.pdf)) | full PDF read, pp. 4, 8-9, 22 | p. 22: the video deficit "may persist until around school age"; p. 9: fast visual content = frequent cuts, camera pans, "vivid/bright colours", objects moving; choose content that focuses on faces, limited movement, simple backgrounds, repetition; parents should "try to avoid fast-paced screen content"; p. 4: "newborns unable to visually fix on screens" |
+| [Europe PMC search, "Ms Rachel" OR "Songs for Littles"](https://europepmc.org/search?query=%22Ms%20Rachel%22%20OR%20%22Songs%20for%20Littles%22) | search run 11 December 2026: 25 results, none about the show | "We found no published study of her show itself" |
+| [Lines (2023), Kidadl, 9 best baby sensory videos](https://kidadl.com/parents/tips/best-baby-sensory-videos) | page | Sensory videos are "exciting shapes, colours and songs", "super bold colours on a black background, with lots of different moving shapes", music; black-and-white ones "suit newborns" ("some are made for newborns") |
+| [WHO (2019) news release](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more) | wording as in content/guidelines/screen-time.yml (`who-2019`); plain text "no screen time before age 2" | "WHO (2019) advises no screen time under 2" (under 1 and 1-year-olds: not recommended) |
+| [Best Start in Life, Screen time for under 5s](https://beststartinlife.gov.uk/screen-time-under-5s) | page (updated 29 June 2026); also `uk-2026` in screen-time.yml | "Avoid screen time other than for shared activities with family that encourage bonding, interaction and conversation" |
+| [Bark (2026), Ms. Rachel review](https://www.bark.us/content-review/ms-rachel-review/) | page (updated 29 October 2026) | Pauses that "invite kids to talk, sign, or sing along", slow speech, sign language, repetition; videos on YouTube and compilations on Netflix; main YouTube app "comes with ads and autoplay" |
+| [Netflix UK, Ms. Rachel](https://www.netflix.com/gb/title/81975233) | page, checked 11 December 2026 | Ms Rachel is on Netflix (3 seasons listed). Not cited; confirms the Bark statement this week |
+| [Mello-Klein (2025), Northeastern Global News](https://news.northeastern.edu/?p=252356) | page (21 January 2025) | Sing-song voice, "constant gesturing", frequent pauses, repetition |
+| [NHS, Help your baby learn to talk](https://www.nhs.uk/baby/babys-development/play-and-learning/help-your-baby-learn-to-talk/) | page (last reviewed 26 April 2023) | Table "why it helps": give time to answer; "Repeat the sounds your baby makes" teaches taking turns; singing and the rhythm of language; sing-song voice; repetition helps remember words; name and point; actions help remember the words; say their name at the start to get attention. Help: talk to GP or health visitor; you can refer to a speech and language therapist yourself (UK) |
+| [CDC, Milestones by 18 months](https://www.cdc.gov/act-early/milestones/18-months.html) | page (updated 16 May 2026) | "Tries to say three or more words besides 'mama' or 'dada'"; "Points to show you something interesting"; "Don't wait" if milestones missed, skills lost or other concerns |
+| [Screen-Smart Families](https://curosee.com/en/courses/screen-smart-families) | live course page | Module 1 "The Family Screen Plan" is free without an account: why rules fail, rules everyone helps write, a Family Screen Agreement ("to agree at home when videos go on") |
+
+Writer's notes:
+
+- Ms Rachel is described, not recommended. "Ms Rachel beats a light show" and "under 18 months we'd skip both" are our view, from the brief.
+- "We think each works better from you, because you can answer" is our view, supported in spirit by the video deficit; no study tested Ms Rachel's techniques on screen against a parent.
+- The Kidadl footnote title contains a brand name ("Hey Bear!") because it is the page's title; the text names no sensory-video brand.
+- Not claimed: anything Ms Rachel's own site says (not opened); any number of subscribers; that her show helped any child talk.
+- Sticker charts: none.
 
 ## Problems
 
@@ -33,7 +54,7 @@
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
-| Writer | | | | |
+| Writer | written | | writer-3a | 2026-12-11 |
 | Sources | pending | | | |
 | Quality and safety | pending | | | |
 | Second safety | pending | | | |
