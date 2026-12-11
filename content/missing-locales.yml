@@ -27,7 +27,7 @@ articles:
     reason: due 2027-01-01
   get-toddler-off-phone:
     locales: [fr, es, fa]
-    reason: translation pending, due two weeks after publishing
+    reason: due 2026-12-25
   partner-always-on-phone:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
