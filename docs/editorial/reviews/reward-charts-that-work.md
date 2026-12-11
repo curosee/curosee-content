@@ -54,12 +54,13 @@
   - Sheets and stickers: heading, labels, and stickers for the 7-day sheet only (29 mm against a 37 mm box, read in the app's template, not printed). Stars on the others.
   - Sources: NHS without "only", at its new address; CDC at its new address; "may have been". Deci with "laboratory" and Cameron 2001 (abstract opened).
   - Not done: "those were mostly puzzles" (the source checker couldn't check it). Shortened for length: "helping to change the sheets" and "Where a task was dull to begin with" ("With dull tasks").
+- Sources, round 2: every problem of round 1 is fixed. "When to get help": thirsty, peeing, thinner, tired is an urgent appointment, and sick, sleepy, confused or fast breathing is 999, on the NHS type 1 diabetes page; "this week" for wetting that returns is ours, stricter than the NHS. CDC, Welsh Government, NHS, Deci 1999 and Cameron 2001 sentences all match. I don't ask for "mostly puzzles". The two links to older articles still wait for `feat/content-cleanup`.
 
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-1 | 2026-12-11 |
-| Sources | fail: the NHS sentence adds a word the NHS doesn't say, and the 1999 review is shown without its limits | 3799c1f6f37221a2 | sources-1 | 2026-12-11 |
+| Sources | pass | 2df893bfbc961bb3 | sources-1 | 2026-12-11 |
 | Quality and safety | fail: SAFETY, no "When to get help" (bed-wetting, sudden change). Close to a pass | 3799c1f6f37221a2 | safety-1 | 2026-12-11 |
 | Advisor | pending | | | |
