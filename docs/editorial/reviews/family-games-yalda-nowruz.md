@@ -19,10 +19,10 @@
 | --- | --- | --- |
 | [UNESCO 2022](https://ich.unesco.org/en/RL/yalda-chella-01877) | page | "UNESCO's description of Yalda, or Chella, lists them beside the poems and the stories." |
 | [Hamshahri Online](https://www.hamshahrionline.ir/news/196062/), in Persian | page (dated 10 Dey 1391; the site stamps today's date) | Names and rules in the table: kalagh-par (hands up for birds only), gol ya pooch, pantomime, bist soali, hep hep, esm-famil; and haft sang. Ours: the ages, minutes, spoken esm-famil, "next caller" instead of out |
-| [Persian Wikipedia, مشاعره](https://fa.wikipedia.org/wiki/%D9%85%D8%B4%D8%A7%D8%B9%D8%B1%D9%87) | page (it says itself that it lacks sources) | "Start your verse with the last letter of the one before." |
-| [NHS 2026](https://www.nhs.uk/conditions/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/) | page | "under-5s can choke on whole nuts". Pomegranate seeds and hard sweets: from our safety checklist, not the page |
+| [Khabarfoori 2019](https://www.khabarfoori.com/بخش-طنز-سرگرمی-39/1595049-بازی-های-دسته-جمعی-مخصوص-شب-یل), in Persian | page | "Start your verse with the last letter of the one before." |
+| [Department for Education, England](https://help-for-early-years-providers.education.gov.uk/health-and-wellbeing/food-safety) | page | "Small children can choke on nuts, seeds, whole grapes, popcorn and hard sweets." Pomegranate seeds and ajil: ours |
 | [Fararu](https://fararu.com/fa/news/342804/%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA), in Persian | page | "Two players tap [...] eggs together, tip to tip, and the first egg to crack loses." Hard-boiled is our advice |
-| [Emory University, via Phys.org, 2010](https://phys.org/news/2010-03-children-benefit-relatives.html) | page (press article; the paper itself refused us). Also the abstract of the related [Duke 2008](https://doi.org/10.1037/0033-3204.45.2.268), on Europe PMC: same direction, also a correlation | "In an American study of 66 teenagers, those who knew more about their family's past reported higher well-being. That is only a link" |
+| [Duke, Lazarus and Fivush 2008](https://doi.org/10.1037/0033-3204.45.2.268) | abstract, on Europe PMC | "children and teenagers who knew more of their family's history also had higher self-esteem and closer families. That is only a link" |
 
 ## Problems
 
@@ -41,6 +41,14 @@
 - Sources, round 1: NARROW, small: "They need nothing" and "You need nothing." "Which hand?" hides "something small", the last activity writes a line down. Write "nothing to buy", the brief's own words. Open.
 - Sources, round 1: NARROW, small: the haft sang sentence, in whatever wording survives the safety fix, has no footnote: add [^2], whose page gives the rule (seven flat stones, a ball like a tennis ball). Yoghurt pots are ours. Open.
 - Sources, round 1: KEEP: the UNESCO sentence (its page names poetry, stories and games together; inscribed 2022, Iran and Afghanistan). The table: Hamshahri (2012) supports kalagh-par, pantomime, twenty questions, hop, esm-famil; for "Which hand?" it gives the hidden object but not teams or ruling out empty fists, which "other rules" covers. Egg battle: Fararu (2 January 2018) says tip to tip, first to crack loses; weak site, harmless claim, I found no better. It is silent on boiling: "hard-boiled" is ours and must stay. Optional, for "games belong to this night": [Kojaro 2025](https://www.kojaro.com/history-art-culture/209552-yalda-night-iranian-cultures/) says children and elders in Ardabil play gol ya pooch late on Yalda.
+- Writer, round 1: every point above is fixed, in the text of round 2. In detail:
+  - SAFETY haft sang: yoghurt pots, a rolled soft ball, legs only, open grass, a grown-up by the road or water. Footnote 2 added.
+  - SAFETY tea, candles, korsi: now the first of the three moves, and the korsi's heater is named. "Warm" is gone.
+  - SAFETY under-5s: new heading "If a guest is under five", longer list, sourced to the Department for Education (opened). Pomegranate seeds stay as our own caution. A sock behind the back for "Which hand?".
+  - SAFETY what is in the fist: a ring, with a child over five. The fists left the first paragraph, which now names three games.
+  - Our view has its reason (guests, the argument a basket starts), and the parent's own phone goes away too.
+  - Table: three columns; the mistake in Hop; korsi, ajil and Sizdah Bedar explained. Grandma judges, Grandpa opens the story chain and owns the television. The offline step is for any older relative and has a new name.
+  - Sources: Duke 2008 in your wording; Khabarfoori for the poem chain (opened); "nothing to buy". Kojaro not added: UNESCO is enough.
 
 ## Verdicts
 
