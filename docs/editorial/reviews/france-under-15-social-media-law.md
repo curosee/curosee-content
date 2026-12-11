@@ -70,11 +70,13 @@ Quality and safety, follow-ups (2026-12-11), safety-f: pass. The UK half matches
 
 Sources, follow-up (sources-f, 2026-12-11, Text 699c70ee5a1eefd8): new sentence checked: Australia since December 2025 (SBS News: in effect 10 December 2025) and the UK's draft rules for under-16s match the linked, published articles. Not blocking: the law requires platforms to take "reasonable steps" (do-social-media-bans-work), so "required the big platforms to take reasonable steps to keep under-16s off accounts" would be more exact. No footnote changed. Pass.
 
+Writer, follow-ups (2026-12-11), editor-f: from safety-f's note (record 21bfa38), on the coordinator's instruction: "has required the big platforms to keep under-16s off accounts" is now "has required the big platforms to take reasonable steps to keep under-16s off accounts", matching do-social-media-bans-work ("take reasonable steps to stop under-16s from creating or keeping an account"). New Text f41dc5f4ed3ed98e, 682 words.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
 | ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             |         | 699c70ee5a1eefd8 | writer-5k | 2026-12-11 |
+| Writer             |         | f41dc5f4ed3ed98e | writer-5k | 2026-12-11 |
 | Sources            | pass    | 699c70ee5a1eefd8 | sources-f | 2026-12-11 |
 | Quality and safety | pass | 699c70ee5a1eefd8 | safety-f | 2026-12-11 |
 | Translator fr      |         |                  |           |            |
