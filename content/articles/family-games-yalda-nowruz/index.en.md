@@ -17,7 +17,7 @@ The pomegranates are open, the korsi is out, and half the room is looking at a p
 
 ## Three moves before the tea is poured
 
-1. **Make it safe.** Samovar, hot glasses, candles and the fruit knife go up high. Nobody plays on or under the korsi, the low quilted table with its heater. Never burn charcoal or light a barbecue indoors, even to warm a korsi, even with a window open: carbon monoxide has no smell and can kill.[^7] One adult sits between it and the children.
+1. **Make it safe.** Samovar, hot glasses, candles and the fruit knife go up high. Nobody plays on or under the korsi, the low quilted table with its heater. Never burn charcoal or light a barbecue indoors, even to warm a korsi, even with a window open: carbon monoxide has no smell and can kill.[^7] One adult sits between the korsi and the children.
 2. **Appoint a judge.** Ask the oldest person, loudly: "Grandma, we need a judge nobody dares argue with."
 3. **Play one round.** With a child over five, hide a ring in your fist, hold out both hands and ask, "Which one?" Let the others drift in. Stop for fruit while they still want more.
 
