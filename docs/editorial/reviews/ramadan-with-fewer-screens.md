@@ -73,6 +73,6 @@
 | Writer | written | | writer-1 | 2026-12-11 |
 | Sources | pass | 647cbae0b436fb7e | sources-1 | 2026-12-11 |
 | Quality and safety | pass | 647cbae0b436fb7e | safety-1 | 2026-12-11 |
-| Translator ar | | | | |
+| Translator ar | written | | translator-ar-1 | 2026-12-11 |
 | Language ar | pending | | | |
 | Advisor | pending | | | |
