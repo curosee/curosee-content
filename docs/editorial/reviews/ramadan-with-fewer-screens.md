@@ -59,6 +59,10 @@
 - Safety/quality, round 2: "Whatever the time": keep. It is the whole safety of the sentence: without it, the parent waits for sunset. It isn't a ruling: it names neither fasting nor breaking it, and says nothing about what is allowed. Language checker ar: the Arabic must keep "whatever the time" (not "after iftar") and must not add a word for fasting.
 - Safety/quality, round 2: the other SAFETY problems of round 1 are fixed (the pointer, the fasting chart, the moon, dates and secrets, the footnote). Quality: nothing left that fails it.
 - Writer, round 2: fixed. safety-1's paragraph is in unchanged. After it, one sentence from sources-1 for what it didn't name: "Do the same if they start jerking, get hurt, have chest pain, or don't fully recover.[^3]" The child who has fainted and seems fine is covered by "has just fainted [...] Ask your doctor the same day". "Whatever the time" stays. Hours of sleep: "a day". Cut for length: "Late episodes can wait until tomorrow."
+- Safety/quality, round 3: SAFETY: "Do the same if they start jerking, get hurt, have chest pain, or don't fully recover." The same as what? Two actions come before it, and the bold one, the one a frightened parent sees, is "lay them on their back with their legs raised". A child who is jerking must not be held like that, or made to wait until it passes. "Get hurt" is also any bump. The list is right (NHS Fainting); it needs its own sentence, first, with its own action. Replace the whole paragraph, from "Whatever the time" to "in any month.", with these two:
+  - "**Call your local emergency number now, and give nothing by mouth, if your child isn't breathing, doesn't wake within a minute, is confused, unusually sleepy, hard to wake or breathing fast, starts jerking, is badly hurt, has chest pain, or doesn't fully recover.**[^3][^4]"
+  - "**Otherwise, whatever the time, give a very thirsty child a drink straight away. If your child feels dizzy or faint, or has just fainted, lay them on their back with their legs raised until it passes, then help them sit up slowly and drink in small sips. Ask your doctor the same day.**[^3] This is health advice, for any child in any month."
+  - Nothing else fails. With these two paragraphs word for word, it passes. Open.
 
 ## Verdicts
 
@@ -66,7 +70,7 @@
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-1 | 2026-12-11 |
 | Sources | fail: one first-aid sentence missing, for a child who passes out (NHS page we cite) | 7c7f6226115a05ac | sources-1 | 2026-12-11 |
-| Quality and safety | fail: SAFETY, one paragraph left (the first aid: a child who has fainted, or is confused) | 7c7f6226115a05ac | safety-1 | 2026-12-11 |
+| Quality and safety | fail: SAFETY, "Do the same if they start jerking" can be read as "legs raised" | 8b4e782fa292f3c8 | safety-1 | 2026-12-11 |
 | Translator ar | | | | |
 | Language ar | pending | | | |
 | Advisor | pending | | | |
