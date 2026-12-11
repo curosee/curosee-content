@@ -25,7 +25,7 @@ For one week, note each handover and who made it. Each gets its own free replace
 | The waiting room | A board book from home, kept for waiting |
 | A visit | Two or three toys kept only for visits |
 | A call you have to take | A "busy box" in your sight: a wooden spoon, a plastic tub, a board book |
-| Cooking | An empty pot and a wooden spoon on the floor, away from the cooker |
+| Cooking | An empty pot and a wooden spoon on the floor where you can see them, well away from the cooker, hot pans and hot drinks |
 
 Meals have [their own 14-day plan](/articles/toddler-wont-eat-without-screen). A video call with a grandparent is a conversation, not a handover to remove. More ideas: our [activity cards for ages 0 to 2](/printables/activity-cards-ages-0-2), eight offline games to print.
 
@@ -35,7 +35,7 @@ Pick the easiest handover, perhaps the car. Have its replacement ready. When tha
 
 ## 3. Put your phone where your child can't see it
 
-Face down, on silent, in a bag you keep with you or a closed cupboard: out of sight, not on a high shelf your child will climb to reach. The UK's expert panel says parents' phone use around young children "strongly influences" theirs, though short, occasional use is "very unlikely to be harmful".[^1] More in [our article on parents' phones](/articles/parents-phone-habits).
+Face down, on silent, in a bag you keep with you or a closed cupboard: out of sight, not on a high shelf your child will climb to reach. The UK's expert panel says parents' phone use around young children "strongly influences" theirs, though a parent's own short, occasional use is "very unlikely to be harmful".[^1] More in [our article on parents' phones](/articles/parents-phone-habits).
 
 ## 4. When the scream comes
 
@@ -45,7 +45,7 @@ If the phone is already in your child's hands, swap rather than pull: hold out t
 
 Wanting the phone isn't naughty, so there is nothing to punish. More in [our article on switching off](/articles/screen-time-tantrums).
 
-If the screaming brings you close to shouting or shaking, put your child somewhere safe, such as the cot, close the door, go into another room and call someone. Go back after about 10 minutes. Never shake a child.[^2]
+If the screaming brings you close to shouting or shaking, put your child somewhere safe (the cot, or a room you have made safe) and step out for a few minutes. Never shake a child. Call someone.[^2]
 
 ## 5. Tell grandparents one rule, not ten
 
@@ -57,9 +57,9 @@ Grandparents or a nanny may hand it over too. One rule, said kindly:
 
 UK guidance (2026) advises no screens under 2 except shared family activities.[^3] An adult's phone can also show things not meant for under-5s; if you hand it over, the UK panel says, watch together.[^1]
 
-In a Canadian study of 893 children aged 18 months, 22% used a handheld device, typically about 16 minutes a day. Among them, each extra half hour a day went with higher odds of a parent-reported speech delay.[^4] One moment in time, parents' reports: a link, not proof, and nothing about your child.
+In a Canadian study of 893 children aged 18 months, 22% used a handheld device, typically about 16 minutes a day. Among them, each extra half hour a day went with higher odds of a parent-reported speech delay.[^4] The study looked at one moment and used parents' reports: it shows a link, not proof, and says nothing about your child.
 
-We found no trial of ways to wean toddlers off a phone, so these steps are our own advice. Expect a few loud days. If you searched for "addicted": at this age we'd say your child finds it hard to stop, and wants what you are holding. Why phones pull so hard is the free first module of our course [Why Is My Kid Glued to That Screen?](/courses/why-is-my-kid-glued).
+We found no trial of these steps, so they are our own advice. Expect a few loud days. If you searched for "addicted": at this age we'd say your child finds it hard to stop, and wants what you are holding. Why phones pull so hard is the free first module of our course [Why Is My Kid Glued to That Screen?](/courses/why-is-my-kid-glued).
 
 ## Try this offline
 
