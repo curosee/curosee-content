@@ -1,9 +1,9 @@
 ---
 translationKey: screen-time-before-bed
 title: "Les écrans avant le coucher nuisent-ils au sommeil des enfants ?"
-description: "Les écrans avant le coucher retardent souvent le sommeil, surtout par le temps pris et les contenus excitants. Une dernière heure sans écran aide beaucoup."
+description: "Les écrans avant le coucher peuvent retarder le sommeil\_: temps perdu, contenus excitants et notifications y contribuent. Ce qui aide le soir."
 date: "2023-08-03"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant/cover.webp
@@ -11,11 +11,11 @@ imageAlt: Une personne allongée dans un lit blanc, la couette remontée jusqu'a
 imageCredit: Alexandra Gorn / Unsplash
 faq:
   - q: Le mode nuit suffit-il à protéger le sommeil de mon enfant ?
-    a: "Le mode nuit rend l'écran plus chaud et moins lumineux, ce qui peut aider un peu. Mais l'essentiel de l'effet des écrans sur le sommeil vient du temps qu'ils prennent et des contenus excitants, pas de la lumière seule. En 2024, un panel d'experts ne s'est pas accordé sur le fait que la lumière des écrans nuise à elle seule au sommeil. Arrêter plus tôt et sortir les appareils de la chambre compte davantage."
+    a: "Le mode nuit rend les couleurs de l'écran plus chaudes et l'écran moins lumineux, ce qui peut aider un peu. Mais le rôle de la lumière est moins clair, et le temps perdu, les contenus excitants et les notifications la nuit jouent tous un rôle. En 2024, un panel d'experts ne s'est pas accordé sur le fait que la lumière des écrans nuise à elle seule au sommeil. Nous commencerions par arrêter plus tôt et sortir les appareils de la chambre."
   - q: Combien de temps avant le coucher faut-il arrêter les écrans ?
     a: "L'Académie américaine de pédiatrie (2026) conseille une heure sans écran avant le coucher, et CuroSee applique la même règle à tous les âges. Si une heure vous paraît un grand saut, commencez par 20 ou 30 minutes et avancez l'heure d'arrêt semaine après semaine. Un rituel calme pendant ce temps, comme un bain et une histoire, facilite les choses."
   - q: Les livres audio sont-ils une bonne idée au coucher ?
-    a: "En général, oui. Un livre audio, une musique douce ou une histoire pour s'endormir, écran éteint, évitent les principaux problèmes : il n'y a rien à regarder et pas de fil à faire défiler. Choisissez des histoires calmes, réglez une minuterie et posez l'appareil face contre la table ou loin du lit pour que les notifications ne réveillent pas votre enfant."
+    a: "En général, oui. Un livre audio, une musique douce ou une histoire pour s'endormir, écran éteint, évitent les principaux problèmes : il n'y a rien à regarder et pas de fil à faire défiler. Choisissez des histoires calmes, réglez une minuterie et diffusez-les depuis une enceinte ou un appareil placé hors de la chambre, pour que les notifications ne réveillent pas votre enfant."
   - q: Mon enfant peut-il s'endormir devant la télévision ?
     a: "Mieux vaut l'éteindre. Une télévision allumée au moment de dormir ajoute de la lumière, du bruit et des contenus excitants juste quand le cerveau se calme, et l'habitude peut devenir difficile à perdre. Essayez plutôt une veilleuse tamisée, une musique douce ou un livre audio avec minuterie."
 seo:
@@ -23,7 +23,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 5777f5b98f34bc2b
+  sourceHash: 6d87bea255597425
 draft: true
 draftReason: "Rewritten health piece (sleep). Publish after a human or owner review of the English source and of each translation (AGENTS.md publishing rule for health pieces)."
 aliases:
@@ -33,28 +33,28 @@ legacy:
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant/
 ---
 
-Les écrans proches du coucher peuvent retarder le sommeil des enfants et le rendre moins bon. L'essentiel de l'effet vient du temps qu'ils prennent et des contenus excitants qui maintiennent l'enfant en éveil, et non surtout de la lumière bleue. Arrêter les écrans environ une heure avant le coucher et charger les appareils hors de la chambre sont deux changements simples qui aident la plupart des familles.[^1][^2]
+Les écrans proches du coucher peuvent retarder le sommeil des enfants et le rendre moins bon. Le temps perdu, les contenus excitants et les notifications la nuit jouent tous un rôle. Le rôle de la lumière est moins clair. Nous essaierions d'abord deux changements simples : arrêter les écrans environ une heure avant le coucher, et charger les appareils hors de la chambre.[^1][^2]
 
 ## À retenir
 
 - En 2024, un consensus d'experts a conclu que l'usage des écrans, et surtout ce que les enfants regardent avant de dormir, peut nuire au sommeil des enfants et des ados.[^1]
 - Avoir un téléphone ou une tablette dans la chambre la nuit est associé à un sommeil plus court et de moins bonne qualité, même quand l'appareil n'est pas utilisé.[^3]
 - L'Académie américaine de pédiatrie (AAP, 2026) conseille de faire de la chambre et de l'heure avant le coucher des zones sans écran.[^2]
-- Dans un petit essai, remplacer les écrans du soir des tout-petits par des activités calmes a été facile pour les familles et a un peu amélioré leur sommeil.[^4]
+- Dans un petit essai, remplacer les écrans du soir des tout-petits par des activités calmes a été faisable pour les familles et laisse espérer un petit gain de sommeil.[^4]
 - Certains enfants prennent un écran parce qu'ils n'arrivent pas à dormir : le lien peut aller dans les deux sens.[^5]
 
 ## Pourquoi les écrans avant le coucher perturbent-ils le sommeil ?
 
-Les écrans peuvent agir sur le sommeil de quatre façons. Les chercheurs pensent aujourd'hui que les deux premières comptent le plus.[^5]
+Les écrans peuvent agir sur le sommeil de quatre façons.[^5]
 
 1. **Le temps pris sur le sommeil.** Un épisode ou un niveau de plus prend du temps de sommeil. L'heure du coucher recule, mais pas le réveil du matin.
 2. **Les contenus excitants.** Les jeux, les scènes qui font peur, les discussions de groupe et les vidéos qui s'enchaînent gardent le cerveau en alerte. En 2024, un panel de la National Sleep Foundation a conclu que les contenus regardés avant de dormir nuisent au sommeil des enfants et des ados.[^1]
 3. **Les notifications.** Les messages qui vibrent la nuit peuvent réveiller un enfant ou le pousser à vérifier son téléphone.
-4. **La lumière.** Une lumière vive le soir peut décaler un peu l'horloge interne. Le même panel ne s'est pas accordé sur le fait que la lumière des écrans nuise à elle seule au sommeil.[^1] C'est pourquoi le mode nuit, seul, règle rarement le problème.
+4. **La lumière.** Une lumière vive le soir peut décaler un peu l'horloge interne. Le même panel ne s'est pas accordé sur le fait que la lumière des écrans nuise à elle seule au sommeil.[^1] Le mode nuit, seul, ne suffit donc peut-être pas.
 
 ## Qu'est-ce qui compte le plus : la chambre ou la dernière heure ?
 
-Les deux. Deux habitudes font la plus grande différence : pas d'appareils dans la chambre la nuit, et une dernière heure sans écran avant le coucher.
+Les deux. Nous commencerions par deux habitudes : pas d'appareils dans la chambre la nuit, et une dernière heure sans écran avant le coucher.
 
 - **La chambre.** Une revue de 20 études portant sur plus de 125 000 enfants de 6 à 19 ans a montré qu'utiliser un téléphone ou une tablette au coucher est associé à un sommeil trop court, de moins bonne qualité, et à de la somnolence dans la journée. Le simple fait d'avoir l'appareil dans la chambre la nuit montrait des liens semblables.[^3] Ces études montrent des liens, pas une preuve de cause, mais la tendance était constante.
 - **La dernière heure.** L'AAP (2026) conseille de commencer par des zones sans écran dans la chambre et pendant les repas, « surtout une heure avant le coucher ».[^2] Les conseils de CuroSee appliquent la même règle à tous les âges ; notre [guide pour un temps d'écran sain](/articles/screen-time-by-age) explique le reste.
@@ -67,7 +67,7 @@ Les bases sont les mêmes à tout âge. Ce qui change, c'est la part que votre e
 
 ### Tout-petits et enfants d'âge préscolaire
 
-Les jeunes enfants se portent mieux avec un rituel calme, le même chaque soir. Dans un essai britannique mené auprès de 105 familles de tout-petits de 16 à 30 mois, les parents ont remplacé les écrans de la dernière heure avant le coucher par une « boîte du coucher » avec des livres et des puzzles. Presque toutes les familles ont tenu, et les tout-petits ont un peu mieux dormi. Les auteurs précisent qu'un essai plus grand reste nécessaire.[^4]
+Nous garderions un rituel calme, le même chaque soir. Dans un essai britannique mené auprès de 105 familles de tout-petits de 16 à 30 mois, 35 familles ont remplacé les écrans de la dernière heure avant le coucher par une « boîte du coucher » avec des livres et des puzzles. Presque toutes ont tenu. Leurs tout-petits ont peut-être un peu mieux dormi, mais par rapport aux familles qui n'avaient rien changé, le gain n'était pas clair. Les auteurs précisent qu'un essai plus grand reste nécessaire.[^4]
 
 - Gardez un rituel court et prévisible : bain, pyjama, histoire, câlin.
 - Éteignez aussi la télévision de la pièce, même si personne ne la regarde.
@@ -103,21 +103,25 @@ Beaucoup d'enfants ont l'habitude d'un programme avant de dormir, et changer peu
 **Un rituel de 20 minutes et un « parking » à téléphones.** Dès 2 ans. Il vous faut une lampe douce, un livre, et un panier ou une étagère pour les appareils.
 
 1. Environ une heure avant le coucher, tous les appareils vont au parking, ceux des parents aussi.
-2. Baissez la lumière et préparez un bain ou une toilette tiède.
+2. Baissez la lumière et préparez un bain ou une toilette tiède. Restez à côté d'un jeune enfant dans l'eau.
 3. Lisez une histoire ensemble, ou laissez les plus grands lire seuls.
 4. Terminez par cinq minutes de discussion calme : une bonne chose de la journée, une chose qui fait envie pour demain.
 
-Imprimez le [tableau du rituel du coucher](/printables) et laissez votre enfant cocher chaque étape. Pour faire le point sur toute votre soirée, essayez notre [calculateur de risque pour le sommeil](/tools/sleep-risk-calculator).
+Imprimez notre [tableau du coucher vierge](/print/bedtime-chart-blank), écrivez-y vos étapes et laissez votre enfant les cocher. Pour faire le point sur toute votre soirée, essayez notre [calculateur de risque pour le sommeil](/tools/sleep-risk-calculator).
 
 ## Quand demander de l'aide
 
+**Si votre enfant cesse de respirer,** a du mal à respirer, devient bleu ou gris autour des lèvres, ou est tout mou ou impossible à réveiller, appelez tout de suite le numéro d'urgence local.[^6]
+
+Si quelqu'un est en danger immédiat, appelez tout de suite le numéro d'urgence local. Cherchez une ligne d'écoute gratuite sur [Find A Helpline](https://findahelpline.com). S'il n'y en a pas pour votre pays, adressez-vous à un médecin, à un hôpital ou à un adulte de confiance.
+
+Si votre enfant parle de se faire du mal ou de ne plus vouloir vivre, demandez de l'aide aujourd'hui et restez avec lui.
+
 Parlez à votre médecin ou à un spécialiste du sommeil si votre enfant :
 
-- ronfle fort presque toutes les nuits, ou semble faire des pauses respiratoires ou suffoquer en dormant ;
+- ronfle fort presque toutes les nuits, ou semble faire de courtes pauses respiratoires ou suffoquer en dormant (dans ce cas, consultez vite) ;
 - a du mal à s'endormir ou à rester endormi presque toutes les nuits depuis des semaines, malgré un rituel calme ;
 - est très somnolent dans la journée, s'endort en classe, ou si son humeur ou ses résultats scolaires en souffrent.
-
-Si quelqu'un est en danger immédiat, appelez tout de suite le numéro d'urgence local. Vous pouvez trouver une ligne d'écoute gratuite et confidentielle dans votre pays sur [Find A Helpline](https://findahelpline.com).
 
 *Cet article est une information générale et ne remplace pas un avis médical. Si vous êtes inquiet pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.*
 
@@ -130,3 +134,5 @@ Si quelqu'un est en danger immédiat, appelez tout de suite le numéro d'urgence
 [^4]: Pickard H, Chu P, Essex C, et al. (2024). Toddler screen use before bed and its effect on sleep and attention: a randomized clinical trial. *JAMA Pediatrics*, 178(12), 1270-1279. https://doi.org/10.1001/jamapediatrics.2024.3997
 
 [^5]: Bauducco S, Pillion M, Bartel K, et al. (2024). A bidirectional model of sleep and technology use: A theoretical review of how much, for whom, and which mechanisms. *Sleep Medicine Reviews*, 76, 101933. https://doi.org/10.1016/j.smrv.2024.101933
+
+[^6]: National Health Service (UK). Bronchiolitis (when to call for emergency help). https://www.nhs.uk/conditions/bronchiolitis/

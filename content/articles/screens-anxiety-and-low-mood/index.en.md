@@ -1,9 +1,9 @@
 ---
 translationKey: screens-anxiety-and-low-mood
 title: "Screens, anxiety and low mood in kids and teens: what helps"
-description: Research finds a small link between screen use and anxiety or low mood, and it runs both ways. Sleep, movement and people are the best places to start.
+description: Research finds a small link between screen use and anxiety or low mood, and it runs both ways. Sleep, movement and people are good places to start.
 date: "2023-12-06"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/two-people-laptops-kitchen-table.webp
@@ -15,7 +15,7 @@ faq:
   - q: Is doomscrolling a sign that something is wrong?
     a: "It can be. Many people scroll more when they feel worried, lonely or low, and long scrolling can then leave them feeling worse. Doomscrolling is not a diagnosis, but it is worth a gentle question: \"I've noticed you're on your phone a lot late at night. How are you doing?\" Look at sleep and mood, not just minutes."
   - q: Can online friends help an anxious child?
-    a: "Yes, they can. Online friends can offer real support, especially for children who feel different or isolated where they live. The goal is not to remove them but to keep a balance: some time with people face to face, safe privacy settings, and an open door so your child can tell you if something online feels wrong."
+    a: "They can. Online friends can offer real support, especially to children who feel different or isolated where they live. But some people online pretend to be someone else, so your child should never meet an online friend without you. Keep some time for people they know in person, set safe privacy settings, and make it easy for your child to tell you if something online feels wrong."
 sourceLocale: en
 translation:
   status: source
@@ -29,19 +29,19 @@ legacy:
   wpUrl: https://cms.curosee.com/articles/screen-exposure/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/
 ---
 
-Studies find a link between screen use and anxiety or low mood in children and teens, but it is usually small and it runs both ways: screens can feed worry, and worried or low children often turn to screens. The changes that help most are often not about screens at all: better sleep, daily movement and time with people.
+Studies find a link between screen use and anxiety or low mood in children and teens, but it is usually small and it runs both ways: screens can feed worry, and worried or low children often turn to screens. Good places to start are sleep, daily movement and time with people.
 
 ## Key takeaways
 
-- The link between screen use and anxiety or low mood is real but small, and it works in both directions.
-- Screens can crowd out sleep, movement and time with friends, which all protect mood.
+- The link between screen use and anxiety or low mood is real but small on average, and it works in both directions.
+- Screens can crowd out sleep, movement and time with friends.
 - A child who is anxious or low may use screens more to cope, so heavy use can be a signal, not only a cause.
-- Start with sleep, movement and people before cutting screen time.
-- If low mood lasts more than two weeks, or your child talks about self-harm, get help.
+- Good places to start are sleep, movement and time with people, before cutting screen time.
+- If low mood lasts more than two weeks, or is severe or getting worse before that, get help. If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them.
 
 ## Do screens cause anxiety and depression in children?
 
-The best evidence says screens are one small piece of a bigger picture, not the main cause.
+On average, the links are small, and they do not show that screens are the cause.
 
 - A 2025 review of 117 long-term studies, covering more than 290,000 children, found small effects in both directions. Screen use predicted later emotional and social problems, and those problems predicted more screen use later. Links were stronger for gaming than for other uses.[^1]
 - A 2022 review of 87 studies of children aged 12 and under found small links between more screen time and more anxious or low feelings, and somewhat larger links with acting-out behaviour.[^2]
@@ -69,7 +69,7 @@ So heavy use can be a sign that something else is going on. It is worth asking a
 
 ## What should we change first?
 
-Start with three things that protect mood for everyone.
+Start with three things that are good for the whole family. They do not replace care. If your child takes a medicine or sees a therapist, change nothing without asking the doctor.
 
 1. **Sleep.** Phones and tablets charge outside the bedroom at night, and the hour before bed is screen-free. Our article on [screens and sleep](/articles/screen-time-before-bed) explains why.
 2. **Movement.** Some active play or exercise every day, ideally outside. It does not need to be sport; a walk or a dance counts.
@@ -93,18 +93,28 @@ Pick a relaxed moment, side by side rather than face to face. Keep your tone cur
 
 Listen without fixing straight away. Thank them for telling you. Ask what would help. If they don't want to talk, leave the door open: "Whenever you're ready, I'm here."
 
+If they tell you that someone is hurting or threatening them, say it is not their fault. Don't confront that person, even if you know them, and don't delete anything.[^8] Get help the same day from a child-protection service, a doctor, a helpline or the police, starting with the one that is safest for your child.
+
+But if your child seems hopeless, says goodbye as if for good, hurts themselves, or you are worried about their safety for any other reason, do not wait for them to be ready.[^6] Ask directly and calmly: "Are you thinking about dying, or about killing yourself?" Asking does not put the idea in their head.[^5] If the answer is yes, or you are not sure, get help today and stay with them. Don't shout, don't punish them, don't take their phone away, and don't promise to keep it secret.[^7]
+
 If someone in your family is struggling with screen use and you are not sure how to help, our course [Someone I Love Is Lost in Screens](/courses/someone-i-love-lost-in-screens) offers step-by-step support.
 
 ## When to get help
 
+**Act now.** If someone is in immediate danger, call your local emergency number now. Look for a free helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go to a doctor, a hospital or an adult you trust.
+
+If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them. Do the same if you see signs of self-harm, such as wounds they cannot explain. Ask the professional how to make your home safer.
+
+If they have hurt themselves badly, have swallowed something dangerous, or you cannot keep them safe, call your local emergency number now, even if they seem well.[^9]
+
+If your child faints, is losing weight fast, or refuses to eat or drink, see a doctor the same day.
+
 Talk to your doctor or a mental health professional if:
 
-- low mood, worry or irritability lasts more than **two weeks**;
+- low mood, worry or irritability lasts more than **two weeks**, or is severe or gets worse before that;
 - your child pulls away from friends, family or activities they used to enjoy;
 - sleep, eating or school change a lot;
 - worry stops them doing everyday things.
-
-**Act now** if your child talks about hurting themselves, says life is not worth living, or you see signs of self-harm. Stay with them, stay calm and get help the same day. If someone is in immediate danger, call your local emergency number now. You can find free, verified helplines in your country at [Find A Helpline](https://findahelpline.com).
 
 ## Try this offline
 
@@ -115,7 +125,7 @@ Talk to your doctor or a mental health professional if:
 3. Notice three things around you together: a sound, a colour, something that makes you smile.
 4. At the end, ask: "Shall we do this again this week?"
 
-Printable: a weekly mood and offline log is coming soon to CuroSee's printables. For now, a notebook where your teen jots down sleep, mood and one good moment each day works well.
+Printable: our [conversation starters](/printables/conversation-starters) can help you talk along the way.
 
 This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.
 
@@ -123,3 +133,8 @@ This article is general information, not medical advice. If you are worried abou
 [^2]: Eirich R, McArthur BA, Anhorn C, McGuinness C, Christakis DA, Madigan S (2022). Association of Screen Time With Internalizing and Externalizing Behavior Problems in Children 12 Years or Younger: A Systematic Review and Meta-analysis. *JAMA Psychiatry*, 79(5), 393-405. https://doi.org/10.1001/jamapsychiatry.2022.0155
 [^3]: Orben A, Przybylski AK (2019). The association between adolescent well-being and digital technology use. *Nature Human Behaviour*, 3(2), 173-182. https://doi.org/10.1038/s41562-018-0506-1
 [^4]: National Academies of Sciences, Engineering, and Medicine (2024). *Social Media and Adolescent Health*. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396
+[^5]: Dazzi T, Gribble R, Wessely S, Fear NT (2014). Does asking about suicide and related behaviours induce suicidal ideation? What is the evidence? *Psychological Medicine*, 44(16), 3361-3363. https://doi.org/10.1017/S0033291714001299
+[^6]: National Institute of Mental Health (US). Warning Signs of Suicide. https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide
+[^7]: US national suicide prevention lifeline. Help Someone Else. https://988lifeline.org/help-someone-else/
+[^8]: Kids Helpline (Australia). Responding to disclosures of child abuse. https://kidshelpline.com.au/parents/issues/responding-disclosures-child-abuse
+[^9]: National Health Service (UK). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ and Poisoning. https://www.nhs.uk/conditions/poisoning/

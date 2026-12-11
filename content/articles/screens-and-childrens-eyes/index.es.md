@@ -1,27 +1,20 @@
 ---
 translationKey: screens-and-childrens-eyes
-title: "Por qué importan las pausas de pantalla: ojos, cuerpo y ánimo"
-description: Las pausas regulares descansan la vista, hacen que los niños se muevan y ayudan a su ánimo. Qué dice la investigación y cómo incluirlas en el día.
+title: "¿Son malas las pantallas para los ojos de mi hijo?"
+description: "Qué dice la investigación sobre las pantallas y los ojos de los niños: miopía, ojos cansados y luz azul, y por qué salir al aire libre va primero."
 date: "2023-12-26"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents/young-people-bedroom-breaks.webp
 imageAlt: En un dormitorio, unos jóvenes hacen distintos tipos de pausa. Uno está sentado frente a un portátil, otro pedalea en una bicicleta estática, otro mira por la ventana y otro lee en la cama.
 imageCredit: Ramiro Pianarosa / Unsplash
-faq:
-  - q: ¿Sirven las gafas de luz azul?
-    a: La Academia Estadounidense de Oftalmología no recomienda las gafas de luz azul, porque no hay pruebas sólidas de que la luz azul de las pantallas dañe los ojos. Los ojos cansados y secos tras usar pantallas suelen deberse a mirar fijamente mucho rato sin parpadear ni apartar la vista. Las pausas regulares y el tiempo al aire libre ayudan más.
-  - q: ¿Las pantallas causan miopía?
-    a: "La miopía se ha vuelto más frecuente en los niños, y se cree que las actividades de cerca, como leer y usar pantallas, influyen. El hallazgo más claro tiene que ver con el tiempo al aire libre: en un gran ensayo escolar en China, los niños que pasaban 40 minutos más fuera cada día de colegio tenían menos probabilidades de volverse miopes en tres años. Así que jugar al aire libre es de lo mejor que puedes añadir."
-  - q: ¿Cada cuánto deberían hacer una pausa?
-    a: "Para la vista, una regla sencilla es la 20-20-20: cada 20 minutos, mirar algo a unos 6 metros durante 20 segundos. Para el cuerpo, levantarse y moverse al menos cada hora más o menos, y más a menudo los más pequeños. No hay un intervalo perfecto, así que elegid un ritmo que la familia pueda mantener."
 seo:
-  title: "Pausas de pantalla en niños: ojos, cuerpo y ánimo"
+  title: "Pantallas y ojos de los niños: qué dice la investigación"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 9d13ac60223b9b6e
+  sourceHash: 49122b070db5559a
 draft: false
 aliases:
   - /articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents
@@ -30,77 +23,92 @@ legacy:
   wpUrl: https://cms.curosee.com/articles/screen-exposure/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents/
 ---
 
-Las pausas de pantalla descansan la vista, hacen que los niños se muevan y pueden ayudar a su ánimo. Un buen ritmo: una mirada breve a lo lejos cada 20 minutos, una pausa para moverse al menos cada hora y tiempo al aire libre cada día. Las pausas funcionan mejor cuando forman parte de la rutina, no cuando son un castigo.
+Las pantallas pueden cansar la vista, pero eso no causa un daño duradero.[^6] La pregunta importante es la miopía. Los niños que pasan más tiempo con pantallas son miopes más a menudo, aunque eso no prueba que las pantallas sean la causa. Lo primero que añadiríamos es sencillo: más tiempo al aire libre, cada día.
 
 ## Lo esencial
 
-- Las pausas cortas y regulares alivian la vista cansada; la regla 20-20-20 es un recordatorio fácil.
-- El tiempo al aire libre se asocia con menor riesgo de miopía en los niños.
-- Entre los 5 y los 17 años, los niños necesitan de media al menos 60 minutos de actividad física al día, y las pausas les ayudan a lograrlo.
-- Los niños que se mueven más, duermen bien y pasan menos tiempo con pantallas de ocio suelen tener mejor salud mental.
-- Incluye las pausas en el día con señales como el final de un episodio o de una parte de los deberes.
+- El tiempo al aire libre con luz de día puede reducir el riesgo de miopía, así que empezaríamos por ahí.
+- Más tiempo de pantalla se asocia con más miopía. Leer y escribir de cerca también cuenta.
+- Los ojos cansados y secos suelen pedir una pausa. La regla 20-20-20 es un recordatorio, no un tratamiento probado.
+- No hay pruebas científicas de que la luz azul de las pantallas dañe los ojos.
+- Un brillo blanco en la pupila necesita una revisión urgente. Perder la vista de repente es una emergencia.
 
-## ¿Qué hacen las pausas por los ojos?
+## ¿Las pantallas vuelven miopes a los niños?
 
-Mirar algo de cerca durante mucho rato hace trabajar mucho a los músculos del ojo, y al concentrarnos en una pantalla parpadeamos menos. Eso puede dejar los ojos cansados, secos o con visión borrosa. Estos síntomas suelen ser pasajeros y desaparecen con descanso.[^1]
+La miopía hace que lo que está lejos se vea borroso. Suele empezar entre los 6 y los 13 años, y puede repetirse en una misma familia.[^1]
 
-La Academia Estadounidense de Oftalmología (AAO) propone la **regla 20-20-20**: cada 20 minutos, mirar algo a unos 6 metros (20 pies) durante 20 segundos.[^2] Es un consejo de comodidad para la vista cansada, no un tratamiento.
+Una revisión de 2025 reunió 45 estudios con más de 335 000 personas. Cada hora diaria más de pantalla se asociaba con más probabilidad de miopía.[^2] Es una relación, no una prueba. Los niños que usan mucho las pantallas quizá también pasan menos tiempo fuera.
 
-El tiempo al aire libre también cuenta. En un ensayo escolar en Cantón (China), niños de seis años con 40 minutos más de actividad al aire libre cada día de colegio tuvieron menos probabilidades de desarrollar miopía en tres años: un 30,4 % frente a un 39,5 % en los demás colegios.[^3] La AAO también aconseja tiempo al aire libre y pausas para mirar a lo lejos a los niños que usan pantallas.[^4]
+Las pantallas no son la única actividad de cerca. Según la Organización Mundial de la Salud (OMS), pasar mucho rato mirando de cerca es un factor de riesgo, y eso incluye los libros y los deberes.[^3]
 
-## ¿Qué hacen las pausas por el cuerpo?
+## ¿Por qué va primero el tiempo al aire libre?
 
-La Organización Mundial de la Salud (OMS) recomienda que los niños y adolescentes de 5 a 17 años hagan de media al menos 60 minutos de actividad física moderada a intensa al día, y que limiten el tiempo de pantalla de ocio.[^5] La OMS no da un número de horas de pantalla para esta franja de edad.
+Aquí es donde la investigación es más clara. En Cantón, China, niños de seis años de 12 escuelas participaron en un ensayo. La mitad de las escuelas añadió 40 minutos de actividad al aire libre a cada día de clase. Tres años después, el 30,4 % de sus alumnos se habían vuelto miopes, frente al 39,5 % en las demás escuelas.[^4]
 
-Pasar mucho tiempo sentado lo pone más difícil. Las pausas son una oportunidad para levantarse, estirarse, caminar, correr o ayudar en una tarea. Para muchos niños, varios ratos cortos a lo largo del día suman más fácilmente que una sesión larga.
+Una revisión de cinco ensayos, de 2024, coincide en que el tiempo al aire libre puede reducir el riesgo. Los cinco se hicieron en China o Taiwán. No está claro si salir frena una miopía que ya ha empezado.[^5]
 
-## ¿Pueden las pausas ayudar al ánimo?
+Según la OMS, unos 90 minutos al día al aire libre, con luz de día, ayudan a proteger de la miopía.[^3] Si te parece mucho, repártelo: el camino a la escuela, el recreo, el parque, un rato de pelota antes de cenar. Algunos días serán más cortos. Protege a tu hijo del sol como siempre y enséñale a no mirar nunca directamente al sol.
 
-Las pausas van unidas a hábitos más sanos en general. Una revisión de estudios encontró que los niños y jóvenes que cumplían más recomendaciones de movimiento (actividad física, tiempo de pantalla de ocio y sueño) tendían a tener mejor salud mental.[^6] Durante la pandemia de COVID-19, una encuesta en Estados Unidos a 1000 padres encontró que los niños de 6 a 17 años menos activos y con más tiempo de pantalla tenían, de media, peor salud mental.[^7] Estos estudios muestran relaciones, no la prueba de que las pantallas causen el bajo ánimo, pero apuntan en la misma dirección: moverse, dormir y pasar tiempo sin conexión van de la mano.
+## ¿Las pantallas cansan la vista?
 
-El sueño forma parte de esto. Las pantallas a última hora pueden retrasar la hora de dormir. Nuestro artículo sobre [las pantallas y el sueño](/articles/screen-time-before-bed) explica cómo protegerlo.
+Sí. Después de mucho rato mirando de cerca, los ojos pueden doler, estar cansados, secos o ver borroso, y a algunos niños les duele la cabeza. Esto no causa un daño permanente.[^6]
 
-## ¿Cómo incluimos las pausas en el día?
+Quizá conoces la **regla 20-20-20**: cada 20 minutos, mirar algo a unos 6 metros durante 20 segundos. No hace daño, pero hay poca investigación detrás. En un estudio pequeño con adultos jóvenes, las pausas de 20 segundos no aliviaron el cansancio de los ojos.[^7] En otro estudio pequeño, los avisos para descansar sí ayudaron a personas que usaban el ordenador, pero el efecto había desaparecido una semana después.[^8] Ninguno de los dos estudió a niños.
 
-- **Aprovecha los puntos de parada naturales:** el final de un episodio, un nivel, una parte de los deberes o un vídeo.
-- **Usa un temporizador que controle el niño,** en lugar de avisar tú.
-- **Ten una lista corta de ideas para la pausa** junto a la pantalla: un vaso de agua, cinco saltos, mirar por la ventana, acariciar al gato.
-- **Salid cada día,** aunque sean 15 minutos, y más los fines de semana.
-- **Haced los deberes en pantalla en bloques cortos,** con una pausa entre ellos. Nuestro artículo sobre [las pantallas en el colegio](/articles/screens-and-homework) tiene más ideas.
-- **Haz pausas tú también.** Los niños copian lo que ven.
+Úsala como recordatorio si a tu hijo le gusta. Nosotros preferimos una pausa de verdad, lejos de la pantalla y al aire libre cuando se pueda.
 
-Anotad el ritmo de pausas de la familia en un plan común con nuestra [herramienta de plan de medios](/tools/media-plan).
+## ¿La luz azul daña los ojos de los niños?
 
-Para saber qué tiempo de pantalla conviene a cada edad, consulta nuestra [guía por edades](/articles/screen-time-by-age).
+No hay pruebas científicas de que la luz azul de las pantallas dañe los ojos.[^6] Las gafas con filtro de luz azul quizá tampoco alivien el cansancio de los ojos, según una revisión de estudios en adultos.[^9] Nosotros no gastaríamos dinero en ellas.
+
+El sueño es otra cuestión. Nuestro artículo sobre [las pantallas antes de dormir](/articles/screen-time-before-bed) explica qué ayuda por la noche.
+
+## ¿Qué puedo hacer en casa?
+
+- **Reserva primero el tiempo al aire libre** y coloca las pantallas alrededor. Nuestra [herramienta de plan de medios](/tools/media-plan) puede ayudarte.
+- **Corta los ratos largos de mirar de cerca,** con los libros y los deberes igual que con las pantallas.
+- **Pide revisiones de la vista.** Pregunta cada cuánto se hacen donde vives. Las revisiones regulares importan aunque no haya síntomas.
+- **Si tu hijo tiene gafas, deja que las use.** Las gafas no empeoran la vista.[^3]
+
+Para el tiempo de pantalla en cada edad, consulta nuestra [guía por edades](/articles/screen-time-by-age).
 
 ## Cuándo pedir ayuda
 
-Acude a un óptico-optometrista o a un médico si tu hijo:
+**Llama al número de emergencias de tu país o ve a un hospital ahora** si tu hijo deja de ver de repente con un ojo o con los dos, siente de repente un dolor muy fuerte en un ojo, tiene un producto químico o algo punzante en el ojo, o si su vista cambia después de una lesión en el ojo. Haz lo mismo si ve doble después de un golpe en la cabeza, o si la visión borrosa o doble viene con un dolor de cabeza muy fuerte.[^11][^13][^14] Si es un producto químico, enjuaga el ojo enseguida con agua limpia, sin parar.
 
-- entrecierra los ojos, se los frota mucho o se acerca mucho las pantallas y los libros;
-- tiene a menudo dolor de cabeza después de leer o usar pantallas;
-- se queja de visión borrosa o doble;
+**Pide una cita urgente con un médico o un especialista de la vista** si tu hijo tiene un brillo blanco en la pupila (a menudo se ve en las fotos), un ojo que se desvía hacia dentro o hacia fuera, dolor de ojo, hinchazón alrededor del ojo o cualquier otro cambio repentino en la vista.[^10]
+
+Pide pronto una revisión de la vista si tu hijo:[^3][^12]
+
+- entrecierra los ojos, se los frota mucho o cierra uno para mirar;
+- se acerca mucho los libros o las pantallas, o se sienta muy cerca de la tele;
+- tiene a menudo dolor de cabeza;
 - tiene dificultades para ver la pizarra en clase.
-
-Las revisiones periódicas de la vista son una buena idea para todos los niños, aunque no tengan síntomas.
 
 ## Prueba esto sin pantallas
 
-**La ruleta de pausas activas** (5 minutos, desde los 5 años, necesitas papel, lápiz y un cuenco)
+**El juego de lo más lejano** (10 minutos, desde los 4 años, no necesitas nada)
 
-1. Juntos, escribid diez actividades rápidas en papelitos: diez saltos, bailar una canción, dar una vuelta al jardín, mantener el equilibrio a la pata coja, andar como animales, etc.
-2. Doblad los papelitos y ponedlos en un cuenco cerca de donde se usan las pantallas.
-3. En cada pausa, tu hijo saca un papelito y lo hace. Puedes unirte.
-4. Añadid ideas nuevas cada semana y deja que tu hijo invente algunas.
+1. Sal con tu hijo a la luz del día y busca un sitio seguro, lejos de los coches.
+2. Uno de los dos elige algo lejano: un tejado, un árbol, un pájaro. Nunca el sol.
+3. Da pistas hasta que el otro lo encuentre: «Es rojo y está muy alto».
+4. Cambien los papeles. ¿Quién encuentra lo que está más lejos?
 
-Imprimible: nuestras tarjetas de actividades, con ideas para el aire libre y para toda la familia, estarán pronto en los imprimibles de CuroSee. Mientras tanto, los papelitos del cuenco cumplen la misma función.
+Imprimible: nuestro [buscador de actividades](/printables/activities) tiene más ideas, con tarjetas para imprimir.
 
-Este artículo es información general, no consejo médico. Si te preocupan la vista o la salud de tu hijo, habla con tu médico o con un profesional de la visión.
+Este artículo es información general, no consejo médico. Si te preocupa la vista de tu hijo, habla con tu médico o con un profesional de la visión.
 
-[^1]: American Academy of Ophthalmology. What Is Eye Strain? https://www.aao.org/eye-health/diseases/what-is-eye-strain
-[^2]: American Academy of Ophthalmology (2021). Should You Be Worried About Blue Light? https://www.aao.org/eye-health/tips-prevention/should-you-be-worried-about-blue-light
-[^3]: He M, Xiang F, Zeng Y, et al. (2015). Effect of Time Spent Outdoors at School on the Development of Myopia Among Children in China: A Randomized Clinical Trial. *JAMA*, 314(11), 1142-1148. https://doi.org/10.1001/jama.2015.10803
-[^4]: American Academy of Ophthalmology (2026). Screen Use for Kids. https://www.aao.org/eye-health/tips-prevention/screen-use-kids
-[^5]: World Health Organization (2020). WHO guidelines on physical activity and sedentary behaviour. https://www.who.int/publications/i/item/9789240015128
-[^6]: Sampasa-Kanyinga H, Colman I, Goldfield GS, et al. (2020). Combinations of physical activity, sedentary time, and sleep duration and their associations with depressive symptoms and other mental health problems in children and adolescents: a systematic review. *International Journal of Behavioral Nutrition and Physical Activity*, 17, 72. https://doi.org/10.1186/s12966-020-00976-x
-[^7]: Tandon PS, Zhou C, Johnson AM, Gonzalez ES, Kroshus E (2021). Association of Children's Physical Activity and Screen Time With Mental Health During the COVID-19 Pandemic. *JAMA Network Open*, 4(10), e2127892. https://doi.org/10.1001/jamanetworkopen.2021.27892
+[^1]: National Health Service (UK). Short-sightedness (myopia). https://www.nhs.uk/conditions/short-sightedness/
+[^2]: Ha A, Lee YJ, Lee M, Shim SR, Kim YK (2025). Digital Screen Time and Myopia: A Systematic Review and Dose-Response Meta-Analysis. *JAMA Network Open*, 8(2), e2460026. https://doi.org/10.1001/jamanetworkopen.2024.60026
+[^3]: World Health Organization. Science in 5, episode 108: How can you protect your child's vision? https://www.who.int/activities/raising-awareness-on-eye-care/science-in-5/episode--108---how-can-you-protect-your-child-s-vision
+[^4]: He M, Xiang F, Zeng Y, et al. (2015). Effect of Time Spent Outdoors at School on the Development of Myopia Among Children in China: A Randomized Clinical Trial. *JAMA*, 314(11), 1142-1148. https://doi.org/10.1001/jama.2015.10803
+[^5]: Kido A, Miyake M, Watanabe N (2024). Interventions to increase time spent outdoors for preventing incidence and progression of myopia in children. *Cochrane Database of Systematic Reviews*, CD013549. https://doi.org/10.1002/14651858.CD013549.pub2
+[^6]: Association of Optometrists (UK). Screen time for kids: facts for parents. https://www.aop.org.uk/advice-and-support/for-patients/childrens-eye-health/screen-time-for-kids-facts-for-parents
+[^7]: Johnson S, Rosenfield M (2023). 20-20-20 Rule: Are These Numbers Justified? *Optometry and Vision Science*, 100(1), 52-56. https://doi.org/10.1097/OPX.0000000000001971
+[^8]: Talens-Estarelles C, Cerviño A, García-Lázaro S, et al. (2023). The effects of breaks on digital eye strain, dry eye and binocular vision: Testing the 20-20-20 rule. *Contact Lens and Anterior Eye*, 46(2), 101744. https://doi.org/10.1016/j.clae.2022.101744
+[^9]: Singh S, Keller PR, Busija L, et al. (2023). Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults. *Cochrane Database of Systematic Reviews*, CD013244. https://doi.org/10.1002/14651858.CD013244.pub2
+[^10]: National Health Service (UK). Symptoms of retinoblastoma. https://www.nhs.uk/conditions/retinoblastoma/symptoms/
+[^11]: National Health Service (UK). Double vision. https://www.nhs.uk/conditions/double-vision/
+[^12]: National Health Service (UK). Eye tests in children. https://www.nhs.uk/tests-and-treatments/eye-tests-in-children/
+[^13]: National Health Service (UK). Vision loss. https://www.nhs.uk/conditions/vision-loss/
+[^14]: National Health Service (UK). Eye injuries. https://www.nhs.uk/conditions/eye-injuries/

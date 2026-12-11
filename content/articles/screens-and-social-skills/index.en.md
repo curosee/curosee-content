@@ -3,7 +3,7 @@ translationKey: screens-and-social-skills
 title: Do screens hurt children's social skills? How to build them
 description: Screens are linked with small social and emotional effects, in both directions. Children build social skills through play, talk and practice with people.
 date: "2023-08-03"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants/children-classroom-craft-table.webp
@@ -11,7 +11,7 @@ imageAlt: Children sit side by side at a long craft table in a classroom, drawin
 imageCredit: Cdc / Unsplash
 faq:
   - q: Can screens make a child autistic?
-    a: No. There is no good evidence that screens cause autism, which is a developmental difference with mostly genetic roots. Some autistic children are drawn to screens, and a lot of screen time can mean fewer chances to practise talking and playing, so it is still worth balancing. If your child does not respond to their name, rarely points or shares attention, or loses words or skills, talk to your doctor.
+    a: There is no good evidence that they can. A 2023 review of 46 studies (Ophir and colleagues, JAMA Network Open) found that the claimed link is not well supported. Autism has mostly genetic roots, as a 2019 study of two million children in five countries showed (Bai and colleagues, JAMA Psychiatry). Some autistic children are very drawn to screens. If your child does not respond to their name, rarely points or shares attention, or loses words or skills, see a doctor soon. Don't wait to see whether less screen time helps.
   - q: My child is an only child. Do screens matter more?
     a: "Not necessarily. Only children build social skills like other children: through time with parents, relatives, friends, nursery or school, clubs and play dates. What matters is that screens do not crowd out those chances. Inviting a friend over, joining a club or playing a board game with you all give useful practice."
   - q: Do video calls with cousins or grandparents count as screen time?
@@ -32,7 +32,7 @@ legacy:
   wpUrl: https://cms.curosee.com/articles/screen-exposure/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants/
 ---
 
-Screens on their own do not ruin social skills, but research links heavy use with small social and emotional effects, in both directions. Children learn to read faces, take turns and handle feelings by practising with people. The best protection is plenty of play, talk and shared time, with screens kept from crowding them out.
+Probably only a little, on average. Research links screen use with small social and emotional effects, in both directions. Children learn to read faces, take turns and handle feelings by practising with people. So we would protect plenty of play, talk and shared time, and keep screens from crowding them out.
 
 ## Key takeaways
 
@@ -52,7 +52,7 @@ That practice happens in ordinary moments: chatting at dinner, playing make-beli
 
 **What the research says.** A 2025 review of 117 long-term studies, covering more than 290,000 children, found small effects in both directions. Screen use predicted later emotional and social problems, and those problems predicted more screen use later. Links were stronger for gaming than for other uses.[^1] In other words, screens can add to difficulties, and children who are struggling may also turn to screens more.
 
-For very young children, the context matters. A study in which 210 caregivers of children aged 12 to 36 months kept a one-day diary found that toddlers flagged as at risk of social and emotional delay were about six times as likely to have screens on during five or more daily routines, such as meals, bedtime or play.[^2] It was a small snapshot at one point in time, so it cannot show cause, but it suggests where to start: the daily routines where children would otherwise talk and interact.
+For very young children, the context matters. A study in which 210 caregivers of children aged 12 to 36 months kept a one-day diary looked at ten daily routines, such as meals, bedtime or play. Toddlers flagged as at risk of social and emotional delay typically had a screen on during seven of them, against five for the other toddlers.[^2] It was a small snapshot at one point in time, so it cannot show cause, but it suggests where to start: the daily routines where children would otherwise talk and interact.
 
 **Where screens tend to get in the way:**
 - at meals, when they replace conversation (see our article on [screens at the dinner table](/articles/screens-at-the-dinner-table));
@@ -64,7 +64,7 @@ For very young children, the context matters. A study in which 210 caregivers of
 - video calls that keep children close to relatives and friends far away;
 - games played together, on the sofa or online with friends they know (our article on [video games and friendships](/articles/video-games-and-friendships) looks at both sides);
 - shows and stories that you watch together and talk about afterwards;
-- for some children, online communities that help them feel less alone.
+- for some teenagers, online communities that help them feel less alone.
 
 For babies and toddlers, our article on [screens and early development](/articles/screens-babies-and-toddlers) covers the first years in more detail.
 
@@ -90,6 +90,10 @@ Write your screen-free times, such as meals and play dates, into a family plan w
 
 ## When to get help
 
+If someone is in immediate danger, call your local emergency number now. Look for a free helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go to a doctor, a hospital or an adult you trust.
+
+If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them.
+
 Talk to your doctor, health visitor or your child's teacher if your child:
 
 - loses words, skills or interest in people that they had before;
@@ -98,7 +102,7 @@ Talk to your doctor, health visitor or your child's teacher if your child:
 - seems very anxious, withdrawn or unhappy for weeks;
 - becomes very upset or aggressive when screens end, often.
 
-These signs do not mean screens are the cause, but they deserve a closer look.
+These signs do not mean screens are the cause, but they deserve a closer look. If your child has lost words or skills, don't wait: see a doctor soon.
 
 ## Try this offline
 
@@ -109,7 +113,7 @@ These signs do not mean screens are the cause, but they deserve a closer look.
 3. Everyone guesses. Then talk: "When did you last feel like that? What helped?"
 4. For older children, add harder feelings such as jealous, embarrassed or relieved.
 
-Printable: our conversation-starter cards are coming soon to CuroSee's printables. Until then, your feelings slips make a good set of prompts for dinner.
+Printable: our [conversation starters](/printables/conversation-starters) give you more questions for dinner.
 
 This article is general information, not medical advice. If you are worried about your child's development, talk to your doctor or a qualified professional.
 

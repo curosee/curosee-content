@@ -1,9 +1,9 @@
 ---
 translationKey: screens-and-learning-difficulties
 title: Can screens cause learning difficulties? Myths and facts
-description: Screens do not cause dyslexia, dyscalculia or ADHD. They can affect sleep, attention and talk, and some technology helps children who learn differently.
+description: There is no good evidence that screens cause dyslexia or ADHD. They can affect sleep, attention and talk, and some tools help children who learn differently.
 date: "2023-08-03"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants/cover.webp
@@ -11,9 +11,9 @@ imageAlt: A child wearing headphones writes notes next to a laptop
 imageCredit: Compare Fibre / Unsplash
 faq:
   - q: Do screens cause ADHD?
-    a: No. ADHD is linked to genetic differences and often runs in families. One study of teenagers found that very frequent digital media use was linked to a modestly higher chance of reporting ADHD symptoms two years later, but it could not show that screens caused them. Screens may make attention harder for some children, especially when they cut into sleep.
+    a: There is no good evidence that they do. ADHD is linked to genetic differences and often runs in families. A study of about 2,600 teenagers found that about 10 in 100 of the heaviest digital media users reported ADHD symptoms over the next two years, against about 5 in 100 of those without heavy use. It could not show that screens caused them. Screens may make attention harder for some children, especially when they cut into sleep.
   - q: Can screens cause autism?
-    a: No. The NHS explains that autism is something a person is born with and that its exact cause is not known, though it can run in families. Some autistic children are very drawn to screens, which can make the link look reversed. If you notice signs of autism, talk to your doctor; screen habits are not the cause.
+    a: There is no good evidence that they do. The NHS explains that autism is something a person is born with and that its exact cause is not known, though it can run in families. Some autistic children are very drawn to screens. If your child loses words or skills, does not respond to their name or rarely points at things, see a doctor soon. Don't wait to see whether less screen time helps.
   - q: Are learning apps useful for children with learning difficulties?
     a: Some tools can help a lot, especially text-to-speech, audiobooks, speech-to-text and settings that make text easier to read. They work best as support chosen with the teacher, not as a replacement for teaching. Be careful with apps that promise to cure or train away dyslexia or ADHD; no app can do that.
 sourceLocale: en
@@ -28,28 +28,28 @@ legacy:
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants/
 ---
 
-No. Screens do not cause dyslexia, dyscalculia or ADHD. These are differences in how the brain develops, and they often run in families. Screens can still affect learning indirectly, through sleep, attention and how much children talk and play. Used well, technology such as text-to-speech can also help children who learn differently.[^1][^2]
+There is no good evidence that screens cause dyslexia, dyscalculia or ADHD. These are differences in how the brain develops, and they often run in families. Screens can still affect learning indirectly, through sleep, attention and how much children talk and play. Used well, technology such as text-to-speech can also help children who learn differently.[^1][^2]
 
 ## Key takeaways
 
-- Learning difficulties such as dyslexia, and conditions such as ADHD, are not caused by screens or by parenting.
+- There is no good evidence that screens or parenting cause learning difficulties such as dyslexia, or conditions such as ADHD.
 - Heavy screen use is linked with weaker language skills in young children and with more attention problems in some teens, but these are associations, not proof of cause.
-- Sleep is the clearest way screens can affect learning. Keeping devices out of bedrooms at night helps.
+- Sleep is one clear way screens can affect learning. Keeping devices out of bedrooms at night can help.
 - Some technology, like text-to-speech and audiobooks, is a real help for children who learn differently.
-- If your child struggles at school, start with the teacher, then the doctor. Early support makes school easier.
+- If your child struggles at school, start with the teacher, then the doctor. Early support can make school easier.
 
 ## What causes learning difficulties?
 
 Specific learning difficulties are differences in the way the brain processes information. Dyslexia mainly affects reading, writing and spelling. It does not affect intelligence.[^1] ADHD may be caused by genetic differences and often runs in families.[^2] Autism is something a person is born with.[^3]
 
-None of these is caused by screens, by a parent's choices or by a child being lazy. Children with these differences often work very hard, and can feel frustrated when school is difficult.
+There is no good evidence that screens or a parent's choices cause any of these, and they are not laziness. Children with these differences often work very hard, and can feel frustrated when school is difficult.
 
 ## What can screens affect?
 
-Screens do not create a learning difficulty, but they can make learning harder for any child in three ways.
+Even so, screens can make learning harder for any child, in three ways.
 
 - **Sleep.** Tired children find it harder to concentrate and remember. The AAP (2026) suggests keeping bedrooms screen-free and switching off in the hour before bed.[^4]
-- **Attention.** A study of about 2,600 teenagers aged 15 and 16 found that those who used many digital media activities very often were slightly more likely to report ADHD symptoms two years later.[^5] The study could not show that screens caused the symptoms, and it did not measure ADHD diagnoses.
+- **Attention.** A study of about 2,600 teenagers aged 15 and 16 followed them for two years. About 10 in 100 of those who used many digital media activities very often reported ADHD symptoms, against about 5 in 100 of those who used none that often.[^5] The study could not show that screens caused the symptoms, and it did not measure ADHD diagnoses.
 - **Talk and play.** A 2020 meta-analysis of 42 studies found that young children with more screen time and more background TV tended to have weaker language skills. Educational programmes and watching together were linked to stronger language skills.[^6]
 
 So the question is less "screens or no screens" and more what, when and with whom.
@@ -72,22 +72,30 @@ Choose tools with the teacher, so they match how your child is taught at school.
 | Myth | Fact |
 |---|---|
 | Screens cause dyslexia. | Dyslexia is a difference in how the brain processes language. It does not affect intelligence.[^1] |
-| Screens cause ADHD. | ADHD is linked to genetic differences and often runs in families. Studies link heavy media use with some attention symptoms, not with causing ADHD.[^2][^5] |
+| Screens cause ADHD. | ADHD is linked to genetic differences and often runs in families. Studies link heavy media use with some attention symptoms, but cannot show that it causes them.[^2][^5] |
 | Screens cause autism. | Autism is something a person is born with.[^3] |
 | All screen time harms learning. | Quality and context matter. Educational content watched together is linked to stronger language in young children.[^6] |
 | A special app can cure dyslexia. | No app cures a learning difficulty. Good tools and teaching make learning easier. |
 
 ## When to get help
 
-If your child finds reading, writing, numbers or concentrating much harder than other children of the same age, you have not done anything wrong, and help is available.
+Don't wait to see whether less screen time helps.
+
+**If your child loses words or skills they used to have,** see a doctor soon, and today if it happened suddenly. Ask gently, too, whether someone is hurting or frightening them. If the answer is yes, get help the same day from a doctor, a helpline or a child-protection service.
+
+**If your young child talks much less than other children of that age,** does not respond to their name or rarely points, see a doctor soon too.
+
+If your child finds reading, writing, numbers or concentrating much harder than other children of the same age, it does not mean that you or your child did something wrong, and help is available. Never hit, shout at or shame a child over schoolwork.
 
 1. **Talk to the teacher** or the school's special educational needs coordinator. They can share what they see in class and suggest support.
 2. **See your doctor or paediatrician.** They can check hearing and vision, which can affect learning, and refer you if needed.[^1]
 3. **Ask about specialists:** a speech and language therapist for language and reading, or an educational psychologist for an assessment.
 
+Don't start, stop or change a medicine without asking the doctor.
+
 Keep your child's confidence at the centre. Tell them that their brain works in its own way and that you will find what helps together.
 
-Our article on [screens at school](/articles/screens-and-homework) looks at technology in the classroom, and our article on [screens and young children](/articles/choose-good-videos-for-kids) covers the early years.
+Our article on [screens at school](/articles/screens-and-homework) looks at technology in the classroom, and our article on [screens and young children](/articles/screens-babies-and-toddlers) covers the early years.
 
 ## Try this offline
 
@@ -100,7 +108,7 @@ Share 10 minutes of reading with turns tonight.
 
 **Time:** 10 minutes. **Ages:** 4 to 10. **You need:** any book.
 
-Print our reading-together one-pager to keep track of the books you share, from our [printables](/printables).
+Keep track of the books you share on our [sticker chart](/print/sticker-chart-14).
 
 This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.
 

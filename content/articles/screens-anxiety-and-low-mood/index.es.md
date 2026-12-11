@@ -1,9 +1,9 @@
 ---
 translationKey: screens-anxiety-and-low-mood
 title: "Pantallas, ansiedad y bajo ánimo en niños y adolescentes: qué ayuda"
-description: "La investigación ve una relación pequeña entre pantallas y ansiedad o bajo ánimo, en ambos sentidos. Sueño, movimiento y personas: por ahí se empieza."
+description: "La investigación ve una relación pequeña entre pantallas y ansiedad o bajo ánimo, en ambos sentidos. Sueño, movimiento y personas: buenos puntos de partida."
 date: "2023-12-06"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/two-people-laptops-kitchen-table.webp
@@ -11,17 +11,17 @@ imageAlt: Dos personas trabajan con portátiles en la mesa de una cocina, en una
 imageCredit: Alexander Grey / Unsplash
 faq:
   - q: ¿Debería mi hijo adolescente borrar sus redes sociales si parece ansioso?
-    a: "No necesariamente. A algunos adolescentes les ayuda un descanso; para otros, las redes son un vínculo vital con sus amigos. Empieza preguntando cómo le hace sentir cada app y ajustad juntos: desactivar notificaciones, dejar de seguir cuentas que le hacen sentir peor y dejar el móvil fuera del dormitorio por la noche. Si la ansiedad dura o empeora, consulta a un profesional."
+    a: "No necesariamente. A algunos adolescentes les ayuda un descanso; para otros, las redes son un vínculo vital con sus amigos. Empieza preguntando cómo le hace sentir cada app y haz cambios con él: desactivar notificaciones, dejar de seguir cuentas que le hacen sentir peor y dejar el móvil fuera del dormitorio por la noche. Si la ansiedad dura o empeora, consulta a un profesional."
   - q: ¿El «doomscrolling» es señal de que algo va mal?
     a: "Puede serlo. Mucha gente desliza más cuando se siente preocupada, sola o decaída, y deslizar mucho rato puede dejarla peor. No es un diagnóstico, pero merece una pregunta suave: «He notado que estás mucho con el móvil por la noche. ¿Cómo estás?». Fíjate en el sueño y el ánimo, no solo en los minutos."
   - q: ¿Pueden ayudar los amigos en línea a un niño ansioso?
-    a: "Sí. Los amigos en línea pueden dar un apoyo real, sobre todo a niños que se sienten diferentes o aislados donde viven. El objetivo no es quitarlos, sino mantener un equilibrio: algo de tiempo cara a cara, ajustes de privacidad seguros y una puerta abierta para que tu hijo te cuente si algo en internet le hace sentir mal."
+    a: "Pueden. Los amigos en línea pueden dar un apoyo real, sobre todo a niños que se sienten diferentes o aislados donde viven. Pero algunas personas en internet se hacen pasar por otras, así que tu hijo nunca debe quedar con un amigo en línea sin ti. Reserva tiempo con gente que conoce en persona, ajusta bien la privacidad y ponle fácil contarte si algo en internet le hace sentir mal."
 seo:
   title: "Pantallas, ansiedad y bajo ánimo en niños: qué ayuda"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: c024d23dfdbea0e7
+  sourceHash: 6cda48227a01d7f1
 draft: true
 draftReason: "YMYL mental-health piece rewritten in TASK-024: needs a human (qualified) review of the source and translations, or explicit owner approval of machine translations, before publishing."
 aliases:
@@ -32,22 +32,22 @@ legacy:
   wpUrl: https://cms.curosee.com/articles/screen-exposure/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/
 ---
 
-Los estudios encuentran una relación entre el uso de pantallas y la ansiedad o el bajo ánimo en niños y adolescentes, pero suele ser pequeña y va en ambos sentidos: las pantallas pueden alimentar la preocupación, y los niños preocupados o decaídos a menudo recurren a ellas. Los cambios que más ayudan a menudo no tienen que ver con las pantallas: dormir mejor, moverse cada día y pasar tiempo con otras personas.
+Los estudios encuentran una relación entre el uso de pantallas y la ansiedad o el bajo ánimo en niños y adolescentes, pero suele ser pequeña y va en ambos sentidos: las pantallas pueden alimentar la preocupación, y los niños preocupados o decaídos a menudo recurren a ellas. Buenos puntos de partida son el sueño, moverse cada día y pasar tiempo con otras personas.
 
 ## Lo esencial
 
-- La relación entre pantallas y ansiedad o bajo ánimo es real pero pequeña, y funciona en ambos sentidos.
-- Las pantallas pueden restar tiempo al sueño, al movimiento y a los amigos, que protegen el ánimo.
+- La relación entre pantallas y ansiedad o bajo ánimo es real pero pequeña en promedio, y funciona en ambos sentidos.
+- Las pantallas pueden restar tiempo al sueño, al movimiento y a los amigos.
 - Un niño ansioso o decaído puede usar más las pantallas para sobrellevarlo, así que un uso intenso puede ser una señal, no solo una causa.
-- Empieza por el sueño, el movimiento y las personas antes de recortar pantallas.
-- Si el bajo ánimo dura más de dos semanas, o tu hijo habla de hacerse daño, pide ayuda.
+- Antes de recortar pantallas, buenos puntos de partida son el sueño, el movimiento y las personas.
+- Si el bajo ánimo dura más de dos semanas, o si es intenso o empeora antes, pide ayuda. Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy y quédate con él.
 
 ## ¿Las pantallas causan ansiedad y depresión en los niños?
 
-Las mejores pruebas dicen que las pantallas son una pieza pequeña de un cuadro más grande, no la causa principal.
+En promedio, la relación es pequeña y no demuestra que las pantallas sean la causa.
 
 - Una revisión de 2025 de 117 estudios a largo plazo, con más de 290.000 niños, encontró efectos pequeños en ambos sentidos. El uso de pantallas predecía problemas emocionales y sociales posteriores, y esos problemas predecían más uso de pantallas después. La relación era más fuerte con los videojuegos que con otros usos.[^1]
-- Una revisión de 2022 de 87 estudios con niños de 12 años o menos encontró relaciones pequeñas entre más tiempo de pantalla y más ansiedad o tristeza, y algo más claras con la conducta desafiante o inquieta.[^2]
+- Una revisión de 2022 de 87 estudios con niños de 12 años o menos encontró relaciones pequeñas entre más tiempo de pantalla y más ansiedad o tristeza, y algo más fuertes con la conducta desafiante o inquieta.[^2]
 - Un gran análisis de 2019 con más de 355.000 adolescentes halló que el uso de tecnología digital explicaba como mucho el 0,4 % de las diferencias en su bienestar.[^3]
 - En 2024, las Academias Nacionales de Ciencias de Estados Unidos concluyeron que la investigación no demuestra que las redes sociales cambien la salud de los adolescentes en el conjunto de la población. Añadieron que algunos jóvenes sí pueden sufrir daños y que hace falta actuar sobre el diseño y la seguridad.[^4]
 
@@ -72,13 +72,13 @@ Por eso un uso intenso puede indicar que pasa algo más. Vale la pena preguntar 
 
 ## ¿Qué cambiamos primero?
 
-Empieza por tres cosas que protegen el ánimo de todos.
+Empieza por tres cosas que le vienen bien a toda la familia. No sustituyen el tratamiento. Si tu hijo toma un medicamento o va a terapia, no cambies nada sin consultar al médico.
 
 1. **Sueño.** Móviles y tabletas se cargan fuera del dormitorio por la noche, y la hora antes de dormir es sin pantallas. Nuestro artículo sobre [las pantallas y el sueño](/articles/screen-time-before-bed) explica por qué.
 2. **Movimiento.** Algo de juego activo o ejercicio cada día, mejor al aire libre. No hace falta que sea deporte: un paseo o un baile cuentan.
 3. **Personas.** Tiempo regular con amigos y familia, cara a cara. Comer juntos sin móviles es un comienzo sencillo.
 
-Después, mirad juntos los contenidos. ¿Qué apps o cuentas le dejan peor? Nuestros artículos sobre [el FOMO y la presión de estar siempre conectado](/articles/help-teens-with-fomo) y sobre [las pantallas y la autoestima](/articles/social-media-and-body-image) pueden ayudarte en esa conversación.
+Después, mira con él los contenidos. ¿Qué apps o cuentas le dejan peor? Nuestros artículos sobre [el FOMO y la presión de estar siempre conectado](/articles/help-teens-with-fomo) y sobre [las pantallas y la autoestima](/articles/social-media-and-body-image) pueden ayudarte en esa conversación.
 
 ## ¿Cómo pregunto «¿estás bien?» sin alejarlo?
 
@@ -96,29 +96,39 @@ Elige un momento relajado, uno al lado del otro en vez de cara a cara. Usa un to
 
 Escucha sin intentar arreglarlo enseguida. Dale las gracias por contártelo. Pregunta qué le ayudaría. Si no quiere hablar, deja la puerta abierta: «Cuando quieras, aquí estoy».
 
+Si te cuenta que alguien le hace daño o lo amenaza, dile que no es culpa suya. No te enfrentes a esa persona, aunque la conozcas, y no borres nada.[^8] Busca ayuda ese mismo día en un servicio de protección de la infancia, un médico, una línea de ayuda o la policía, empezando por lo más seguro para tu hijo.
+
+Pero si tu hijo parece sin esperanza, se despide como si fuera para siempre o se hace daño, o si te preocupa su seguridad por cualquier otro motivo, no esperes a que quiera hablar.[^6] Pregúntale directamente y con calma: «¿Estás pensando en morir o en quitarte la vida?». Preguntarlo no le mete la idea en la cabeza.[^5] Si dice que sí, o si tienes dudas, busca ayuda hoy y quédate con él. No le grites, no lo castigues, no le quites el móvil y no prometas guardar el secreto.[^7]
+
 Si alguien de tu familia tiene dificultades con las pantallas y no sabes cómo ayudar, nuestro curso [Alguien a quien quiero está perdido en las pantallas](/courses/someone-i-love-lost-in-screens) ofrece apoyo paso a paso.
 
 ## Cuándo pedir ayuda
 
+**Actúa ya.** Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país. Busca una línea de ayuda gratuita en [Find A Helpline](https://findahelpline.com). Si no hay ninguna para tu país, acude a un médico, a un hospital o a un adulto de confianza.
+
+Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy y quédate con él. Haz lo mismo si ves señales de autolesión, como heridas que no sabe explicar. Pregunta al profesional cómo hacer tu casa más segura.
+
+Si se ha hecho mucho daño, ha tragado algo peligroso o no puedes mantenerlo a salvo, llama ahora al número de emergencias de tu país, aunque parezca estar bien.[^9]
+
+Si tu hijo se desmaya, pierde peso rápido o se niega a comer o beber, llévalo al médico el mismo día.
+
 Habla con tu médico o con un profesional de salud mental si:
 
-- el bajo ánimo, la preocupación o la irritabilidad duran más de **dos semanas**;
+- el bajo ánimo, la preocupación o la irritabilidad duran más de **dos semanas**, son intensos o empeoran antes;
 - tu hijo se aleja de amigos, familia o actividades que antes disfrutaba;
 - el sueño, la alimentación o los estudios cambian mucho;
 - la preocupación le impide hacer las cosas del día a día.
-
-**Actúa ya** si tu hijo habla de hacerse daño, dice que la vida no merece la pena o ves señales de autolesión. Quédate con él, mantén la calma y busca ayuda ese mismo día. Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país. Puedes encontrar líneas de ayuda gratuitas y verificadas en tu país en [Find A Helpline](https://findahelpline.com).
 
 ## Prueba esto sin pantallas
 
 **El paseo uno al lado del otro de 15 minutos** (15 minutos, desde los 8 años, necesitas calzado cómodo)
 
 1. Invita a tu hijo a un paseo corto, con los móviles en casa o en silencio en el bolsillo.
-2. Caminad uno al lado del otro y dejad que la conversación fluya. Sin preguntas sobre notas ni tiempo de pantalla.
-3. Fijaos juntos en tres cosas: un sonido, un color, algo que os haga sonreír.
+2. Camina a su lado y deja que la conversación fluya. Sin preguntas sobre notas ni tiempo de pantalla.
+3. Busca con él tres cosas a su alrededor: un sonido, un color, algo que los haga sonreír.
 4. Al final, pregunta: «¿Lo repetimos esta semana?».
 
-Imprimible: pronto habrá en los imprimibles de CuroSee un registro semanal de ánimo y tiempo sin pantallas. Mientras tanto, un cuaderno donde tu hijo anote cada día su sueño, su ánimo y un buen momento funciona muy bien.
+Imprimible: nuestras [ideas para iniciar una conversación](/printables/conversation-starters) pueden ayudarte a hablar por el camino.
 
 Este artículo es información general, no consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
@@ -126,3 +136,8 @@ Este artículo es información general, no consejo médico. Si te preocupa tu hi
 [^2]: Eirich R, McArthur BA, Anhorn C, McGuinness C, Christakis DA, Madigan S (2022). Association of Screen Time With Internalizing and Externalizing Behavior Problems in Children 12 Years or Younger: A Systematic Review and Meta-analysis. *JAMA Psychiatry*, 79(5), 393-405. https://doi.org/10.1001/jamapsychiatry.2022.0155
 [^3]: Orben A, Przybylski AK (2019). The association between adolescent well-being and digital technology use. *Nature Human Behaviour*, 3(2), 173-182. https://doi.org/10.1038/s41562-018-0506-1
 [^4]: National Academies of Sciences, Engineering, and Medicine (2024). *Social Media and Adolescent Health*. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396
+[^5]: Dazzi T, Gribble R, Wessely S, Fear NT (2014). Does asking about suicide and related behaviours induce suicidal ideation? What is the evidence? *Psychological Medicine*, 44(16), 3361-3363. https://doi.org/10.1017/S0033291714001299
+[^6]: National Institute of Mental Health (US). Warning Signs of Suicide. https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide
+[^7]: US national suicide prevention lifeline. Help Someone Else. https://988lifeline.org/help-someone-else/
+[^8]: Kids Helpline (Australia). Responding to disclosures of child abuse. https://kidshelpline.com.au/parents/issues/responding-disclosures-child-abuse
+[^9]: National Health Service (UK). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ and Poisoning. https://www.nhs.uk/conditions/poisoning/
