@@ -75,11 +75,35 @@ Quality and safety, round 1 (safety-df, 2026-12-11). Pass.
 
 Quality and safety, round 2 (safety-df, 2026-12-11). Pass. I re-checked the changed sentences: the Canada row, the two new headings, the Rose paragraph with Poitras 2017, and "So from age 5, WHO found no line where harm begins." Nothing new on the Safety checklist. Two of my round 1 minor points are fixed (the headings, and narrowing the WHO line). The bedroom link waits for publishing.
 
+### Language ar (language-ar-1, round 1)
+
+- AGE: first paragraph, "أمّا منظمة الصحة العالمية وأطباء الأطفال الأمريكيون والخبراء الفرنسيون فلا يحدّدون رقمًا بعد سنّ الخامسة." The English is "from age 5", which includes 5; "بعد سنّ الخامسة" reads as older than five, and doesn't match the table ("من 5 سنوات") or the later "من سنّ الخامسة". Write: "...فلا يحدّدون رقمًا ابتداءً من سنّ الخامسة." Open.
+
+Everything else checked and fine. Every table cell: the eight bodies, their kind, ages, figures and what each counts. Spain's bold "everything, school time and homework included". The UK's 5-to-16 guidance not yet published. France's preference for a weekly limit. "We checked every row on 11 December 2026". The worked evening (two hours, twice Spain's limit; one inside Sweden's; half Canada's and Australia's). WHO 2020 ("insufficient", strong advice, low certainty). Sarah Rose, Staffordshire, the 2017 review, 54 studies, all but one "very low-quality evidence", 25 with no link, observational explained. "a very imperfect variable". The agreements on bedrooms, meals and the last hour. "A family that follows a less strict country is not failing". The 12 footnotes keep their URLs (glosses translated), and the 2 links match. Age wording matches screen-time.yml for ar. Title 51 characters; sourceHash 920dedce58b0347e; status machine. Arabic punctuation, Western digits. Not sensitive; no help wording in the source.
+
+### Language ar (language-ar-1, round 2)
+
+None. The age fix is applied word for word ("فلا يحدّدون رقمًا ابتداءً من سنّ الخامسة"). Nothing else in the article changed.
+
+### Language es (language-es-1, round 1)
+
+Pass. Every table cell matches the source: ages, figures, years and what each counts (Spain's bold "Todo, incluidos el tiempo escolar y los deberes"; Canada and Australia leave educational use out; Sweden's "regla orientativa"; the UK's 5 to 16 guidance announced in June 2026, not yet published). The AEP quote «no hay un tiempo seguro» is the AEP's own Spanish wording (plandigitalfamiliar.aeped.es, checked today). The worked example (two hours, twice the limit; one, inside one to two; half of two), 54 studies, all but one, 25, 2017, 2019, 2020, "insuficientes", strong advice and low certainty, footnotes 1 to 12 and both links match. Nothing added, nothing dropped.
+
+- Optional: Australia row, "Pantallas por diversión, sentado" → "Pantallas de ocio, sentado" (glossary "pantallas de ocio", used everywhere else in the article).
+
+### Language es (language-es-1, round 2)
+
+Pass. Diff a5ba36d checked: every round 1 note applied as written, nothing else changed. None.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             | written |                  | writer-3d  | 2026-12-11 |
-| Sources            | pass    | 15ca7c4d485b6e63 | sources-df | 2026-12-11 |
-| Quality and safety | pass    | 15ca7c4d485b6e63 | safety-df  | 2026-12-11 |
-| Advisor            | pass    | 15ca7c4d485b6e63 | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written |                  | writer-3d       | 2026-12-11 |
+| Sources            | pass    | 15ca7c4d485b6e63 | sources-df      | 2026-12-11 |
+| Quality and safety | pass    | 15ca7c4d485b6e63 | safety-df       | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-2 | 2026-12-11 |
+| Language ar        | pass    | 3fef15091e2e4cfe | language-ar-1   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-2 | 2026-12-11 |
+| Language es        | pass    | 57b8e1df5d1a0909 | language-es-1   | 2026-12-11 |
+| Advisor            | pass    | 15ca7c4d485b6e63 | advisor         | 2026-12-11 |

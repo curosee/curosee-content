@@ -17,7 +17,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   baby-watched-tv-by-accident:
-    locales: [fr, es, ar, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   bedtime-by-age:
     locales: [fr, es, ar, fa]
@@ -149,7 +149,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   screen-time-advice-by-country:
-    locales: [fr, es, ar, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   screens-and-speech-delay:
     locales: [fr, es, ar, fa]
@@ -161,7 +161,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
   should-kids-earn-screen-time:
-    locales: [fr, es, ar, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   signs-of-online-grooming:
     locales: [fr, es, ar, fa]
@@ -173,7 +173,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   teen-phone-time:
-    locales: [es, ar, fa]
+    locales: [fa]
     reason: due 2026-12-25
   teen-stays-in-room:
     locales: [fr, es, ar, fa]
@@ -188,7 +188,7 @@ articles:
     locales: [fr, ar, fa]
     reason: due 2026-12-25
   toddler-wont-eat-without-screen:
-    locales: [fr, es, ar, fa]
+    locales: [fr, fa]
     reason: due 2027-01-01
   travel-without-screens:
     locales: [fr, es, ar, fa]
@@ -200,7 +200,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   what-counts-as-screen-time:
-    locales: [fr, es, ar, fa]
+    locales: [fr, fa]
     reason: due 2027-01-01
   what-is-brain-rot:
     locales: [fr, es, fa]
