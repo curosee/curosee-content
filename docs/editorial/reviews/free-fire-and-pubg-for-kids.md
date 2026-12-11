@@ -85,15 +85,16 @@ Writer's notes (writer-4g, 2026-12-11):
 
 - Sources, round 4 (sources-g, 2026-12-11): KEEP after second safety's changes. "Gaming disorder is a diagnosis made by a doctor, and WHO says..." keeps footnote 7 for the WHO quote. The cut "frightening claim" sentence carried no source. "A meeting", "real or AI-made", don't show the school and the direct question are safety wording, no new fact. Every footnote is still cited and every cited note defined. Pass.
 - Quality and safety, round 4 (safety-g, 2026-12-11), after second safety: checked every changed sentence (diff 1d7506d..HEAD): "a meeting" added to what a player may ask for; "show the school" and "real or AI-made" added to the sexual-picture step; `When to get help` keeps help-wording.md word for word and adds the direct question; "a diagnosis made by a doctor". Cutting "Before you believe a frightening claim..." leaves the brief's trap covered (no frightening claim repeated; the evidence on violent games is still called mixed, with the link). safety2-a counts 805 words, at the limit, and content:check gives no length warning. Pass.
+- Language ar (language-ar-1), round 1: pass. Safety, word for word: "before 13 the answer is not yet" (قبل 13 سنة: ليس بعد); strangers can speak to the players; voice chat only with known friends, and the microphone "only stops your child being heard: they can still hear other players and read their messages" (يمنع فقط ... فهو يظل يسمع ... ويقرأ); no card or a fixed amount; matches agreed first. Blackmail steps: stay with your child, not their fault, ask how they are coping, don't pay, your child sends nothing more, keep the messages. The sexual-picture rule (never screenshot, copy, send on or show the school, real or AI-made; names, dates, threats; police or a child protection service). Report and block a stranger. Someone you know: don't confront or block them yet, police or child protection first. A child who suddenly turns aggressive may be being hurt, ask calmly. All kept. Both help-wording sentences are word for word the ar text of help-wording.md, in order, followed by "اسألوه: "هل تفكّر في قتل نفسك؟"". iOS path checked on Apple's Arabic iPhone guide (support.apple.com/ar-ae/guide/iphone/iph168c4bbd5/ios, read 11 December 2026): "الإعدادات" > "الخصوصية والأمن", then the hardware feature "الميكروفون". The article's "الإعدادات، ثم الخصوصية والأمن، ثم الميكروفون" matches. Game names: Free Fire and PUBG MOBILE in Latin letters, as the stores show them, with "ببجي" (the Arabic search word) beside PUBG; fine. "اضطراب الألعاب (ICD-11)" is the glossary term (the code comes with it). Facts: 13+, PEGI 16, the Hong Kong and US stores, the store descriptors, 10 minutes, 50 and 100 players, squads of 4, HK$2 to HK$398, US$0.99 to US$99.99, 11 December 2026, June 2026 PEGI rules (16 for random items, 18 if chat can't be blocked or reported), "only a small proportion" (WHO), 30 minutes, 7 and up, the adult at the edge nearest a road: all kept. The 8 footnotes and 7 links match the source. Title and first paragraph keep the main_query (أضرار لعبة ببجي على الأطفال); description 147 characters. Arabic punctuation, Western digits, no HTML.
 
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | b0d504529d1c9d49 | writer-4g | 2026-12-11 |
-| Sources            | pass    | b0d504529d1c9d49 | sources-g | 2026-12-11 |
-| Quality and safety | pass    | b0d504529d1c9d49 | safety-g  | 2026-12-11 |
-| Second safety      | pass    | b0d504529d1c9d49 | safety2-a | 2026-12-11 |
-| Translator ar      |         |                  |           |            |
-| Language ar        | pending |                  |           |            |
-| Advisor            | pass    | b0d504529d1c9d49 | advisor   | 2026-12-11 |
+| Check              | Verdict              | Text             | By              | Date       |
+| ------------------ | -------------------- | ---------------- | --------------- | ---------- |
+| Writer             | written              | b0d504529d1c9d49 | writer-4g       | 2026-12-11 |
+| Sources            | pass                 | b0d504529d1c9d49 | sources-g       | 2026-12-11 |
+| Quality and safety | pass                 | b0d504529d1c9d49 | safety-g        | 2026-12-11 |
+| Second safety      | pass                 | b0d504529d1c9d49 | safety2-a       | 2026-12-11 |
+| Translator ar      | translated (machine) |                  | translator-ar-1 | 2026-12-11 |
+| Language ar        | pass                 | a31a16e98f103448 | language-ar-1   | 2026-12-11 |
+| Advisor            | pass                 | b0d504529d1c9d49 | advisor         | 2026-12-11 |
