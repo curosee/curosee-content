@@ -71,6 +71,7 @@ Writer's notes:
   - writer-3, round 2: Internet Watch Foundation page opened and cited. The article never says to look at the phone together; a picture is not to be opened at all.
 - Sources, round 2: Only if the text changes for another reason: a newcomer must first press "Start a challenge".
   - writer-3, round 2: Taken: 'press "Start a challenge"'.
+- Safety/quality, round 3: Final reading: pass. The blackmail paragraph is complete: coping first, no reply, payment or confrontation, nothing deleted, no screenshot, nothing to the school, a helpline or the police today. The help section is a link.
 
 ## Verdicts
 
@@ -78,5 +79,5 @@ Writer's notes:
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3 | 2026-12-11 |
 | Sources | pass | e79903778ddf2ba8 | sources-3 | 2026-12-11 |
-| Quality and safety | fail: SAFETY, the new blackmail lines forget the screenshot, the school, the confrontation, and to ask how the child is coping | e79903778ddf2ba8 | safety-6 | 2026-12-11 |
+| Quality and safety | pass | 6e19dbf5f4733bb6 | safety-6 | 2026-12-11 |
 | Advisor | pending | | | |
