@@ -1,6 +1,6 @@
 ---
 translationKey: calm-cartoons-for-toddlers
-title: "Low-stimulation shows for toddlers: how to check one in a minute"
+title: "Low-stimulation shows for toddlers: a one-minute check"
 description: "Looking for low-stimulation shows for a toddler? Count the cuts, listen for one voice, spot impossible events, then watch your child for ten minutes after."
 date: "2026-12-11"
 updated: "2026-12-11"
@@ -17,19 +17,19 @@ It's 5.30, you need twenty minutes to cook, and yesterday's cartoon ended with y
 
 ## The one-minute count
 
-Play one minute of the show with the sound on, before your child sees it. Use this table, built from how the UK's expert panel describes fast and slow content for under-5s,[^1] plus one row from a study on fantasy (below).
+Play one minute of the show with the sound on, before your child sees it. Use this table, built from how the UK's expert panel describes fast and slow content for under-5s,[^1] plus one row from a study on fantasy (below). The last row is our own.
 
 | Count | Slower | Faster |
 | --- | --- | --- |
 | Cuts: each time the picture jumps to a new shot | Few cuts; long, still shots | Many cuts; the camera swoops and pans |
 | Voices | One person speaks at a time, slowly, with quiet around the words | Several characters talk at once, fast |
-| Music under the talking | None, or soft and simple | Loud, busy music the whole time |
+| Music under the talking | None, or soft and simple | Dense, busy music the whole time |
 | Impossible events: things that couldn't happen in real life | Few; people and animals behave as they would at home | Many; things fly, transform and explode |
 | How it ends | It slows down, or retells what happened | It jumps to a teaser or the next clip |
 
-For a sense of scale: in the study below, the fast film had about 25 cuts a minute and the slow one about 5.[^2] A story read to camera, a slow nature film or a stop-motion story will often count slow; a compilation of short clips, an unboxing video or a song remix, often fast. Count the show in front of you, though: the count decides, not the kind of video or its label, "educational" included.
+For a sense of scale: in the study below, the fast film had about 25 cuts a minute and the slow one about 5 or 6.[^2] A story read to camera, a slow nature film or a stop-motion story will often count slow; a compilation of short clips, an unboxing video or a song remix, often fast. Count the show in front of you, though: the count decides, not the kind of video or its label, "educational" included.
 
-## How to use it
+## Count, choose, then watch your child
 
 1. **Count before you trust.** Do the count on two or three shows and keep the one with the fewest cuts and impossible events.
 2. **Say what's coming.** "This is a slow one. One episode, then it's cooking time with me." Short and the same each day.
@@ -44,7 +44,7 @@ In a British study, 70 children aged 2 to 4½ watched the same four-minute story
 
 In three American studies with 300 children aged 4 and 6, children did worse on tasks of self-control and planning after 10 to 20 minutes of a fast, fantastical show than after a slow, realistic one or after playing. A fast, fantastical educational show did the same. In the third study, fantasy mattered more than pace: only fantastical shows lowered scores, whether they were fast or slow.[^3] That is why the count includes impossible events.
 
-These were short, lab-based studies, and they measured what happened minutes later, not over months or years. The UK panel calls the evidence limited and its advice precautionary.[^1] UK government guidance (2026) advises "slow-paced, predictable content", with simple stories, fewer scene changes and characters speaking slowly.[^4] We'd still choose the slower show.
+These were short studies, in a lab or a preschool, and they measured what happened minutes later, not over months or years. The UK panel calls the evidence limited and its advice precautionary.[^1] UK government guidance (2026) advises "slow-paced, predictable content", with simple stories, fewer scene changes and characters speaking slowly.[^4] A slower show costs nothing, so we would still choose it.
 
 ## When it doesn't work
 
@@ -56,7 +56,7 @@ These were short, lab-based studies, and they measured what happened minutes lat
 
 **The window channel** (10 minutes, ages 2 to 5, a window or balcony door, kept shut)
 
-1. Sit together at a window that is shut or locked, your child on your lap or beside you, with nothing below it to climb on. This is "the slowest show there is".
+1. Sit together at a window that is shut or locked, your child on your lap or beside you, with nothing below it to climb on and any blind cords tied up out of reach. This is "the slowest show there is".
 2. Say what passes: a bus, a bird, a neighbour with shopping. Then wait for the next thing, and guess together what it will be.
 3. When you're done, your child presses an imaginary "off" button.
 
