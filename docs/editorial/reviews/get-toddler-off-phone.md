@@ -33,6 +33,22 @@
 
 | Source | What was read | Supports |
 | --- | --- | --- |
+| [van den Heuvel et al. (2019), J Dev Behav Pediatr](https://doi.org/10.1097/DBP.0000000000000630) | abstract read (Europe PMC) | Cross-sectional, TARGet Kids!, Toronto; 893 children at the 18-month visit; 22.4% used a mobile device, median 15.7 minutes a day ("typically about 16"); each extra 30 minutes a day, adjusted OR 2.33 for parent-reported expressive speech delay |
+| [EYSTAG (2026), Screen use by children aged under 5](https://www.gov.uk/government/publications/screen-use-by-children-aged-under-5) ([PDF](https://assets.publishing.service.gov.uk/media/69c53daf4a06660f085442a7/EYSTAG_report.pdf)) | full PDF read, pp. 8, 10, 26-27 | p. 10: be aware of the risks of giving an adult's phone to a young child, content not meant for under-fives, "If parents do give young children their phone, watch it with them"; parents' use "strongly influences their children's use"; occasional short periods "are very unlikely to be harmful" |
+| [Best Start in Life, Screen time for under 5s](https://beststartinlife.gov.uk/screen-time-under-5s) | page (updated 29 June 2026) | "Avoid screen time other than for shared activities with family..." ("UK guidance (2026) advises no screens under 2 except shared family activities") |
+| [NHS, Soothing a crying baby](https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/) | page (last reviewed 22 April 2026) | Put the child in the cot, make sure they are safe, close the door, go into another room; "Set a time limit – for example, 10 minutes – then go back"; ask for help; "never shake your baby" |
+| [CDC, Milestones by 18 months](https://www.cdc.gov/act-early/milestones/18-months.html) | page (updated 16 May 2026) | "Tries to say three or more words besides 'mama' or 'dada'"; "Points to show you something interesting"; "Don't wait" |
+| [Activity cards ages 0 to 2](https://curosee.com/en/printables/activity-cards-ages-0-2) | live page | "Eight offline ideas (ages 0 to 2)", including finger rhymes and a kitchen band |
+| [Why Is My Kid Glued to That Screen?](https://curosee.com/en/courses/why-is-my-kid-glued) | live course page | Module 1 "The Magnetic Screen" is free without an account: why screens are hard to put down, persuasive design, dopamine ("Why phones pull so hard") |
+
+Writer's notes:
+
+- The steps, the handover table and "expect a few loud days" are our practical advice; the article says once that no trial was found.
+- "Wants what you are holding" is our view (brief). EYSTAG p. 27 says children may behave disruptively to get a parent's attention when the parent is on a device; not cited, as it is about parents' use, not this claim.
+- Safety: no old phone as a toy, no small objects, strings, cords or batteries; phone out of sight, not on a shelf to climb to; swap, never pull; no punishment; breaking-point wording from the NHS page; help-wording "danger" sentence word for word.
+- Grandparents and nannies: one rule, no blame ("We're doing the same at home").
+- Meals left out of the table and linked to `toddler-wont-eat-without-screen`.
+- For the ar translator: the en first paragraph contains "get a toddler off the phone"; keep the Arabic question words (كيف ابعد طفلي عن الهاتف) in the title or first paragraph, as the brief says. "addicted" appears once, in quotes, as the reader's search word.
 
 ## Problems
 
@@ -40,7 +56,7 @@
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
-| Writer | | | | |
+| Writer | written | | writer-3a | 2026-12-11 |
 | Sources | pending | | | |
 | Quality and safety | pending | | | |
 | Second safety | pending | | | |
