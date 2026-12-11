@@ -11,7 +11,7 @@ imageAlt: Une adolescente assise, genoux repliés, regarde un téléphone
 imageCredit: Alexander Grey / Unsplash
 faq:
   - q: "Combien d'heures de jeu vidéo, c'est trop\_?"
-    a: Aucune autorité de santé ne fixe un nombre d'heures pour le jeu vidéo. Ce qui compte, c'est l'ensemble des habitudes. Un enfant qui joue beaucoup le week-end mais dort bien, fait ses devoirs et voit ses amis va généralement bien. Inquiétez-vous davantage si le jeu empiète sur le sommeil, l'école, les repas ou les amis, et si votre enfant n'arrive pas à s'arrêter même quand il le veut.
+    a: L'OMS, l'Académie américaine de pédiatrie et les experts français ne fixent pas de nombre d'heures pour le jeu vidéo. Ce qui compte, c'est l'ensemble des habitudes. Un enfant qui joue beaucoup le week-end mais dort bien, fait ses devoirs et voit ses amis va généralement bien. Inquiétez-vous davantage si le jeu empiète sur le sommeil, l'école, les repas ou les amis, et si votre enfant n'arrive pas à s'arrêter même quand il le veut.
   - q: "Faut-il interdire Fortnite ou Roblox\_?"
     a: "Une interdiction règle rarement le problème et peut pousser à jouer en cachette. Commencez par comprendre le jeu\_: jouez une partie avec votre enfant, vérifiez la classification d'âge, les réglages de discussion et les options d'achat. Puis convenez de règles claires sur quand, où et avec qui il joue. Si un jeu précis pose sans cesse problème, une pause décidée ensemble marche mieux qu'une interdiction soudaine."
   - q: "Mon enfant explose de colère quand il perd. Est-ce le signe d'un problème\_?"

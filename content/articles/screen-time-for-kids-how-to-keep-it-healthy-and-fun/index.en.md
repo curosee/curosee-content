@@ -1,7 +1,7 @@
 ---
 translationKey: screen-time-for-kids-how-to-keep-it-healthy-and-fun
 title: How much screen time is OK for kids? A guide by age
-description: WHO advises no screens before 2 and up to 1 hour a day at ages 2 to 4. From 5, no health body sets a daily number. Here is what matters instead.
+description: WHO advises no screens before 2 and up to 1 hour a day at ages 2 to 4. From 5, it sets no daily number. Here is what matters instead.
 date: "2025-09-10"
 updated: "2026-12-10"
 author: curosee-team
@@ -11,7 +11,7 @@ imageAlt: A smiling girl raises her arms in front of a laptop, with full bookshe
 imageCredit: Annie Spratt / Unsplash
 faq:
   - q: Is 2 hours of screen time a day too much?
-    a: It depends on age. For children aged 2 to 4, WHO (2019) advises no more than 1 hour a day of sitting screen time, so 2 hours is above that. From age 5, no major health body sets a daily number. Instead of counting, check whether your child sleeps well, moves every day, plays offline and enjoys family time.
+    a: "It depends on age. For children aged 2 to 4, WHO (2019) advises no more than 1 hour a day of sitting screen time, so 2 hours is above that. From age 5, WHO, the American Academy of Pediatrics and French experts set no daily number, but some countries do: Canada (2016) and Australia (2019) advise no more than 2 hours a day for fun, and Sweden (2024) 1 to 2 hours at ages 6 to 12 and 2 to 3 hours at 13 to 18. Instead of counting, check whether your child sleeps well, moves every day, plays offline and enjoys family time."
   - q: Do video calls with family count as screen time?
     a: Live video calls are different from watching videos, because your child talks and reacts to a real person. The French expert commission (2024) does not object to short, occasional video calls, for example with grandparents, even for very young children. Keep them short and stay close so you can help your child join in.
   - q: Does homework on a screen count?
@@ -31,13 +31,13 @@ legacy:
   wpUrl: https://cms.curosee.com/articles/parental-education/screen-time-for-kids-how-to-keep-it-healthy-and-fun/
 ---
 
-There is no single right number of hours for every child. WHO (2019) advises no screen time before age 2 and up to 1 hour a day for ages 2 to 4.[^1] For children aged 5 and over, no major health body sets a daily limit. What matters is whether screens leave room for sleep, movement, play and family time.
+There is no single right number of hours for every child. WHO (2019) advises no screen time before age 2 and up to 1 hour a day for ages 2 to 4.[^1] From age 5, WHO, the American Academy of Pediatrics and French experts set no daily limit, but some countries do. What matters is whether screens leave room for sleep, movement, play and family time.
 
 ## Key takeaways
 
-- Only WHO gives daily numbers, and only for children under 5: no screen time before 2, and up to 1 hour a day at ages 2 to 4.
+- WHO gives daily numbers only for children under 5: no screen time before 2, and up to 1 hour a day at ages 2 to 4.
 - WHO, the American Academy of Pediatrics (AAP) and French experts disagree on details because each looks at a different question.
-- From age 5, no health body sets a daily limit; look at sleep, movement, play and the kind of content instead.
+- From age 5, WHO, the AAP and French experts set no daily limit. Some countries do: Canada (2016) and Australia (2019) advise up to 2 hours a day for fun,[^7][^8] and Sweden (2024) 1 to 3 hours depending on age.[^9] Look first at sleep, movement, play and the kind of content.
 - For babies and toddlers, time with people, talk and play matters most.
 - A family plan made together, with screen-free bedrooms and meals, works at every age.
 
@@ -109,3 +109,6 @@ This article is general information, not medical advice. If you are worried abou
 [^4]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). *Enfants et écrans. À la recherche du temps perdu*. https://www.vie-publique.fr/rapport/293978-exposition-des-enfants-aux-ecrans-rapport-au-president-de-la-republique
 [^5]: Takahashi I, et al. (2023). Screen Time at Age 1 Year and Communication and Problem-Solving Developmental Delay at 2 and 4 Years. *JAMA Pediatrics*, 177(10), 1039-1046. https://doi.org/10.1001/jamapediatrics.2023.3057
 [^6]: American Academy of Pediatrics (2026). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media (the 5 Cs: Child, Content, Calm, Crowding Out, Communication). https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/
+[^7]: Canadian Society for Exercise Physiology (2016). *Canadian 24-Hour Movement Guidelines for the Children and Youth (5-17 years)*. https://csepguidelines.ca/guidelines/children-youth/
+[^8]: Australian Government Department of Health (2019). *Australian 24-Hour Movement Guidelines for Children and Young People (5 to 17 years)*. https://extranet.who.int/ncdccs/Data/AUS_B13_brochure-24hr-guidelines-5-17yrs.pdf
+[^9]: Folkhälsomyndigheten (Public Health Agency of Sweden) (2024). *Hjälp ditt barn på nätet*. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/

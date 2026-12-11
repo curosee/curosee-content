@@ -1,7 +1,7 @@
 ---
 translationKey: screen-time-for-kids-how-to-keep-it-healthy-and-fun
 title: كم من وقت الشاشة يناسب الأطفال؟ دليل حسب العمر
-description: تنصح منظمة الصحة العالمية بلا شاشات قبل سنّ الثانية وبساعة يوميًا كحدّ أقصى من 2 إلى 4 سنوات. ومن سنّ 5 لا تحدّد أي هيئة مدة يومية. إليكم ما يهمّ فعلًا.
+description: تنصح منظمة الصحة العالمية بلا شاشات قبل سنّ الثانية وبساعة يوميًا كحدّ أقصى من 2 إلى 4 سنوات. ومن سنّ 5 لا تحدّد مدة يومية. إليكم ما يهمّ فعلًا.
 date: "2025-09-10"
 updated: "2026-12-10"
 author: curosee-team
@@ -11,7 +11,7 @@ imageAlt: فتاة مبتسمة ترفع ذراعيها أمام حاسوب مح
 imageCredit: Annie Spratt / Unsplash
 faq:
   - q: هل ساعتان من الشاشة يوميًا كثير؟
-    a: "يتوقف ذلك على العمر. بين 2 و4 سنوات، توصي منظمة الصحة العالمية (2019) بساعة واحدة يوميًا كحدّ أقصى من الجلوس أمام الشاشة، فالساعتان أكثر من ذلك. ومن سنّ 5، لا تحدّد أي هيئة صحية كبرى مدة يومية. بدل العدّ، لاحظوا: هل ينام طفلكم جيدًا، ويتحرك كل يوم، ويلعب بعيدًا عن الشاشات، ويستمتع بالوقت العائلي؟"
+    a: "يتوقف ذلك على العمر. بين 2 و4 سنوات، توصي منظمة الصحة العالمية (2019) بساعة واحدة يوميًا كحدّ أقصى من الجلوس أمام الشاشة، فالساعتان أكثر من ذلك. ومن سنّ 5، لا تحدّد منظمة الصحة العالمية ولا الأكاديمية الأمريكية لطب الأطفال ولا الخبراء الفرنسيون مدة يومية، لكنّ بعض الدول تحدّدها: تنصح كندا (2016) وأستراليا (2019) بساعتين يوميًا كحدّ أقصى للشاشات الترفيهية، والسويد (2024) بساعة إلى ساعتين بين 6 و12 سنة، وبساعتين إلى ثلاث ساعات بين 13 و18 سنة. بدل العدّ، لاحظوا: هل ينام طفلكم جيدًا، ويتحرك كل يوم، ويلعب بعيدًا عن الشاشات، ويستمتع بالوقت العائلي؟"
   - q: هل تُحسب مكالمات الفيديو مع العائلة من وقت الشاشة؟
     a: مكالمة الفيديو المباشرة تختلف عن مشاهدة المقاطع، لأن طفلكم يتحدث ويتفاعل مع شخص حقيقي. لا تعترض لجنة الخبراء الفرنسية (2024) على مكالمات الفيديو القصيرة والعرضية، مثلًا مع الأجداد، حتى للأطفال الصغار جدًا. اجعلوها قصيرة وابقوا قريبين لمساعدة طفلكم على المشاركة.
   - q: هل تُحسب الواجبات المدرسية على الشاشة؟
@@ -21,7 +21,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 1e9101a6b512af8a
+  sourceHash: 3c48527a0b421d89
 draft: true
 draftReason: "Age-guidance piece (health and safety) rewritten in TASK-024: needs a human review of the source and reviewed translations, or explicit owner approval of machine translations, before publishing."
 aliases:
@@ -32,13 +32,13 @@ legacy:
   wpUrl: https://cms.curosee.com/articles/parental-education/screen-time-for-kids-how-to-keep-it-healthy-and-fun/
 ---
 
-لا يوجد عدد ساعات واحد يناسب كل الأطفال. توصي منظمة الصحة العالمية (2019) بعدم استخدام الشاشات قبل سنّ الثانية، وبساعة واحدة يوميًا كحدّ أقصى بين 2 و4 سنوات.[^1] أما للأطفال من سنّ 5 فما فوق، فلا تحدّد أي هيئة صحية كبرى مدة يومية. الأهم أن تترك الشاشات مكانًا للنوم والحركة واللعب والوقت العائلي.
+لا يوجد عدد ساعات واحد يناسب كل الأطفال. توصي منظمة الصحة العالمية (2019) بعدم استخدام الشاشات قبل سنّ الثانية، وبساعة واحدة يوميًا كحدّ أقصى بين 2 و4 سنوات.[^1] أما من سنّ 5 فما فوق، فلا تحدّد منظمة الصحة العالمية ولا الأكاديمية الأمريكية لطب الأطفال ولا الخبراء الفرنسيون مدة يومية، لكنّ بعض الدول تحدّدها. الأهم أن تترك الشاشات مكانًا للنوم والحركة واللعب والوقت العائلي.
 
 ## أبرز النقاط
 
-- منظمة الصحة العالمية وحدها تعطي أرقامًا يومية، وفقط لمن هم دون 5 سنوات: لا شاشات قبل الثانية، وساعة يوميًا كحدّ أقصى من 2 إلى 4 سنوات.
+- لا تعطي منظمة الصحة العالمية أرقامًا يومية إلا لمن هم دون 5 سنوات: لا شاشات قبل الثانية، وساعة يوميًا كحدّ أقصى من 2 إلى 4 سنوات.
 - تختلف منظمة الصحة العالمية والأكاديمية الأمريكية لطب الأطفال والخبراء الفرنسيون في التفاصيل لأن كلًّا منهم يجيب عن سؤال مختلف.
-- من سنّ 5، لا تحدّد أي هيئة مدة يومية؛ انظروا بدلًا من ذلك إلى النوم والحركة واللعب ونوع المحتوى.
+- من سنّ 5، لا تحدّد منظمة الصحة العالمية ولا الأكاديمية الأمريكية لطب الأطفال ولا الخبراء الفرنسيون مدة يومية، لكنّ بعض الدول تحدّدها: تنصح كندا (2016) وأستراليا (2019) بساعتين يوميًا كحدّ أقصى للشاشات الترفيهية،[^7][^8] والسويد (2024) بساعة إلى ثلاث ساعات حسب العمر.[^9] انظروا أولًا إلى النوم والحركة واللعب ونوع المحتوى.
 - للرُّضّع والأطفال الصغار، أهم شيء هو الوقت مع الناس والكلام واللعب.
 - الخطة العائلية التي تُوضع معًا، مع غرف نوم ووجبات بلا شاشات، تنفع في كل الأعمار.
 
@@ -110,3 +110,6 @@ legacy:
 [^4]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). *Enfants et écrans. À la recherche du temps perdu*. https://www.vie-publique.fr/rapport/293978-exposition-des-enfants-aux-ecrans-rapport-au-president-de-la-republique
 [^5]: Takahashi I, et al. (2023). Screen Time at Age 1 Year and Communication and Problem-Solving Developmental Delay at 2 and 4 Years. *JAMA Pediatrics*, 177(10), 1039-1046. https://doi.org/10.1001/jamapediatrics.2023.3057
 [^6]: American Academy of Pediatrics (2026). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media (the 5 Cs: Child, Content, Calm, Crowding Out, Communication). https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/
+[^7]: Canadian Society for Exercise Physiology (2016). *Canadian 24-Hour Movement Guidelines for the Children and Youth (5-17 years)*. https://csepguidelines.ca/guidelines/children-youth/
+[^8]: Australian Government Department of Health (2019). *Australian 24-Hour Movement Guidelines for Children and Young People (5 to 17 years)*. https://extranet.who.int/ncdccs/Data/AUS_B13_brochure-24hr-guidelines-5-17yrs.pdf
+[^9]: Folkhälsomyndigheten (Public Health Agency of Sweden) (2024). *Hjälp ditt barn på nätet*. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/

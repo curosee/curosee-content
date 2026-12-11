@@ -1,7 +1,7 @@
 ---
 translationKey: screen-time-for-kids-how-to-keep-it-healthy-and-fun
 title: کودکان چقدر پای صفحه‌نمایش باشند؟ راهنما بر اساس سن
-description: سازمان جهانی بهداشت پیش از ۲ سالگی صفحه‌نمایش را توصیه نمی‌کند و برای ۲ تا ۴ سالگی حداکثر ۱ ساعت در روز. از ۵ سالگی هیچ نهادی عدد روزانه نمی‌دهد.
+description: سازمان جهانی بهداشت پیش از ۲ سالگی صفحه‌نمایش را توصیه نمی‌کند و برای ۲ تا ۴ سالگی حداکثر ۱ ساعت در روز. از ۵ سالگی عدد روزانه‌ای نمی‌دهد.
 date: "2025-09-10"
 updated: "2026-12-10"
 author: curosee-team
@@ -11,7 +11,7 @@ imageAlt: دختری خندان جلوی لپ‌تاپ دست‌هایش را ب
 imageCredit: Annie Spratt / Unsplash
 faq:
   - q: آیا روزی ۲ ساعت صفحه‌نمایش زیاد است؟
-    a: به سن بستگی دارد. برای ۲ تا ۴ سالگی، سازمان جهانی بهداشت (۲۰۱۹) حداکثر ۱ ساعت در روز نشستن پای صفحه‌نمایش را توصیه می‌کند؛ پس ۲ ساعت بیشتر از آن است. از ۵ سالگی، هیچ نهاد بهداشتی بزرگی عدد روزانه تعیین نکرده است. به‌جای شمردن، ببینید آیا فرزندتان خوب می‌خوابد، هر روز تحرک دارد، بدون صفحه‌نمایش بازی می‌کند و از وقت خانوادگی لذت می‌برد.
+    a: "به سن بستگی دارد. برای ۲ تا ۴ سالگی، سازمان جهانی بهداشت (۲۰۱۹) حداکثر ۱ ساعت در روز نشستن پای صفحه‌نمایش را توصیه می‌کند؛ پس ۲ ساعت بیشتر از آن است. از ۵ سالگی، سازمان جهانی بهداشت، آکادمی اطفال آمریکا و کارشناسان فرانسوی عدد روزانه‌ای تعیین نکرده‌اند، اما برخی کشورها تعیین کرده‌اند: کانادا (۲۰۱۶) و استرالیا (۲۰۱۹) حداکثر ۲ ساعت در روز برای سرگرمی، و سوئد (۲۰۲۴) ۱ تا ۲ ساعت برای ۶ تا ۱۲ سالگی و ۲ تا ۳ ساعت برای ۱۳ تا ۱۸ سالگی را توصیه می‌کنند. به‌جای شمردن، ببینید آیا فرزندتان خوب می‌خوابد، هر روز تحرک دارد، بدون صفحه‌نمایش بازی می‌کند و از وقت خانوادگی لذت می‌برد."
   - q: آیا تماس تصویری با خانواده هم زمان صفحه‌نمایش حساب می‌شود؟
     a: تماس تصویری زنده با تماشای ویدیو فرق دارد، چون کودک با یک آدم واقعی حرف می‌زند و واکنش نشان می‌دهد. کمیسیون کارشناسان فرانسه (۲۰۲۴) با تماس‌های تصویری کوتاه و گاه‌به‌گاه، مثلاً با پدربزرگ و مادربزرگ، حتی برای کودکان خیلی کوچک مخالفتی ندارد. تماس را کوتاه نگه دارید و کنار کودک بمانید تا به او کمک کنید در گفت‌وگو شرکت کند.
   - q: آیا تکالیف مدرسه روی صفحه‌نمایش حساب می‌شود؟
@@ -21,7 +21,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 1e9101a6b512af8a
+  sourceHash: 3c48527a0b421d89
 draft: true
 draftReason: "Age-guidance piece (health and safety) rewritten in TASK-024: needs a human review of the source and reviewed translations, or explicit owner approval of machine translations, before publishing."
 aliases:
@@ -32,13 +32,13 @@ legacy:
   wpUrl: https://cms.curosee.com/articles/parental-education/screen-time-for-kids-how-to-keep-it-healthy-and-fun/
 ---
 
-هیچ عدد واحدی برای همهٔ کودکان وجود ندارد. سازمان جهانی بهداشت (۲۰۱۹) توصیه می‌کند پیش از ۲ سالگی صفحه‌نمایش نباشد و برای ۲ تا ۴ سالگی حداکثر ۱ ساعت در روز.[^1] برای کودکان ۵ سال به بالا، هیچ نهاد بهداشتی بزرگی محدودیت روزانه تعیین نکرده است. مهم‌تر این است که صفحه‌نمایش برای خواب، تحرک، بازی و وقت خانوادگی جا بگذارد.
+هیچ عدد واحدی برای همهٔ کودکان وجود ندارد. سازمان جهانی بهداشت (۲۰۱۹) توصیه می‌کند پیش از ۲ سالگی صفحه‌نمایش نباشد و برای ۲ تا ۴ سالگی حداکثر ۱ ساعت در روز.[^1] از ۵ سالگی به بعد، سازمان جهانی بهداشت، آکادمی اطفال آمریکا و کارشناسان فرانسوی محدودیت روزانه تعیین نکرده‌اند، اما برخی کشورها تعیین کرده‌اند. مهم‌تر این است که صفحه‌نمایش برای خواب، تحرک، بازی و وقت خانوادگی جا بگذارد.
 
 ## نکته‌های کلیدی
 
-- فقط سازمان جهانی بهداشت عدد روزانه می‌دهد، آن هم فقط برای زیر ۵ سال: پیش از ۲ سالگی هیچ، و برای ۲ تا ۴ سالگی حداکثر ۱ ساعت در روز.
+- سازمان جهانی بهداشت فقط برای زیر ۵ سال عدد روزانه می‌دهد: پیش از ۲ سالگی هیچ، و برای ۲ تا ۴ سالگی حداکثر ۱ ساعت در روز.
 - سازمان جهانی بهداشت، آکادمی اطفال آمریکا و کارشناسان فرانسوی در جزئیات اختلاف دارند، چون هر کدام به پرسش متفاوتی پاسخ می‌دهند.
-- از ۵ سالگی هیچ نهادی عدد روزانه نمی‌دهد؛ به‌جای آن به خواب، تحرک، بازی و نوع محتوا نگاه کنید.
+- از ۵ سالگی، سازمان جهانی بهداشت، آکادمی اطفال آمریکا و کارشناسان فرانسوی عدد روزانه‌ای تعیین نکرده‌اند، اما برخی کشورها تعیین کرده‌اند: کانادا (۲۰۱۶) و استرالیا (۲۰۱۹) حداکثر ۲ ساعت در روز برای سرگرمی،[^7][^8] و سوئد (۲۰۲۴) بسته به سن ۱ تا ۳ ساعت.[^9] پیش از هر چیز به خواب، تحرک، بازی و نوع محتوا نگاه کنید.
 - برای نوزادان و کودکان نوپا، وقت گذراندن با آدم‌ها، گفت‌وگو و بازی از همه مهم‌تر است.
 - برنامهٔ خانوادگی‌ای که با هم ساخته شود، با اتاق خواب و وعده‌های غذایی بدون صفحه‌نمایش، در هر سنی جواب می‌دهد.
 
@@ -110,3 +110,6 @@ legacy:
 [^4]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). *Enfants et écrans. À la recherche du temps perdu*. https://www.vie-publique.fr/rapport/293978-exposition-des-enfants-aux-ecrans-rapport-au-president-de-la-republique
 [^5]: Takahashi I, et al. (2023). Screen Time at Age 1 Year and Communication and Problem-Solving Developmental Delay at 2 and 4 Years. *JAMA Pediatrics*, 177(10), 1039-1046. https://doi.org/10.1001/jamapediatrics.2023.3057
 [^6]: American Academy of Pediatrics (2026). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media (the 5 Cs: Child, Content, Calm, Crowding Out, Communication). https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/
+[^7]: Canadian Society for Exercise Physiology (2016). *Canadian 24-Hour Movement Guidelines for the Children and Youth (5-17 years)*. https://csepguidelines.ca/guidelines/children-youth/
+[^8]: Australian Government Department of Health (2019). *Australian 24-Hour Movement Guidelines for Children and Young People (5 to 17 years)*. https://extranet.who.int/ncdccs/Data/AUS_B13_brochure-24hr-guidelines-5-17yrs.pdf
+[^9]: Folkhälsomyndigheten (Public Health Agency of Sweden) (2024). *Hjälp ditt barn på nätet*. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/

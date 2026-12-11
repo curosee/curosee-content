@@ -11,7 +11,7 @@ imageAlt: A teenager sitting with knees drawn up, looking down at a phone
 imageCredit: Alexander Grey / Unsplash
 faq:
   - q: How many hours of gaming is too much?
-    a: No health body sets a number of hours for gaming. What matters is the pattern. A child who games a lot at the weekend but sleeps well, does schoolwork and sees friends is usually fine. Be more concerned if gaming pushes out sleep, school, meals or friends, and if your child cannot stop even when they want to.
+    a: WHO, the American Academy of Pediatrics and French experts set no number of hours for gaming. What matters is the pattern. A child who games a lot at the weekend but sleeps well, does schoolwork and sees friends is usually fine. Be more concerned if gaming pushes out sleep, school, meals or friends, and if your child cannot stop even when they want to.
   - q: Should I ban Fortnite or Roblox?
     a: "A ban rarely solves the problem and can push gaming out of sight. Learn how the game works first: play a round with your child, check the age rating, chat settings and spending options. Then agree clear rules on when, where and with whom they play. If a specific game keeps causing trouble, a break agreed together works better than a sudden ban."
   - q: My child rages when they lose. Is that a sign of a problem?

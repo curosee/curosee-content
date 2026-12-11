@@ -38,7 +38,7 @@ Once your child has a phone, the question changes from "when?" to "how?". In mid
 
 ## What do the guidelines say about phones at this age?
 
-The three main bodies agree that there is no daily number of hours for this age, but they differ on phones.
+WHO, the American Academy of Pediatrics (AAP) and the French commission give no daily number of hours for this age, but they differ on phones.
 
 | | Advice for ages 10 to 14 |
 |---|---|

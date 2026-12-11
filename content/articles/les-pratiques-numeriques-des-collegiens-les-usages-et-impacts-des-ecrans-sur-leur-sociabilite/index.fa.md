@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 0975cd154895314a
+  sourceHash: 82d9e4a1c22f7c08
 draft: true
 draftReason: Rewritten age-guidance piece (WHO, AAP and French commission table for ages 10 to 14, plus sleep advice) (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
@@ -39,7 +39,7 @@ legacy:
 
 ## توصیه‌ها دربارهٔ گوشی در این سن چه می‌گویند؟
 
-سه نهاد اصلی توافق دارند که برای این سن عدد روزانه‌ای وجود ندارد، اما دربارهٔ گوشی نظرهای متفاوتی دارند.
+سازمان جهانی بهداشت، آکادمی اطفال آمریکا و کمیسیون فرانسوی برای این سن عدد روزانه‌ای تعیین نکرده‌اند، اما دربارهٔ گوشی نظرهای متفاوتی دارند.
 
 | | توصیه‌ها برای ۱۰ تا ۱۴ سالگی |
 |---|---|

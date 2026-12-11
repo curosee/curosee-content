@@ -1,7 +1,7 @@
 ---
 translationKey: screen-time-for-kids-how-to-keep-it-healthy-and-fun
 title: ¿Cuánto tiempo de pantalla es adecuado? Guía por edades
-description: La OMS aconseja nada de pantallas antes de los 2 años y hasta 1 hora al día de 2 a 4. Desde los 5, ningún organismo fija una cifra. Esto es lo que importa.
+description: La OMS aconseja nada de pantallas antes de los 2 años y hasta 1 hora al día de 2 a 4. Desde los 5, no fija una cifra. Esto es lo que importa.
 date: "2025-09-10"
 updated: "2026-12-10"
 author: curosee-team
@@ -11,7 +11,7 @@ imageAlt: Una niña sonriente levanta los brazos frente a un portátil, con esta
 imageCredit: Annie Spratt / Unsplash
 faq:
   - q: ¿Dos horas de pantalla al día son demasiado?
-    a: Depende de la edad. Entre los 2 y los 4 años, la OMS (2019) aconseja como máximo 1 hora al día de pantalla sentados, así que 2 horas superan esa cifra. Desde los 5 años, ningún gran organismo de salud fija una cantidad diaria. En lugar de contar, fíjate en si tu hijo duerme bien, se mueve cada día, juega sin pantallas y disfruta del tiempo en familia.
+    a: "Depende de la edad. Entre los 2 y los 4 años, la OMS (2019) aconseja como máximo 1 hora al día de pantalla sentados, así que 2 horas superan esa cifra. Desde los 5 años, la OMS, la Academia Estadounidense de Pediatría y los expertos franceses no fijan una cantidad diaria, pero algunos países sí: Canadá (2016) y Australia (2019) aconsejan como máximo 2 horas al día de pantallas de ocio, y Suecia (2024), de 1 a 2 horas entre los 6 y los 12 años y de 2 a 3 horas entre los 13 y los 18. En lugar de contar, fíjate en si tu hijo duerme bien, se mueve cada día, juega sin pantallas y disfruta del tiempo en familia."
   - q: ¿Las videollamadas con la familia cuentan como tiempo de pantalla?
     a: "Una videollamada en directo no es como ver vídeos: tu hijo habla y reacciona ante una persona real. La comisión de expertos francesa (2024) no se opone a videollamadas cortas y ocasionales, por ejemplo con los abuelos, incluso para los más pequeños. Que sean breves y quédate cerca para ayudar a tu hijo a participar."
   - q: ¿Cuentan los deberes en pantalla?
@@ -21,7 +21,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 1e9101a6b512af8a
+  sourceHash: 3c48527a0b421d89
 draft: true
 draftReason: "Age-guidance piece (health and safety) rewritten in TASK-024: needs a human review of the source and reviewed translations, or explicit owner approval of machine translations, before publishing."
 aliases:
@@ -32,13 +32,13 @@ legacy:
   wpUrl: https://cms.curosee.com/articles/parental-education/screen-time-for-kids-how-to-keep-it-healthy-and-fun/
 ---
 
-No existe un número de horas ideal para todos los niños. La OMS (2019) aconseja nada de pantallas antes de los 2 años y como máximo 1 hora al día entre los 2 y los 4.[^1] Para los niños de 5 años en adelante, ningún gran organismo de salud fija un límite diario. Lo que más importa es que las pantallas dejen espacio para el sueño, el movimiento, el juego y la familia.
+No existe un número de horas ideal para todos los niños. La OMS (2019) aconseja nada de pantallas antes de los 2 años y como máximo 1 hora al día entre los 2 y los 4.[^1] Desde los 5 años, la OMS, la Academia Estadounidense de Pediatría y los expertos franceses no fijan un límite diario, pero algunos países sí. Lo que más importa es que las pantallas dejen espacio para el sueño, el movimiento, el juego y la familia.
 
 ## Lo esencial
 
-- Solo la OMS da cifras diarias, y solo para menores de 5 años: nada de pantallas antes de los 2, y hasta 1 hora al día de los 2 a los 4.
+- La OMS solo da cifras diarias para menores de 5 años: nada de pantallas antes de los 2, y hasta 1 hora al día de los 2 a los 4.
 - La OMS, la Academia Estadounidense de Pediatría (AAP) y los expertos franceses difieren en los detalles porque cada uno responde a una pregunta distinta.
-- Desde los 5 años, ningún organismo fija un límite diario; fíjate en el sueño, el movimiento, el juego y el tipo de contenido.
+- Desde los 5 años, la OMS, la AAP y los expertos franceses no fijan un límite diario. Algunos países sí: Canadá (2016) y Australia (2019) aconsejan como máximo 2 horas al día de pantallas de ocio,[^7][^8] y Suecia (2024), de 1 a 3 horas según la edad.[^9] Fíjate primero en el sueño, el movimiento, el juego y el tipo de contenido.
 - Para bebés y niños pequeños, lo que más cuenta es el tiempo con personas, la conversación y el juego.
 - Un plan familiar hecho entre todos, con dormitorios y comidas sin pantallas, funciona a cualquier edad.
 
@@ -110,3 +110,6 @@ Este artículo es información general, no consejo médico. Si te preocupa tu hi
 [^4]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). *Enfants et écrans. À la recherche du temps perdu*. https://www.vie-publique.fr/rapport/293978-exposition-des-enfants-aux-ecrans-rapport-au-president-de-la-republique
 [^5]: Takahashi I, et al. (2023). Screen Time at Age 1 Year and Communication and Problem-Solving Developmental Delay at 2 and 4 Years. *JAMA Pediatrics*, 177(10), 1039-1046. https://doi.org/10.1001/jamapediatrics.2023.3057
 [^6]: American Academy of Pediatrics (2026). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media (las «5 C»: Child, Content, Calm, Crowding Out, Communication). https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/
+[^7]: Canadian Society for Exercise Physiology (2016). *Canadian 24-Hour Movement Guidelines for the Children and Youth (5-17 years)*. https://csepguidelines.ca/guidelines/children-youth/
+[^8]: Australian Government Department of Health (2019). *Australian 24-Hour Movement Guidelines for Children and Young People (5 to 17 years)*. https://extranet.who.int/ncdccs/Data/AUS_B13_brochure-24hr-guidelines-5-17yrs.pdf
+[^9]: Folkhälsomyndigheten (Public Health Agency of Sweden) (2024). *Hjälp ditt barn på nätet*. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/

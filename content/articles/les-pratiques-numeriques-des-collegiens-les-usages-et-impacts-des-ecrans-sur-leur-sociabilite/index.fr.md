@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 0975cd154895314a
+  sourceHash: 82d9e4a1c22f7c08
 draft: true
 draftReason: Rewritten age-guidance piece (WHO, AAP and French commission table for ages 10 to 14, plus sleep advice) (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
@@ -39,7 +39,7 @@ Une fois que votre enfant a un téléphone, la question n'est plus « quand ?�
 
 ## Que disent les recommandations sur le téléphone à cet âge ?
 
-Les trois grandes références s'accordent : il n'existe pas de nombre d'heures par jour pour cet âge. Elles diffèrent en revanche sur le téléphone.
+L'OMS, l'Académie américaine de pédiatrie (AAP) et la commission française ne donnent pas de nombre d'heures par jour pour cet âge. Elles diffèrent en revanche sur le téléphone.
 
 | | Conseils pour les 10-14 ans |
 |---|---|

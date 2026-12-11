@@ -11,7 +11,7 @@ imageAlt: Una adolescente sentada con las rodillas dobladas mira un móvil
 imageCredit: Alexander Grey / Unsplash
 faq:
   - q: ¿Cuántas horas de videojuegos son demasiadas?
-    a: Ningún organismo de salud fija un número de horas para los videojuegos. Lo que importa es el patrón. Un niño que juega mucho el fin de semana pero duerme bien, hace los deberes y ve a sus amigos suele estar bien. Preocúpate más si el juego desplaza el sueño, el colegio, las comidas o los amigos, y si tu hijo no puede parar aunque quiera.
+    a: La OMS, la Academia Estadounidense de Pediatría y los expertos franceses no fijan un número de horas para los videojuegos. Lo que importa es el patrón. Un niño que juega mucho el fin de semana pero duerme bien, hace los deberes y ve a sus amigos suele estar bien. Preocúpate más si el juego desplaza el sueño, el colegio, las comidas o los amigos, y si tu hijo no puede parar aunque quiera.
   - q: ¿Debo prohibir Fortnite o Roblox?
     a: "Una prohibición rara vez soluciona el problema y puede llevar a jugar a escondidas. Primero entiende cómo funciona el juego: juega una partida con tu hijo y revisa la clasificación por edad, los ajustes del chat y las opciones de compra. Después acuerden normas claras sobre cuándo, dónde y con quién juega. Si un juego concreto da problemas una y otra vez, una pausa acordada funciona mejor que una prohibición repentina."
   - q: Mi hijo se enfada muchísimo cuando pierde. ¿Es señal de un problema?

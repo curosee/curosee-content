@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 0975cd154895314a
+  sourceHash: 82d9e4a1c22f7c08
 draft: true
 draftReason: Rewritten age-guidance piece (WHO, AAP and French commission table for ages 10 to 14, plus sleep advice) (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
@@ -39,7 +39,7 @@ legacy:
 
 ## ماذا تقول التوصيات عن الهاتف في هذا العمر؟
 
-تتّفق الهيئات الثلاث الرئيسية على أنه لا يوجد عدد ساعات يومي لهذا العمر، لكنها تختلف بشأن الهاتف.
+لا تحدّد منظمة الصحة العالمية ولا الأكاديمية الأمريكية لطب الأطفال ولا اللجنة الفرنسية عدد ساعات يوميًا لهذا العمر، لكنها تختلف بشأن الهاتف.
 
 | | نصائح لعمر 10 إلى 14 سنة |
 |---|---|

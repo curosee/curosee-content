@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 0975cd154895314a
+  sourceHash: 82d9e4a1c22f7c08
 draft: true
 draftReason: Rewritten age-guidance piece (WHO, AAP and French commission table for ages 10 to 14, plus sleep advice) (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 legacy:
@@ -39,7 +39,7 @@ Cuando tu hijo ya tiene móvil, la pregunta deja de ser "¿cuándo?" y pasa a se
 
 ## ¿Qué dicen las recomendaciones sobre el móvil a esta edad?
 
-Las tres principales referencias coinciden en que no hay un número de horas diarias para esta edad, pero difieren sobre el móvil.
+La OMS, la Academia Estadounidense de Pediatría (AAP) y la comisión francesa no dan un número de horas diarias para esta edad, pero difieren sobre el móvil.
 
 | | Consejos para 10 a 14 años |
 |---|---|
