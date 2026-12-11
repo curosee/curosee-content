@@ -34,7 +34,13 @@ articles:
   child-blackmailed-online:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
+  child-saw-something-sexual-online:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   dinner-conversation-starters:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
+  do-school-phone-bans-help:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   do-screens-cause-adhd:
@@ -42,6 +48,9 @@ articles:
     reason: due 2026-12-25
   do-screens-cause-autism:
     locales: [fr, es, fa]
+    reason: due 2026-12-25
+  do-social-media-bans-work:
+    locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   dopamine-and-screens:
     locales: [fr, ar, fa]
@@ -52,6 +61,9 @@ articles:
   family-games-yalda-nowruz:
     locales: [fr, es, ar]
     reason: due 2027-01-01
+  france-under-15-social-media-law:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   free-fire-and-pubg-for-kids:
     locales: [fr, es, fa]
     reason: due 2026-12-25
@@ -124,6 +136,9 @@ articles:
   should-kids-earn-screen-time:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
+  signs-of-online-grooming:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   taking-away-phone-as-punishment:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -142,6 +157,9 @@ articles:
   toddler-wont-eat-without-screen:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
+  uk-under-16-social-media-ban:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   weekly-screen-schedule:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
