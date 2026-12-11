@@ -3,7 +3,7 @@ translationKey: social-media-and-teen-friendships
 title: "وسائل التواصل الاجتماعي وصداقات المراهقين: الفوائد والمخاطر والتوازن"
 description: "تساعد وسائل التواصل كثيرًا من المراهقين على البقاء قريبين من أصدقائهم، لكنها قد تجلب المقارنة والإقصاء أيضًا. الأمر يتوقّف على من، وماذا، ومتى."
 date: "2024-02-06"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents/cover.webp
@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 2601ffbc3fc4a1a9
+  sourceHash: 4c9911d9fb8accbb
 draft: false
 aliases:
   - /articles/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents
@@ -74,6 +74,8 @@ legacy:
 
 ## ماذا يمكنني أن أسأل ابني المراهق؟
 
+في استطلاع نُشر عام 2022 وشمل مراهقين من المناطق الريفية في الولايات المتحدة، كان تقدير الذات في الغالب أدنى لدى من يقيّد والداهم استخدام الوسائط الرقمية بشدّة، أو من لا يتوفّر لهم الإنترنت في المنزل إلا قليلًا، مقارنةً بالمراهقين الذين يستخدمون هذه الوسائط بكثرة.[^6] هذا ارتباط لا دليل على السببية، لكنه سبب آخر للتحاور قبل المنع.
+
 اختاروا لحظة هادئة، مثل رحلة بالسيارة أو أثناء الطبخ معًا. استمعوا أكثر مما تتكلّمون.
 
 1. "مع من تتحدّث أكثر عبر الإنترنت؟"
@@ -115,3 +117,5 @@ legacy:
 [^4]: Orben A, Przybylski AK, Blakemore SJ, Kievit RA (2022). Windows of developmental sensitivity to social media. *Nature Communications*, 13, 1649. https://doi.org/10.1038/s41467-022-29296-3
 
 [^5]: Valkenburg PM, van Driel II, Beyens I (2022). The associations of active and passive social media use with well-being: A critical scoping review. *New Media & Society*, 24(2), 530-549. https://doi.org/10.1177/14614448211065425
+
+[^6]: Hampton KN, Shin I (2022). Disconnection More Problematic for Adolescent Self-Esteem than Heavy Social Media Use: Evidence from Access Inequalities and Restrictive Media Parenting in Rural America. *Social Science Computer Review*, 41(2), 626-647 (print issue 2023). https://doi.org/10.1177/08944393221117466

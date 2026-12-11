@@ -3,7 +3,7 @@ translationKey: social-media-and-teen-friendships
 title: "Redes sociales y amistades adolescentes: beneficios, riesgos y equilibrio"
 description: "Las redes sociales ayudan a muchos adolescentes a seguir cerca de sus amigos, pero también pueden traer comparación y exclusión. Depende de quién, qué y cuándo."
 date: "2024-02-06"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents/cover.webp
@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 2601ffbc3fc4a1a9
+  sourceHash: 4c9911d9fb8accbb
 draft: false
 aliases:
   - /articles/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents
@@ -74,6 +74,8 @@ Así que, en lugar de juzgar la app, pregúntale a tu hijo cómo le hacen sentir
 
 ## ¿Qué puedo preguntarle a mi hijo adolescente?
 
+En una encuesta a adolescentes de zonas rurales de Estados Unidos, publicada en 2022, aquellos cuyos padres restringían mucho los medios digitales, o que tenían poco acceso a internet en casa, tendían a declarar una autoestima más baja que quienes usaban mucho esos medios.[^6] Es una relación, no una prueba de causa, pero es una razón más para hablar antes de prohibir.
+
 Elige un momento tranquilo, como un trayecto en coche o mientras cocinan juntos. Escucha más de lo que hablas.
 
 1. "¿Con quién hablas más en línea?"
@@ -115,3 +117,5 @@ Imprime las [tarjetas de conversación](/printables) para las cenas en familia o
 [^4]: Orben A, Przybylski AK, Blakemore SJ, Kievit RA (2022). Windows of developmental sensitivity to social media. *Nature Communications*, 13, 1649. https://doi.org/10.1038/s41467-022-29296-3
 
 [^5]: Valkenburg PM, van Driel II, Beyens I (2022). The associations of active and passive social media use with well-being: A critical scoping review. *New Media & Society*, 24(2), 530-549. https://doi.org/10.1177/14614448211065425
+
+[^6]: Hampton KN, Shin I (2022). Disconnection More Problematic for Adolescent Self-Esteem than Heavy Social Media Use: Evidence from Access Inequalities and Restrictive Media Parenting in Rural America. *Social Science Computer Review*, 41(2), 626-647 (print issue 2023). https://doi.org/10.1177/08944393221117466

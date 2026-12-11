@@ -3,7 +3,7 @@ translationKey: parents-phone-habits
 title: "عادت‌های گوشیِ خودتان: استفادهٔ والدین از صفحه‌نمایش چه اثری بر کودکان دارد"
 description: "وقفه‌های کوچک و پیاپیِ گوشی از کامل بودن مهم‌ترند. پژوهش‌ها چه می‌گویند و چطور می‌توانید از لحظه‌هایی که برای فرزندتان مهم‌اند محافظت کنید."
 date: "2024-02-23"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants/cover.webp
@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 5753efc86d1457b6
+  sourceHash: ced4b1afd5b4f564
 draft: false
 aliases:
   - /articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants
@@ -45,6 +45,7 @@ legacy:
 پژوهشگران برای وقفه‌های کوچکی که فناوری در زمان‌های مشترک ایجاد می‌کند واژهٔ «تکنوفرنس» را به کار می‌برند: نگاهی به یک پیام وسط قصه، یا تماسی سر شام.
 
 - **وقفه‌ها و رفتار.** در یک پژوهش آمریکایی با ۱۷۰ خانواده که کودکی حدوداً ۳ ساله داشتند، والدینی که کنار گذاشتن گوشی برایشان سخت بود وقفه‌های بیشتری گزارش کردند. وقفه‌های بیشتر از سوی مادران با دشواری‌های رفتاری بیشتر، به گزارش هر دو والد، همراه بود. پژوهشگران تأکید می‌کنند که جهت این رابطه روشن نیست: رفتار دشوار کودک هم می‌تواند والدینِ خسته را به سمت گوشی ببرد.[^2]
+- **نوزادان و نوپاها چه می‌کنند.** در یک پژوهش کوچک (۲۰۱۸)، مادرانِ ۵۰ کودک ۷ تا ۲۴ ماهه از بازی دست کشیدند، سرگرم یک دستگاه همراه شدند و به کودک پاسخ ندادند. کودکان ناراحت‌تر شدند و بیشتر تلاش کردند توجه مادر را جلب کنند؛ آن‌هایی که مادرشان گفته بود بیشتر از دستگاه همراه استفاده می‌کند، وقتی بازی از سر گرفته شد، کمتر به حال اولشان برگشتند.[^7]
 - **تصویر کلی‌تر.** مروری در سال ۲۰۲۵ نتایج ۲۱ پژوهش با ۱۴٬۹۰۰ شرکت‌کننده در ۱۰ کشور را، با کودکانی از تولد تا ۴ سالگی، کنار هم گذاشت. استفادهٔ والدین از فناوری جلوی کودک با مهارت‌های فکری ضعیف‌تر، دشواری‌های عاطفی و رفتاری بیشتر، دلبستگی ضعیف‌تر و زمان صفحه‌نمایش بیشتر برای کودک همراه بود. همهٔ این اثرها کوچک بودند.[^1]
 - **کودکان عادت‌ها را تقلید می‌کنند.** مروری بر ۳۰ پژوهش نشان داد وقتی والدین زمان صفحه‌نمایش خودشان را کم می‌کنند، زمان صفحه‌نمایش کودکان خردسالشان هم معمولاً کم می‌شود.[^3]
 - **استرس هم نقش دارد.** یک پژوهش سوئیسی با ۴۶۲ خانواده نشان داد وقتی والدین استرس بیشتری داشتند، کودکان خردسال زمان صفحه‌نمایش بیشتری داشتند.[^4] گوشی و صفحه‌نمایش اغلب راهی برای کنار آمدن است و این دلیلی برای حمایت است، نه سرزنش.
@@ -106,3 +107,5 @@ legacy:
 [^5]: Hesketh KD, Hinkley T, Campbell KJ (2012). Children's physical activity and screen time: qualitative comparison of views of parents of infants and preschool children. *International Journal of Behavioral Nutrition and Physical Activity*, 9, 152. https://doi.org/10.1186/1479-5868-9-152
 
 [^6]: Munzer T, et al.; American Academy of Pediatrics (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. خلاصه برای والدین (به انگلیسی): https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
+
+[^7]: Myruski S, Gulyayeva O, Birk S, Pérez-Edgar K, Buss KA, Dennis-Tiwary TA (2018). Digital disruption? Maternal mobile device use is related to infant social-emotional functioning. *Developmental Science*, 21(4), e12610. https://doi.org/10.1111/desc.12610

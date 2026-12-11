@@ -3,7 +3,7 @@ translationKey: parents-phone-habits
 title: "Your own phone habits: how parents' screen use affects kids"
 description: "Small, repeated phone interruptions during family time matter more than perfection. What research shows, and simple ways to protect the moments that count."
 date: "2024-02-23"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants/cover.webp
@@ -42,6 +42,7 @@ Children notice when a phone pulls your attention away. Research links frequent 
 Researchers use the word "technoference" for the small interruptions technology causes in time together: a glance at a message mid-story, a call during dinner.
 
 - **Interruptions and behaviour.** In a US study of 170 families with children around age 3, parents who found their phone hard to put down reported more interruptions. More interruptions by mothers were linked with more behaviour difficulties reported by both parents. The authors stress that the direction is unclear: a child's difficult behaviour may also push tired parents toward their phones.[^2]
+- **What babies do.** In a small study (2018), the mothers of 50 babies and toddlers aged 7 to 24 months stopped playing, turned to a mobile device and did not respond. The children became more upset and tried harder to get their mother's attention, and those whose mothers said they used mobile devices more often recovered less when play started again.[^7]
 - **The bigger picture.** A 2025 review pooled 21 studies with 14,900 participants in 10 countries, with children from birth to age 4. Parents' technology use in front of their child was linked with lower thinking skills, more emotional and behaviour difficulties, weaker attachment and more screen time for the child. All the effects were small.[^1]
 - **Children copy habits.** A review of 30 studies found that when parents cut their own screen time, their young children's screen time tended to fall too.[^3]
 - **Stress plays a part.** A Swiss study of 462 families found that young children had more screen time when parents felt more stressed.[^4] Phones and screens are often a coping tool, which is a reason for support, not blame.
@@ -103,3 +104,5 @@ Print the ["phones are napping" table sign](/printables) for the basket, or a fa
 [^5]: Hesketh KD, Hinkley T, Campbell KJ (2012). Children's physical activity and screen time: qualitative comparison of views of parents of infants and preschool children. *International Journal of Behavioral Nutrition and Physical Activity*, 9, 152. https://doi.org/10.1186/1479-5868-9-152
 
 [^6]: Munzer T, et al.; American Academy of Pediatrics (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. Parent summary: https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
+
+[^7]: Myruski S, Gulyayeva O, Birk S, Pérez-Edgar K, Buss KA, Dennis-Tiwary TA (2018). Digital disruption? Maternal mobile device use is related to infant social-emotional functioning. *Developmental Science*, 21(4), e12610. https://doi.org/10.1111/desc.12610

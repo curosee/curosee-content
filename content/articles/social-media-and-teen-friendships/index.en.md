@@ -3,7 +3,7 @@ translationKey: social-media-and-teen-friendships
 title: "Social media and teen friendships: benefits, risks and balance"
 description: "Social media helps many teens stay close to friends and find support, but it can also bring comparison and exclusion. It depends on who, what and when."
 date: "2024-02-06"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents/cover.webp
@@ -73,6 +73,8 @@ So instead of judging the app, ask your teen how specific uses make them feel.
 
 ## What can I ask my teen?
 
+In a survey of rural US teens, published in 2022, those whose parents heavily restricted digital media, or who had little internet access at home, tended to report lower self-esteem than teens who used digital media heavily.[^6] That is a link, not proof of cause, but it is one more reason to talk before you ban.
+
 Pick a relaxed moment, such as a car ride or cooking together. Listen more than you talk.
 
 1. "Who do you talk to most online?"
@@ -114,3 +116,5 @@ Print the [conversation cards](/printables) for family dinners or car rides.
 [^4]: Orben A, Przybylski AK, Blakemore SJ, Kievit RA (2022). Windows of developmental sensitivity to social media. *Nature Communications*, 13, 1649. https://doi.org/10.1038/s41467-022-29296-3
 
 [^5]: Valkenburg PM, van Driel II, Beyens I (2022). The associations of active and passive social media use with well-being: A critical scoping review. *New Media & Society*, 24(2), 530-549. https://doi.org/10.1177/14614448211065425
+
+[^6]: Hampton KN, Shin I (2022). Disconnection More Problematic for Adolescent Self-Esteem than Heavy Social Media Use: Evidence from Access Inequalities and Restrictive Media Parenting in Rural America. *Social Science Computer Review*, 41(2), 626-647 (print issue 2023). https://doi.org/10.1177/08944393221117466

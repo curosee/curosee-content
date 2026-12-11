@@ -3,7 +3,7 @@ translationKey: social-media-and-teen-friendships
 title: "Réseaux sociaux et amitiés des ados : bénéfices, risques et équilibre"
 description: "Les réseaux sociaux aident bien des ados à rester proches de leurs amis, mais apportent aussi comparaison et exclusion. Tout dépend de qui, quoi et quand."
 date: "2024-02-06"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents/cover.webp
@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 2601ffbc3fc4a1a9
+  sourceHash: 4c9911d9fb8accbb
 draft: false
 aliases:
   - /articles/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents
@@ -74,6 +74,8 @@ Plutôt que de juger l'appli, demandez donc à votre ado comment il se sent avec
 
 ## Que puis-je demander à mon ado ?
 
+Dans une enquête publiée en 2022 et menée auprès d'ados de zones rurales aux États-Unis, ceux dont les parents limitaient fortement les médias numériques, ou qui avaient peu accès à Internet à la maison, déclaraient en général une estime de soi plus faible que les ados qui utilisaient beaucoup ces médias.[^6] C'est un lien, pas une preuve de cause, mais c'est une raison de plus de parler avant d'interdire.
+
 Choisissez un moment détendu, comme un trajet en voiture ou une séance de cuisine ensemble. Écoutez plus que vous ne parlez.
 
 1. « À qui tu parles le plus en ligne ? »
@@ -115,3 +117,5 @@ Imprimez les [cartes de conversation](/printables) pour les dîners en famille o
 [^4]: Orben A, Przybylski AK, Blakemore SJ, Kievit RA (2022). Windows of developmental sensitivity to social media. *Nature Communications*, 13, 1649. https://doi.org/10.1038/s41467-022-29296-3
 
 [^5]: Valkenburg PM, van Driel II, Beyens I (2022). The associations of active and passive social media use with well-being: A critical scoping review. *New Media & Society*, 24(2), 530-549. https://doi.org/10.1177/14614448211065425
+
+[^6]: Hampton KN, Shin I (2022). Disconnection More Problematic for Adolescent Self-Esteem than Heavy Social Media Use: Evidence from Access Inequalities and Restrictive Media Parenting in Rural America. *Social Science Computer Review*, 41(2), 626-647 (print issue 2023). https://doi.org/10.1177/08944393221117466

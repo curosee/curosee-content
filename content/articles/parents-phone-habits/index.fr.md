@@ -3,7 +3,7 @@ translationKey: parents-phone-habits
 title: "Vos propres habitudes : comment le téléphone des parents influence les enfants"
 description: "Les petites interruptions répétées par le téléphone comptent plus que la perfection. Ce que montre la recherche, et comment protéger les moments qui comptent."
 date: "2024-02-23"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants/cover.webp
@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 5753efc86d1457b6
+  sourceHash: ced4b1afd5b4f564
 draft: false
 aliases:
   - /articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants
@@ -45,6 +45,7 @@ Les enfants remarquent quand un téléphone détourne votre attention. La recher
 Les chercheurs parlent de « technoférence » pour désigner les petites interruptions causées par la technologie pendant les moments partagés : un coup d'œil à un message au milieu d'une histoire, un appel pendant le dîner.
 
 - **Interruptions et comportement.** Dans une étude américaine menée auprès de 170 familles d'enfants d'environ 3 ans, les parents qui avaient du mal à lâcher leur téléphone signalaient plus d'interruptions. Plus d'interruptions de la part des mères étaient associées à plus de difficultés de comportement, selon les deux parents. Les auteurs soulignent que le sens du lien n'est pas clair : le comportement difficile d'un enfant peut aussi pousser des parents fatigués vers leur téléphone.[^2]
+- **Ce que font les bébés.** Dans une petite étude (2018), les mères de 50 bébés et tout-petits de 7 à 24 mois arrêtaient de jouer, se tournaient vers un appareil mobile et ne répondaient plus. Les enfants étaient plus contrariés et cherchaient davantage à attirer l'attention de leur mère ; ceux dont la mère disait utiliser plus souvent un appareil mobile se remettaient moins bien quand le jeu reprenait.[^7]
 - **Une vue d'ensemble.** En 2025, une revue a regroupé 21 études portant sur 14 900 participants dans 10 pays, avec des enfants de la naissance à 4 ans. L'usage de la technologie par les parents devant leur enfant était associé à des capacités de réflexion plus faibles, à plus de difficultés émotionnelles et de comportement, à un attachement plus fragile et à plus de temps d'écran chez l'enfant. Tous ces effets étaient faibles.[^1]
 - **Les enfants copient les habitudes.** Une revue de 30 études a montré que lorsque les parents réduisent leur propre temps d'écran, celui de leurs jeunes enfants a tendance à baisser aussi.[^3]
 - **Le stress joue un rôle.** Une étude suisse menée auprès de 462 familles a montré que les jeunes enfants avaient plus de temps d'écran quand leurs parents se sentaient plus stressés.[^4] Les téléphones et les écrans sont souvent un moyen de tenir le coup : c'est une raison d'apporter du soutien, pas de blâmer.
@@ -106,3 +107,5 @@ Imprimez le [chevalet « Les téléphones font la sieste »](/printables) pour
 [^5]: Hesketh KD, Hinkley T, Campbell KJ (2012). Children's physical activity and screen time: qualitative comparison of views of parents of infants and preschool children. *International Journal of Behavioral Nutrition and Physical Activity*, 9, 152. https://doi.org/10.1186/1479-5868-9-152
 
 [^6]: Munzer T, et al.; American Academy of Pediatrics (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. Résumé pour les parents (en anglais) : https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
+
+[^7]: Myruski S, Gulyayeva O, Birk S, Pérez-Edgar K, Buss KA, Dennis-Tiwary TA (2018). Digital disruption? Maternal mobile device use is related to infant social-emotional functioning. *Developmental Science*, 21(4), e12610. https://doi.org/10.1111/desc.12610

@@ -3,7 +3,7 @@ translationKey: parents-phone-habits
 title: "عاداتكم مع الهاتف: كيف يؤثّر استخدام الوالدين للشاشات على الأطفال"
 description: "المقاطعات الصغيرة المتكرّرة بسبب الهاتف أهمّ من الكمال. ماذا تقول الأبحاث، وكيف تحمون اللحظات التي تهمّ أطفالكم أكثر من غيرها."
 date: "2024-02-23"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants/cover.webp
@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 5753efc86d1457b6
+  sourceHash: ced4b1afd5b4f564
 draft: false
 aliases:
   - /articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants
@@ -45,6 +45,7 @@ legacy:
 يستخدم الباحثون مصطلح "التداخل التقني" لوصف المقاطعات الصغيرة التي تسبّبها التكنولوجيا أثناء الوقت المشترك: نظرة إلى رسالة في منتصف قصة، أو مكالمة أثناء العشاء.
 
 - **المقاطعات والسلوك.** في دراسة أمريكية شملت 170 عائلة لديها أطفال في نحو الثالثة، أبلغ الآباء والأمهات الذين يصعب عليهم ترك الهاتف عن مقاطعات أكثر. وارتبطت المقاطعات الأكثر من جانب الأمهات بصعوبات سلوكية أكثر بحسب الوالدين كليهما. ويؤكّد الباحثون أن اتجاه العلاقة غير واضح: فقد يدفع سلوك الطفل الصعب الوالدين المتعبين أيضًا نحو هواتفهم.[^2]
+- **ماذا يفعل الأطفال الصغار.** في دراسة صغيرة (2018)، توقّفت أمهات 50 طفلًا أعمارهم بين 7 أشهر و24 شهرًا عن اللعب، وانشغلن بجهاز محمول ولم يتجاوبن مع أطفالهن. فازداد انزعاج الأطفال وحاولوا أكثر جذب انتباه أمهاتهم، أما الأطفال الذين قالت أمهاتهم إنهن يستخدمن الأجهزة المحمولة أكثر، فكانت استعادتهم لمرحهم وتفاعلهم أقل حين عاد اللعب.[^7]
 - **الصورة الأشمل.** جمعت مراجعة عام 2025 نتائج 21 دراسة شملت 14900 مشارك في 10 دول، مع أطفال من الولادة حتى سنّ الرابعة. ارتبط استخدام الوالدين للتكنولوجيا أمام الطفل بمهارات تفكير أضعف، وصعوبات عاطفية وسلوكية أكثر، وتعلّق أضعف، ووقت شاشة أطول لدى الطفل. وكانت كل هذه الآثار صغيرة.[^1]
 - **الأطفال يقلّدون العادات.** وجدت مراجعة لـ30 دراسة أنه عندما يقلّل الوالدان وقت الشاشة الخاص بهم، يميل وقت الشاشة لدى أطفالهم الصغار إلى الانخفاض أيضًا.[^3]
 - **للضغط دور.** وجدت دراسة سويسرية شملت 462 عائلة أن الأطفال الصغار كانوا يقضون وقتًا أطول أمام الشاشات عندما يشعر والداهم بضغط أكبر.[^4] كثيرًا ما تكون الهواتف والشاشات وسيلة للتأقلم، وهذا سبب لتقديم الدعم لا اللوم.
@@ -106,3 +107,5 @@ legacy:
 [^5]: Hesketh KD, Hinkley T, Campbell KJ (2012). Children's physical activity and screen time: qualitative comparison of views of parents of infants and preschool children. *International Journal of Behavioral Nutrition and Physical Activity*, 9, 152. https://doi.org/10.1186/1479-5868-9-152
 
 [^6]: Munzer T, et al.; American Academy of Pediatrics (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. ملخّص للأهل (بالإنجليزية): https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
+
+[^7]: Myruski S, Gulyayeva O, Birk S, Pérez-Edgar K, Buss KA, Dennis-Tiwary TA (2018). Digital disruption? Maternal mobile device use is related to infant social-emotional functioning. *Developmental Science*, 21(4), e12610. https://doi.org/10.1111/desc.12610
