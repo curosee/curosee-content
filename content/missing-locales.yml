@@ -28,6 +28,9 @@ articles:
   get-toddler-off-phone:
     locales: [fr, es, fa]
     reason: due 2026-12-25
+  how-long-screen-detox-takes:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   partner-always-on-phone:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
@@ -46,6 +49,9 @@ articles:
   toddler-wont-eat-without-screen:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
+  weekly-screen-schedule:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   what-counts-as-screen-time:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
