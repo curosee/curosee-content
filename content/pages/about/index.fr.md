@@ -1,7 +1,7 @@
 ---
 translationKey: about
 title: "À propos de CuroSee"
-description: "CuroSee aide les familles à vivre plus sereinement avec les écrans : cours, outils, articles et fiches à imprimer, gratuits et en cinq langues."
+description: "CuroSee aide les familles à vivre plus sereinement avec les écrans : cours, outils, articles et fiches à imprimer, gratuits et en cinq langues."
 updated: "2026-12-11"
 sourceLocale: en
 translation:
@@ -13,17 +13,17 @@ draftReason: "Approved by the owner on 2026-12-11; set to false after the langua
 
 Le dîner est prêt. L'un finit un message, l'autre finit sa partie, et il faut appeler trois fois. Si cela ressemble à chez vous, CuroSee est fait pour vous.
 
-Nous aidons les familles à trouver un équilibre plus serein avec les écrans, pour laisser plus de place au reste : dormir, jouer, parler, être ensemble.
+Nous aidons les familles à trouver un équilibre plus serein avec les écrans, pour laisser plus de place au reste : dormir, jouer, parler, être ensemble.
 
 ## Pourquoi CuroSee existe
 
-> CuroSee est né à la maison. Je veux protéger les enfants de la dépendance aux écrans, à commencer par ma propre famille. Je ne suis pas contre la technologie : je veux que les enfants utilisent les écrans de façon équilibrée et consciente, avec beaucoup de vraies alternatives, des jeux de société aux moments passés dehors. Alors j'ai construit ce que je voulais pour ma propre famille : des réponses claires fondées sur la recherche, de petits pas qui trouvent leur place dans une vraie soirée, et des idées qui éloignent de l'écran. Puis je l'ai rendu gratuit, en cinq langues, pour toutes les familles.
+> CuroSee est né à la maison. Je veux protéger les enfants de la dépendance aux écrans, à commencer par ma propre famille. Je ne suis pas contre la technologie : je veux que les enfants utilisent les écrans de façon équilibrée et consciente, avec beaucoup de vraies alternatives, des jeux de société aux moments passés dehors. Alors j'ai construit ce que je voulais pour ma propre famille : des réponses claires fondées sur la recherche, de petits pas qui trouvent leur place dans une vraie soirée, et des idées qui éloignent de l'écran. Puis je l'ai rendu gratuit, en cinq langues, pour toutes les familles.
 
-**Amir Moradi**, fondateur. Créé en France.
+**Amir Moradi**, fondateur. Fait en France.
 
 ## Ce que nous croyons
 
-**Les écrans ne sont pas l'ennemi.** Ils nous aident à apprendre, à rire, à travailler et à rester proches de ceux qui sont loin. La question n'est pas « avec ou sans écran ». C'est plutôt : de quoi avez-vous envie davantage, à la maison ?
+**Les écrans ne sont pas l'ennemi.** Ils nous aident à apprendre, à rire, à travailler et à rester proches de ceux qui sont loin. La question n'est pas « avec ou sans écran ». C'est plutôt : de quoi avez-vous envie davantage, à la maison ?
 
 **Personne n'a besoin de culpabiliser davantage.** Les parents sont fatigués, et les applications sont conçues pour retenir notre attention. Vous ne trouverez ici ni titres alarmants ni leçons de morale.
 
@@ -36,7 +36,7 @@ Nous aidons les familles à trouver un équilibre plus serein avec les écrans, 
 - **[Des cours](/courses)** pour les parents, pour les ados avec leurs parents, pour les adultes qui veulent changer leurs habitudes et pour ceux qui s'inquiètent pour un proche.
 - **[Des outils](/tools)** pour écrire un plan média familial, organiser la semaine ou relever un défi détox ensemble.
 - **[Des articles](/articles)** qui répondent aux questions que se posent les parents.
-- **Des fiches à imprimer** : accords familiaux, tableaux et calendriers.
+- **Des fiches à imprimer** : accords familiaux, tableaux et calendriers.
 
 Tout est gratuit, en français, anglais, espagnol, arabe et persan.
 
@@ -49,4 +49,4 @@ Tout est gratuit, en français, anglais, espagnol, arabe et persan.
 
 ## Faisons connaissance
 
-Une question, une idée, une histoire de votre quotidien ? [Écrivez-nous](/contact). Nous serons heureux de vous lire.
+Une question, une idée, une histoire de votre quotidien ? [Écrivez-nous](/contact). Nous serons heureux de vous lire.
