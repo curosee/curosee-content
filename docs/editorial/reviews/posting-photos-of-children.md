@@ -63,6 +63,8 @@ Writer's notes for the checkers: the link to `whatsapp-age-and-class-groups` sho
 
 Writer, follow-ups (2026-12-11), editor-f: the first-steps link in the misuse paragraph now goes to /articles/child-blackmailed-online, text "when someone threatens to share pictures of your child" (was "when your child is threatened online", /articles/child-cyberbullied-what-to-do). Link only, no other change. New Text 5cac05f06a862b4e, 717 words.
 
+Second safety (safety2-f), follow-up: only the first-steps link changed; /articles/child-blackmailed-online is published and fits a misused sexual picture; the picture sentence, report and no-confronting steps are unchanged. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
@@ -70,5 +72,5 @@ Writer, follow-ups (2026-12-11), editor-f: the first-steps link in the misuse pa
 | Writer             |         | 5cac05f06a862b4e | writer-5i | 2026-12-11 |
 | Sources            | pass    | ce07329b14c53aa9 | sources-i | 2026-12-11 |
 | Quality and safety | pass    | ce07329b14c53aa9 | safety-i  | 2026-12-11 |
-| Second safety      | pass    | ce07329b14c53aa9 | safety2-a | 2026-12-11 |
+| Second safety      | pass | 5cac05f06a862b4e | safety2-f | 2026-12-11 |
 | Advisor            | pass    | ce07329b14c53aa9 | advisor   | 2026-12-11 |

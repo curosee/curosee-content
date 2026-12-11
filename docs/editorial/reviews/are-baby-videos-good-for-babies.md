@@ -73,6 +73,8 @@ Writer's notes:
 
 Writer, follow-ups (2026-12-11), editor-f: punctuation only: "Her videos are on YouTube and Netflix; On YouTube," is now "Her videos are on YouTube and Netflix. On YouTube,". New Text c8e7b601a0417860, 734 words.
 
+Second safety (safety2-f), follow-up: punctuation only ("Netflix. On YouTube"); no safety sentence changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By         | Date       |
@@ -80,5 +82,5 @@ Writer, follow-ups (2026-12-11), editor-f: punctuation only: "Her videos are on 
 | Writer             | written | c8e7b601a0417860 | writer-3a  | 2026-12-11 |
 | Sources            | pass    | ca4f9fdca6c1fe81 | sources-3a | 2026-12-11 |
 | Quality and safety | pass    | ca4f9fdca6c1fe81 | safety-3a  | 2026-12-11 |
-| Second safety      | pass    | ca4f9fdca6c1fe81 | safety2-a  | 2026-12-11 |
+| Second safety      | pass | c8e7b601a0417860 | safety2-f | 2026-12-11 |
 | Advisor            | pass    | ca4f9fdca6c1fe81 | advisor    | 2026-12-11 |
