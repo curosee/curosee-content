@@ -65,12 +65,34 @@ Writer's notes:
 - Advisor: verdict note from the Sources row moved here: round 2): all four narrows applied as written; new claim "none for 1-year-olds either" matches WHO 2019 ("not recommended" for 1-year-olds)
 - Advisor: verdict note from the Quality and safety row moved here: round 2): house tour fixed as the advisor ruled; changed sentences raise nothing new
 
+### Language ar (language-ar-1, round 1)
+
+None. Safety: "Switch it off when you notice, don't try to make up for it"; "not proof that screens caused anything, and they cannot predict one baby"; WHO 2019, no screens before 1 and none at 1; hold the baby; anything small enough to swallow out of reach; CDC "not to wait"; "a doctor or health visitor soon" (ممرّضة صحة الطفل, as our other ar articles); the four signs, including lost skills; "Asking does not mean something is wrong". All kept. Facts: four months, half an hour, England 2026 (about 6,900 babies, 9 months, 72%, 41 minutes, book-sharing flat up to two hours, 2% above three hours), Japan 2023 (7,097 children, four bands, 4 hours or more), the UK panel 2026, 5 minutes, 0 to 12 months, 9 months "ماماماما": all kept. The 5 footnotes and 3 links match. Title 42 characters; sourceHash 30af0fe7d8ae6678; status machine. Arabic punctuation, Western digits. Course name: see the ruling in should-kids-earn-screen-time (keep "عائلات ذكية أمام الشاشات").
+
+### Language ar (language-ar-1, round 2)
+
+None. Only the course link text changed, to the Arabic site title "عائلات ذكية في استخدام الشاشات" (course-names list); this replaces my round-1 ruling on the coined name. The link path and the rest of the sentence are unchanged.
+
+### Language es (language-es-1, round 1)
+
+Pass. Sensitive: compared word by word. Safety: "Mantén fuera de su alcance todo lo que sea tan pequeño como para tragárselo" and "mientras lo sujetas" kept; the CDC "no hay que esperar" sentence complete (misses milestones, loses skills, or you are worried); all four signs for a doctor soon; "autismo incluido" and "Preguntar no significa que algo vaya mal"; links, not proof, can't predict one baby; WHO 2019 (none before 1, none at 1) consistent with screen-time.yml; disclaimer. Facts: four months, half an hour, about 6900, 9 months, 72 %, 41 minutes, one/two/three hours, 2 %, 7097, four bands, 4 hours, age 2, footnotes 1 to 5 and all 3 links match.
+
+- Should fix, not blocking: "nuestro curso [Screen-Smart Families](/courses/screen-smart-families)". Write: "nuestro curso [Familias inteligentes frente a las pantallas](/courses/screen-smart-families)". Ruling on course names: the Spanish site shows each course under a Spanish title (curosee.com/es/courses, checked today, and `courses_translations` in the Supabase snapshot): "¿Por qué mi hijo está pegado a esa pantalla?", "Familias inteligentes frente a las pantallas", "Criar a los hijos en un mundo digital". Link text should use the title the reader will see on the course page.
+
+### Language es (language-es-1, round 2)
+
+Pass. Diff a7ec500 checked: every round 1 note applied as written, nothing else changed. None.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             | written |                  | writer-3a  | 2026-12-11 |
-| Sources            | pass    | d125a2c2a1917161 | sources-3a | 2026-12-11 |
-| Quality and safety | pass    | d125a2c2a1917161 | safety-3a  | 2026-12-11 |
-| Second safety      | pass    | d125a2c2a1917161 | safety2-a  | 2026-12-11 |
-| Advisor            | pass    | d125a2c2a1917161 | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written |                  | writer-3a       | 2026-12-11 |
+| Sources            | pass    | d125a2c2a1917161 | sources-3a      | 2026-12-11 |
+| Quality and safety | pass    | d125a2c2a1917161 | safety-3a       | 2026-12-11 |
+| Second safety      | pass    | d125a2c2a1917161 | safety2-a       | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-2 | 2026-12-11 |
+| Language ar        | pass    | 208ee3ffa76c1ff6 | language-ar-1   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-2 | 2026-12-11 |
+| Language es        | pass    | c7b04c0352487a34 | language-es-1   | 2026-12-11 |
+| Advisor            | pass    | d125a2c2a1917161 | advisor         | 2026-12-11 |

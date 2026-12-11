@@ -46,11 +46,37 @@ Quality and safety, round 1 (safety-df, 2026-12-11). Pass.
 
 - Sources, round 1: KEEP, everything checked. Tang et al. 2018 (abstract via Europe PMC, PMC6276169): 62 children aged 1.5-5, Guelph Family Health Study pilot, cross-sectional; mothers' "use of screens to control behaviour" with more weekday screen time; mothers' and fathers' monitoring and limiting with less. Nagata et al. 2025 (abstract via Europe PMC, PMC11626836): ABCD year 3, 10,048 US adolescents aged 12-13, cross-sectional; "as a reward or punishment" with higher screen time and more problematic video game use; monitoring and limits with lower screen time. "Both studies are snapshots" and "can't tell which came first": right, both cross-sectional. Sticker chart (`messages/en.json` print.tools.stickerChart: "Our screen-free challenge", "One sticker for every day you try"; `sticker-chart-${days}` in the registry): right. The rest is labelled as our view.
 
+### Language ar (language-ar-1, round 1)
+
+None. Facts: 10 a.m., nine-year-old, Canada (62 children, one and a half to five, weekdays), United States (10,048 children, 12 and 13, "as a reward or punishment", more problem gaming), limits and watching use went with less, snapshots, the three-column table, ten minutes per job, three hours of saved minutes, the 14-day sticker chart from age 3, "screen time is never the prize", sharp knives for an adult, "never wages": all kept. The footnotes and 3 links match. Title 50 characters; sourceHash 3aed821e9afda684; status machine. Glossary "جدول الملصقات" used. Arabic punctuation, Western digits.
+
+Ruling asked for: the course name "عائلات ذكية أمام الشاشات" was coined in this batch; no earlier ar page names `/courses/screen-smart-families` (the only ar uses are this batch's: should-kids-earn-screen-time, baby-watched-tv-by-accident, and the in-progress are-baby-videos-good-for-babies, all with the same words). It is natural Arabic and close to the fa name ("خانواده‌های هوشمند در برابر صفحه‌نمایش"). Keep it, use the same words everywhere, and the advisor may add it to the glossary.
+
+### Language ar (language-ar-1, round 2)
+
+None. Only the course link text changed, to the Arabic site title "عائلات ذكية في استخدام الشاشات" (course-names list); this replaces my round-1 ruling on the coined name. The link path and the rest of the sentence are unchanged.
+
+### Language es (language-es-1, round 1)
+
+Pass. Safety: "Deja que un adulto guarde los cuchillos afilados" keeps the knife line; "el tiempo de pantalla nunca es el premio" and the never-wages list (comidas, sueño, abrazos, cuento) are complete. Facts: 10 a.m., nine years old, 62 children aged one and a half to five, 10 048 aged 12 and 13, «como premio o castigo», three hours, ten minutes per job, 14-day chart from 3 years, footnotes 1 and 2 match. Glossary: "tabla de pegatinas".
+
+- Should fix, not blocking: "nuestro curso [Screen-Smart Families](/courses/screen-smart-families)". Write: "nuestro curso [Familias inteligentes frente a las pantallas](/courses/screen-smart-families)". Ruling on course names: the Spanish site shows each course under a Spanish title (curosee.com/es/courses, checked today, and `courses_translations` in the Supabase snapshot): "¿Por qué mi hijo está pegado a esa pantalla?", "Familias inteligentes frente a las pantallas", "Criar a los hijos en un mundo digital". Link text should use the title the reader will see on the course page.
+- Optional: table, "o deja de ayudar si no hay pago" has no subject. Write: "o tu hijo deja de ayudar si no le pagan".
+- Optional: "escribe la tarea en la parte de arriba" loses "instead" (the job replaces the printed heading). Write: "escribe la tarea arriba, en lugar del título".
+
+### Language es (language-es-1, round 2)
+
+Pass. Diff b38b3c0 checked: every round 1 note applied as written, nothing else changed. None.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             | written |                  | writer-3d  | 2026-12-11 |
-| Sources            | pass    | eec619d802525301 | sources-df | 2026-12-11 |
-| Quality and safety | pass    | eec619d802525301 | safety-df  | 2026-12-11 |
-| Advisor            | pass    | eec619d802525301 | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written |                  | writer-3d       | 2026-12-11 |
+| Sources            | pass    | eec619d802525301 | sources-df      | 2026-12-11 |
+| Quality and safety | pass    | eec619d802525301 | safety-df       | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-2 | 2026-12-11 |
+| Language ar        | pass    | 596b2ccb12ba05b0 | language-ar-1   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-2 | 2026-12-11 |
+| Language es        | pass    | b3f0271f96006a29 | language-es-1   | 2026-12-11 |
+| Advisor            | pass    | eec619d802525301 | advisor         | 2026-12-11 |
