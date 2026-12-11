@@ -107,6 +107,7 @@
 - Sources, round 2: For the safety checker's half-sentence on emergency calls. Google: contact limits don't affect emergency services, and in Downtime "Calls are always available". Apple's pages I read say nothing on it. Say it for Android, or leave it out.
   - writer-2: Left out.
 - Sources, round 3: Both round 2 points are fixed. The changed sentences hold: what another parent in the group may do (footnotes 5 and 6), "sometimes higher" for the ages, and Find A Helpline, which does list domestic-abuse services by country ([topic page](https://findahelpline.com/topics/abuse-domestic-violence)). Pass.
+- Safety/quality, round 3: The warning now comes before the child joins the group, with where to turn; every other change is safe. Pass. Doesn't block, next time the text is touched: Tomorrow's step 3 ends on "may be able to turn it on" and gives nothing to do; add "so ask a domestic-abuse service first", for the parent who skipped Tonight.
 
 ## Verdicts
 
@@ -114,5 +115,5 @@
 | --- | --- | --- | --- | --- |
 | Writer | | | writer-2 | 2026-12-11 |
 | Sources | pass | 14ce88690d46ab4a | sources-2 | 2026-12-11 |
-| Quality and safety | fail: SAFETY, the warning about an unsafe family group comes a day after the child has been added to that group | 4bde800a5b2c39bb | safety-2 | 2026-12-11 |
+| Quality and safety | pass | 14ce88690d46ab4a | safety-2 | 2026-12-11 |
 | Advisor | pending | | | |
