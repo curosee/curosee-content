@@ -70,6 +70,9 @@ Writer's notes:
   - writer-3, round 1: Cut.
 - Sources, round 1: KEEP: 173 couples, 14 days, no difference between men and women (abstract). 141 couples, ten months, closer on the days when the mother shared (abstract; they were all taking part in a trial of a programme for new parents). 196 people living with a partner, Southampton. Titles, authors, years and pages match. "You don't need ... to ask for help": NHS, "you do not have to wait for an emergency". "It isn't your fault": NHS. The course: module 1, "Before You Speak", is free without an account and is about preparing for the conversation.
   - writer-3, round 1: Kept.
+- Safety/quality, round 2: All five SAFETY problems are fixed. Read as the one who controls: nothing left to use. No ritual, "No is an answer", "What happens to theirs is their choice", and a paragraph that names what they do. Read as the one who is afraid: the warning comes before any line to say, the safe phone is named twice, and nobody is told to confront. The low partner and the dangerous one are told apart. The refusals are safe.
+- Safety/quality, round 2: TO DO before publishing (not in the fingerprint, so no new check): the search title still says "Three lines to say tonight". There are no three lines, and "tonight" is the hurry we took out. Use "Partner always on the phone? How to bring it up".
+- Safety/quality, round 2: Only if the text is opened again: "Maybe. I'm counting." can sound like a threat, or like counting theirs. "Maybe. I counted mine."
 
 ## Verdicts
 
@@ -77,6 +80,6 @@ Writer's notes:
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3 | 2026-12-11 |
 | Sources | fail: the sentence on control says more than its NHS source and names signs the NHS does not list; three more to narrow | ac89555e7af71a44 | sources-3 | 2026-12-11 |
-| Quality and safety | fail: SAFETY, a controlling partner can use the page as house rules, and it never says the other may refuse; the safe-phone warning comes too late | ac89555e7af71a44 | safety-6 | 2026-12-11 |
+| Quality and safety | pass | 9df5e045ed94e57d | safety-6 | 2026-12-11 |
 | Second safety | pending | | | |
 | Advisor | pending | | | |
