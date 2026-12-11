@@ -96,15 +96,16 @@ Writer's notes (writer-4g, 2026-12-11):
 
 - Sources, round 4 (sources-g, 2026-12-11): KEEP after second safety's changes, checked in Arabic. The cut link sentence carried no claim; offline step 2 and the direct question add no fact. All 17 footnotes are still cited, none missing. Pass.
 - Quality and safety, round 4 (safety-g, 2026-12-11), after second safety, checked in Arabic (diff 1d7506d..HEAD): «اسألوه بوضوح: «هل تفكّر في قتل نفسك؟»» reads naturally where it sits: plain Modern Standard Arabic, it names dying as the checklist asks, it follows the help-wording sentence and agrees with its «معه». Offline step 2, «ادعوا أصدقاءه من المدرسة أو الحيّ إلى الخارج، لا مَن يعرفه من اللعبة فقط.», keeps strangers from the game out of a real meeting and still gives the friendship a place. The link to talk-about-screens-without-fighting is cut, which is fine. Note, not blocking, only if the text is touched again: in a numbered list the antecedent of «أصدقاءه» is far away; «أصدقاء طفلكم» would read more clearly. Still no hint of a way round a ban. Pass.
+- Language en (language-ar-1), round 1: pass. Compared with index.ar.md (source). Meaning complete. Every table row (Egypt, Iraq, Oman, Qatar, Palestine, Kuwait, Jordan, Algeria, Saudi Arabia and the UAE), with every body, date, quoted reason and source. The regulators carry their own English names (National Telecom Regulatory Authority, CITRA, Jordan's Telecommunications Regulatory Commission). "Source (checked on 11 December 2026)" in the table, and "Read on 11 December 2026" in all 17 footnotes. Arabic titles keep the Arabic with an English gloss. Same URLs, same 17 footnotes, same 4 links. The court ruling (inadmissible for lack of direct personal interest, no ruling on lawfulness), "The list may have changed since the date we checked", and the June 2026 chat statement as the company's decision: kept. No way around a ban: "We don't get round the law, even if your classmate says they have a way" is the only mention. The free-Robux warning (don't install any app or open any link) is kept. Safety: blackmail steps (stay with them, "It isn't your fault", how they are feeling and coping, don't pay, your child sends nothing more, keep the messages, don't screenshot, copy, send or show anyone any sexual picture, names, dates, threats, police or a child protection service, don't confront the person even if you know them) and the offline game (adult between the children and any road, nobody hides in anything that locks) are complete. Both English help-wording sentences are word for word, then "Ask them plainly: "Are you thinking about killing yourself?"". "Not medical or legal advice" is kept. The English is natural for a parent, with US spelling. Title 84 characters; seo title 54; description 153 (≤160). Not blocking: the description leaves out the Arabic's last clause ("and find somewhere else for their friends"), and "find their friendships somewhere else to go" in the first paragraph is a little stiff; "help their friendships carry on somewhere else" would read better, if the translator touches the file again.
 
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | 64923d1b19666ed0 | writer-4g | 2026-12-11 |
-| Sources            | pass    | 64923d1b19666ed0 | sources-g | 2026-12-11 |
-| Quality and safety | pass    | 64923d1b19666ed0 | safety-g  | 2026-12-11 |
-| Second safety      | pass    | 64923d1b19666ed0 | safety2-a | 2026-12-11 |
-| Translator en      |         |                  |           |            |
-| Language en        | pending |                  |           |            |
-| Advisor            | pass    | 64923d1b19666ed0 | advisor   | 2026-12-11 |
+| Check              | Verdict              | Text             | By              | Date       |
+| ------------------ | -------------------- | ---------------- | --------------- | ---------- |
+| Writer             | written              | 64923d1b19666ed0 | writer-4g       | 2026-12-11 |
+| Sources            | pass                 | 64923d1b19666ed0 | sources-g       | 2026-12-11 |
+| Quality and safety | pass                 | 64923d1b19666ed0 | safety-g        | 2026-12-11 |
+| Second safety      | pass                 | 64923d1b19666ed0 | safety2-a       | 2026-12-11 |
+| Translator en      | translated (machine) |                  | translator-ar-1 | 2026-12-11 |
+| Language en        | pass                 | 884cf364e121439d | language-ar-1   | 2026-12-11 |
+| Advisor            | pass                 | 64923d1b19666ed0 | advisor         | 2026-12-11 |

@@ -44,7 +44,7 @@ articles:
     locales: [fr, es, ar]
     reason: due 2027-01-01
   free-fire-and-pubg-for-kids:
-    locales: [fr, es, ar, fa]
+    locales: [fr, es, fa]
     reason: due 2026-12-25
   get-toddler-off-phone:
     locales: [fr, es, fa]
@@ -89,7 +89,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
   roblox-ban-arab-countries:
-    locales: [en, fr, es, fa]
+    locales: [fr, es, fa]
     reason: due 2026-12-25
   screen-rules-child-with-adhd:
     locales: [fr, es, ar, fa]
