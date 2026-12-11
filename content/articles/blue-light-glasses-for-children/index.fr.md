@@ -1,7 +1,7 @@
 ---
 translationKey: blue-light-glasses-for-children
 title: "Lunettes lumière bleue pour enfant : est-ce utile ?"
-description: "Sans doute pas. Les principaux essais, menés chez l'adulte, ont trouvé peu d'effet. Ce que vaut le filtre lumière bleue de l'opticien, et que payer plutôt."
+description: "Sans doute pas. Les principaux essais, menés chez l'adulte, ont trouvé peu d'effet. Sur quoi repose l'offre de l'opticien, et quoi payer à la place."
 date: "2026-12-11"
 updated: "2026-12-11"
 author: curosee-team
@@ -30,11 +30,11 @@ Cette association belge, Test-Achats, a examiné une marque de lunettes anti-lum
 
 ## Les lunettes orange au coucher
 
-Aux adolescents, on peut proposer autre chose : des « lunettes de sommeil » teintées orange, à porter le soir. Une étude suisse les a testées sur 13 garçons de 15 à 17 ans. Chacun a porté des lunettes orange pendant une semaine d'écrans le soir, et des lunettes transparentes pendant une autre.[^4]
+Aux adolescents, on peut proposer autre chose : des « lunettes de sommeil » teintées orange, à porter le soir. Une étude suisse les a testées sur 13 garçons de 15 à 17 ans. Chacun a porté des lunettes orange le soir devant les écrans pendant une semaine, et des lunettes transparentes pendant une autre.[^4]
 
-Avec les lunettes orange, l'écran du soir faisait moins baisser leur mélatonine, l'hormone qui donne envie de dormir, qu'avec les verres transparents, et ils se sentaient moins éveillés avant le coucher. Mais leur sommeil, mesuré pendant la nuit, n'a pas changé, pas plus que leurs résultats le lendemain matin.[^4]
+Avec les lunettes orange, l'écran du soir faisait moins baisser leur mélatonine, l'hormone qui donne envie de dormir, qu'avec les verres transparents, et ils se sentaient moins éveillés avant le coucher. Mais leur sommeil, mesuré pendant la nuit, n'a pas changé, pas plus que leurs résultats aux tests du lendemain matin.[^4]
 
-Si le sommeil est le vrai souci, l'heure à laquelle l'écran s'éteint compte plus, pour nous, que sa couleur. Notre test [Sommeil et écrans](/tools/sleep-risk-calculator) montre, en deux minutes environ, combien de temps sépare le dernier écran du sommeil de votre enfant. Pour la soirée elle-même, voyez [les écrans avant le coucher](/articles/screen-time-before-bed). Le mode nuit d'un téléphone est gratuit : laissez-le activé si vous voulez, du moment que l'écran s'éteint quand même.
+Si le sommeil est le vrai souci, l'heure à laquelle l'écran s'éteint compte plus, pour nous, que sa couleur. Notre test [Sommeil et écrans](/tools/sleep-risk-calculator) montre, en deux minutes environ, combien de temps sépare le dernier écran du sommeil de votre enfant. Pour la soirée elle-même, lisez [les écrans avant le coucher](/articles/screen-time-before-bed). Le mode nuit d'un téléphone est gratuit : laissez-le activé si vous voulez, du moment que l'écran s'éteint quand même.
 
 ## À essayer hors écran
 

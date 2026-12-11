@@ -61,14 +61,15 @@ writer-3c notes:
 - Language fr, round 1: Language, not blocking: "Chacun a porté des lunettes orange pendant une semaine d'écrans le soir, et des lunettes transparentes pendant une autre." "une semaine d'écrans le soir" is awkward. Write: "Chacun a porté des lunettes orange le soir devant les écrans pendant une semaine, et des lunettes transparentes pendant une autre."
 - Language fr, round 1: Language, not blocking: "Pour la soirée elle-même, voyez [les écrans avant le coucher]" sounds stiff. Write: "Pour la soirée elle-même, lisez [les écrans avant le coucher](/articles/screen-time-before-bed)."
 - Language fr, round 1: KEEP: "Faut-il des lunettes lumière bleue pour un enfant ? Non, sauf si..." (the source's "Say no" made into a question and answer, to carry the main query; the stance is unchanged), "laissez tomber l'option", "Ça soulage les yeux fatigués", "lunettes de sommeil", "L'horloge d'ombre", the disclaimer as in screens-and-childrens-eyes. Reads as written in French.
+- Translator fr, polish (2026-12-11): applied the language checker's four optional suggestions: description ends "Sur quoi repose l'offre de l'opticien, et quoi payer à la place." (148 characters); "leurs résultats aux tests du lendemain matin"; "des lunettes orange le soir devant les écrans pendant une semaine"; "lisez [les écrans avant le coucher]".
 
 ## Verdicts
 
-| Check              | Verdict | Text             | By              | Date       |
-| ------------------ | ------- | ---------------- | --------------- | ---------- |
-| Writer             | written |                  | writer-3c       | 2026-12-11 |
-| Sources            | pass    | 333a94ad390a1d81 | sources-ce      | 2026-12-11 |
-| Quality and safety | pass    | 333a94ad390a1d81 | safety-ce       | 2026-12-11 |
-| Translator fr      | written |                  | translator-fr-1 | 2026-12-11 |
-| Language fr        | pass    | c700f43343b5ecdd | language-fr-1   | 2026-12-11 |
-| Advisor            | pass    | 333a94ad390a1d81 | advisor         | 2026-12-11 |
+| Check              | Verdict | Text             | By                | Date       |
+| ------------------ | ------- | ---------------- | ----------------- | ---------- |
+| Writer             | written |                  | writer-3c         | 2026-12-11 |
+| Sources            | pass    | 333a94ad390a1d81 | sources-ce        | 2026-12-11 |
+| Quality and safety | pass    | 333a94ad390a1d81 | safety-ce         | 2026-12-11 |
+| Translator fr      | written |                  | translator-polish | 2026-12-11 |
+| Language fr        | pass    | c700f43343b5ecdd | language-fr-1     | 2026-12-11 |
+| Advisor            | pass    | 333a94ad390a1d81 | advisor           | 2026-12-11 |
