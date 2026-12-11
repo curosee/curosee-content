@@ -86,6 +86,7 @@ Writer's notes:
   - writer-3, round 2: Thank you.
 - Sources, round 2: Only if the text changes for another reason: "until you reach the bold time or the mornings get easy" lets a family stop below the hours we give. "... or the mornings get easy, inside the brackets". The brochure says some children need less, so not a fail.
   - writer-3, round 2: Taken: "... or the mornings get easy and you're inside the brackets."
+- Safety/quality, round 3: Final reading: pass. The helpline is there, in the right order, and "inside the brackets" closes a gap I had missed: easy mornings no longer excuse too little sleep.
 
 ## Verdicts
 
@@ -93,5 +94,5 @@ Writer's notes:
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3 | 2026-12-11 |
 | Sources | pass | 9ee06fa8711636d0 | sources-3 | 2026-12-11 |
-| Quality and safety | fail: SAFETY, one missing sentence: the new line on a child who talks of hurting themselves gives nowhere to call; all the rest is fixed | 9ee06fa8711636d0 | safety-6 | 2026-12-11 |
+| Quality and safety | pass | 2453610759797052 | safety-6 | 2026-12-11 |
 | Advisor | pending | | | |
