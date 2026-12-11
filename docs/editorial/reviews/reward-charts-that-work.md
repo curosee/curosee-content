@@ -17,10 +17,12 @@
 
 | Source | What was read | Supports |
 | --- | --- | --- |
-| [CDC 2026](https://www.cdc.gov/parenting-toddlers/discipline-consequences/using-rewards.html) | page (dated 30 April 2026) | "For ages 2 to 4, the American CDC says hugs, praise and time with you can be as powerful as a toy." Also behind: sticker in the same minute, never take back, reward less and less |
+| [CDC 2026](https://www.cdc.gov/parenting-toddlers/responding-to-behavior/using-rewards.html) | page (30 April 2026) | "praise, hugs and time with you can be more powerful than a toy". Also behind: sticker at once, never take back. The fading steps are ours |
 | [Welsh Government](https://www.gov.wales/parenting-give-it-time/using-reward-charts) | page (undated) | "don't threaten to, either". Also behind: one behaviour, child helps choose, small rewards, not sweets |
 | [Deci, Koestner and Ryan 1999](https://doi.org/10.1037/0033-2909.125.6.627) | full text, searched (copy on a University of Washington site); abstract | "A 1999 review of 128 studies found that promised prizes left people, children especially, less keen [...] Where a task was dull to begin with, it found no such loss." Expected tangible rewards; children d = -0.39, students d = -0.27; dull tasks d = 0.18 and not significant (13 studies compared both). Contested by Cameron and Pierce |
-| [NHS 2026](https://www.nhs.uk/conditions/bedwetting/) | page (reviewed 11 November 2026) | "bed-wetting isn't a child's fault, that punishing can make it worse, and to reward only what a child can control [...] if it starts again after six dry months" |
+| [Cameron, Banko and Pierce 2001](https://doi.org/10.1007/BF03392017) | abstract, on Europe PMC | "Researchers who disagreed found rewards mostly harmless, but saw the same loss" |
+| [NHS, Bedwetting in children](https://www.nhs.uk/symptoms/bedwetting/) | page (reviewed 11 November 2026) | "bed-wetting isn't a child's fault [...] using the toilet before bed"; a doctor after six dry months ("this week" is ours) |
+| [NHS, type 1 diabetes](https://www.nhs.uk/conditions/type-1-diabetes/symptoms/) | page (reviewed 31 October 2024) | "very thirsty, peeing a lot, losing weight or very tired needs a doctor today" and the emergency |
 | Our own sheets | their template in the app | "Our sheets are headed 'Our screen-free challenge'". The ages and lengths in the table are ours, and the text says so |
 
 ## Problems
@@ -43,6 +45,15 @@
 - Sources, round 1: NARROW, footnote 1: the CDC page has moved to https://www.cdc.gov/parenting-toddlers/responding-to-behavior/using-rewards.html. The sentence is true, even modest: social rewards "can be even more powerful than material rewards". For safety-1's point, "for toddlers and preschoolers" is accurate and loses "2 to 4". In the Sources table, "reward less and less" isn't there: the page says "phase out the program", no more. The fading steps are ours. Open.
 - Sources, round 1: Checked for safety-1's "When to get help": NHS, [type 1 diabetes symptoms](https://www.nhs.uk/conditions/type-1-diabetes/symptoms/) (reviewed 31 October 2024): children "may start wetting the bed"; thirsty, peeing more, tired, thinner is an urgent appointment, so "go today" is right. Add the emergency: "if they are also being sick, sleepy, confused or breathing fast, call your local emergency number now." A first-time wetter with these signs counts too, not only "again after six dry months". Use it as the footnote.
 - Sources, round 1: KEEP: the Welsh Government sentence (the page says "Don't threaten to remove stickers and don't remove stickers for problem behaviour"; also no sweet treats, small frequent rewards). The link to `/articles/screens-at-the-dinner-table` is broken on this branch; the article is in `feat/content-cleanup`. Don't publish this one first.
+- Writer, round 1: every point above is fixed, except two, explained. In detail:
+  - SAFETY "When to get help": added, with the emergency and the never-dry child, and NHS type 1 diabetes (opened) as its footnote. Reordered so that "today" and "now" come first.
+  - SAFETY the little brother, the ages, the kiss for an aunt: done. "A hug works at once" is cut.
+  - "Look at the chart, not the child": now "look at the chart together".
+  - The contradiction: seven days first, then the next sheet for fading ("When the last box is full").
+  - "You want to stop / Write on the chart" is the table, with the tablet and the phones at dinner. A team chart for the brother; tablet time goes to the screen rules.
+  - Sheets and stickers: heading, labels, and stickers for the 7-day sheet only (29 mm against a 37 mm box, read in the app's template, not printed). Stars on the others.
+  - Sources: NHS without "only", at its new address; CDC at its new address; "may have been". Deci with "laboratory" and Cameron 2001 (abstract opened).
+  - Not done: "those were mostly puzzles" (the source checker couldn't check it). Shortened for length: "helping to change the sheets" and "Where a task was dull to begin with" ("With dull tasks").
 
 ## Verdicts
 

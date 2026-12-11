@@ -6,6 +6,8 @@ date: "2026-12-11"
 updated: "2026-12-11"
 author: curosee-team
 category: screen-time-alternatives
+seo:
+  title: "Free printable reward charts: 7, 14 and 30 days"
 sourceLocale: en
 translation:
   status: source
@@ -13,58 +15,68 @@ draft: true
 draftReason: New article, being checked
 ---
 
-"Is that all I get?" On Monday the chart was magic. It's Thursday, and your child wants a better prize. Don't raise the price. Print [a 7-day chart](/print/sticker-chart-7), choose one thing your child can already do on a good day, say what you saw, and let the chart disappear next week.
+"Is that all I get?" Print [a 7-day chart](/print/sticker-chart-7) and start again. Monday's was magic; by Thursday your child wants a better prize. This time, choose one habit they can manage, say out loud what you saw them do, and keep the prize tiny. After a week, let the chart fade.
 
 ## Day one: one thing, small enough to see
 
-"Be good" can't earn a sticker: nobody can tell when it happened. "Shoes by the door" can. Ask your child to help choose.
+"Be good" can't earn a sticker: nobody can tell when it happened. "Shoes by the door" can. Turn what annoys you into something to do:
 
-| Who | A habit to start with | Which chart |
+| You want to stop | Write on the chart | After the first 7 days |
 | --- | --- | --- |
-| Ages 3 to 5 | Shoes by the door | [7 days](/print/sticker-chart-7) and the [sticker sheet](/print/sticker-sheet) |
-| Ages 6 to 9 | School bag packed before dinner | [14 days](/print/sticker-chart-14) |
-| Ages 10 to 12 | Whatever they choose to track; a tick will do | [14 days](/print/sticker-chart-14) |
-| The whole family | One [meal a day without phones](/articles/screens-at-the-dinner-table) | [30 days](/print/sticker-chart-30) |
-| Teenagers | No chart. Write [an agreement](/print/family-agreement-blank) together | None |
+| Shoes all over the hall | Shoes by the door (ages 3 to 5) | 7 more |
+| A fight when the tablet goes off | Press the off button yourself (ages 4 to 9) | [14 days](/print/sticker-chart-14) |
+| Phones at dinner | One [meal without phones](/articles/screens-at-the-dinner-table) (whole family) | [30 days](/print/sticker-chart-30) |
 
-The ages and lengths are our suggestions. Under 3, skip the chart: stickers end up in mouths, and a hug works at once. Our sheets are headed "Our screen-free challenge": fold that line back if your habit is another one.
+The ages and lengths are our suggestions. At 10 to 12, they choose the habit. Teenagers need [an agreement](/print/family-agreement-blank). Under 3, skip the chart: stickers end up in mouths. With a younger one at home, keep them up high and draw stars.
+
+Our sheets were made for a screen-free challenge: fold the heading back and ignore the labels. Our [stickers](/print/sticker-sheet) fit the 7-day sheet only; elsewhere, draw stars.
 
 ## Day two: say what you saw
 
-Give the sticker in the same minute, and name the thing: "You put your shoes by the door before I asked. Now I won't trip." Then let your child stick it on.
+Give the sticker at once, and name the thing: "You put your shoes by the door before I asked. Now I won't trip." If a brother feels left out, make it a team chart.
 
-A week of stickers can end in something small: choosing the story, dancing in the kitchen. For ages 2 to 4, the American CDC says hugs, praise and time with you can be as powerful as a toy.[^1] We'd leave sweets out.
+For small children, the American CDC says praise, hugs and time with you can be more powerful than a toy.[^1] So end a full week with a dance in the kitchen, not sweets.
 
 ## Day three: the awful afternoon
 
-Never take a sticker back. The Welsh Government's advice for parents adds: don't threaten to, either.[^2] Nothing your child does on Wednesday can undo Tuesday's shoes. If the box stays empty, say: "Tomorrow has its own box." Dinner, cuddles and the bedtime story are never the price.
+Never take a sticker back, and, the Welsh Government adds, never threaten to.[^2] Nothing your child does on Wednesday can undo Tuesday's shoes. For an empty box: "Tomorrow has its own." Dinner, cuddles and the bedtime story are never the price.
 
 ## Day four: "Is that all I get?"
 
-Try: "The sticker helps us remember. What I like is that you did it." Then look at the chart, not the child. Too hard? Make the habit smaller. Prize too far away? Make it tonight.
+Try: "The sticker helps us remember. What I like is that you did it." Then look at the chart together. Too hard? Make it smaller. Tablet time as a prize? That belongs with your [screen rules](/articles/family-screen-rules).
 
-There's a reason not to bid higher. A 1999 review of 128 studies found that promised prizes left people, children especially, less keen on things they had enjoyed for their own sake. Where a task was dull to begin with, it found no such loss.[^3] So use a chart for shoes and bags, and never for the drawing or reading your child already loves.
+Bidding higher can backfire. A 1999 review of 128 laboratory studies found that promised prizes left people, children especially, less keen on things they had enjoyed for their own sake. With dull tasks, it found no such loss.[^3] Researchers who disagreed found rewards mostly harmless, but saw the same loss when a prize was promised for something people already liked.[^4] So chart the shoes, not the drawing your child loves.
 
-## Day eight: let it disappear
+## When the last box is full
 
-Going well? Give a sticker every second time, then now and then, then put the chart in a drawer. Keep the praise. If the habit slips, hang it up for another week. If nothing changed, you haven't failed: the step was too big, or the moment wrong.
+Use the next sheet for fading: a star in every second box, then every third. After that, only the praise stays. If nothing changed, the step may have been too big, or the moment wrong.
 
 ## What never goes on a chart
 
-Anything your child can't control: fears, tears, appetite, falling asleep. Above all, wet beds. The NHS says bed-wetting isn't a child's fault, that punishing can make it worse, and to reward only what a child can control, such as using the toilet before bed.[^4] Ask your doctor, especially if it starts again after six dry months.
+Fears, tears, appetite, falling asleep, or a kiss for an aunt. Wet beds, too. The NHS says bed-wetting isn't a child's fault and that punishing can make it worse. Reward what a child can control, it says, such as using the toilet before bed.[^5]
 
 ## Try this offline
 
-**The grown-up's chart** (one evening, ages 4 and up, paper and three stickers)
+**The grown-up's chart** (one evening, ages 4 and up, paper and a pen)
 
 1. Your child chooses one thing for *you* to do: hang up your coat, look up when they talk.
-2. Each time they catch you doing it, you get a sticker, and they say exactly what they saw.
+2. Each time you do it, they draw you a star and say exactly what they saw.
 3. At bedtime, tell them how it felt to be noticed.
 
-[^1]: Centers for Disease Control and Prevention (2026). Tips for using rewards. https://www.cdc.gov/parenting-toddlers/discipline-consequences/using-rewards.html
+## When to get help
+
+A child who wets the bed and is also very thirsty, peeing a lot, losing weight or very tired needs a doctor today. If they are being sick, sleepy, confused or breathing fast too, call your local emergency number now.[^6] Wetting that comes back after six dry months needs a doctor this week.
+
+If a child suddenly becomes frightened, aggressive or tearful, put the chart away, ask gently what has happened, and talk to your doctor. If a doctor, therapist or school has given you a chart, keep to theirs.
+
+[^1]: Centers for Disease Control and Prevention (2026). Tips for using praise and rewards. https://www.cdc.gov/parenting-toddlers/responding-to-behavior/using-rewards.html
 
 [^2]: Welsh Government. Top tips for using reward charts. Read 11 December 2026. https://www.gov.wales/parenting-give-it-time/using-reward-charts
 
 [^3]: Deci EL, Koestner R, Ryan RM (1999). A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation. *Psychological Bulletin*, 125(6), 627-668. https://doi.org/10.1037/0033-2909.125.6.627
 
-[^4]: NHS (2026). Bedwetting. https://www.nhs.uk/conditions/bedwetting/
+[^4]: Cameron J, Banko KM, Pierce WD (2001). Pervasive negative effects of rewards on intrinsic motivation: The myth continues. *The Behavior Analyst*, 24(1), 1-44. https://doi.org/10.1007/BF03392017
+
+[^5]: NHS (2026). Bedwetting in children. https://www.nhs.uk/symptoms/bedwetting/
+
+[^6]: NHS (2024). Symptoms of type 1 diabetes and how it's diagnosed. https://www.nhs.uk/conditions/type-1-diabetes/symptoms/
