@@ -93,12 +93,28 @@ Writer fixes, round 2 (writer-5j, 2026-12-11):
 
 Quality and safety, round 3 (safety-j, 2026-12-11, on Text 4b7c6bb38122c521): pass. Checked the changes: the sexual-picture sentence (don't open it; never screenshot, copy, send on or show the school, real or AI-made, even to report it; note names and dates; police) is stronger than before; the deletion cell keeps "ask the police first, and don't download or share the chats" with the footnote moved. The 63-word opening stays, as the advisor accepted.
 
+Writer, follow-ups (2026-12-11), editor-f: links to the AI cluster, no new claims: "More on why an AI friend can matter so much: [my child has an AI friend]." at the end of the first paragraph of "If your teen has been on it"; "If they turn to a general chatbot instead, [is ChatGPT safe for kids?] covers teen settings." before "Agree what fills the evenings instead". New Text 7fd8bf2469c34fa1, 771 words (straight-answer 400-700, within 15%). Then, on the coordinator's request, the "First steps" link now goes to /articles/child-blackmailed-online, text "when someone threatens to share pictures of your child" (was "when your child is bullied or threatened online", /articles/child-cyberbullied-what-to-do, whose sextortion section is now a short summary). New Text 93914344219caf3f, 772 words.
+
+Quality and safety, follow-ups (2026-12-11), safety-f: pass. All three link texts match their targets (child-has-an-ai-friend, child-blackmailed-online, is-chatgpt-safe-for-kids, which does cover teen settings). Minor, not safety: "First steps: when someone threatens to share pictures of your child" reads oddly when a chat turned sexual with no threat; "If there is a picture or a threat, the next steps: ..." would fit better. No new claim.
+
+Quality and safety, round 2 (2026-12-11), safety-f: pass on 36642aa8723b4922 (fc85d5f): "If there is a picture or a threat, the next steps are in …" now fits the link. Nothing else changed.
+
+Second safety (safety2-f), follow-up: two links added and one repointed, all published; the ChatGPT link only names where teen settings are, after "we wouldn't help a teen back onto an adult account", and steers to no companion app; the picture sentence, police step and self-harm paragraph are unchanged. Pass.
+
+Sources, follow-up (sources-f, 2026-12-11, Text 93914344219caf3f): the "first steps" link now goes to /articles/child-blackmailed-online; new links to child-has-an-ai-friend and is-chatgpt-safe-for-kids, all published. No claim or footnote changed. Pass.
+
+Writer, follow-ups (2026-12-11), editor-f: from safety-f's note (record 21bfa38), on the coordinator's instruction: the link intro "First steps:" is now "If there is a picture or a threat, the next steps are in [when someone threatens to share pictures of your child]." Nothing else. New Text 36642aa8723b4922, 783 words.
+
+Second safety (safety2-f), follow-up round 2: only the link sentence changed ("If there is a picture or a threat, the next steps are in ..."), after the picture sentence and police step, which are unchanged. Pass.
+
+Sources, follow-up 2 (sources-f, 2026-12-11, Text 36642aa8723b4922): link intro now "If there is a picture or a threat, the next steps are in [...]" (/articles/child-blackmailed-online, published): true of that article, no claim or footnote changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
 | ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | 4b7c6bb38122c521 | writer-5j | 2026-12-11 |
-| Sources            | pass    | 4b7c6bb38122c521 | sources-j | 2026-12-11 |
-| Quality and safety | pass    | 4b7c6bb38122c521 | safety-j  | 2026-12-11 |
-| Second safety      | pass    | 4b7c6bb38122c521 | safety2-a | 2026-12-11 |
-| Advisor            | pass    | 4b7c6bb38122c521 | advisor   | 2026-12-11 |
+| Writer             | written | 36642aa8723b4922 | writer-5j | 2026-12-11 |
+| Sources            | pass    | 36642aa8723b4922 | sources-f | 2026-12-11 |
+| Quality and safety | pass    | 36642aa8723b4922 | safety-f  | 2026-12-11 |
+| Second safety      | pass    | 36642aa8723b4922 | safety2-f | 2026-12-11 |
+| Advisor            | pass    | 36642aa8723b4922 | advisor   | 2026-12-11 |

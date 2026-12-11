@@ -64,13 +64,25 @@ Round 1 answers (writer-5k, 2026-12-11, new Text c8a86f0866fe46e0):
 
 Round 2, quality and safety (safety-k, 2026-12-11, Text c8a86f0866fe46e0): both required fixes are in ("Our view: not banned..."; "As of 11 December 2026, if your child..."), and the description no longer opens "No." (156 characters). "the youngest minors" (sources fix) changes nothing for safety. No new problem. Pass.
 
+Writer, follow-ups (2026-12-11), editor-f: one sentence added after the KIDS Act sentence: "Elsewhere, Australia's law has required the big platforms to keep under-16s off accounts since December 2025 (link /articles/do-social-media-bans-work), and the UK has draft rules for under-16s (link /articles/uk-under-16-social-media-ban)." Both facts come from the linked articles. No other change. New Text 699c70ee5a1eefd8, 678 words. This sentence goes back to the source checker.
+
+Quality and safety, follow-ups (2026-12-11), safety-f: pass. The UK half matches uk-under-16-social-media-ban (draft rules, not law). Minor: "Australia's law has required the big platforms to keep under-16s off accounts" is a little stronger than do-social-media-bans-work ("take reasonable steps to stop under-16s from creating or keeping an account"); better: "to take reasonable steps to keep under-16s off accounts". Link texts are accurate.
+
+Quality and safety, round 2 (2026-12-11), safety-f: pass on f41dc5f4ed3ed98e (322dc48): "take reasonable steps to keep under-16s off accounts" now matches do-social-media-bans-work.
+
+Sources, follow-up (sources-f, 2026-12-11, Text 699c70ee5a1eefd8): new sentence checked: Australia since December 2025 (SBS News: in effect 10 December 2025) and the UK's draft rules for under-16s match the linked, published articles. Not blocking: the law requires platforms to take "reasonable steps" (do-social-media-bans-work), so "required the big platforms to take reasonable steps to keep under-16s off accounts" would be more exact. No footnote changed. Pass.
+
+Writer, follow-ups (2026-12-11), editor-f: from safety-f's note (record 21bfa38), on the coordinator's instruction: "has required the big platforms to keep under-16s off accounts" is now "has required the big platforms to take reasonable steps to keep under-16s off accounts", matching do-social-media-bans-work ("take reasonable steps to stop under-16s from creating or keeping an account"). New Text f41dc5f4ed3ed98e, 682 words.
+
+Sources, follow-up 2 (sources-f, 2026-12-11, Text f41dc5f4ed3ed98e): "required the big platforms to take reasonable steps to keep under-16s off accounts since December 2025" now matches do-social-media-bans-work and the law's wording; my earlier non-blocking note is done. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
 | ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             |         | c8a86f0866fe46e0 | writer-5k | 2026-12-11 |
-| Sources            | pass    | c8a86f0866fe46e0 | sources-k | 2026-12-11 |
-| Quality and safety | pass    | c8a86f0866fe46e0 | safety-k  | 2026-12-11 |
+| Writer             |         | f41dc5f4ed3ed98e | writer-5k | 2026-12-11 |
+| Sources            | pass    | f41dc5f4ed3ed98e | sources-f | 2026-12-11 |
+| Quality and safety | pass    | f41dc5f4ed3ed98e | safety-f  | 2026-12-11 |
 | Translator fr      |         |                  |           |            |
 | Language fr        | pending |                  |           |            |
-| Advisor            | pass    | c8a86f0866fe46e0 | advisor   | 2026-12-11 |
+| Advisor            | pass    | f41dc5f4ed3ed98e | advisor   | 2026-12-11 |

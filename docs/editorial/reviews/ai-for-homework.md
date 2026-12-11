@@ -63,11 +63,17 @@ Writer fixes, round 1 (writer-5j, 2026-12-11):
 
 Quality and safety, round 2 (safety-j, 2026-12-11, on Text b87d912d6024ad9c): pass. Fixes 1-3 checked: "your child starts again from a blank page, or tells the teacher what happened"; "You, on your account, at the same table"; full-sentence description. The France correction (third year of secondary, 4e) is sources-j's and adds no safety problem.
 
+Writer, follow-ups (2026-12-11), editor-f: one sentence of links added after the OpenAI minimum-age sentence: "For a primary-school child, start with [how to explain AI to a child]; for a teen's ChatGPT settings, see [is ChatGPT safe for kids?]." No new claims. New Text 96efadb8239bca22, 608 words.
+
+Quality and safety, follow-ups (2026-12-11), safety-f: pass. The new sentence of links is accurate: explain-ai-to-a-child is for primary age, and is-chatgpt-safe-for-kids covers teen settings. No new claim.
+
+Sources, follow-up (sources-f, 2026-12-11, Text 96efadb8239bca22): cross-links only (explain-ai-to-a-child, is-chatgpt-safe-for-kids), both published. No claim or footnote changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
 | ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | b87d912d6024ad9c | writer-5j | 2026-12-11 |
-| Sources            | pass    | b87d912d6024ad9c | sources-j | 2026-12-11 |
-| Quality and safety | pass    | b87d912d6024ad9c | safety-j  | 2026-12-11 |
-| Advisor            | pass    | b87d912d6024ad9c | advisor   | 2026-12-11 |
+| Writer             | written | 96efadb8239bca22 | writer-5j | 2026-12-11 |
+| Sources            | pass    | 96efadb8239bca22 | sources-f | 2026-12-11 |
+| Quality and safety | pass    | 96efadb8239bca22 | safety-f  | 2026-12-11 |
+| Advisor            | pass    | 96efadb8239bca22 | advisor   | 2026-12-11 |

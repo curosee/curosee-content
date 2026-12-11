@@ -74,12 +74,20 @@ Quality and safety, round 2 (safety-j, 2026-12-11, on Text b05816dfe900bac3): pa
 
 - Second safety (safety2-a), round 1: read three ways (the parent on Sunday night, the 11-year-old, an adult who wants the teen unwatched) and against the checklist. Nothing found: under 13 only together, on the parent's account; linking done in the open, with what can and can't be seen said aloud, no secret monitoring; alerts "a last safety net", talking first; for sexual replies the child is told not to screenshot or send, only to tell, "you won't be in trouble"; an alert or self-harm talk means act today, stay, "Are you thinking about killing yourself?"; help wording word for word; the Oregon suit as allegations with court and date, and OpenAI's answer; the KIDS Act as a proposal; nothing a teen could use to get round an age check (Persona only for an adult placed in teen mode); facts dated this week; the library step has no risk. Pass.
 
+Writer, follow-ups (2026-12-11), editor-f: links to the AI cluster, no new claims: "[AI for homework] has rules by age" after the screens-and-homework link; "(my child has an AI friend)" after "ask about it the way you would ask about a new friend, without laughing"; "For younger children, the words are in [how to explain AI to a child]." before the course line. Links only. New Text ab7a3993a48895d0, 1,258 words.
+
+Quality and safety, follow-ups (2026-12-11), safety-f: pass. The three new links (ai-for-homework, which does have rules by age; child-has-an-ai-friend; explain-ai-to-a-child) have accurate texts and fit where they sit. No new claim.
+
+Second safety (safety2-f), follow-up: three cross-links only (AI for homework, my child has an AI friend, how to explain AI to a child), all published; no safety sentence changed. Pass.
+
+Sources, follow-up (sources-f, 2026-12-11, Text ab7a3993a48895d0): cross-links only (ai-for-homework "has rules by age", true; child-has-an-ai-friend; explain-ai-to-a-child), all published. No claim or footnote changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
 | ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | b05816dfe900bac3 | writer-5j | 2026-12-11 |
-| Sources            | pass    | b05816dfe900bac3 | sources-j | 2026-12-11 |
-| Quality and safety | pass    | b05816dfe900bac3 | safety-j  | 2026-12-11 |
-| Second safety      | pass    | b05816dfe900bac3 | safety2-a | 2026-12-11 |
-| Advisor            | pass    | b05816dfe900bac3 | advisor   | 2026-12-11 |
+| Writer             | written | ab7a3993a48895d0 | writer-5j | 2026-12-11 |
+| Sources            | pass    | ab7a3993a48895d0 | sources-f | 2026-12-11 |
+| Quality and safety | pass    | ab7a3993a48895d0 | safety-f  | 2026-12-11 |
+| Second safety      | pass    | ab7a3993a48895d0 | safety2-f | 2026-12-11 |
+| Advisor            | pass    | ab7a3993a48895d0 | advisor   | 2026-12-11 |

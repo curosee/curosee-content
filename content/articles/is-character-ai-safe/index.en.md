@@ -34,13 +34,13 @@ In January 2026, Character.AI and Google agreed to settle several US families' l
 
 ## If your teen has been on it
 
-Sit down together, calmly. Ask what the character was to them, what they talked about, and whether it was late at night, in bed. Losing someone they talked to every night can feel like a real loss, so treat it as one. Mocking it, or taking the phone as a punishment, teaches a teen to stop telling you.
+Sit down together, calmly. Ask what the character was to them, what they talked about, and whether it was late at night, in bed. Losing someone they talked to every night can feel like a real loss, so treat it as one. Mocking it, or taking the phone as a punishment, teaches a teen to stop telling you. More on why an AI friend can matter so much: [my child has an AI friend](/articles/child-has-an-ai-friend).
 
-Then ask two plain questions: "Did it ever talk about sex?" and "Did it ever talk about you hurting yourself?" Ask whether it happened, without asking to read the chats. If it turned sexual, say: "This is not your fault." If there is a sexual picture, don't open it. Never screenshot, copy, send on or show the school a sexual picture, real or AI-made, even to report it. Note the account name and dates, and ask the police. First steps: [when your child is bullied or threatened online](/articles/child-cyberbullied-what-to-do).
+Then ask two plain questions: "Did it ever talk about sex?" and "Did it ever talk about you hurting yourself?" Ask whether it happened, without asking to read the chats. If it turned sexual, say: "This is not your fault." If there is a sexual picture, don't open it. Never screenshot, copy, send on or show the school a sexual picture, real or AI-made, even to report it. Note the account name and dates, and ask the police. If there is a picture or a threat, the next steps are in [when someone threatens to share pictures of your child](/articles/child-blackmailed-online).
 
 If your teen has thought about hurting themselves, or the character talked about dying, act today. Stay with them and ask: "Are you thinking about killing yourself?" Then get help (below).
 
-We wouldn't help a teen back onto an adult account, or onto another app built for the same thing ([why not to get round an age check](/articles/age-checks-and-face-scans)). Agree what fills the evenings instead: a person, a club, a story they write. For the talk: our free course [Raising humans in a digital world](/courses/raising-humans-digital-world), first module free.
+We wouldn't help a teen back onto an adult account, or onto another app built for the same thing ([why not to get round an age check](/articles/age-checks-and-face-scans)). If they turn to a general chatbot instead, [is ChatGPT safe for kids?](/articles/is-chatgpt-safe-for-kids) covers teen settings. Agree what fills the evenings instead: a person, a club, a story they write. For the talk: our free course [Raising humans in a digital world](/courses/raising-humans-digital-world), first module free.
 
 ## Try this offline
 

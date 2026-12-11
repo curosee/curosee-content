@@ -29,7 +29,7 @@ legacy:
 
 If your child is being bullied or threatened online, stay calm, listen and tell them it is not their fault. Save proof, but never copy or forward a sexual image. Do not punish them by taking the phone away: fear of that can stop a child from telling you. Then block, report and ask for help.
 
-**If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them.** If someone is threatening your child or has a sexual image of them, real or fake, start with the section on sextortion below.
+**If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them.** If someone is threatening your child or has a sexual image of them, real or fake, start with our article on [when someone threatens to share pictures of your child](/articles/child-blackmailed-online).
 
 ## Key takeaways
 
@@ -65,9 +65,9 @@ These signs can have other causes too. A gentle "You've seemed a bit down lately
 1. **Listen and thank them for telling you.** Talk alone with your child. Say clearly that it is not their fault. If you feel angry, step out for a minute: never shout at, hit or shame a child over what happened.
 2. **Ask how they are coping.** If they talk about hurting themselves or not wanting to be alive, get help today and stay with them.
 3. **Do not take the phone away as a punishment.** It can cut them off from friends who support them. If someone is threatening them, look at the threats together, especially tonight: your child holds the phone and shows you. Do not ask to see a sexual image, and do not search their other messages. If there are sexual pictures, don't open, copy or send them.
-4. **Save the evidence.** Take screenshots that show messages, usernames, dates and times. Store them somewhere safe. **Exception: never screenshot, copy, forward or show anyone a sexual image of a child, even a fake or AI-made one.** It spreads the image and can be a crime, even for a parent.[^6] Note usernames, dates and threats, leave the messages where they are, and ask the police or a child-protection service what to do.
+4. **Save the evidence.** Take screenshots that show messages, usernames, dates and times. Store them somewhere safe. **Exception: never screenshot, copy, forward or show anyone a sexual image of a child, even a fake or AI-made one.** It spreads the image and can be a crime, even for a parent.[^3] Note usernames, dates and threats, leave the messages where they are, and ask the police or a child-protection service what to do.
 5. **Do not reply or hit back.** Answering usually makes things worse.
-6. **Block and report,** once the evidence is safe. Use the reporting tools in the app or game. Our article on [parental controls and online safety settings](/articles/parental-controls-and-trust) shows where to find them.
+6. **Block and report,** once the evidence is safe. If someone you know is threatening your child with sexual pictures, read "What about strangers, grooming and sextortion?" first. Use the reporting tools in the app or game. Our article on [parental controls and online safety settings](/articles/parental-controls-and-trust) shows where to find them.
 7. **Tell the school** if classmates are involved. Agree first with your child what you will say. Bring your screenshots, but never a sexual image. If the school might tell someone who could hurt your child, read "What if telling someone is not safe?" first.
 8. **Agree a plan together** and check in each day for the next week.
 
@@ -79,21 +79,7 @@ Look for what is behind it. Group pressure, anger or being bullied themselves ca
 
 ## What about strangers, grooming and sextortion?
 
-Some people online pretend to be someone else in order to trick or harm children. It can also be someone your child already knows. In 9 of 11 African and Asian countries surveyed, sexual abuse or exploitation online was more often committed by a person the child knew.[^7] Use plain words with your child.
-
-- **Grooming** is when someone builds trust in order to harm a child. Warning signs include flattery, asking for secrets, giving gifts or game credits, asking for photos, or moving the chat to a private app.[^8]
-- **Sextortion** is when someone threatens to share a sexual image of a child unless the child sends more images or pays money. The image may be real, stolen, edited or made with AI.[^9] Teenage boys are often targeted for money.[^3]
-
-Tell your child, before anything happens: "If someone ever threatens you online, come to me. You will not be in trouble, whatever you sent." If it happens:
-
-1. **Stay with your child.** Say: "This is not your fault, and we will sort it out together." Ask how they are coping, and ask directly whether they are thinking of hurting themselves. Fear and shame can make a child feel there is no way out.[^10] So say it aloud: "There is a way out, and I'm staying with you." If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them. Do the same if you are worried.
-2. **Do not pay** and do not send anything more, even if your child already has. Paying rarely stops the threats.[^3]
-3. **Do not copy the image.** No screenshots, no forwarding, no showing it to the school or family, even if it is fake or made with AI. Write down the usernames, dates and threats instead.
-4. **Do not delete** the messages or the account. Leave them as evidence.[^9]
-5. **If it is a stranger, block and report** the account on the platform, and report it to the police or a child-protection service. If it may be someone you know, or if this could put your child in danger, read on before you do anything.
-6. **Ask for removal.** The Take It Down service, run by the US National Center for Missing & Exploited Children, is free and can help stop nude or sexual images taken before age 18 from being shared on participating platforms. Your child does not have to give a name, and the image stays on their device.[^4] Never download the picture, or ask anyone to send it, to use this service.
-
-**Is it someone you know, even a relative?** Do not confront or warn them. Do not reply, and do not block their account yet: blocking straight away can make things worse.[^11] Keep your child away from that person, without telling the person why, and contact the police or a child-protection service today. If they live with you, read the next section first.
+If someone threatens to share a sexual picture of your child, real or made with AI, stay with them and say: "This is not your fault." Ask how they are coping, then ask straight out: "Are you thinking about killing yourself?" If they say yes, or you aren't sure, get help today and stay with them. Do not pay, do not send more, do not confront the person, even someone you know, and never screenshot, copy, send on or show the school the picture, even to report it. Keep the messages. If it is a stranger, block and report the account to the platform and to the police or a child-protection service. If it may be someone you know, don't block or report the account yet: keep your child away from them and go to the police or a child-protection service first. If telling could put your child in danger, read the next section first. Our articles on [when someone threatens to share pictures of your child](/articles/child-blackmailed-online) and [signs of online grooming](/articles/signs-of-online-grooming) take you through it step by step.
 
 ## What if telling someone is not safe?
 
@@ -102,7 +88,7 @@ In some families and places, telling relatives, the school or the police can put
 - **Ask your child** who would be safe to tell, and who would not.
 - **Choose one safe person or service:** a doctor, a nurse, a teacher, a trusted adult outside the family, a child-protection service or a helpline. Ask if you can stay anonymous before you give a name.
 - **Keep private what is private.** You can ask for help without saying whether your child likes boys or girls, or that the picture shows two boys or two girls. But if an adult is in it, or someone forced your child, say so.
-- **If someone at home may hurt your child,** do not let them see what you found. Get your child to a safe place first, and call for help from a phone they cannot check.[^12]
+- **If someone at home may hurt your child,** do not let them see what you found. Get your child to a safe place first, and call for help from a phone they cannot check.[^4]
 
 **Are you the young person this is happening to?** It is not your fault, whatever you sent. There is a way out of this. **If you think about hurting yourself or not wanting to be alive, tell someone you feel safe with now and stay with them, or call your local emergency number.**
 
@@ -133,15 +119,6 @@ This article is general information, not medical or legal advice. If you are wor
 
 [^1]: UNICEF. Cyberbullying: What is it and how to stop it. https://www.unicef.org/stories/how-to-stop-cyberbullying
 [^2]: WHO Regional Office for Europe (2024). One in six school-aged children experiences cyberbullying, finds new WHO/Europe study (27 March 2024), about *A focus on adolescent peer violence and bullying in Europe, central Asia and Canada. Health Behaviour in School-aged Children international report from the 2021/2022 survey. Volume 2*. https://www.who.int/europe/news/item/27-03-2024-one-in-six-school-aged-children-experiences-cyberbullying--finds-new-who-europe-study and https://www.who.int/europe/publications/i/item/9789289060929
-[^3]: National Center for Missing & Exploited Children (NCMEC). Sextortion. https://www.missingkids.org/theissues/sextortion
-[^4]: National Center for Missing & Exploited Children (NCMEC). Take It Down. https://takeitdown.ncmec.org/
+[^3]: UK Government (Department for Science, Innovation and Technology; UK Council for Internet Safety). Sharing nudes and semi-nudes: how to respond to an incident. https://www.gov.uk/government/publications/sharing-nudes-and-semi-nudes-advice-for-education-settings-working-with-children-and-young-people/sharing-nudes-and-semi-nudes-how-to-respond-to-an-incident-overview
+[^4]: National Domestic Violence Hotline (US). Internet safety. https://www.thehotline.org/plan-for-safety/internet-safety/
 [^5]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
-[^6]: UK Government (Department for Science, Innovation and Technology; UK Council for Internet Safety). Sharing nudes and semi-nudes: how to respond to an incident. https://www.gov.uk/government/publications/sharing-nudes-and-semi-nudes-advice-for-education-settings-working-with-children-and-young-people/sharing-nudes-and-semi-nudes-how-to-respond-to-an-incident-overview
-[^7]: UNICEF Innocenti, ECPAT and INTERPOL (2022). Who perpetrates online child sexual exploitation and abuse? Disrupting Harm, Data Insight 8. https://www.unicef.org/innocenti/media/13961/file/UNICEF-Innocenti-Disrupting-Harm-data-insights-8-2022.pdf
-[^8]: CEOP Education (UK National Crime Agency). Online grooming. https://www.ceopeducation.co.uk/parents/articles/online-grooming/ and Kids Helpline (Australia). Understanding online grooming. https://kidshelpline.com.au/parents/issues/understanding-online-grooming
-[^9]: UK National Crime Agency. Sextortion. https://www.nationalcrimeagency.gov.uk/what-we-do/crime-threats/kidnap-and-extortion/sextortion
-[^10]: Child Mind Institute. What is sextortion? https://childmind.org/article/what-is-sextortion/
-
-[^11]: The Cyber Helpline. Dealing with online grooming (why not to block or delete straight away). https://thecyberhelpline.com/guides/online-grooming-usa
-
-[^12]: National Domestic Violence Hotline (US). Internet safety. https://www.thehotline.org/plan-for-safety/internet-safety/

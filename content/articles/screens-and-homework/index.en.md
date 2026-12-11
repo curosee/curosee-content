@@ -34,7 +34,7 @@ Screens can help learning when a teacher uses them for a clear purpose, and get 
 - UNESCO's 2023 global education report found "little robust evidence on digital technology's added value in education".[^1]
 - The same report looked at studies from 14 countries: phones had a small negative effect on learning, larger at university.[^1]
 - In the OECD's PISA 2022 survey, students who were distracted by other students' devices in maths lessons scored lower. This is a link, not proof of cause.[^2]
-- Strict school phone rules cut phone use at school. Whether they improve grades or wellbeing is not clear yet.[^3][^6]
+- Strict school phone rules cut phone use at school. Whether they improve grades or wellbeing is not clear yet.[^3][^4]
 - At home, four simple rules can help: phone in another room, one task at a time, a paper plan and regular breaks.
 
 ## Do screens help or hurt learning?
@@ -45,17 +45,11 @@ Screens get in the way when they distract. UNESCO's 2023 report, *Technology in 
 
 The OECD's PISA 2022 survey of 15-year-olds asked about distraction directly. Across OECD countries, about two in three students said they were distracted by using digital devices in at least some maths lessons. Students who were distracted by other students' devices in some, most or every lesson scored 15 points lower in maths than those who rarely were.[^2] This is a link, and other factors could play a part.
 
-The Canadian Paediatric Society (2019) suggests four principles for families: healthy management, meaningful screen use, positive modelling, and balanced monitoring of screen time and behaviour.[^4]
+The Canadian Paediatric Society (2019) suggests four principles for families: healthy management, meaningful screen use, positive modelling, and balanced monitoring of screen time and behaviour.[^5]
 
 ## Do school phone bans work?
 
-Phone bans reduce phone use during the school day. Whether they improve wellbeing or grades is not yet clear.
-
-Many countries and schools have restricted phones, and the first careful studies are coming in.
-
-A large US study (2026) looked at schools that lock phones in pouches.[^6] Students used their phones much less. In the first year, discipline problems rose and wellbeing seemed to dip; later, both seemed to recover. On average, test scores hardly changed, and there was no clear gain in attention in class or drop in online bullying. Another US study, of more than 3 million students, found small learning gains: about one to two weeks a year. It came out in November 2026 and has not yet been reviewed by other researchers.[^7]
-
-In England, researchers compared 1,227 pupils aged 12 to 15 in 30 secondary schools. Pupils at schools with strict policies used their phones and social media less during school time. But they did not use them less overall, and their mental wellbeing was no different from pupils at schools with relaxed policies.[^3] This study looked at one moment in time, so it cannot prove cause. The authors say school policies need further development.
+Phone bans cut phone use during the school day.[^3][^4] Whether they improve grades or wellbeing is not yet clear. Our article [do school phone bans help?](/articles/do-school-phone-bans-help) looks at what the first studies found.
 
 So a school ban can mean fewer phones in class, but what happens at home in the evening still matters.
 
@@ -68,7 +62,7 @@ Four rules cover most situations.
 3. **A paper plan first.** Write down the tasks and their order before opening the device. Tick them off as you go.
 4. **Short breaks.** After 20 to 30 minutes of work, take a few minutes to move, drink water or look out of the window. Our article on [screens and children's eyes](/articles/screens-and-childrens-eyes) explains more.
 
-For long reading, paper often has a small edge: a review of 54 studies found slightly better understanding of information texts on paper than on screens.[^5]
+For long reading, paper often has a small edge: a review of 54 studies found slightly better understanding of information texts on paper than on screens.[^6]
 
 ## What can I ask my child's school?
 
@@ -103,10 +97,8 @@ Our [family scheduler](/tools/family-scheduler) can help you plan homework, scre
 
 [^3]: Goodyear VA, Randhawa A, Adab P, et al. (2025). School phone policies and their association with mental wellbeing, phone use, and social media use (SMART Schools): a cross-sectional observational study. *The Lancet Regional Health - Europe*, 51, 101211. https://doi.org/10.1016/j.lanepe.2025.101211
 
-[^4]: Canadian Paediatric Society, Digital Health Task Force (2019). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-408. https://doi.org/10.1093/pch/pxz095
+[^4]: Allcott H, Baron EJ, Dee T, Duckworth AL, Gentzkow M, Jacob B (2026). The Effects of School Phone Bans: National Evidence from Lockable Pouches. *The Quarterly Journal of Economics*. https://doi.org/10.1093/qje/qjag050
 
-[^5]: Delgado P, Vargas C, Ackerman R, Salmerón L (2018). Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension. *Educational Research Review*, 25, 23-38. https://doi.org/10.1016/j.edurev.2018.09.003
+[^5]: Canadian Paediatric Society, Digital Health Task Force (2019). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-408. https://doi.org/10.1093/pch/pxz095
 
-[^6]: Allcott H, Baron EJ, Dee T, Duckworth AL, Gentzkow M, Jacob B (2026). The Effects of School Phone Bans: National Evidence from Lockable Pouches. *The Quarterly Journal of Economics*. https://doi.org/10.1093/qje/qjag050
-
-[^7]: Oregon Public Broadcasting (17 November 2026). Cell phone bans may improve student learning, study finds. https://www.opb.org/article/2026/11/17/cell-phone-bans-may-improve-student-learning-study-finds/
+[^6]: Delgado P, Vargas C, Ackerman R, Salmerón L (2018). Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension. *Educational Research Review*, 25, 23-38. https://doi.org/10.1016/j.edurev.2018.09.003

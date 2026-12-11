@@ -16,7 +16,7 @@ In the family WhatsApp, an uncle forwards a headline: Australia's ban has failed
 
 ## The claim, and our verdict
 
-Australia's law requires the big social media platforms to take reasonable steps to stop under-16s from creating or keeping an account.[^3] How it compares with other countries' rules is in [what age for a first phone and social media](/articles/right-age-first-phone).
+Australia's law requires the big social media platforms to take reasonable steps to stop under-16s from creating or keeping an account.[^3] How it compares with other countries' rules is in [what age for a first phone and social media](/articles/right-age-first-phone), and two of them have their own articles: [the UK's planned under-16 ban](/articles/uk-under-16-social-media-ban) and [social media under 15 in France](/articles/france-under-15-social-media-law).
 
 The two headlines ask whether the ban "works". Our verdict, as of 11 December 2026: too early to say, and so far only partly. So far, the law has changed who holds an account more than whether teenagers use the apps.
 

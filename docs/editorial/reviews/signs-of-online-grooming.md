@@ -66,12 +66,20 @@ Writer's notes for the checkers: "He's 14" refers to the online friend, not the 
 - Quality and safety, round 3 (safety-i, 2026-12-11): pass. Checked the second-safety change (99194e7..0af900e): "Don't pay or send anything more." comes after "not your fault", how your child is coping and the direct question, the order the checklist asks for. Nothing else changed. 916 words: under the 920 line, with no room left; any later addition needs a cut.
 - Sources, round 3 (sources-i, 2026-12-11): only "Don't pay or send anything more." added (0af900e). Safety advice, in line with NCMEC and the NCA; no footnote needed. Footnotes 1-4 all used and defined. 916 words. Pass.
 
+Writer, follow-ups (2026-12-11), editor-f: the next-steps link in "If there are threats or pictures" now goes to /articles/child-blackmailed-online, text "when someone threatens to share pictures of your child" (was "when your child is threatened online", /articles/child-cyberbullied-what-to-do, whose sextortion section is now a short summary). Link only, no other change. New Text 3063ef44568489a2, 919 words.
+
+Quality and safety, follow-ups (2026-12-11), safety-f: pass. The repointed link text, "when someone threatens to share pictures of your child", matches /articles/child-blackmailed-online, which is the right next step for threats or pictures. The safety steps around it are unchanged. No new claim.
+
+Second safety (safety2-f), follow-up: only the next-steps link changed; /articles/child-blackmailed-online is published and fits the threats bullet, which still has "not your fault", the direct question, help today, and don't pay or send more. Pass.
+
+Sources, follow-up (sources-f, 2026-12-11, Text 3063ef44568489a2): only change: the "next steps" link now goes to /articles/child-blackmailed-online (published), which covers threats and pictures step by step. No claim or footnote changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
 | ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             |         | 7f2e2edea0fec4d0 | writer-5i | 2026-12-11 |
-| Sources            | pass    | 7f2e2edea0fec4d0 | sources-i | 2026-12-11 |
-| Quality and safety | pass    | 7f2e2edea0fec4d0 | safety-i  | 2026-12-11 |
-| Second safety      | pass    | 7f2e2edea0fec4d0 | safety2-a | 2026-12-11 |
-| Advisor            | pass    | 7f2e2edea0fec4d0 | advisor   | 2026-12-11 |
+| Writer             |         | 3063ef44568489a2 | writer-5i | 2026-12-11 |
+| Sources            | pass    | 3063ef44568489a2 | sources-f | 2026-12-11 |
+| Quality and safety | pass    | 3063ef44568489a2 | safety-f  | 2026-12-11 |
+| Second safety      | pass    | 3063ef44568489a2 | safety2-f | 2026-12-11 |
+| Advisor            | pass    | 3063ef44568489a2 | advisor   | 2026-12-11 |

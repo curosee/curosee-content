@@ -25,7 +25,7 @@ It's Sunday, and your 11-year-old wants ChatGPT on the family tablet for tomorro
 
 OpenAI's terms say a user must be at least 13, or older if their country requires it, and anyone under 18 needs a parent's or guardian's permission.[^1] Google's minimum for a personal account is also 13.[^2] For younger children, Google lets a parent switch Gemini on through Family Link, its parental-control app. That option is not available in the European Economic Area, Switzerland or the United Kingdom.[^3]
 
-So for tonight's project, sit side by side with your own account open. Your child asks the question; you both read the answer; then you check one fact in a second place, a book or a trusted website. For schoolwork in general, AI is for understanding, not for copying, as we say in [screens and homework](/articles/screens-and-homework). If the chatbot in your house lives inside a talking toy, see [AI toys](/articles/ai-toys-for-children).
+So for tonight's project, sit side by side with your own account open. Your child asks the question; you both read the answer; then you check one fact in a second place, a book or a trusted website. For schoolwork in general, AI is for understanding, not for copying, as we say in [screens and homework](/articles/screens-and-homework); [AI for homework](/articles/ai-for-homework) has rules by age. If the chatbot in your house lives inside a talking toy, see [AI toys](/articles/ai-toys-for-children).
 
 ## ChatGPT and Gemini, side by side
 
@@ -52,11 +52,11 @@ OpenAI can also move an account into teen mode on its own guess. An adult placed
 
 **It can be wrong and sound sure.** OpenAI's own help page says ChatGPT "might sound confident—even when it's wrong", and asks users to check important facts.[^7] Google warns families that Gemini "can hallucinate and present inaccurate information as factual".[^3] Show your child how to check one answer in a book.
 
-**It is not a person.** Google tells families that Gemini is "not a person and cannot think for itself or feel emotions".[^3] It answers kindly because it was built to, not because it cares. If your child starts calling it a friend, ask about it the way you would ask about a new friend, without laughing.
+**It is not a person.** Google tells families that Gemini is "not a person and cannot think for itself or feel emotions".[^3] It answers kindly because it was built to, not because it cares. If your child starts calling it a friend, ask about it the way you would ask about a new friend, without laughing ([my child has an AI friend](/articles/child-has-an-ai-friend)).
 
 **Some things never go in.** Google lists addresses, school names and family information.[^3] Add full names, photos of themselves, passwords, and anything about a friend that the friend wouldn't want shared.
 
-Our free course [Raising humans in a digital world](/courses/raising-humans-digital-world) covers these talks, first module free.
+For younger children, the words are in [how to explain AI to a child](/articles/explain-ai-to-a-child). Our free course [Raising humans in a digital world](/courses/raising-humans-digital-world) covers these talks, first module free.
 
 ## What the alerts can and can't do
 

@@ -1,7 +1,7 @@
 ---
 translationKey: roblox-ban-arab-countries
 title: "Why is Roblox banned in Egypt and other Arab countries, and what do I tell my child?"
-description: "Roblox is blocked in Egypt and several Arab countries to protect children. Each country's decision, date and source, and how to explain it to your child."
+description: "Roblox is blocked in Egypt and several Arab countries to protect children. Each country's decision, date and source, how to explain it and where friends can go."
 date: "2026-12-11"
 updated: "2026-12-11"
 author: curosee-team
@@ -11,7 +11,7 @@ seo:
 sourceLocale: ar
 translation:
   status: machine
-  sourceHash: c0d8d61a4babd360
+  sourceHash: 8ce085d8b8c2cced
 draft: false
 ---
 
@@ -49,7 +49,7 @@ To start the conversation, pick two questions from the [conversation starters](/
 
 Two reasons come up again and again in the decisions: strangers in chat, and content that isn't suitable for children. Where the game is available, since June 2026 Roblox has set up accounts by age, and it says ages and settings "may vary by region".[^13]
 
-If your child says someone asked them for pictures or money, stay with them and tell them: "It isn't your fault." Ask how they are feeling and how they are coping with what happened. Don't pay anything, and your child sends nothing more. Keep the messages, and don't screenshot, copy, send or show anyone any sexual picture. Instead, note the names, dates and threats, and ask the police or a child protection service what to do. And don't confront the person yourself, even if you know them. The steps for the first hours: [what to do in the first 24 hours](/articles/child-cyberbullied-what-to-do).
+If your child says someone asked them for pictures or money, stay with them and tell them: "It isn't your fault." Ask how they are feeling and how they are coping with what happened. Don't pay anything, and your child sends nothing more. Keep the messages, and don't screenshot, copy, send or show anyone any sexual picture. Instead, note the names, dates and threats, and ask the police or a child protection service what to do. And don't confront the person yourself, even if you know them. The steps for the first hours: [when someone threatens to share pictures of your child](/articles/child-blackmailed-online).
 
 ## Try this offline
 

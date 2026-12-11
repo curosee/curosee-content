@@ -28,6 +28,8 @@ If they are approved:
 - Fines fall on the companies: up to £18 million or 10% of worldwide revenue, whichever is greater.[^1]
 - The apps don't have to delete accounts. A child who is locked out can still reach their data, or ask for it to be deleted.[^3]
 
+The UK is not the first to try. Australia's under-16 ban began in December 2025 ([do social media bans work?](/articles/do-social-media-bans-work)), and France's under-15 ban was struck down before it applied ([social media under 15 in France](/articles/france-under-15-social-media-law)).
+
 ## Which apps, as of 11 December 2026
 
 The draft rules would cover apps for seeing other people's posts that have an endless feed, or likes, posts picked by an algorithm or stories, plus a lot of interaction between users.[^3]
