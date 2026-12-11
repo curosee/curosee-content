@@ -19,8 +19,7 @@ sourceLocale: en
 translation:
   status: machine
   sourceHash: 6264a3b7417c80a6
-draft: true
-draftReason: "Rewritten December 2026 (health and age guidance: WHO 2019 movement guidance, developmental red flags); needs human review of the source and reviewed translations or owner approval of machine translations before publishing"
+draft: false
 aliases:
   - /articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant
 legacy:

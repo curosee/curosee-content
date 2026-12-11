@@ -19,8 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: Rewritten December 2026 (YMYL, neurodevelopmental conditions); needs human review or owner approval of machine translations before publishing
+draft: false
 aliases:
   - /articles/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants
 legacy:

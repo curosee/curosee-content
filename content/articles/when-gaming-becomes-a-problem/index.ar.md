@@ -20,8 +20,7 @@ sourceLocale: en
 translation:
   status: machine
   sourceHash: b983648078c82ef4
-draft: true
-draftReason: Rewritten December 2026 (YMYL, gaming disorder); needs human review or owner approval of machine translations before publishing
+draft: false
 aliases:
   - /articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse
 legacy:

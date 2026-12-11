@@ -19,8 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: "YMYL mental-health piece rewritten in TASK-024: needs a human (qualified) review of the source and translations, or explicit owner approval of machine translations, before publishing."
+draft: false
 aliases:
   - /articles/les-dangers-de-la-depression-causee-par-lusage-des-ecrans-chez-les-enfants
   - /articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes

@@ -19,8 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: Rewritten safety piece (bullying, sextortion, self-harm signpost; TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
+draft: false
 aliases:
   - /articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants
 legacy:

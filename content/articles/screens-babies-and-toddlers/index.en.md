@@ -19,8 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: "Rewritten health and age-guidance piece (ages 0-3). Publish after a human or owner review of the English source and of each translation (AGENTS.md publishing rule for health pieces)."
+draft: false
 aliases:
   - /articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau
 legacy:

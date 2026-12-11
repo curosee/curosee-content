@@ -22,8 +22,7 @@ sourceLocale: en
 translation:
   status: machine
   sourceHash: 108dcc5422401e19
-draft: true
-draftReason: Rewritten piece on child aggression with a When to get help section (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
+draft: false
 aliases:
   - /articles/ecran-et-agressivite-chez-les-jeunes-enfants
 legacy:

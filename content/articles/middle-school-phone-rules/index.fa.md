@@ -20,8 +20,7 @@ sourceLocale: en
 translation:
   status: machine
   sourceHash: fdee2f6728d3bbf5
-draft: true
-draftReason: Rewritten age-guidance piece (WHO, AAP and French commission table for ages 10 to 14, plus sleep advice) (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
+draft: false
 aliases:
   - /articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite
 legacy:

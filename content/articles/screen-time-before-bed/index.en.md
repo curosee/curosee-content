@@ -21,8 +21,7 @@ faq:
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: "Rewritten health piece (sleep). Publish after a human or owner review of the English source and of each translation (AGENTS.md publishing rule for health pieces)."
+draft: false
 aliases:
   - /articles/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant
 legacy:

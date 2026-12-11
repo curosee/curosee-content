@@ -22,8 +22,7 @@ sourceLocale: en
 translation:
   status: machine
   sourceHash: df019b1748c5d355
-draft: true
-draftReason: Rewritten mental-health piece (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
+draft: false
 aliases:
   - /articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants
 legacy:

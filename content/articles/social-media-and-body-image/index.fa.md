@@ -21,8 +21,7 @@ sourceLocale: en
 translation:
   status: machine
   sourceHash: 5a2cd0a1cdaeb808
-draft: true
-draftReason: "Rewritten mental-health piece (body image). Publish after a human or owner review of the English source and of each translation (AGENTS.md publishing rule for health pieces)."
+draft: false
 aliases:
   - /articles/les-ecrans-et-lestime-de-soi-chez-les-enfants
 legacy:

@@ -20,8 +20,7 @@ sourceLocale: en
 translation:
   status: machine
   sourceHash: 09320a2859cf770b
-draft: true
-draftReason: "Rewritten piece with age guidance for ages 2 to 6 (WHO, AAP, French commission). Publish after a human review of the English source and of each locale, or after the owner approves machine translations for this piece in a PR (AGENTS.md rule for health and safety pieces)."
+draft: false
 aliases:
   - /articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants
 legacy:

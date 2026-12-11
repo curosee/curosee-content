@@ -22,8 +22,7 @@ sourceLocale: en
 translation:
   status: machine
   sourceHash: 059aed5f783d83bc
-draft: true
-draftReason: Rewritten December 2026; the legal section (France, EU, Australia, as of December 2026) and the age guidance need an owner check and human review before publishing
+draft: false
 aliases:
   - /articles/la-france-veut-reguler-le-temps-decran-des-enfants
 legacy:

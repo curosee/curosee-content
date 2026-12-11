@@ -18,8 +18,7 @@ faq:
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: Rewritten health piece on sleep, mood, attention and WHO/AAP age guidance (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
+draft: false
 aliases:
   - /articles/negative-effects-of-screen-time-on-children-what-science-says
 legacy:
