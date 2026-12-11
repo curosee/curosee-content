@@ -65,6 +65,13 @@
   - Nothing else fails. With these two paragraphs word for word, it passes. Open.
 - Writer, round 3: fixed. Both paragraphs are in, word for word. Footnotes 3 and 4 unchanged.
 - Sources, round 3: both open points of round 2 are fixed ("a day", the child who passes out). Every emergency sign is on one of the two NHS pages cited, and so are the minute, the back, the raised legs and the drink. "Nothing by mouth" is on neither: it is standard first aid, opened on MedlinePlus, [Shock](https://medlineplus.gov/ency/article/000039.htm) (reviewed October 2025): "Do not give the person anything by mouth". "Until it passes": [Healthdirect](https://www.healthdirect.gov.au/fainting). "The same day" and sitting up slowly are ours, and careful.
+- Language ar, round 1: **First aid, compared word by word: nothing lost, nothing added. Don't touch those two paragraphs.** "ومهما كان الوقت" is there, in bold, with "فورًا"; every emergency sign, the minute, "لا تعطوا [...] أي شيء عن طريق الفم", the back, the raised legs, the small sips and the same day too. No word about fasting near it, no ruling anywhere; the star is "للمهمة وحدها". The sheet's line matches `messages/ar.json` (`stickerChart.subtitle`). Numbers, links, footnotes: all there (Ajel added, as sources-1 asked). 30 jobs of 30, the same ones in bold. Five things to fix:
+  - SAFETY, small: "شخص كبير" (the dates, the neighbour, the night guard, the moon). On the slip a child pulls from the bowl, a "big person" can be a brother of twelve; the source says an adult. Write "**أحد الكبار**" in all four: "ينزع أحد الكبار النوى ويقطّع التمر [...]", "مع أحد الكبار" (the night guard: "مع أحد الكبار أيضًا"). Open.
+  - Culture, jars in all three cities: "أشكر من طبخ وأناديه باسمه." The cook is mostly Mum or Grandma, and a child who calls her by her first name is rude. Write: "**أشكر من طبخ: "شكرًا يا ماما"، أو "شكرًا يا بابا".**" Open.
+  - Culture: "معينكم الوحيد". The translator was right to doubt: المعين is a word of prayer, said of God, and worse in Ramadan, about a cartoon. Write: "ويبدو الكرتون المساعد الوحيد في البيت." Open.
+  - Culture: "القطايف أو البغرير". Nobody in Casablanca folds baghrir as a job, and nobody in Cairo or Riyadh knows it. What children fold in each: qatayef in Cairo, sambousa in Riyadh, briouats in Casablanca. Write: "أطوي القطايف أو السمبوسة أو البريوات، بعد أن تبرد." Open.
+  - Facts, small: "اختاروا مفاجأة العيد واكتبوها". A surprise written on the kitchen wall isn't one; the source says a treat, and our sheet's last line reads "عندما ننتهي، سنحتفل بـ…". Write: "**اختاروا شيئًا ممتعًا للعيد** واكتبوه في السطر الأخير." Open.
+- Language ar, round 1: advice, not needed to pass. "وحدّدوا الإفطار ووقت النوم بلا شاشات في" limps; use the tool's own label: "وضعوا علامة "بلا شاشات" على وقت الإفطار ووقت النوم في". "وإن جاء مساء لا رغبة فيه لأحد" sounds translated: "وفي المساء الذي لا يرغب فيه أحد في أي مهمة، ارسموا ابتسامة واذهبوا إلى النوم." "أسكتوا كل صوت" → "أطفئوا كل ما يصدر صوتًا". Keep: "قبل أول ليلة من رمضان", "رمضان أيام زمان", "لا على السطح ولا في الشرفة", "برطمان" (it is our printable's name).
 
 ## Verdicts
 
@@ -74,5 +81,5 @@
 | Sources | pass | 647cbae0b436fb7e | sources-1 | 2026-12-11 |
 | Quality and safety | pass | 647cbae0b436fb7e | safety-1 | 2026-12-11 |
 | Translator ar | written | | translator-ar-1 | 2026-12-11 |
-| Language ar | pending | | | |
+| Language ar | fail: "شخص كبير" isn't clearly an adult; four words that jar (first aid is right) | b6910da8750ae085 | language-ar-1 | 2026-12-11 |
 | Advisor | pending | | | |
