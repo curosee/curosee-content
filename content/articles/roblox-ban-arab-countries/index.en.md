@@ -1,7 +1,7 @@
 ---
 translationKey: roblox-ban-arab-countries
 title: "Why is Roblox banned in Egypt and other Arab countries, and what do I tell my child?"
-description: "Roblox is blocked in Egypt and several Arab countries to protect children. Each country's decision, date and source, and how to explain it to your child."
+description: "Roblox is blocked in Egypt and several Arab countries to protect children. Each country's decision, date and source, how to explain it and where friends can go."
 date: "2026-12-11"
 updated: "2026-12-11"
 author: curosee-team
@@ -11,7 +11,7 @@ seo:
 sourceLocale: ar
 translation:
   status: machine
-  sourceHash: c0d8d61a4babd360
+  sourceHash: 87f8839fe310dc64
 draft: false
 ---
 
