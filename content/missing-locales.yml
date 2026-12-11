@@ -1,6 +1,9 @@
 # Translations known to be missing. content:check fails when a locale file is missing and not listed here.
 # Format: <collection>: { <key>: { locales: [<locale>, ...], reason: <why> } }
 articles:
+  age-checks-and-face-scans:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   ai-toys-for-children:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
@@ -70,3 +73,9 @@ articles:
   what-counts-as-screen-time:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
+  what-is-brain-rot:
+    locales: [fr, es, fa]
+    reason: due 2026-12-25
+  youtube-shorts-and-reels:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
