@@ -50,12 +50,18 @@ Writer's notes:
 
 ## Problems
 
+- Quality and safety (safety-3a), round 1: the opening is "you need twenty minutes to shower", and the answer for under 18 months is to skip the video, but nothing tells the parent what to do with the baby for those twenty minutes. A parent who skips the video with no plan may leave a crawling 10-month-old free in a room. Add one sentence after the first section's opening, or at the end of "If you use one, 18 months to 2", as our view, for example: "For the shower itself, put your baby in the cot or a playpen, or shower when another adult is home, and keep singing so they can hear you." No toys in the cot (sleep-safety advice for under-1s); nothing on a raised surface or near the bath. Open.
+- Quality and safety (safety-3a), round 1: the title has 66 characters (seo-geo: 60 or fewer when possible). Suggest: "Are Ms Rachel and sensory videos good for babies?" (49), which keeps the words of the question. Open.
+- Quality and safety (safety-3a), round 1: "YouTube plays ads and the next video by itself unless you turn that off." Reads as if the ads can be turned off too. Write: "On YouTube, ads play, and the next video starts by itself unless you turn autoplay off." The source checker confirms it this week. Open.
+- Quality and safety (safety-3a), round 1, note for the advisor (not a fail): "Ms Rachel beats a light show" names a brand. Accepted: the show is the reader's own question, the brief chose this view, and it is a comparison with conditions (18 months to 2, one episode, sitting together), not a recommendation.
+- Quality and safety (safety-3a), round 1, checked and fine: the late-talker trap is handled ("A video is never the answer to 'my child isn't talking yet'"), the milestone comes from the CDC, the NHS self-referral is there, no diagnosis, no shame for parents who use the show; the pause song needs nothing and is safe; "your child" throughout ("her son" is the sister's, "her" elsewhere is Ms Rachel); headings fit only this article; first paragraph 59 words, description 159, no length warning; the 0-3 guide's FAQ is not repeated beyond one guidance sentence and a link.
+
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3a | 2026-12-11 |
 | Sources | pending | | | |
-| Quality and safety | pending | | | |
+| Quality and safety | fail: the shower scene the article opens with is left without an answer, which leaves a safety gap (Problems) | 91d9fd0002f51e4b | safety-3a | 2026-12-11 |
 | Second safety | pass | 91d9fd0002f51e4b | safety2-a | 2026-12-11 |
 | Advisor | pending | | | |

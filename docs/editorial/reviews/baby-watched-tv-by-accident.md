@@ -47,12 +47,18 @@ Writer's notes:
 
 - Second safety, round 1: SAFETY: "Carry your baby around one room and stop at three things: a window, a plant, a coat." with "Let your baby look, and touch it if it is safe." The game is for 0 to 12 months, the age that puts everything in its mouth. A baby who is invited to touch a plant pulls off a leaf and eats it, and some house plants are poisonous; "if it is safe" leaves the parent to know which. "Keep anything small enough to swallow out of reach" doesn't cover a leaf torn off in the baby's hand. Replace step 1 with: "Carry your baby around one room and stop at three things: a closed window, a picture, a coat." And step 2's second sentence with: "Let your baby look and touch, then move on before anything goes in their mouth." Open.
 
+- Quality and safety (safety-3a), round 1: SAFETY: "Carry your baby around one room and stop at three things: a window, a plant, a coat." with "Let your baby look, and touch it if it is safe." Found independently of the second safety row above, same finding. A 0 to 12-month-old mouths whatever it touches: a leaf comes off a plant in one pull, some house plants are poisonous, and a coat can have a drawstring or buttons (checklist, under 3: no small objects, no cords). "If it is safe" leaves the parent to know which. Write instead, step 1: "Carry your baby around one room and stop at three things: a closed window, a picture on the wall, a mirror." Step 2, second sentence: "Let your baby look, and pat it with an open hand while you hold them." Keep "Keep anything small enough to swallow out of reach." Open.
+- Quality and safety (safety-3a), round 1: "Leave the rest of the day as it was. No extra reading or "catch-up" games: an ordinary evening with you is what your baby needs." Read alone, "no extra reading" sounds like advice against reading to a baby. Write: "Leave the rest of the day as it was. There is nothing to make up for: an ordinary evening with you is what your baby needs." Open.
+- Quality and safety (safety-3a), round 1: the heading "What to do now" could sit in any article. For example: "Tonight, and at Grandma's next time". Open.
+- Quality and safety (safety-3a), round 1, for the source checker (not a fail here): "WHO (2019) advises no screen time before age 1." True, but WHO also advises none for 1-year-olds (screen-time.yml, `who-2019`), and a parent may read it as "fine from 1". The 0-3 guide and are-baby-videos-good-for-babies say "under 2". Suggest: "WHO (2019) advises no screen time before age 1, and none for 1-year-olds either." Open.
+- Quality and safety (safety-3a), round 1, checked and fine: the reassurance is given as our view, with the reason (the studies counted hours a day for months) and when it stops being true (hours most days, the signs listed); `When to get help` is there, with the CDC's "don't wait"; autism neither ruled in nor out; no number, no blame on Grandma; "your baby" throughout, no "he" or "she"; no tic from the editorial line used as a habit; title 47 characters, description 158, first paragraph 59 words, no length warning; links published; only CuroSee: the table and the course.
+
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3a | 2026-12-11 |
 | Sources | pending | | | |
-| Quality and safety | pending | | | |
+| Quality and safety | fail: SAFETY, the house tour invites a 0 to 12-month-old to touch a house plant and a coat (Problems) | de9262ba1bd2143f | safety-3a | 2026-12-11 |
 | Second safety | fail: a 0 to 12-month-old is invited to touch a house plant (Problems) | de9262ba1bd2143f | safety2-a | 2026-12-11 |
 | Advisor | pending | | | |

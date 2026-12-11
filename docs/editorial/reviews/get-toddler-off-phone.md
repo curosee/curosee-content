@@ -52,13 +52,17 @@ Writer's notes:
 
 ## Problems
 
+- Quality and safety (safety-3a), round 1: SAFETY: table row "Cooking | An empty pot and a wooden spoon on the floor, away from the cooker". While you cook, your eyes are on the pan, and a 1- or 2-year-old won't stay in one spot. Scalds come from hot pans and hot drinks as well as the cooker, and the checklist asks where the adult is. The published 0-3 guide says "well away from the cooker, hot pans and hot drinks" and "where they can see you". Write: "An empty pot and a wooden spoon on the floor where you can see them, well away from the cooker, hot pans and hot drinks". Open.
+- Quality and safety (safety-3a), round 1: "One moment in time, parents' reports: a link, not proof, and nothing about your child." Has no verb, which is hard to translate into Arabic faithfully. Write: "The study looked at one moment and used parents' reports: it shows a link, not proof, and says nothing about your child." Open.
+- Quality and safety (safety-3a), round 1, checked and fine: breaking point as the NHS says (somewhere safe such as the cot, close the door, another room, call someone, about 10 minutes, never shake); swap rather than pull; no punishment; no old phone as a toy; the phone out of sight, not on a shelf to climb to; replacements too big for the mouth, no strings, cords or batteries; the ball game low, on the floor, nothing that tips; "addicted" handled as the reader's word; `When to get help` from the CDC, no promise that removing the phone brings words, help-wording danger sentence word for word; grandparents and nannies without blame; "your child" throughout (the brief's "she" was not carried over); headings fit only this article; title 57 characters, description 159, first paragraph 59 words, no length warning; meals linked, not repeated; links published.
+
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3a | 2026-12-11 |
 | Sources | pending | | | |
-| Quality and safety | pending | | | |
+| Quality and safety | fail: SAFETY, the cooking row puts a toddler on the kitchen floor without keeping them clear of hot pans and drinks (Problems) | 10dc4924b460c0e8 | safety-3a | 2026-12-11 |
 | Second safety | pass | 10dc4924b460c0e8 | safety2-a | 2026-12-11 |
 | Translator ar | | | | |
 | Language ar | pending | | | |

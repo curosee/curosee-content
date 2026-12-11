@@ -40,11 +40,17 @@ Writer's notes:
 
 ## Problems
 
+- Quality and safety (safety-3a), round 1, safety note (advisory, not a fail; the adult is beside the child throughout): "Sit together at a window that is shut or locked, your child on your lap or beside you, with nothing below it to climb on." Falls are well handled. Blind and curtain cords are a known strangulation risk at this age, and the game makes the window a favourite place. Suggest: "...with nothing below it to climb on and any blind cords tied up out of reach." Open.
+- Quality and safety (safety-3a), round 1: the title has 64 characters (seo-geo: 60 or fewer when possible). Suggest: "Low-stimulation shows for toddlers: a one-minute check" (54). Open.
+- Quality and safety (safety-3a), round 1: the heading "How to use it" could sit in any how-to. For example: "Count, choose, then watch your child". Open.
+- Quality and safety (safety-3a), round 1, tic: "We'd still choose the slower show." ends "Why cuts and fantasy" as a punchline. End on the reason instead, for example: "...its advice precautionary. A slower show costs nothing, so we would still choose it." Open.
+- Quality and safety (safety-3a), round 1, checked and fine: no claim of brain damage, ADHD or long-term effects; the strength of the evidence is said once (short lab studies, effects minutes later, "limited", "precautionary"); no show named or recommended; under-2s sent to the 0-3 guide; `When to get help` not needed (not sensitive, none of its subjects); "your child" throughout; first paragraph 60 words, description 155, no length warning; the count stays about pace, sound and fantasy and does not become a second 60-second check; a parent can do it tonight; only CuroSee: the count table and the content recommender.
+
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3a | 2026-12-11 |
 | Sources | pending | | | |
-| Quality and safety | pending | | | |
+| Quality and safety | pass (four small fixes suggested under Problems) | 88b28571b4524d11 | safety-3a | 2026-12-11 |
 | Advisor | pending | | | |
