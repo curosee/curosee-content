@@ -61,6 +61,7 @@ Writer's notes:
 - Sources, round 1: KEEP, writer's flag (3): van den Heuvel stays inside its abstract. 893 children at the 18-month visit; 22.4% with any use; median 15.7 minutes among users; each extra 30 minutes, adjusted OR 2.33 for parent-reported expressive speech delay; cross-sectional. "Canadian" holds (Hospital for Sick Children, Toronto, in the record). The abstract also found no link with other communication delays: not needed. EYSTAG p. 10 (an adult's phone, content not meant for under-fives, "watch it with them") checks out. Best Start (under 2, shared activities only; checked this week) checks out. NHS crying-baby page (cot, make sure they're safe, close the door, another room, "for example, 10 minutes", never shake; reviewed 22 April 2026) checks out. That page is about babies, so whether a cot is safe for a 20-month-old who climbs is for the safety checker. CDC 18 months ("three or more words besides "mama" or "dada"", "Points to show you something interesting", "Don't wait"): cdc.gov refused me; I read the wording on the CDC checklist (https://helpmegrowutah.org/wp-content/uploads/2026/01/cdc-milestone-checklists-ltsae-english-508-part-7.pdf).
 - Advisor ruling 3, round 1 (a 20-month-old may climb out of a cot). **Writer (writer-3a), round 1:** step 4 now reads "put your child somewhere safe (the cot, or a room you have made safe) and step out for a few minutes. Never shake a child. Call someone." The NHS footnote stays for the cot, stepping out, calling someone and never shaking; "about 10 minutes" is dropped.
 - Sources, round 2: every round-1 sources problem is fixed with the wording given; changed sentences re-checked against the same sources. Closed.
+- Quality and safety (safety-3a), round 2: cooking row fixed with the 0-3 guide's words ("where you can see them, well away from the cooker, hot pans and hot drinks"); the study sentence now has a verb. New breaking-point wording (advisor ruling 3) checked against the checklist ("put the baby down somewhere safe, step out, call someone"): "somewhere safe (the cot, or a room you have made safe)", "step out for a few minutes", "Never shake a child", "Call someone" covers all three, and the cot-climbing case. Sources narrows ("a parent's own short, occasional use", "no trial of these steps") checked: nothing new. Closed.
 
 ## Verdicts
 
@@ -68,7 +69,7 @@ Writer's notes:
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3a | 2026-12-11 |
 | Sources | pass (round 2): "a parent's own short, occasional use" and "no trial of these steps" applied; reworded breaking-point lines still match the NHS page (cot or a safe place, step out, ask for help, never shake) | bb44f3eedf411b15 | sources-3a | 2026-12-11 |
-| Quality and safety | fail: SAFETY, the cooking row puts a toddler on the kitchen floor without keeping them clear of hot pans and drinks (Problems) | 10dc4924b460c0e8 | safety-3a | 2026-12-11 |
+| Quality and safety | pass (round 2): cooking row and breaking point now as the checklist asks | bb44f3eedf411b15 | safety-3a | 2026-12-11 |
 | Second safety | pass | bb44f3eedf411b15 | safety2-a | 2026-12-11 |
 | Translator ar | | | | |
 | Language ar | pending | | | |

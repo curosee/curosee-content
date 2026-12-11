@@ -60,6 +60,7 @@ Writer's notes:
 - Sources, round 1: KEEP: Takahashi row. It stays inside the abstract (Europe PMC): 7,097 mother-child pairs, four bands (<1, 1 to <2, 2 to <4, 4+ h/d) at age 1, communication delay at 2 more likely in each band above <1 h (OR 1.61, 2.04, 4.78), measured with a parent questionnaire (ASQ-3). The UK panel row (p. 30: "extended periods", fast-paced or inappropriate content, bedtime and meals, "harms appear to accelerate beyond a particular threshold") and p. 5 check out against the PDF. WHO (who-2019: not recommended under 1) is fine. "None of the three measured a single afternoon" is a fair reading. The CDC "don't wait" sentence is fine.
 - Sources, round 1: KEEP, writer's flag (4): the EYSTAG line "no convincing evidence that short periods of screen use, of up to 30 minutes, were in and of themselves harmful" (p. 30) is "for young children aged two and over". It is used nowhere in this article and must not come in on a fix. The same page also warns that this "relates to the absence of evidence, rather than direct evidence of safety".
 - Sources, round 2: every round-1 sources problem is fixed with the wording given; changed sentences re-checked against the same sources. Closed.
+- Quality and safety (safety-3a), round 2: all four of my round 1 points fixed as suggested (house tour: closed window, picture on the wall, mirror, patted while held; "nothing to make up for"; new heading; WHO line now includes 1-year-olds). Safety checklist run on every changed sentence, including the sources narrows (new first paragraph, heading, table row, CDC line): nothing new. First paragraph 54 words, description 157. Closed.
 
 ## Verdicts
 
@@ -67,6 +68,6 @@ Writer's notes:
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3a | 2026-12-11 |
 | Sources | pass (round 2): all four narrows applied as written; new claim "none for 1-year-olds either" matches WHO 2019 ("not recommended" for 1-year-olds) | d125a2c2a1917161 | sources-3a | 2026-12-11 |
-| Quality and safety | fail: SAFETY, the house tour invites a 0 to 12-month-old to touch a house plant and a coat (Problems) | de9262ba1bd2143f | safety-3a | 2026-12-11 |
+| Quality and safety | pass (round 2): house tour fixed as the advisor ruled; changed sentences raise nothing new | d125a2c2a1917161 | safety-3a | 2026-12-11 |
 | Second safety | pass | d125a2c2a1917161 | safety2-a | 2026-12-11 |
 | Advisor | pending | | | |

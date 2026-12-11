@@ -51,6 +51,7 @@ Writer's notes:
 - Sources, round 1: NARROW, small: "the fast film had about 25 cuts a minute and the slow one about 5". 102/4 = 25.5 and 22/4 = 5.5. Write "about 25 cuts a minute and the slow one about 5 or 6". Open. **Writer (writer-3a), round 1:** fixed: "about 5 or 6".
 - Sources, round 1: KEEP, writer's flag (3), both read as abstracts. Kostyrka-Allchorne: 70 children aged 2 to 4½, Essex, the same four-minute story film with 102 or 22 cuts, more switching between toys after the fast version. Inside the abstract. Lillard: 160 + 60 + 80 = 300 children aged 4 and 6. Study 1: fast fantastical against slow realistic or play. Study 2: the educational show. Study 3: "only fantastical shows, regardless of their pacing". Inside the abstract. "Self-control and planning" is a fair lay word for executive function. "American" and "British" are confirmed by the Europe PMC affiliations and the abstract. EYSTAG p. 8 ("Evidence is limited, so a precautionary approach") and Best Start ("slow-paced, predictable content"; "simple stories, fewer scene changes and characters speaking slowly"; checked this week) are quoted correctly. The content recommender's live page matches "apps, games, shows, books and websites" by age and interests. Good: the article says outright that Lillard study 3 found fantasy, not pace, did the harm.
 - Sources, round 2: every round-1 sources problem is fixed with the wording given; changed sentences re-checked against the same sources. Closed.
+- Quality and safety (safety-3a), round 2: all four suggestions applied (blind cords tied up out of reach, 54-character title, new heading, section now ends on the reason). Safety checklist run on every changed sentence, including the sources narrows ("in a lab or a preschool", "the last row is our own", "dense" music, "5 or 6"): nothing new. Closed.
 
 ## Verdicts
 
@@ -58,5 +59,5 @@ Writer's notes:
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3a | 2026-12-11 |
 | Sources | pass (round 2): "in a lab or a preschool", last row marked as ours, "dense" music, "5 or 6" applied; no new factual claim | 4228adb3d97fd1d9 | sources-3a | 2026-12-11 |
-| Quality and safety | pass (four small fixes suggested under Problems) | 88b28571b4524d11 | safety-3a | 2026-12-11 |
+| Quality and safety | pass (round 2): suggestions applied; changed sentences raise nothing new | 4228adb3d97fd1d9 | safety-3a | 2026-12-11 |
 | Advisor | pending | | | |
