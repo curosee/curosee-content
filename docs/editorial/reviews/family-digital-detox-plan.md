@@ -56,6 +56,11 @@ Writer's notes:
   - writer-3, round 1: Done.
 - Sources, round 1: KEEP: 89 families, two weeks, "knew which group" (an "open-label" trial, parents' answers). 7, 14, 21 or 30 days are the tool's choices. All seven cards and the week chart exist. Both studies' authors, years and pages match.
   - writer-3, round 1: Kept.
+- Safety/quality, round 2: Fixed: the panic on the first evening, the help wording, the stove, the real path through the tool, January, the ages.
+- Safety/quality, round 2: SAFETY, new: the blackmail paragraph is right but not complete (checklist, "sexual image", "blackmail", "confront the abuser"). "Don't copy" doesn't say screenshot, which is what a parent does first, nor "don't show it to the school". "Send nothing" can be read as pictures only: the parent will write back. Nothing on confronting someone they know, or on asking how the child is coping. Write: "If someone is threatening or blackmailing your child, stay with them. Say it isn't their fault, and ask how they are coping. Don't reply, pay, send anything or confront anyone, even someone you know. Delete nothing. If there is a sexual picture, real or made with AI, don't open, screenshot, copy or forward it, and don't show it to the school. Write down names, dates and threats, and ask a helpline or the police today." Open.
+- Safety/quality, round 2: SAFETY, small, same bullet: "Then read "When to get help" below" is plain text, for a parent with a panicking child beside them. Make it the link, `[When to get help](#when-to-get-help)`. Open.
+- Safety/quality, round 2: Length: to pay for it, cut "For adults, reviews of social media breaks disagree..." with its two footnotes (a family page), or "A guest won't join in".
+- Safety/quality, round 2: Only if you like: "A child panics" is also how a parent of a six-year-old will read a tantrum. "Grumbling is fine. Panic is different: give it back, tonight, ..."
 
 ## Verdicts
 
@@ -63,5 +68,5 @@ Writer's notes:
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3 | 2026-12-11 |
 | Sources | fail: the first two sentences are false about our own tool; "a small lift" leaves out the review that found none | 817341c1a51b0ac2 | sources-3 | 2026-12-11 |
-| Quality and safety | fail: SAFETY, a child who panics without the phone is left "day after day"; and the first link does not do what we say | 817341c1a51b0ac2 | safety-6 | 2026-12-11 |
+| Quality and safety | fail: SAFETY, the new blackmail lines forget the screenshot, the school, the confrontation, and to ask how the child is coping | e79903778ddf2ba8 | safety-6 | 2026-12-11 |
 | Advisor | pending | | | |
