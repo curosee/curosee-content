@@ -42,7 +42,7 @@ Since law n° 2024-120 of 19 February 2024, parents protect their child's image 
 
 ## If a photo is ever misused
 
-If you ever find a sexual version of a photo of your child: never screenshot, copy, send on or show the school a sexual picture, real or AI-made, even to report it. Write down where and when, and report it to the platform and to the police or a child-protection service. Don't confront whoever posted it, even someone you know. The first steps: [when your child is threatened online](/articles/child-cyberbullied-what-to-do).
+If you ever find a sexual version of a photo of your child: never screenshot, copy, send on or show the school a sexual picture, real or AI-made, even to report it. Write down where and when, and report it to the platform and to the police or a child-protection service. Don't confront whoever posted it, even someone you know. The first steps: [when someone threatens to share pictures of your child](/articles/child-blackmailed-online).
 
 ## Try this offline
 

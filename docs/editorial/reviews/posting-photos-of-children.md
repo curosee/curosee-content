@@ -61,11 +61,13 @@ Writer's notes for the checkers: the link to `whatsapp-age-and-class-groups` sho
 - Sources, round 2 (sources-i, 2026-12-11): habit 2 applied as worded ("Photos can record where and when they were taken,[^1] so switch off location for your camera."); "A photo from behind" keeps its CNIL footnote. The other changes (misuse paragraph, confronting, heading, table cell, offline name, direct question) make no source claim. Footnotes 1-3 all used and defined. 714 words. Pass.
 - Second safety (safety2-a), round 1: read three ways and against the checklist. Nothing found: the misuse paragraph has the picture sentence word for word, write down where and when, the platform and the police or a child-protection service, and no confronting, even someone known; the 50% figure is framed as a share of forum images, not a family's odds; bath, swimwear and medical moments stay off the internet; location and school clues out; the French law is dated and checked this week, other countries "have their own rules"; the direct question is with the help wording; the offline step (ages 3-12) has no risk. Pass.
 
+Writer, follow-ups (2026-12-11), editor-f: the first-steps link in the misuse paragraph now goes to /articles/child-blackmailed-online, text "when someone threatens to share pictures of your child" (was "when your child is threatened online", /articles/child-cyberbullied-what-to-do). Link only, no other change. New Text 5cac05f06a862b4e, 717 words.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
 | ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             |         | ce07329b14c53aa9 | writer-5i | 2026-12-11 |
+| Writer             |         | 5cac05f06a862b4e | writer-5i | 2026-12-11 |
 | Sources            | pass    | ce07329b14c53aa9 | sources-i | 2026-12-11 |
 | Quality and safety | pass    | ce07329b14c53aa9 | safety-i  | 2026-12-11 |
 | Second safety      | pass    | ce07329b14c53aa9 | safety2-a | 2026-12-11 |
