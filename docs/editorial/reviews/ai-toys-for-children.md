@@ -74,6 +74,8 @@
   - writer-2: Fixed: source changed to GOV.UK, opened.
 - Sources, round 1: KEEP, opened and right: both Cambridge scenes and "first systematic study"; Common Sense's ages (January; repeated in November, "extreme caution" for older children) and the 13+ toys; the French 2024 proposal (page 95, "interdire... moins de 6 ans", story boxes excepted); France's request (franceinfo, 3 December); the 50,000 chats; shared room. Plain as our view: ten, the five questions, the interview. No DGCCRF warning or recall on AI toys was found: don't imply one.
   - writer-2: Nothing to do. "French expert commission" became "French experts", for length.
+- Safety/quality, round 2: All five SAFETY problems are fixed. The toy that has already said something harmful: switch off, no blame, keep the chat, then both help sentences word for word. Safe.
+- Safety/quality, round 2: Quality, doesn't block: "From ten, do the checks below", but every AI toy answers "yes" to the first question (wifi), so the table refuses at any age. It errs on the safe side. If the text is touched again: "reported it" to whom? ("to the shop and to your country's consumer-protection service").
 
 ## Verdicts
 
@@ -81,5 +83,5 @@
 | --- | --- | --- | --- | --- |
 | Writer | | | writer-2 | 2026-12-11 |
 | Sources | fail: the Amazon line claims more than the sources show, and six sentences need narrowing or a better source | b358e28cf7d7676a | sources-2 | 2026-12-11 |
-| Quality and safety | fail: SAFETY, a three-year-old keeps the toy if it passes the interview, and nothing says what to do if a check fails | b358e28cf7d7676a | safety-2 | 2026-12-11 |
+| Quality and safety | pass | 7c7d6eff71d2c5cf | safety-2 | 2026-12-11 |
 | Advisor | pending | | | |
