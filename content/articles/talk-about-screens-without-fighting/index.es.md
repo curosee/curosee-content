@@ -18,7 +18,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: dc81c7354c247962
+  sourceHash: a42f50945b9653cc
 draft: false
 aliases:
   - /articles/%d8%af%d9%88%d8%b1-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d9%82%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d9%88%d8%a7%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d9%81%d9%8a-%d8%aa
@@ -57,7 +57,7 @@ Empieza por lo que le gusta a tu hijo, no por lo que te preocupa. Prueba una de 
 - «¿Me enseñas cómo funciona este juego? Me gustaría entenderlo.»
 - «¿Con quién te gusta jugar o hablar en internet?»
 
-Después, escucha más de lo que hablas. Resiste las ganas de corregir o advertir enseguida. Pero si un adulto lo contacta de forma preocupante, o alguien lo amenaza o le pide fotos, quédate con él, no te enfrentes a nadie y sigue nuestra [guía sobre riesgos en internet](/articles/child-cyberbullied-what-to-do).
+Después, escucha más de lo que hablas. Resiste las ganas de corregir o advertir enseguida. Pero si un adulto lo contacta de forma preocupante, o alguien lo amenaza o le pide fotos, quédate con él, no te enfrentes a nadie, no borres nada y pregunta a la policía o a un servicio de protección de la infancia qué hacer. Nuestra [guía sobre riesgos en internet](/articles/child-cyberbullied-what-to-do) explica más.
 
 *Por ejemplo:*
 

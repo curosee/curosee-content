@@ -18,7 +18,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: dc81c7354c247962
+  sourceHash: a42f50945b9653cc
 draft: false
 aliases:
   - /articles/%d8%af%d9%88%d8%b1-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d9%82%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d9%88%d8%a7%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d9%81%d9%8a-%d8%aa
@@ -57,7 +57,7 @@ Partez de ce que votre enfant aime, pas de ce qui vous inquiète. Essayez l'une 
 - « Tu me montres comment marche ce jeu ? J'aimerais comprendre. »
 - « Avec qui tu aimes jouer ou discuter en ligne ? »
 
-Puis écoutez plus que vous ne parlez. Résistez à l'envie de corriger ou de mettre en garde tout de suite. Mais si un adulte le contacte d'une façon inquiétante, ou si quelqu'un le menace ou lui demande des photos, restez avec lui, n'affrontez personne et suivez notre [guide des risques en ligne](/articles/child-cyberbullied-what-to-do).
+Puis écoutez plus que vous ne parlez. Résistez à l'envie de corriger ou de mettre en garde tout de suite. Mais si un adulte le contacte d'une façon inquiétante, ou si quelqu'un le menace ou lui demande des photos, restez avec lui, n'affrontez personne, n'effacez rien et demandez à la police ou à un service de protection de l'enfance quoi faire. Notre [guide des risques en ligne](/articles/child-cyberbullied-what-to-do) en dit plus.
 
 *Par exemple :*
 

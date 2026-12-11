@@ -56,7 +56,7 @@ Begin with what your child likes, not with what worries you. Try one of these op
 - "Can you show me how this game works? I'd like to understand it."
 - "Who do you like playing or chatting with online?"
 
-Then listen more than you talk. Resist the urge to correct or warn straight away. But if an adult is contacting them in a worrying way, or someone threatens them or asks for pictures, stay with them, don't confront anyone, and follow our [guide to online risks](/articles/child-cyberbullied-what-to-do).
+Then listen more than you talk. Resist the urge to correct or warn straight away. But if an adult is contacting them in a worrying way, or someone threatens them or asks for pictures, stay with them, don't confront anyone, don't delete anything, and ask the police or a child protection service what to do. Our [guide to online risks](/articles/child-cyberbullied-what-to-do) explains more.
 
 *For example:*
 
