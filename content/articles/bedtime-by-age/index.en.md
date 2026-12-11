@@ -51,7 +51,7 @@ One child is finished at ten hours, her brother needs twelve. Watch the day: a c
 
 1. For three evenings, note when your child really falls asleep. Start there, even if it's 10.30.[^3]
 2. Hold that time for four days, as a French sleep network suggests for ages 3 to 10.[^3]
-3. Once your child falls asleep easily, move fifteen minutes earlier and hold again, until you reach the bold time or the mornings get easy.
+3. Once your child falls asleep easily, move fifteen minutes earlier and hold again, until you reach the bold time, or the mornings get easy and you're inside the brackets.
 4. Keep weekend mornings within an hour of school mornings.[^3] If every morning is too late, bring it forward fifteen minutes as well.
 
 From puberty, the body clock can shift up to two hours later,[^5] so we'd let a teenager choose which end to move first.
@@ -72,9 +72,11 @@ Then 7.30 can sound like a joke. A survey of 29,287 children under three found l
 
 ## When to get help
 
-If your child is struggling to breathe, call your local emergency number now.
+If your child is struggling to breathe, or someone is in immediate danger, call your local emergency number now. Look for a free helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go to a doctor, a hospital or an adult you trust.
 
-See a doctor if your child snores loudly most nights, gasps or stops breathing for a moment while asleep,[^6] is worn out by day despite plenty of sleep, sleeps far more than the chart says, or still can't settle after several weeks. Go soon, too, if your teenager sleeps badly and has seemed low for weeks. If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them.
+If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them.
+
+See a doctor if your child snores loudly most nights, gasps or stops breathing for a moment while asleep,[^6] is worn out by day despite plenty of sleep, sleeps far more than the chart says, or still can't settle after several weeks. Go soon, too, if your teenager sleeps badly and has seemed low for weeks.
 
 This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.
 

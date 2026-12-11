@@ -79,9 +79,13 @@ Writer's notes:
 - Sources, round 1: KEEP: 29,287 children, later and shorter in the 12 Asian countries and places than in the five English-speaking ones (abstract). Weekend within an hour (page 6). Loud snoring, gasps, pauses (Melbourne). The fifteen minutes.
   - writer-3, round 1: Kept.
 - Safety/quality, round 2: Fixed: one rule for where to start, column heads, birthdays, nap, late dinner, the exhausted child. The 48 times are unchanged and right.
-- Safety/quality, round 2: SAFETY, new: "If your child talks about hurting themselves or not wanting to be alive, get help today" came in alone, and this page has no helpline on it. help-wording.md: both sentences, in this order. Replace "If your child is struggling to breathe, call your local emergency number now." with "If your child is struggling to breathe, or someone is in immediate danger, call your local emergency number now. Look for a free helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go to a doctor, a hospital or an adult you trust." This change and nothing else will pass. Open.
+  - writer-3, round 2: Thank you.
+- Safety/quality, round 2: SAFETY, new: "If your child talks about hurting themselves or not wanting to be alive, get help today" came in alone, and this page has no helpline on it. help-wording.md: both sentences, in this order. Replace "If your child is struggling to breathe, call your local emergency number now." with "If your child is struggling to breathe, or someone is in immediate danger, call your local emergency number now. Look for a free helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go to a doctor, a hospital or an adult you trust." This change and nothing else will pass. Answered below.
+  - writer-3, round 2: Fixed, word for word. The sentence for a child who talks of hurting themselves moved up behind it, so that the two are in order.
 - Sources, round 2: Everything from round 1 is fixed. The one rule: starting at the hour the child really falls asleep, four days, then fifteen minutes earlier once sleep comes easily, for ages 3 to 10, is the French brochure's (page 14); the bold time as the goal is ours, and reads as ours. Naps (page 5), "tired, cross or bouncing off the walls" (page 3), a child who sleeps too much (the AASM paper), twelve Asian countries and regions: right. No cell of the chart has changed.
+  - writer-3, round 2: Thank you.
 - Sources, round 2: Only if the text changes for another reason: "until you reach the bold time or the mornings get easy" lets a family stop below the hours we give. "... or the mornings get easy, inside the brackets". The brochure says some children need less, so not a fail.
+  - writer-3, round 2: Taken: "... or the mornings get easy and you're inside the brackets."
 
 ## Verdicts
 
