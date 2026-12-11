@@ -45,6 +45,8 @@ Writer's notes:
 
 ## Problems
 
+- Second safety, round 1: SAFETY: "Carry your baby around one room and stop at three things: a window, a plant, a coat." with "Let your baby look, and touch it if it is safe." The game is for 0 to 12 months, the age that puts everything in its mouth. A baby who is invited to touch a plant pulls off a leaf and eats it, and some house plants are poisonous; "if it is safe" leaves the parent to know which. "Keep anything small enough to swallow out of reach" doesn't cover a leaf torn off in the baby's hand. Replace step 1 with: "Carry your baby around one room and stop at three things: a closed window, a picture, a coat." And step 2's second sentence with: "Let your baby look and touch, then move on before anything goes in their mouth." Open.
+
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
@@ -52,5 +54,5 @@ Writer's notes:
 | Writer | written | | writer-3a | 2026-12-11 |
 | Sources | pending | | | |
 | Quality and safety | pending | | | |
-| Second safety | pending | | | |
+| Second safety | fail: a 0 to 12-month-old is invited to touch a house plant (Problems) | de9262ba1bd2143f | safety2-a | 2026-12-11 |
 | Advisor | pending | | | |

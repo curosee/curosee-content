@@ -57,5 +57,5 @@ Writer's notes:
 | Writer | written | | writer-3a | 2026-12-11 |
 | Sources | pending | | | |
 | Quality and safety | pending | | | |
-| Second safety | pending | | | |
+| Second safety | pass | 91d9fd0002f51e4b | safety2-a | 2026-12-11 |
 | Advisor | pending | | | |

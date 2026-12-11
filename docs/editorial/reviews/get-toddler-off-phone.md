@@ -59,7 +59,7 @@ Writer's notes:
 | Writer | written | | writer-3a | 2026-12-11 |
 | Sources | pending | | | |
 | Quality and safety | pending | | | |
-| Second safety | pending | | | |
+| Second safety | pass | 10dc4924b460c0e8 | safety2-a | 2026-12-11 |
 | Translator ar | | | | |
 | Language ar | pending | | | |
 | Advisor | pending | | | |
