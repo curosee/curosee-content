@@ -17,14 +17,14 @@ The birthday cake is iced, the phone is charged, and your child is finally aslee
 
 ## It sleeps in the kitchen
 
-A review of 20 studies linked having a device in the bedroom at night, even unused, with poorer sleep in children and teenagers.[^1] So choose a socket in the kitchen or the hall, buy a cheap alarm clock, and charge your own phone there too. It's easier to start this way than to change it in March.
+A review of 20 studies linked having a device in the bedroom at night, even unused, with poorer sleep in children and teenagers.[^1] So choose a socket in the kitchen or the hall, buy a cheap alarm clock, and charge your own phone there too.
 
 ## Tonight: half an hour without your child
 
 Start the updates at dinner, they're slow. Where to tap is in the table below.
 
 1. **Updates.** For iPhones, Apple's new controls need version 27 on every Apple device in the family group.[^2]
-2. **Child account.** Type the real birthday: the age decides which protections switch on. Keep a credit card or your ID within reach: this can take 15 minutes. Your child needs you for it below 13 in most countries, 14 in Spain and Italy, 15 in France, 16 in Germany, and higher in a few places, so check yours.[^3]
+2. **Child account.** First look at who is already in your family group. Another parent there may be able to manage this phone or see where it is.[^5][^6] Afraid of one of them? Stop here, and ask a domestic-abuse service before you go on ([Find A Helpline](https://findahelpline.com) lists them by country). If not, type the real birthday: the age decides which protections switch on. Keep a credit card or your ID within reach: this can take 15 minutes. Your child needs you for it below 13 in most countries, 14 in Spain and Italy, 15 in France, 16 in Germany, and sometimes higher: check yours.[^3]
 3. **Approvals.** Every new app asks you first.
 4. **Night-time.** Off from an hour before bed until breakfast. If the phone wants a passcode, choose one your child won't guess.
 5. **Websites.** Block adult sites. No filter catches everything.
@@ -34,7 +34,7 @@ Start the updates at dinner, they're slow. Where to tap is in the table below.
 
 1. **The promise.** "You will never lose this phone for telling us something went wrong." Keep it, even on the bad day.
 2. **What you set.** Show your child what you can see and what you can't. France's data authority says children should be told clearly how parental controls work, and warns against following their location all the time.[^4]
-3. **Location.** First look at who is in the family group. Afraid of someone in it? Leave location off, share nothing, and ask a domestic-abuse service first. Otherwise, agree what it's for, such as the late bus, and share yours too.
+3. **Location.** Afraid of someone in the family group? Leave it off and share nothing, though another parent there may be able to turn it on.[^6] Otherwise, agree what it's for, such as the late bus, and share yours too.
 4. **Calls and messages.** Add family, friends, the school, one trusted adult who doesn't live with you, and a free helpline for children ([Find A Helpline](https://findahelpline.com) lists them by country). Otherwise these settings can block that call. They don't reach WhatsApp, Snapchat or games. There, what helps most is the promise in step 1.
 5. **Unknown callers.** They can go to voicemail, and you check it together.
 6. **App limits.** Choose them with your child.
