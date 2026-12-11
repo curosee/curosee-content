@@ -83,11 +83,13 @@ Writer fixes, round 2 (writer-5j, 2026-12-11):
 
 Quality and safety, round 3 (safety-j, 2026-12-11, on Text 8fdebb37fcd427f7): pass. Checked the changes: the lawsuit stays an allegation, with court (federal, Middle District of Florida) and date (January 2026), and "the family agreed to settle it" is accurate; the sexual-picture sentence now matches the safety checklist in full (including the school and "even to report it").
 
+Writer, follow-ups (2026-12-11), editor-f: links to the AI cluster, no new claims: "If your teen has used Character.AI, see [is Character.AI safe?]." after the Common Sense Media sentence; "; for the words to explain what an AI is, see [how to explain AI to a child]" after the AI toys link. New Text e9b028372cf046db, 785 words (straight-answer 400-700, within 15%).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
 | ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | 8fdebb37fcd427f7 | writer-5j | 2026-12-11 |
+| Writer             | written | e9b028372cf046db | writer-5j | 2026-12-11 |
 | Sources            | pass    | 8fdebb37fcd427f7 | sources-j | 2026-12-11 |
 | Quality and safety | pass    | 8fdebb37fcd427f7 | safety-j  | 2026-12-11 |
 | Second safety      | pass    | 8fdebb37fcd427f7 | safety2-a | 2026-12-11 |

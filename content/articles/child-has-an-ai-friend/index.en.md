@@ -34,7 +34,7 @@ Ask its name, what they talk about, and what your child likes about it. Keep it 
 
 Then agree three things. It isn't a secret. It doesn't come to bed. Big worries go to a person too, ideally you.
 
-An app built to be a friend or a partner, a companion app, we would keep for adults. Common Sense Media, in the US, advises that no one under 18 use them.[^3] If your child is under 10 and the AI lives in a toy, see [AI toys](/articles/ai-toys-for-children).
+An app built to be a friend or a partner, a companion app, we would keep for adults. Common Sense Media, in the US, advises that no one under 18 use them.[^3] If your teen has used Character.AI, see [is Character.AI safe?](/articles/is-character-ai-safe). If your child is under 10 and the AI lives in a toy, see [AI toys](/articles/ai-toys-for-children); for the words to explain what an AI is, see [how to explain AI to a child](/articles/explain-ai-to-a-child).
 
 To ask again in a month: our [conversation starter cards](/printables/conversation-starters) for teens, the questions above for younger children, and our course [Words that open doors](/courses/words-that-open-doors).
 
