@@ -175,6 +175,9 @@ articles:
   teen-phone-time:
     locales: [es, ar, fa]
     reason: due 2026-12-25
+  teen-stays-in-room:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   teen-wont-get-off-phone:
     locales: [fr, es, fa]
     reason: due 2026-12-25
