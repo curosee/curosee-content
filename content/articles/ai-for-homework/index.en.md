@@ -30,7 +30,7 @@ These age bands are our own view, not a law.
 | With whom? | A parent may use it to explain something, then put it away | You, on your account, at the same table | Alone, with the three rules below |
 | For what? | Learning what AI is, with you | Explaining or quizzing, never writing | Hints, questions and checking, never the first draft |
 
-They lean on official rules. France's education ministry (2025) has primary pupils learn what AI is without using the tools themselves. It allows pupils to use AI in class from the third year of secondary school (4e), at about 13, with the teacher guiding. Homework done by AI without permission counts as cheating.[^3] UNESCO (2023) asked governments to consider an age limit of 13 for AI in the classroom.[^4] OpenAI's own minimum age for ChatGPT is 13, with a parent's permission under 18.[^5]
+They lean on official rules. France's education ministry (2025) has primary pupils learn what AI is without using the tools themselves. It allows pupils to use AI in class from the third year of secondary school (4e), at about 13, with the teacher guiding. Homework done by AI without permission counts as cheating.[^3] UNESCO (2023) asked governments to consider an age limit of 13 for AI in the classroom.[^4] OpenAI's own minimum age for ChatGPT is 13, with a parent's permission under 18.[^5] For a primary-school child, start with [how to explain AI to a child](/articles/explain-ai-to-a-child); for a teen's ChatGPT settings, see [is ChatGPT safe for kids?](/articles/is-chatgpt-safe-for-kids).
 
 ## Three rules from 13
 
