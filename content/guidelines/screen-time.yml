@@ -403,8 +403,6 @@ knownConflicts:
     problem: '"6-12: 1-2 hours/day" and "13-17: 2-3 hours/day" were shown without a source. They match Sweden (2024) only; tools give no hour limit from age 5.'
   - where: curosee/curosee.com messages/*.json (screen-time tool, "How the score works"), src/lib/chat/system-prompt.ts, src/lib/media-plan/prompt.ts
     problem: 'They say no health body sets a daily number from age 5. Some countries do; only the reason is wrong, the "give no hour limit" instruction stays.'
-  - where: migrated articles (for example WordPress posts 462, 591, 724)
-    problem: "French 3-6-9-12 style rules stated without a source or a date."
   - where: curosee/digital-wellbeing-courses, references to an "AAP 2024 guideline review"
     problem: "No such review is known. Use aap-2026 instead."
 
