@@ -17,6 +17,13 @@
 
 | Source | What was read | Supports |
 | --- | --- | --- |
+| [WHO, 24 Apr 2019](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more) | page | "Sedentary" screen time: TV, videos, computer games |
+| [Folkhälsomyndigheten, 6-12 years, 11 Jun 2026](https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/till-dig-som-har-barn-i-aldern-6-12-ar/) | page, in Swedish | Counts films, games, other free-time use; not schoolwork, not aids for a disability |
+| [Folkhälsomyndigheten, 0-2 years, 1 Jun 2026](https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/till-dig-som-har-barn-i-aldern-0-2-ar/) | page, in Swedish | A video call with a relative is fine under two |
+| [SRCD 2009](https://www.eurekalert.org/news-releases/474382) | page (news release on the study) | About 50 children aged 1 to 3; parents spent about 20% less time talking |
+| [French expert commission 2024](https://www.vie-publique.fr/files/rapport/pdf/293978.pdf) | PDF pages 35, 36, 94, 95 | Audiobooks as alternatives (94); no hours, "une variable très imparfaite" (94-95); the parent's screen and talk (36) |
+| [AAP explainer, 3 Jun 2026](https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx) | page | Designs built to hold attention can crowd out sleep, play and family time |
+| [CuroSee's app, screen time calculator](https://www.curosee.com/en/tools/screen-time) | messages/en.json | Names of the boxes; about two minutes; homework is in the total, not in "for fun" |
 
 ## Problems
 
@@ -24,7 +31,7 @@
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
-| Writer | | | | |
+| Writer | | | writer-2 | 2026-12-11 |
 | Sources | pending | | | |
 | Quality and safety | pending | | | |
 | Advisor | pending | | | |
