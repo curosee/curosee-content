@@ -17,6 +17,18 @@
 
 | Source | What was read | Supports |
 | --- | --- | --- |
+| [NHS, Fussy eaters](https://www.nhs.uk/baby/weaning-and-feeding/fussy-eaters/) | page (last reviewed 13 November 2023) | Toddlers learn to eat new foods by copying you; take refused food away without a word and try another day; look at the week; active, gaining weight and well means eating enough; a child will sometimes eat for a grandparent |
+| [Familia y Salud, AEPap](https://www.familiaysalud.es/podemos-prevenir/eventos-del-desarrollo/consejo-anticipado/no-quiero-mas-no-me-gusta) | page (Spanish, 2011; also says no screens at meals, no forcing) | 30 to 40 minutes is plenty, then take the plate away without anger |
+| [AAP, Choking prevention](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx) | page | Seated, supervised, small pieces, grapes in tiny pieces, no nuts, popcorn or hard sweets. (NHS "Foods to avoid" also read: whole nuts, not under 5) |
+| [Thompson et al. 2026](https://doi.org/10.1016/j.jneb.2026.03.010) | abstract, read through the Europe PMC API (PMC and PubMed refused) | Among 384 Mexican American toddlers... more juice, sweet drinks and salty snacks, but their diet as a whole wasn't worse |
+| [Litterbach et al. 2023](https://doi.org/10.1017/s1368980023002847) | abstract, and the results table in the full text, read through the Europe PMC API (PMC and PubMed refused) | Fourteen Australian mothers... easier than they'd feared... "screaming and yelling"... still ate better distracted. (Children aged 6 months to 6 years; a 3-4 week try) |
+| [NHS, Dehydration](https://www.nhs.uk/conditions/dehydration/) and [Urgent help under 5](https://www.nhs.uk/baby/health/is-your-baby-or-toddler-seriously-ill/) | pages; not cited in the article | Basis for "See a doctor today" and "Call your local emergency number now". NHS puts "difficult to wake" under emergency, so we are stricter than the brief's "same day" for a floppy or hard-to-wake child |
+
+Writer's notes:
+
+- The fourteen-day plan is ours and says so. The title ("how to stop in two weeks", from the plan) promises more than the text does.
+- Spanish Association of Pediatrics (AEPED, "Mi niño no come"): the page refused, so it isn't cited. It is said to advise letting a child wait until the next meal; we don't, the brief rules out hunger as a method.
+- Not opened, so not cited: Ellyn Satter (page not found), the WHO 2023 guideline on complementary feeding, Avery 2017.
 
 ## Problems
 
@@ -24,7 +36,7 @@
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
-| Writer | | | | |
+| Writer | written | | writer-3 | 2026-12-11 |
 | Sources | pending | | | |
 | Quality and safety | pending | | | |
 | Second safety | pending | | | |
