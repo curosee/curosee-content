@@ -83,12 +83,13 @@
   - writer-2: Fixed, your wording.
 - Sources, round 2: KEEP, footnote only: "extreme caution from six to twelve.[^3]" The PDF in footnote 3 says "urge caution"; the words are in Common Sense's release of January. Add to footnote 3: https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-warns-against-ai-toy-companions-after-research-reveals-safety-risks. Open.
   - writer-2: Fixed: the release is in footnote 3.
+- Sources, round 3: The three round 2 points are fixed, and nothing else changed. Pass.
 
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | | | writer-2 | 2026-12-11 |
-| Sources | fail: "they keep secrets... they can't play" says of every AI toy what was seen in a few, and France's request is misdescribed | 7c7d6eff71d2c5cf | sources-2 | 2026-12-11 |
+| Sources | pass | eb23c778a4edb088 | sources-2 | 2026-12-11 |
 | Quality and safety | pass | 7c7d6eff71d2c5cf | safety-2 | 2026-12-11 |
 | Advisor | pending | | | |
