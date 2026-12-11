@@ -46,6 +46,12 @@ articles:
   how-long-screen-detox-takes:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
+  how-many-hours-of-video-games:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
+  iphone-screen-time-for-kids:
+    locales: [es, ar, fa]
+    reason: due 2026-12-25
   is-snapchat-safe:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -60,6 +66,9 @@ articles:
     reason: due 2026-12-25
   phones-out-of-the-bedroom:
     locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
+  phones-without-internet-for-kids:
+    locales: [es, ar, fa]
     reason: due 2026-12-25
   ramadan-with-fewer-screens:
     locales: [fr, es, fa]
@@ -88,6 +97,9 @@ articles:
   taking-away-phone-as-punishment:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
+  teen-phone-time:
+    locales: [es, ar, fa]
+    reason: due 2026-12-25
   teen-wont-get-off-phone:
     locales: [fr, es, fa]
     reason: due 2026-12-25
@@ -102,6 +114,9 @@ articles:
     reason: due 2027-01-01
   what-is-brain-rot:
     locales: [fr, es, fa]
+    reason: due 2026-12-25
+  whatsapp-age-and-class-groups:
+    locales: [es, ar, fa]
     reason: due 2026-12-25
   youtube-kids-or-youtube:
     locales: [fr, es, ar, fa]
