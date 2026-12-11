@@ -73,12 +73,21 @@ Writer's notes:
 - Sources, round 3 (sources-bh): the only changes are safety wording: the direct question, and "A child who suddenly turns aggressive may be being hurt by someone", from the safety checklist. It is advice, not a finding. Pass.
 - Safety/quality, round 3 (safety-bh): checked the added sentences: the same direct question after the self-harm help sentence, and "A child who suddenly turns aggressive may be being hurt by someone: ask, gently, once things are calm." Both as the checklist asks; safety still comes first ("separate everyone and make them safe first"). No label on the child. Pass.
 
+### Language es (language-es-3, round 1)
+
+Pass. Safety compared word by word: rules as support not punishment, "no le quites la consola por eso", the obstacle course "Nada que pueda volcarse, nada a lo que trepar, sin escaleras. Tú lo revisas antes de la primera vuelta.", "separa a todos y ponlos a salvo primero", "Un niño que de repente se vuelve agresivo puede estar sufriendo daño por parte de alguien: pregúntale con suavidad, cuando todo esté en calma." Both help sentences match docs/editorial/help-wording.md (es) word for word, followed by «¿Estás pensando en suicidarte?», the agreed es form for "Are you thinking about killing yourself?" (ruling in the do-screens-cause-adhd record). Facts: 10 a.m., nine, since seven, 27 studies, 1620 and 1249, half-hour or one-hour blocks, two or three slots, last hour before bed, 20 minutes, 5 to 12, both tool links, four article links and footnotes 1-4 match. Frontmatter: sourceHash dbac821b7efdffda matches, status machine, title 55 characters, description 157. Language: natural, ¿ and « » correct, glossary "plan familiar de medios" used.
+
+- Optional: the planner labels. The tool's buttons say «Con pantallas», «Limitado», «Sin pantallas» (messages/es.json toolFamilyScheduler.slotStates); the printed sheet says «Pantallas sí». The article's «Pantallas sí» matches the printout; «Con pantallas» would match what the parent clicks.
+- Optional (neutral Spanish, leísmo): "Tu hijo lo recorre y tú le cronometras" → "tú lo cronometras".
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             | written | c17fbb305c49d96a | writer-4b  | 2026-12-11 |
-| Sources            | pass    | c17fbb305c49d96a | sources-bh | 2026-12-11 |
-| Quality and safety | pass    | c17fbb305c49d96a | safety-bh  | 2026-12-11 |
-| Second safety      | pass    | c17fbb305c49d96a | safety2-a  | 2026-12-11 |
-| Advisor            | pass    | c17fbb305c49d96a | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written | c17fbb305c49d96a | writer-4b       | 2026-12-11 |
+| Sources            | pass    | c17fbb305c49d96a | sources-bh      | 2026-12-11 |
+| Quality and safety | pass    | c17fbb305c49d96a | safety-bh       | 2026-12-11 |
+| Second safety      | pass    | c17fbb305c49d96a | safety2-a       | 2026-12-11 |
+| Translator es      | written |                  | translator-es-3 | 2026-12-11 |
+| Language es        | pass    | b85df921ab7c911c | language-es-3   | 2026-12-11 |
+| Advisor            | pass    | c17fbb305c49d96a | advisor         | 2026-12-11 |

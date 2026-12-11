@@ -73,6 +73,13 @@ Writer's notes:
 - Advisor: verdict note from the Sources row moved here: round 2): "a parent's own short, occasional use" and "no trial of these steps" applied; reworded breaking-point lines still match the NHS page (cot or a safe place, step out, ask for help, never shake)
 - Advisor: verdict note from the Quality and safety row moved here: round 2): cooking row and breaking point now as the checklist asks
 
+### Language es (language-es-3, round 1)
+
+Pass. Safety compared word by word: objects too big for the mouth with no cuerdas, cables ni pilas; the cooking row "bien lejos de los fogones, las sartenes calientes y las bebidas calientes"; phone "no en una estantería alta a la que tu hijo intentará trepar"; "Nunca zarandees a un niño. Llama a alguien."; the cot or a safe room; the ball game "sin nada cerca que pueda volcarse". "When to get help" keeps all four signs and the CDC "no esperes", and the danger sentences match docs/editorial/help-wording.md (es) word for word. Facts: 20 meses, 14 días, 0 a 2 años, ocho juegos, 2 años, 5 años, 893 niños de 18 meses, 22 %, 16 minutos, media hora, 1 a 2 años y medio, every table row, links (course title «¿Por qué mi hijo está pegado a esa pantalla?») and footnotes 1-5 match. Frontmatter: sourceHash beef7fd16149e61d matches, status machine, title 58 characters, description 158. Language: natural, ¿ ¡ « » correct.
+
+- Optional (neutral Spanish, leísmo): "al borde de gritar o de zarandearle" → "al borde de gritar o de zarandearlo".
+- Optional (neutral Spanish): "un táper de plástico" → "un recipiente de plástico"; "con el peque" → "con el niño".
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -83,4 +90,6 @@ Writer's notes:
 | Second safety      | pass                                        | bb44f3eedf411b15 | safety2-a       | 2026-12-11 |
 | Translator ar      | translated (machine), round 1 fixes applied |                  | translator-ar-1 | 2026-12-11 |
 | Language ar        | pass                                        | 96325db491f4480a | language-ar-1   | 2026-12-11 |
+| Translator es      | written                                     |                  | translator-es-3 | 2026-12-11 |
+| Language es        | pass                                        | 91e63f39f5e31e95 | language-es-3   | 2026-12-11 |
 | Advisor            | pass                                        | bb44f3eedf411b15 | advisor         | 2026-12-11 |

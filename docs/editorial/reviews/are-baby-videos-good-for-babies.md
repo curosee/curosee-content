@@ -85,6 +85,14 @@ Problems: None blocking. Optional:
 
 Checked the diff (def2426): title "Ms Rachel, vidéos sensorielles : bon pour bébé ?" (48), "Elle prend une voix chantante", CDC sign "essayer de dire au moins trois mots, sans compter « maman » ou « papa »" (same threshold as the source). The course link text is now the French title from the site, "Familles avisées face aux écrans" (course-names.md), path unchanged. Nothing else changed. No new problem: hash, sourceHash, status, title length and U+00A0 typography checked again. None.
 
+### Language es (language-es-3, round 1)
+
+Pass. Safety compared word by word: the shower sentence (cuna, corralito, otro adulto en casa, sigue cantando), "Un vídeo nunca es la respuesta a «mi hijo todavía no habla»", the CDC "no esperar", all four warning signs, "Preguntar no significa que algo vaya mal" and the disclaimer are all there and as strong as the source. Facts: 10 meses, 12 a 18 meses, 59 trabajos, hasta 6 años, 18 meses, 2 años, OMS 2019, Reino Unido 2026, five table rows, every link (course title «Familias inteligentes frente a las pantallas») and footnotes 1-9 match. "Sus vídeos están en YouTube y Netflix. En YouTube salen anuncios..." as two sentences is deliberate (the source's semicolon typo is being fixed). Frontmatter: sourceHash 3b177261e7779688 matches, status machine, title 58 characters, description 158. Language: reads as written in Spanish; ¿ ¡ and « » correct; glossary OMS as given.
+
+- Optional: description drops "sensory videos": "Por qué esperaríamos con Ms Rachel y copiaríamos sus trucos." Could be "Por qué esperaríamos con Ms Rachel y los vídeos sensoriales, y copiaríamos sus trucos." only if it still fits 160 characters; otherwise leave it.
+- Optional (neutral Spanish, leísmo): "Canta mientras le cambias, le vistes o le das de comer" → "Canta mientras lo cambias, lo vistes o le das de comer".
+- Optional: "logopeda" is the Spain word; for both sides of the Atlantic, "un logopeda (terapeuta del habla y el lenguaje)".
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -95,4 +103,6 @@ Checked the diff (def2426): title "Ms Rachel, vidéos sensorielles : bon pour b�
 | Second safety      | pass    | ca4f9fdca6c1fe81 | safety2-a       | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
 | Language fr        | pass    | 04e8cf1c3f617590 | language-fr-1   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-3 | 2026-12-11 |
+| Language es        | pass    | cd1ece0a008d4482 | language-es-3   | 2026-12-11 |
 | Advisor            | pass    | ca4f9fdca6c1fe81 | advisor         | 2026-12-11 |
