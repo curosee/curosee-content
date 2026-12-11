@@ -47,7 +47,7 @@ It is not always a stranger. In a survey of about 11,000 children aged 12-17 in 
 
 - **Go to the police or a child-protection service today.**[^1] Never message, warn or confront the person, even a coach, a teacher, a relative or a family friend.
 - **Keep everything:** chats, accounts, records of gifts. With a stranger, block but don't delete. With someone your child knows, don't block until you have asked the police or child protection.
-- **If there are threats or pictures,** say "This is not your fault" and ask how your child is coping. Then ask directly: "Are you thinking about killing yourself?" If they mention hurting themselves or not wanting to be alive, get help today and stay with them. Don't pay or send anything more. The next steps: [when your child is threatened online](/articles/child-cyberbullied-what-to-do).
+- **If there are threats or pictures,** say "This is not your fault" and ask how your child is coping. Then ask directly: "Are you thinking about killing yourself?" If they mention hurting themselves or not wanting to be alive, get help today and stay with them. Don't pay or send anything more. The next steps: [when someone threatens to share pictures of your child](/articles/child-blackmailed-online).
 - **If the person is in your family or home,** or honour is at stake, don't rely only on relatives, the police or the school. Tell a doctor, a child-protection service, or a free helpline at [Find A Helpline](https://findahelpline.com).
 
 ## When the talk goes differently
