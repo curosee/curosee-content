@@ -1,7 +1,7 @@
 ---
 translationKey: partner-always-on-phone
-title: My partner is always on the phone around our family
-description: Husband, wife or partner always on the phone? Don't ask for less phone. Ask for one phone-free moment tonight. Here are three lines that help you say it.
+title: "My partner is always on the phone: how to bring it up"
+description: "Husband, wife or partner always on the phone? Check that it's safe to bring up, then ask once for one moment together without phones, and let them say no."
 date: "2026-12-11"
 updated: "2026-12-11"
 author: curosee-team
@@ -15,72 +15,76 @@ draft: true
 draftReason: New article, being checked
 ---
 
-You're telling a story. "Mm-hm," says your partner, to the phone. Don't ask for less phone: that is an argument about everything, and it has no end. Ask for one phone-free moment, tonight. "When the children are asleep, can I have ten minutes of you?" Then tell the story again, from the beginning.
+You're telling a story. "Mm-hm," says your partner, to the phone. What helps is one small question, asked kindly: a moment together without phones, which they are free to refuse. That is for a partner you feel safe with. If you are afraid of how yours would react, start with the next section.
 
-## First, are you afraid of them?
+## Before you say anything
 
-Some people can't say that line safely. Does your partner check your phone, hide it or forbid it? Do you change what you do because you fear how they will react? Then this isn't a phone problem, and it isn't your fault. Skip the three lines and go straight to "When to get help" below.
+If your partner reads your messages, tracks where you are, hides or forbids your phone, or keeps you from people you love, this isn't a phone problem. The same is true if you have changed what you do because you fear their reaction. It isn't your fault. Don't raise it with them. Go to [When to get help](#when-to-get-help), and read it on a phone or computer they can't see, such as a friend's or a library's. The pages you visit can be traced.[^1]
 
-## Three lines, said once
+## The question, when it's safe to ask
 
-Wait for a calm minute when they have already looked up. Not in front of the children.
+1. **Count your own first.** For one day, make a pencil mark each time you pick up your phone beside them. That gives you an opening: "I counted mine today. It was a lot."
+2. **Ask for company.** Wait until they have looked up, away from the children. "I miss talking to you. Would you like ten minutes later, just us, no phones? No is fine."
+3. **Put your own phone away.** What happens to theirs is their choice.
+4. **Say you enjoyed it.** "That was nice."
 
-1. **Ask for something small.** "I miss talking to you. Can I have ten minutes tonight?" You're asking for company, which is easier to hear than a complaint.
-2. **Put yours in too.** "Both phones in the kitchen, mine first." If one of you is on call or caring for someone, turn that ringer up and leave the door open.
-3. **Say thank you, and ask for tomorrow.** "That was nice. Same time?"
+We'd leave out "always" and "never": they turn an invitation into an accusation.
 
-Leave out "always" and "never". The answer to "you're always on that thing" is "no, I'm not", and there goes the evening.
+**No is an answer.** It's their phone. Nobody has to hand one over, switch it off or say who is on it. Anyone who needs theirs to reach work, family or a friend keeps it, and doesn't have to explain.
 
-Once ten minutes feels easy, stretch it into a ritual. The phones sleep in the kitchen from dinner to bedtime, both of them, every night you can. The children gain too: here is [what they see when we look down](/articles/parents-phone-habits).
+If you both liked it, it can become a habit: the same tea, the same step, on any evening you both want to. Your children notice too: here is [what they see when we look down](/articles/parents-phone-habits).
 
-## Why tonight matters more than the total
+## Why we'd start with one evening
 
-For two weeks, 173 couples kept a daily record. On the days when they felt technology had cut in more than usual, they felt worse about their relationship and saw more conflict over screens. That held for men and women alike.[^1]
-
-Pool 52 studies from many countries, China and Germany among them, and the same link appears.[^2] It isn't proof. Most of them asked people just once, so a phone may spoil the evening, or a spoiled evening may send someone to the phone.
-
-Either way, one evening is a size you can do something about.
+For two weeks, 173 couples kept a daily record. On the days when they felt technology had cut in more than usual, they felt worse about their relationship and saw more conflict over it. That held for men and women alike.[^2] A review that pooled 52 studies finds the same link, though most asked people only once, so nobody knows which came first.[^3]
 
 ## What if it's me?
 
-It might be, a little. A team at Southampton, in England, asked 196 people living with a partner what they did when that partner was on the phone. Often they picked up their own, more out of boredom than revenge.[^3] Two bored people, one sofa.
+A team at Southampton, in England, asked 196 people, most of them women, what they did when their partner was on the phone. Mostly they let it go. Next came picking up their own, far more out of boredom than revenge.[^4] Your pencil marks will show whether you do it too.
 
-So tomorrow, count. Each time you reach for your phone because theirs is out, make a mark on a scrap of paper. Show your partner the number. It's a kinder opening than any of our three lines. When you do need the phone, say so: "I'm answering my sister. Two minutes."
+There is a harder side to this question. If you have searched your partner's phone, hidden it, or frightened them over it, leave this page's advice alone. That can be control, and it is yours to stop. A doctor or a [helpline](https://findahelpline.com) can help you.
 
-## When the answer is no
+If it's only nerves, the first module of our course [Words That Open Doors](/courses/words-that-open-doors) is free. It helps you prepare for a hard conversation.
 
-- **"It's for work."** Believe it, and ask which calls can't wait. Those ring out loud. The rest sleep until nine.
-- **"You're worse than me."** "Maybe. Shall we both try?"
-- **They agree, then forget.** Say nothing that night. Ask again on another good day. Don't hide the phone, look through it or ask for the code. You wanted company, and an inspection isn't company.
-- **Weeks of no.** Put the phone out of the conversation and ask, "Are you all right?" Some people scroll because they're worn out, lonely or low. If it goes on, a doctor can help. So can a couples' counsellor, if you both feel safe.
+## When it doesn't go well
 
-Not sure you can say it calmly? The first module of our course [Words That Open Doors](/courses/words-that-open-doors) is free, and it's about exactly that.
+- **They say no.** Leave it there. You don't need to know why.
+- **They say it's work.** Believe them.
+- **They say you're worse.** "Maybe. I'm counting."
+- **They say yes, then forget.** Let that evening go by without a comment.
+- **Weeks pass and you feel alone in it.** Leave the phone out and ask, "Are you all right?" Heavy scrolling sometimes goes with feeling lonely or low.[^3] A doctor can help, and so can a couples' counsellor if you both feel safe. If your partner talks about dying or not wanting to be alive, get help today and don't leave them alone. If you are afraid of them, keep away and call your local emergency number instead.
 
 ## Try this offline
 
-**The end of the story** (10 minutes, two grown-ups, something warm to drink)
+**The end of the story** (10 minutes, two grown-ups who both want to, something warm to drink)
 
-1. Leave both phones in another room and sit side by side.
-2. One of you finishes a story that was cut short this week. Good news counts double.
-3. The listener may say only one thing: "And then?"
-4. Swap.
+1. Sit side by side, facing a window. Your own phone stays in another room. Theirs is up to them.
+2. One of you finishes a story that was cut short this week.
+3. The other may say only one thing: "And then?"
+4. Swap. Either of you can stop at any time.
 
-Why good news? In a study of 141 couples with a ten-month-old, both felt closer on the days when the mother had shared some.[^4]
+In a study of 141 couples with a ten-month-old, both felt closer on the days when the mother had shared some good news.[^5]
 
 ## When to get help
 
-A partner who checks your phone, hides it, forbids it, follows where you are or frightens you is controlling you. The NHS lists more signs in plain words.[^5] Don't confront them first. You don't need proof, or their agreement, to ask for help. Use a phone or computer they can't see, such as a friend's or a library's.
+If your partner looks at your phone, read this on one they can't see, such as a friend's or a library's.[^1]
 
-If someone is in immediate danger, call your local emergency number now. Look for a free helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go to a doctor, a hospital or an adult you trust. If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them.
+A partner who reads your messages, tracks where you are, keeps you from family or friends, or frightens you may be abusing you.[^6] We'd say the same of one who hides or forbids your phone. Don't confront them, and don't tell them you are asking for help or thinking of leaving. Plan that with a helpline. If the children are frightened or hurt, say so when you ask. You don't have to wait for an emergency.[^6]
+
+If someone is in immediate danger, call your local emergency number now. Look for a free helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go to a doctor, a hospital or an adult you trust.
+
+If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them.
 
 This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.
 
-[^1]: McDaniel BT, Drouin M (2019). Daily technology interruptions and emotional and relational well-being. *Computers in Human Behavior*, 99, 1-8. https://doi.org/10.1016/j.chb.2019.04.027
+[^1]: Queensland Government, Australia (2026). How can I safely use technology? https://www.qld.gov.au/community/getting-support-health-social-issue/support-victims-abuse/domestic-family-violence/how-can-i-stay-safe/how-can-i-safely-use-technology
 
-[^2]: Ni N, Ahrari S, Zaremohzzabieh Z, Zarean M, Roslan S (2025). A meta-analytic study of partner phubbing and its antecedents and consequences. *Frontiers in Psychology*, 16, 1561159. https://doi.org/10.3389/fpsyg.2025.1561159
+[^2]: McDaniel BT, Drouin M (2019). Daily technology interruptions and emotional and relational well-being. *Computers in Human Behavior*, 99, 1-8. https://doi.org/10.1016/j.chb.2019.04.027
 
-[^3]: Carnelley KB, Hart CM, Vowels LM, Thomas TT (2026). Attachment, perceived partner phubbing, and retaliation: a daily diary study. *Journal of Personality*, 94(3), 431-445. https://doi.org/10.1111/jopy.70012
+[^3]: Ni N, Ahrari S, Zaremohzzabieh Z, Zarean M, Roslan S (2025). A meta-analytic study of partner phubbing and its antecedents and consequences. *Frontiers in Psychology*, 16, 1561159. https://doi.org/10.3389/fpsyg.2025.1561159
 
-[^4]: Le Y, Fredman SJ, Marshall AD, Chow SM, McDaniel BT, Laurenceau JP, Feinberg ME (2022). Relational impacts of capitalization in early parenthood. *Journal of Family Psychology*, 36(1), 69-79. https://doi.org/10.1037/fam0000847
+[^4]: Carnelley KB, Hart CM, Vowels LM, Thomas TT (2026). Attachment, perceived partner phubbing, and retaliation: a daily diary study. *Journal of Personality*, 94(3), 431-445. https://doi.org/10.1111/jopy.70012
 
-[^5]: NHS. Getting help for domestic violence and abuse. https://www.nhs.uk/live-well/getting-help-for-domestic-violence/
+[^5]: Le Y, Fredman SJ, Marshall AD, Chow SM, McDaniel BT, Laurenceau JP, Feinberg ME (2022). Relational impacts of capitalization in early parenthood. *Journal of Family Psychology*, 36(1), 69-79. https://doi.org/10.1037/fam0000847
+
+[^6]: NHS (2026). Domestic violence and abuse. https://www.nhs.uk/live-well/getting-help-for-domestic-violence/
