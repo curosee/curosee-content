@@ -17,6 +17,10 @@
 
 | Source | What was read | Supports |
 | --- | --- | --- |
+| [Ajel](https://ajel.sa/guide/ramadan/ramadan-date), in Arabic | page (Umm al-Qura calendar: Monday 8 February 2027; Sunday 7 if the moon is seen on the 6th) | "in 2027 Ramadan is expected around 8 February; the moon decides" |
+| [Saudi Ministry of Health, نوم الطلاب](https://www.moh.gov.sa/HealthAwareness/EducationalContent/Miscellaneous/Pages/024.aspx), in Arabic | page (modified 27 Dhu al-Hijja 1447) | "9 to 12 hours of sleep at ages 6 to 12, and 8 to 10 hours for teenagers" (the page says 13 to 18) |
+| [Saudi Ministry of Health, صيام الأطفال](https://www.moh.gov.sa/awarenessplateform/SeasonalAndFestivalHealth/Educational-Content/Pages/Children-Fasting.aspx), in Arabic | page (modified 25 Sha'ban 1446) | "keep the same bedtime every day and not to stay up with the television". The page also gives advice on children fasting: left out, as the brief asks |
+| Our own sheet (`/print/sticker-chart-30`) | its template in the app | "The sheet is headed 'Our screen-free challenge'"; numbers, not dates. The 30-day sheet has no writing lines |
 
 ## Problems
 
@@ -24,7 +28,7 @@
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
-| Writer | | | | |
+| Writer | written | | writer-1 | 2026-12-11 |
 | Sources | pending | | | |
 | Quality and safety | pending | | | |
 | Translator ar | | | | |
