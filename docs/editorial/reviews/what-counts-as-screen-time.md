@@ -73,12 +73,13 @@
 - Sources, round 1: KEEP, opened and right: WHO 2019 (under five, the three examples); Sweden on schoolwork and disability aids; audiobooks (page 94, "livres audio"); "very imperfect" and why; the AAP sentence; every line on our calculator. Plain as our view once the sentence above the table is fixed: school tablet, e-reader, music, dancing game, map, speaker.
   - writer-2: Nothing to do.
 - Safety/quality, round 2: Both SAFETY problems are fixed: "From age five", "a film you're happy for them to see", and the commission's advice before three and six. The rule now agrees with its table. For the advisor, doesn't block: until `screen-time-by-age` is published, "the advice is about hours too" is plain text and gives no numbers. Publish that one first, or at the same time.
+- Sources, round 2: All round 1 problems are fixed; every new sentence opened and right. WHO (2020): the writer is right that the cited page doesn't show the words, and screen-time.yml is right that the guideline says them. The authors' summary of it does, in free full text ([Bull et al. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/), read through Europe PMC): "particularly the amount of recreational screen time", meaning screens "for purposes other than those related to school or work", with no number for lack of evidence. Our sentence stands. If the text is touched again, add that link to footnote 2: it also backs homework, and its "sedentary" leaves out active games, which backs the dancing row.
 
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | | | writer-2 | 2026-12-11 |
-| Sources | fail: the description has no source and contradicts the table, and footnotes make our own verdicts look official | 95850162a350ac7b | sources-2 | 2026-12-11 |
+| Sources | pass | 3bf5e1717704abcb | sources-2 | 2026-12-11 |
 | Quality and safety | pass | 3bf5e1717704abcb | safety-2 | 2026-12-11 |
 | Advisor | pending | | | |
