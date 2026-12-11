@@ -17,13 +17,13 @@ How a CuroSee article thinks and sounds. For writers, checkers and translators. 
 
 ## Five formats
 
-| Format (`plan.csv`) | Use for | Words | Shape |
-| --- | --- | --- | --- |
-| `main-guide` | The main page of a topic | 1,200-1,800 | Opening, `## Key takeaways` (3-5 full sentences), sections that each answer one thing and link to the article that goes deeper |
-| `straight-answer` | "Is X safe?", "Is it OK if...?" | 400-700 | Yes, no or "yes, if" in the first lines. Then the conditions, then what to do |
-| `how-to` | Set up, fix or agree something | 400-800 | Numbered steps with words to say, then what to do when it doesn't work |
-| `research` | A contested claim | 700-1,000 | The claim as people hear it, our verdict, who was studied, what it doesn't show, what to do meanwhile |
-| `kit` | A printable or challenge | 300-600 | The link first, then how to use it, then what to do on the day it flops |
+| Format (`plan.csv`) | Use for                         | Words       | Shape                                                                                                                          |
+| ------------------- | ------------------------------- | ----------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| `main-guide`        | The main page of a topic        | 1,200-1,800 | Opening, `## Key takeaways` (3-5 full sentences), sections that each answer one thing and link to the article that goes deeper |
+| `straight-answer`   | "Is X safe?", "Is it OK if...?" | 400-700     | Yes, no or "yes, if" in the first lines. Then the conditions, then what to do                                                  |
+| `how-to`            | Set up, fix or agree something  | 400-800     | Numbered steps with words to say, then what to do when it doesn't work                                                         |
+| `research`          | A contested claim               | 700-1,000   | The claim as people hear it, our verdict, who was studied, what it doesn't show, what to do meanwhile                          |
+| `kit`               | A printable or challenge        | 300-600     | The link first, then how to use it, then what to do on the day it flops                                                        |
 
 Words are counted without the sources. `content:check` warns beyond 15%.
 
@@ -61,27 +61,27 @@ One study, who was in it, both explanations, our view. No "research suggests".
 
 ### Headings
 
-*My toddler won't eat without a screen*
+_My toddler won't eat without a screen_
 
-| Before: the old mould | After: only fits this article |
-| --- | --- |
-| Key takeaways | Tonight, change one thing |
+| Before: the old mould                      | After: only fits this article            |
+| ------------------------------------------ | ---------------------------------------- |
+| Key takeaways                              | Tonight, change one thing                |
 | Why do toddlers want screens at mealtimes? | Days 2 to 7: the screen leaves the table |
-| What does the research say? | Three peas is a good dinner |
-| How can parents reduce screens at meals? | Grandma still puts the cartoon on |
-| Frequently asked questions | When to get help |
+| What does the research say?                | Three peas is a good dinner              |
+| How can parents reduce screens at meals?   | Grandma still puts the cartoon on        |
+| Frequently asked questions                 | When to get help                         |
 
 Test each heading: could it sit in another article unchanged? Then rewrite it. A question is fine when it is what the parent would type.
 
 ## How to say what we know
 
-| What the source is | What we write |
-| --- | --- |
-| A trial that compared groups | "helped", "reduced", with who and how much |
-| A study that only found a link | "was linked with", with who. Never "causes", "leads to", "harms" |
-| A handful of people | The number: "in a study of 30 people" |
-| Official advice | The body and the year: "WHO (2019) advises". Never "experts agree" |
-| Nothing | Say it as our own view ("We'd try...") or cut it. Never "many families find" |
+| What the source is             | What we write                                                                |
+| ------------------------------ | ---------------------------------------------------------------------------- |
+| A trial that compared groups   | "helped", "reduced", with who and how much                                   |
+| A study that only found a link | "was linked with", with who. Never "causes", "leads to", "harms"             |
+| A handful of people            | The number: "in a study of 30 people"                                        |
+| Official advice                | The body and the year: "WHO (2019) advises". Never "experts agree"           |
+| Nothing                        | Say it as our own view ("We'd try...") or cut it. Never "many families find" |
 
 - **Reassurance is a claim too.** "Very unlikely to harm" needs a source like any number.
 - **"No evidence that..."** needs a review that looked for it.
@@ -91,50 +91,59 @@ Test each heading: could it sit in another article unchanged? Then rewrite it. A
 
 Plain words, for a 12-year-old reader. Sentences under 20 words on average, one idea per paragraph, every technical word explained where it appears. No jokes or idioms that won't survive translation. No emojis. "You" and "your child".
 
-| Never | Instead |
-| --- | --- |
-| The dangers of screens | What screens do, and what helps |
-| Your child is addicted | Your child finds it hard to stop |
-| Bad, lazy, zombie, screen addict | Describe what happens, label nobody |
-| Detox will reset their dopamine | A break can help you see what the screen was doing |
-| In this article we will... | The answer |
-| It is important to remember that | Cut |
+| Never                            | Instead                                            |
+| -------------------------------- | -------------------------------------------------- |
+| The dangers of screens           | What screens do, and what helps                    |
+| Your child is addicted           | Your child finds it hard to stop                   |
+| Bad, lazy, zombie, screen addict | Describe what happens, label nobody                |
+| Detox will reset their dopamine  | A break can help you see what the screen was doing |
+| In this article we will...       | The answer                                         |
+| It is important to remember that | Cut                                                |
 
 "Addiction" is allowed when it is the reader's own question or a source's word. "Gaming disorder" is a medical diagnosis: name it, never apply it. No app or product is recommended by brand; examples are named as examples.
 
 **Never:** an invented person, quote, source or expert; a diagnosis; medicine or supplement advice; a help-line number; a claim that a person or an expert reviewed the text.
 
+**Tics the pilot wave kept falling into.** Each one is fine once; as a habit it makes ten articles sound like one.
+
+| Tic                                                    | Instead                                  |
+| ------------------------------------------------------ | ---------------------------------------- |
+| Paragraphs that open "Don't X. Do Y."                  | Say what to do, and why, in one sentence |
+| A punchline as the last line of a section              | End on the step, or the reason           |
+| A question the text answers itself ("Why? Because...") | The answer, straight                     |
+| "We'd..." in every section                             | Our view once or twice, where it matters |
+
 ## What only CuroSee has
 
 Link to the thing itself: `content:check` accepts only these. All of it is free, without an account (in a course, the first module).
 
-| For | Link |
-| --- | --- |
-| Sticker chart, 7, 14 or 30 days; sheet of stickers | `/print/sticker-chart-7`, `/print/sticker-chart-14`, `/print/sticker-chart-30`; `/print/sticker-sheet` |
-| Blank bedtime chart; blank family agreement | `/print/bedtime-chart-blank`; `/print/family-agreement-blank` |
-| Screen-free week chart | `/printables/screen-free-week` |
-| Pocket cards | `/printables/` + `calm-limit-setter`, `conflict-de-escalation`, `connection-first`, `conversation-starters`, `micro-alternatives`, `urge-surfing` |
-| Activity cards by age | `/printables/activity-cards-` + `ages-0-2`, `ages-3-5`, `ages-6-9`, `ages-10-12`, `teens`, `together` |
-| Activity finder | `/printables/activities` |
-| Tools | `/tools/` + `screen-time`, `media-plan`, `sleep-risk-calculator`, `family-scheduler`, `detox-challenge`, `content-recommender` |
-| Courses | `/courses/<slug>`, as in `plan.csv` |
+| For                                                | Link                                                                                                                                              |
+| -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Sticker chart, 7, 14 or 30 days; sheet of stickers | `/print/sticker-chart-7`, `/print/sticker-chart-14`, `/print/sticker-chart-30`; `/print/sticker-sheet`                                            |
+| Blank bedtime chart; blank family agreement        | `/print/bedtime-chart-blank`; `/print/family-agreement-blank`                                                                                     |
+| Screen-free week chart                             | `/printables/screen-free-week`                                                                                                                    |
+| Pocket cards                                       | `/printables/` + `calm-limit-setter`, `conflict-de-escalation`, `connection-first`, `conversation-starters`, `micro-alternatives`, `urge-surfing` |
+| Activity cards by age                              | `/printables/activity-cards-` + `ages-0-2`, `ages-3-5`, `ages-6-9`, `ages-10-12`, `teens`, `together`                                             |
+| Activity finder                                    | `/printables/activities`                                                                                                                          |
+| Tools                                              | `/tools/` + `screen-time`, `media-plan`, `sleep-risk-calculator`, `family-scheduler`, `detox-challenge`, `content-recommender`                    |
+| Courses                                            | `/courses/<slug>`, as in `plan.csv`                                                                                                               |
 
 Name no other printable: if it isn't here, it doesn't exist. (Adding one? Here and in `ASSET_PAGES`, `scripts/lib/config.mjs`.) Never write "coming soon".
 
 ## One idea, one home
 
-| The tip | Its home |
-| --- | --- |
-| How much is too much | `/articles/screen-time-by-age` |
-| Switching off without a scene | `/articles/screen-time-tantrums` |
-| Phones at the table | `/articles/screens-at-the-dinner-table` |
-| Charging outside the bedroom | `/articles/phones-out-of-the-bedroom` |
-| Making family rules | `/articles/family-screen-rules` |
-| Monitoring and trust | `/articles/parental-controls-and-trust` |
-| Talking without arguing | `/articles/talk-about-screens-without-fighting` |
-| "I'm bored" | `/articles/bored-kids-without-screens` |
-| Parents' own phones | `/articles/parents-phone-habits` |
-| When it has become a problem | `/articles/is-my-child-addicted-to-screens` |
-| Sexual images, blackmail | `/articles/child-blackmailed-online` |
+| The tip                       | Its home                                        |
+| ----------------------------- | ----------------------------------------------- |
+| How much is too much          | `/articles/screen-time-by-age`                  |
+| Switching off without a scene | `/articles/screen-time-tantrums`                |
+| Phones at the table           | `/articles/screens-at-the-dinner-table`         |
+| Charging outside the bedroom  | `/articles/phones-out-of-the-bedroom`           |
+| Making family rules           | `/articles/family-screen-rules`                 |
+| Monitoring and trust          | `/articles/parental-controls-and-trust`         |
+| Talking without arguing       | `/articles/talk-about-screens-without-fighting` |
+| "I'm bored"                   | `/articles/bored-kids-without-screens`          |
+| Parents' own phones           | `/articles/parents-phone-habits`                |
+| When it has become a problem  | `/articles/is-my-child-addicted-to-screens`     |
+| Sexual images, blackmail      | `/articles/child-blackmailed-online`            |
 
 Link only to what is published. A link to a draft shows as plain text.
