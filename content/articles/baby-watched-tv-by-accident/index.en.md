@@ -1,7 +1,7 @@
 ---
 translationKey: baby-watched-tv-by-accident
 title: "My baby watched TV by accident: should I worry?"
-description: "Your baby watched TV for an afternoon? The studies that find links counted hours a day for months. Switch it off, skip the guilt, and look at your usual week."
+description: "Your baby watched TV for an afternoon? The studies that find links asked about a usual day, in hours. Switch it off, skip the guilt, look at your usual week."
 date: "2026-12-11"
 updated: "2026-12-11"
 author: curosee-team
@@ -13,27 +13,27 @@ draft: true
 draftReason: New article, being checked
 ---
 
-Your four-month-old spent half an hour on Grandma's lap, facing the football, before you noticed. We wouldn't worry about one afternoon. The studies that link screens with how babies develop measured screens most days, for months, in hours a day. Switch it off when you notice, don't try to make up for it, and look at your usual week.
+Your four-month-old spent half an hour on Grandma's lap, facing the football, before you noticed. We wouldn't worry about one afternoon. The studies that find links asked parents about a usual day, counted in hours. Switch it off when you notice, don't try to make up for it, and look at your usual week.
 
-## Hours a day for months, not one afternoon
+## Hours on a usual day, not one afternoon
 
 What three recent studies and reports counted:
 
 | Study | Who | What was counted | What was found |
 | --- | --- | --- | --- |
-| England, 2026[^1] | About 6,900 babies aged 9 months | Minutes on a usual day, as parents estimated them | 72% had some screen time; those who did averaged 41 minutes a day. Daily book-sharing was the same with none, up to one hour or up to two hours. Fewer outings, songs, games and stories came above three hours a day, in 2% of babies |
+| England, 2026[^1] | About 6,900 babies aged 9 months | Minutes on a usual day, as parents estimated them | 72% had some screen time; those who did averaged 41 minutes a day. Daily book-sharing was the same with none, up to one hour or up to two hours, and dropped after that. Daily outings fell as screen time rose. Play and singing were least common above three hours a day (2% of babies) |
 | Japan, 2023[^2] | 7,097 children at age 1 | Hours on a usual day, in four bands from under 1 to 4 or more | A delay in communication at age 2 was more likely in each band above the lowest, and most likely at 4 hours or more |
 | UK expert panel, 2026[^3] | A review of the evidence for under-5s | Studies of screen use, birth to 5 | The harms it found came with long periods of screen use, fast or unsuitable content, or screens at bedtime and meals. Harms seem to grow faster past a certain amount |
 
 None of the three measured a single afternoon on a lap.
 
-These are links from parents' answers, not proof that screens caused anything, and they cannot predict one baby. The UK panel found little evidence about under-2s at all, so it chose caution for them.[^3]
+These are links from parents' answers, not proof that screens caused anything, and they cannot predict one baby. The UK panel found little evidence about under-2s, so it chose caution for them.[^3]
 
-## What to do now
+## Tonight, and at Grandma's next time
 
 1. **Switch it off when you notice,** or turn your baby to face you instead.
-2. **Leave the rest of the day as it was.** No extra reading or "catch-up" games: an ordinary evening with you is what your baby needs.
-3. **Look at the usual week.** WHO (2019) advises no screen time before age 1.[^4] That is the usual day you aim for, not a test one afternoon fails. Guidance by age, and help for the days you are running on empty, is in [our guide for ages 0 to 3](/articles/screens-babies-and-toddlers).
+2. **Leave the rest of the day as it was.** There is nothing to make up for: an ordinary evening with you is what your baby needs.
+3. **Look at the usual week.** WHO (2019) advises no screen time before age 1, and none for 1-year-olds either.[^4] That is the usual day you aim for, not a test one afternoon fails. Guidance by age, and help for the days you are running on empty, is in [our guide for ages 0 to 3](/articles/screens-babies-and-toddlers).
 4. **Ask Grandma once, kindly.** "Could the TV go off while the baby's on your lap?" Then give her a job, such as a song she knows. What a TV left on does to talk and play is in [our article on background TV](/articles/background-tv-and-toddlers).
 
 If the TV is on at every visit, the adults may need one plan they all follow. The free first module of our course [Screen-Smart Families](/courses/screen-smart-families) walks you through writing one.
@@ -44,8 +44,8 @@ This answer is for one afternoon, or now and then. If a screen is on for hours m
 
 **The house tour** (5 minutes, 0 to 12 months, nothing needed)
 
-1. Carry your baby around one room and stop at three things: a window, a plant, a coat.
-2. Name each one in a few words: "Window. Look, a bird." Let your baby look, and touch it if it is safe. Keep anything small enough to swallow out of reach.
+1. Carry your baby around one room and stop at three things: a closed window, a picture on the wall, a mirror.
+2. Name each one in a few words: "Window. Look, a bird." Let your baby look, and pat it with an open hand while you hold them. Keep anything small enough to swallow out of reach.
 3. Wait for a sound from your baby, then answer it as if it were part of the chat.
 
 ## When to get help
@@ -55,7 +55,7 @@ The US health agency CDC says not to wait: if your baby misses milestones, loses
 See a doctor or health visitor soon if your baby:
 
 - doesn't react to voices or sounds;
-- has stopped babbling, or makes few different sounds (by 9 months, the CDC expects many different sounds, like "mamamama");[^5]
+- has stopped babbling, or makes few different sounds (by 9 months, most babies make different sounds like "mamamama", the CDC says);[^5]
 - rarely looks at faces, or doesn't look when you call their name;
 - has lost something they could do before.
 
