@@ -11,7 +11,7 @@ imageAlt: Un adolescente sostiene un teléfono que muestra iconos de apps, con u
 imageCredit: Arpad Czapp / Unsplash
 faq:
   - q: ¿Los amigos en línea son amigos de verdad?
-    a: "Pueden serlo. Muchos adolescentes tienen amigos a los que conocen sobre todo en línea, por juegos, aficiones o comunidades, y esas amistades pueden ser un apoyo. Pregunta por ellos como lo harías por cualquier amigo. Acuerden unas normas básicas de seguridad: nada de datos personales ni fotos para personas que no conocen en persona, y cualquier encuentro cara a cara solo con tu conocimiento, en un lugar público y con un adulto cerca."
+    a: "Pueden serlo. Muchos adolescentes tienen amigos a los que conocen sobre todo en línea, por juegos, aficiones o comunidades, y esas amistades pueden ser un apoyo. Pregunta por ellos como lo harías por cualquier amigo. Acuerden unas normas básicas de seguridad: nada de datos personales ni fotos para personas que no conocen en persona, y un primer encuentro solo si tú lo sabes, en un lugar público y contigo o con otro adulto de confianza presente. Un amigo que pide secretos, fotos íntimas o dinero es motivo para pedir ayuda."
   - q: Mi hijo adolescente es tímido. ¿Las redes sociales le hacen bien o mal?
     a: "Pueden ser una forma suave de empezar. A algunos adolescentes tímidos les resulta más fácil iniciar una conversación por mensaje y luego se sienten más seguros en persona. Observa si el contacto en línea lleva a más conexión o la sustituye. Anima pequeños pasos fuera de línea, como invitar a un amigo a hacer algo que les guste a los dos."
   - q: ¿Debo seguir a mi hijo adolescente en redes sociales?
@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 4c9911d9fb8accbb
+  sourceHash: 501ff04e3cce11de
 draft: false
 aliases:
   - /articles/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents
@@ -30,13 +30,13 @@ legacy:
   wpUrl: https://cms.curosee.com/articles/screen-exposure/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents/
 ---
 
-Las redes sociales pueden ser buenas y malas para las amistades adolescentes. Depende de quién las usa, qué hace en ellas y cuándo. Ayudan a muchos adolescentes a mantener el contacto y encontrar apoyo, sobre todo a quienes se sienten diferentes. También pueden traer comparación, exclusión y menos sueño. Hablar con tu hijo ayuda más que prohibirlas o ignorarlas.[^1][^2]
+Las redes sociales pueden ser buenas y malas para las amistades adolescentes. Depende de quién las usa, qué hace en ellas y cuándo. Ayudan a muchos adolescentes a mantener el contacto y encontrar apoyo, sobre todo a quienes se sienten diferentes. También pueden traer comparación, exclusión y menos sueño.[^1][^2] Nosotros empezaríamos por hablar con tu hijo, en lugar de prohibirlas o ignorarlas.
 
 ## Lo esencial
 
 - La Asociación Estadounidense de Psicología (APA, 2023) afirma que las redes sociales no son en sí buenas ni malas para los jóvenes; sus efectos dependen del adolescente y de su situación.[^1]
-- Las Academias Nacionales de Estados Unidos (2024) no encontraron pruebas suficientes de que las redes sociales cambien la salud de los adolescentes a nivel de población, y señalaron beneficios reales, como el apoyo a adolescentes que se sienten solos.[^2]
-- El Surgeon General de Estados Unidos, la máxima autoridad de salud pública del país, advirtió en 2023 que las redes sociales pueden ayudar a algunos jóvenes, pero también conllevan un riesgo serio de daño.[^3]
+- Las Academias Nacionales de Estados Unidos (2024) no encontraron pruebas suficientes de que las redes sociales cambien la salud de los adolescentes a nivel de población, y señalaron beneficios reales, como el contacto con amigos y familia, y el apoyo en momentos difíciles.[^2]
+- El Surgeon General de Estados Unidos, la máxima autoridad de salud pública del país, advirtió en 2023 que las redes sociales pueden ayudar a algunos jóvenes, pero también conllevan un riesgo real de daño.[^3]
 - Un gran estudio británico encontró que la relación entre redes sociales y satisfacción con la vida cambia con la edad, y es distinta en chicas y chicos.[^4]
 - El tiempo con amigos fuera de línea sigue importando, y los padres pueden hacerle sitio.
 
@@ -52,7 +52,7 @@ Las Academias Nacionales (2024) concluyeron que no hay pruebas suficientes para 
 
 ## ¿Cómo pueden ayudar las redes sociales a las amistades?
 
-- **Mantener el contacto.** Permiten que las amistades sigan tras una mudanza, un cambio de colegio o entre países, y conectan a los adolescentes con familia lejana.[^2]
+- **Mantener el contacto.** Conectan a los adolescentes con sus amigos y su familia.[^2] Pueden ayudar a que una amistad sobreviva a una mudanza o a un cambio de colegio.
 - **Encontrar apoyo.** Las Academias Nacionales señalan que los jóvenes que viven un duelo, una enfermedad grave o problemas de salud mental pueden encontrar en línea un apoyo que no tienen fuera de ella. Los adolescentes LGBTQ+ pueden encontrar ayuda o comunidad.[^2]
 - **Intereses compartidos.** Un adolescente al que le encanta una afición poco común puede encontrar a otros que la comparten, y eso refuerza la confianza.
 
@@ -64,7 +64,7 @@ Las Academias Nacionales (2024) concluyeron que no hay pruebas suficientes para 
 
 Un gran estudio británico siguió a más de 17 000 jóvenes de 10 a 21 años. A ciertas edades, un mayor uso de redes sociales predecía una menor satisfacción con la vida un año después: hacia los 11-13 años en las chicas y los 14-15 en los chicos, y de nuevo hacia los 19 en ambos. También funcionaba al revés: una menor satisfacción con la vida predecía más uso de redes después.[^4] Estos resultados se basan en lo que los propios jóvenes contaron y muestran patrones, no una causa segura.
 
-Muchas familias notan que la presión por estar al día puede ser intensa, una sensación a menudo llamada FOMO (miedo a perderse algo). Nuestro artículo sobre [redes sociales y estrés](/articles/help-teens-with-fomo) lo trata con más detalle.
+Algunos adolescentes sienten una fuerte presión por estar al día, a menudo llamada FOMO (miedo a perderse algo). Nuestro artículo sobre [redes sociales y estrés](/articles/help-teens-with-fomo) lo trata con más detalle.
 
 ## ¿Chatear es mejor que desplazarse sin más?
 
@@ -84,7 +84,7 @@ Elige un momento tranquilo, como un trayecto en coche o mientras cocinan juntos.
 4. "¿Ha pasado algo en línea que te haya molestado a ti o a algún amigo?"
 5. "¿Qué echarías de menos si te tomaras un descanso un fin de semana?"
 
-Si quieres profundizar, mira cómo [los estudiantes de secundaria usan las pantallas con sus amigos](/articles/middle-school-phone-rules).
+Para los adolescentes más jóvenes, lee nuestra guía sobre [las normas del móvil en secundaria](/articles/middle-school-phone-rules).
 
 ## ¿Cómo mantener anclas fuera de línea?
 
@@ -95,6 +95,20 @@ El tiempo con amigos fuera de línea no tiene que competir con el teléfono. Sol
 - Mantén algunos momentos en familia sin teléfono, como la cena, y haz tú lo mismo.
 - Respeta la privacidad de tu hijo, y acuerden juntos las normas de seguridad en lugar de revisar a escondidas.
 
+## Cuándo pedir ayuda
+
+**Si alguien amenaza a tu hijo en internet, o le pide imágenes sexuales o dinero, actúa hoy.** No es culpa suya. Quédate con él, pregúntale cómo lo está llevando, y pregúntale directamente si está pensando en hacerse daño. No pagues, no envíes nada más, no borres nada, y nunca captures, copies, reenvíes ni muestres a nadie una imagen sexual. Lee [qué hacer ahora](/articles/child-cyberbullied-what-to-do).
+
+Habla con el colegio, con un médico o con un psicólogo si tu hijo:
+
+- sufre exclusión o burlas una y otra vez, o una sola amenaza, en un chat de grupo o en el colegio;
+- deja de ver a sus amigos o ya no quiere ir al colegio;
+- parece muy triste, ansioso o retraído, o duerme o come mal.
+
+Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país. Busca una línea de ayuda gratuita en [Find A Helpline](https://findahelpline.com). Si no hay ninguna para tu país, acude a un médico, a un hospital o a un adulto de confianza.
+
+Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy y quédate con él.
+
 ## Prueba esto sin pantallas
 
 **Un amigo, un bol, 45 minutos.** A partir de 11 años. Necesitas algo de picar y una actividad: un juego de mesa, hornear, una pelota o un paseo.
@@ -104,13 +118,13 @@ El tiempo con amigos fuera de línea no tiene que competir con el teléfono. Sol
 3. Propón una actividad, luego da un paso atrás y deja que ellos lleven la iniciativa.
 4. Después, pregúntale a tu hijo qué le gustó, sin hacer ningún comentario sobre los teléfonos.
 
-Imprime las [tarjetas de conversación](/printables) para las cenas en familia o los viajes en coche.
+Imprime nuestras [ideas para empezar a conversar](/printables/conversation-starters) para las cenas en familia o los viajes en coche.
 
 *Este artículo es información general, no consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.*
 
 [^1]: American Psychological Association (2023). Health advisory on social media use in adolescence. https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use
 
-[^2]: National Academies of Sciences, Engineering, and Medicine (2024). Social Media and Adolescent Health. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396
+[^2]: National Academies of Sciences, Engineering, and Medicine (2024). Social Media and Adolescent Health. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396. Summary: https://www.nationalacademies.org/news/to-minimize-harms-and-maximize-benefits-of-social-media-to-adolescent-health-new-report-recommends-setting-industrywide-standards-new-protections-against-harassment
 
 [^3]: Office of the US Surgeon General (2023). Social Media and Youth Mental Health: The U.S. Surgeon General's Advisory. https://www.hhs.gov/sites/default/files/sg-youth-mental-health-social-media-advisory.pdf
 

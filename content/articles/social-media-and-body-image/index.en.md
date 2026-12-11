@@ -3,7 +3,7 @@ translationKey: social-media-and-body-image
 title: "Social media, body image and self-esteem: how to help your child"
 description: "Comparing yourself with edited pictures online can affect how children feel about their bodies. How it works, and simple ways to help girls and boys."
 date: "2023-08-02"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants/cover.webp
@@ -14,7 +14,7 @@ faq:
   - q: My child is obsessed with likes. What can I do?
     a: "Likes can feel like a score. Talk about it with curiosity, not judgment: \"What makes a post get likes? How do you feel when one doesn't?\" Some apps let you hide like counts, so try it together for a week. Help your child spend time on things that do not depend on approval, like a sport, an instrument or a craft."
   - q: Should I compliment my child's looks?
-    a: "An occasional \"you look nice\" is fine. Make most of your praise about who your child is and what they do: kindness, effort, humour, skills. This helps them value themselves for more than appearance. Try to avoid comments on body size or shape, including about your own body, because children listen to how adults talk about bodies."
+    a: "An occasional \"you look nice\" is fine, but leave looks out altogether if your child is unhappy with their body or their eating has changed. Make most of your praise about who your child is and what they do: kindness, effort, humour, skills. Try to avoid comments on body size or shape, including about your own body, because children listen to how adults talk about bodies."
 seo:
   title: "Social media and body image: how to help your child"
 sourceLocale: en
@@ -35,9 +35,10 @@ Social media can affect how children and teens feel about their bodies, mostly t
 
 - The American Psychological Association (APA, 2023) says social media is not inherently good or bad for young people, and advises limiting its use for comparing looks.[^1]
 - The US National Academies (2024) found there is not enough evidence to say social media causes changes in teen health across the population, but it can encourage unhealthy comparisons.[^2]
-- In a small Canadian trial, young people with emotional distress who cut their social media use by about half for three weeks felt better about their appearance.[^3]
-- Body worries are not only a girls' issue. Boys can struggle too, and the same steps help them.
+- In a small Canadian trial, university students aged 17 to 25 with emotional distress who cut their social media use by about half for three weeks felt better about their appearance.[^3]
+- Body worries are not only a girls' issue. Boys can struggle too, and you can try the same steps with them.
 - How your family talks about bodies at home is something you can change today.
+- If your child faints, or refuses all food or all drink, go to a hospital emergency department now. If they are losing weight fast or eating almost nothing, see a doctor the same day.
 
 ## How does comparison on social media work?
 
@@ -51,8 +52,8 @@ The effect depends on the child. A teen who follows friends, hobbies and funny a
 
 Many pictures online are edited, filtered, posed or taken many times before one is chosen. Some show products the person is paid to promote. Children need to know this, in plain words, from an early age.
 
-- Look at a few posts together and play "spot the edit": smooth skin, changed light, a perfect angle.
-- Try a filter on your own face together and talk about how different it looks.
+- Look at a few posts together and play "spot the edit": changed light, a tidied background, a perfect angle.
+- Show a filter on your own face or on a photo of an object. Skip both games if your child is already unhappy with how they look or their eating has changed.
 - Ask: "Who made this picture? Why did they post it? What do they want me to feel or buy?"
 
 ## How can you clean the feed together in 10 minutes?
@@ -65,6 +66,8 @@ Sit side by side and go through your child's feed with them, not for them. This 
 4. Use "not interested" on posts that push appearance, so the app shows fewer of them.
 5. If the app allows it, hide like counts for a week and see how it feels.
 
+If you come across posts about extreme dieting or self-harm, stay calm and do not blame your child. Ask gently how they are, and ask directly whether they are thinking of hurting themselves. If they are, or you are worried, get help today and stay with them. If not, still talk to a doctor soon. Then report the posts.
+
 Your teen stays in charge of their account. You are a helper, not an inspector. For more on balance, read our article on [social media and teen friendships](/articles/social-media-and-teen-friendships).
 
 ## What should you say, and not say, about bodies at home?
@@ -73,7 +76,7 @@ Children notice how adults talk about bodies, their own included. Home can be th
 
 **Helpful things to say:**
 
-- "Your body lets you run, climb, hug and dance."
+- "Your body deserves care and rest, whatever it looks like."
 - "I love how you kept going when that was hard."
 - "That picture has been edited. Real skin has texture."
 
@@ -83,34 +86,46 @@ Children notice how adults talk about bodies, their own included. Home can be th
 - Talking about foods as "good" or "bad" in a way that links them to how bodies look.
 - Teasing about looks, even as a joke, and comparing siblings.
 
+For help finding the words, see our course [Words That Open Doors](/courses/words-that-open-doors).
+
 ## When to get help
+
+**If your child faints, or refuses all food or all drink, go to a hospital emergency department now. If they are losing weight fast or eating almost nothing, see a doctor the same day.**[^4] Meanwhile, do not force-feed, threaten or punish your child over food.[^6]
+
+Eating problems can affect children of any size, girls and boys. You do not need to wait until a child looks thin.[^5]
 
 Talk to your doctor or a mental health professional soon if your child:
 
 - often speaks negatively about their body, or avoids being seen or photographed;
-- changes how they eat a lot, skips meals, or becomes secretive about food;
+- eats much less or much more than usual, skips meals, or becomes secretive about food;
 - exercises in a way that seems driven, or gets very upset when they miss it;
-- seems low, anxious or withdrawn for more than a couple of weeks.
+- seems low, anxious or withdrawn.
 
-If you are worried about your child's safety, act straight away. If someone is in immediate danger, call your local emergency number now. You can find a free, confidential helpline in your country at [Find A Helpline](https://findahelpline.com).
+If someone is in immediate danger, call your local emergency number now. Look for a free helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go to a doctor, a hospital or an adult you trust.
+
+If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them.
 
 Worries can also show up as stress or anxiety. Our [article on screens and anxiety](/articles/screens-anxiety-and-low-mood) and our article on [social media and stress](/articles/help-teens-with-fomo) can help.
 
 ## Try this offline
 
-**A strengths collage: "what my body lets me do".** For ages 8 and up. Takes about 20 minutes. You need paper, pens, and old magazines or printed photos of your own family.
+**A strengths collage.** For ages 8 and up. Takes about 20 minutes. You need paper and pens.
 
 1. Each person writes their name in the middle of a sheet.
-2. Around it, add words or drawings for things their body lets them do: swim, laugh, cook, play guitar, carry a little brother.
+2. Around it, add words or drawings for things they can do or enjoy: laugh, cook, draw, play guitar, tell stories. Choose what fits each person's body and abilities.
 3. Add a few strengths that have nothing to do with the body: kind, funny, curious, brave.
-4. Swap sheets and add one strength you see in each other.
-
-Print the [strengths card one-pager](/printables) and keep it somewhere your child will see it.
+4. Swap sheets and add one strength you see in each other. Keep the sheets somewhere everyone can see them.
 
 *This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.*
 
 [^1]: American Psychological Association (2023). Health advisory on social media use in adolescence. https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use
 
-[^2]: National Academies of Sciences, Engineering, and Medicine (2024). Social Media and Adolescent Health. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396
+[^2]: National Academies of Sciences, Engineering, and Medicine (2024). Social Media and Adolescent Health. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396. Summary: https://www.nationalacademies.org/news/to-minimize-harms-and-maximize-benefits-of-social-media-to-adolescent-health-new-report-recommends-setting-industrywide-standards-new-protections-against-harassment
 
 [^3]: Thai H, Davis CG, Mahboob W, Perry S, Adams A, Goldfield GS (2024). Reducing social media use improves appearance and weight esteem in youth with emotional distress. *Psychology of Popular Media*, 13(1), 162-169. https://doi.org/10.1037/ppm0000460. The trial included 220 university students aged 17 to 25, mostly women, over three weeks; the authors call it a proof of concept.
+
+[^4]: CHOC (Children's Health of Orange County). Eating disorders guide. https://health.choc.org/guide/eating-disorders/ and National Eating Disorders Collaboration (Australia). Understanding the warning signs. https://nedc.com.au/eating-disorders/early-intervention/understanding-the-warning-signs and Derbyshire Healthcare NHS Foundation Trust (UK). CAMHS eating disorders: parents and carers. https://www.derbyshirehealthcareft.nhs.uk/services/childrens-mental-health-services-camhs-derby-and-southern-derbyshire/eating-disorders/camhs-eating-disorders-self-referral-form-parents-and-carers
+
+[^5]: National Institute of Mental Health (US). Eating Disorders: What You Need to Know. https://www.nimh.nih.gov/health/publications/eating-disorders
+
+[^6]: Oxford Health NHS Foundation Trust (UK). Advice for parents and carers of young people with eating disorders. https://oxfordhealth.nhs.uk/camhs/carers/ed/

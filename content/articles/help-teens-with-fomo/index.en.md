@@ -3,18 +3,18 @@ translationKey: help-teens-with-fomo
 title: "FOMO and the pressure to stay connected: how to ease it"
 description: FOMO is the worry that others are having fun without you. Apps make it louder with streaks and alerts. A few settings and clear reply times can ease it.
 date: "2023-08-10"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
-category: research-findings
+category: screen-exposure
 image: /media/articles/stress-et-reseaux-sociaux-un-lien-complexe/phone-social-app-icons.webp
 imageAlt: A smartphone lies on a table, its screen showing the icons of several messaging and social media apps.
 faq:
   - q: Is it better to turn off notifications or delete the apps?
-    a: Start with notifications. Turning off alerts for everything except calls and messages from close family and friends often brings much of the relief, without cutting your teen off. If an app still leaves them feeling worse, try a break of a week or two and see how it feels. Let your teen choose; a decision they own is more likely to last.
+    a: "We would start with notifications. Turning off alerts for everything except calls and messages from close family and friends lowers the noise without cutting your teen off. If an app still leaves them feeling worse, try a break of a week or two and see how it feels. Let your teen choose: it is easier to keep to a decision they made themselves."
   - q: What should we do about streaks?
     a: "Streaks reward opening an app every day, so losing one can feel like letting a friend down. Talk about it openly: it is the app, not the friendship, that counts the days. Some friends agree to drop streaks together, or to pause them during holidays or exams. Your teen can also tell friends in advance that they will be offline for a while."
   - q: How can my teen tell friends they won't reply straight away?
-    a: "Keep it short and friendly, and make it about habits, not about the friends. For example: \"I'm putting my phone away in the evenings, so I'll reply in the morning. If it's urgent, call me.\" Many friends feel the same pressure and are relieved when someone says it first. Agreeing on reply times as a group can help everyone."
+    a: "Keep it short and friendly, and make it about habits, not about the friends. For example: \"I'm putting my phone away in the evenings, so I'll reply in the morning. If it's urgent, call me.\" Friends may feel the same pressure and be glad that someone says it first. You can also suggest agreeing on reply times as a group."
 sourceLocale: en
 translation:
   status: source
@@ -40,10 +40,10 @@ FOMO, or "fear of missing out", is the worry that others are having fun or makin
 ## Key takeaways
 
 - FOMO is a common feeling, not a disorder: it is the urge to stay connected so you do not miss out.
-- App features such as streaks, read receipts and badges are designed to bring people back, which can feed FOMO.
+- App features such as streaks, read receipts and badges reward checking often, which can feed FOMO.
 - Turning off most notifications is a simple first step that does not cut your teen off from friends.
-- Agreeing on reply times with friends takes away much of the pressure to answer at once.
-- Parents feel FOMO too, and showing your own offline habits helps more than lecturing.
+- Agreeing on reply times with friends can take away some of the pressure to answer at once.
+- Parents feel FOMO too, and showing your own offline habits may help more than a lecture.
 
 ## What is FOMO?
 
@@ -64,7 +64,7 @@ Seeing other people's best moments can also make your own life feel less excitin
 
 ## How can we turn down the noise?
 
-Five settings make a big difference, and most teens can change them in a few minutes:
+Try these five settings. Most take only a few minutes to change:
 
 1. **Notifications off** for everything except calls and messages from close family and friends.
 2. **Read receipts off** where the app allows it, so there is less pressure to reply instantly.
@@ -78,7 +78,7 @@ If your teen wants a challenge, our [detox challenge tool](/tools/detox-challeng
 
 ## How can friends agree on reply times?
 
-Much of the pressure comes from guessing what friends expect. Saying it out loud helps everyone. Your teen could suggest this to their group:
+Part of the pressure comes from guessing what friends expect. Saying it out loud can help. Your teen could suggest this to their group:
 
 > **Teen:** Can we agree that nobody has to reply after 9 at night? I keep feeling I have to answer straight away.
 >
@@ -86,7 +86,9 @@ Much of the pressure comes from guessing what friends expect. Saying it out loud
 >
 > **Teen:** So after 9 we just reply in the morning. If something's urgent, call.
 
-Many young people are relieved when someone says it first. If your teen finds it hard, help them practise what to say.
+If your teen finds it hard, help them practise what to say.
+
+One exception, at any hour: if a friend talks about hurting themselves, your teen should tell you or another adult straight away.
 
 ## Do parents feel FOMO too?
 
@@ -98,6 +100,20 @@ Yes. Work messages, family groups and the news can pull adults back to the phone
 
 If worry or low mood seems to go beyond FOMO, our article on [screens, anxiety and low mood](/articles/screens-anxiety-and-low-mood) explains what helps and when to get support. Our article on [screens and self-esteem](/articles/social-media-and-body-image) looks at comparison and confidence.
 
+## When to get help
+
+If your teen is being bullied or threatened online, read [what to do now](/articles/child-cyberbullied-what-to-do).
+
+Talk to a doctor or a psychologist if your teen:
+
+- often cannot sleep, or wakes at night, because of the phone;
+- panics or gets very angry whenever they cannot check it (ask gently whether someone is threatening them);
+- seems very sad, anxious or withdrawn, or drops friends, school or activities they enjoyed.
+
+If someone is in immediate danger, call your local emergency number now. Look for a free helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go to a doctor, a hospital or an adult you trust.
+
+If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them.
+
 ## Try this offline
 
 **The "JOMO hour"** (joy of missing out; 1 hour, ages 10 and up, you need nothing)
@@ -107,7 +123,7 @@ If worry or low mood seems to go beyond FOMO, our article on [screens, anxiety a
 3. Afterwards, share one thing you enjoyed and one thing you thought you would miss but did not.
 4. Decide together whether to make it a weekly habit.
 
-Printable: urge-surfing pocket cards, with short ways to ride out the urge to check, are coming soon to CuroSee's printables. Until then, write "Notice it, breathe, wait 10 minutes" on a sticky note by the charging spot.
+Print our [pocket card for riding out the urge to check](/printables/urge-surfing). Keep it by the charging spot.
 
 This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.
 

@@ -3,24 +3,24 @@ translationKey: help-teens-with-fomo
 title: "Le FOMO et la pression d'être toujours connecté\_: comment l'apaiser"
 description: Le FOMO, c'est la peur que les autres s'amusent sans vous. Séries, alertes et notifications l'amplifient. Quelques réglages et des horaires de réponse aident.
 date: "2023-08-10"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
-category: research-findings
+category: screen-exposure
 image: /media/articles/stress-et-reseaux-sociaux-un-lien-complexe/phone-social-app-icons.webp
 imageAlt: Un smartphone posé sur une table affiche les icônes de plusieurs applis de messagerie et de réseaux sociaux.
 faq:
   - q: "Vaut-il mieux couper les notifications ou supprimer les applis\_?"
-    a: "Commencez par les notifications. Couper les alertes de tout, sauf les appels et messages de la famille proche et des amis, apporte souvent une bonne partie du soulagement, sans isoler votre ado. Si une appli le laisse toujours moins bien, essayez une pause d'une ou deux semaines et voyez ce que ça change. Laissez votre ado choisir\_: une décision qui vient de lui a plus de chances de durer."
+    a: "Nous commencerions par les notifications. Couper les alertes de tout, sauf les appels et messages de la famille proche et des amis, baisse le bruit sans isoler votre ado. Si une appli le laisse toujours moins bien, essayez une pause d'une ou deux semaines et voyez ce que ça change. Laissez votre ado choisir : on tient mieux une décision que l'on a prise soi-même."
   - q: "Que faire des «\_flammes\_» et autres séries de jours\_?"
     a: "Les séries récompensent le fait d'ouvrir l'appli chaque jour\_: en perdre une peut donner l'impression de laisser tomber un ami. Parlez-en ouvertement\_: c'est l'appli qui compte les jours, pas l'amitié. Certains amis décident d'abandonner les séries ensemble, ou de les mettre en pause pendant les vacances ou les examens. Votre ado peut aussi prévenir ses amis qu'il sera hors ligne un moment."
   - q: "Comment mon ado peut-il dire à ses amis qu'il ne répondra pas tout de suite\_?"
-    a: "Court et sympathique, en parlant de ses habitudes, pas de ses amis. Par exemple\_: «\_Je range mon téléphone le soir, je répondrai le matin. Si c'est urgent, appelle-moi.\_» Beaucoup d'amis ressentent la même pression et sont soulagés que quelqu'un le dise en premier. Se mettre d'accord en groupe sur des horaires de réponse aide tout le monde."
+    a: "Court et sympathique, en parlant de ses habitudes, pas de ses amis. Par exemple : « Je range mon téléphone le soir, je répondrai le matin. Si c'est urgent, appelle-moi. » Ses amis ressentent peut-être la même pression et seront contents que quelqu'un le dise en premier. Vous pouvez aussi proposer de convenir d'horaires de réponse en groupe."
 seo:
   title: "Le FOMO et la pression d'être connecté\_: comment l'apaiser"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 613cff7f23c8d67b
+  sourceHash: 9ac8e633c5c9369e
 draft: false
 aliases:
   - /articles/%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%88%d8%a7%d8%b5%d9%84-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9
@@ -43,10 +43,10 @@ Le FOMO, de l'anglais « fear of missing out » (la peur de rater quelque chos
 ## À retenir
 
 - Le FOMO est un ressenti courant, pas un trouble : c'est l'envie de rester connecté pour ne rien rater.
-- Les séries de jours, les accusés de lecture et les pastilles sont conçus pour faire revenir, ce qui peut nourrir le FOMO.
+- Les séries de jours, les accusés de lecture et les pastilles récompensent le fait de vérifier souvent, ce qui peut nourrir le FOMO.
 - Couper la plupart des notifications est un premier pas simple qui n'isole pas votre ado de ses amis.
-- Se mettre d'accord sur des horaires de réponse entre amis enlève une grande partie de la pression.
-- Les parents ressentent aussi le FOMO, et montrer vos propres habitudes hors ligne aide plus qu'un sermon.
+- Se mettre d'accord sur des horaires de réponse entre amis peut enlever une partie de la pression.
+- Les parents ressentent aussi le FOMO, et montrer vos propres habitudes hors ligne aide peut-être plus qu'un sermon.
 
 ## Qu'est-ce que le FOMO ?
 
@@ -67,7 +67,7 @@ Voir les meilleurs moments des autres peut aussi faire paraître sa propre vie m
 
 ## Comment baisser le volume ?
 
-Cinq réglages font une grande différence, et la plupart des ados peuvent les changer en quelques minutes :
+Essayez ces cinq réglages. La plupart ne prennent que quelques minutes :
 
 1. **Notifications coupées** pour tout, sauf les appels et messages de la famille proche et des amis.
 2. **Accusés de lecture désactivés** quand l'appli le permet, pour moins de pression à répondre aussitôt.
@@ -81,7 +81,7 @@ Si votre ado veut relever un défi, notre [outil de défi détox](/tools/detox-c
 
 ## Comment se mettre d'accord entre amis sur les horaires de réponse ?
 
-Une grande partie de la pression vient de ce qu'on imagine que les amis attendent. Le dire à voix haute aide tout le monde. Votre ado pourrait proposer ceci à son groupe :
+Une partie de la pression vient de ce qu'on imagine que les amis attendent. Le dire à voix haute peut aider. Votre ado pourrait proposer ceci à son groupe :
 
 > **Ado :** On se met d'accord pour que personne ne soit obligé de répondre après 21 h ? J'ai toujours l'impression de devoir répondre tout de suite.
 >
@@ -89,7 +89,9 @@ Une grande partie de la pression vient de ce qu'on imagine que les amis attenden
 >
 > **Ado :** Donc après 21 h, on répond le matin. Si c'est urgent, on appelle.
 
-Beaucoup de jeunes sont soulagés que quelqu'un le dise en premier. Si c'est difficile pour votre ado, aidez-le à s'entraîner à le formuler.
+Si c'est difficile pour votre ado, aidez-le à s'entraîner à le formuler.
+
+Une exception, à toute heure : si un ami parle de se faire du mal, votre ado doit vous le dire tout de suite, à vous ou à un autre adulte.
 
 ## Les parents ressentent-ils aussi le FOMO ?
 
@@ -101,6 +103,20 @@ Oui. Les messages du travail, les groupes de famille et l'actualité peuvent tou
 
 Si l'inquiétude ou la déprime semblent aller au-delà du FOMO, notre article sur [les écrans, l'anxiété et la déprime](/articles/screens-anxiety-and-low-mood) explique ce qui aide et quand chercher du soutien. Notre article sur [les écrans et l'estime de soi](/articles/social-media-and-body-image) aborde la comparaison et la confiance en soi.
 
+## Quand demander de l'aide
+
+Si votre ado est harcelé ou menacé en ligne, lisez [quoi faire maintenant](/articles/child-cyberbullied-what-to-do).
+
+Parlez-en à un médecin ou à un psychologue si votre ado :
+
+- n'arrive souvent pas à dormir, ou se réveille la nuit, à cause du téléphone ;
+- panique ou se met très en colère dès qu'il ne peut pas le consulter (demandez-lui avec douceur si quelqu'un le menace) ;
+- semble très triste, anxieux ou replié sur lui-même, ou abandonne ses amis, l'école ou des activités qu'il aimait.
+
+Si quelqu'un est en danger immédiat, appelez tout de suite le numéro d'urgence local. Cherchez une ligne d'écoute gratuite sur [Find A Helpline](https://findahelpline.com). S'il n'y en a pas pour votre pays, adressez-vous à un médecin, à un hôpital ou à un adulte de confiance.
+
+Si votre enfant parle de se faire du mal ou de ne plus vouloir vivre, demandez de l'aide aujourd'hui et restez avec lui.
+
 ## À essayer hors écran
 
 **L'« heure JOMO »** (la joie de rater quelque chose ; 1 heure, dès 10 ans, rien à prévoir)
@@ -110,7 +126,7 @@ Si l'inquiétude ou la déprime semblent aller au-delà du FOMO, notre article s
 3. Ensuite, partagez une chose que vous avez aimée et une chose que vous pensiez regretter mais pas du tout.
 4. Décidez ensemble d'en faire une habitude chaque semaine ou non.
 
-Fiche à imprimer : des cartes de poche pour « surfer sur l'envie », avec des façons rapides de laisser passer l'envie de vérifier, arrivent bientôt dans les fiches à imprimer de CuroSee. En attendant, écrivez « Je remarque, je respire, j'attends 10 minutes » sur un post-it près du chargeur.
+Imprimez notre [carte de poche pour laisser passer l'envie de regarder son téléphone](/printables/urge-surfing). Gardez-la près du chargeur.
 
 Cet article est une information générale, pas un avis médical. Si vous êtes inquiet pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
