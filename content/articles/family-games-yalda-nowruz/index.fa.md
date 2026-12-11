@@ -9,7 +9,7 @@ category: screen-time-alternatives
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: f270681babfb5713
+  sourceHash: 5195477af79b18cc
 draft: true
 draftReason: New article, being checked
 ---
@@ -18,7 +18,7 @@ draftReason: New article, being checked
 
 ## سه کار، پیش از ریختن چای
 
-1. **اول، ایمنی.** سماور، استکان‌های داغ، شمع‌ها و چاقوی میوه را جای بلند بگذارید. هیچ‌کس روی کرسی یا زیر آن بازی نکند؛ آن زیر وسیلهٔ گرمایی روشن است. یک بزرگسال بین کرسی و بچه‌ها بنشیند.
+1. **اول، ایمنی.** سماور، استکان‌های داغ، شمع‌ها و چاقوی میوه را جای بلند بگذارید. هیچ‌کس روی کرسی یا زیر آن بازی نکند؛ آن زیر وسیلهٔ گرمایی روشن است. توی خانه هرگز زغال، منقل یا کباب‌پز روشن نکنید و منقلِ روشن را هم داخل نیاورید، حتی برای گرم کردن کرسی، حتی با پنجرهٔ باز: گاز مونوکسید کربن بو ندارد و می‌تواند آدم را بکشد.[^7] یک بزرگسال بین کرسی و بچه‌ها بنشیند.
 2. **داور تعیین کنید.** بلند به بزرگ‌ترین فرد جمع بگویید: «مامان‌بزرگ، یک داور لازم داریم که هیچ‌کس جرئت نکند روی حرفش حرف بزند!»
 3. **یک دور بازی کنید.** با بچه‌ای که بیشتر از پنج سال دارد شروع کنید: انگشتری را توی مشتتان قایم کنید، هر دو دست را جلو ببرید و بپرسید: «گل یا پوچ؟» بقیه کم‌کم خودشان می‌آیند. تا هنوز دلشان بازی می‌خواهد، بروید سراغ میوه.
 
@@ -81,3 +81,5 @@ draftReason: New article, being checked
 [^5]: فرارو (۱۳۹۶). بازی با تخم مرغ! https://fararu.com/fa/news/342804/%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA
 
 [^6]: Duke MP, Lazarus A, Fivush R (2008). Knowledge of family history as a clinically useful index of psychological well-being and prognosis: A brief report. *Psychotherapy*, 45(2), 268-272. https://doi.org/10.1037/0033-3204.45.2.268
+
+[^7]: مرکز مسمومیت سوئیس (Tox Info Suisse، ۲۰۲۳). BBQ with charcoal: Never indoors! (کباب‌پز زغالی: هرگز در فضای بسته!). https://www.toxinfo.ch/gefahr_kohlenmonoxid_beim_grillieren_in_innenraumen_en
