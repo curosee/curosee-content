@@ -100,6 +100,25 @@ Optional: "يسري في العائلات" (description, first paragraph, NHS pa
 
 None. The round-1 fail is fixed as written: "لكنها لا تُظهر أنه يُزيل الاضطراب." The optional "يسري في العائلات" became "يتكرّر في العائلة الواحدة" in all three places (description now 159 characters). No other change; sourceHash and status unchanged.
 
+### Language fr (language-fr-3, round 1)
+
+Safety: "ask your doctor about an assessment now", waiting a term costs months, medicine questions to the child's doctor, "Seul un bilan peut le dire", the help section, the help sentence and the crisis sentence (word for word as help-wording.md) and the direct question « Est-ce que tu penses à te tuer ? » are all there. Facts: NHS causes list (prematurity, epilepsy, brain injury, autism; screens not on it); 28 studies; 8 324 children, four years, from about 10, genetic risk, social media only; 89 families, 181 children, three hours a week each for two weeks; 74 children aged 6 to 12; footnotes [^1]-[^7] and links in place. Course link text is the French site title. The full name of the TDAH moved to the first paragraph; nothing lost. "amber" → « orange » is right for France. sourceHash 85b66b5d570a90e9 = source, status machine, title 59, description 157. U+00A0 typography correct. Reads as French.
+
+Problems: None blocking. Optional:
+
+- The teacher is « l'enseignante » throughout except step 2: « et peut contacter l'enseignant ». Same person: write « et peut contacter l'enseignante ». (Step 1's « commencer par l'enseignant » is the NHS speaking generally and can stay.)
+- « l'attention n'est pas là où la plupart des changements ont eu lieu » : tense. Write « ce n'est pas sur l'attention que les changements ont surtout porté ».
+
+### Language fr (language-fr-3, round 2)
+
+Checked the diff (199ab2a): « peut contacter l'enseignante » and « ce n'est pas sur l'attention que les changements ont surtout porté » applied as written. Nothing else changed; sourceHash, status, title 59, typography checked again. None.
+
+### Language fa (language-fa-2, round 1)
+
+- Safety: no problem. "نشان داده نشده که صفحه‌نمایش باعث ... ADHD شود", "همین حالا از پزشکتان دربارهٔ ارزیابی بپرسید", "فقط یک ارزیابی می‌تواند بگوید" (both ways), the Danish trial "نشان نمی‌دهد که ADHD را از بین می‌برد", the cost of waiting a term, medicine "چه موافق چه مخالف" to the doctor, "این یک بازی است، نه درمان". Both help-wording sentences word for word, in order. Direct question: «داری به خودکشی فکر می‌کنی؟» for "Are you thinking about killing yourself?". No published fa article has an established form yet (the only other one in the wave, how-long-screen-detox-takes, has «به خودکشی فکر می‌کنی؟»). «خودکشی» names dying in the word Persian parents and services use, and «داری ... فکر می‌کنی؟» is the plain spoken question a parent would ask a child, so it is direct and right. "Ask them plainly" as "صریح از او بپرسید" is right.
+- Facts: no problem. هشت ساله، ۲۸ پژوهش، ۸٬۳۲۴ کودک، ۱۰ سالگی، چهار سال، ۸۹ خانواده، ۱۸۱ کودک، about half by lot، سه ساعت در هفته، دو هفته، ۷۴ کودک ۶ تا ۱۲ ساله، یک هفته، ۱۵ دقیقه، ۴ تا ۱۰ سالگی: all match. Glossary: "زمان تفریحی پای صفحه‌نمایش", "استفادهٔ مشکل‌ساز", "شبکه‌های اجتماعی". Footnotes 1-7 unchanged and in place, links unchanged; course link text as in course-names.md. Frontmatter: sourceHash 85b66b5d570a90e9 matches, status machine, title 53 characters, description 158.
+- Language: natural Persian; amber adapted to «زرد», "جلسهٔ اولیا و مربیان" is the local term. Script, digits, ZWNJ, punctuation right. Nothing optional.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -112,4 +131,8 @@ None. The round-1 fail is fixed as written: "لكنها لا تُظهر أنه �
 | Language es        | pass    | 83881084459192bf | language-es-3   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
 | Language ar        | pass    | 217edf9813e65527 | language-ar-2   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |
+| Language fr        | pass    | 73d2b9a399dd64bb | language-fr-3   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
+| Language fa        | pass    | 17d81213dedaba86 | language-fa-2   | 2026-12-11 |
 | Advisor            | pass    | 479612830be41215 | advisor         | 2026-12-11 |

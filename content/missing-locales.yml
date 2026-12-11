@@ -10,29 +10,23 @@ articles:
   ai-toys-for-children:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
-  are-baby-videos-good-for-babies:
-    locales: [fa]
-    reason: due 2026-12-25
   audiobooks-instead-of-screens:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   bedtime-by-age:
-    locales: [es, fa]
+    locales: [fa]
     reason: due 2027-01-01
   bedtime-routine-chart:
-    locales: [es, fa]
+    locales: [fa]
     reason: due 2026-12-25
   block-adult-sites-home-router:
     locales: [fr, es, fa]
     reason: due 2026-12-25
   blue-light-glasses-for-children:
-    locales: [es, fa]
+    locales: [fa]
     reason: due 2026-12-25
   boredom-jar-ideas:
     locales: [fr, es, ar, fa]
-    reason: due 2026-12-25
-  calm-cartoons-for-toddlers:
-    locales: [fr, fa]
     reason: due 2026-12-25
   child-blackmailed-online:
     locales: [fr, es, ar, fa]
@@ -48,12 +42,6 @@ articles:
     reason: due 2026-12-25
   do-school-phone-bans-help:
     locales: [fr, es, ar, fa]
-    reason: due 2026-12-25
-  do-screens-cause-adhd:
-    locales: [fr, fa]
-    reason: due 2026-12-25
-  do-screens-cause-autism:
-    locales: [fr, fa]
     reason: due 2026-12-25
   do-social-media-bans-work:
     locales: [fr, es, ar, fa]
@@ -79,11 +67,8 @@ articles:
   games-to-play-with-nothing:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
-  get-toddler-off-phone:
-    locales: [fr, fa]
-    reason: due 2026-12-25
   how-long-screen-detox-takes:
-    locales: [es, fa]
+    locales: [fa]
     reason: due 2026-12-25
   how-many-hours-of-video-games:
     locales: [fr, es, ar, fa]
@@ -142,11 +127,8 @@ articles:
   screen-free-activities-for-teens:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
-  screen-rules-child-with-adhd:
-    locales: [fr, fa]
-    reason: due 2026-12-25
   screens-and-speech-delay:
-    locales: [fr, es, fa]
+    locales: [fa]
     reason: due 2026-12-25
   screens-before-school:
     locales: [es, fa]
@@ -185,7 +167,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   what-is-brain-rot:
-    locales: [es, fa]
+    locales: [fa]
     reason: due 2026-12-25
   whatsapp-age-and-class-groups:
     locales: [es, ar, fa]

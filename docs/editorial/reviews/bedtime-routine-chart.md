@@ -75,6 +75,16 @@ Everything else matches: 10,085 mothers (written 10085), under six, 14 countries
 
 None. Fixed as given (2cd7d7d): "وزاد نوم ... بأكثر من ساعة على نوم ..." keeps "more than an hour". Nothing else changed.
 
+### Language es (language-es-4, round 1)
+
+Pass. The six step labels and «Nuestro cuento favorito de esta semana» match the printed chart's Spanish labels. Safety compared word by word: under 3, the parent ticks and no stickers ("se las meten en la boca"); "quédate al lado de un niño pequeño todo el tiempo que esté en el baño"; "Nunca quites una marca, y nunca quites el cuento como castigo"; the help paragraph (ronca fuerte, pausas al respirar, terrores nocturnos después de los 12 o que empiezan después de los 5, pesadillas frecuentes, sigue sin calmarse tras varias semanas; "Si a tu hijo le cuesta respirar, llama ahora al número de emergencias de tu país"); disclaimer. Facts: 19:50, NHS 30 minutos and 30 a 60 minutos, 10 085 madres, 14 países y regiones, menores de seis años, more than an hour longer, mothers' reports, Johnson & Johnson, CAF with 30 minutes at most, every link and footnotes 1-6 match. Frontmatter: sourceHash a261e4e474fd8d72 matches, status machine, title 60 characters (at the limit), description 157. Language: reads as written in Spanish; ¿ « » correct.
+
+- Optional: the title stacks two "para" ("rutina para dormir para imprimir"): "Tabla de rutina para dormir: imprímela y haz que funcione" (57 characters).
+
+### Language es (language-es-4, round 2)
+
+Pass. New title "Tabla de rutina para dormir: imprímela y haz que funcione" (57); "le falta el aire" applied, help paragraph otherwise unchanged. sourceHash a261e4e474fd8d72, machine.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -86,4 +96,6 @@ None. Fixed as given (2cd7d7d): "وزاد نوم ... بأكثر من ساعة ع
 | Language fr        | pass    | db4a99579673b88c | language-fr-4   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
 | Language ar        | pass    | 5977c190ae9ca1cd | language-ar-3   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-4 | 2026-12-11 |
+| Language es        | pass    | 562954686a884d30 | language-es-4   | 2026-12-11 |
 | Advisor            | pass    | a407a6c82d5532a0 | advisor         | 2026-12-11 |

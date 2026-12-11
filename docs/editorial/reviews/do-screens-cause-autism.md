@@ -87,6 +87,33 @@ Pass. Safety compared word by word: "Los estudios no han demostrado que las pant
 - Optional: "la mayoría de los casos de niños que mejoraron eran observaciones de casos" repeats "casos". Write: "la mayoría de los informes de niños que mejoraron eran observaciones de casos".
 - Optional (neutral Spanish, leísmo): "no se gira cuando le llamas" / "cuando le llamo" → "lo llamas" / "lo llamo".
 
+### Language fr (language-fr-3, round 1)
+
+Safety: "this week", "don't wait to see whether fewer screens help" (« n'attendez pas de voir si moins d'écrans aide »), the three warning signs, "ask again or ask for a referral", the NHS (born with, not an illness, cause unknown, runs in families) and the Saudi Ministry (screens do not cause autism) all kept at the same strength. Help sentence matches help-wording.md word for word. The copy-cat game keeps "chacun trop grand pour tenir dans la bouche" and "ni un test ni un traitement". Facts: Zamfir 2018, under three, over four hours; Tehran label; 2026 review; 46 studies, 562 131 people, "n'est pas suffisamment étayé"; 84 030 children, boys 2 to 4 hours, girls no link, mothers' questionnaire, 4 in 1 000; WHO 2019 (none at one, at most an hour at two, less is better); every table cell, footnotes [^1]-[^12] and links in place. Course link text is the French site title. The [^6] gloss translated into French is right. sourceHash c8ab98d50f15baeb = source, status machine, title 55, description 156. U+00A0 typography correct.
+
+Ruling on "about three and a half times the odds" → « environ trois fois et demie plus de risques »: not a fact change; keep the sentence as written. The paper's figure is an adjusted odds ratio of 3.48 for an outcome that is rare (392 per 100,000, which the next sentence gives as "4 enfants sur 1 000"). For a rare outcome the odds ratio and the relative risk are practically the same number, so the reader is told the same fact. French has no everyday word for odds ("cote" reads as betting), and « X fois plus de risques » is the standard way French health writing gives an odds ratio to the public. The base rate and « C'est un lien, pas la preuve d'une cause » come straight after, as in the source. Exact wording to keep: « Chez les garçons, ceux qui regardaient les écrans 2 à 4 heures par jour à un an avaient environ trois fois et demie plus de risques d'avoir un diagnostic d'autisme à trois ans que les garçons qui ne les regardaient pas du tout. »
+
+Problems: None blocking. Optional:
+
+- Title: « Écrans et autisme : que veut dire « autisme virtuel » ? » drops the parent's question ("Does screen time cause autism?"). Write « Les écrans causent-ils l'autisme ? L'« autisme virtuel » » (56, with U+00A0 as now).
+- « Un bébé qui se développe déjà différemment peut être plus difficile à faire participer » reads translated. Write « Un bébé qui se développe déjà différemment peut être plus difficile à faire réagir, et recevoir un écran plus souvent. »
+- « Consultez bientôt un médecin, cette semaine si vous le pouvez » : write « Consultez un médecin sans tarder, cette semaine si vous le pouvez ».
+
+### Language fr (language-fr-3, round 2)
+
+Checked the diff (c984091): the new title « Les écrans causent-ils l'autisme ? L'« autisme virtuel » » (56, U+00A0 correct), « plus difficile à faire réagir » and « Consultez un médecin sans tarder, cette semaine si vous le pouvez » (the "don't wait" clause kept). The Kushima sentence is unchanged, as ruled. Nothing else changed. None.
+
+### Language fa (language-fa-2, round 1)
+
+- Safety: no problem. "پژوهش‌ها نشان نداده‌اند که صفحه‌نمایش باعث اوتیسم می‌شود", "همین هفته ... وقت بگیرید", "یک ماه صبر کردن ... یعنی یک ماه بدون کمک", early help "پیش از هر تشخیصی", the "a month without screens" claim answered ("شواهد نشان نمی‌دهند ... درمان می‌کند"), "نه آزمون است و نه درمان", and "When to get help" keeps "به‌زودی، اگر می‌توانید همین هفته" and "صبر نکنید", all three signs and "دوباره بپرسید یا درخواست ارجاع به متخصص کنید". No blame on parents. The danger help-wording sentence is word for word. Offline cups and spoons "too big to fit in a mouth" kept.
+- Facts: no problem. ۲۰۱۸، زیر سه سال، چهار ساعت، ۲۰۲۶ (twice), ۴۶ پژوهش، ۵۶۲٬۱۳۱ نفر، ۸۴٬۰۳۰ کودک، ۲ تا ۴ ساعت، سه و نیم برابر، ۴ از ۱٬۰۰۰، WHO ۲۰۱۹ (none at one, at most one hour at two, less is better), ۱۰ دقیقه، ۱ تا ۳ سالگی: all match. Marius Zamfir named with Latin; the Tehran label kept. Table four rows, footnotes 1-12 unchanged and in place (footnote 6 keeps the Saudi ministry's Arabic title with ي, as in the source: allowed). Course link text as in course-names.md. Frontmatter: sourceHash c8ab98d50f15baeb matches, status machine, title 57 characters, description 151.
+- Language: reads as Persian written for a parent; "سم‌زدایی", "ادای من را دربیاور" are natural. Script, digits, ZWNJ, punctuation right.
+- Optional: offline step 1 "هم‌قد چشم‌های فرزندتان" → "هم‌سطح چشم‌های فرزندتان".
+
+### Language fa (language-fa-2, round 2)
+
+- Optional note applied: "هم‌سطح چشم‌های فرزندتان". The diff touches nothing else. None.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
@@ -99,4 +126,8 @@ Pass. Safety compared word by word: "Los estudios no han demostrado que las pant
 | Language ar        | pass                 | 06de00adfefba0f6 | language-ar-1   | 2026-12-11 |
 | Translator es      | written              |                  | translator-es-3 | 2026-12-11 |
 | Language es        | pass                 | 7edd60756bf66c76 | language-es-3   | 2026-12-11 |
+| Translator fr      | written              |                  | translator-fr-3 | 2026-12-11 |
+| Language fr        | pass                 | b19c664c2b413920 | language-fr-3   | 2026-12-11 |
+| Translator fa      | written              |                  | translator-fa-2 | 2026-12-11 |
+| Language fa        | pass                 | e801acf66376f237 | language-fa-2   | 2026-12-11 |
 | Advisor            | pass                 | d964b6c648494815 | advisor         | 2026-12-11 |

@@ -111,6 +111,17 @@ Second safety (safety2-f), follow-up: punctuation only ("Netflix. On YouTube"); 
 
 Sources, follow-up (sources-f, 2026-12-11, Text c8e7b601a0417860): punctuation only ("; On YouTube" to ". On YouTube"); [^6] still follows the YouTube sentence. Pass.
 
+### Language fa (language-fa-2, round 1)
+
+- Safety: no problem. Cot and playpen kept exactly ("در تخت نوزاد یا پارک بازی"), "or shower when another adult is home" and "keep singing" kept. "ویدیو هرگز جواب ... نیست" keeps "never"; "صبر نکنید" (CDC), "به‌زودی مراجعه کنید", all four signs and "پرسیدن به این معنا نیست که مشکلی وجود دارد" are there. Health visitor as "مراقب سلامت" (house choice). The source has no help-wording sentence, and none was added.
+- Facts: no problem. ۱۰ ماهه، ۲ سالگی، ۱۸ ماهگی، ۱۲ تا ۱۸ ماهه، ۵۹ گزارش، ۶ سالگی، WHO ۲۰۱۹، UK ۲۰۲۶، ۰ تا ۳، ۶ تا ۲۴ ماهگی، ۵ دقیقه: all match. Table has five rows and three columns, footnotes 1-9 in the same places and unchanged, three links unchanged. Course link text "خانواده‌های هوشمند در استفاده از صفحه‌نمایش" as in course-names.md. Frontmatter: sourceHash 3b177261e7779688 matches, status machine, title 47 characters, description 160.
+- Language: reads as Persian written for a parent; ی/ک, ZWNJ, Persian digits and Arabic punctuation are right; glossary terms used (سازمان جهانی بهداشت، زمان صفحه‌نمایش).
+- Optional: "ما زیر ۱۸ ماهگی میس ریچل و ویدیوهای حسی را کنار می‌گذاشتیم" (and "کنار می‌گذاشتیم" in the description) can read as a past habit ("we used to skip"). Clearer: "ما زیر ۱۸ ماهگی میس ریچل و ویدیوهای حسی را فعلاً کنار می‌گذاریم و به جایش ترفندهای او را به کار می‌بریم." Optional: offline step 2 "درست پیش از آخرین کلمهٔ یک بیت بایستید" can read as "stand up"; "دست نگه دارید" is clearer.
+
+### Language fa (language-fa-2, round 2)
+
+- Optional notes applied: "فعلاً کنار می‌گذاریم ... به کار می‌بریم" in the lead and the description (now 158 characters), "دست نگه دارید" in the offline step. The diff touches nothing else. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -125,4 +136,6 @@ Sources, follow-up (sources-f, 2026-12-11, Text c8e7b601a0417860): punctuation o
 | Language es        | pass    | cd1ece0a008d4482 | language-es-3   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
 | Language ar        | pass    | b4fc14710a6c8323 | language-ar-2   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
+| Language fa        | pass    | e98f1739dcc51a0e | language-fa-2   | 2026-12-11 |
 | Advisor            | pass    | c8e7b601a0417860 | advisor         | 2026-12-11 |

@@ -74,6 +74,31 @@ Optional: "مع هدوء حول الكلمات" → "مع لحظات صمت بي
 
 None. Only the two optional wordings changed, as given: "بنسختين مختلفتين في المونتاج" and "مع لحظات صمت بين الكلمات". Facts (102 or 22 cuts) unchanged.
 
+### Language fr (language-fr-3, round 1)
+
+Safety: the window game keeps every guard (window "fermée ou verrouillée", child on your lap or beside you, nothing below to climb on, blind cords tied up out of reach, window "restée fermée"); no health or help sentence in the source. Facts: 70 children aged 2 to 4½, 4 minutes, 102 or 22 cuts, about 25 and 5 or 6 a minute, 300 children aged 4 and 6, 10 to 20 minutes, the third study (fantasy over pace), "limitées" and "de précaution", UK guidance 2026 quoted, all five table rows and the "last row is our own" note; footnotes [^1]-[^4] and every link in the same places. sourceHash 89bed83c7ffeb389 = source, status machine, title 60, description 160. U+00A0 before : ; ? ! and inside « », "17 h 30". Reads as French.
+
+Problems: None blocking. Optional:
+
+- Step 2: « Celui-là est tout doux. » The source says slow, which is the word of the whole count. Write « Celui-là est lent. »
+- Step 3: « essayez la suivante la plus lente » is hard to parse. Write « essayez la suivante dans votre liste, la plus lente qui reste ».
+- "un documentaire animalier lent": the source says a slow nature film. Write « un documentaire nature lent ».
+
+### Language fr (language-fr-3, round 2)
+
+Checked the diff (ab503c2): the three optional fixes applied as written (« Celui-là est lent », « la suivante dans votre liste, la plus lente qui reste », « documentaire nature »). Nothing else changed; sourceHash, status machine, title 60 and U+00A0 typography checked again. None.
+
+### Language fa (language-fa-2, round 1)
+
+- Safety: no problem. The window game keeps every condition: "پنجره‌ای که بسته یا قفل است", "بی هیچ چیزی زیر پنجره که بشود از آن بالا رفت", blind cords "بالا و دور از دسترس", and "بسته" in the materials line; balcony door named. "This article is for ages 2 to 6" and the under-2 link kept. Evidence caveats kept ("محدود", "احتیاطی", minutes later, not months or years). No help wording in the source, none added.
+- Facts: no problem. ۵:۳۰، ۵ سال، ۲۵ و ۵ یا ۶ برش، ۶۰ ثانیه، ۷۰ کودک ۲ تا ۴ و نیم ساله، ۱۰۲ و ۲۲ برش، چهار دقیقه، ۳۰۰ کودک ۴ و ۶ ساله، ۱۰ تا ۲۰ دقیقه، UK ۲۰۲۶، ۰ تا ۳، ۱۰ دقیقه، ۲ تا ۵ سالگی: all match. Table five rows, footnotes 1-4 unchanged and in place, four links unchanged. Tool link text "ابزار پیشنهاد محتوای ما" matches the tool name in messages/fa.json ("پیشنهاد محتوا"). Frontmatter: sourceHash 89bed83c7ffeb389 matches, status machine, title 52 characters, description 154.
+- Language: natural Persian; "دور آپارتمان می‌دوید", "قشقرق", the spoken quote in step 2 all sound local. Script, digits, ZWNJ, punctuation right.
+- Optional: "این «آرام‌ترین برنامهٔ دنیا»ست." reads more easily as "این «آرام‌ترین برنامهٔ دنیا» است."
+
+### Language fa (language-fa-2, round 2)
+
+- Optional note applied: «آرام‌ترین برنامهٔ دنیا» است. The diff touches nothing else. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -85,4 +110,8 @@ None. Only the two optional wordings changed, as given: "بنسختين مختل
 | Language es        | pass    | 221a3dd3f665d5ff | language-es-3   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
 | Language ar        | pass    | 421617fa162b5f6e | language-ar-2   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |
+| Language fr        | pass    | afc5b9b6e85b7c4f | language-fr-3   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
+| Language fa        | pass    | 02a196e185d60c94 | language-fa-2   | 2026-12-11 |
 | Advisor            | pass    | 4228adb3d97fd1d9 | advisor         | 2026-12-11 |

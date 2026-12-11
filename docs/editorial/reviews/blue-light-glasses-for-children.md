@@ -77,6 +77,17 @@ Optional: "هذه الطبقات" → "هذه الطلاءات" for "coatings".
 
 None. Only the two optional wordings changed, as given: "وتُظهر أداة [النوم والشاشات](/tools/sleep-risk-calculator)" (the tool's ar title, link unchanged) and "هذه الطلاءات". Nothing else changed.
 
+### Language es (language-es-4, round 1)
+
+Pass. Safety compared word by word: "Di que no, salvo que un oftalmólogo recete un tinte por un motivo médico"; the shadow clock "lejos del tráfico" and "No mires nunca directamente al sol"; all five signs for an eye test; "Un filtro no trata nada de esto"; keep wearing glasses and keep the check-ups; urgent appointment for blurred or double sight or flashing lights; emergency number or hospital for sudden loss of sight in one or both eyes or sudden severe pain; weeks of poor sleep to the doctor; disclaimer. Facts: 40 euros, Cochrane 2023, 17 ensayos con 619 personas, no children, seis ensayos (tres y tres), all four table rows with their footnotes, cada dos años a partir de los tres, Test-Achats, the Swiss study (13 chicos de 15 a 17 años, una semana cada par, melatonina bajó menos, sueño y mañana siguiente sin cambios), every link (tool «Sueño y pantallas») and footnotes 1-6 match. Frontmatter: sourceHash fa0dcb06338f6fd9 matches, status machine, title 45 characters, description 159. Language: reads as written in Spanish; ¿ « » correct.
+
+- Optional (neutral Spanish): "Quédate con los cristales graduados" → "Quédate con las lentes graduadas" ("cristales" is the Spain word, "lentes" works everywhere).
+- Optional (neutral Spanish): "En adultos que trabajan con ordenador" → "En adultos que trabajan frente a una pantalla".
+
+### Language es (language-es-4, round 2)
+
+Pass. "las lentes graduadas" and "frente a una pantalla" applied; nothing else changed. sourceHash fa0dcb06338f6fd9, machine, title 45.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -88,4 +99,6 @@ None. Only the two optional wordings changed, as given: "وتُظهر أداة [
 | Language fr        | pass    | 9a0d1dd919353d05 | language-fr-2     | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-3   | 2026-12-11 |
 | Language ar        | pass    | 64ecc6f2b9e7e892 | language-ar-2     | 2026-12-11 |
+| Translator es      | written |                  | translator-es-4   | 2026-12-11 |
+| Language es        | pass    | cef5a8bb189b25fb | language-es-4     | 2026-12-11 |
 | Advisor            | pass    | 333a94ad390a1d81 | advisor           | 2026-12-11 |

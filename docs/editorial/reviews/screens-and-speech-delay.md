@@ -80,6 +80,40 @@ Optional: "أعلى بنحو خمس مرات تقريبًا" → "أعلى بن�
 
 None. Only the three optional wordings changed, as given: "أعلى بنحو خمس مرات"، "غير موصى بهما"، "وتنصح هيئة الصحة البريطانية بأن تتحدّثوا". Numbers and the quoted advice unchanged.
 
+### Language fr (language-fr-3, round 1)
+
+Fail, one fact problem. Everything else matches: hearing test and speech assessment "whatever the screens", "this week", « attendre en surveillant n'est pas recommandé », fewer screens do not replace an assessment or therapy and nobody can promise a result, the three warning signs, the help sentence word for word as help-wording.md; snack game « coupés en petits morceaux », child seated with you right beside, « Pas de fruits à coque, de raisins entiers ni de pop-corn ». Facts: 7 097 children, 4 hours, almost five times, 1 to 2 hours, about one and a half times, the age-four links, 42 studies, Jazan 282 and 409 aged 6 to 9, 6 in 10 at 3 hours or more, bilingualism, WHO 2019; footnotes [^1]-[^7] (including [^4][^7]) and every link in place. Course link text « Familles avisées face aux écrans » is the French site title. sourceHash c8462d912431bc5b = source, status machine, title 53, description 157. U+00A0 typography correct.
+
+"Times the odds" → « fois plus de risques » / « un risque ... plus élevé » is accepted, as in do-screens-cause-autism: French has no everyday word for odds, and the English "odds" tells a lay reader the same thing.
+
+Problems:
+
+- FACT, must fix: « Au Royaume-Uni, le NHS (le service de santé britannique) indique que vous pouvez en parler à votre médecin généraliste ou à la PMI, ou contacter vous-même un orthophoniste. » The sentence is about the UK and is attributed to the NHS, which names the GP and the health visitor. The PMI is a French service, so the NHS is made to say something it doesn't, and a reader in the UK is sent to a service that doesn't exist there. A UK sentence names UK services, with a gloss. Write: « Au Royaume-Uni, le NHS (le service de santé britannique) indique que vous pouvez en parler à votre médecin généraliste (GP) ou à votre health visitor (un professionnel infirmier qui suit les familles de jeunes enfants), ou contacter vous-même un orthophoniste. » The next sentence (« Où que vous viviez, demandez les deux à votre médecin ») already covers readers elsewhere; do not add the PMI or any French rule (ruling: source facts only).
+
+Optional:
+
+- Opening: « Votre nièce, d'un mois plus jeune, babille sans arrêt » : "babiller" is pre-verbal babble, which undoes the contrast with your child's "ba". Write « Votre nièce, d'un mois plus jeune, bavarde déjà sans arrêt ».
+- « Consultez bientôt un médecin » : write « Consultez un médecin sans tarder ».
+
+### Language fr (language-fr-3, round 2)
+
+Checked the diff (ccd1163): the blocking fix applied word for word: « votre médecin généraliste (GP) ou à votre health visitor (un professionnel infirmier qui suit les familles de jeunes enfants) », no PMI, the NHS sentence now names UK services. Optional fixes applied (« bavarde déjà sans arrêt », « Consultez un médecin sans tarder »). Nothing else changed; sourceHash, status, title 53, typography checked again. Closed. None.
+
+### Language es (language-es-4, round 1)
+
+Fail, one fix (neutral Spanish). Safety compared word by word: the hearing test and the speech assessment "esta semana", "haya pantallas o no", "no se recomienda la espera vigilante", "nadie puede prometer que cerrarán la diferencia, ni cuándo", autism neither ruled in nor out, the three warning signs, the seated snack (cortados en trozos pequeños, contigo justo al lado, nada de frutos secos, uvas enteras ni palomitas), the danger sentence word for word from help-wording.md, and the disclaimer. Facts: 7097 niños, 4 horas o más, casi cinco veces, de 1 a 2 horas, una vez y media, 2 y 4 horas a los cuatro años, 42 estudios, Jazán 282 y 409, de 6 a 9 años, 6 de cada 10, 3 horas, OMS (2019), every link (course «Familias inteligentes frente a las pantallas») and footnotes 1-7 match. Frontmatter: sourceHash c8462d912431bc5b matches, status machine, title 59 characters, description 154. Language: otherwise reads as written in Spanish; ¿ ¡ « » correct.
+
+- Required: "Dale el que intente coger, mire o intente decir." "Coger" is vulgar in Mexico, Argentina and much of Latin America, and this sentence is about a toddler. Write: "Dale el que intente agarrar, mire o intente decir."
+- Ruling for es, "logopeda": the form used here, "un logopeda (terapeuta del habla y el lenguaje)" at the first mention and "logopeda" after it, is accepted for the whole locale (it is also language-es-3's suggestion): Spain reads the first word, Mexico and US Spanish read the gloss, and the Southern Cone ("fonoaudiólogo") understands it. What needs fixing in any es article is a bare "logopeda" with no gloss at its first mention. Optional here, to name more countries: "un especialista en habla y lenguaje (logopeda o fonoaudiólogo)".
+- Optional: "a partir de 4 horas o más" says it twice: "con 4 horas o más".
+- Optional: "trona" is the Spain word: "en su silla alta o a la mesa".
+- Optional: "Has elegido pan" → "Elegiste pan", natural on both sides of the Atlantic.
+- Optional: link text "tarjetas de bolsillo para conectar primero" could name the set as printed: "nuestras tarjetas de bolsillo «Primero, la conexión»".
+
+### Language es (language-es-4, round 2)
+
+Pass. Blocking fix done: "Dale el que intente agarrar, mire o intente decir." Optional notes applied ("con 4 horas o más", "su silla alta", "Elegiste pan", «Primero, la conexión»); the "logopeda (terapeuta del habla y el lenguaje)" form stays as ruled. Nothing else changed; sourceHash c8462d912431bc5b, machine, title 59.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -90,4 +124,8 @@ None. Only the three optional wordings changed, as given: "أعلى بنحو خ�
 | Second safety      | pass    | c3edc63ec21f6955 | safety2-a       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
 | Language ar        | pass    | 1ba49bcd84732552 | language-ar-2   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |
+| Language fr        | pass    | a652028dc8a07975 | language-fr-3   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-4 | 2026-12-11 |
+| Language es        | pass    | fc7acc29b98f1e35 | language-es-4   | 2026-12-11 |
 | Advisor            | pass    | c3edc63ec21f6955 | advisor         | 2026-12-11 |
