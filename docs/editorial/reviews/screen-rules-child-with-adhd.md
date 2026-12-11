@@ -1,0 +1,84 @@
+# screen-rules-child-with-adhd
+
+## Brief
+
+- **Question:** screen time for adhd child
+- **Format:** how-to, 400-800 words
+- **The moment:** Saturday, 10 a.m. Your 9-year-old, who has ADHD, has been on the console since seven. Every time you ask, your child says "five more minutes" and means it, and every time you believe them. You are the clock, and the clock is losing.
+- **Writing note (advisor):** "you" and "your child", never "he" or "she" for the child.
+- **The one idea:** Take the time out of your child's head and put it on the wall. A child with ADHD finds it hard to feel time passing, so a plan they can see and helped make does the reminding, not you.
+- **Our view:** A few screen slots at the same times every day, each ending at a natural stopping point, beat a daily allowance they have to track. The family chooses how long; we give no hours.
+- **Only CuroSee:** /tools/family-scheduler (marks half-hour or one-hour slots "Screens OK", "Limited" or "Screen-free": see the `ramadan-with-fewer-screens` record, check in the app before describing it again); /tools/media-plan for the rules around the slots
+- **Start from:** (opened this week)
+  - [NHS, Living with ADHD](https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/living-with/) (UK, reviewed 19 March 2025): instructions one step at a time, calm, clear and simple; a to-do list where it's easy to see; tasks in 15-20 minute slots with breaks; exercise to focus energy; regular sleep; praise when they do well, or a reward chart. No screen advice.
+  - [Royal College of Psychiatrists, ADHD: information for parents and carers](https://www.rcpsych.ac.uk/mental-health/parents-and-young-people/information-for-parents-and-carers/attention-deficit-hyperactivity-disorder-and-hyperkinetic-disorder-information-for-parents-carers-and-anyone-working-with-young-people) (UK): a consistent, structured environment; support and understanding, not punishment; celebrate small successes; no screens for an hour before bed.
+  - [Thorell et al. 2024, European Child & Adolescent Psychiatry](https://doi.org/10.1007/s00787-022-02130-3) (Sweden; abstract read via Europe PMC): children with ADHD symptoms are more likely to slide into heavy or problematic use. This is why the rules matter more for this child, and why they are not a punishment.
+  - Don't use: CHADD's 2017-18 parent guide (dopamine claims without references, "digital detox"), and tip pages that say the AAP sets one hour a day for school-age children: it doesn't, and we give no hours from 5.
+- **Don't repeat:**
+  - `screen-time-tantrums`: switching off without a scene, natural stopping points. One sentence and a link; our steps are about time they can't feel, not about the meltdown.
+  - `family-screen-rules`: the five decisions and the family meeting. Link it for the whole-family plan.
+  - `reward-charts-that-work`: how to run a chart. One line if praise turns into a chart.
+  - `screen-time-before-bed`: the last hour. One sentence and a link.
+  - `screens-and-homework`, `middle-school-phone-rules`: homework, notifications, group chats.
+  - This wave: `do-screens-cause-adhd` owns causes and evidence; here no study tour, one line at most. Planned, unpublished (don't do their job): `weekly-screen-schedule` (a printable week schedule, same tool: here the scheduler is one step, not the article), `should-kids-earn-screen-time` (don't settle screens as a reward).
+- **Sensitive:** yes. The traps:
+  - **Medicine:** never advise timing, dose, or "screens instead of medicine". If evenings are hardest, "tell your child's doctor" is enough.
+  - **No punishment** for symptoms (RCPsych): taking the console away because they forgot is not a step here.
+  - **No hour limit of ours** (ages 5-14).
+  - **Describe, never conclude:** written for a child who has a diagnosis or is being assessed. Never "if your child can't stop, it may be ADHD".
+  - **No label:** "your child who has ADHD", never "ADHD kids".
+  - Furniture in the offline step: nothing that tips, no stairs.
+  - `## When to get help` is required (sleep, aggression, school), with the help wording; link `when-gaming-becomes-a-problem` for use that has taken over.
+- **Languages:** en, source en
+- **Offline step (so the wave doesn't repeat itself):** a living-room obstacle course your child designs and you time, for straight after a screen slot (ages 5-12, cushions on the floor, nothing that tips, no stairs). It gives the end of a slot somewhere to go.
+
+## Sources
+
+| Source                                                                                                                                                                                                                                                                                         | What was read                                                           | Supports                                                                                                                                                                                      |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Zheng et al. 2022, J Atten Disord](https://doi.org/10.1177/1087054720978557)                                                                                                                                                                                                                  | abstract read (Europe PMC); affiliation University of Hong Kong         | 27 studies, 1,620 with ADHD and 1,249 without; judged time less accurately. (They also tended to overestimate time, so I did not write "five minutes feels like one")                         |
+| [Thorell et al. 2024](https://doi.org/10.1007/s00787-022-02130-3)                                                                                                                                                                                                                              | abstract read (Europe PMC)                                              | Children with ADHD symptoms more likely to slide into heavy or problematic use                                                                                                                |
+| [NHS, Living with ADHD](https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/living-with/)                                                                                                                                                                              | page, reviewed 19 March 2025                                            | To-do list somewhere easy to see; clear, simple instructions one at a time, calm voice; exercise a good focus for energy; praise or a reward chart                                            |
+| [Royal College of Psychiatrists, ADHD for parents](https://www.rcpsych.ac.uk/mental-health/parents-and-young-people/information-for-parents-and-carers/attention-deficit-hyperactivity-disorder-and-hyperkinetic-disorder-information-for-parents-carers-and-anyone-working-with-young-people) | page, published April 2025                                              | Consistent, structured environment, feel more secure; "get the support and understanding they need, and are not punished"; celebrate small accomplishments; no screens for an hour before bed |
+| [/tools/family-scheduler](/tools/family-scheduler)                                                                                                                                                                                                                                             | the app's messages (curosee.com, messages/en.json, toolFamilyScheduler) | Half-hour or one-hour slots, "Screens OK", "Limited", "Screen-free"; print for the fridge                                                                                                     |
+
+Writer's notes:
+
+- No hours anywhere. "Two or three short slots" is a count of slots, not a length; the family chooses the length.
+- "So don't take the console away for it" answers the brief's "no punishment for symptoms" (RCPsych).
+- Medicine is not mentioned. If evenings stay hard: "tell your child's doctor".
+- The obstacle course: "nothing that can tip, nothing to climb, no stairs", adult checks the course.
+- Not linked: weekly-screen-schedule, should-kids-earn-screen-time, do-screens-cause-adhd (unpublished).
+- 809 words, a little over 800.
+
+## Problems
+
+- Safety/quality, round 1 (safety-bh): safety, nothing found. No medicine ("tell your child's doctor"); no punishment for a symptom (RCPsych); no hours, only a count of slots and "you decide how long"; never "if your child can't stop, it may be ADHD"; anger that turns physical gets "separate everyone and make them safe first"; the obstacle course has nothing that tips, nothing to climb, no stairs, and an adult checks it; both help-wording sentences; links published.
+- Safety/quality, round 1: Quality, small, not a condition of the pass: step 3 ("End at a natural stopping point. A level, a race or an episode is a better finish line than a minute. Agree on it before the slot starts.") retells `screen-time-tantrums`, whose own steps say the same. The brief asked for one sentence and the link: "**End at a natural stopping point**, agreed before the slot starts ([more](/articles/screen-time-tantrums))", then the script. Open.
+  - writer-4b, round 1: Fixed: one line and the link, then the script.
+- Safety/quality, round 1: Quality, small, not a condition of the pass: "That is the ADHD, not defiance." pins one moment on the diagnosis. "Forgetting is part of ADHD, not defiance." Open.
+  - writer-4b, round 1: Fixed: "Forgetting is part of ADHD, not defiance."
+- Sources, round 1 (sources-bh): NARROW: "Two or three short slots at fixed times beat a daily allowance your child has to keep track of." No source compares the two. The Royal College supports only "a consistent and structured environment". Say it is ours: "We would choose two or three short slots at fixed times over a daily allowance your child has to keep track of."
+  - writer-4b, round 1: Fixed, your wording.
+- Sources, round 1: KEEP: Zheng 2022 (abstract, Europe PMC): 27 studies, 1,620 with ADHD and 1,249 without; "perceived time less accurately", also less precisely, and tended to overestimate. These are lab timing tasks; "judged how long things lasted less accurately" says no more than that. Thorell 2024 (abstract): selection effects, as written.
+- Sources, round 1: KEEP: NHS "Living with ADHD" (reviewed 19 March 2025), word for word: "writing a to-do list and putting it somewhere easy to see", "clear and simple instructions one at a time in a calm voice", "exercise is a good focus for their energy", "giving praise ... or making a reward chart". Royal College of Psychiatrists (April 2025): "feel more secure", "get the support and understanding they need, and are not punished", "Celebrate their accomplishments, no matter how small", "Avoid screen time for at least an hour before bedtime". The planner's labels and 30-minute or 1-hour slots match messages/en.json (toolFamilyScheduler).
+- Sources, round 2 (sources-bh): "We would choose two or three short slots..." now says it is ours. Step 3 shortened, "Forgetting is part of ADHD" (the RCPsych page says disruptive behaviour in ADHD is usually not on purpose): no new claim. Pass.
+- Safety/quality, round 2 (safety-bh): re-read whole. Step 3 is now one line and the link; "Forgetting is part of ADHD, not defiance." Nothing found. Pass.
+- Second safety (safety2-a), round 1: SAFETY, the worst: "If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them." The checklist also asks for the direct question; this page talks about a child whose anger can hurt someone, the moment a parent may hear it. Replace with: "If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them. Ask them plainly: "Are you thinking about killing yourself?"" Open.
+  - writer-4b, round 2: Fixed, your wording, right after the help-wording sentence.
+- Second safety (safety2-a), round 1: SAFETY: "If anger turns into hitting or throwing, separate everyone and make them safe first." The checklist's violence row has a second half: a child who suddenly turns aggressive may be being hurt. In an ADHD article every outburst gets put down to ADHD, which is exactly how a new cause gets missed. Replace with: "If anger turns into hitting or throwing, separate everyone and make them safe first. A child who suddenly turns aggressive may be being hurt by someone: ask, gently, once things are calm." Open.
+  - writer-4b, round 2: Fixed, your wording.
+- Second safety (safety2-a), round 1, checked and fine: no medicine advice; no hours ("you decide how long"); no punishment for forgetting; no diagnosis from screen habits; the obstacle course has nothing that tips, nothing to climb, no stairs, checked by the adult.
+- Second safety (safety2-a), round 2: my fixes are in as written, and nothing else in the article changed. Pass.
+- Sources, round 3 (sources-bh): the only changes are safety wording: the direct question, and "A child who suddenly turns aggressive may be being hurt by someone", from the safety checklist. It is advice, not a finding. Pass.
+- Safety/quality, round 3 (safety-bh): checked the added sentences: the same direct question after the self-harm help sentence, and "A child who suddenly turns aggressive may be being hurt by someone: ask, gently, once things are calm." Both as the checklist asks; safety still comes first ("separate everyone and make them safe first"). No label on the child. Pass.
+
+## Verdicts
+
+| Check              | Verdict | Text             | By         | Date       |
+| ------------------ | ------- | ---------------- | ---------- | ---------- |
+| Writer             | written | c17fbb305c49d96a | writer-4b  | 2026-12-11 |
+| Sources            | pass    | c17fbb305c49d96a | sources-bh | 2026-12-11 |
+| Quality and safety | pass    | c17fbb305c49d96a | safety-bh  | 2026-12-11 |
+| Second safety      | pass    | c17fbb305c49d96a | safety2-a  | 2026-12-11 |
+| Advisor            | pass    | c17fbb305c49d96a | advisor    | 2026-12-11 |

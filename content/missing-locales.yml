@@ -22,6 +22,9 @@ articles:
   calm-cartoons-for-toddlers:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
+  do-screens-cause-adhd:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   family-digital-detox-plan:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
@@ -32,6 +35,9 @@ articles:
     locales: [fr, es, fa]
     reason: due 2026-12-25
   how-long-screen-detox-takes:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
+  is-snapchat-safe:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   kids-bypassing-screen-limits:
@@ -52,7 +58,13 @@ articles:
   reward-charts-that-work:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
+  screen-rules-child-with-adhd:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   screen-time-advice-by-country:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
+  screens-and-speech-delay:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   set-up-childs-new-phone:
