@@ -1,12 +1,14 @@
 #!/usr/bin/env node
-// Prints the translation.sourceHash to write in the translations of an article, page or author.
+// Prints, for each language of an article, page or author:
+// - Text: the fingerprint to write in the "Text" column of its review record (docs/editorial/playbook.md → Record)
+// - sourceHash: the value translations must carry in `translation.sourceHash`
 // Usage: npm run content:hash -- <key> [<key> ...]
 import { existsSync } from 'node:fs';
 import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { COLLECTIONS, CONTENT_DIR } from './lib/config.mjs';
 import { parseFrontmatter } from './lib/frontmatter.mjs';
-import { bodyHash } from './lib/hash.mjs';
+import { bodyHash, textFingerprint } from './lib/hash.mjs';
 
 const keys = process.argv.slice(2);
 if (!keys.length) console.error('usage: npm run content:hash -- <key> [<key> ...]');
@@ -16,11 +18,17 @@ for (const key of keys) {
   for (const collection of COLLECTIONS) {
     const dir = path.join(CONTENT_DIR, collection, key);
     if (!existsSync(dir)) continue;
-    for (const name of await readdir(dir)) {
-      const { data, body } = parseFrontmatter(await readFile(path.join(dir, name), 'utf8'));
-      if (name !== `index.${data.sourceLocale}.md`) continue;
-      console.log(`${collection}/${key} ${bodyHash(body)}`);
-      found = true;
+    const files = [];
+    for (const name of (await readdir(dir)).sort()) {
+      const locale = /^index\.([a-z]{2})\.md$/.exec(name)?.[1];
+      if (locale) files.push({ locale, ...parseFrontmatter(await readFile(path.join(dir, name), 'utf8')) });
+    }
+    const source = files.find((f) => f.locale === f.data.sourceLocale);
+    if (!source) continue;
+    found = true;
+    console.log(`${collection}/${key}`);
+    for (const f of files) {
+      console.log(`  ${f.locale}  Text ${textFingerprint(f.data, f.body)}  sourceHash ${bodyHash(source.body)}${f === source ? '  (source)' : ''}`);
     }
   }
   if (!found) {

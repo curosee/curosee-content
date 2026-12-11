@@ -6,6 +6,8 @@ import { mkdtempSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { parseFrontmatter } from './lib/frontmatter.mjs';
+import { textFingerprint } from './lib/hash.mjs';
 
 const SCRIPT = path.join(path.dirname(fileURLToPath(import.meta.url)), 'content-check.mjs');
 const LOCALES = ['en', 'fr', 'es', 'ar', 'fa'];
@@ -295,15 +297,26 @@ test('the editorial plan is checked against the articles and their review record
   assert.equal(unreviewed.code, 1);
   assert.match(unreviewed.out, /no review record docs\/editorial\/reviews\/sample\.md/);
 
-  const record = ['Sources', 'Quality and safety', 'Language fr', 'Language es', 'Language ar', 'Language fa', 'Advisor'].map((c) => `| ${c} | pass | a | b |`);
-  const reviewed = run(
+  const text = (l, body = 'Text.[^1] [Print it](/printables/screen-free-week)\n\n[^1]: Doe (2020). https://doi.org/10.1/x') => article(l, {}, body);
+  const reviewedRepo = (sourceText) =>
     fixture((root) => {
       write(root, PLAN, newRow);
-      write(root, 'docs/editorial/reviews/sample.md', record.join('\n'));
-      for (const l of LOCALES) write(root, `content/articles/sample/index.${l}.md`, article(l, {}, 'Text.[^1] [Print it](/printables)\n\n[^1]: Doe (2020).'));
-    }),
-  );
+      const stamp = (l) => {
+        const { data, body } = parseFrontmatter(text(l));
+        return textFingerprint(data, body);
+      };
+      const rows = [`| Writer | | | w | d |`];
+      for (const c of ['Sources', 'Quality and safety', 'Advisor']) rows.push(`| ${c} | pass | ${stamp('en')} | ${c} | d |`);
+      for (const l of LOCALES.slice(1)) rows.push(`| Translator ${l} | | | t | d |`, `| Language ${l} | pass | ${stamp(l)} | c | d |`);
+      write(root, 'docs/editorial/reviews/sample.md', `## Verdicts\n\n${rows.join('\n')}\n`);
+      for (const l of LOCALES) write(root, `content/articles/sample/index.${l}.md`, text(l));
+      if (sourceText) write(root, 'content/articles/sample/index.en.md', text('en', sourceText));
+    });
+  const reviewed = run(reviewedRepo());
   assert.equal(reviewed.code, 0, reviewed.out);
+  const changed = run(reviewedRepo('Changed.[^1] [Print it](/printables/screen-free-week)\n\n[^1]: Doe (2020). https://doi.org/10.1/x'));
+  assert.equal(changed.code, 1);
+  assert.match(changed.out, /"Sources" is not for this version of the text/);
 });
 
 test('a missing or unreadable editorial plan fails', () => {
@@ -316,7 +329,7 @@ test('a missing or unreadable editorial plan fails', () => {
 });
 
 test('printables and print pages are known routes', () => {
-  const body = '[a](/printables) [b](/printables/screen-free-week) [c](/print/sticker-chart-14) [d](/nowhere)';
+  const body = '[a](/printables) [b](/printables/screen-free-week) [c](/print/sticker-chart-14) [d](/printables/activities/x) [e](/nowhere) [f](/print/bingo)';
   const { out } = run(fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', {}, body))));
-  assert.deepEqual(out.match(/unknown app route \S+/g), ['unknown app route /nowhere']);
+  assert.deepEqual(out.match(/unknown app route \S+/g), ['unknown app route /nowhere', 'unknown app route /print/bingo']);
 });

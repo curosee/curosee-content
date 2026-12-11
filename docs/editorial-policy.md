@@ -11,7 +11,7 @@ Our articles are written by specialized AI agents. One agent writes. Another ope
 ## What we promise
 
 - **We show our sources.** Every article lists them, so you can check for yourself. What we can't source, we cut.
-- **We say who says what.** When the World Health Organization, the American Academy of Pediatrics and a national health body disagree, we show you both sides.
+- **We say who says what.** When the World Health Organization, the American Academy of Pediatrics and a national health body disagree, we show you each view.
 - **We don't invent** people, quotes, experts or numbers.
 - **We don't frighten or blame.** Every article ends with something to try together, away from the screen.
 - **We don't sell anything.** No ads, no payment for what we write, no affiliate links.
@@ -28,4 +28,4 @@ Please [tell us](/contact). If it could put a child at risk, we take the article
 
 ## Need help now?
 
-If someone is in immediate danger, call your local emergency number. You can find a free, confidential helpline in your country at [Find A Helpline](https://findahelpline.com).
+If someone is in immediate danger, call your local emergency number now. Look for a free helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go to a doctor, a hospital or an adult you trust.

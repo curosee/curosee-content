@@ -25,7 +25,7 @@
 // - crisis resources: content/guidelines/crisis-resources.yml schema and cross-checks (scripts/lib/crisis.mjs);
 //   the generated "help lines by country" section of content/pages/help/ matches the file (npm run help:build)
 // - editorial plan: docs/editorial/plan.csv (unique slugs and main queries), every published article is in it, new
-//   articles have a passed review record, a source and a link to a tool, course or printable; length by format
+//   articles have a passed review record, sources and a link to a tool, course or printable; length by format
 //   (scripts/lib/editorial.mjs)
 //
 // Usage: node scripts/content-check.mjs [--strict] [--quiet]
@@ -58,7 +58,7 @@ import {
 } from './lib/config.mjs';
 import { PLAN_FILE, REVIEWS_DIR, checkEditorial, parsePlan } from './lib/editorial.mjs';
 import { parseFrontmatter } from './lib/frontmatter.mjs';
-import { bodyHash } from './lib/hash.mjs';
+import { bodyHash, textFingerprint } from './lib/hash.mjs';
 import { duplicateParagraphs, footnotes } from './lib/lint.mjs';
 import { FORBIDDEN_PATTERNS, SUSPICIOUS_PATTERNS, findPatterns } from './lib/patterns.mjs';
 import { CRISIS_FILE, loadCrisis, withNumbersSection } from './lib/crisis.mjs';
@@ -316,7 +316,15 @@ else {
   }
   if (plan) {
     const articles = [...(entries.get('articles')?.values() ?? [])].flatMap((byLocale) =>
-      [...byLocale.values()].map(({ key, locale, file, body, data }) => ({ key, locale, file, body, sourceLocale: data.sourceLocale, published: data.draft !== true })),
+      [...byLocale.values()].map(({ key, locale, file, body, data }) => ({
+        key,
+        locale,
+        file,
+        body,
+        sourceLocale: data.sourceLocale,
+        published: data.draft !== true,
+        fingerprint: textFingerprint(data, body),
+      })),
     );
     /** @type {Record<string, string>} */
     const reviews = {};

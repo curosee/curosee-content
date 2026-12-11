@@ -71,7 +71,7 @@ The owner decided on 2026-12-11 that **agents approve everything, health and saf
 
 - The writer, the source checker and the safety checker of an article are different agents. Sensitive articles get a second, independent safety check.
 - A "no" on safety or sources is final. After two rounds the article stays unpublished.
-- Every new article leaves a record in `docs/editorial/reviews/`, or `content:check` fails.
+- Every new article leaves a record in `docs/editorial/reviews/`, tied to the exact text that was checked, or `content:check` fails.
 - The lead agent merges, once every check has passed.
 
 **Still the owner's:** the legal pages (`privacy`, `terms`, `cookie`, `legal-notice`; their `[PLACEHOLDERS]` stay), and publishing the About and help pages.
@@ -89,7 +89,7 @@ A piece is public when `draft` is not `true`; then every language file present i
 
 - No invented facts, statistics, citations, quotes, people, experts or credentials. No claim that a person or an expert reviewed a text.
 - No diagnosis, medication or supplement advice; no fear framing; no shaming of children or parents.
-- No help-line or emergency number typed into an article (wording: playbook → Safety checklist). Numbers live in `crisis-resources.yml` only.
+- No help-line or emergency number typed into an article (wording: `docs/editorial/help-wording.md`). Numbers live in `crisis-resources.yml` only.
 - No sexual image of a child copied, ever, and no advice that leads a parent to do it.
 - A site that refuses automated reading is left alone: no retry, no posing as a browser.
 - No third-party hotlinked images; no tracking pixels or scripts in Markdown.
@@ -103,7 +103,7 @@ AGENTS.md / CLAUDE.md        agent rules (CLAUDE.md imports this file)
 content/articles|pages|authors|activities|pocket-aids|taxonomies/
 content/guidelines/          screen-time.yml, crisis-resources.yml, glossary.yml (sources of truth)
 media/                       images (WebP, ≤ 1 MB)
-docs/editorial/              the article program: editorial-line.md, playbook.md, plan.csv, reviews/
+docs/editorial/              the article program: editorial-line.md, playbook.md, help-wording.md, plan.csv, reviews/
 docs/                        human-review.md, editorial-policy.md, cms-editor.md
 scripts/                     migration and validation tooling (content:check)
 editor/                      Sveltia CMS for editor.curosee.com (config.yml mirrors scripts/lib schemas)

@@ -42,13 +42,14 @@ A fact with its source.[^1] A link to [the family agreement](/print/family-agree
 
 ## When to get help
 
-...
+(sentences from docs/editorial/help-wording.md)
 
 This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.
 
 [^1]: Author A, Author B (2025). Title. *Journal*, 1(2), 3-4. https://doi.org/...
 ```
 
+- **Not in English?** If the brief names another source language, it is `sourceLocale` and the file's name.
 - **`category`:** `screen-exposure` (what screens do), `parental-education` (rules, phones, safety, apps), `research-findings`, `screen-time-alternatives` (screen-free ideas, printables).
 - **`tags`, `faq`, `image`:** leave out unless the brief asks.
 - **The medical line** goes at the end of health and safety articles only.
@@ -56,14 +57,14 @@ This article is general information, not medical advice. If you are worried abou
 
 ## Sources
 
-- Open every link before citing it. Title, authors and year must match. A DOI that opens another paper is an invented source.
+- Every footnote has an `https://` link. Open it before citing it. Title, authors and year must match. A DOI that opens another paper is an invented source.
 - Prefer reviews and official guidelines, from the last 10 years. Cite the abstract if the paper is paid for.
 - A site that refuses you is left alone: no retry, no posing as a browser. Use another source or cut the claim.
 - All hours-by-age guidance comes from `content/guidelines/screen-time.yml`, with the body and the year.
 
 ## Links
 
-Locale-free paths only: `/articles/<slug>`, `/tools/...`, `/courses/...`, `/printables/...`, `/print/<id>`. The exact ones are in the editorial line → What only CuroSee has. Not `/pages/help`: it isn't published.
+Locale-free paths only: `/articles/<slug>`, `/tools/...`, `/courses/...`, `/printables/...`, `/print/<id>`. The exact ones are in the editorial line → What only CuroSee has. Nothing else counts. Not `/pages/help`: it isn't published.
 
 ## Images
 

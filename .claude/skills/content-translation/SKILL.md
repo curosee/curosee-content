@@ -35,8 +35,8 @@ Never mark your own work `reviewed`. Never translate from a translation; always 
 
 - Natural sentences in the target language at the same plain reading level. Restructure sentences when needed.
 - Replace examples that don't travel (US school grades, Thanksgiving, dollars, miles, imperial units) with neutral or local ones. Use metric units and local date formats.
-- Guidance bodies: lead with the reader's national guidance when it exists (for example the French commission in `fr`), but keep all three positions (`screen-time.yml` → `presentation`).
-- No help-line number in an article. The emergency sentence in each language is in `crisis-resources.yml` → `localeDefaults`; then the link to findahelpline.com.
+- Advice by age: lead with the reader's own country when `screen-time.yml` has it (the French commission in `fr`). Keep every position the source shows, each with its name and year.
+- No help-line number in an article. Copy the sentences of `docs/editorial/help-wording.md` in your language.
 - Translate safety sentences first and completely: a lost "not" or "today" can harm a child.
 - Respect family diversity and faith practices without stereotypes. Do not add religious references the source does not have.
 - Idioms: drop or replace with a plain phrase.
@@ -81,7 +81,7 @@ Everything a reader sees otherwise is translated: headings, alt text, FAQ, descr
 - [ ] Examples, units and dates localized; no US-only references presented as universal
 - [ ] fa: ی/ک, ZWNJ, Persian digits; ar/fa: Arabic punctuation, no HTML
 - [ ] description 120-160 characters and imageAlt written in this language (see seo-geo)
-- [ ] translation.status: machine and sourceHash set by the script
+- [ ] translation.status: machine, sourceHash from npm run content:hash
 - [ ] npm run content:check has nothing about my file
 ```
 

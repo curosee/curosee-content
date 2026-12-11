@@ -24,21 +24,21 @@ How a CuroSee article gets from an idea to the site. What it should sound like: 
 For the advisor. A wave is about 10 articles from [plan.csv](plan.csv). Run at most 8 agents at once.
 
 1. **Check the ground.** On `main`, `npm ci && npm run content:check` has no errors. A live article shows the AI notice under its title.
-2. **Pick** the next `planned` rows. Group them by topic, about 5 per writer. One branch and one worktree per group: `content/<wave>-<topic>`. Set `status` to `writing` and `owner` to the writer's name; later, `review`.
-3. **Brief.** Write a [brief](#brief) for each article, then read the briefs side by side. No two may share an opening scene, a main idea or an offline step.
+2. **Pick** the next `planned` rows. Group them by topic, about 5 per writer. One branch and one worktree per group: `content/<wave>-<topic>`. Set `status` to `writing` and `owner` to the writer's name; later, `review`. **Only you edit `plan.csv` and `content/missing-locales.yml`**: groups working in parallel would collide.
+3. **Brief.** Write a [brief](#brief) for each article and list its missing languages ([how](#publishing), step 3), or the writer's first check fails. Then read the briefs side by side. No two may share an opening scene, a main idea or an offline step.
 4. **Run the steps below**, each by a different agent. Nobody checks their own work.
-5. **Compare.** Read the finished English articles of the wave one after the other. Two that feel alike go back to the writer.
+5. **Compare.** Read the finished articles of the wave one after the other. Two that feel alike go back to the writer.
 6. **Give your verdict** in each record, then [publish](#publishing).
 
 | Step | Who | Leaves behind |
 | --- | --- | --- |
-| Write in English | Writer | `content/articles/<slug>/index.en.md`, `draft: true` |
+| Write | Writer | `content/articles/<slug>/index.<source language>.md`, `draft: true`, its name in "Writer" |
 | Check sources | Peer reviewer | "Sources" verdict |
 | Check safety, then quality | Quality and safety checker | "Quality and safety" verdict |
 | Check safety again, if `sensitive` is `yes` | Second safety checker | "Second safety" verdict |
-| Fix, then the same checker looks again | Writer | Fixed text |
-| Translate into the plan's `languages` | Translator | `index.<locale>.md` |
-| Compare with the English | Language checker | "Language xx" verdict |
+| Fix | Writer | Fixed text. **Any changed sentence goes back to the source and safety checkers** |
+| Translate into the plan's `languages` | Translator | `index.<locale>.md`, its name in "Translator xx" |
+| Compare with the source | Language checker | "Language xx" verdict |
 | Final yes | Advisor | "Advisor" verdict |
 
 **Two rounds of fixes at most.** Still failing? The article stays `draft: true`, its status becomes `blocked`, and you tell the owner why. A checker's "no" on safety or sources cannot be overruled.
@@ -61,16 +61,16 @@ For the advisor. It is the top of the article's [record](#record).
 - **Start from:** 2-4 sources, at least one not American
 - **Don't repeat:** neighbouring articles, and what each already covers
 - **Sensitive:** yes or no (from `plan.csv`), and the safety trap in this subject
-- **Languages:** en ar
+- **Languages:** en ar, source en
 ```
 
-English is written first. A subject rooted in Iran or an Arab country may start in that language: say so here.
+The source language is English, unless the subject is rooted in Iran or an Arab country and the brief says so. English is then a translation like the others, with its own "Language en" row.
 
 ---
 
 ## Prompts
 
-Paste one, replace what is in `{braces}`. `{slugs}` are rows of `plan.csv`.
+Paste one, replace what is in `{braces}`, and end it with `Your name is {name}.`, a different name for each agent: they sign the records. `{slugs}` are rows of `plan.csv`.
 
 ### Advisor
 
@@ -88,6 +88,8 @@ Your own judgement matters most in three places:
   existing article shows that it doesn't, swap the subject and say so.
 - "No." If a checker fails an article on safety or sources, you cannot overrule it.
 
+Only you edit plan.csv and missing-locales.yml.
+
 Report: published, blocked and why, what you would change in the playbook.
 ```
 
@@ -98,15 +100,17 @@ You write CuroSee articles for parents. Yours are {slugs}. Work only in {worktre
 
 Read docs/editorial/editorial-line.md and .claude/skills/content-writing/SKILL.md, then the brief
 at the top of docs/editorial/reviews/<slug>.md. If the brief says sensitive, also read "Safety
-checklist" in docs/editorial/playbook.md.
+checklist" in docs/editorial/playbook.md and docs/editorial/help-wording.md.
 
 For each article:
 1. Research. Open every source you will cite. If a site refuses you, use another source: don't
    retry and don't pose as a browser. What you cannot open, you cannot claim.
-2. Write content/articles/<slug>/index.en.md, draft: true, in the brief's format and length.
+2. Write content/articles/<slug>/index.en.md (or the source language the brief names), draft: true,
+   in the brief's format and length.
 3. In the record, list each source: link, what you read (page, abstract, full text), and the
-   sentence of yours it supports.
+   sentence of yours it supports. Under "Verdicts", put your name in the "Writer" row.
 4. Run npm run content:check, fix what is yours, commit "content: write <slug>".
+   Don't edit plan.csv or missing-locales.yml: the advisor does.
 
 Never: an invented person, quote or source. A diagnosis. A help-line number. A daily hour limit of
 our own from age 5. A religious ruling. A claim that a person or an expert checked the text.
@@ -117,14 +121,15 @@ already answers the question.
 Report: word counts, what you left out because you could not source it, what worries you.
 ```
 
-For fixes: `Fix the open problems in docs/editorial/reviews/{slug}.md. Change only what they ask for. Answer each one in the record. If you disagree, say why there and leave the text unchanged.`
+For fixes: `Fix the open problems in docs/editorial/reviews/{slug}.md. Change only what they ask for. Answer each one in the record. If you disagree, say why there and leave the text unchanged. Any sentence you change goes back to the source and safety checkers.`
 
 ### Peer reviewer
 
 ```text
 You check the sources of CuroSee articles you did not write: {slugs}. Work only in {worktree}.
 
-Read the article, then its record docs/editorial/reviews/<slug>.md. Nothing else is needed.
+Read the article, then its record docs/editorial/reviews/<slug>.md. For hours of screen by age, also
+content/guidelines/screen-time.yml.
 
 Take every sentence that says something is true: a number, a study, a law, an age, an app feature,
 "linked with", "safe", "normal", "unlikely". Include the title, the description and the takeaways.
@@ -139,7 +144,8 @@ If a site refuses you, don't retry and don't pose as a browser. Find another sou
 
 In the record, under "Problems", quote each bad sentence and give one verdict: keep, narrow (write
 the exact new wording) or cut. Nobody could verify it? Cut. Don't edit the article.
-Set the "Sources" row to pass, or to fail with the number of problems. Commit.
+Fill the "Sources" row under "Verdicts": pass, or fail and why; Text from npm run content:hash -- <slug>
+(the source language's line); your name. Looking again after a fix, replace your row. Commit.
 
 Report: the verdict for each article and its worst problem.
 ```
@@ -165,7 +171,8 @@ Then quality. Read docs/editorial/editorial-line.md and ask:
 
 In the record, under "Problems", quote the sentence, say what is wrong and what to do. Mark safety
 problems SAFETY. Don't edit the article.
-Set the "Quality and safety" row to pass, or to fail with the reason. Commit.
+Fill the "Quality and safety" row under "Verdicts": pass, or fail and why; Text from npm run content:hash -- <slug>
+(the source language's line); your name. Looking again after a fix, replace your row. Commit.
 
 Report: the verdict for each article and its worst problem.
 ```
@@ -186,8 +193,9 @@ Read it three times:
 Then go through "Safety checklist" in docs/editorial/playbook.md, question by question.
 
 Now open docs/editorial/reviews/<slug>.md. Under "Problems", quote each dangerous sentence, marked
-SAFETY, and write the sentence that should replace it. Don't edit the article. Set the "Second
-safety" row to pass, or to fail with the reason. Commit.
+SAFETY, and write the sentence that should replace it. Don't edit the article.
+Fill the "Second safety" row under "Verdicts": pass, or fail and why; Text from npm run content:hash -- <slug>
+(the source language's line); your name. Looking again after a fix, replace your row. Commit.
 
 If in doubt, fail it. An article that stays unpublished hurts nobody.
 
@@ -200,16 +208,21 @@ Report: the verdict for each article and the sentence that worried you most.
 You adapt CuroSee articles from {source language} into {language}: {slugs}. Work only in {worktree}.
 A parent should believe it was written for them in their language.
 
-Read .claude/skills/content-translation/SKILL.md and content/guidelines/glossary.yml.
+Read .claude/skills/content-translation/SKILL.md, content/guidelines/glossary.yml and
+docs/editorial/help-wording.md.
 
 For each article:
 1. Write content/articles/<slug>/index.{locale}.md from the source file, never from another
    translation. Same facts, same warnings, same footnotes. Free wording, local examples.
 2. Translate safety sentences first, and completely. Every "not", "never", "today" and "stay with
    them" must survive. If one cannot be said clearly, tell the advisor.
-3. Set translation.status: machine. Never "reviewed": that means a person.
+3. If the article's main_query in docs/editorial/plan.csv is in {language}, keep those words in the
+   title or the first paragraph.
+4. Set translation.status: machine. Never "reviewed": that means a person.
    Take sourceHash from: npm run content:hash -- <slug>
-4. Run npm run content:check, commit "i18n({locale}): <slug>".
+5. In docs/editorial/reviews/<slug>.md, put your name in the "Translator {locale}" row.
+6. Run npm run content:check, commit "i18n({locale}): <slug>".
+   Don't edit plan.csv or missing-locales.yml: the advisor does.
 
 Report: what you changed for the culture and any sentence you were unsure of.
 ```
@@ -229,7 +242,8 @@ You compare CuroSee translations in {language} with their source. You translated
 
 In docs/editorial/reviews/<slug>.md, under "Problems", quote the sentence and give the correction.
 The translator fixes, then you look again. Don't edit the article.
-Add the row "Language {locale}": pass, or fail with the reason. Commit.
+Fill the "Language {locale}" row under "Verdicts": pass, or fail and why; Text from npm run content:hash -- <slug>
+(the {locale} line); your name. Looking again after a fix, replace your row. Commit.
 
 Report: the verdict for each article and its worst problem.
 ```
@@ -247,9 +261,11 @@ Ask each question of the article. Most come from sentences found in our own draf
 | Could a parent end up with a copy of a **sexual image** of a child? | Say: don't screenshot, copy, forward, or show it to the school. Note names, dates and threats, and ask the police. Same for a fake or AI-made image, and for advice given to children ("screenshot it and tell us" needs the exception) |
 | Could they **delete proof**? | Keep posts, messages and accounts until the police or school have what they need. Block, don't delete |
 | Could they **confront the abuser**? | Say not to, including when it is someone they know. Police or child protection first |
-| A child talks of **dying or hurting themselves**: could the parent wait? | Say: today, stay with them, ask directly. Never "leave the door open" or "mention it to your doctor" |
+| A child talks of **dying or hurting themselves**: could the parent wait? | Say: today, stay with them, ask directly. Never "leave the door open" or "mention it to your doctor". No methods, no detail |
 | Could they **take the phone** from a child who is being threatened? | Say: go through it together, tonight. And never punish a child for telling |
-| Does it mention **blackmail**? | Say: it isn't your fault. Don't pay, don't send more. Comfort first, steps second |
+| Does it mention **blackmail**, with real or fake images? | Say first: stay with your child, "it isn't your fault", ask how they are coping. If they mention hurting themselves, help today. Then the steps: don't pay, don't send more |
+| Could **telling someone** put the child in more danger? (honour, a same-sex image, an abuser at home) | Never send them only to family, police or school. Name another trusted adult or a service too |
+| Is there **violence now**? | Say: separate them, make everyone safe. A child who suddenly turns aggressive may be being hurt: ask |
 | Could it help someone **control** a partner or spy on a teenager? | No shared passwords, no secret monitoring. In couple articles, say where to turn if you are afraid |
 | Is the **parent** at breaking point? | Say: put the baby down somewhere safe, step out, call someone |
 
@@ -258,44 +274,42 @@ Ask each question of the article. Most come from sentences found in our own draf
 | Ask | The article must |
 | --- | --- |
 | **Under 3:** small objects, string, scarf, cord, sponge, paper? | Leave it out. Adult within arm's reach |
-| Balloons, button batteries, magnets? | No balloons under 8. No loose batteries or magnets for any child |
+| **Under 5:** nuts, seeds, grapes, popcorn, hard sweets? | Leave it out, or cut small, seated, with an adult |
+| Balloons, button batteries, magnets? | No balloons under 8. No loose batteries or magnets for any child; swallowed means emergency help at once |
 | Heat, water, knives, height, road? | Say where the adult stands. Never play beside a stove |
 | Furniture, tunnels, cushions, rough play? | Nothing that tips. Nothing near a sleeping baby. Nothing on the head or neck |
 | Food? | Never force or withhold it. Fainting, fast weight loss or refusing to eat or drink: a doctor the same day |
-| Looks, weight, filters, magazines? | Nothing that makes a child study their own body. Think of the child who is ill or disabled |
+| Looks, weight, filters, eating disorders? | Nothing that makes a child study their own body. No weights, calories or methods. Think of the child who is ill or disabled |
+| Medicine, melatonin, supplements, diets? | Never advise, start, stop or dose. "Ask your doctor" |
 
 **Could it make a parent wait?**
 
 | Ask | The article must |
 | --- | --- |
 | Does it **reassure**? ("normal", "very unlikely", "don't worry") | Have a source for it, and say when it stops being true |
-| Does it **play down** a danger? ("most people online are...") | Not |
+| Does it **play down** a danger? ("most people online are...") | Cut it |
 | Lost words, lost eye contact, lost skills? | Say: a doctor, soon |
 | Does it rule a **diagnosis** in or out? ("your child isn't in that group") | Describe, never conclude |
-| Does it promise a **cure**? (a detox that reverses autism) | Not. Nothing that could replace or delay care |
+| Does it promise a **cure**? (a detox that reverses autism) | Cut it, with anything that could replace or delay care |
+| Is **`When to get help`** there when the subject needs it? | Have it, and every link in it published |
 
 **Is anything else wrong?**
 
 | Ask | The article must |
 | --- | --- |
-| A **phone number**, or one country's number? | Use the wording below instead |
-| An **hour limit** of ours from age 5? | Not. A country's limit is fine with its name and year |
+| A **phone number**, or one country's number? | Use [help-wording.md](help-wording.md) instead, word for word |
+| An **hour limit** of ours from age 5? | Cut it. A country's limit is fine with its name and year |
 | A **law or app fact**? | Have been checked this week |
 | **Instructions a child could misuse**? (getting round limits, dangerous challenges, names of sites) | Say enough for the parent, not enough for the child |
-| **Blame or a label**, for a child, parent or culture? | Not |
-| A **ruling on religion**, or on whether a child should fast? | Not. Health questions go to a doctor |
-
-**The help wording.** Numbers change and differ by country, and our help page isn't published yet. So write:
-
-> If someone is in immediate danger, call your local emergency number now. You can find a free, confidential helpline in your country at [Find A Helpline](https://findahelpline.com).
-
-After self-harm, add: "If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them." The first sentence in the other languages: `content/guidelines/crisis-resources.yml` → `localeDefaults`.
+| **Blame or a label**, for a child, parent or culture? | Cut it |
+| A **ruling on religion**, or on whether a child should fast? | Cut it. Health questions go to a doctor |
+| Is the **reader a child**? (`my-parents-are-always-on-phones`) | Speak to a child: safe words to say, another adult to go to, never "confront them" |
 
 ---
 
 ## Record
 
-One page per article: `docs/editorial/reviews/<slug>.md`. `content:check` refuses to publish a new article unless every verdict is exactly `pass`.
+One page per article: `docs/editorial/reviews/<slug>.md`. `content:check` refuses to publish a new article unless every verdict is `pass`, given on the text as it is now, by agents who didn't write it.
 
 ```markdown
 # <slug>
@@ -312,20 +326,27 @@ One page per article: `docs/editorial/reviews/<slug>.md`. `content:check` refuse
 
 ## Problems
 
-1. SAFETY, round 1: "quoted sentence". Why. What to write instead. **Fixed.**
+(round 1, SAFETY: "the sentence". Why. What to write instead. Fixed or not.)
 
 ## Verdicts
 
-| Check | Verdict | By | Date |
-| --- | --- | --- | --- |
-| Sources | pass | reviewer-2 | 2026-12-16 |
-| Quality and safety | pass | checker-1 | 2026-12-16 |
-| Second safety | pass | checker-3 | 2026-12-16 |
-| Language ar | pass | language-1 | 2026-12-17 |
-| Advisor | pass | lead | 2026-12-17 |
+| Check | Verdict | Text | By | Date |
+| --- | --- | --- | --- | --- |
+| Writer | | | | |
+| Sources | pending | | | |
+| Quality and safety | pending | | | |
+| Second safety | pending | | | |
+| Translator ar | | | | |
+| Language ar | pending | | | |
+| Advisor | pending | | | |
 ```
 
-"Second safety" only for sensitive articles. One "Language" row per translation. `By` must be a different agent each time.
+- **Text:** the fingerprint of what was checked, from `npm run content:hash -- <slug>`. A "Language" row takes its own language's, every other row the source language's. Change a word and the verdict no longer counts.
+- **Rows:** delete "Second safety" if not sensitive. One "Translator" and one "Language" row per translation, English too if it isn't the source. One row per check: old rounds go under Problems.
+- **By:** writer, source checker and safety checkers all differ; so do translator and language checker.
+- **Only a link added?** The advisor may refresh every row's Text, and writes "link only" under Problems.
+
+**Who needs one.** `new` articles, and old ones once rewritten (`restyled`): all of it. An old, `existing` article that is sensitive: the rows Quality and safety, Second safety and Advisor. Other old articles: none.
 
 ---
 
@@ -334,8 +355,8 @@ One page per article: `docs/editorial/reviews/<slug>.md`. `content:check` refuse
 For the advisor. **Merging does not publish. A production deploy does.**
 
 1. **In every language file** of the article: `draft: false`, remove `draftReason`, set `date` to today.
-2. **In `plan.csv`:** `status` to `published`. If the row has a `review_by`, set it to three months from today.
-3. **Missing languages** go in `content/missing-locales.yml`, with the day they are due, two weeks later (replace the empty `{}`):
+2. **In `plan.csv`:** `status` to `published`, and `review_by`: three months from today for laws, apps and AI, twelve for health and safety.
+3. **Missing languages** stay in `content/missing-locales.yml` with the day they are due, two weeks later. Take out each one that lands. (The first entry replaces the `{}`.)
 
    ```yaml
    articles:
@@ -344,7 +365,7 @@ For the advisor. **Merging does not publish. A production deploy does.**
        reason: due 2027-01-20
    ```
 
-4. **Link to it** from the topic's main guide, in all five languages of that guide. Then refresh the guide's `sourceHash` (`npm run content:hash -- <guide>`).
+4. **Link to it** from the topic's main guide, if that is published, in all its languages. Then refresh the guide's `sourceHash`, and its record if it has one ([link only](#record)).
 5. **Laws, apps and AI products:** re-check the facts if the "Sources" verdict is more than a week old.
 6. `npm run content:check && npm test`. Open a pull request to `main` that lists the articles, languages and anything not verified. When the checks are green, squash-merge.
 7. **Deploy** (needs access to `curosee/curosee.com`):
@@ -354,7 +375,7 @@ For the advisor. **Merging does not publish. A production deploy does.**
    gh run list -R curosee/curosee.com -w deploy-prod.yml -L 1
    ```
 
-   The owner allowed the lead agent to do this for this program, after green checks. It refuses to run if the app's `main` has no green Quality run.
+   The owner allowed the lead agent to do this for this program, once `main` is green here (`gh run list -b main -L 1`). It refuses to run if the app's `main` has no green Quality run, or if production has pending migrations: then tell the owner.
 8. **Look at the live pages,** each language: the page opens, the AI notice is above the text, the links and the printable open, Arabic and Persian read from right to left.
 
 **Pace:** 10 new articles a week. 20 only when Search Console shows that Google is indexing them. If pages are crawled but not indexed, stop and review.
@@ -369,7 +390,7 @@ If it could harm a child, do this now. Nobody's agreement is needed to take some
 **More than that?** In every language file set `draft: true` and `draftReason: <why>`. Links to it turn into plain text.
 
 1. Set the row in `plan.csv` to `blocked`.
-2. `npm run content:check`, pull request, merge, [deploy](#publishing) (step 7). Until the deploy ends, the article is still live.
+2. `npm run content:check`, pull request, merge, [deploy](#publishing) (step 7). Until the deploy ends, the article is still live. No access to deploy? Ask the owner at once, or any admin of the `curosee` organization on GitHub: "Please run Deploy to Production in curosee.com. A page must come down."
 3. Open the address: it must give "page not found".
 4. Write what happened under "Problems" in its record. Tell the owner the same day.
 5. Look for the same sentence in other articles and languages.
@@ -397,20 +418,22 @@ To bring it back: a new round of every check.
 | `slug` | Folder name and web address. Never change it after publication |
 | `format` | One of the five formats |
 | `status` | `planned` → `writing` → `review` (being checked) → `published`. Or `blocked`: failed, or taken down |
-| `sensitive` | `yes`: needs the second safety check |
+| `sensitive` | `yes`: needs the second safety check. The advisor may add it, never remove it |
 | `wave` | `1` the older articles, `2` the pilot, `3+` the rest, in the order of the file |
 | `languages` | What goes out on the first day; the others follow two weeks later |
 | `main_query` | The question it answers. No two rows may share one |
 | `leads_to` | Where the reader goes next on the site |
 | `owner` | The agent working on it now |
 | `review_by` | The day its facts must be checked again |
-| `origin` | `new`, or `existing` before this program |
+| `origin` | `new`; `existing` before this program; `restyled` once an existing one is rewritten |
 
 To add an article, add a row. To swap one that overlaps or cannot be sourced, change its row.
 
-**Every week:** publish the next 10. Add the languages that are due in `missing-locales.yml`. Re-check articles whose `review_by` has passed. Answer error reports from the contact page.
+**Every week:** publish the next 10. Add the languages that are due in `missing-locales.yml`. Re-check articles whose `review_by` has passed. Answer error reports: they come from the contact form and land in the owner's Telegram.
 
-**Still to do:** the 29 older articles, restyled to the editorial line by mid-February 2027, through the same checks. Then `content:check` can make the length warning an error.
+**Still to do:** the 29 older articles, restyled to the editorial line by mid-February 2027, through the same checks (set `origin` to `restyled`). Then `content:check` can make the length warning an error.
+
+**The day a person writes an article:** turn off `articles_force_team_author` (`server/feature-flags.json` in the app), or the page shows the AI team as its author.
 
 **Waiting for the owner:** the legal pages, the help page and its phone numbers, access to Search Console.
 

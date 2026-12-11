@@ -159,7 +159,7 @@ npm test                  # tooling tests
 npm run schema:build      # regenerate schema/*.schema.json after editing scripts/lib/schema.mjs, crisis.mjs, pocket-aids.mjs or activities-schema.mjs
 npm run help:build        # rewrite the "help lines by country" section of content/pages/help/ from crisis-resources.yml
 npm run activities:build  # regenerate data/activities.json after editing content/activities or materials.yml
-npm run content:hash -- <key>   # print the sourceHash for an article's, page's or author's translations
+npm run content:hash -- <key>   # print the sourceHash for translations and the Text for review records
 npm run activities:hash   # print (or --write) translation sourceHash values for activities
 npm run pocket-aids:hash -- <set> [locale…]   # record the source hash in up-to-date pocket-aid translations
 ```
@@ -173,7 +173,7 @@ warning. It warns (no failure) on citation template placeholders such as `[Titre
 target is a draft in every locale.
 
 It checks `docs/editorial/plan.csv` against the articles (`scripts/lib/editorial.mjs`): unique questions, every published
-article listed, and for new articles a passed review record, a source and a link to a tool, course or printable. Length
+article listed, and for new and rewritten articles a passed review record, sources and a link to a tool, course or printable. Length
 outside the format is a warning.
 
 It also validates `content/guidelines/crisis-resources.yml` (schema and cross-checks in `scripts/lib/crisis.mjs`) and

@@ -59,6 +59,18 @@ export const ALLOWED_LINK_SCHEMES = ['https:', 'mailto:', 'tel:'];
  */
 export const ALLOWED_HTML_TAGS = [];
 
+/**
+ * The tools and printables an article can send a reader to (listed for writers in docs/editorial/editorial-line.md).
+ * `/print/<id>` is the print page of one printable, without an account; `/printables/<slug>` its library page.
+ */
+export const ASSET_PAGES = [
+  ...['screen-time', 'media-plan', 'sleep-risk-calculator', 'family-scheduler', 'detox-challenge', 'content-recommender'].map((t) => `/tools/${t}`),
+  ...['sticker-chart-7', 'sticker-chart-14', 'sticker-chart-30', 'sticker-sheet', 'bedtime-chart-blank', 'family-agreement-blank'].map((p) => `/print/${p}`),
+  ...['screen-free-week', 'activities'].map((p) => `/printables/${p}`),
+  ...['calm-limit-setter', 'conflict-de-escalation', 'connection-first', 'conversation-starters', 'micro-alternatives', 'urge-surfing'].map((c) => `/printables/${c}`),
+  ...['ages-0-2', 'ages-3-5', 'ages-6-9', 'ages-10-12', 'teens', 'together'].map((d) => `/printables/activity-cards-${d}`),
+];
+
 /** App routes (locale-agnostic) that internal Markdown links may point to besides content entries. */
 export const KNOWN_APP_ROUTES = [
   '/',
@@ -76,6 +88,6 @@ export const KNOWN_APP_ROUTES = [
   '/login',
   '/register',
   '/dashboard',
+  ...ASSET_PAGES,
 ];
-/** `/print/<id>` is the print page of one printable (no account needed); `/printables/<slug>` its library page. */
-export const KNOWN_APP_ROUTE_PREFIXES = ['/courses/', '/tools/', '/printables/', '/print/'];
+export const KNOWN_APP_ROUTE_PREFIXES = ['/courses/', '/tools/', '/printables/activities/'];

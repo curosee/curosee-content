@@ -65,10 +65,10 @@ The app writes it from the frontmatter. Content only has to be true.
 
 ## Internal links
 
-- Each article links to at least one tool, course or printable (`content:check` fails without it) and to its topic's main guide. Use descriptive anchor text ("our screen-time calculator", not "click here").
+- Each article links to at least one tool, course or printable (`content:check` fails without it), and to its topic's main guide once that is published. Use descriptive anchor text ("our screen-time calculator", not "click here").
 - Link from the most relevant sentence, not a list dump at the end. 3-6 contextual links per 1,000 words is plenty.
 - Courses: `/courses/<slug>` (for example `/courses/screen-smart-families`). Tools: `/tools/screen-time`, `/tools/sleep-risk-calculator`, `/tools/media-plan`, `/tools/family-scheduler`, `/tools/detox-challenge`, `/tools/content-recommender`. Printables: `docs/editorial/editorial-line.md` → What only CuroSee has.
-- No orphan pages: when a new article is published, the topic's main guide links to it.
+- No orphan pages: when a new article is published, the topic's main guide, if published, links to it.
 
 ## llms.txt
 
@@ -93,7 +93,7 @@ Suggested top-level description for the generator: "CuroSee: free, sourced help 
 - [ ] slug: ASCII kebab-case, 3-6 words; renamed slugs added to aliases
 - [ ] first 40-60 words answer the title
 - [ ] facts carry body + year inline and a footnote that opens
-- [ ] a link to a tool, course or printable, and to the topic's main guide
-- [ ] main_query unique in plan.csv; the main guide links here
+- [ ] a link to a tool, course or printable, and to the topic's main guide if published
+- [ ] main_query unique in plan.csv
 - [ ] image local WebP with localized alt
 ```

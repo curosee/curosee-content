@@ -32,8 +32,8 @@ Words are counted without the sources. `content:check` warns beyond 15%.
 - **The answer in the first paragraph**, 40-60 words, scene included. Apps and search engines quote this paragraph alone, so it must make sense alone.
 - **`## Try this offline`**: a bold name, then time, ages and what you need, then 2-4 numbered steps. Free, at home or outside, doable this week. In an urgent article (blackmail, grooming) it comes last and is something gentle for afterwards.
 - **At least one link** to a [tool, course or printable](#what-only-curosee-has).
-- **Sources** as footnotes.
-- **`## When to get help`** when the subject touches sleep, food, development, mood, aggression, bullying or abuse.
+- **Sources** as footnotes, each with a link.
+- **`## When to get help`** when the subject touches sleep, food, development, mood, aggression, bullying or abuse. Its wording: [help-wording.md](help-wording.md).
 
 Keep those headings word for word: the app styles them. All five languages are in `content/guidelines/glossary.yml` → `headings`.
 
@@ -106,7 +106,7 @@ Plain words, for a 12-year-old reader. Sentences under 20 words on average, one 
 
 ## What only CuroSee has
 
-Link to the thing itself. All of it is free, without an account (in a course, the first module).
+Link to the thing itself: `content:check` accepts only these. All of it is free, without an account (in a course, the first module).
 
 | For | Link |
 | --- | --- |
@@ -119,7 +119,7 @@ Link to the thing itself. All of it is free, without an account (in a course, th
 | Tools | `/tools/` + `screen-time`, `media-plan`, `sleep-risk-calculator`, `family-scheduler`, `detox-challenge`, `content-recommender` |
 | Courses | `/courses/<slug>`, as in `plan.csv` |
 
-Name no other printable: if it isn't here, it doesn't exist. Never write "coming soon".
+Name no other printable: if it isn't here, it doesn't exist. (Adding one? Here and in `ASSET_PAGES`, `scripts/lib/config.mjs`.) Never write "coming soon".
 
 ## One idea, one home
 
