@@ -24,8 +24,8 @@ Second safety (safety2-f), follow-up round 2: both my sentences are in word for 
 
 ## Verdicts
 
-| Check | Verdict | Text | By | Date |
-| --- | --- | --- | --- | --- |
-| Quality and safety | pass | c2862ac7027b09b4 | safety-f | 2026-12-11 |
-| Second safety | pass | c2862ac7027b09b4 | safety2-f | 2026-12-11 |
-| Advisor | pass | 133dcd336b40566f | advisor | 2026-12-11 |
+| Check              | Verdict | Text             | By        | Date       |
+| ------------------ | ------- | ---------------- | --------- | ---------- |
+| Quality and safety | pass    | c2862ac7027b09b4 | safety-f  | 2026-12-11 |
+| Second safety      | pass    | c2862ac7027b09b4 | safety2-f | 2026-12-11 |
+| Advisor            | pass    | c2862ac7027b09b4 | advisor   | 2026-12-11 |

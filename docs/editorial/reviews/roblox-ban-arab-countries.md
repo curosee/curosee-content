@@ -128,4 +128,4 @@ Sources, follow-up 2 (sources-f, 2026-12-11, Text 3656dce918413235): the blackma
 | Second safety      | pass                 | 3656dce918413235 | safety2-f       | 2026-12-11 |
 | Translator en      | translated (machine) |                  | translator-ar-1 | 2026-12-11 |
 | Language en        | pass                 | 211f6bd9dbdc0177 | language-en-f   | 2026-12-11 |
-| Advisor            | pass                 | 64923d1b19666ed0 | advisor         | 2026-12-11 |
+| Advisor            | pass                 | 3656dce918413235 | advisor         | 2026-12-11 |

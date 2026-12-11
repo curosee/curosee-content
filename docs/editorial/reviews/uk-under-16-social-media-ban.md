@@ -82,5 +82,5 @@ Sources, follow-up (sources-f, 2026-12-11, Text 5817eee9e3b20b73): new paragraph
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             |         | 5817eee9e3b20b73 | writer-5k | 2026-12-11 |
 | Sources            | pass    | 5817eee9e3b20b73 | sources-f | 2026-12-11 |
-| Quality and safety | pass | 5817eee9e3b20b73 | safety-f | 2026-12-11 |
-| Advisor            | pass    | b161012c7a792748 | advisor   | 2026-12-11 |
+| Quality and safety | pass    | 5817eee9e3b20b73 | safety-f  | 2026-12-11 |
+| Advisor            | pass    | 5817eee9e3b20b73 | advisor   | 2026-12-11 |

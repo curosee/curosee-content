@@ -88,6 +88,6 @@ Sources, follow-up (sources-f, 2026-12-11, Text ab7a3993a48895d0): cross-links o
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             | written | ab7a3993a48895d0 | writer-5j | 2026-12-11 |
 | Sources            | pass    | ab7a3993a48895d0 | sources-f | 2026-12-11 |
-| Quality and safety | pass | ab7a3993a48895d0 | safety-f | 2026-12-11 |
+| Quality and safety | pass    | ab7a3993a48895d0 | safety-f  | 2026-12-11 |
 | Second safety      | pass    | ab7a3993a48895d0 | safety2-f | 2026-12-11 |
-| Advisor            | pass    | b05816dfe900bac3 | advisor   | 2026-12-11 |
+| Advisor            | pass    | ab7a3993a48895d0 | advisor   | 2026-12-11 |

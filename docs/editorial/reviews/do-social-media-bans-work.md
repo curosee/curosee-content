@@ -96,5 +96,5 @@ Sources, follow-up (sources-f, 2026-12-11, Text 19bac7a11177b4c2): only change: 
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             |         | 19bac7a11177b4c2 | writer-5k | 2026-12-11 |
 | Sources            | pass    | 19bac7a11177b4c2 | sources-f | 2026-12-11 |
-| Quality and safety | pass | 19bac7a11177b4c2 | safety-f | 2026-12-11 |
-| Advisor            | pass    | 11c72b54bc7046c1 | advisor   | 2026-12-11 |
+| Quality and safety | pass    | 19bac7a11177b4c2 | safety-f  | 2026-12-11 |
+| Advisor            | pass    | 19bac7a11177b4c2 | advisor   | 2026-12-11 |

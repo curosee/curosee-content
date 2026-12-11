@@ -97,6 +97,6 @@ Sources, follow-up (sources-f, 2026-12-11, Text e9b028372cf046db): cross-links o
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             | written | e9b028372cf046db | writer-5j | 2026-12-11 |
 | Sources            | pass    | e9b028372cf046db | sources-f | 2026-12-11 |
-| Quality and safety | pass | e9b028372cf046db | safety-f | 2026-12-11 |
+| Quality and safety | pass    | e9b028372cf046db | safety-f  | 2026-12-11 |
 | Second safety      | pass    | e9b028372cf046db | safety2-f | 2026-12-11 |
-| Advisor            | pass    | 8fdebb37fcd427f7 | advisor   | 2026-12-11 |
+| Advisor            | pass    | e9b028372cf046db | advisor   | 2026-12-11 |

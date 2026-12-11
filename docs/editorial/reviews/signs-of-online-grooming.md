@@ -80,6 +80,6 @@ Sources, follow-up (sources-f, 2026-12-11, Text 3063ef44568489a2): only change: 
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             |         | 3063ef44568489a2 | writer-5i | 2026-12-11 |
 | Sources            | pass    | 3063ef44568489a2 | sources-f | 2026-12-11 |
-| Quality and safety | pass | 3063ef44568489a2 | safety-f | 2026-12-11 |
+| Quality and safety | pass    | 3063ef44568489a2 | safety-f  | 2026-12-11 |
 | Second safety      | pass    | 3063ef44568489a2 | safety2-f | 2026-12-11 |
-| Advisor            | pass    | 7f2e2edea0fec4d0 | advisor   | 2026-12-11 |
+| Advisor            | pass    | 3063ef44568489a2 | advisor   | 2026-12-11 |

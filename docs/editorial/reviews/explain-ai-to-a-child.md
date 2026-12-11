@@ -77,7 +77,7 @@ Sources, follow-up (sources-f, 2026-12-11, Text eb0198044cff4be9): cross-links o
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             | written | eb0198044cff4be9 | writer-5j | 2026-12-11 |
 | Sources            | pass    | eb0198044cff4be9 | sources-f | 2026-12-11 |
-| Quality and safety | pass | eb0198044cff4be9 | safety-f | 2026-12-11 |
+| Quality and safety | pass    | eb0198044cff4be9 | safety-f  | 2026-12-11 |
 | Translator es      |         |                  |           |            |
 | Language es        | pending |                  |           |            |
-| Advisor            | pass    | d41e0fc751288046 | advisor   | 2026-12-11 |
+| Advisor            | pass    | eb0198044cff4be9 | advisor   | 2026-12-11 |

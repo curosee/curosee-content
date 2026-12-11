@@ -65,5 +65,5 @@ Sources, follow-up (sources-f, 2026-12-11, Text 3a8a1339fdfa5930): heading renam
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             | written | 3a8a1339fdfa5930 | writer-3e | 2026-12-11 |
 | Sources            | pass    | 3a8a1339fdfa5930 | sources-f | 2026-12-11 |
-| Quality and safety | pass | 3a8a1339fdfa5930 | safety-f | 2026-12-11 |
-| Advisor            | pass    | cf1272ef52899e3b | advisor   | 2026-12-11 |
+| Quality and safety | pass    | 3a8a1339fdfa5930 | safety-f  | 2026-12-11 |
+| Advisor            | pass    | 3a8a1339fdfa5930 | advisor   | 2026-12-11 |

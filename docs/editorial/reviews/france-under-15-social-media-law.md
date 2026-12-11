@@ -85,4 +85,4 @@ Sources, follow-up 2 (sources-f, 2026-12-11, Text f41dc5f4ed3ed98e): "required t
 | Quality and safety | pass    | f41dc5f4ed3ed98e | safety-f  | 2026-12-11 |
 | Translator fr      |         |                  |           |            |
 | Language fr        | pending |                  |           |            |
-| Advisor            | pass    | c8a86f0866fe46e0 | advisor   | 2026-12-11 |
+| Advisor            | pass    | f41dc5f4ed3ed98e | advisor   | 2026-12-11 |

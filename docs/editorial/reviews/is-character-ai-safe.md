@@ -117,4 +117,4 @@ Sources, follow-up 2 (sources-f, 2026-12-11, Text 36642aa8723b4922): link intro 
 | Sources            | pass    | 36642aa8723b4922 | sources-f | 2026-12-11 |
 | Quality and safety | pass    | 36642aa8723b4922 | safety-f  | 2026-12-11 |
 | Second safety      | pass    | 36642aa8723b4922 | safety2-f | 2026-12-11 |
-| Advisor            | pass    | 4b7c6bb38122c521 | advisor   | 2026-12-11 |
+| Advisor            | pass    | 36642aa8723b4922 | advisor   | 2026-12-11 |

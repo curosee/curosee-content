@@ -75,5 +75,5 @@ Sources, follow-up (sources-f, 2026-12-11, Text 96efadb8239bca22): cross-links o
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             | written | 96efadb8239bca22 | writer-5j | 2026-12-11 |
 | Sources            | pass    | 96efadb8239bca22 | sources-f | 2026-12-11 |
-| Quality and safety | pass | 96efadb8239bca22 | safety-f | 2026-12-11 |
-| Advisor            | pass    | b87d912d6024ad9c | advisor   | 2026-12-11 |
+| Quality and safety | pass    | 96efadb8239bca22 | safety-f  | 2026-12-11 |
+| Advisor            | pass    | 96efadb8239bca22 | advisor   | 2026-12-11 |

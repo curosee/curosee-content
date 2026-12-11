@@ -75,6 +75,6 @@ Sources, follow-up (sources-f, 2026-12-11, Text 5cac05f06a862b4e): only change: 
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             |         | 5cac05f06a862b4e | writer-5i | 2026-12-11 |
 | Sources            | pass    | 5cac05f06a862b4e | sources-f | 2026-12-11 |
-| Quality and safety | pass | 5cac05f06a862b4e | safety-f | 2026-12-11 |
+| Quality and safety | pass    | 5cac05f06a862b4e | safety-f  | 2026-12-11 |
 | Second safety      | pass    | 5cac05f06a862b4e | safety2-f | 2026-12-11 |
-| Advisor            | pass    | ce07329b14c53aa9 | advisor   | 2026-12-11 |
+| Advisor            | pass    | 5cac05f06a862b4e | advisor   | 2026-12-11 |
