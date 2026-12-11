@@ -23,6 +23,7 @@
 | [Department for Education, England](https://help-for-early-years-providers.education.gov.uk/health-and-wellbeing/food-safety) | page | "Small children can choke on nuts, seeds, whole grapes, popcorn and hard sweets." Pomegranate seeds and ajil: ours |
 | [Fararu](https://fararu.com/fa/news/342804/%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA), in Persian | page | "Two players tap [...] eggs together, tip to tip, and the first egg to crack loses." Hard-boiled is our advice |
 | [Duke, Lazarus and Fivush 2008](https://doi.org/10.1037/0033-3204.45.2.268) | abstract, on Europe PMC | "children and teenagers who knew more of their family's history also had higher self-esteem and closer families. That is only a link" |
+| [Tox Info Suisse 2023](https://www.toxinfo.ch/gefahr_kohlenmonoxid_beim_grillieren_in_innenraumen_en), the Swiss poison centre | page: no charcoal indoors (hot pots too), "even if you keep windows, doors or garage doors open", odourless, deadly. The [CDC](https://www.cdc.gov/carbon-monoxide/about/index.html) (opened) says the same, without the windows: "Never burn charcoal indoors", "kills without warning" | "Never burn charcoal or light a barbecue indoors, even to warm a korsi, even with a window open: carbon monoxide has no smell and can kill." The korsi is our example |
 
 ## Problems
 
@@ -51,6 +52,7 @@
   - Sources: Duke 2008 in your wording; Khabarfoori for the poem chain (opened); "nothing to buy". Kojaro not added: UNESCO is enough.
 - Sources, round 2: every problem of round 1 is fixed. New and changed sentences: the choking list is on the Department for Education page; the Duke 2008 sentence matches its abstract; haft sang is on the Hamshahri page, with pots and "legs only" ours; "the count goes back to one" is ours too (the page puts the player out), covered by "if your family plays by other rules".
 - Safety/quality, round 2: all four SAFETY problems of round 1 are fixed (haft sang, tea and korsi, under-5s, what is in the fist), and the new text brings no new one. Pass.
+- SAFETY, raised by translator-fa-1 after the round 2 pass: the article names a korsi with a heater, some homes still put charcoal (a manghal) under it, and nothing warned of carbon monoxide. Fixed by writer-1, beside the korsi warning: "Never burn charcoal or light a barbecue indoors, even to warm a korsi, even with a window open: carbon monoxide has no smell and can kill.[^7]" Nothing else changed. The Persian needs the same sentence and footnote 7.
 
 ## Verdicts
 

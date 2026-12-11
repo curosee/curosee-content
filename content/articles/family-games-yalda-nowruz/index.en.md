@@ -17,7 +17,7 @@ The pomegranates are open, the korsi is out, and half the room is looking at a p
 
 ## Three moves before the tea is poured
 
-1. **Make it safe.** Samovar, hot glasses, candles and the fruit knife go up high. Nobody plays on or under the korsi, the low quilted table with its heater. One adult sits between it and the children.
+1. **Make it safe.** Samovar, hot glasses, candles and the fruit knife go up high. Nobody plays on or under the korsi, the low quilted table with its heater. Never burn charcoal or light a barbecue indoors, even to warm a korsi, even with a window open: carbon monoxide has no smell and can kill.[^7] One adult sits between it and the children.
 2. **Appoint a judge.** Ask the oldest person, loudly: "Grandma, we need a judge nobody dares argue with."
 3. **Play one round.** With a child over five, hide a ring in your fist, hold out both hands and ask, "Which one?" Let the others drift in. Stop for fruit while they still want more.
 
@@ -80,3 +80,5 @@ Let them choose what to tell: some memories are heavy. In an American study, chi
 [^5]: Fararu (2018). بازی با تخم مرغ! (The egg game, in Persian). https://fararu.com/fa/news/342804/%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA
 
 [^6]: Duke MP, Lazarus A, Fivush R (2008). Knowledge of family history as a clinically useful index of psychological well-being and prognosis: A brief report. *Psychotherapy*, 45(2), 268-272. https://doi.org/10.1037/0033-3204.45.2.268
+
+[^7]: Tox Info Suisse (2023). BBQ with charcoal: Never indoors! https://www.toxinfo.ch/gefahr_kohlenmonoxid_beim_grillieren_in_innenraumen_en
