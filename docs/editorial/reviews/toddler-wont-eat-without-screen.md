@@ -91,13 +91,15 @@ Writer's notes:
 - Second safety, round 1: SAFETY: fainting is on the checklist and on neither of our lists. Emergency list: "is struggling to breathe, floppy, has fainted, or is very hard to wake".
 - Second safety, round 1: SAFETY: the house where the cartoon keeps the peace. Two weeks of crying at breakfast, beside someone who hits when a child cries. "Don't start if anyone at home hurts or frightens you or your child when they cry or won't eat: go to [When to get help](#when-to-get-help)." The help-wording sentence above then answers it.
 - Second safety, round 1: Not blocking: "Three soft peas": "soft, squashed" (from age one). "If that isn't your child, see your doctor": "If that isn't your child, or you aren't sure, ..." (few parents know the weight). "Sit down and eat too": "even one bite" (some parents skip their meal so that the child has one). Keep: no screen is moved, "Putting it back is allowed", the battery line, no food while they cry.
+- Sources, round 2: Everything from round 1 is fixed. The help lists, read again line by line against the NHS pages: none is slower than the NHS now. "Fewer wet nappies, a dry mouth or no tears, and is sleepier than usual" is its dehydration page, under 999. Magnets had no source: [Alder Hey Children's Hospital](https://www.alderhey.nhs.uk/conditions/symptoms-checker/swallowed-something/), NHS, sends any swallowed magnet to the emergency department. The plan, "never move or turn", "putting it back is allowed" and "no food while they cry" are ours, and the plan says it is untested. WHO's hours, the four food groups, Victoria's 20 to 30 minutes, the fourteen mothers: right.
+- Sources, round 2: Only if the text changes for another reason: "The urgent signs come from the NHS" should be "Most of the urgent signs". Battery and magnet are the hospitals'; "refuses all food" and "losing weight fast" are our caution.
 
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3 | 2026-12-11 |
-| Sources | fail: SAFETY, "Book a visit soon" for choking at meals and "today" for a dry, sleepy child are both slower than the NHS | 36239d337c23930e | sources-3 | 2026-12-11 |
+| Sources | pass | 73387134ad608b18 | sources-3 | 2026-12-11 |
 | Quality and safety | pass | 73387134ad608b18 | safety-6 | 2026-12-11 |
 | Second safety | fail: SAFETY, a child with diabetes or a feeding tube passes the check before day 1; a crying child may stay strapped in, or be left alone in the high chair | 73387134ad608b18 | safety-7 | 2026-12-11 |
 | Advisor | pending | | | |
