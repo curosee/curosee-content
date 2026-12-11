@@ -40,7 +40,7 @@ We leave out shared passwords, reading every message and secret tracking. We thi
 
 Be honest with yourself about what paper can do. A study from two Belgian universities surveyed 1,217 teenagers, 13½ years old on average, three times, a year apart. Parents' limits on gaming, and the tone they set them in, made no clear difference to problem gaming or gambling over time.[^2] That study was about gaming, not phones. A contract helps you agree and remember; the talking does the rest.
 
-## The day it flops
+## When the contract gets broken
 
 A rule breaks in week one. Get the paper out rather than raising your voice: read the line together, ask what happened, and agree what changes until the review date. Write one line in advance about what happens when a rule is broken, and keep it short; [taking the phone away as a punishment](/articles/taking-away-phone-as-punishment) explains what fits. The promise about telling comes before that line, and it holds even on the bad day.
 

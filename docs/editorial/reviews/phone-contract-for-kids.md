@@ -53,11 +53,13 @@
 - Sources, round 2: KEEP: both round-1 NARROWs were done as written. "two Belgian universities" matches Crossref (Ghent University and KU Leuven), and "three times, a year apart" matches "three annual waves". "We think they teach a child to hide things" is now our view. Closed.
 - Safety/quality, round 2: "We think they teach a child to hide things" is now our view, and the Belgian study sentence is reworded. Nothing new for the checklist. Pass.
 
+Writer, follow-ups (2026-12-11), editor-f: the heading "## The day it flops" (the same as in weekly-screen-schedule) is now "## When the contract gets broken". No other change. New Text 3a8a1339fdfa5930, 606 words.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By         | Date       |
 | ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             | written |                  | writer-3e  | 2026-12-11 |
+| Writer             | written | 3a8a1339fdfa5930 | writer-3e  | 2026-12-11 |
 | Sources            | pass    | cf1272ef52899e3b | sources-ce | 2026-12-11 |
 | Quality and safety | pass    | cf1272ef52899e3b | safety-ce  | 2026-12-11 |
 | Advisor            | pass    | cf1272ef52899e3b | advisor    | 2026-12-11 |
