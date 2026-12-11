@@ -114,6 +114,18 @@ Fail, one fix (neutral Spanish). Safety compared word by word: the hearing test 
 
 Pass. Blocking fix done: "Dale el que intente agarrar, mire o intente decir." Optional notes applied ("con 4 horas o más", "su silla alta", "Elegiste pan", «Primero, la conexión»); the "logopeda (terapeuta del habla y el lenguaje)" form stays as ruled. Nothing else changed; sourceHash c8462d912431bc5b, machine, title 59.
 
+### Language fa (language-fa-3, round 1)
+
+- Safety, Try this step 1 (fail): "بدون آجیل، انگور درسته یا پفیلا." «پفیلا» is a brand of corn puffs (پفک), not popcorn. The source names popcorn as a choking risk, so the object has to stay exact. Correction: "بدون آجیل، انگور درسته یا پاپ‌کورن." («پاپ‌کورن» is the form other fa articles use, e.g. toddler-wont-eat-without-screen, family-games-yalda-nowruz.)
+- Facts, printable name (fail): "[کارت‌های جیبی «اول پیوند»](/printables/connection-first)". The pocket aid is called «اول با هم باشیم» in content/pocket-aids/connection-first/index.fa.yml; «اول پیوند» is made up. Correction: "[کارت‌های جیبی «اول با هم باشیم»](/printables/connection-first) ما ایده‌های کوچکی برای همین دقیقه‌ها دارند."
+- Checked, accepted: "Ball! A red ball." became «بادکنک! یک بادکنک قرمز.» Persian «توپ» doesn't start with "ba", and «بادکنک» keeps the point that you build on the child's «با». Good adaptation. «ناهار جمعه» and «دختر خواهرتان» are fine too.
+- Checked: safety and facts otherwise match: hearing test and speech assessment this week whatever the screens, «صبر کردن و منتظر ماندن ... توصیه نمی‌شود», lost words or babbling to a doctor soon, "nobody can promise", WHO 2019 with name and year, ۷٬۰۹۷ / ۴۲ / ۲۸۲ / ۴۰۹ / ۶ از ۱۰ / ۳ ساعت, seven footnotes in the same places, all links unchanged, course title right, help sentence word for word. Frontmatter: sourceHash c8462d912431bc5b matches, status machine, title 45 characters, description 157.
+- Optional: the title drops "What studies show"; «... عقب می‌اندازد؟ پژوهش‌ها چه می‌گویند» fits in 60 characters. "کودکی که حرف زدن برایش سخت است هم ممکن است بیشتر صفحه‌نمایش دستش بدهند" reads a little awkwardly: «ممکن است به کودکی که حرف زدن برایش سخت است، بیشتر صفحه‌نمایش داده شود.»
+
+### Language fa (language-fa-3, round 2)
+
+- Fixed: «پاپ‌کورن» in the snack step, the link now reads «اول با هم باشیم», and the optional rewording «ممکن است به کودکی ... داده شود.» The diff touches nothing else. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -128,4 +140,6 @@ Pass. Blocking fix done: "Dale el que intente agarrar, mire o intente decir." Op
 | Language fr        | pass    | a652028dc8a07975 | language-fr-3   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |
 | Language es        | pass    | fc7acc29b98f1e35 | language-es-4   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-3 | 2026-12-11 |
+| Language fa        | pass    | 84722fa96cc5eafb | language-fa-3   | 2026-12-11 |
 | Advisor            | pass    | c3edc63ec21f6955 | advisor         | 2026-12-11 |

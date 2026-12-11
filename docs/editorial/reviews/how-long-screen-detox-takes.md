@@ -108,6 +108,17 @@ Pass. Safety compared word by word: the blackmail paragraph (quédate con él, n
 
 Pass. "Nada de fuego, cocina encendida, horno ni cuchillos afilados" keeps every item of the safety line. «¿Estás pensando en suicidarte?» is the ruled house form. Nothing else changed; sourceHash 61158755eee38b1a, machine, title 59.
 
+### Language fa (language-fa-3, round 1)
+
+- Safety, Try this step 2 (fail): "آجیل، تخمه، پفیلا و آب‌نبات سفت را کنار بگذارید". «پفیلا» is a brand of corn puffs (پفک), not popcorn, and the source names popcorn as a choking risk for under-fives. Correction: "آجیل، تخمه، پاپ‌کورن و آب‌نبات سفت را کنار بگذارید" (the form other fa articles use).
+- Flag, not a fail on its own: the direct question is «به خودکشی فکر می‌کنی؟». It is a direct question that names suicide, as the checklist asks; language-fa-2 is ruling the house form for fa, so align it with that ruling if it differs.
+- Checked: the rest of the safety text matches: give the phone back tonight and sit with them, never punish a child for telling, don't open, copy or send a sexual picture, blackmail steps in order (stay with them, not their fault, how they are coping, don't pay, reply or send, don't contact the person even if you know them, block and report, delete nothing, don't open, screenshot, copy, forward or show the school, names, dates and threats, helpline or police today), hitting: separate and make safe first, both help sentences word for word, the same day for not eating or drinking or fainting, "don't wait for it to end". Facts: ۸ ساله, eleven, ۱۲۷ aged ۱۸ تا ۴۸, ۸۹ families, ۱۴ days, table cells, five footnotes, links and the #چه-زمانی-کمک-بگیریم anchor. «آخر هفته است» for Sunday is a fair adaptation. Frontmatter: sourceHash 61158755eee38b1a matches, status machine, title 56 characters, description 153.
+- Optional: "استراحت از صفحه‌نمایش کودک" in the title can read as "the child's screen"; the seo title's «برای کودک» is clearer. «ریست کردن مغز» could be «بازتنظیم مغز».
+
+### Language fa (language-fa-3, round 2)
+
+- Fixed: «پاپ‌کورن» in the choking list; the question is now the house form «داری به خودکشی فکر می‌کنی؟», still direct and naming suicide; optional notes applied (title «استراحت کودک از صفحه‌نمایش ...», 56 characters; «بازتنظیم مغز»). The diff touches nothing else. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -122,4 +133,6 @@ Pass. "Nada de fuego, cocina encendida, horno ni cuchillos afilados" keeps every
 | Language ar        | pass    | 0383ab039db98475 | language-ar-3   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |
 | Language es        | pass    | 33c9876e500bdcec | language-es-4   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-3 | 2026-12-11 |
+| Language fa        | pass    | d18cfc899c0c839f | language-fa-3   | 2026-12-11 |
 | Advisor            | pass    | 7a10234df2e44620 | advisor         | 2026-12-11 |
