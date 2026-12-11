@@ -65,12 +65,62 @@ Writer's notes:
 - Advisor: verdict note from the Sources row moved here: round 2): all four narrows applied as written; new claim "none for 1-year-olds either" matches WHO 2019 ("not recommended" for 1-year-olds)
 - Advisor: verdict note from the Quality and safety row moved here: round 2): house tour fixed as the advisor ruled; changed sentences raise nothing new
 
+### Language ar (language-ar-1, round 1)
+
+None. Safety: "Switch it off when you notice, don't try to make up for it"; "not proof that screens caused anything, and they cannot predict one baby"; WHO 2019, no screens before 1 and none at 1; hold the baby; anything small enough to swallow out of reach; CDC "not to wait"; "a doctor or health visitor soon" (ممرّضة صحة الطفل, as our other ar articles); the four signs, including lost skills; "Asking does not mean something is wrong". All kept. Facts: four months, half an hour, England 2026 (about 6,900 babies, 9 months, 72%, 41 minutes, book-sharing flat up to two hours, 2% above three hours), Japan 2023 (7,097 children, four bands, 4 hours or more), the UK panel 2026, 5 minutes, 0 to 12 months, 9 months "ماماماما": all kept. The 5 footnotes and 3 links match. Title 42 characters; sourceHash 30af0fe7d8ae6678; status machine. Arabic punctuation, Western digits. Course name: see the ruling in should-kids-earn-screen-time (keep "عائلات ذكية أمام الشاشات").
+
+### Language ar (language-ar-1, round 2)
+
+None. Only the course link text changed, to the Arabic site title "عائلات ذكية في استخدام الشاشات" (course-names list); this replaces my round-1 ruling on the coined name. The link path and the rest of the sentence are unchanged.
+
+### Language es (language-es-1, round 1)
+
+Pass. Sensitive: compared word by word. Safety: "Mantén fuera de su alcance todo lo que sea tan pequeño como para tragárselo" and "mientras lo sujetas" kept; the CDC "no hay que esperar" sentence complete (misses milestones, loses skills, or you are worried); all four signs for a doctor soon; "autismo incluido" and "Preguntar no significa que algo vaya mal"; links, not proof, can't predict one baby; WHO 2019 (none before 1, none at 1) consistent with screen-time.yml; disclaimer. Facts: four months, half an hour, about 6900, 9 months, 72 %, 41 minutes, one/two/three hours, 2 %, 7097, four bands, 4 hours, age 2, footnotes 1 to 5 and all 3 links match.
+
+- Should fix, not blocking: "nuestro curso [Screen-Smart Families](/courses/screen-smart-families)". Write: "nuestro curso [Familias inteligentes frente a las pantallas](/courses/screen-smart-families)". Ruling on course names: the Spanish site shows each course under a Spanish title (curosee.com/es/courses, checked today, and `courses_translations` in the Supabase snapshot): "¿Por qué mi hijo está pegado a esa pantalla?", "Familias inteligentes frente a las pantallas", "Criar a los hijos en un mundo digital". Link text should use the title the reader will see on the course page.
+
+### Language es (language-es-1, round 2)
+
+Pass. Diff a7ec500 checked: every round 1 note applied as written, nothing else changed. None.
+
+### Language fr (language-fr-1, round 1)
+
+Safety: complete. "Gardez hors de sa portée tout ce qui est assez petit pour être avalé" kept; the CDC "ne pas attendre" with "ou si vous êtes inquiet"; "Consultez bientôt un médecin ou la PMI" (PMI for health visitor: right for France) with all four signs, including "à 9 mois, la plupart des bébés font différents sons comme « mamamama »"; "autisme compris"; "Demander ne veut pas dire que quelque chose ne va pas"; WHO "déconseille tout écran avant 1 an, et aussi pour les enfants d'un an". No French commission line added, as ruled. Facts: about 6 900 babies, 9 months, 72 %, 41 minutes, 2 %, 7 097, four bands, 4 hours, footnotes [^1]-[^5], three links: all match. sourceHash 30af0fe7d8ae6678 = source, status machine, title 56, description 160. Reads as French.
+
+Problems: None blocking. Optional:
+
+- Description: "Éteignez, sans culpabiliser, et voyez la semaine." "voyez la semaine" is unclear. Write: "Éteignez sans culpabiliser, regardez la semaine." (159 characters).
+
+### Language fr (language-fr-1, round 2)
+
+Checked the diff (1e6b9b3): description "Éteignez sans culpabiliser, regardez la semaine." (159). The course link text is now the French title from the site, "Familles avisées face aux écrans" (course-names.md), path unchanged. Nothing else changed. No new problem: hash, sourceHash, status, title length and U+00A0 typography checked again. None.
+
+### Language fa (language-fa-1, round 1)
+
+- FACT (fail): course link text "[خانواده‌های هوشمند در برابر صفحه‌نمایش](/courses/screen-smart-families)". The Persian site shows the course as "خانواده‌های هوشمند در استفاده از صفحه‌نمایش". Write: "[خانواده‌های هوشمند در استفاده از صفحه‌نمایش](/courses/screen-smart-families)".
+- FACT (fail): table, England row: "۷۲٪ کمی زمان صفحه‌نمایش داشتند". "کمی" means "a little"; the source "72% had some screen time" means any at all (the same row then gives their average, 41 minutes). Write: "۷۲٪ مقداری زمان صفحه‌نمایش داشتند".
+- Safety: no problem. "هر چیزی را که آن‌قدر کوچک است که قورت داده شود دور از دسترس نگه دارید" kept; CDC "صبر نکنید" and the three triggers kept; the four "به‌زودی" signs and the 9-month note kept; "پرسیدن به این معنا نیست که مشکلی وجود دارد" kept; "نه اثبات اینکه صفحه‌نمایش باعث چیزی شده" kept. "مراقب سلامت" for health visitor is the right local role.
+- Facts, otherwise: no problem. Four months, half an hour, ۶٬۹۰۰ babies at 9 months, ۴۱ minutes, one and two hours, three hours (۲٪), ۷٬۰۹۷ children, four bands, age 2, 4 hours, under 5 and under 2, WHO (2019) and 1-year-olds, ۵ minutes, 0 to 12 months; five footnotes in the same places, three links unchanged. Frontmatter: sourceHash 30af0fe7d8ae6678 matches, status machine, title 46 characters, description 159.
+- Language, optional: "محتوای تند یا نامناسب": "تند" can read as harsh; "محتوای پرشتاب یا نامناسب" says "fast".
+
+### Language fa (language-fa-1, round 2)
+
+- Fixed: "۷۲٪ مقداری زمان صفحه‌نمایش داشتند" and the course link "[خانواده‌های هوشمند در استفاده از صفحه‌نمایش](/courses/screen-smart-families)". The diff touches nothing else. Optional "محتوای پرشتاب" not taken; it stays optional. None.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             | written |                  | writer-3a  | 2026-12-11 |
-| Sources            | pass    | d125a2c2a1917161 | sources-3a | 2026-12-11 |
-| Quality and safety | pass    | d125a2c2a1917161 | safety-3a  | 2026-12-11 |
-| Second safety      | pass    | d125a2c2a1917161 | safety2-a  | 2026-12-11 |
-| Advisor            | pass    | d125a2c2a1917161 | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written |                  | writer-3a       | 2026-12-11 |
+| Sources            | pass    | d125a2c2a1917161 | sources-3a      | 2026-12-11 |
+| Quality and safety | pass    | d125a2c2a1917161 | safety-3a       | 2026-12-11 |
+| Second safety      | pass    | d125a2c2a1917161 | safety2-a       | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-2 | 2026-12-11 |
+| Language ar        | pass    | 208ee3ffa76c1ff6 | language-ar-1   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-2 | 2026-12-11 |
+| Language es        | pass    | c7b04c0352487a34 | language-es-1   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
+| Language fr        | pass    | 633840202961698c | language-fr-1   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
+| Language fa        | pass    | a4dbc648a2c9810a | language-fa-1   | 2026-12-11 |
+| Advisor            | pass    | d125a2c2a1917161 | advisor         | 2026-12-11 |

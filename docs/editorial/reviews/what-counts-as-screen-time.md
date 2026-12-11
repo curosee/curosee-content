@@ -15,18 +15,18 @@
 
 ## Sources
 
-| Source | What was read | Supports |
-| --- | --- | --- |
-| [WHO, 24 Apr 2019](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more) | page | "Sedentary" screen time: TV, videos, computer games |
-| [Folkhälsomyndigheten, 6-12 years, 11 Jun 2026](https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/till-dig-som-har-barn-i-aldern-6-12-ar/) | page, in Swedish | Counts films, games, other free-time use; not schoolwork, not aids for a disability |
-| [Folkhälsomyndigheten, 0-2 years, 1 Jun 2026](https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/till-dig-som-har-barn-i-aldern-0-2-ar/) | page, in Swedish | A video call with a relative is fine under two |
-| [SRCD 2009](https://www.eurekalert.org/news-releases/474382) | page (news release on the study) | About 50 children aged 1 to 3; parents spent about 20% less time talking |
-| [French expert commission 2024](https://www.vie-publique.fr/files/rapport/pdf/293978.pdf) | PDF pages 35, 36, 94, 95 | Audiobooks as alternatives (94); no hours, "une variable très imparfaite" (94-95); the parent's screen and talk (36) |
-| [AAP explainer, 3 Jun 2026](https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx) | page | Designs built to hold attention can crowd out sleep, play and family time |
-| [CuroSee's app, screen time calculator](https://www.curosee.com/en/tools/screen-time) | messages/en.json | Names of the boxes; about two minutes; homework is in the total, not in "for fun" |
-| [Kirkorian 2009](https://pubmed.ncbi.nlm.nih.gov/19765004/) | abstract, through Europe PMC | 51 children aged 12, 24 and 36 months, in a laboratory |
-| [City of Toronto](https://www.toronto.ca/community-people/children-parenting/pregnancy-and-parenting/parenting/screen-time/) | page | Limits don't cover educational use or video chat with family |
-| [WHO 2020](https://www.who.int/publications/i/item/9789240015128) | page; the words "recreational screen time" come from content/guidelines/screen-time.yml | From five, no number; recreational screen time |
+| Source                                                                                                                                                                                            | What was read                                                                           | Supports                                                                                                             |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| [WHO, 24 Apr 2019](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more)                                                                           | page                                                                                    | "Sedentary" screen time: TV, videos, computer games                                                                  |
+| [Folkhälsomyndigheten, 6-12 years, 11 Jun 2026](https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/till-dig-som-har-barn-i-aldern-6-12-ar/) | page, in Swedish                                                                        | Counts films, games, other free-time use; not schoolwork, not aids for a disability                                  |
+| [Folkhälsomyndigheten, 0-2 years, 1 Jun 2026](https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/till-dig-som-har-barn-i-aldern-0-2-ar/)    | page, in Swedish                                                                        | A video call with a relative is fine under two                                                                       |
+| [SRCD 2009](https://www.eurekalert.org/news-releases/474382)                                                                                                                                      | page (news release on the study)                                                        | About 50 children aged 1 to 3; parents spent about 20% less time talking                                             |
+| [French expert commission 2024](https://www.vie-publique.fr/files/rapport/pdf/293978.pdf)                                                                                                         | PDF pages 35, 36, 94, 95                                                                | Audiobooks as alternatives (94); no hours, "une variable très imparfaite" (94-95); the parent's screen and talk (36) |
+| [AAP explainer, 3 Jun 2026](https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx)                                     | page                                                                                    | Designs built to hold attention can crowd out sleep, play and family time                                            |
+| [CuroSee's app, screen time calculator](https://www.curosee.com/en/tools/screen-time)                                                                                                             | messages/en.json                                                                        | Names of the boxes; about two minutes; homework is in the total, not in "for fun"                                    |
+| [Kirkorian 2009](https://pubmed.ncbi.nlm.nih.gov/19765004/)                                                                                                                                       | abstract, through Europe PMC                                                            | 51 children aged 12, 24 and 36 months, in a laboratory                                                               |
+| [City of Toronto](https://www.toronto.ca/community-people/children-parenting/pregnancy-and-parenting/parenting/screen-time/)                                                                      | page                                                                                    | Limits don't cover educational use or video chat with family                                                         |
+| [WHO 2020](https://www.who.int/publications/i/item/9789240015128)                                                                                                                                 | page; the words "recreational screen time" come from content/guidelines/screen-time.yml | From five, no number; recreational screen time                                                                       |
 
 ## Problems
 
@@ -58,7 +58,7 @@
   - writer-2: Fixed, your wording.
 - Sources, round 1: NARROW: "Video call with Grandma | No | ... Sweden accepts these even for babies[^4]". Sweden says a call with a relative can be fine ("kan vara okej") under two. It doesn't say it isn't counted. Toronto's public health page does: limits "do not apply to educational purposes and to video chatting with family" ([City of Toronto](https://www.toronto.ca/community-people/children-parenting/pregnancy-and-parenting/parenting/screen-time/)). Write: "It's a conversation. Toronto's health service leaves calls with family out of its limits, and Sweden says they can be fine even for babies". It supports the homework row too. Open.
   - writer-2: Fixed. Opened Toronto's page.
-- Sources, round 1: NARROW: "In a study of about 50 children aged one to three, parents spent 20% less time talking to them with it on[^3]". The abstract ([PubMed 19765004](https://pubmed.ncbi.nlm.nih.gov/19765004/), read through Europe PMC): 51 children, half an hour, in a laboratory, with a programme for adults. The 20% is only in the press release. Write: "In a laboratory, 51 parents of children aged one to three talked to them about 20% less with a grown-ups' programme on". "Yes, with under-fives" is ours: the study stops at three. Footnote 3: add Kirkorian et al. (2009), *Child Development* 80(5), 1350-1359. Open.
+- Sources, round 1: NARROW: "In a study of about 50 children aged one to three, parents spent 20% less time talking to them with it on[^3]". The abstract ([PubMed 19765004](https://pubmed.ncbi.nlm.nih.gov/19765004/), read through Europe PMC): 51 children, half an hour, in a laboratory, with a programme for adults. The 20% is only in the press release. Write: "In a laboratory, 51 parents of children aged one to three talked to them about 20% less with a grown-ups' programme on". "Yes, with under-fives" is ours: the study stops at three. Footnote 3: add Kirkorian et al. (2009), _Child Development_ 80(5), 1350-1359. Open.
   - writer-2: Fixed: 51, laboratory, adults' programme; Kirkorian in footnote 4, with the news release for the 20%.
 - Sources, round 1: NARROW: "a parent's screen gets in the way of talk too[^5]". The report says recent studies "suggèrent", and that evidence must still be strengthened. Write: "With small children, a parent's phone can get in the way of talk too". Pages 36 and 37, not 36 alone. Open.
   - writer-2: Fixed: "can get in the way", pages 36-37.
@@ -75,11 +75,62 @@
 - Safety/quality, round 2: Both SAFETY problems are fixed: "From age five", "a film you're happy for them to see", and the commission's advice before three and six. The rule now agrees with its table. For the advisor, doesn't block: until `screen-time-by-age` is published, "the advice is about hours too" is plain text and gives no numbers. Publish that one first, or at the same time.
 - Sources, round 2: All round 1 problems are fixed; every new sentence opened and right. WHO (2020): the writer is right that the cited page doesn't show the words, and screen-time.yml is right that the guideline says them. The authors' summary of it does, in free full text ([Bull et al. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/), read through Europe PMC): "particularly the amount of recreational screen time", meaning screens "for purposes other than those related to school or work", with no number for lack of evidence. Our sentence stands. If the text is touched again, add that link to footnote 2: it also backs homework, and its "sedentary" leaves out active games, which backs the dancing row.
 
+### Language ar (language-ar-1, round 1)
+
+None. Not sensitive, and the source has no help-wording sentence. Facts: WHO 2019 ("sedentary", under five; TV, videos and computer games), WHO 2020 ("recreational", from five, no number), Sweden 2026 (6 to 12, schoolwork and disability aids left out), all twelve rows with their reasons (51 parents, one to three, about 20%, 10 p.m., Toronto, Sweden for babies, the French commission 2024 on audiobooks, the parent's phone), AAP 2026, the French commission (no screens before three, very few before six, no hours after), under five the advice is about hours, 15 minutes, 5 and up, twelve things: all kept. The 8 footnotes keep their URLs; the English glosses are translated. The 2 links match. The calculator labels match the app's Arabic UI exactly (messages/ar.json: "الفيديو والتلفاز", "المدرسة أو العمل", "للتسلية", "يشاهد معه شخص بالغ عادةً"). Title 57 characters; sourceHash bd0b5a9425321f8b; status machine. Arabic punctuation, Western digits; glossary "المشاهدة معًا" and "الشاشات الترفيهية" used.
+
+Optional: "مع أن المشاهدة معًا هي أفضل طريقة للمشاهدة" repeats the word; "مع أن المشاهدة معًا هي الطريقة الأفضل" reads better.
+
+### Language es (language-es-1, round 1)
+
+Pass. No safety sentence beyond the age guidance, which matches the source (WHO 2019 and 2020, Sweden 2026, the French commission: none before three, very few before six; under five, hours matter too). Facts: 51 parents, children aged one to three, about 20 %, 10 p.m., ages 5 and up, 15 minutes, twelve rows, footnotes 1 to 8 match. The calculator labels «Vídeos y tele» and «Colegio o trabajo» are the ones in messages/es.json.
+
+- Ruling, no change: "el otro progenitor" (twice). It is neutral for gender, covers separated parents as the source's "the other parent" does, and is understood in Spain and Latin America. A little formal, but "tu pareja" would assume a couple at home. Keep it.
+- Optional: "El otro progenitor dice que no, porque la vieron en familia." In Spain "la vieron" reads as "they watched it", leaving you out. Write: "El otro progenitor dice que no, porque la vio toda la familia junta."
+- Optional: "habla de pantallas «recreativas»" → "habla de pantallas «recreativas», es decir, de ocio", to tie WHO's word to the glossary's "pantallas de ocio".
+
+### Language es (language-es-1, round 2)
+
+Pass. Diff 7d2758f checked: every round 1 note applied as written, nothing else changed. None.
+
+### Language fr (language-fr-1, round 1)
+
+Safety: nothing to lose here (no help section in the source); "Oui, avant 5 ans" for background TV, the 51 parents and 20 %, the commission's "zéro écran avant trois ans et très peu avant six ans" and "Avant cinq ans, cela ne suffit pas" all match. Facts: every table cell, number, footnote [^1]-[^8] and both links match; footnote glosses only translated. sourceHash bd0b5a9425321f8b = source, status machine, title 57 characters (drops "e-readers" to fit; fine). Calculator labels "Vidéos et télévision", "École ou travail", "de loisir" and the co-viewing box match messages/fr.json. Glossary: OMS, AAP, commission d'experts sur l'exposition des jeunes aux écrans (2024), écrans de loisir. Reads as French.
+
+Problems: None blocking. Optional:
+
+- "À 22 h, ils prennent quand même sur le sommeil" has plain spaces; most fr articles use U+00A0 in times. Write "À 22 h, ils prennent quand même sur le sommeil".
+- Heading "Maintenant, remplissez-le": "le" points forward to a calculator not yet named. Write "## Maintenant, faites le calcul" (and leave the in-page text as is).
+- Step 4: "Mettez-vous d'accord sur une autre chose à faire à la place demain, et mettez-le dans le troisième." Write: "Mettez-vous d'accord sur ce que vous ferez à la place demain, et mettez le papier dans le troisième."
+
+### Language fr (language-fr-1, round 2)
+
+Checked the diff (806a3f2): the three optional fixes applied as written ("À 22 h" now with U+00A0, "## Maintenant, faites le calcul", step 4 "ce que vous ferez ... mettez le papier"). Nothing else changed. No new problem: hash, sourceHash, status, title length and U+00A0 typography checked again. None.
+
+### Language fa (language-fa-1, round 1)
+
+- SAFETY (fail): "اگر جواب «هیچ چیز» است و فیلمی بود که از دیدنش راضی هستید، کاری به آن نداشته باشید." The source, "a film you're happy for them to see", was a SAFETY fix in round 1 (the film must suit the child). "از دیدنش راضی هستید" has no subject for "seeing" and reads most easily as "a film you enjoyed watching". Write: "اگر جواب «هیچ چیز» است و فیلمی بود که راضی هستید فرزندتان ببیند، کاری به آن نداشته باشید."
+- Safety, otherwise: no problem. "از پنج سالگی" and "زیر پنج سال این کافی نیست" kept; the commission's no screens before three and very few before six kept; "ساعت ۱۰ شب باز هم از خواب کم می‌کند" kept.
+- Facts: no problem. WHO 2019 and 2020, Sweden 2026 and ages 6 to 12, disability devices left out, twelve table rows, ۵۱ parents, one to three years, ۲۰٪, Toronto, the French commission (2024), AAP (2026), two minutes, nearest half hour, ۱۵ minutes, ages 5 and up; eight footnotes in the same places, both links unchanged. The calculator labels "ویدیو و تلویزیون" and "مدرسه یا کار" match messages/fa.json (toolScreenTime.form.categories). Frontmatter: sourceHash bd0b5a9425321f8b matches, status machine, title 56 characters, description 131.
+- Language, optional: title "زمان صفحه‌نمایش چیست؟" says "What is screen time?" rather than "what counts"; "چه چیزی زمان صفحه‌نمایش حساب می‌شود؟" is closer if it fits in 60 characters with the rest. "اگر نفسش را بند می‌آورد" can read as "stops their breathing"; "اگر به نفس‌نفس می‌افتد" is plainer.
+
+### Language fa (language-fa-1, round 2)
+
+- Fixed: "فیلمی بود که راضی هستید فرزندتان ببیند" restores the safety meaning. The diff touches nothing else. Optional items (the title, "نفسش را بند می‌آورد") were not taken; they stay optional. None.
+
 ## Verdicts
 
-| Check | Verdict | Text | By | Date |
-| --- | --- | --- | --- | --- |
-| Writer | | | writer-2 | 2026-12-11 |
-| Sources | pass | 3bf5e1717704abcb | sources-2 | 2026-12-11 |
-| Quality and safety | pass | 3bf5e1717704abcb | safety-2 | 2026-12-11 |
-| Advisor | pass | 3bf5e1717704abcb | advisor | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             |         |                  | writer-2        | 2026-12-11 |
+| Sources            | pass    | 3bf5e1717704abcb | sources-2       | 2026-12-11 |
+| Quality and safety | pass    | 3bf5e1717704abcb | safety-2        | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-2 | 2026-12-11 |
+| Language ar        | pass    | 410c591dc571b068 | language-ar-1   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-2 | 2026-12-11 |
+| Language es        | pass    | 68519390a66f815b | language-es-1   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
+| Language fr        | pass    | 7e33618565bd5ae1 | language-fr-1   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
+| Language fa        | pass    | 201d0b51c47a3ca8 | language-fa-1   | 2026-12-11 |
+| Advisor            | pass    | 3bf5e1717704abcb | advisor         | 2026-12-11 |

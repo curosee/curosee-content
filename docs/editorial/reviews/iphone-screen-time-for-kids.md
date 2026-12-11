@@ -81,14 +81,16 @@ Quality and safety, round 2 (safety-df, 2026-12-11). Pass. Problems 1 to 4 are f
 - Language fr, round 1: Language, not blocking: in the table, "« Appliquer le programme de temps d'écran » est désactivé" is the only menu name in guillemets; the others are bare. Write: "Appliquer le programme de temps d'écran est désactivé" (or put all menu names in guillemets).
 - Language fr, round 1: KEEP: "Trouver l'appareil qui n'est pas à jour", "Le sablier en bouteilles" (good French name), "scotche", "quand le sel est passé, c'est au joueur suivant", "la règle qui lui semble injuste", the CNIL named in full once.
 - Language fr, round 1: Note for the advisor, not the translator's: /articles/set-up-childs-new-phone is "en" only in plan.csv, so in French that link lands on "Pas encore disponible dans cette langue". The fr file was committed as 258682a in this worktree (the dispatch said 3d2f9d7); its Text hash is the expected 4289a87046cac0fe.
+- Translator fr, polish (2026-12-11): applied the language checker's four optional suggestions: "Regardez du côté des appareils avant de soupçonner votre enfant"; "Cet article vous aide quand les réglages sont activés mais que quelque chose ne marche pas."; "restez à côté de votre enfant quand il l'utilise"; guillemets removed from the one menu name in the table.
+- Language fr, polish re-check (language-fr-2, 2026-12-11): checked the four polish changes against the English: "Regardez du côté des appareils avant de soupçonner votre enfant", "Cet article vous aide...", "restez à côté de votre enfant quand il l'utilise", guillemets dropped from the one menu name (menu path still as Apple writes it); no fact or safety line touched; U+00A0 correct. Pass.
 
 ## Verdicts
 
-| Check              | Verdict | Text             | By              | Date       |
-| ------------------ | ------- | ---------------- | --------------- | ---------- |
-| Writer             |         |                  | writer-4f       | 2026-12-11 |
-| Sources            | pass    | 59a83ec153bafcde | sources-df      | 2026-12-11 |
-| Quality and safety | pass    | 59a83ec153bafcde | safety-df       | 2026-12-11 |
-| Translator fr      | written |                  | translator-fr-1 | 2026-12-11 |
-| Language fr        | pass    | 4289a87046cac0fe | language-fr-1   | 2026-12-11 |
-| Advisor            | pass    | 59a83ec153bafcde | advisor         | 2026-12-11 |
+| Check              | Verdict | Text             | By                | Date       |
+| ------------------ | ------- | ---------------- | ----------------- | ---------- |
+| Writer             |         |                  | writer-4f         | 2026-12-11 |
+| Sources            | pass    | 59a83ec153bafcde | sources-df        | 2026-12-11 |
+| Quality and safety | pass    | 59a83ec153bafcde | safety-df         | 2026-12-11 |
+| Translator fr      | written |                  | translator-polish | 2026-12-11 |
+| Language fr        | pass    | 1dc5f627fb2c230f | language-fr-2     | 2026-12-11 |
+| Advisor            | pass    | 59a83ec153bafcde | advisor           | 2026-12-11 |

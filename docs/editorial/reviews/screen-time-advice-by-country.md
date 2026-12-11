@@ -75,11 +75,64 @@ Quality and safety, round 1 (safety-df, 2026-12-11). Pass.
 
 Quality and safety, round 2 (safety-df, 2026-12-11). Pass. I re-checked the changed sentences: the Canada row, the two new headings, the Rose paragraph with Poitras 2017, and "So from age 5, WHO found no line where harm begins." Nothing new on the Safety checklist. Two of my round 1 minor points are fixed (the headings, and narrowing the WHO line). The bedroom link waits for publishing.
 
+### Language ar (language-ar-1, round 1)
+
+- AGE: first paragraph, "أمّا منظمة الصحة العالمية وأطباء الأطفال الأمريكيون والخبراء الفرنسيون فلا يحدّدون رقمًا بعد سنّ الخامسة." The English is "from age 5", which includes 5; "بعد سنّ الخامسة" reads as older than five, and doesn't match the table ("من 5 سنوات") or the later "من سنّ الخامسة". Write: "...فلا يحدّدون رقمًا ابتداءً من سنّ الخامسة." Open.
+
+Everything else checked and fine. Every table cell: the eight bodies, their kind, ages, figures and what each counts. Spain's bold "everything, school time and homework included". The UK's 5-to-16 guidance not yet published. France's preference for a weekly limit. "We checked every row on 11 December 2026". The worked evening (two hours, twice Spain's limit; one inside Sweden's; half Canada's and Australia's). WHO 2020 ("insufficient", strong advice, low certainty). Sarah Rose, Staffordshire, the 2017 review, 54 studies, all but one "very low-quality evidence", 25 with no link, observational explained. "a very imperfect variable". The agreements on bedrooms, meals and the last hour. "A family that follows a less strict country is not failing". The 12 footnotes keep their URLs (glosses translated), and the 2 links match. Age wording matches screen-time.yml for ar. Title 51 characters; sourceHash 920dedce58b0347e; status machine. Arabic punctuation, Western digits. Not sensitive; no help wording in the source.
+
+### Language ar (language-ar-1, round 2)
+
+None. The age fix is applied word for word ("فلا يحدّدون رقمًا ابتداءً من سنّ الخامسة"). Nothing else in the article changed.
+
+### Language es (language-es-1, round 1)
+
+Pass. Every table cell matches the source: ages, figures, years and what each counts (Spain's bold "Todo, incluidos el tiempo escolar y los deberes"; Canada and Australia leave educational use out; Sweden's "regla orientativa"; the UK's 5 to 16 guidance announced in June 2026, not yet published). The AEP quote «no hay un tiempo seguro» is the AEP's own Spanish wording (plandigitalfamiliar.aeped.es, checked today). The worked example (two hours, twice the limit; one, inside one to two; half of two), 54 studies, all but one, 25, 2017, 2019, 2020, "insuficientes", strong advice and low certainty, footnotes 1 to 12 and both links match. Nothing added, nothing dropped.
+
+- Optional: Australia row, "Pantallas por diversión, sentado" → "Pantallas de ocio, sentado" (glossary "pantallas de ocio", used everywhere else in the article).
+
+### Language es (language-es-1, round 2)
+
+Pass. Diff a5ba36d checked: every round 1 note applied as written, nothing else changed. None.
+
+### Language fr (language-fr-1, round 1)
+
+Safety: no help section in the source. Every age rule matches: WHO "Déconseillé avant 2 ans", 1 hour at 2 to 4; UK 1 hour at 2 to 5, none at meals or in the hour before bed, 5-16 guidance not yet published; France no screens under 3, none or rare until 6, « modérée et contrôlée » after 6 (the commission's own words, per the Sources notes); Spain « il n'existe pas de durée sûre », under 1 hour at 7 to 12, under 2 at 13 to 16; Canada and Australia 2 hours; Sweden's bands. "Une famille qui suit un pays moins strict n'est pas en échec" kept. Facts: all table cells, 54 studies, "toutes sauf une", 25 with no link, 2017/2019/2020, footnotes [^1]-[^12] in the same places, both links. "variable très imparfaite" is the commission's wording. SCPE is CSEP's French acronym. sourceHash 920dedce58b0347e = source, status machine, title 59, seo title 58. Reads as French.
+
+Problems: None blocking. Optional:
+
+- Australia row: "Les écrans pour le plaisir, assis sans bouger" while every other row uses the glossary's "écrans de loisir". Write "Les écrans de loisir, assis sans bouger".
+- Offline step 1: "à un grand-parent ou à un parent plus âgé": "parent" reads as mother or father. Write "à un grand-parent ou à un membre plus âgé de la famille".
+- "Pour l'OMS, l'AAP et la France, tranche d'âge par tranche d'âge, voyez notre [guide par âge]": "voyez" is stiff. Write "... consultez notre [guide par âge](/articles/screen-time-by-age)".
+
+### Language fr (language-fr-1, round 2)
+
+Checked the diff (ea71fe2): the three optional fixes applied as written ("écrans de loisir" in the Australia row, "un membre plus âgé de la famille", "consultez"). Nothing else changed. No new problem: hash, sourceHash, status, title length and U+00A0 typography checked again. None.
+
+### Language fa (language-fa-1, round 1)
+
+- None blocking.
+- Safety: no problem. The evidence sentences keep their strength: "شواهد برای تعیین یک آستانهٔ دقیق «ناکافی» بود", strong advice with low certainty, "همه را جز یکی «شواهد با کیفیت بسیار پایین»", ۲۵ found no link, observational explained, "خانواده‌ای که از کشوری با توصیهٔ کمتر سخت‌گیرانه پیروی می‌کند، کوتاهی نمی‌کند".
+- Facts: no problem. All eight table rows checked cell by cell (years, ages, hours, what each counts, the UK June 2026 note, France's weekly preference, Spain's "هیچ مقدار امنی وجود ندارد" and homework in bold); "۱۱ دسامبر ۲۰۲۶"; the 10-year-old example; ۵۴ studies; Sarah Rose and Staffordshire; the five bedroom and bedtime positions; ۲۰ minutes, ages 6 and up. Twelve footnotes in the same places, both links unchanged. Frontmatter: sourceHash 920dedce58b0347e matches, status machine, title 53 characters, seo title 50, description 153.
+- Language, optional: "پس از ۵ سالگی به بعد، سازمان جهانی بهداشت هیچ مرزی پیدا نکرد" reads as "after age 5" and loses "So". Write: "بنابراین از ۵ سالگی به بعد، سازمان جهانی بهداشت هیچ مرزی پیدا نکرد". The paragraph before the table is the first mention of the AAP: "آکادمی اطفال آمریکا (AAP)" there, as in the glossary. The description drops the keyword "زمان صفحه‌نمایش"; add it if it fits in 160 characters.
+
+### Language fa (language-fa-1, round 2)
+
+- Optional items taken: "بنابراین از ۵ سالگی به بعد" and "آکادمی اطفال آمریکا (AAP)" at the first mention. The diff touches nothing else. None.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             | written |                  | writer-3d  | 2026-12-11 |
-| Sources            | pass    | 15ca7c4d485b6e63 | sources-df | 2026-12-11 |
-| Quality and safety | pass    | 15ca7c4d485b6e63 | safety-df  | 2026-12-11 |
-| Advisor            | pass    | 15ca7c4d485b6e63 | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written |                  | writer-3d       | 2026-12-11 |
+| Sources            | pass    | 15ca7c4d485b6e63 | sources-df      | 2026-12-11 |
+| Quality and safety | pass    | 15ca7c4d485b6e63 | safety-df       | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-2 | 2026-12-11 |
+| Language ar        | pass    | 3fef15091e2e4cfe | language-ar-1   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-2 | 2026-12-11 |
+| Language es        | pass    | 57b8e1df5d1a0909 | language-es-1   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
+| Language fr        | pass    | b1ed74032e140472 | language-fr-1   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
+| Language fa        | pass    | c1b558f32444c312 | language-fa-1   | 2026-12-11 |
+| Advisor            | pass    | 15ca7c4d485b6e63 | advisor         | 2026-12-11 |

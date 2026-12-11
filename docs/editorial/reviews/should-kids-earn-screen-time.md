@@ -46,11 +46,67 @@ Quality and safety, round 1 (safety-df, 2026-12-11). Pass.
 
 - Sources, round 1: KEEP, everything checked. Tang et al. 2018 (abstract via Europe PMC, PMC6276169): 62 children aged 1.5-5, Guelph Family Health Study pilot, cross-sectional; mothers' "use of screens to control behaviour" with more weekday screen time; mothers' and fathers' monitoring and limiting with less. Nagata et al. 2025 (abstract via Europe PMC, PMC11626836): ABCD year 3, 10,048 US adolescents aged 12-13, cross-sectional; "as a reward or punishment" with higher screen time and more problematic video game use; monitoring and limits with lower screen time. "Both studies are snapshots" and "can't tell which came first": right, both cross-sectional. Sticker chart (`messages/en.json` print.tools.stickerChart: "Our screen-free challenge", "One sticker for every day you try"; `sticker-chart-${days}` in the registry): right. The rest is labelled as our view.
 
+### Language ar (language-ar-1, round 1)
+
+None. Facts: 10 a.m., nine-year-old, Canada (62 children, one and a half to five, weekdays), United States (10,048 children, 12 and 13, "as a reward or punishment", more problem gaming), limits and watching use went with less, snapshots, the three-column table, ten minutes per job, three hours of saved minutes, the 14-day sticker chart from age 3, "screen time is never the prize", sharp knives for an adult, "never wages": all kept. The footnotes and 3 links match. Title 50 characters; sourceHash 3aed821e9afda684; status machine. Glossary "جدول الملصقات" used. Arabic punctuation, Western digits.
+
+Ruling asked for: the course name "عائلات ذكية أمام الشاشات" was coined in this batch; no earlier ar page names `/courses/screen-smart-families` (the only ar uses are this batch's: should-kids-earn-screen-time, baby-watched-tv-by-accident, and the in-progress are-baby-videos-good-for-babies, all with the same words). It is natural Arabic and close to the fa name ("خانواده‌های هوشمند در برابر صفحه‌نمایش"). Keep it, use the same words everywhere, and the advisor may add it to the glossary.
+
+### Language ar (language-ar-1, round 2)
+
+None. Only the course link text changed, to the Arabic site title "عائلات ذكية في استخدام الشاشات" (course-names list); this replaces my round-1 ruling on the coined name. The link path and the rest of the sentence are unchanged.
+
+### Language es (language-es-1, round 1)
+
+Pass. Safety: "Deja que un adulto guarde los cuchillos afilados" keeps the knife line; "el tiempo de pantalla nunca es el premio" and the never-wages list (comidas, sueño, abrazos, cuento) are complete. Facts: 10 a.m., nine years old, 62 children aged one and a half to five, 10 048 aged 12 and 13, «como premio o castigo», three hours, ten minutes per job, 14-day chart from 3 years, footnotes 1 and 2 match. Glossary: "tabla de pegatinas".
+
+- Should fix, not blocking: "nuestro curso [Screen-Smart Families](/courses/screen-smart-families)". Write: "nuestro curso [Familias inteligentes frente a las pantallas](/courses/screen-smart-families)". Ruling on course names: the Spanish site shows each course under a Spanish title (curosee.com/es/courses, checked today, and `courses_translations` in the Supabase snapshot): "¿Por qué mi hijo está pegado a esa pantalla?", "Familias inteligentes frente a las pantallas", "Criar a los hijos en un mundo digital". Link text should use the title the reader will see on the course page.
+- Optional: table, "o deja de ayudar si no hay pago" has no subject. Write: "o tu hijo deja de ayudar si no le pagan".
+- Optional: "escribe la tarea en la parte de arriba" loses "instead" (the job replaces the printed heading). Write: "escribe la tarea arriba, en lugar del título".
+
+### Language es (language-es-1, round 2)
+
+Pass. Diff b38b3c0 checked: every round 1 note applied as written, nothing else changed. None.
+
+### Language fr (language-fr-1, round 1)
+
+Safety: "Laissez les couteaux pointus à ranger par un adulte" keeps the rule; the sticker chart "dès 3 ans" and "le temps d'écran n'est jamais la récompense" kept. Facts: 62 children of one and a half to five, 10 048 aged 12 and 13, « comme récompense ou comme punition », the table, ten minutes, three hours, both footnotes and three links match. "Screen-Smart Families" in English as ruled; "tableau à gommettes" is the glossary term. sourceHash 3aed821e9afda684 = source, status machine, title 55.
+
+Problems: None blocking. Optional, but I would take the first three:
+
+- Title "Faut-il faire gagner du temps d'écran avec les tâches ?" sounds translated. Write: "Faut-il payer les tâches ménagères en temps d'écran ?" (52 characters).
+- "Laissez les couteaux pointus à ranger par un adulte." is clumsy, and "sharp" is "tranchants". Write: "Les couteaux tranchants, c'est un adulte qui les range."
+- Table: "ou quand l'enfant arrête d'aider sans paie" is ambiguous. Write: "ou quand l'enfant n'aide plus sans être payé".
+- "Samedi, 10 h." has plain spaces. Write "Samedi, 10 h."
+
+### Language fr (language-fr-1, round 2)
+
+Checked the diff (94a047f): title "Faut-il payer les tâches ménagères en temps d'écran ?" (53), "Samedi, 10 h." with U+00A0, "n'aide plus sans être payé", "Les couteaux tranchants, c'est un adulte qui les range." (the knife rule kept). The course link text is now the French title from the site, "Familles avisées face aux écrans" (course-names.md), path unchanged. Nothing else changed. No new problem: hash, sourceHash, status, title length and U+00A0 typography checked again. None.
+
+### Language fa (language-fa-1, round 1)
+
+- FACT (fail): course link text "[خانواده‌های هوشمند در برابر صفحه‌نمایش](/courses/screen-smart-families)". The Persian site shows the course as "خانواده‌های هوشمند در استفاده از صفحه‌نمایش". Write: "[خانواده‌های هوشمند در استفاده از صفحه‌نمایش](/courses/screen-smart-families)".
+- Safety: no problem. "جمع کردن چاقوهای تیز را به یک بزرگسال بسپارید" kept; "زمان صفحه‌نمایش هیچ‌وقت جایزه نیست" kept; "Some things are never wages, either way" became "نه به‌عنوان پاداش و نه به‌عنوان تنبیه: غذا، خواب، بغل کردن و قصهٔ شب", which says what "either way" means and is no weaker. Keep.
+- Facts: no problem. ۱۰ a.m., nine-year-old, ۶۲ children aged one and a half to five, ۱۰٬۰۴۸ children aged 12 and 13, the quote "به‌عنوان پاداش یا تنبیه", the table cells, ten minutes, three hours, 14-day chart, ages 3 and up; two footnotes in the same places, three links unchanged. Frontmatter: sourceHash 3aed821e9afda684 matches, status machine, title 43 characters, description 158.
+- Language: natural; glossary "جدول برچسب" used. Nothing optional.
+
+### Language fa (language-fa-1, round 2)
+
+- Fixed: the course link now reads "[خانواده‌های هوشمند در استفاده از صفحه‌نمایش](/courses/screen-smart-families)". The diff touches nothing else. None.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             | written |                  | writer-3d  | 2026-12-11 |
-| Sources            | pass    | eec619d802525301 | sources-df | 2026-12-11 |
-| Quality and safety | pass    | eec619d802525301 | safety-df  | 2026-12-11 |
-| Advisor            | pass    | eec619d802525301 | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written |                  | writer-3d       | 2026-12-11 |
+| Sources            | pass    | eec619d802525301 | sources-df      | 2026-12-11 |
+| Quality and safety | pass    | eec619d802525301 | safety-df       | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-2 | 2026-12-11 |
+| Language ar        | pass    | 596b2ccb12ba05b0 | language-ar-1   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-2 | 2026-12-11 |
+| Language es        | pass    | b3f0271f96006a29 | language-es-1   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
+| Language fr        | pass    | 61e7c0d8db414390 | language-fr-1   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
+| Language fa        | pass    | e731e98b19a04291 | language-fa-1   | 2026-12-11 |
+| Advisor            | pass    | eec619d802525301 | advisor         | 2026-12-11 |

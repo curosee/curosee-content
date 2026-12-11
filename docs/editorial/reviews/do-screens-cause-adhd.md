@@ -77,12 +77,25 @@ Writer's notes:
 - Sources, round 3 (sources-bh): the only change is the direct question in "When to get help", which is safety wording from the playbook and needs no source. Pass.
 - Safety/quality, round 3 (safety-bh): checked the added sentence: after the self-harm help sentence, 'Ask them plainly: "Are you thinking about killing yourself?"' Words that name dying, as the checklist asks, no method, no claim about what asking does. Pass.
 
+### Language es (language-es-3, round 1)
+
+Pass. Safety compared word by word: "No está demostrado que las pantallas causen TDAH", "pregunta ya a tu médico por una evaluación", the cost of waiting a term, sleep first, medicine questions to the doctor, the warning signs ("tonto" or "malo"). Both help sentences match docs/editorial/help-wording.md (es) word for word, followed by "Pregúntale con claridad: «¿Estás pensando en suicidarte?»".
+
+Ruling on the direct question: help-wording.md and the content-translation skill fix no Spanish form. For the source question "Are you thinking about killing yourself?", every es article uses «¿Estás pensando en suicidarte?» (already so in do-screens-cause-adhd, screen-rules-child-with-adhd, how-long-screen-detox-takes and tiktok-age-and-risks). The form «¿Estás pensando en morir o en quitarte la vida?» in is-my-child-addicted-to-screens and screens-anxiety-and-low-mood translates a different source question, "Are you thinking about dying, or about killing yourself?", so it stays there.
+
+Facts: 28 studies, 8324 children, four years, about age 10, eight-year-old, 89 families and 181 children, three hours a week each, two weeks, 74 children aged 6 to 12, one week, links (course title) and footnotes 1-7 match. Frontmatter: sourceHash 85b66b5d570a90e9 matches, status machine, title 53 characters, description 160. Language: natural, ¿ and « » correct, "amber" well localized as "amarillo".
+
+- Optional: "es una condición que puede afectar" is a calque; "es un trastorno que puede afectar".
+- Optional (neutral Spanish): "y se vale reírse" is Latin American colloquial; "y está permitido reírse". "Antes de la próxima tutoría" is Spain school language; "Antes de la próxima reunión con la maestra" reads everywhere.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             | written | 479612830be41215 | writer-4b  | 2026-12-11 |
-| Sources            | pass    | 479612830be41215 | sources-bh | 2026-12-11 |
-| Quality and safety | pass    | 479612830be41215 | safety-bh  | 2026-12-11 |
-| Second safety      | pass    | 479612830be41215 | safety2-a  | 2026-12-11 |
-| Advisor            | pass    | 479612830be41215 | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written | 479612830be41215 | writer-4b       | 2026-12-11 |
+| Sources            | pass    | 479612830be41215 | sources-bh      | 2026-12-11 |
+| Quality and safety | pass    | 479612830be41215 | safety-bh       | 2026-12-11 |
+| Second safety      | pass    | 479612830be41215 | safety2-a       | 2026-12-11 |
+| Translator es      | written |                  | translator-es-3 | 2026-12-11 |
+| Language es        | pass    | 83881084459192bf | language-es-3   | 2026-12-11 |
+| Advisor            | pass    | 479612830be41215 | advisor         | 2026-12-11 |

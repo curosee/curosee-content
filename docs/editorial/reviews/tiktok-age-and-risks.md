@@ -74,15 +74,17 @@ Left out: the Nguyen 2025 meta-analysis (owned by youtube-shorts-and-reels); law
   - Not blocking: "por debajo de esa edad, tiene que consentir un padre o una madre" leaves out guardians, which the law includes. Write: "por debajo de esa edad, tienen que consentir sus padres o tutores".
   - Not blocking: "Puede funcionar en los dos sentidos" reads translated. Write: "La relación puede ir en los dos sentidos".
   - Not blocking: activity step 3, "Todos lo representan una vez" is stiff. Write: "Todos lo bailan o lo cantan una vez".
+- Translator es, polish (2026-12-11): applied the language checker's three optional suggestions: "tienen que consentir sus padres o tutores", "La relación puede ir en los dos sentidos", activity step 3 "Todos lo bailan o lo cantan una vez".
+- Language es, polish re-check (language-es-2, 2026-12-11): Pass, on es Text 3cf499ed62e2d648. Checked only the three polish edits against the English: the 14-year consent age, the two-way caveat and the activity step keep their meaning; "sus padres o tutores" matches the Spanish law better than "un padre o una madre". Spanish correct.
 
 ## Verdicts
 
-| Check              | Verdict | Text             | By              | Date       |
-| ------------------ | ------- | ---------------- | --------------- | ---------- |
-| Writer             |         |                  | writer-4h       | 2026-12-11 |
-| Sources            | pass    | 0d50878fa9c18331 | sources-bh      | 2026-12-11 |
-| Quality and safety | pass    | 0d50878fa9c18331 | safety-bh       | 2026-12-11 |
-| Second safety      | pass    | 0d50878fa9c18331 | safety2-d       | 2026-12-11 |
-| Translator es      | written |                  | translator-es-1 | 2026-12-11 |
-| Language es        | pass    | 31a36f4ffa83fcc6 | language-es-1   | 2026-12-11 |
-| Advisor            | pass    | 0d50878fa9c18331 | advisor         | 2026-12-11 |
+| Check              | Verdict | Text             | By                | Date       |
+| ------------------ | ------- | ---------------- | ----------------- | ---------- |
+| Writer             |         |                  | writer-4h         | 2026-12-11 |
+| Sources            | pass    | 0d50878fa9c18331 | sources-bh        | 2026-12-11 |
+| Quality and safety | pass    | 0d50878fa9c18331 | safety-bh         | 2026-12-11 |
+| Second safety      | pass    | 0d50878fa9c18331 | safety2-d         | 2026-12-11 |
+| Translator es      | written |                  | translator-polish | 2026-12-11 |
+| Language es        | pass    | 3cf499ed62e2d648 | language-es-2     | 2026-12-11 |
+| Advisor            | pass    | 0d50878fa9c18331 | advisor           | 2026-12-11 |

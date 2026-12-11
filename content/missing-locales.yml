@@ -11,12 +11,9 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
   are-baby-videos-good-for-babies:
-    locales: [fr, es, ar, fa]
+    locales: [ar, fa]
     reason: due 2026-12-25
   audiobooks-instead-of-screens:
-    locales: [fr, es, ar, fa]
-    reason: due 2026-12-25
-  baby-watched-tv-by-accident:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   bedtime-by-age:
@@ -35,7 +32,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   calm-cartoons-for-toddlers:
-    locales: [fr, es, ar, fa]
+    locales: [fr, ar, fa]
     reason: due 2026-12-25
   child-blackmailed-online:
     locales: [fr, es, ar, fa]
@@ -53,10 +50,10 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   do-screens-cause-adhd:
-    locales: [fr, es, ar, fa]
+    locales: [fr, ar, fa]
     reason: due 2026-12-25
   do-screens-cause-autism:
-    locales: [fr, es, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   do-social-media-bans-work:
     locales: [fr, es, ar, fa]
@@ -83,7 +80,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   get-toddler-off-phone:
-    locales: [fr, es, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   how-long-screen-detox-takes:
     locales: [fr, es, ar, fa]
@@ -146,10 +143,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   screen-rules-child-with-adhd:
-    locales: [fr, es, ar, fa]
-    reason: due 2026-12-25
-  screen-time-advice-by-country:
-    locales: [fr, es, ar, fa]
+    locales: [fr, ar, fa]
     reason: due 2026-12-25
   screens-and-speech-delay:
     locales: [fr, es, ar, fa]
@@ -160,9 +154,6 @@ articles:
   set-up-childs-new-phone:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
-  should-kids-earn-screen-time:
-    locales: [fr, es, ar, fa]
-    reason: due 2026-12-25
   signs-of-online-grooming:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -171,9 +162,6 @@ articles:
     reason: due 2026-12-25
   taking-away-phone-as-punishment:
     locales: [fr, es, ar, fa]
-    reason: due 2026-12-25
-  teen-phone-time:
-    locales: [es, ar, fa]
     reason: due 2026-12-25
   teen-stays-in-room:
     locales: [fr, es, ar, fa]
@@ -187,9 +175,6 @@ articles:
   tiktok-age-and-risks:
     locales: [fr, ar, fa]
     reason: due 2026-12-25
-  toddler-wont-eat-without-screen:
-    locales: [fr, es, ar, fa]
-    reason: due 2027-01-01
   travel-without-screens:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -199,9 +184,6 @@ articles:
   weekly-screen-schedule:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
-  what-counts-as-screen-time:
-    locales: [fr, es, ar, fa]
-    reason: due 2027-01-01
   what-is-brain-rot:
     locales: [fr, es, fa]
     reason: due 2026-12-25

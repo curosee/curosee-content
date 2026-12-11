@@ -15,16 +15,16 @@
 
 ## Sources
 
-| Source | What was read | Supports |
-| --- | --- | --- |
-| [NHS, Fussy eaters](https://www.nhs.uk/baby/weaning-and-feeding/fussy-eaters/) | page (last reviewed 13 November 2023) | Toddlers learn to eat new foods by copying you; take refused food away without a word and try another day; look at the week; active, gaining weight and well means eating enough; a child will sometimes eat for a grandparent |
-| [Better Health Channel, Victoria](https://www.betterhealth.vic.gov.au/health/HealthyLiving/toddlers-and-fussy-eating) | page | 20 to 30 minutes at most, then take the plate away without any fuss |
-| [AAP, Choking prevention](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx) | page | Seated, supervised, small pieces, grapes in tiny pieces, no nuts, popcorn or hard sweets. (NHS "Foods to avoid" also read: whole nuts, not under 5) |
-| [AAP, tip-overs](https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Preventing-Furniture-and-TV-Tip-overs.aspx) | page | A television can fall and kill |
-| [RCH Melbourne, button batteries](https://www.rch.org.au/kidsinfo/fact_sheets/Button_batteries/) | page | Suddenly can't swallow or dribbles; swallowed battery; "even if they seem well" |
-| NHS, [Swallowing problems](https://www.nhs.uk/symptoms/swallowing-problems-dysphagia/) and [first aid for choking](https://www.nhs.uk/baby/first-aid-and-safety/first-aid/how-to-stop-a-child-from-choking/) | pages | The three help lists, with Dehydration and Under 5 below |
-| [Alder Hey](https://www.alderhey.nhs.uk/conditions/symptoms-checker/swallowed-something/) | page | Any swallowed magnet: emergency |
-| [NHS, Dehydration](https://www.nhs.uk/conditions/dehydration/) and [Urgent help under 5](https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/) | pages, cited since round 1 | Basis for "See a doctor today" and "Call your local emergency number now". NHS puts "difficult to wake" under emergency, so we are stricter than the brief's "same day" for a floppy or hard-to-wake child |
+| Source                                                                                                                                                                                                       | What was read                         | Supports                                                                                                                                                                                                                       |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [NHS, Fussy eaters](https://www.nhs.uk/baby/weaning-and-feeding/fussy-eaters/)                                                                                                                               | page (last reviewed 13 November 2023) | Toddlers learn to eat new foods by copying you; take refused food away without a word and try another day; look at the week; active, gaining weight and well means eating enough; a child will sometimes eat for a grandparent |
+| [Better Health Channel, Victoria](https://www.betterhealth.vic.gov.au/health/HealthyLiving/toddlers-and-fussy-eating)                                                                                        | page                                  | 20 to 30 minutes at most, then take the plate away without any fuss                                                                                                                                                            |
+| [AAP, Choking prevention](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx)                                                                          | page                                  | Seated, supervised, small pieces, grapes in tiny pieces, no nuts, popcorn or hard sweets. (NHS "Foods to avoid" also read: whole nuts, not under 5)                                                                            |
+| [AAP, tip-overs](https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Preventing-Furniture-and-TV-Tip-overs.aspx)                                                                         | page                                  | A television can fall and kill                                                                                                                                                                                                 |
+| [RCH Melbourne, button batteries](https://www.rch.org.au/kidsinfo/fact_sheets/Button_batteries/)                                                                                                             | page                                  | Suddenly can't swallow or dribbles; swallowed battery; "even if they seem well"                                                                                                                                                |
+| NHS, [Swallowing problems](https://www.nhs.uk/symptoms/swallowing-problems-dysphagia/) and [first aid for choking](https://www.nhs.uk/baby/first-aid-and-safety/first-aid/how-to-stop-a-child-from-choking/) | pages                                 | The three help lists, with Dehydration and Under 5 below                                                                                                                                                                       |
+| [Alder Hey](https://www.alderhey.nhs.uk/conditions/symptoms-checker/swallowed-something/)                                                                                                                    | page                                  | Any swallowed magnet: emergency                                                                                                                                                                                                |
+| [NHS, Dehydration](https://www.nhs.uk/conditions/dehydration/) and [Urgent help under 5](https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/)                    | pages, cited since round 1            | Basis for "See a doctor today" and "Call your local emergency number now". NHS puts "difficult to wake" under emergency, so we are stricter than the brief's "same day" for a floppy or hard-to-wake child                     |
 
 Writer's notes:
 
@@ -108,12 +108,73 @@ Writer's notes:
 - Second safety, round 2: all five SAFETY problems are fixed (round 1 found diabetes and feeding tubes passing the check, a crying child kept strapped in, a child left in the high chair, fainting, violence at home). The order is right: choking, emergency, the parent at the end of their strength, danger at home, then today and soon. The changed sentences bring no new danger.
 - Sources, final: Final reading: "Most of the urgent signs" and the magnet are fixed. New sentences checked. Fainted: the NHS lists it under 999. The wet-nappy, drowsy and choking lines are still no slower than the NHS. No food while they cry or laugh: [Utah State University](https://extension.usu.edu/nutrition/research/preventing-and-responding-to-choking.php) says the same (search extract, page not opened). "Never force food into a child's mouth: they can choke": the NHS says don't force; no official page found that adds the choking, so it stands as our caution. Diabetes, the feeding tube, the strap and the empty mouth are safety advice, no source needed. The Australian mothers are cut, and the footnotes still match their sentences.
 
+### Language ar (language-ar-1, round 1)
+
+- SAFETY: "إن كان أحد في البيت يؤذيكم أو يؤذي طفلكم أو يخيفكم حين يبكي الطفل أو يرفض الأكل" (before day 1) and "إن كان أحد في البيت يؤذيكم أو يؤذي طفلكم أو يخيفكم،" (`When to get help`). The English is "hurts or frightens you or your child". The Arabic keeps "frightens you" but loses "frightens your child". Write, in both places: "إن كان أحد في البيت يؤذيكم أو يخيفكم، أنتم أو طفلكم، حين يبكي الطفل أو يرفض الأكل" and "إن كان أحد في البيت يؤذيكم أو يخيفكم، أنتم أو طفلكم،". Open.
+- SAFETY: "ضعوا الهاتف أو الجهاز اللوحي بعيدًا عن نظره ومتناوله، مع الشاحن أيضًا". The English says "cable too": the point is the cord a toddler can pull or wrap. "الشاحن" can be read as the plug. Write: "...بعيدًا عن نظره ومتناوله، مع سلك الشحن أيضًا". Open.
+
+Everything else checked and fine. The see-your-doctor-first list (ill, diabetes or insulin, a condition a doctor follows or a medical diet, tube-fed now or before, autistic or developing differently, very thin, losing weight or not gaining, coughs or chokes at meals, few foods). Sitting safely (strap against falls, never to keep a child at the table; no food on the move or while crying; grapes cut tiny; no whole nuts, popcorn, hard sweets, sausage chunks or raw carrot). The TV never moved near a child. Going back a line, and putting the screen back is allowed. "It hasn't been tested". WHO 2019. Never force food, no hand on the chin. 20 to 30 minutes. Nobody goes hungry. The NHS four groups. The emergency list (breathing, floppy, fainted, hard to wake; skin or lips; fewer wet nappies, dry mouth, no tears and sleepier; 12 hours; swallowing, battery or magnet even if well). The breaking point (stop, mouth empty, out of the high chair, cot with no food, step out, call someone). "you don't have to manage it alone, and it isn't your fault". Doctor today (eight waking hours and the rest), book soon. All kept. The help-wording danger sentence is word for word the ar text (the source has only that one). Every table cell and number matches. The 7 footnotes match, and the links match except the in-page anchor. Title 48 characters; sourceHash a95f9156e066eb6d; status machine. Glossary "خطة إعلامية عائلية". Arabic punctuation, Western digits.
+
+Ruling asked for: the in-page link "[متى تطلبون المساعدة](#متى-تطلبون-المساعدة)" works. The heading is exactly "## متى تطلبون المساعدة" (the glossary's reserved heading), and github-slugger gives "متى-تطلبون-المساعدة" for it. I compiled the two lines with the app's compileMarkdown (curosee.com src/lib/content/markdown.ts). The heading gets id "section-متى-تطلبون-المساعدة". The link becomes href "#section-" plus the same words percent-encoded, which browsers decode when they look for the id. Keeping "#when-to-get-help" would have broken it.
+
+Not blocking, as noted for do-screens-cause-autism: "مصابًا بالتوحّد" and "الطفل المصاب بالتوحّد" for "autistic". If the glossary picks a term, use it here.
+
+### Language ar (language-ar-1, round 2)
+
+None. Both safety fixes are applied word for word: "يؤذيكم أو يخيفكم، أنتم أو طفلكم،" in both places (before day 1 and `When to get help`), and "مع سلك الشحن أيضًا". The sentences around them are unchanged, and the in-page link is untouched.
+
+### Language es (language-es-1, round 1)
+
+Pass. Sensitive: compared every safety sentence word by word. "Before day 1": all eleven conditions for seeing the doctor first are there, with "no empieces"; the autistic-child paragraph; "No empieces" if someone at home hurts or frightens; arnés against falls, "nunca para retener"; choking foods (whole nuts, popcorn, hard sweets, sausage chunks, raw carrot, grapes in tiny pieces); "Nunca muevas ni gires un televisor cerca de un niño: puede caerse y matarlo"; phone and cable out of sight and reach. Plan: go back one line; eating less all day: stop, screen back, doctor. "Nunca metas comida a la fuerza", no spoon chasing, no hand on the chin; "Nadie pasa hambre". When to get help: choking, emergency number, see a doctor even if it comes out; every emergency sign (12 hours, battery or magnet "aunque parezca estar bien"); the close-to-shouting steps (mouth empty, cot, no food, step out, call someone); "no es culpa tuya"; help wording word for word; "Ve al médico hoy" with eight waking hours and every sign; "Pide cita pronto" with all four. Facts: days 1 to 14 table, ages 1 to 3, 20 to 30 minutes, WHO 2019, four food groups, footnotes 1 to 7 and all 7 links match. The anchor #cuándo-pedir-ayuda matches the heading's slug.
+
+- Should fix, not blocking: "Nada de comer mientras se mueve" can read as "while fidgeting"; the source's "on the move" means walking or running about with food (choking). Write: "Nada de comer mientras anda o corretea".
+- Optional: "Las meriendas, la leche y el agua" → "Los tentempiés, la leche y el agua" ("merienda" is only the afternoon snack).
+- Optional: activity, "Come fatal." is Spain-only slang. Write: "Haz como que comes muy mal."
+
+### Language es (language-es-1, round 2)
+
+Pass. Diff 2663bc5 checked: every round 1 note applied as written, nothing else changed. None.
+
+### Language fr (language-fr-1, round 1)
+
+Safety: complete, compared line by line. "Voyez d'abord votre médecin, et ne commencez pas avant son feu vert" with every condition (malade, diabète ou insuline, maladie suivie, régime médical, sonde, autiste ou se développe différemment, très mince, perd du poids ou n'en prend pas, tousse ou s'étouffe, quelques aliments); "Ne commencez pas" if someone hurts or frightens, with the anchor #quand-demander-de-laide matching the French heading; seat: "attaché, et vous à portée de main", "jamais à retenir un enfant à table", no food on the move or while crying, grapes in tiny pieces, no whole nuts, popcorn, hard sweets, sausage, raw carrot; the TV "peut tomber et tuer"; "remettez l'écran et voyez votre médecin. Remettre l'écran, c'est permis"; "Personne ne doit avoir faim pour apprendre cela"; "Ne forcez jamais de nourriture dans la bouche d'un enfant : il peut s'étouffer", no spoon chasing, bargaining or hand under the chin; choking first aid and "Même si l'aliment est ressorti, voyez un médecin"; all five emergency lines (battery or magnet "même s'il semble aller bien"); the breaking-point steps (bouche vide, lit à barreaux, sortez, appelez); "ce n'est pas votre faute"; the help-wording danger sentence word for word; every "aujourd'hui" and "bientôt" sign. Facts: ages 1 to 3, every plan row, 20 to 30 minutes, 12 hours, eight waking hours, WHO 2019, footnotes [^1]-[^7], links: all match. sourceHash a95f9156e066eb6d = source, status machine, title 56, seo title 54.
+
+Problems: None blocking. Optional:
+
+- "l'Organisation mondiale de la santé (OMS, 2019) conseille aucun écran à un an, et au maximum une heure par jour de deux à quatre ans" is ungrammatical ("conseille aucun"). Write: "l'Organisation mondiale de la santé (OMS, 2019) déconseille tout écran à un an, et conseille au maximum une heure par jour de deux à quatre ans".
+- Title "Il ne mange pas sans écran : commencez par un seul repas": "Il" has no antecedent in a search result. Write: "Mon enfant ne mange pas sans écran : un repas d'abord" (54 characters), or keep if the advisor likes the voice.
+- Heading "Comment se passe un petit-déjeuner" says "how it goes", not "how to run it". Write "## Comment mener un petit-déjeuner".
+
+### Language fr (language-fr-1, round 2)
+
+Checked the diff (8568fa5): title "Mon enfant ne mange pas sans écran : un repas d'abord" (53), "déconseille tout écran à un an, et conseille au maximum une heure par jour de deux à quatre ans" (WHO meaning unchanged), "## Comment mener un petit-déjeuner". No safety sentence touched. No new problem: hash, sourceHash, status, title length and U+00A0 typography checked again. None.
+
+### Language fa (language-fa-1, round 1)
+
+- SAFETY (fail): "بدون غذا در تخت نوزادش یا جای امن دیگری بگذارید". The source says "put them in their cot with no food". "یا جای امن دیگری" brings back the exact wording the second safety check removed in round 1: "put your child down somewhere safe" was rejected because, to a parent at the end of their strength, a strapped-in child in the high chair "IS somewhere safe" (and so is a sofa or an adult bed, from which a toddler left alone can fall). The cot is named on purpose: a closed place with sides, no food. Write: "بدون غذا در تخت نوزادش بگذارید". Optional in the same sentence: "تخت نرده‌دارش" says more clearly what a cot is for a child of 2 or 3. If cots are not usual in Iranian homes, that is a question for the advisor and the safety checkers about the source, not a change a translation can make.
+- Ruling on "مغزهای کامل (مثل پسته و بادام)" (source: "No whole nuts"): no change to the safety advice. "مثل" marks examples, not a closed list, so every whole nut stays excluded; pistachios and almonds are the nuts Iranian children are most often offered, which is the point of localizing. Keep. Optional: "مغزهای درسته (مثل پسته و بادام)" is the more everyday word.
+- Safety, otherwise: no problem. Kept as strong as the source: "تا او تأیید نکرده شروع نکنید" and every condition in the list; "شروع نکنید" for a frightening adult at home with the in-page link; the strap "هرگز برای نگه داشتن کودک سر میز"; no food while crying; grapes in tiny pieces; the TV "هرگز ... جابه‌جا نکنید یا نچرخانید: ممکن است بیفتد و او را بکشد"; "در کل روز کمتر می‌خورد: متوقف کنید ... به پزشک مراجعه کنید"; "هرگز به‌زور غذا در دهان کودک نگذارید"; first aid "فوراً" and "حتی اگر بیرون آمد، به پزشک مراجعه کنید"; all five emergency signs, "همین امروز" and "به‌زودی" lists complete, "حتی اگر حالش خوب به نظر می‌رسد" kept. The help-wording sentence is word for word as in docs/editorial/help-wording.md.
+- Facts: no problem. 14 days, 1 to 3 years, the seven table rows, two days running, WHO (2019) and its hours, 20 to 30 minutes, four food groups, 12 hours, eight waking hours, 5 minutes, ages 1 and up; seven footnotes in the same places, seven links unchanged. In-page link "#چه-زمانی-کمک-بگیریم" equals github-slugger's id for the heading "چه زمانی کمک بگیریم" (checked with the slugger). Frontmatter: sourceHash a95f9156e066eb6d matches, status machine, title 56 characters, seo title 57, description 156.
+- Language, optional: "کودکان نوپا خوردن غذاهای تازه را ... یاد می‌گیرند": "تازه" can read as "fresh". Write: "غذاهای جدید".
+
+### Language fa (language-fa-1, round 2)
+
+- Fixed: "بدون غذا در تخت نوزادش بگذارید", as the source; "یا جای امن دیگری" is gone. Optional "مغزهای درسته (مثل پسته و بادام)" taken; the ruling stands (examples, every whole nut still excluded). The diff touches nothing else. Optional "غذاهای جدید" not taken; it stays optional. None.
+
 ## Verdicts
 
-| Check | Verdict | Text | By | Date |
-| --- | --- | --- | --- | --- |
-| Writer | written | | writer-3 | 2026-12-11 |
-| Sources | pass | 3700607a06c81309 | sources-3 | 2026-12-11 |
-| Quality and safety | pass | 3700607a06c81309 | safety-6 | 2026-12-11 |
-| Second safety | pass | 3700607a06c81309 | safety-7 | 2026-12-11 |
-| Advisor | pass | 3700607a06c81309 | advisor | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written |                  | writer-3        | 2026-12-11 |
+| Sources            | pass    | 3700607a06c81309 | sources-3       | 2026-12-11 |
+| Quality and safety | pass    | 3700607a06c81309 | safety-6        | 2026-12-11 |
+| Second safety      | pass    | 3700607a06c81309 | safety-7        | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-2 | 2026-12-11 |
+| Language ar        | pass    | 106643ac9fb9a6ed | language-ar-1   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-2 | 2026-12-11 |
+| Language es        | pass    | 462139d0cffde6b3 | language-es-1   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
+| Language fr        | pass    | 8d3bf085491c0d28 | language-fr-1   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
+| Language fa        | pass    | f897eaa763c73d36 | language-fa-1   | 2026-12-11 |
+| Advisor            | pass    | 3700607a06c81309 | advisor         | 2026-12-11 |

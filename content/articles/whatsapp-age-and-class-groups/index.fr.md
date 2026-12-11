@@ -22,7 +22,7 @@ Les conditions d'utilisation de WhatsApp, en Europe comme ailleurs, fixent l'âg
 | | Moins de 13 ans | 13 ans et plus |
 | --- | --- | --- |
 | Ce que WhatsApp autorise | Un compte géré par un parent, là où il existe[^1] | Son propre compte[^1] |
-| Qui décide des groupes | Vous choisissez les groupes que le compte peut rejoindre[^2] | Ses contacts peuvent l'ajouter ; les autres ont besoin de son accord, avec Confidentialité > Groupes réglé sur « Mes contacts »[^3][^5] |
+| Qui décide des groupes | Vous choisissez les groupes que le compte peut rejoindre[^2] | Ses contacts peuvent l'ajouter ; les autres ont besoin de son accord, si le réglage Confidentialité > Groupes est sur « Mes contacts »[^3][^5] |
 | Ce que vous voyez | Les réglages, verrouillés par votre code PIN sur son téléphone. Pas les messages, qui restent chiffrés[^2] | Si vous êtes tous les deux d'accord, les contrôles pour ados de WhatsApp, déployés depuis septembre 2026 : un code PIN sur le réglage des groupes et une alerte quand il rejoint ou quitte un groupe. Pas les messages.[^6] Lire ses discussions en cachette rompt l'accord |
 
 Les comptes gérés par un parent, pour les « préados », arrivent pays par pays depuis mars 2026. WhatsApp n'a pas dit dans quels pays ils sont déjà disponibles. On en crée un avec les deux téléphones côte à côte.[^2] S'il n'existe pas dans votre pays, le choix honnête avant 13 ans est d'attendre, et de rester en contact par appels et SMS.
@@ -43,7 +43,7 @@ Le soir où quelqu'un retire votre enfant d'un groupe, ou où tout le monde s'ac
 2. **S'il est retiré d'un groupe, ou pris pour cible devant trente personnes.** Votre enfant n'a pas à répondre ni à prouver quoi que ce soit dans le groupe. Il vient vous voir le soir même, et vous lui dites : « Tu ne perdras pas ton téléphone parce que tu m'en as parlé. »
 3. **Où dort le téléphone.** Quatre-vingt-dix vibrations, c'est plus facile à ignorer depuis la cuisine.
 
-Si c'est déjà commencé, les premières étapes sont ici : [quand votre enfant est harcelé en ligne](/articles/child-cyberbullied-what-to-do).
+Si cela a déjà commencé, les premières étapes sont ici : [quand votre enfant est harcelé en ligne](/articles/child-cyberbullied-what-to-do).
 
 ## À essayer hors écran
 

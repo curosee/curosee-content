@@ -71,6 +71,28 @@ Writer's notes:
 - Advisor: verdict note from the Sources row moved here: round 2): absolute removed, Kidadl and newborn clause cut, techniques and "works better from you" on Northeastern (Alper: pauses are "pseudo-interaction"), DeLoache, YouTube and NHS cells narrowed as written; the new shower sentence is practical advice, no source claim
 - Advisor: verdict note from the Quality and safety row moved here: round 2): shower answered safely; one capital-letter typo noted under Problems
 
+### Language fr (language-fr-1, round 1)
+
+Safety: complete. Shower: "installez votre bébé dans son lit à barreaux ou dans un parc, ou douchez-vous quand un autre adulte est à la maison"; WHO "déconseille tout écran avant 2 ans" and the UK exception for shared activities; "Une vidéo n'est jamais la réponse à « mon enfant ne parle pas encore »"; doctor or PMI, and the self-referral to an orthophoniste kept as UK-only (right: in France it needs a prescription); "Les CDC [...] conseillent de ne pas attendre" with all four signs; "Demander ne veut pas dire que quelque chose ne va pas". No French commission line added, as ruled; "Netflix. Sur YouTube" as ruled. Facts: 12 to 18 months, one month, 59 reports, up to 6, footnotes [^1]-[^9] in the same places (six [^8]), two links: all match. "Screen-Smart Families" in English as ruled. sourceHash 3b177261e7779688 = source, status machine, title 55. "La chanson à trous" is a good French name.
+
+Problems: None blocking. Optional:
+
+- CDC sign: "essayer de dire trois mots ou plus en plus de « maman » ou « papa »" reads badly ("ou plus en plus"). Write: "essayer de dire au moins trois mots, sans compter « maman » ou « papa »".
+- Table: "Elle chante d'une voix chantante" repeats itself. Write: "Elle prend une voix chantante".
+- Title "Ms Rachel et vidéos sensorielles : bon pour les bébés ?": "bon" after a plural subject jars. Write: "Ms Rachel, vidéos sensorielles : bon pour bébé ?" (48 characters).
+
+### Language fr (language-fr-1, round 2)
+
+Checked the diff (def2426): title "Ms Rachel, vidéos sensorielles : bon pour bébé ?" (48), "Elle prend une voix chantante", CDC sign "essayer de dire au moins trois mots, sans compter « maman » ou « papa »" (same threshold as the source). The course link text is now the French title from the site, "Familles avisées face aux écrans" (course-names.md), path unchanged. Nothing else changed. No new problem: hash, sourceHash, status, title length and U+00A0 typography checked again. None.
+
+### Language es (language-es-3, round 1)
+
+Pass. Safety compared word by word: the shower sentence (cuna, corralito, otro adulto en casa, sigue cantando), "Un vídeo nunca es la respuesta a «mi hijo todavía no habla»", the CDC "no esperar", all four warning signs, "Preguntar no significa que algo vaya mal" and the disclaimer are all there and as strong as the source. Facts: 10 meses, 12 a 18 meses, 59 trabajos, hasta 6 años, 18 meses, 2 años, OMS 2019, Reino Unido 2026, five table rows, every link (course title «Familias inteligentes frente a las pantallas») and footnotes 1-9 match. "Sus vídeos están en YouTube y Netflix. En YouTube salen anuncios..." as two sentences is deliberate (the source's semicolon typo is being fixed). Frontmatter: sourceHash 3b177261e7779688 matches, status machine, title 58 characters, description 158. Language: reads as written in Spanish; ¿ ¡ and « » correct; glossary OMS as given.
+
+- Optional: description drops "sensory videos": "Por qué esperaríamos con Ms Rachel y copiaríamos sus trucos." Could be "Por qué esperaríamos con Ms Rachel y los vídeos sensoriales, y copiaríamos sus trucos." only if it still fits 160 characters; otherwise leave it.
+- Optional (neutral Spanish, leísmo): "Canta mientras le cambias, le vistes o le das de comer" → "Canta mientras lo cambias, lo vistes o le das de comer".
+- Optional: "logopeda" is the Spain word; for both sides of the Atlantic, "un logopeda (terapeuta del habla y el lenguaje)".
+
 Writer, follow-ups (2026-12-11), editor-f: punctuation only: "Her videos are on YouTube and Netflix; On YouTube," is now "Her videos are on YouTube and Netflix. On YouTube,". New Text c8e7b601a0417860, 734 words.
 
 Quality and safety, follow-ups (2026-12-11), safety-f: pass. Punctuation only ("; On" became ". On"). Note: index.fr.md is on origin/main (#42) but not on this branch. That is branch drift, not a deletion, and the fr text already reads ". Sur YouTube".
@@ -81,10 +103,14 @@ Sources, follow-up (sources-f, 2026-12-11, Text c8e7b601a0417860): punctuation o
 
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | c8e7b601a0417860 | writer-3a | 2026-12-11 |
-| Sources            | pass    | c8e7b601a0417860 | sources-f | 2026-12-11 |
-| Quality and safety | pass    | c8e7b601a0417860 | safety-f  | 2026-12-11 |
-| Second safety      | pass    | c8e7b601a0417860 | safety2-f | 2026-12-11 |
-| Advisor            | pass    | c8e7b601a0417860 | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written | c8e7b601a0417860 | writer-3a       | 2026-12-11 |
+| Sources            | pass    | c8e7b601a0417860 | sources-f       | 2026-12-11 |
+| Quality and safety | pass    | c8e7b601a0417860 | safety-f        | 2026-12-11 |
+| Second safety      | pass    | c8e7b601a0417860 | safety2-f       | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
+| Language fr        | pass    | 04e8cf1c3f617590 | language-fr-1   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-3 | 2026-12-11 |
+| Language es        | pass    | cd1ece0a008d4482 | language-es-3   | 2026-12-11 |
+| Advisor            | pass    | c8e7b601a0417860 | advisor         | 2026-12-11 |

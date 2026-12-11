@@ -76,15 +76,57 @@ Quality and safety, round 2 (safety-df, 2026-12-11). Pass. I re-checked the chan
 - Language fr, round 1: Language, not blocking: "Et 44 % avaient réduit les réseaux sociaux" (in the table). Write: "Et 44 % avaient réduit leur temps sur les réseaux sociaux".
 - Language fr, round 1: KEEP (asked about): the course title "Raising Humans in a Digital World" in English. Neither content/, messages/fr.json nor the local copy of digital-wellbeing-courses (03.yml has fr only for challenges, not the course title) has a French title, and other fr articles keep English course titles too (e.g. "Words That Open Doors"). "le GPS" for maps: what a French parent calls Maps or Waze. Also KEEP "Ado de 14 ans : quel temps d'écran est normal ?", "le groupe pour les devoirs", "L'après-midi organisé par votre ado", "des tickets de bus".
 - Language fr, round 1: Note for the advisor, not the translator's: /articles/what-counts-as-screen-time and /articles/screen-time-advice-by-country are "en" only in plan.csv, so in French those two links land on "Pas encore disponible dans cette langue".
+- Translator fr, polish (2026-12-11): applied the language checker's three optional suggestions: "prend du retard à l'école" (doctor signs, no longer stronger than "falls behind"); "nous préférons soutenir un changement qu'il a choisi plutôt que d'en imposer un qu'il n'a pas choisi."; table "avaient réduit leur temps sur les réseaux sociaux".
+- Language fr, polish re-check (language-fr-2, 2026-12-11): checked the three polish changes against the English: "prend du retard à l'école" now matches "falls behind" (doctor signs no stronger than the source), "nous préférons soutenir... plutôt que d'en imposer un" keeps the "we", "réduit leur temps sur les réseaux sociaux" matches Pew; 45 %, 27 %, 44 % unchanged; U+00A0 correct. Pass.
+
+### Language ar (language-ar-1, round 1)
+
+None. Safety: the four doctor signs in `When to get help` (for several weeks: sleeps badly, drops friends or sport, falls behind at school, seems low or irritable, wants to cut down and can't) are all there. Both help-wording sentences are word for word the ar text of help-wording.md, in order. "A survey measure, not a diagnosis, and it isn't about hours" is kept. Facts: 6 hours 40, 12%, 2024, 11,398 (written 11398), a quarter, one in ten, 44 countries and regions, 22%, 11, 13 and 15, every table cell (45%, 51%, 39%, 65%, 1,391, autumn 2024, 27% in 2023, 44%, almost 280,000, 11%, 13%, 9%, 7% in 2018), half a day, 13 to 17: all kept. The 3 footnotes and 7 links match the source. The French commission carries the glossary's name with "(2024)". Title 45 characters; sourceHash a20d40b300e952ea is the source's; status machine. Arabic punctuation, Western digits. "صباح يوم العطلة" for "Sunday morning" is a good local choice.
+
+Ruling asked for: the link text "[هل طفلي مدمن على الشاشات؟](/articles/is-my-child-addicted-to-screens)" can stay. The English uses the same words on purpose ("see [is my child addicted to screens?]"): it is the linked article's own title, put as the parent's question, and no child is called addicted. The glossary's rule is against our own "addiction" wording, not against quoting the question a parent types. Optional, if the advisor prefers no "مدمن" in body text: "[متى يصبح استخدام الشاشات مشكلة](/articles/is-my-child-addicted-to-screens)", the link text used in other ar articles.
+
+Optional: thousands are written without a separator (11398, 1391, 280000). That is readable; other ar articles write "98,299". Either is fine, as long as it is the same within the article.
+
+### Language ar (language-ar-1, round 2)
+
+None. Only the course link text changed, to the Arabic site title "تنشئة البشر في عالم رقمي" (course-names list). The link path and the rest of the sentence are unchanged.
+
+### Language es (language-es-1, round 1)
+
+Pass. Safety: both help-wording sentences word for word, in order; the doctor line keeps "durante varias semanas" and every sign (sleep, friends or sport, school, low or irritable, wants to cut down and can't); disclaimer complete. Facts: 6 h 40, 12 %, 11 398, a quarter, one in ten, 44 countries and regions, 22 %, every table cell (45 %, 51/39 %, 65 %; 1391, 45 % vs 27 %, 44 %; almost 280 000, 11 %, 13/9 %, 7 % in 2018), footnotes 1 to 3 and all 7 links match. Organizations named in full on first mention as the glossary asks.
+
+- Should fix, not blocking: "nuestro curso [Raising Humans in a Digital World](/courses/raising-humans-digital-world)". Write: "nuestro curso [Criar a los hijos en un mundo digital](/courses/raising-humans-digital-world)". Ruling on course names: the Spanish site shows each course under a Spanish title (curosee.com/es/courses, checked today, and `courses_translations` in the Supabase snapshot): "¿Por qué mi hijo está pegado a esa pantalla?", "Familias inteligentes frente a las pantallas", "Criar a los hijos en un mundo digital". Link text should use the title the reader will see on the course page.
+- Ruling, no change: the link text "[¿mi hijo es adicto a las pantallas?](/articles/is-my-child-addicted-to-screens)" is the linked article's own es title ("¿Mi hijo es adicto a las pantallas? Señales de un problema y qué ayuda"), as the source uses the English title. It names the parent's question, not a label for the child. Keep it.
+
+### Language es (language-es-1, round 2)
+
+Pass. Diff 7a3047c checked: every round 1 note applied as written, nothing else changed. None.
+
+### Language fa (language-fa-1, round 1)
+
+- FACT (fail): course link text "[پرورش انسان در دنیای دیجیتال](/courses/raising-humans-digital-world)". The Persian site shows the course as "پرورش انسان‌ها در دنیای دیجیتال". Write: "[پرورش انسان‌ها در دنیای دیجیتال](/courses/raising-humans-digital-world)".
+- Safety: no problem. Both help-wording sentences are word for word as in docs/editorial/help-wording.md. The doctor paragraph keeps "چند هفته" and all five signs; "این یک سنجهٔ پیمایشی است، نه تشخیص" kept; "گزارش را با هم بخوانید، نه پشت سرش" kept; phones out "فقط برای موقعیت اضطراری". The link text "آیا فرزندم به صفحه‌نمایش معتاد است؟" is the title of that article in fa, so the glossary's avoid list does not apply.
+- Facts: no problem. ۶ ساعت و ۴۰ دقیقه, ۱۲٪, ۱۱٬۳۹۸, a quarter, one in ten, ۴۴ countries and regions, ۲۲٪, ۴۵٪ (۵۱٪ / ۳۹٪), ۶۵٪, ۱٬۳۹۱, ۴۵٪ against ۲۷٪ in 2023, ۴۴٪, ۲۸۰٬۰۰۰, ۱۱٪ (۱۳٪ / ۹٪) against ۷٪ in 2018: all match. Footnotes in the same places, seven links unchanged. Frontmatter: sourceHash a20d40b300e952ea matches, status machine, title 50 characters, description 157.
+- Language: reads as written in Persian; "صبح آخر هفته" for Sunday morning is the right adaptation. Glossary terms used (شبکه‌های اجتماعی، استفادهٔ مشکل‌ساز، سازمان جهانی بهداشت، آکادمی اطفال آمریکا). Nothing optional.
+
+### Language fa (language-fa-1, round 2)
+
+- Fixed: the course link now reads "[پرورش انسان‌ها در دنیای دیجیتال](/courses/raising-humans-digital-world)". The diff touches nothing else. None.
 
 ## Verdicts
 
-| Check              | Verdict | Text             | By              | Date       |
-| ------------------ | ------- | ---------------- | --------------- | ---------- |
-| Writer             | written |                  | writer-3d       | 2026-12-11 |
-| Sources            | pass    | 82921d37a14a85b4 | sources-df      | 2026-12-11 |
-| Quality and safety | pass    | 82921d37a14a85b4 | safety-df       | 2026-12-11 |
-| Second safety      | pass    | 82921d37a14a85b4 | safety2-d       | 2026-12-11 |
-| Translator fr      | written |                  | translator-fr-1 | 2026-12-11 |
-| Language fr        | pass    | 2457d8989459a190 | language-fr-1   | 2026-12-11 |
-| Advisor            | pass    | 82921d37a14a85b4 | advisor         | 2026-12-11 |
+| Check              | Verdict | Text             | By                | Date       |
+| ------------------ | ------- | ---------------- | ----------------- | ---------- |
+| Writer             | written |                  | writer-3d         | 2026-12-11 |
+| Sources            | pass    | 82921d37a14a85b4 | sources-df        | 2026-12-11 |
+| Quality and safety | pass    | 82921d37a14a85b4 | safety-df         | 2026-12-11 |
+| Second safety      | pass    | 82921d37a14a85b4 | safety2-d         | 2026-12-11 |
+| Translator fr      | written |                  | translator-polish | 2026-12-11 |
+| Language fr        | pass    | dbceabd77654957e | language-fr-2     | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-2   | 2026-12-11 |
+| Language ar        | pass    | 742e1345d2dd1177 | language-ar-1     | 2026-12-11 |
+| Translator es      | written |                  | translator-es-2   | 2026-12-11 |
+| Language es        | pass    | 222562d0a98af48d | language-es-1     | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-1   | 2026-12-11 |
+| Language fa        | pass    | 208858438161f200 | language-fa-1     | 2026-12-11 |
+| Advisor            | pass    | 82921d37a14a85b4 | advisor           | 2026-12-11 |
