@@ -50,6 +50,7 @@
   - Table: three columns; the mistake in Hop; korsi, ajil and Sizdah Bedar explained. Grandma judges, Grandpa opens the story chain and owns the television. The offline step is for any older relative and has a new name.
   - Sources: Duke 2008 in your wording; Khabarfoori for the poem chain (opened); "nothing to buy". Kojaro not added: UNESCO is enough.
 - Sources, round 2: every problem of round 1 is fixed. New and changed sentences: the choking list is on the Department for Education page; the Duke 2008 sentence matches its abstract; haft sang is on the Hamshahri page, with pots and "legs only" ours; "the count goes back to one" is ours too (the page puts the player out), covered by "if your family plays by other rules".
+- Safety/quality, round 2: all four SAFETY problems of round 1 are fixed (haft sang, tea and korsi, under-5s, what is in the fist), and the new text brings no new one. Pass.
 
 ## Verdicts
 
@@ -57,7 +58,7 @@
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-1 | 2026-12-11 |
 | Sources | pass | 4ed85bfc1da62b99 | sources-1 | 2026-12-11 |
-| Quality and safety | fail: SAFETY, three places (haft sang, hot tea and candles, under-5s) | 9565f0b739323982 | safety-1 | 2026-12-11 |
+| Quality and safety | pass | 4ed85bfc1da62b99 | safety-1 | 2026-12-11 |
 | Translator fa | | | | |
 | Language fa | pending | | | |
 | Advisor | pending | | | |
