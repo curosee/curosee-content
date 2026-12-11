@@ -15,9 +15,9 @@ translation:
 draft: false
 ---
 
-Deux heures de jeu sur l'iPad du salon, et rien ne s'est verrouillé, alors qu'hier vous avez fixé une heure de jeux par jour. Votre enfant dit qu'aucun avertissement n'est apparu, et vous le croyez. Regardez les appareils avant de regarder votre enfant : les nouveaux contrôles parentaux d'Apple exigent que tous les appareils de la famille soient à jour, et un seul qui ne l'est pas peut échapper aux limites.
+Deux heures de jeu sur l'iPad du salon, et rien ne s'est verrouillé, alors qu'hier vous avez fixé une heure de jeux par jour. Votre enfant dit qu'aucun avertissement n'est apparu, et vous le croyez. Regardez du côté des appareils avant de soupçonner votre enfant : les nouveaux contrôles parentaux d'Apple exigent que tous les appareils de la famille soient à jour, et un seul qui ne l'est pas peut échapper aux limites.
 
-Vous configurez « Temps d'écran » pour la première fois ? Commencez par notre [liste du premier jour](/articles/set-up-childs-new-phone), et fixez les règles dans le [plan médias familial](/tools/media-plan) avant de les saisir. Cette page sert quand les réglages sont activés et que quelque chose ne marche pas.
+Vous configurez « Temps d'écran » pour la première fois ? Commencez par notre [liste du premier jour](/articles/set-up-childs-new-phone), et fixez les règles dans le [plan médias familial](/tools/media-plan) avant de les saisir. Cet article vous aide quand les réglages sont activés mais que quelque chose ne marche pas.
 
 ## Trouver l'appareil qui n'est pas à jour
 
@@ -37,13 +37,13 @@ Tout commence sur votre iPhone, dans Réglages > Famille > le nom de votre enfan
 | Une notification indiquant que votre enfant a utilisé un appareil sans les derniers contrôles | Cet appareil n'est pas en version 27 | Afficher les appareils de la famille, puis mettez-le à jour, ou verrouillez-le sur l'appareil avec votre code « Temps d'écran »[^1] |
 | Une appli continue après le temps accordé | L'appli est dans une autre catégorie que celle que vous pensiez, ou dans Toujours autorisées | Temps accordés, pour changer la catégorie de l'appli ; Toujours autorisées, pour l'en retirer[^3][^4] |
 | Rien ne s'est verrouillé de la journée | Quelqu'un a appuyé sur Autoriser en illimité : le temps utilisé ne compte plus dans le temps accordé | Vérifiez Autoriser en illimité sur la page de votre enfant[^5] |
-| Le temps accordé ignore votre créneau après l'école | « Appliquer le programme de temps d'écran » est désactivé | Temps accordés > Appliquer le programme de temps d'écran[^3] |
+| Le temps accordé ignore votre créneau après l'école | Appliquer le programme de temps d'écran est désactivé | Temps accordés > Appliquer le programme de temps d'écran[^3] |
 | Les appels et les messages marchent encore après la limite | C'est voulu : FaceTime, Plans, Téléphone et Messages sont toujours autorisés par défaut, pour que votre enfant puisse vous joindre | Laissez-les activés[^4] |
 | Votre enfant a demandé plus de temps et personne n'a répondu | Les demandes arrivent dans Messages, sur l'appareil d'un parent. Un autre adulte ne peut répondre que s'il est défini comme parent ou tuteur | Messages ; ou Réglages > Famille > le nom de l'adulte > Définir comme parent/tuteur[^6] |
 
 ## Quand l'appareil n'est pas en cause
 
-Gardez l'appareil au salon et utilisez-le côte à côte pendant quelques jours, le temps de revérifier. Si votre enfant a contourné les limites exprès, ce n'est plus un problème de réglages : c'est une conversation sur la règle qui lui semble injuste.
+Gardez l'appareil au salon et restez à côté de votre enfant quand il l'utilise, pendant quelques jours, le temps de revérifier. Si votre enfant a contourné les limites exprès, ce n'est plus un problème de réglages : c'est une conversation sur la règle qui lui semble injuste.
 
 Dans certains pays, certaines protections ne peuvent pas être désactivées pour les moins de 18 ans.[^7] Si un réglage que vous voulez modifier est grisé, c'est peut-être pour cela.
 
