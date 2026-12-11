@@ -3,7 +3,7 @@ translationKey: screens-babies-and-toddlers
 title: "Screens, babies and toddlers: what matters for ages 0 to 3"
 description: "WHO advises no screen time before age 2. For babies and toddlers, everyday back-and-forth talk with you matters most, and video calls with family are fine."
 date: "2024-02-06"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau/cover.webp
@@ -11,7 +11,7 @@ imageAlt: Young children sitting on a classroom carpet, raising their hands to a
 imageCredit: Cdc / Unsplash
 faq:
   - q: Did I harm my baby by letting them watch TV?
-    a: "Very unlikely. Studies find small links on average, not certain harm, and no single habit decides a child's future. What matters most is the pattern from here: lots of talk, play and time together. If you want to change something, start small, such as switching the TV off when nobody is watching. If you have worries about development, ask your health visitor or doctor."
+    a: "Some TV does not mean you have harmed your baby. No study can tell what it means for one child. Most find small links, and larger ones with many hours a day: in a Japanese study (Takahashi, 2023), one-year-olds with 4 or more hours of screens a day were several times more likely to have a delay in communication at age 2. That is a link, not proof of the cause. Start small, such as switching the TV off when nobody is watching. If your baby watched a lot, or you are worried, ask your health visitor or doctor for a check."
   - q: Are baby videos educational?
     a: "Babies learn far more from real people than from videos. The American Academy of Pediatrics (2026) says infants under 18 months learn best from real-world interactions, and WHO (2019) advises no screen time before age 2. From age 2, if your child watches, a calm programme that you watch and talk about together is the best option."
   - q: Are video calls OK for babies and toddlers?
@@ -54,9 +54,9 @@ Language grows through conversation. Your baby babbles, you answer, and they ans
 
 An Australian study recorded a full day of sound in the homes of 220 families, every six months, from age 12 to 36 months. More screen time went with fewer adult words, fewer sounds from the child and fewer conversational turns. At 36 months, each extra minute of screen time was linked with about one fewer turn.[^4] The authors call this "technoference": technology getting in the way of talk.
 
-A review of 42 studies with almost 19,000 children found a similar pattern. More screen time and more background TV went with weaker language skills. Educational programmes and watching together went with stronger skills, and so did starting screens later.[^5] These studies show links, not proof that screens cause the difference.
+A review of 42 studies with almost 19,000 children up to age 12 found a similar pattern. More screen time and more background TV went with weaker language skills. Educational programmes and watching together went with stronger skills, and so did starting screens later.[^5] These studies show links, not proof that screens cause the difference.
 
-A 2022 review of research on the first three years reached the same conclusion: context matters more than minutes. What the adult does while the screen is on, whether the content fits the child's age, and whether the TV is simply on in the background all change the effect.[^6] Our [article on background TV](/articles/background-tv-and-toddlers) looks at that last point.
+The authors of a 2022 review of research on the first three years argue that context matters more than minutes. What the adult does while the screen is on, whether the content fits the child's age, and whether the TV is simply on in the background can all change the effect.[^6] Our [article on background TV](/articles/background-tv-and-toddlers) looks at that last point.
 
 ## Are video calls OK?
 
@@ -78,33 +78,39 @@ Switch the TV off when nobody is watching. Background TV was linked with weaker 
 
 ## Survival mode: what if I'm exhausted?
 
-Every parent has days when a screen buys ten minutes to cook, shower or simply breathe. That does not make you a bad parent. A Swiss study of 462 families found that parents used screens more with young children when parenting stress was higher. The authors suggest that parents need other ways to cope with stress, not blame.[^7]
+Every parent has days when a screen buys ten minutes to cook, shower or simply breathe. That does not make you a bad parent. A Swiss study of 462 families found that parents used screens more with young children when parenting stress was higher. The authors suggest helping parents find other ways to cope with stress.[^7]
 
-- Keep a "busy box" of safe, simple things that only comes out at cooking time: wooden spoons, plastic tubs, board books.
-- Bring your toddler into the task: a pot and spoon on the floor, vegetables to wash, a sock basket to sort.
+- Keep a "busy box" of safe, simple things, too big to choke on, for when you are busy but can still see your child: wooden spoons, plastic tubs, board books.
+- Bring your toddler into the task, well away from the cooker, hot pans and hot drinks: an empty pot and a spoon on the floor, a basket of socks to sort.
 - If you use a screen, choose one calm show, turn it off at the end, and chat about it afterwards.
 - Ask for help where you can. Tiredness is a reason to get support, not a sign of failure.
+- **If you feel you might lose control**, put your child somewhere safe, such as the cot (a baby on their back), close the door and go into another room. Call someone. Go back after about 10 minutes. Never shake a baby.[^8]
+- **If you feel low for more than two weeks**, or it gets worse, or you can't cope, talk to your doctor or health visitor. That goes for fathers and partners too. If you think of hurting yourself or your child, get help today.[^9]
 
 ## Try this offline
 
-**Narrate the kitchen: a 10-minute talking game.** For ages 0 to 3. You need a pot, a wooden spoon and a few safe kitchen things.
+**Narrate the kitchen: a 10-minute talking game.** For ages 0 to 3. You need an empty pot, a wooden spoon and a few safe kitchen things, too big to swallow.
 
-1. Put your baby where they can see you, or sit your toddler on the floor with a pot and a spoon.
-2. Say what you are doing in short words: "Water in the pot. Splash! Now the carrot. An orange carrot."
+1. Play before or after cooking, away from the cooker, hot pans and hot drinks. Put your baby on the floor where they can see you, never on a worktop or table, or sit your toddler on the floor with an empty pot and a spoon.
+2. Pretend to cook, and say what you are doing in short words: "Water in the pot. Splash! Now the carrot. An orange carrot."
 3. Pause and wait. Answer every sound, word or bang as if it were part of the conversation.
-4. Let your toddler copy you: stir, tap, pass you things, say the words back.
+4. Let your toddler copy you: stir the empty pot, tap, pass you things, say the words back.
 
-Print the [babies and toddlers one-pager](/printables) for more everyday talking games. For more play ideas, read [how screens affect movement and play in young children](/articles/offline-play-ideas-under-5) and our [guide to healthy screen time](/articles/screen-time-by-age).
+Print the [activity cards for ages 0 to 2](/printables/activity-cards-ages-0-2) for more everyday games. For more ideas, read our [offline play ideas for under-5s](/articles/offline-play-ideas-under-5) and our [guide to screen time by age](/articles/screen-time-by-age).
 
 ## When to get help
+
+If your child loses words or skills they had, or stops looking at people, see a doctor soon: don't wait.[^10]
 
 Talk to your health visitor, doctor or paediatrician if:
 
 - you are worried about your child's hearing, or they do not react to voices and sounds;
-- your toddler is not starting to use words, or seems to lose words they used before;
+- your toddler is not starting to use words;
 - your child rarely looks at you, smiles back, points or waves, or seems less interested in people than in things.
 
 Checking early is always fine. Asking a question does not mean something is wrong.
+
+If someone is in immediate danger, call your local emergency number now. Look for a free helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go to a doctor, a hospital or an adult you trust.
 
 *This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.*
 
@@ -121,3 +127,9 @@ Checking early is always fine. Asking a question does not mean something is wron
 [^6]: Guellai B, Somogyi E, Esseily R, Chopin A (2022). Effects of screen exposure on young children's cognitive development: A review. *Frontiers in Psychology*, 13, 923370. https://doi.org/10.3389/fpsyg.2022.923370
 
 [^7]: Brauchli V, Sticca F, Edelsbrunner P, von Wyl A, Lannen P (2024). Are screen media the new pacifiers? The role of parenting stress and parental attitudes for children's screen time in early childhood. *Computers in Human Behavior*, 152, 108057. https://doi.org/10.1016/j.chb.2023.108057
+
+[^8]: NHS. Soothing a crying baby. https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/
+
+[^9]: NHS. Postnatal depression. https://www.nhs.uk/mental-health/conditions/postnatal-depression/
+
+[^10]: Centers for Disease Control and Prevention (CDC). Milestones by 2 Years. *Learn the Signs. Act Early.* https://www.cdc.gov/act-early/milestones/2-years.html

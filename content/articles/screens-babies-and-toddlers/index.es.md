@@ -3,7 +3,7 @@ translationKey: screens-babies-and-toddlers
 title: "Pantallas, bebés y niños pequeños: lo que importa de 0 a 3 años"
 description: "La OMS desaconseja las pantallas antes de los 2 años. Para bebés y niños pequeños, lo que más cuenta es hablar contigo cada día; las videollamadas están bien."
 date: "2024-02-06"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau/cover.webp
@@ -11,7 +11,7 @@ imageAlt: Niños pequeños sentados en la alfombra de un aula levantan la mano p
 imageCredit: Cdc / Unsplash
 faq:
   - q: ¿Le hice daño a mi bebé por dejarle ver la tele?
-    a: "Es muy poco probable. Los estudios encuentran asociaciones pequeñas en promedio, no un daño seguro, y ningún hábito decide por sí solo el futuro de un niño. Lo que más importa es lo que viene ahora: mucha conversación, juego y tiempo juntos. Si quieres cambiar algo, empieza poco a poco, por ejemplo apagando la tele cuando nadie la ve. Si te preocupa su desarrollo, consulta a tu pediatra."
+    a: "Haber visto algo de tele no significa que le hayas hecho daño. Ningún estudio puede decir qué supone para un niño en concreto. La mayoría encuentra asociaciones pequeñas, y más fuertes con muchas horas al día: en un estudio japonés (Takahashi, 2023), los niños de 1 año con 4 horas o más de pantalla al día tenían una probabilidad varias veces mayor de retraso en la comunicación a los 2 años. Es una asociación, no la prueba de una causa. Empieza poco a poco, por ejemplo apagando la tele cuando nadie la ve. Si tu bebé vio muchas horas, o si estás preocupado, pide una revisión a tu pediatra."
   - q: ¿Los videos para bebés son educativos?
     a: "Los bebés aprenden mucho más de las personas que de los videos. La Academia Estadounidense de Pediatría (2026) dice que los menores de 18 meses aprenden mejor con interacciones reales, y la OMS (2019) desaconseja las pantallas antes de los 2 años. A partir de los 2, si tu hijo ve algo, la mejor opción es un programa tranquilo que vean y comenten juntos."
   - q: ¿Están bien las videollamadas con bebés y niños pequeños?
@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 80afc7ad9ca8fa18
+  sourceHash: b0ff469183024dd9
 draft: true
 draftReason: "Rewritten health and age-guidance piece (ages 0-3). Publish after a human or owner review of the English source and of each translation (AGENTS.md publishing rule for health pieces)."
 aliases:
@@ -35,7 +35,7 @@ Los bebés y los niños pequeños aprenden de las personas, del juego y de la co
 
 ## Lo esencial
 
-- La OMS (2019) desaconseja las pantallas antes de los 2 años, y como máximo 1 hora al día a los 2. Los expertos franceses (2024) aconsejan esperar hasta los 3.
+- La OMS (2019) desaconseja las pantallas antes de los 2 años, y a los 2 recomienda como máximo 1 hora al día. Los expertos franceses (2024) aconsejan esperar hasta los 3.
 - En un estudio australiano, más tiempo de pantalla iba unido a menos palabras y menos conversaciones entre padres e hijos pequeños.[^4]
 - Una revisión de 42 estudios asoció más tiempo de pantalla con un lenguaje menos desarrollado, y ver juntos con un lenguaje más rico.[^5]
 - Las videollamadas con la familia son una conversación, no un consumo pasivo, y están bien.
@@ -57,16 +57,16 @@ El lenguaje crece con la conversación. Tu bebé balbucea, tú respondes y él v
 
 Un estudio australiano grabó un día entero de sonidos en los hogares de 220 familias, cada seis meses, de los 12 a los 36 meses. Más tiempo de pantalla iba unido a menos palabras de los adultos, menos sonidos del niño y menos turnos de conversación. A los 36 meses, cada minuto extra de pantalla se asociaba con alrededor de un turno de conversación menos.[^4] Los autores lo llaman "tecnoferencia": la tecnología que se interpone en la conversación.
 
-Una revisión de 42 estudios con casi 19 000 niños encontró un patrón parecido. Más tiempo de pantalla y más tele de fondo iban unidos a un lenguaje menos desarrollado. Los programas educativos y ver juntos iban unidos a un lenguaje más rico, igual que empezar con las pantallas más tarde.[^5] Estos estudios muestran asociaciones, no prueban que las pantallas causen la diferencia.
+Una revisión de 42 estudios con casi 19 000 niños de hasta 12 años encontró un patrón parecido. Más tiempo de pantalla y más tele de fondo iban unidos a un lenguaje menos desarrollado. Los programas educativos y ver juntos iban unidos a un lenguaje más rico, igual que empezar con las pantallas más tarde.[^5] Estos estudios muestran asociaciones, no prueban que las pantallas causen la diferencia.
 
-Una revisión de 2022 sobre los tres primeros años llegó a la misma conclusión: el contexto importa más que los minutos. Lo que hace el adulto mientras la pantalla está encendida, si el contenido es adecuado para la edad y si la tele simplemente está de fondo cambian el efecto.[^6] Nuestro [artículo sobre la tele de fondo](/articles/background-tv-and-toddlers) trata este último punto.
+Los autores de una revisión de 2022 sobre los tres primeros años sostienen que el contexto importa más que los minutos. Lo que hace el adulto mientras la pantalla está encendida, si el contenido es adecuado para la edad y si la tele simplemente está de fondo puede cambiar el efecto.[^6] Nuestro [artículo sobre la tele de fondo](/articles/background-tv-and-toddlers) trata este último punto.
 
 ## ¿Están bien las videollamadas?
 
 Sí. Una videollamada con un abuelo o con un padre que está lejos es una conversación. Tu hijo ve una cara conocida que le responde, algo muy distinto de un video que sigue pase lo que pase.
 
 - Ten a tu bebé en el regazo para participar con él.
-- Pide a la persona de la llamada que hable a tu hijo por su nombre, que cante, salude o juegue a esconderse.
+- Pide a la persona de la llamada que hable a tu hijo por su nombre, que cante, salude o juegue al cucú-tras.
 - Haz llamadas cortas y termina antes de que tu hijo se canse.
 
 ## ¿Y si hay una pantalla encendida? Corta, lenta y en compañía
@@ -81,33 +81,39 @@ Apaga la tele cuando nadie la esté viendo. La tele de fondo se asoció con un l
 
 ## Modo supervivencia: ¿y si estoy agotado?
 
-Todos los padres tienen días en que una pantalla les da diez minutos para cocinar, ducharse o simplemente respirar. Eso no te convierte en un mal padre o una mala madre. Un estudio suizo con 462 familias encontró que los niños pequeños tenían más tiempo de pantalla cuando el estrés de los padres era mayor. Los autores señalan que los padres necesitan otras formas de afrontar el estrés, no culpas.[^7]
+Todos los padres tienen días en que una pantalla les da diez minutos para cocinar, ducharse o simplemente respirar. Eso no te convierte en un mal padre o una mala madre. Un estudio suizo con 462 familias encontró que los niños pequeños tenían más tiempo de pantalla cuando el estrés de los padres era mayor. Los autores proponen ayudar a los padres a encontrar otras formas de afrontar el estrés.[^7]
 
-- Prepara una "caja de entretenimiento" con cosas simples y seguras que solo sale a la hora de cocinar: cucharas de madera, recipientes de plástico, libros de cartón.
-- Incluye a tu hijo en la tarea: una olla y una cuchara en el suelo, verduras para lavar, una cesta de calcetines para ordenar.
+- Prepara una "caja de entretenimiento" con cosas simples y seguras, demasiado grandes para atragantarse, para cuando estés ocupado pero sigas viendo a tu hijo: cucharas de madera, recipientes de plástico, libros de cartón.
+- Incluye a tu hijo en la tarea, bien lejos del fuego, de las ollas calientes y de las bebidas calientes: una olla vacía y una cuchara en el suelo, una cesta de calcetines para ordenar.
 - Si usas una pantalla, elige un solo programa tranquilo, apágala al final y hablen de él después.
 - Pide ayuda cuando puedas. El cansancio es una razón para buscar apoyo, no una señal de fracaso.
+- **Si sientes que puedes perder el control**, deja a tu hijo en un lugar seguro, como su cuna (un bebé, boca arriba), cierra la puerta y ve a otra habitación. Llama a alguien. Vuelve a los 10 minutos, más o menos. Nunca sacudas a un bebé.[^8]
+- **Si llevas más de dos semanas con el ánimo bajo**, si empeora o si no puedes más, habla con tu médico o con tu matrona. Vale también para los padres y las parejas. Si piensas en hacerte daño o en hacérselo a tu hijo, busca ayuda hoy.[^9]
 
 ## Prueba esto sin pantallas
 
-**Narra la cocina: un juego de conversación de 10 minutos.** De 0 a 3 años. Necesitas una olla, una cuchara de madera y algunas cosas de cocina seguras.
+**Narra la cocina: un juego de conversación de 10 minutos.** De 0 a 3 años. Necesitas una olla vacía, una cuchara de madera y algunas cosas de cocina seguras, demasiado grandes para tragarlas.
 
-1. Pon a tu bebé donde pueda verte, o sienta a tu hijo en el suelo con una olla y una cuchara.
-2. Di lo que haces con palabras cortas: "Agua en la olla. ¡Chof! Ahora la zanahoria. Una zanahoria naranja".
+1. Juega antes o después de cocinar, lejos del fuego, de las ollas calientes y de las bebidas calientes. Pon a tu bebé en el suelo, donde pueda verte, nunca sobre la encimera ni sobre la mesa, o sienta a tu hijo en el suelo con una olla vacía y una cuchara.
+2. Haz como que cocinas y di lo que haces con palabras cortas: "Agua en la olla. ¡Chof! Ahora la zanahoria. Una zanahoria naranja".
 3. Haz una pausa y espera. Responde a cada sonido, palabra o golpe como si fuera parte de la conversación.
-4. Deja que tu hijo te imite: remover, golpear, pasarte cosas, repetir las palabras.
+4. Deja que tu hijo te imite: remover en la olla vacía, golpear, pasarte cosas, repetir las palabras.
 
-Imprime la [hoja "bebés y niños pequeños"](/printables) con más juegos de conversación para cada día. Para más ideas de juego, lee [cómo las pantallas afectan el movimiento y el juego de los niños pequeños](/articles/offline-play-ideas-under-5) y nuestra [guía sobre un tiempo de pantalla saludable](/articles/screen-time-by-age).
+Imprime las [tarjetas de actividades de 0 a 2 años](/printables/activity-cards-ages-0-2) con más juegos para cada día. Para más ideas, lee nuestras [ideas de juego sin pantallas para menores de 5 años](/articles/offline-play-ideas-under-5) y nuestra [guía del tiempo de pantalla por edades](/articles/screen-time-by-age).
 
 ## Cuándo pedir ayuda
+
+Si tu hijo pierde palabras o habilidades que ya tenía, o deja de mirar a las personas, consulta al médico pronto, sin esperar.[^10]
 
 Habla con tu pediatra, tu médico o la enfermera de pediatría si:
 
 - te preocupa la audición de tu hijo, o no reacciona a las voces y los sonidos;
-- tu hijo no empieza a usar palabras, o parece perder palabras que antes usaba;
-- tu hijo rara vez te mira, sonríe poco cuando le sonríes, no señala ni saluda con la mano, o parece menos interesado en las personas que en los objetos.
+- tu hijo no empieza a usar palabras;
+- tu hijo rara vez te mira, te devuelve la sonrisa, señala o saluda con la mano, o parece menos interesado en las personas que en los objetos.
 
 Consultar pronto siempre está bien. Hacer una pregunta no significa que algo vaya mal.
+
+Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país. Busca una línea de ayuda gratuita en [Find A Helpline](https://findahelpline.com). Si no hay ninguna para tu país, acude a un médico, a un hospital o a un adulto de confianza.
 
 *Este artículo es información general, no consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.*
 
@@ -124,3 +130,9 @@ Consultar pronto siempre está bien. Hacer una pregunta no significa que algo va
 [^6]: Guellai B, Somogyi E, Esseily R, Chopin A (2022). Effects of screen exposure on young children's cognitive development: A review. *Frontiers in Psychology*, 13, 923370. https://doi.org/10.3389/fpsyg.2022.923370
 
 [^7]: Brauchli V, Sticca F, Edelsbrunner P, von Wyl A, Lannen P (2024). Are screen media the new pacifiers? The role of parenting stress and parental attitudes for children's screen time in early childhood. *Computers in Human Behavior*, 152, 108057. https://doi.org/10.1016/j.chb.2023.108057
+
+[^8]: NHS. Soothing a crying baby. https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/
+
+[^9]: NHS. Postnatal depression. https://www.nhs.uk/mental-health/conditions/postnatal-depression/
+
+[^10]: Centers for Disease Control and Prevention (CDC). Milestones by 2 Years. *Learn the Signs. Act Early.* https://www.cdc.gov/act-early/milestones/2-years.html

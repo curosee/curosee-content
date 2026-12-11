@@ -1,9 +1,9 @@
 ---
 translationKey: choose-good-videos-for-kids
 title: "How to choose good videos and apps for ages 2 to 6"
-description: "What children watch, and with whom, matters as much as how long. A 60-second check to pick calm, kind, ad-free videos and apps for ages 2 to 6."
+description: "What children watch, and with whom, matters too, not only how long. A 60-second check to pick calm, kind, ad-free videos and apps for ages 2 to 6."
 date: "2024-02-20"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: parental-education
 image: /media/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants/cover.webp
@@ -13,7 +13,7 @@ faq:
   - q: Is YouTube Kids safe for young children?
     a: "Apps made for children filter a lot, but no filter is perfect, and autoplay and suggestions can still lead to videos you would not choose. Treat any video app as safer, not safe: set it to your child's age, switch off autoplay and search where you can, choose episodes in advance, and stay in the same room while your child watches."
   - q: Are educational apps better than cartoons?
-    a: "Not automatically. \"Educational\" on a label is often a marketing word. An app that invites your child to create, think and talk, ends by itself and has no ads can be a good choice. A quiz with endless rewards may not be. A large review found that what young children watch, and whether an adult joins in, matter for outcomes, not only how long."
+    a: "Not automatically. \"Educational\" on a label is often a marketing word. An app that invites your child to create, think and talk, ends by itself and has no ads can be a good choice. A quiz with endless rewards may not be. A large review found that what young children watch, and whether an adult joins in, matter for outcomes, not only how long. Watching programmes was itself linked with slightly weaker thinking skills, so less is still better."
   - q: Is it OK to leave cartoons on in the background?
     a: "It is better to switch them off. A large review linked background TV with weaker thinking skills in young children, possibly because it pulls attention away from play and talk. If nobody is actually watching, turn it off. If you like some sound in the house, try music instead."
 sourceLocale: en
@@ -33,8 +33,8 @@ Good videos and apps for young children are slow, kind and made for their age, h
 ## Key takeaways
 
 - A review of 100 studies found that the context of screen use, such as content, background TV and watching together, is linked with young children's development, not only the number of minutes.[^1]
-- Watching together was linked with better thinking skills. Background TV and content meant for older children were linked with worse outcomes.[^1]
-- WHO (2019) says up to 1 hour a day for ages 2 to 4, and less is better. French experts (2024) advise against screens until age 6, except occasional quality viewing with an adult.[^2][^3]
+- Watching together was linked with better thinking skills. Background TV, content meant for older children and watching programmes in general were linked with weaker results, so less is still better.[^1]
+- WHO (2019) says up to 1 hour a day for ages 2 to 4, and less is better. French experts (2024) advise no screens before 3, and none until 6 except occasional quality viewing with an adult.[^2][^3]
 - Autoplay, endless feeds and targeted ads are not designed with children's wellbeing in mind.[^4]
 - A quick quality check, a few settings and a few questions while you watch go a long way.
 
@@ -44,7 +44,7 @@ The three main bodies give different answers, because they look at different que
 
 - **WHO (2019):** for ages 2 to 4, no more than 1 hour a day of sitting and watching; less is better.[^2] From age 5, WHO (2020) asks families to limit recreational screen time, with no number given.[^6]
 - **American Academy of Pediatrics (AAP, 2026):** no fixed time limit. Focus on quality content, watching together, a family media plan, and screen-free bedrooms and mealtimes.[^4]
-- **French expert commission (2024):** advises against screens until age 6, or at least strongly limited, occasional use of educational quality, with an adult.[^3]
+- **French expert commission (2024):** no screens before age 3. Until 6, it advises against them, or asks that use be strongly limited and occasional, with educational content and an adult.[^3]
 
 WHO looks at activity and sleep, the AAP at context and quality, and the French commission takes a precautionary view. All three agree that play, books and time together come first at this age. Whichever you follow, the advice below helps you make the screen time you do have better. Read more in our [article on screens for ages 0 to 3](/articles/screens-babies-and-toddlers).
 
@@ -100,7 +100,7 @@ Think again about a show, app or habit if you notice:
 - content that scares them, or that they copy in hurtful ways;
 - adverts, or characters pushing toys and products;
 - endless rewards, countdowns or "keep going" prompts;
-- chat, comments or contact with strangers;
+- chat, comments or contact with strangers (if anyone has asked your child for pictures, secrets or a meeting, don't blame your child, don't reply, leave the messages where they are, never copy or forward a sexual picture, and contact the police: [what to do](/articles/child-cyberbullied-what-to-do));
 - screens taking the place of sleep, meals or outdoor play.
 
 A TV left on in the background is a quieter red flag. It was linked with weaker thinking skills in the same review.[^1] Our [article on background TV](/articles/background-tv-and-toddlers) explains more.
@@ -114,7 +114,9 @@ A TV left on in the background is a quieter red flag. It was linked with weaker 
 3. Act out what happened, then change the ending together.
 4. Ask one question: "What would you do?"
 
-Print the [content checklist](/printables) to keep next to the TV or tablet. For more ideas that get young children moving, read [how screens affect movement and play](/articles/offline-play-ideas-under-5).
+Print our [activity cards for ages 3 to 5](/printables/activity-cards-ages-3-5) for more games. To get young children moving, read our [offline play ideas for under-5s](/articles/offline-play-ideas-under-5).
+
+This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.
 
 [^1]: Mallawaarachchi S, Burley J, Mavilidi M, et al. (2024). Early childhood screen use contexts and cognitive and psychosocial outcomes: a systematic review and meta-analysis. *JAMA Pediatrics*, 178(10), 1017-1026. https://doi.org/10.1001/jamapediatrics.2024.2620
 

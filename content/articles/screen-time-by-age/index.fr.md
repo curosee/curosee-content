@@ -3,7 +3,7 @@ translationKey: screen-time-by-age
 title: "Combien de temps d'écran pour un enfant\_? Le guide par âge"
 description: L'OMS conseille zéro écran avant 2 ans et 1 heure par jour au plus entre 2 et 4 ans. Dès 5 ans, elle ne fixe pas de durée. Voici ce qui compte.
 date: "2025-09-10"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: parental-education
 image: /media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/girl-cheering-at-laptop.webp
@@ -11,17 +11,17 @@ imageAlt: Une fille souriante lève les bras devant un ordinateur portable, deva
 imageCredit: Annie Spratt / Unsplash
 faq:
   - q: "Deux heures d'écran par jour, est-ce trop\_?"
-    a: "Tout dépend de l'âge. Entre 2 et 4 ans, l'OMS (2019) conseille au maximum 1 heure par jour d'écran en position assise\_: 2 heures, c'est au-dessus. À partir de 5 ans, l'OMS, l'Académie américaine de pédiatrie et les experts français ne fixent pas de durée quotidienne, mais certains pays le font\_: le Canada (2016) et l'Australie (2019) conseillent au maximum 2 heures par jour pour les loisirs, et la Suède (2024) de 1 à 2 heures entre 6 et 12 ans, puis de 2 à 3 heures entre 13 et 18 ans. Plutôt que de compter, regardez si votre enfant dort bien, bouge chaque jour, joue hors écran et profite des moments en famille."
+    a: "Tout dépend de l'âge. Entre 2 et 4 ans, l'OMS (2019) conseille au maximum 1 heure par jour d'écran en position assise\_: 2 heures, c'est au-dessus. À partir de 5 ans, l'OMS, l'Académie américaine de pédiatrie et les experts français ne fixent pas de durée quotidienne, mais certains pays le font\_: le Canada (2016) et l'Australie (2019) conseillent au maximum 2 heures par jour d'écran de loisir, et la Suède (2024) au maximum 1 à 2 heures entre 6 et 12 ans, puis 2 à 3 heures entre 13 et 18 ans. Dès 5 ans, plutôt que de seulement compter, regardez si votre enfant dort bien, bouge chaque jour, joue hors écran et profite des moments en famille."
   - q: "Les appels vidéo avec la famille comptent-ils comme du temps d'écran\_?"
     a: "Un appel vidéo en direct n'est pas comme une vidéo\_: votre enfant parle et réagit à une vraie personne. La commission d'experts française (2024) ne condamne pas les appels vidéo courts et occasionnels, par exemple avec les grands-parents, même pour les tout-petits. Faites court et restez à côté pour aider votre enfant à participer."
   - q: "Les devoirs sur écran comptent-ils\_?"
     a: "L'OMS (2020) demande de limiter les écrans de loisir, c'est-à-dire utilisés pour se divertir. Le travail scolaire est un besoin différent. Mais les longues journées devant un écran fatiguent les yeux et le corps\_: prévoyez des pauses pour bouger et gardez si possible l'heure avant le coucher sans écran."
   - q: "Et si nous sommes déjà bien au-delà des recommandations\_?"
-    a: Vous n'échouez pas, et la plupart des familles en sont au même point. Choisissez un petit changement plutôt qu'une grosse coupure, comme des repas sans écran ou les appareils qui dorment hors de la chambre. Ajoutez une activité hors écran que votre enfant aime. De petits pas qui durent aident plus que des règles strictes abandonnées au bout d'une semaine.
+    a: Vous n'échouez pas, et beaucoup de familles en sont au même point. Choisissez un petit changement plutôt qu'une grosse coupure, comme des repas sans écran ou les appareils qui dorment hors de la chambre. Ajoutez une activité hors écran que votre enfant aime. De petits pas qui durent aident plus que des règles strictes abandonnées au bout d'une semaine.
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 644101a43e42d313
+  sourceHash: db33edff134485a8
 draft: true
 draftReason: "Age-guidance piece (health and safety) rewritten in TASK-024: needs a human review of the source and reviewed translations, or explicit owner approval of machine translations, before publishing."
 aliases:
@@ -39,9 +39,9 @@ Il n'existe pas un nombre d'heures idéal valable pour tous les enfants. L'OMS (
 
 - L'OMS ne donne des durées quotidiennes qu'avant 5 ans : zéro écran avant 2 ans, et 1 heure par jour au plus entre 2 et 4 ans.
 - L'OMS, l'Académie américaine de pédiatrie (AAP) et les experts français divergent sur les détails, car chacun répond à une question différente.
-- À partir de 5 ans, l'OMS, l'AAP et les experts français ne fixent pas de durée. Certains pays le font : le Canada (2016) et l'Australie (2019) conseillent au maximum 2 heures par jour pour les loisirs,[^7][^8] et la Suède (2024) de 1 à 3 heures selon l'âge.[^9] Regardez d'abord le sommeil, le mouvement, le jeu et le type de contenu.
+- À partir de 5 ans, l'OMS, l'AAP et les experts français ne fixent pas de durée. Certains pays le font : le Canada (2016) et l'Australie (2019) conseillent au maximum 2 heures par jour d'écran de loisir,[^7][^8] et la Suède (2024) au maximum 1 à 3 heures selon l'âge.[^9] Regardez d'abord le sommeil, le mouvement, le jeu et le type de contenu.
 - Pour les bébés et les tout-petits, le temps passé avec des personnes, la parole et le jeu comptent le plus.
-- Un plan familial construit ensemble, avec des chambres et des repas sans écran, fonctionne à tout âge.
+- Un plan familial construit ensemble, avec des chambres et des repas sans écran, est une bonne idée à tout âge.
 
 ## Combien de temps d'écran est recommandé à chaque âge ?
 
@@ -66,7 +66,7 @@ Sources : OMS 2019 et 2020,[^1][^2] AAP 2026,[^3] commission d'experts françai
 
 Les jeunes enfants apprennent le langage, les émotions et la résolution de problèmes avec des personnes. Les échanges, le jeu et les livres leur offrent un entraînement qu'un écran ne remplace pas.
 
-Une étude japonaise portant sur plus de 7 000 enfants a montré que plus de temps d'écran à 1 an était associé à un risque plus élevé de retard de communication et de résolution de problèmes à 2 et 4 ans.[^5] Ce type d'étude montre un lien, pas la preuve que les écrans ont causé ces retards. Mais cela rejoint ce que disent les trois autorités : à cet âge, les personnes passent d'abord.
+Une étude japonaise portant sur plus de 7 000 enfants a montré que plus de temps d'écran à 1 an était associé à un risque plus élevé de retard de communication et de résolution de problèmes à 2 et 4 ans.[^5] Ce type d'étude montre un lien, pas la preuve que les écrans ont causé ces retards. Mais cela rejoint ce que disent les trois autorités : à cet âge, les personnes passent d'abord. Si votre enfant perd des mots ou des capacités qu'il avait, ou si son langage, son audition ou sa façon de jouer vous inquiète, consultez un médecin sans tarder.[^10]
 
 Si vous utilisez un écran avec un tout-petit, faites court, choisissez un contenu calme et regardez ensemble. Notre article sur [les écrans et le développement des tout-petits](/articles/screens-babies-and-toddlers) va plus loin.
 
@@ -97,11 +97,11 @@ Les règles fonctionnent mieux quand les enfants aident à les écrire et quand 
 **La liste d'échange de 20 minutes** (environ 20 minutes, dès 4 ans, il faut une feuille et un crayon)
 
 1. Asseyez-vous ensemble et demandez : « Qu'est-ce que tu adores faire quand il n'y a pas d'écran ? »
-2. Notez 10 idées choisies par votre enfant, de la cabane en coussins à la pâtisserie ou au ballon.
+2. Notez 10 idées choisies par votre enfant, de la cabane en coussins à la pâtisserie avec vous ou au ballon.
 3. Collez la liste sur le frigo.
 4. À la fin du prochain moment d'écran, votre enfant choisit une idée sur la liste.
 
-Fiche à imprimer : notre accord familial vierge arrive bientôt dans les fiches à imprimer de CuroSee. Ce soir, une simple feuille sur le frigo fait très bien l'affaire.
+Fiche à imprimer : notre [accord familial vierge](/print/family-agreement-blank), à remplir ensemble et à garder sur le frigo.
 
 Cet article est une information générale, pas un avis médical. Si vous êtes inquiet pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
@@ -114,3 +114,4 @@ Cet article est une information générale, pas un avis médical. Si vous êtes 
 [^7]: Canadian Society for Exercise Physiology (2016). *Canadian 24-Hour Movement Guidelines for the Children and Youth (5-17 years)*. https://csepguidelines.ca/guidelines/children-youth/
 [^8]: Australian Government Department of Health (2019). *Australian 24-Hour Movement Guidelines for Children and Young People (5 to 17 years)*. https://extranet.who.int/ncdccs/Data/AUS_B13_brochure-24hr-guidelines-5-17yrs.pdf
 [^9]: Folkhälsomyndigheten (Public Health Agency of Sweden) (2024). *Hjälp ditt barn på nätet*. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/
+[^10]: Centers for Disease Control and Prevention (CDC). Milestones by 2 Years. *Learn the Signs. Act Early.* https://www.cdc.gov/act-early/milestones/2-years.html

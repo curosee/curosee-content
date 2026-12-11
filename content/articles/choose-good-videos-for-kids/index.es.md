@@ -1,9 +1,9 @@
 ---
 translationKey: choose-good-videos-for-kids
 title: "Cómo elegir buenos videos y apps para niños de 2 a 6 años"
-description: "Lo que ven los niños, y con quién, importa tanto como el tiempo. Una revisión de 60 segundos para elegir videos y apps tranquilos, amables y sin anuncios."
+description: "Lo que ven los niños, y con quién, también importa, no solo el tiempo. Una revisión de 60 segundos para elegir videos y apps tranquilos y sin anuncios."
 date: "2024-02-20"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: parental-education
 image: /media/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants/cover.webp
@@ -13,13 +13,13 @@ faq:
   - q: ¿Es seguro YouTube Kids para niños pequeños?
     a: "Las apps hechas para niños filtran mucho, pero ningún filtro es perfecto, y la reproducción automática y las sugerencias pueden llevar a videos que tú no elegirías. Trata cualquier app de videos como más segura, no segura: ajústala a la edad de tu hijo, desactiva la reproducción automática y la búsqueda si puedes, elige los episodios de antemano y quédate en la misma habitación."
   - q: ¿Las apps educativas son mejores que los dibujos animados?
-    a: "No siempre. \"Educativo\" en una etiqueta suele ser un argumento de venta. Una app que invita a tu hijo a crear, pensar y hablar, que termina sola y no tiene anuncios puede ser una buena opción. Un juego de preguntas con recompensas infinitas, quizá no. Una gran revisión encontró que lo que ven los niños pequeños, y si un adulto participa, importa, no solo cuánto tiempo."
+    a: "No siempre. \"Educativo\" en una etiqueta suele ser un argumento de venta. Una app que invita a tu hijo a crear, pensar y hablar, que termina sola y no tiene anuncios puede ser una buena opción. Un juego de preguntas con recompensas infinitas, quizá no. Una gran revisión encontró que lo que ven los niños pequeños, y si un adulto participa, importa, no solo cuánto tiempo. Ver programas se asoció por sí mismo con habilidades de pensamiento algo más débiles, así que menos sigue siendo mejor."
   - q: ¿Está bien dejar dibujos animados de fondo?
     a: "Es mejor apagarlos. Una gran revisión asoció la tele de fondo con peores habilidades de pensamiento en niños pequeños, quizá porque quita atención al juego y a la conversación. Si nadie la está viendo de verdad, apágala. Si te gusta tener algo de sonido en casa, prueba con música."
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: a0144696581dcdf9
+  sourceHash: 09320a2859cf770b
 draft: true
 draftReason: "Rewritten piece with age guidance for ages 2 to 6 (WHO, AAP, French commission). Publish after a human review of the English source and of each locale, or after the owner approves machine translations for this piece in a PR (AGENTS.md rule for health and safety pieces)."
 aliases:
@@ -34,8 +34,8 @@ Los buenos videos y apps para niños pequeños son lentos, amables, pensados par
 ## Lo esencial
 
 - Una revisión de 100 estudios encontró que el contexto del uso de pantallas, como el contenido, la tele de fondo y ver juntos, está relacionado con el desarrollo de los niños pequeños, no solo la cantidad de minutos.[^1]
-- Ver juntos se asoció con mejores habilidades de pensamiento. La tele de fondo y el contenido pensado para niños mayores se asociaron con peores resultados.[^1]
-- La OMS (2019) recomienda como máximo 1 hora al día entre los 2 y los 4 años, y cuanto menos, mejor. Los expertos franceses (2024) desaconsejan las pantallas antes de los 6, salvo un uso ocasional, de calidad y acompañado.[^2][^3]
+- Ver juntos se asoció con mejores habilidades de pensamiento. La tele de fondo, el contenido pensado para niños mayores y ver programas en general se asociaron con peores resultados, así que menos sigue siendo mejor.[^1]
+- La OMS (2019) recomienda como máximo 1 hora al día entre los 2 y los 4 años, y cuanto menos, mejor. Los expertos franceses (2024) aconsejan nada de pantallas antes de los 3 y las desaconsejan hasta los 6, salvo un uso ocasional, de calidad y acompañado.[^2][^3]
 - La reproducción automática, los contenidos infinitos y los anuncios dirigidos no están diseñados pensando en el bienestar de los niños.[^4]
 - Una revisión rápida de calidad, algunos ajustes y unas pocas preguntas mientras ven algo marcan una gran diferencia.
 
@@ -45,7 +45,7 @@ Los tres grandes organismos dan respuestas distintas, porque miran preguntas dis
 
 - **OMS (2019):** de 2 a 4 años, no más de 1 hora al día sentados frente a una pantalla; cuanto menos, mejor.[^2] A partir de los 5, la OMS (2020) pide limitar las pantallas de ocio, sin una cifra concreta.[^6]
 - **Academia Estadounidense de Pediatría (AAP, 2026):** sin un límite de tiempo fijo. Se centra en la calidad del contenido, en ver juntos, en un plan familiar de medios y en dormitorios y comidas sin pantallas.[^4]
-- **Comisión de expertos francesa (2024):** desaconseja las pantallas antes de los 6 años o, al menos, un uso muy limitado, ocasional, con contenido de calidad educativa y acompañado por un adulto.[^3]
+- **Comisión de expertos francesa (2024):** nada de pantallas antes de los 3 años. Hasta los 6 las desaconseja o, al menos, pide un uso muy limitado y ocasional, con contenido de calidad educativa y acompañado por un adulto.[^3]
 
 La OMS mira la actividad y el sueño, la AAP el contexto y la calidad, y la comisión francesa adopta una postura de precaución. Los tres coinciden en que el juego, los libros y el tiempo juntos van primero a esta edad. Sigas la postura que sigas, los consejos de abajo te ayudan a mejorar el tiempo de pantalla que sí tienes. Lee más en nuestro [artículo sobre las pantallas de 0 a 3 años](/articles/screens-babies-and-toddlers).
 
@@ -101,7 +101,7 @@ Replantéate un programa, una app o un hábito si notas:
 - contenido que le da miedo o que imita de forma hiriente;
 - anuncios, o personajes que empujan a comprar juguetes y productos;
 - recompensas infinitas, cuentas atrás o mensajes de "sigue jugando";
-- chat, comentarios o contacto con desconocidos;
+- chat, comentarios o contacto con desconocidos (si alguien le ha pedido a tu hijo fotos, secretos o quedar, no le regañes, no respondas, deja los mensajes donde están, nunca copies ni reenvíes una imagen sexual y contacta con la policía: [qué hacer](/articles/child-cyberbullied-what-to-do));
 - pantallas que ocupan el lugar del sueño, las comidas o el juego al aire libre.
 
 Una tele encendida de fondo es una señal más discreta. Se asoció con peores habilidades de pensamiento en la misma revisión.[^1] Nuestro [artículo sobre la tele de fondo](/articles/background-tv-and-toddlers) lo explica mejor.
@@ -115,7 +115,9 @@ Una tele encendida de fondo es una señal más discreta. Se asoció con peores h
 3. Representen lo que pasó y luego cambien el final juntos.
 4. Haz una pregunta: "¿Tú qué habrías hecho?".
 
-Imprime la [lista de revisión de contenidos](/printables) para tenerla junto a la tele o la tableta. Para más ideas que hagan moverse a los niños pequeños, lee [cómo las pantallas afectan el movimiento y el juego](/articles/offline-play-ideas-under-5).
+Imprime nuestras [tarjetas de actividades de 3 a 5 años](/printables/activity-cards-ages-3-5) para más juegos. Para que los más pequeños se muevan, lee nuestras [ideas de juego sin pantallas para menores de 5 años](/articles/offline-play-ideas-under-5).
+
+Este artículo ofrece información general y no sustituye el consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
 [^1]: Mallawaarachchi S, Burley J, Mavilidi M, et al. (2024). Early childhood screen use contexts and cognitive and psychosocial outcomes: a systematic review and meta-analysis. *JAMA Pediatrics*, 178(10), 1017-1026. https://doi.org/10.1001/jamapediatrics.2024.2620
 

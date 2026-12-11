@@ -12,7 +12,7 @@
 #   Australia (2019), Sweden (2024), Spain's AEP (2025). So never write "no health body sets a
 #   number" or "only WHO gives numbers". Name the bodies that give none.
 # - CuroSee itself recommends no hour limit from age 5, in tools and the chatbot too. Articles may
-#   show the countries' figures in a table, each with its country or body and year.
+#   show the countries' figures, each with its country or body and year.
 # - AAP's 2016 statements were replaced in January 2026. Quote them only as history, with the year.
 # - Present disagreements with `presentation` below. Do not pick a winner silently.
 #
@@ -261,9 +261,8 @@ sources:
       notes: >-
         AEP's family site, its age infographic (PDF) and the journal article read; all give the same
         hours. Press reports say the AEP first announced them in December 2024, but aeped.es refuses
-        automated requests (403), so the year here is that of the article. The site says the plan is
-        being updated. The Ministry of Youth and Children's expert report (2024) could not be opened
-        (certificate error) and is not used.
+        automated requests (403), so the year here is that of the article. The Ministry of Youth
+        and Children's expert report (2024) could not be opened (certificate error) and is not used.
     quotes:
       - '"0 a 6 años: Cero pantallas, no existe un tiempo seguro." (ages 0-6: no screens; short supervised social contact excepted)'
       - '"7 a 12 años: Menos de una hora (incluyendo el tiempo escolar y los deberes)." (ages 7-12: less than 1 hour)'
@@ -315,7 +314,7 @@ ageBands:
     fr: "Moderate and controlled exposure. Recreational screens hardly fit on school days. No phone before 11. (fr-2024-commission)"
     plain:
       en: "WHO, the AAP and French experts set no daily number for this age; some countries, such as Sweden (2024), do. WHO asks families to limit recreational screen time. The AAP suggests a family media plan and screen-free bedrooms and meals. French experts advise moderate, supervised use and no phone of their own before 11."
-      fr: "L'OMS, l'AAP et les experts français ne fixent aucune durée quotidienne à cet âge ; certains pays le font, comme la Suède (2024). L'OMS demande de limiter les écrans de loisir. L'AAP conseille un plan média familial, sans écran dans la chambre ni à table. Les experts français recommandent un usage modéré et encadré, et pas de téléphone personnel avant 11 ans."
+      fr: "L'OMS, l'AAP et les experts français ne fixent aucune durée quotidienne à cet âge ; certains pays en fixent une, comme la Suède (2024). L'OMS demande de limiter les écrans de loisir. L'AAP conseille un plan média familial, sans écran dans la chambre ni à table. Les experts français recommandent un usage modéré et encadré, et pas de téléphone personnel avant 11 ans."
       es: "La OMS, la AAP y los expertos franceses no fijan una cantidad diaria a esta edad; algunos países sí, como Suecia (2024). La OMS pide limitar las pantallas de ocio. La AAP propone un plan familiar de medios, sin pantallas en el dormitorio ni en la mesa. Los expertos franceses aconsejan un uso moderado y supervisado, y nada de teléfono propio antes de los 11."
       ar: "لا تحدّد منظمة الصحة العالمية ولا الأكاديمية الأمريكية لطب الأطفال ولا الخبراء الفرنسيون مدة يومية لهذا العمر، لكنّ بعض الدول تحدّدها، مثل السويد (2024). تطلب منظمة الصحة العالمية الحدّ من الشاشات الترفيهية. وتقترح الأكاديمية الأمريكية خطة إعلامية عائلية وغرف نوم ووجبات بلا شاشات. وينصح الخبراء الفرنسيون باستخدام معتدل تحت الإشراف، وبلا هاتف شخصي قبل 11 سنة."
       fa: "سازمان جهانی بهداشت، آکادمی اطفال آمریکا و کارشناسان فرانسوی برای این سن مدت روزانه‌ای تعیین نکرده‌اند؛ اما برخی کشورها، مانند سوئد (۲۰۲۴)، تعیین کرده‌اند. سازمان جهانی بهداشت می‌خواهد زمان تفریحی پای صفحه‌نمایش محدود شود. آکادمی اطفال آمریکا برنامهٔ رسانه‌ای خانواده و اتاق خواب و وعده‌های غذایی بدون صفحه‌نمایش را پیشنهاد می‌کند. کارشناسان فرانسوی استفادهٔ معتدل و با نظارت و نداشتن گوشی شخصی پیش از ۱۱ سالگی را توصیه می‌کنند."
@@ -327,7 +326,7 @@ ageBands:
     fr: "From 11, if a child has a phone, a phone without internet access. (fr-2024-commission, Proposition 13)"
     plain:
       en: "WHO, the AAP and French experts set no daily number for this age; some countries, such as Sweden (2024), do. French experts suggest that a first phone at 11 should not connect to the internet. The AAP says no single age is right for a first phone; look at your child's maturity and agree rules together."
-      fr: "L'OMS, l'AAP et les experts français ne fixent aucune durée quotidienne à cet âge ; certains pays le font, comme la Suède (2024). Les experts français proposent qu'un premier téléphone à 11 ans ne se connecte pas à Internet. L'AAP estime qu'aucun âge n'est idéal pour un premier téléphone : regardez la maturité de votre enfant et fixez les règles ensemble."
+      fr: "L'OMS, l'AAP et les experts français ne fixent aucune durée quotidienne à cet âge ; certains pays en fixent une, comme la Suède (2024). Les experts français proposent qu'un premier téléphone à 11 ans ne se connecte pas à Internet. L'AAP estime qu'aucun âge n'est idéal pour un premier téléphone : regardez la maturité de votre enfant et fixez les règles ensemble."
       es: "La OMS, la AAP y los expertos franceses no fijan una cantidad diaria a esta edad; algunos países sí, como Suecia (2024). Los expertos franceses proponen que el primer teléfono, a los 11, no tenga conexión a internet. La AAP dice que no hay una edad única para el primer teléfono; fíjate en la madurez de tu hijo y acordad las normas juntos."
       ar: "لا تحدّد منظمة الصحة العالمية ولا الأكاديمية الأمريكية لطب الأطفال ولا الخبراء الفرنسيون مدة يومية لهذا العمر، لكنّ بعض الدول تحدّدها، مثل السويد (2024). يقترح الخبراء الفرنسيون أن يكون أول هاتف في سنّ 11 بلا اتصال بالإنترنت. وتقول الأكاديمية الأمريكية إنه لا يوجد عمر واحد مناسب لأول هاتف؛ انظروا إلى نضج طفلكم واتفقوا على القواعد معًا."
       fa: "سازمان جهانی بهداشت، آکادمی اطفال آمریکا و کارشناسان فرانسوی برای این سن مدت روزانه‌ای تعیین نکرده‌اند؛ اما برخی کشورها، مانند سوئد (۲۰۲۴)، تعیین کرده‌اند. کارشناسان فرانسوی پیشنهاد می‌کنند نخستین گوشی در ۱۱ سالگی به اینترنت وصل نشود. آکادمی اطفال آمریکا می‌گوید سن واحدی برای نخستین گوشی وجود ندارد؛ به پختگی فرزندتان نگاه کنید و قواعد را با هم توافق کنید."
@@ -339,7 +338,7 @@ ageBands:
     fr: "From 13, an internet-connected phone is possible, without access to social networks or illegal content. No social networks before 15. (fr-2024-commission)"
     plain:
       en: "WHO, the AAP and French experts set no daily number here either; some countries, such as Sweden (2024), do. French experts say a smartphone with internet is possible from 13, but without social media until 15. The AAP focuses on sleep, design tricks that keep teens scrolling, and regular conversations."
-      fr: "À cet âge non plus, l'OMS, l'AAP et les experts français ne fixent pas de durée quotidienne ; certains pays le font, comme la Suède (2024). Les experts français estiment qu'un smartphone connecté est possible dès 13 ans, mais sans réseaux sociaux avant 15 ans. L'AAP insiste sur le sommeil, les mécanismes conçus pour faire défiler sans fin et le dialogue régulier."
+      fr: "À cet âge non plus, l'OMS, l'AAP et les experts français ne fixent pas de durée quotidienne ; certains pays en fixent une, comme la Suède (2024). Les experts français estiment qu'un smartphone connecté est possible dès 13 ans, mais sans réseaux sociaux avant 15 ans. L'AAP insiste sur le sommeil, les mécanismes conçus pour faire défiler sans fin et le dialogue régulier."
       es: "La OMS, la AAP y los expertos franceses tampoco fijan aquí una cantidad diaria; algunos países sí, como Suecia (2024). Los expertos franceses consideran posible un smartphone con internet desde los 13, pero sin redes sociales hasta los 15. La AAP se centra en el sueño, en los diseños que empujan a seguir deslizando y en hablar con frecuencia."
       ar: "لا تحدّد منظمة الصحة العالمية ولا الأكاديمية الأمريكية لطب الأطفال ولا الخبراء الفرنسيون مدة يومية هنا أيضًا، لكنّ بعض الدول تحدّدها، مثل السويد (2024). يرى الخبراء الفرنسيون أن الهاتف الذكي المتصل بالإنترنت ممكن من سنّ 13، ولكن بلا شبكات تواصل اجتماعي حتى 15. وتركّز الأكاديمية الأمريكية على النوم، وعلى حيل التصميم التي تُبقي المراهقين يتصفّحون، وعلى الحوار المنتظم."
       fa: "اینجا هم سازمان جهانی بهداشت، آکادمی اطفال آمریکا و کارشناسان فرانسوی مدت روزانه‌ای تعیین نکرده‌اند؛ اما برخی کشورها، مانند سوئد (۲۰۲۴)، تعیین کرده‌اند. کارشناسان فرانسوی می‌گویند گوشی هوشمند با اینترنت از ۱۳ سالگی ممکن است، اما بدون شبکه‌های اجتماعی تا ۱۵ سالگی. آکادمی اطفال آمریکا بر خواب، ترفندهای طراحی که نوجوانان را به پیمایش بی‌پایان وامی‌دارد و گفت‌وگوی منظم تأکید می‌کند."
@@ -377,7 +376,7 @@ presentation:
     - Explain why they differ in one sentence. WHO looks at physical activity and sleep in under-5s. The AAP looks at context, content quality and platform design, and dropped time limits. The French commission takes a precautionary view and sets age milestones for devices and social media.
     - Then give one practical, offline next step that fits all three. Never imply that a family is failing because it follows a less strict body.
     - For a single number, use only WHO's under-5 figures, attributed. CuroSee recommends no daily number for ages 5 and over.
-    - Articles may show the daily figures that some countries set from age 5, in a table, each with its country or body and year (`sources`, for example "Sweden (2024)"). They are that country's advice, never CuroSee's.
+    - Articles may show the daily figures that some countries set from age 5, each with its country or body and year (`sources`, for example "Sweden (2024)"). They are that country's advice, never CuroSee's.
     - Never write that no health body sets a number from age 5, or that only WHO gives numbers. Name the three bodies that give none, and say that some countries do.
     - Never present AAP 2016 positions (18-month split, "1 hour for 2-5") as current AAP advice. They may appear only as history ("Until 2026, the AAP recommended...").
     - Local readers may want their national guidance first. A French-language page may lead with the French commission, but still shows WHO and AAP.

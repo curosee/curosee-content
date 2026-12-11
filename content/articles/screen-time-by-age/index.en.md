@@ -3,7 +3,7 @@ translationKey: screen-time-by-age
 title: How much screen time is OK for kids? A guide by age
 description: WHO advises no screens before 2 and up to 1 hour a day at ages 2 to 4. From 5, it sets no daily number. Here is what matters instead.
 date: "2025-09-10"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: parental-education
 image: /media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/girl-cheering-at-laptop.webp
@@ -11,13 +11,13 @@ imageAlt: A smiling girl raises her arms in front of a laptop, with full bookshe
 imageCredit: Annie Spratt / Unsplash
 faq:
   - q: Is 2 hours of screen time a day too much?
-    a: "It depends on age. For children aged 2 to 4, WHO (2019) advises no more than 1 hour a day of sitting screen time, so 2 hours is above that. From age 5, WHO, the American Academy of Pediatrics and French experts set no daily number, but some countries do: Canada (2016) and Australia (2019) advise no more than 2 hours a day for fun, and Sweden (2024) 1 to 2 hours at ages 6 to 12 and 2 to 3 hours at 13 to 18. Instead of counting, check whether your child sleeps well, moves every day, plays offline and enjoys family time."
+    a: "It depends on age. For children aged 2 to 4, WHO (2019) advises no more than 1 hour a day of sitting screen time, so 2 hours is above that. From age 5, WHO, the American Academy of Pediatrics and French experts set no daily number, but some countries do: Canada (2016) and Australia (2019) advise no more than 2 hours a day of screens for fun, and Sweden (2024) no more than 1 to 2 hours at ages 6 to 12 and 2 to 3 hours at 13 to 18. From age 5, rather than only counting, check whether your child sleeps well, moves every day, plays offline and enjoys family time."
   - q: Do video calls with family count as screen time?
     a: Live video calls are different from watching videos, because your child talks and reacts to a real person. The French expert commission (2024) does not object to short, occasional video calls, for example with grandparents, even for very young children. Keep them short and stay close so you can help your child join in.
   - q: Does homework on a screen count?
     a: WHO (2020) asks families to limit recreational screen time, which means screens used for fun. Schoolwork is a separate need. Still, long days on screens add up for the eyes and body, so build in movement breaks and keep the hour before bed free of screens when you can.
   - q: What if we are already well over the guidance?
-    a: You are not failing, and most families are in the same place. Pick one small change rather than a big cut, such as screen-free dinners or charging devices outside the bedroom. Add one offline activity your child enjoys. Small steps that stick help more than strict rules that collapse after a week.
+    a: You are not failing, and many families are in the same place. Pick one small change rather than a big cut, such as screen-free dinners or charging devices outside the bedroom. Add one offline activity your child enjoys. Small steps that stick help more than strict rules that collapse after a week.
 sourceLocale: en
 translation:
   status: source
@@ -38,9 +38,9 @@ There is no single right number of hours for every child. WHO (2019) advises no 
 
 - WHO gives daily numbers only for children under 5: no screen time before 2, and up to 1 hour a day at ages 2 to 4.
 - WHO, the American Academy of Pediatrics (AAP) and French experts disagree on details because each looks at a different question.
-- From age 5, WHO, the AAP and French experts set no daily limit. Some countries do: Canada (2016) and Australia (2019) advise up to 2 hours a day for fun,[^7][^8] and Sweden (2024) 1 to 3 hours depending on age.[^9] Look first at sleep, movement, play and the kind of content.
+- From age 5, WHO, the AAP and French experts set no daily limit. Some countries do: Canada (2016) and Australia (2019) advise no more than 2 hours a day of screens for fun,[^7][^8] and Sweden (2024) at most 1 to 3 hours, depending on age.[^9] Look first at sleep, movement, play and the kind of content.
 - For babies and toddlers, time with people, talk and play matters most.
-- A family plan made together, with screen-free bedrooms and meals, works at every age.
+- A family plan made together, with screen-free bedrooms and meals, is a good idea at every age.
 
 ## How much screen time is recommended at each age?
 
@@ -65,7 +65,7 @@ Sources: WHO 2019 and 2020,[^1][^2] AAP 2026,[^3] French expert commission 2024.
 
 Young children learn language, feelings and problem-solving from people. Back-and-forth talk, play and books give them practice that a screen cannot.
 
-A Japanese study of more than 7,000 children found that more screen time at age 1 was linked with a higher chance of delays in communication and problem-solving at ages 2 and 4.[^5] This kind of study shows a link, not proof that screens caused the delays. Still, it fits with what all three bodies say: at this age, people come first.
+A Japanese study of more than 7,000 children found that more screen time at age 1 was linked with a higher chance of delays in communication and problem-solving at ages 2 and 4.[^5] This kind of study shows a link, not proof that screens caused the delays. Still, it fits with what all three bodies say: at this age, people come first. If your child loses words or skills they had, or you are worried about how they talk, hear or play, see a doctor soon.[^10]
 
 If you use screens with a toddler, keep it short, pick calm content and watch together. Our article on [screens and toddlers' development](/articles/screens-babies-and-toddlers) goes further.
 
@@ -96,11 +96,11 @@ Rules work best when children help make them and when adults follow them too.
 **The 20-minute screen-swap list** (about 20 minutes, ages 4 and up, you need paper and a pen)
 
 1. Sit down together and ask: "What do you love doing when there is no screen?"
-2. Write down 10 ideas your child chooses, from building a den to baking or kicking a ball.
+2. Write down 10 ideas your child chooses, from building a den to baking with you or kicking a ball.
 3. Stick the list on the fridge.
 4. Next time a screen session ends, your child picks one idea from the list.
 
-Printable: our blank Family Agreement will soon be in CuroSee's printables. A plain sheet of paper on the fridge works just as well tonight.
+Printable: our [blank family agreement](/print/family-agreement-blank), to fill in together and keep on the fridge.
 
 This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.
 
@@ -113,3 +113,4 @@ This article is general information, not medical advice. If you are worried abou
 [^7]: Canadian Society for Exercise Physiology (2016). *Canadian 24-Hour Movement Guidelines for the Children and Youth (5-17 years)*. https://csepguidelines.ca/guidelines/children-youth/
 [^8]: Australian Government Department of Health (2019). *Australian 24-Hour Movement Guidelines for Children and Young People (5 to 17 years)*. https://extranet.who.int/ncdccs/Data/AUS_B13_brochure-24hr-guidelines-5-17yrs.pdf
 [^9]: Folkhälsomyndigheten (Public Health Agency of Sweden) (2024). *Hjälp ditt barn på nätet*. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/
+[^10]: Centers for Disease Control and Prevention (CDC). Milestones by 2 Years. *Learn the Signs. Act Early.* https://www.cdc.gov/act-early/milestones/2-years.html

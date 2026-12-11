@@ -3,24 +3,24 @@ translationKey: screen-time-effects-on-children
 title: ¿Cómo afectan las pantallas a los niños? Lo que dice la ciencia
 seo:
   title: Cómo afectan las pantallas a los niños, según la ciencia
-description: Los estudios relacionan el uso intenso de pantallas con pequeñas diferencias en sueño, lenguaje, ánimo y forma física. Lo que sustituyen es lo que más pesa.
+description: "Los estudios relacionan el uso intenso de pantallas con diferencias en sueño, lenguaje y ánimo: suelen ser pequeñas, pero mayores en bebés con muchas horas."
 date: "2025-09-10"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: parental-education
 image: /media/articles/negative-effects-of-screen-time-on-children-what-science-says/children-laughing-and-dancing.webp
 imageAlt: Tres niñas pequeñas con ropa de colores ríen y bailan juntas.
 faq:
   - q: ¿Las pantallas dañan el cerebro de los niños?
-    a: No hay buenas pruebas de que un uso normal de las pantallas dañe el cerebro. Los grandes estudios encuentran pequeñas relaciones entre el uso intenso y el ánimo, la atención o el sueño, pero no pueden demostrar la causa. Un estudio con casi 12 000 niños de 9 y 10 años (Paulich, 2021) halló relaciones modestas y concluyó que era poco probable que el tiempo de pantalla fuera directamente dañino. Los ingresos familiares pesaban más.
+    a: "Los estudios sobre un uso normal de las pantallas no han mostrado daño cerebral, pero la mayoría no puede demostrar qué causa qué. Un estudio que observó con resonancia el cerebro de niños durante 4 años, desde los 10 años aproximadamente (Nivins, 2024), no encontró efecto en el crecimiento de la corteza, la capa externa del cerebro, y solo una diferencia muy pequeña en una zona entre quienes más usaban las redes sociales. Sus autores piden estudios más largos. No analizó a bebés."
   - q: ¿Las pantallas causan TDAH?
-    a: Ningún estudio demuestra que las pantallas causen el trastorno por déficit de atención e hiperactividad (TDAH). Un estudio con adolescentes (Ra, 2018) relacionó un uso digital muy frecuente con un pequeño aumento de síntomas de falta de atención dos años después. A los niños que les cuesta concentrarse también pueden atraerles más las pantallas, así que la relación va en ambos sentidos. Si te preocupa la atención de tu hijo, habla con tu médico.
+    a: "Los estudios no han demostrado que las pantallas causen el trastorno por déficit de atención e hiperactividad (TDAH). En un estudio estadounidense con adolescentes (Ra, 2018), unos 5 de cada 100 sin un uso digital muy frecuente indicaron después síntomas de TDAH, frente a unos 10 de cada 100 entre quienes más las usaban. Es una relación, no la prueba de una causa. A los niños que les cuesta concentrarse también pueden atraerles más las pantallas, así que la relación puede ir en ambos sentidos. Si te preocupa la atención de tu hijo, habla con tu médico."
   - q: ¿Es diferente el contenido educativo?
-    a: Sí, el contenido y el contexto importan. Una revisión de 100 estudios con niños menores de 6 años (2024) encontró que ver juntos se relacionaba con mejores habilidades de pensamiento, mientras que la televisión de fondo y los contenidos para edades mayores se relacionaban con peores resultados. Los programas tranquilos, adecuados a su edad y de los que habláis juntos son el mejor uso de las pantallas para los más pequeños.
+    a: "El contenido y el contexto importan. Una revisión de 100 estudios con niños menores de 6 años (2024) encontró que ver juntos se relacionaba con mejores habilidades de pensamiento, mientras que la televisión de fondo y los contenidos para edades mayores se relacionaban con peores resultados. Ver programas se relacionaba por sí mismo con habilidades de pensamiento algo más débiles. Si tu hijo ve algo, elige un programa tranquilo, hecho para su edad, y coméntalo con él."
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 88bd8bf2e9b8d6ef
+  sourceHash: 03b1a92e2e55e4e4
 draft: true
 draftReason: Rewritten health piece on sleep, mood, attention and WHO/AAP age guidance (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 aliases:
@@ -30,15 +30,15 @@ legacy:
   wpUrl: https://cms.curosee.com/articles/parental-education/negative-effects-of-screen-time-on-children-what-science-says/
 ---
 
-Los estudios relacionan el uso intenso de pantallas con pequeñas diferencias en el sueño, el lenguaje, el ánimo y la forma física de los niños. La mayoría muestra una relación, no la prueba de que las pantallas sean la causa, y los efectos suelen ser modestos. Lo que las pantallas sustituyen (sueño, juego y conversación) y lo que ven los niños importa más que los minutos exactos.
+Los estudios relacionan el uso intenso de pantallas con diferencias en el sueño, el lenguaje, el ánimo y la forma física de los niños. La mayoría muestra una relación, no la prueba de que las pantallas sean la causa. Esas diferencias suelen ser pequeñas, pero son mayores en los bebés que ven pantallas muchas horas al día. Lo que las pantallas sustituyen (sueño, juego y conversación) y lo que ven los niños también importa, no solo los minutos.
 
 ## Lo esencial
 
 - La mayoría de los estudios muestran que el uso de pantallas y algunos problemas van juntos, no que las pantallas los causen.
-- Cuando se encuentra un efecto, suele ser pequeño y a menudo va en ambos sentidos.
+- Cuando se encuentra una relación, suele ser pequeña y a menudo va en ambos sentidos. Es mayor en los niños de 1 año que ven 4 horas al día o más.
 - Las relaciones más claras son con el sueño, el lenguaje en los primeros años y el tiempo sentado.
-- El contenido y el contexto cuentan: ver juntos ayuda; la televisión de fondo y los contenidos para edades mayores, no.
-- Proteger el sueño, el juego y la conversación ayuda más que contar minutos.
+- El contenido y el contexto cuentan: ver juntos va unido a mejores habilidades de pensamiento; la televisión de fondo y los contenidos para edades mayores, a peores resultados.
+- Nosotros protegeríamos primero el sueño, el juego y la conversación, en lugar de contar cada minuto.
 
 ## ¿Qué significa "relacionado con" y por qué importa?
 
@@ -52,11 +52,11 @@ Así que, cuando leas "las pantallas causan X", busca la palabra "relacionado". 
 
 El sueño muestra una de las relaciones más claras. Una revisión de 20 estudios con más de 125 000 niños y adolescentes relacionó el uso del móvil o la tableta a la hora de dormir con un sueño más corto y de peor calidad, y con más cansancio durante el día.[^2] Incluso tener un dispositivo en el dormitorio sin usarlo se relacionaba con dormir menos.
 
-Eran estudios de un solo momento, así que muestran un patrón, no una prueba. Los contenidos emocionantes y las ganas de seguir parecen pesar más que la luz de la pantalla. Nuestro artículo sobre [las pantallas y el sueño](/articles/screen-time-before-bed) tiene ideas prácticas para la hora de acostarse.
+Eran estudios de un solo momento, así que muestran un patrón, no una prueba. El tiempo de sueño perdido, los contenidos emocionantes y las notificaciones pueden influir, no solo la luz de la pantalla. Nuestro artículo sobre [las pantallas y el sueño](/articles/screen-time-before-bed) tiene ideas prácticas para la hora de acostarse.
 
 ## ¿Afectan las pantallas al lenguaje y al desarrollo?
 
-Para bebés y niños pequeños, lo que más importa es el tiempo con personas. Un estudio japonés con más de 7000 niños relacionó 4 horas o más de pantalla al día al año de edad con más probabilidad de retrasos en la comunicación a los 2 y 4 años.[^3] Solo unos 4 de cada 100 niños del estudio llegaban a esa cantidad.
+Para bebés y niños pequeños, lo que más importa es el tiempo con personas. Un estudio japonés con más de 7000 niños encontró que los niños con 4 horas o más de pantalla al día al año de edad tenían una probabilidad varias veces mayor de retraso en la comunicación a los 2 años. A los 4 años la diferencia era menor, pero seguía ahí. Había relaciones más pequeñas desde 1 hora al día.[^3] Solo unos 4 de cada 100 niños del estudio veían 4 horas o más.
 
 Un estudio canadiense con unos 2400 niños encontró que más pantalla a los 2 y 3 años iba seguida de puntuaciones algo más bajas en una revisión del desarrollo uno o dos años después.[^4] De nuevo, el efecto era pequeño.
 
@@ -66,13 +66,13 @@ Una razón probable es sencilla: una hora de pantalla suele ser una hora sin con
 
 Las relaciones con el ánimo y la conducta existen, pero son pequeñas y van en ambos sentidos.[^1] Un niño que se siente ansioso o solo puede buscar consuelo en las pantallas. Después, muchas horas de pantalla pueden quitar espacio a lo que ayuda, como los amigos y el juego al aire libre.
 
-Un estudio estadounidense con casi 12 000 niños de 9 y 10 años encontró solo relaciones modestas entre el tiempo de pantalla y el ánimo, la conducta, el sueño y las notas. Los ingresos familiares estaban más relacionados con todos esos aspectos.[^11] En adolescentes, un uso digital muy frecuente se relacionó con un pequeño aumento de síntomas de falta de atención dos años después.[^12]
+Un estudio estadounidense con casi 12 000 niños de 9 y 10 años encontró solo relaciones modestas entre el tiempo de pantalla y el ánimo, la conducta, el sueño y las notas. La situación social y económica de la familia estaba más relacionada con todos esos aspectos.[^11] Un estudio que observó con resonancia el cerebro de niños durante 4 años, desde los 10 años aproximadamente, no encontró efecto en el crecimiento de la corteza, la capa externa del cerebro, y solo una diferencia muy pequeña en una zona entre quienes más usaban las redes sociales.[^14] En un estudio estadounidense con adolescentes, unos 5 de cada 100 sin un uso digital muy frecuente indicaron después síntomas de TDAH, frente a unos 10 de cada 100 entre quienes más las usaban.[^12]
 
 Si tu hijo parece retraído, irritable o preocupado, mira el cuadro completo, no solo la pantalla. Nuestro artículo sobre [pantallas, ansiedad y conducta](/articles/screens-anxiety-and-low-mood) explica a qué prestar atención.
 
 ## ¿Afectan las pantallas al cuerpo?
 
-Las pantallas suelen implicar estar sentado. Una revisión de 235 estudios con niños en edad escolar relacionó más tiempo de pantalla con un peso menos saludable y peor forma física.[^5] La calidad de esas pruebas iba de muy baja a moderada, así que el tamaño del efecto es incierto.
+Las pantallas suelen implicar estar sentado. Una revisión de 235 estudios con niños en edad escolar relacionó más tiempo de pantalla con un peso menos saludable y peor forma física.[^5] La calidad de esas pruebas iba de muy baja a moderada, así que el tamaño del efecto es incierto. Sobre la vista, lee nuestro artículo sobre [las pantallas y los ojos de los niños](/articles/screens-and-childrens-eyes).
 
 La solución no es prohibir las pantallas, sino seguir moviéndose. La Organización Mundial de la Salud (OMS, 2020) pide limitar las pantallas de ocio entre los 5 y los 17 años y buscar juego activo cada día.[^6]
 
@@ -80,7 +80,7 @@ La solución no es prohibir las pantallas, sino seguir moviéndose. La Organizac
 
 Las pantallas no son solo un riesgo. Pueden ayudar a los niños a aprender, crear, mantener el contacto con familiares lejanos y relajarse después de un día largo.
 
-Una revisión de 100 estudios con niños menores de 6 años (2024) encontró que el contexto importa tanto como el tiempo.[^7] Ver juntos se relacionaba con mejores habilidades de pensamiento. La televisión de fondo, los contenidos para edades mayores y el uso del móvil por parte de los padres durante rutinas como las comidas se relacionaban con peores resultados.
+Una revisión de 100 estudios con niños menores de 6 años (2024) encontró que el contexto también importa, no solo el tiempo.[^7] Ver juntos se relacionaba con mejores habilidades de pensamiento. La televisión de fondo, los contenidos para edades mayores y el uso del móvil por parte de los padres durante rutinas como las comidas se relacionaban con peores resultados. Ver programas se relacionaba por sí mismo con habilidades de pensamiento algo más débiles.
 
 La Sociedad Canadiense de Pediatría (2019) propone cuatro principios para niños en edad escolar: organizar el uso, darle sentido, dar ejemplo y estar atentos a cómo va.[^8]
 
@@ -100,10 +100,18 @@ Cuatro preguntas ayudan a cualquier edad:
 | Área | Lo que encuentran los estudios | Grado de seguridad |
 |---|---|---|
 | Sueño | Usar un dispositivo al acostarse se relaciona con dormir menos y peor | Bastante seguro: relaciones constantes, pero sobre todo estudios de un solo momento |
-| Lenguaje temprano | Mucho uso en niños pequeños se relaciona con una comunicación más lenta | Moderadamente seguro: estudios a largo plazo, efectos pequeños |
+| Lenguaje temprano | Mucho uso en niños pequeños se relaciona con una comunicación más lenta | Moderadamente seguro: estudios a largo plazo, efectos de pequeños a grandes |
 | Ánimo y conducta | Pequeñas relaciones en ambos sentidos, más fuertes con videojuegos | Moderadamente seguro: muchos estudios a largo plazo, efectos pequeños |
 | Cuerpo y forma física | Más pantalla se relaciona con peso y forma física menos saludables | Menos seguro: calidad de las pruebas de muy baja a moderada |
-| Contexto | Ver juntos ayuda; la televisión de fondo y los contenidos para edades mayores, no | Moderadamente seguro: una gran revisión, efectos de pequeños a moderados |
+| Contexto | Ver juntos va unido a mejores habilidades; la televisión de fondo, ver programas y los contenidos para edades mayores, a otras más débiles | Moderadamente seguro: una gran revisión, efectos de pequeños a moderados |
+
+## Cuándo pedir ayuda
+
+Habla con tu médico si la tristeza, la preocupación o los problemas de sueño duran, o estorban en el colegio, con los amigos o al comer. Si tu hijo pierde palabras o habilidades que ya tenía, consulta pronto al médico, sin esperar.[^13]
+
+Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país. Busca una línea de ayuda gratuita en [Find A Helpline](https://findahelpline.com). Si no hay ninguna para tu país, acude a un médico, a un hospital o a un adulto de confianza.
+
+Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy y quédate con él.
 
 ## Prueba esto sin pantallas
 
@@ -111,10 +119,8 @@ Cuatro preguntas ayudan a cualquier edad:
 
 1. Dibuja una tabla sencilla con los 7 días y tres columnas: pantallas, sueño y tiempo con personas o de juego.
 2. Cada noche, apunta más o menos cuánto tuvo tu hijo de cada cosa. No hace falta ser exacto.
-3. Al final de la semana, miradlo juntos: ¿qué días quitaron las pantallas espacio al sueño o al juego?
-4. Elegid un pequeño cambio para la semana siguiente, como comidas sin pantallas o ningún dispositivo en el dormitorio.
-
-Imprimible: pronto habrá un registro semanal de pantallas y sueño entre los imprimibles de CuroSee. Mientras tanto, una hoja de papel en la nevera sirve igual de bien esta misma noche.
+3. Al final de la semana, mira la tabla con tu hijo: ¿qué días quitaron las pantallas espacio al sueño o al juego?
+4. Elige un pequeño cambio para la semana siguiente, como comidas sin pantallas o ningún dispositivo en el dormitorio.
 
 Este artículo ofrece información general y no sustituye el consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
@@ -130,3 +136,5 @@ Este artículo ofrece información general y no sustituye el consejo médico. Si
 [^10]: World Health Organization (2019). *Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age*. https://www.who.int/publications/i/item/9789241550536
 [^11]: Paulich KN, Ross JM, Lessem JM, Hewitt JK (2021). Screen time and early adolescent mental health, academic, and social outcomes in 9- and 10- year old children: Utilizing the Adolescent Brain Cognitive Development (ABCD) Study. *PLOS ONE*, 16(9), e0256591. https://doi.org/10.1371/journal.pone.0256591
 [^12]: Ra CK, et al. (2018). Association of Digital Media Use With Subsequent Symptoms of Attention-Deficit/Hyperactivity Disorder Among Adolescents. *JAMA*, 320(3), 255-263. https://doi.org/10.1001/jama.2018.8931
+[^13]: Centers for Disease Control and Prevention (CDC). Milestones by 2 Years. *Learn the Signs. Act Early.* https://www.cdc.gov/act-early/milestones/2-years.html
+[^14]: Nivins S, Sauce B, Liebherr M, Judd N, Klingberg T (2024). Long-term impact of digital media on brain development in children. *Scientific Reports*, 14, 13030. https://doi.org/10.1038/s41598-024-63566-y

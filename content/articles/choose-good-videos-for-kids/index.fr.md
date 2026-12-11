@@ -1,9 +1,9 @@
 ---
 translationKey: choose-good-videos-for-kids
 title: "Comment choisir de bonnes vidéos et applis pour les 2-6 ans"
-description: "Ce que regardent les enfants, et avec qui, compte autant que la durée. Une vérification en 60 secondes pour choisir des vidéos et applis calmes, sans publicité."
+description: "Ce que regardent les enfants, et avec qui, compte aussi, pas seulement la durée. Un test de 60 secondes pour des vidéos et applis calmes, sans publicité."
 date: "2024-02-20"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: parental-education
 image: /media/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants/cover.webp
@@ -13,13 +13,13 @@ faq:
   - q: YouTube Kids est-il sûr pour les jeunes enfants ?
     a: "Les applis conçues pour les enfants filtrent beaucoup, mais aucun filtre n'est parfait, et la lecture automatique et les suggestions peuvent mener à des vidéos que vous n'auriez pas choisies. Considérez toute appli vidéo comme plus sûre, pas sûre : réglez-la sur l'âge de votre enfant, désactivez la lecture automatique et la recherche si possible, choisissez les épisodes à l'avance et restez dans la même pièce."
   - q: Les applis éducatives valent-elles mieux que les dessins animés ?
-    a: "Pas forcément. « Éducatif » sur une étiquette est souvent un argument de vente. Une appli qui invite votre enfant à créer, réfléchir et parler, qui s'arrête d'elle-même et sans publicité peut être un bon choix. Un quiz aux récompenses sans fin, peut-être pas. Une grande revue a montré que ce que regardent les jeunes enfants, et la présence d'un adulte, comptent, pas seulement la durée."
+    a: "Pas forcément. « Éducatif » sur une étiquette est souvent un argument de vente. Une appli qui invite votre enfant à créer, réfléchir et parler, qui s'arrête d'elle-même et sans publicité peut être un bon choix. Un quiz aux récompenses sans fin, peut-être pas. Une grande revue a montré que ce que regardent les jeunes enfants, et la présence d'un adulte, comptent, pas seulement la durée. Regarder des programmes était en soi associé à des capacités de réflexion un peu plus faibles : moins reste donc mieux."
   - q: Peut-on laisser des dessins animés allumés en fond ?
     a: "Mieux vaut les éteindre. Une grande revue a associé la télévision en fond sonore à des capacités de réflexion plus faibles chez les jeunes enfants, peut-être parce qu'elle détourne l'attention du jeu et des échanges. Si personne ne regarde vraiment, éteignez. Si vous aimez avoir un peu de son à la maison, essayez plutôt la musique."
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: a0144696581dcdf9
+  sourceHash: 09320a2859cf770b
 draft: true
 draftReason: "Rewritten piece with age guidance for ages 2 to 6 (WHO, AAP, French commission). Publish after a human review of the English source and of each locale, or after the owner approves machine translations for this piece in a PR (AGENTS.md rule for health and safety pieces)."
 aliases:
@@ -34,8 +34,8 @@ De bonnes vidéos et applis pour les jeunes enfants sont lentes, bienveillantes,
 ## À retenir
 
 - Une revue de 100 études a montré que le contexte d'usage des écrans, comme le contenu, la télévision en fond et le fait de regarder ensemble, est lié au développement des jeunes enfants, et pas seulement le nombre de minutes.[^1]
-- Regarder ensemble était associé à de meilleures capacités de réflexion. La télévision en fond et les contenus destinés à des enfants plus âgés étaient associés à de moins bons effets.[^1]
-- L'OMS (2019) recommande au maximum 1 heure par jour entre 2 et 4 ans, et moins c'est mieux. Les experts français (2024) déconseillent les écrans avant 6 ans, sauf un usage occasionnel, de qualité et accompagné.[^2][^3]
+- Regarder ensemble était associé à de meilleures capacités de réflexion. La télévision en fond, les contenus destinés à des enfants plus âgés et le fait de regarder des programmes en général étaient associés à de moins bons résultats : moins reste donc mieux.[^1]
+- L'OMS (2019) recommande au maximum 1 heure par jour entre 2 et 4 ans, et moins c'est mieux. Les experts français (2024) recommandent zéro écran avant 3 ans et les déconseillent jusqu'à 6 ans, sauf un usage occasionnel, de qualité et accompagné.[^2][^3]
 - La lecture automatique, les fils sans fin et les publicités ciblées ne sont pas conçus pour le bien-être des enfants.[^4]
 - Une vérification rapide de la qualité, quelques réglages et quelques questions pendant le visionnage changent beaucoup de choses.
 
@@ -45,7 +45,7 @@ Les trois grandes autorités donnent des réponses différentes, parce qu'elles 
 
 - **OMS (2019) :** entre 2 et 4 ans, pas plus d'1 heure par jour de temps assis devant un écran ; moins, c'est mieux.[^2] À partir de 5 ans, l'OMS (2020) demande de limiter les écrans de loisir, sans chiffre précis.[^6]
 - **Académie américaine de pédiatrie (AAP, 2026) :** pas de limite de temps fixe. L'accent est mis sur la qualité des contenus, le fait de regarder ensemble, un plan média familial, et des chambres et des repas sans écran.[^4]
-- **Commission d'experts française (2024) :** déconseille les écrans avant 6 ans, ou tout au moins un usage fortement limité, occasionnel, avec des contenus de qualité éducative et accompagné par un adulte.[^3]
+- **Commission d'experts française (2024) :** pas d'écran avant 3 ans. Jusqu'à 6 ans, elle les déconseille ou, tout au moins, demande un usage fortement limité, occasionnel, avec des contenus de qualité éducative et accompagné par un adulte.[^3]
 
 L'OMS s'intéresse à l'activité et au sommeil, l'AAP au contexte et à la qualité, et la commission française adopte une approche de précaution. Toutes trois s'accordent : le jeu, les livres et le temps passé ensemble passent d'abord à cet âge. Quelle que soit la position que vous suivez, les conseils ci-dessous vous aident à améliorer le temps d'écran que vous gardez. Pour aller plus loin, lisez notre [article sur les écrans de 0 à 3 ans](/articles/screens-babies-and-toddlers).
 
@@ -101,7 +101,7 @@ Repensez un programme, une appli ou une habitude si vous remarquez :
 - des contenus qui lui font peur, ou qu'il imite de façon blessante ;
 - des publicités, ou des personnages qui poussent à acheter des jouets et des produits ;
 - des récompenses sans fin, des comptes à rebours ou des incitations à « continuer » ;
-- un chat, des commentaires ou un contact avec des inconnus ;
+- un chat, des commentaires ou un contact avec des inconnus (si quelqu'un a demandé à votre enfant des photos, un secret ou une rencontre, ne le grondez pas, ne répondez pas, laissez les messages en place, ne copiez ni ne transférez jamais une image sexuelle, et contactez la police : [que faire](/articles/child-cyberbullied-what-to-do)) ;
 - des écrans qui prennent la place du sommeil, des repas ou du jeu dehors.
 
 Une télévision allumée en fond est un signal plus discret. Elle était associée à des capacités de réflexion plus faibles dans la même revue.[^1] Notre [article sur la télévision en fond sonore](/articles/background-tv-and-toddlers) explique pourquoi.
@@ -115,7 +115,9 @@ Une télévision allumée en fond est un signal plus discret. Elle était associ
 3. Rejouez ce qui s'est passé, puis inventez une autre fin ensemble.
 4. Posez une question : « Et toi, qu'est-ce que tu aurais fait ? »
 
-Imprimez la [liste de vérification des contenus](/printables) à garder près de la télévision ou de la tablette. Pour d'autres idées qui font bouger les jeunes enfants, lisez [comment les écrans influencent le mouvement et le jeu](/articles/offline-play-ideas-under-5).
+Imprimez nos [cartes d'activités 3-5 ans](/printables/activity-cards-ages-3-5) pour d'autres jeux. Pour faire bouger les plus jeunes, lisez nos [idées de jeux sans écran avant 5 ans](/articles/offline-play-ideas-under-5).
+
+Cet article donne des informations générales et ne remplace pas un avis médical. Si vous vous inquiétez pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
 [^1]: Mallawaarachchi S, Burley J, Mavilidi M, et al. (2024). Early childhood screen use contexts and cognitive and psychosocial outcomes: a systematic review and meta-analysis. *JAMA Pediatrics*, 178(10), 1017-1026. https://doi.org/10.1001/jamapediatrics.2024.2620
 

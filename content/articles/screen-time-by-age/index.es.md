@@ -3,7 +3,7 @@ translationKey: screen-time-by-age
 title: ¿Cuánto tiempo de pantalla es adecuado? Guía por edades
 description: La OMS aconseja nada de pantallas antes de los 2 años y hasta 1 hora al día de 2 a 4. Desde los 5, no fija una cifra. Esto es lo que importa.
 date: "2025-09-10"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: parental-education
 image: /media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/girl-cheering-at-laptop.webp
@@ -11,17 +11,17 @@ imageAlt: Una niña sonriente levanta los brazos frente a un portátil, con esta
 imageCredit: Annie Spratt / Unsplash
 faq:
   - q: ¿Dos horas de pantalla al día son demasiado?
-    a: "Depende de la edad. Entre los 2 y los 4 años, la OMS (2019) aconseja como máximo 1 hora al día de pantalla sentados, así que 2 horas superan esa cifra. Desde los 5 años, la OMS, la Academia Estadounidense de Pediatría y los expertos franceses no fijan una cantidad diaria, pero algunos países sí: Canadá (2016) y Australia (2019) aconsejan como máximo 2 horas al día de pantallas de ocio, y Suecia (2024), de 1 a 2 horas entre los 6 y los 12 años y de 2 a 3 horas entre los 13 y los 18. En lugar de contar, fíjate en si tu hijo duerme bien, se mueve cada día, juega sin pantallas y disfruta del tiempo en familia."
+    a: "Depende de la edad. Entre los 2 y los 4 años, la OMS (2019) aconseja como máximo 1 hora al día de pantalla sentados, así que 2 horas superan esa cifra. Desde los 5 años, la OMS, la Academia Estadounidense de Pediatría y los expertos franceses no fijan una cantidad diaria, pero algunos países sí: Canadá (2016) y Australia (2019) aconsejan como máximo 2 horas al día de pantallas de ocio, y Suecia (2024), como máximo de 1 a 2 horas entre los 6 y los 12 años y de 2 a 3 horas entre los 13 y los 18. Desde los 5, más que contar, fíjate en si tu hijo duerme bien, se mueve cada día, juega sin pantallas y disfruta del tiempo en familia."
   - q: ¿Las videollamadas con la familia cuentan como tiempo de pantalla?
     a: "Una videollamada en directo no es como ver vídeos: tu hijo habla y reacciona ante una persona real. La comisión de expertos francesa (2024) no se opone a videollamadas cortas y ocasionales, por ejemplo con los abuelos, incluso para los más pequeños. Que sean breves y quédate cerca para ayudar a tu hijo a participar."
   - q: ¿Cuentan los deberes en pantalla?
     a: La OMS (2020) pide limitar las pantallas de ocio, es decir, las que se usan para divertirse. Las tareas escolares son otra necesidad. Aun así, los días largos frente a una pantalla cansan la vista y el cuerpo, así que añade pausas para moverse y, si puedes, deja la hora antes de dormir sin pantallas.
   - q: ¿Y si ya estamos muy por encima de las recomendaciones?
-    a: No estás fallando, y la mayoría de las familias están igual. Elige un cambio pequeño en lugar de un gran recorte, como comidas sin pantallas o cargar los dispositivos fuera del dormitorio. Añade una actividad sin pantallas que le guste a tu hijo. Los pasos pequeños que se mantienen ayudan más que las normas estrictas que se abandonan en una semana.
+    a: No estás fallando, y muchas familias están igual. Elige un cambio pequeño en lugar de un gran recorte, como comidas sin pantallas o cargar los dispositivos fuera del dormitorio. Añade una actividad sin pantallas que le guste a tu hijo. Los pasos pequeños que se mantienen ayudan más que las normas estrictas que se abandonan en una semana.
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 644101a43e42d313
+  sourceHash: db33edff134485a8
 draft: true
 draftReason: "Age-guidance piece (health and safety) rewritten in TASK-024: needs a human review of the source and reviewed translations, or explicit owner approval of machine translations, before publishing."
 aliases:
@@ -39,9 +39,9 @@ No existe un número de horas ideal para todos los niños. La OMS (2019) aconsej
 
 - La OMS solo da cifras diarias para menores de 5 años: nada de pantallas antes de los 2, y hasta 1 hora al día de los 2 a los 4.
 - La OMS, la Academia Estadounidense de Pediatría (AAP) y los expertos franceses difieren en los detalles porque cada uno responde a una pregunta distinta.
-- Desde los 5 años, la OMS, la AAP y los expertos franceses no fijan un límite diario. Algunos países sí: Canadá (2016) y Australia (2019) aconsejan como máximo 2 horas al día de pantallas de ocio,[^7][^8] y Suecia (2024), de 1 a 3 horas según la edad.[^9] Fíjate primero en el sueño, el movimiento, el juego y el tipo de contenido.
+- Desde los 5 años, la OMS, la AAP y los expertos franceses no fijan un límite diario. Algunos países sí: Canadá (2016) y Australia (2019) aconsejan como máximo 2 horas al día de pantallas de ocio,[^7][^8] y Suecia (2024), como máximo de 1 a 3 horas según la edad.[^9] Fíjate primero en el sueño, el movimiento, el juego y el tipo de contenido.
 - Para bebés y niños pequeños, lo que más cuenta es el tiempo con personas, la conversación y el juego.
-- Un plan familiar hecho entre todos, con dormitorios y comidas sin pantallas, funciona a cualquier edad.
+- Un plan familiar hecho entre todos, con dormitorios y comidas sin pantallas, es una buena idea a cualquier edad.
 
 ## ¿Cuánto tiempo de pantalla se recomienda a cada edad?
 
@@ -66,13 +66,13 @@ Fuentes: OMS 2019 y 2020,[^1][^2] AAP 2026,[^3] comisión de expertos francesa 2
 
 Los niños pequeños aprenden el lenguaje, las emociones y a resolver problemas con personas. La conversación de ida y vuelta, el juego y los libros les dan una práctica que una pantalla no puede dar.
 
-Un estudio japonés con más de 7.000 niños encontró que más tiempo de pantalla al año de edad se asociaba con una mayor probabilidad de retrasos en comunicación y resolución de problemas a los 2 y 4 años.[^5] Este tipo de estudio muestra una relación, no la prueba de que las pantallas causaran los retrasos. Aun así, coincide con lo que dicen los tres organismos: a esta edad, las personas van primero.
+Un estudio japonés con más de 7.000 niños encontró que más tiempo de pantalla al año de edad se asociaba con una mayor probabilidad de retrasos en comunicación y resolución de problemas a los 2 y 4 años.[^5] Este tipo de estudio muestra una relación, no la prueba de que las pantallas causaran los retrasos. Aun así, coincide con lo que dicen los tres organismos: a esta edad, las personas van primero. Si tu hijo pierde palabras o habilidades que ya tenía, o te preocupa cómo habla, oye o juega, consulta pronto al médico.[^10]
 
 Si usas pantallas con un niño pequeño, que sea poco tiempo, con contenido tranquilo y mirando juntos. Nuestro artículo sobre [las pantallas y el desarrollo de los más pequeños](/articles/screens-babies-and-toddlers) profundiza más.
 
 ## ¿Qué preguntas sirven más que «cuántas horas»?
 
-Para niños en edad escolar y adolescentes, el reloj dice poco. La AAP propone mirar el conjunto: el niño, el contenido, su calma, lo que las pantallas desplazan y cómo habláis de ello.[^6] Cuatro preguntas cotidianas ayudan:
+Para niños en edad escolar y adolescentes, el reloj dice poco. La AAP propone mirar el conjunto: el niño, el contenido, su calma, lo que las pantallas desplazan y cómo se habla de ello en casa.[^6] Cuatro preguntas cotidianas ayudan:
 
 1. **Sueño:** ¿duerme lo suficiente y las pantallas están fuera del dormitorio por la noche? Nuestro [artículo sobre el sueño](/articles/screen-time-before-bed) explica por qué importa la hora antes de dormir.
 2. **Movimiento:** ¿se mueve y juega activamente cada día? La OMS (2020) sugiere una media de 60 minutos de actividad al día de los 5 a los 17 años.[^2]
@@ -85,7 +85,7 @@ Si la respuesta es casi siempre sí, el número exacto de minutos importa menos.
 
 Las normas funcionan mejor cuando los niños ayudan a crearlas y los adultos también las cumplen.
 
-- **Haced un plan familiar juntos.** Nuestra [herramienta de plan de medios](/tools/media-plan) te guía por dispositivos, horarios y lugares.
+- **Crea un plan familiar con todos.** Nuestra [herramienta de plan de medios](/tools/media-plan) te guía por dispositivos, horarios y lugares.
 - **Mira en qué se va el tiempo.** La [calculadora de tiempo de pantalla](/tools/screen-time) muestra un día típico de un vistazo, para hablarlo con calma.
 - **Empieza por lugares y momentos sin pantallas.** Los dormitorios, las comidas y la hora antes de dormir son un buen primer paso a cualquier edad.[^3]
 - **Prefiere dispositivos compartidos para los más pequeños.** Una tableta familiar en el salón facilita ver contenido juntos.
@@ -96,12 +96,12 @@ Las normas funcionan mejor cuando los niños ayudan a crearlas y los adultos tam
 
 **La lista de cambio de 20 minutos** (unos 20 minutos, desde los 4 años, necesitas papel y lápiz)
 
-1. Sentaos juntos y pregunta: «¿Qué te encanta hacer cuando no hay pantallas?».
-2. Apunta 10 ideas que elija tu hijo, desde construir una cabaña hasta cocinar o jugar a la pelota.
+1. Siéntate con tu hijo y pregunta: «¿Qué te encanta hacer cuando no hay pantallas?».
+2. Apunta 10 ideas que elija tu hijo, desde construir una cabaña hasta cocinar contigo o jugar a la pelota.
 3. Pega la lista en la nevera.
 4. La próxima vez que termine un rato de pantalla, tu hijo elige una idea de la lista.
 
-Imprimible: nuestro acuerdo familiar en blanco estará pronto en los imprimibles de CuroSee. Esta noche, una hoja de papel en la nevera sirve igual.
+Imprimible: nuestro [acuerdo familiar en blanco](/print/family-agreement-blank), para rellenar juntos y tener en la nevera.
 
 Este artículo es información general, no consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
@@ -114,3 +114,4 @@ Este artículo es información general, no consejo médico. Si te preocupa tu hi
 [^7]: Canadian Society for Exercise Physiology (2016). *Canadian 24-Hour Movement Guidelines for the Children and Youth (5-17 years)*. https://csepguidelines.ca/guidelines/children-youth/
 [^8]: Australian Government Department of Health (2019). *Australian 24-Hour Movement Guidelines for Children and Young People (5 to 17 years)*. https://extranet.who.int/ncdccs/Data/AUS_B13_brochure-24hr-guidelines-5-17yrs.pdf
 [^9]: Folkhälsomyndigheten (Public Health Agency of Sweden) (2024). *Hjälp ditt barn på nätet*. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/
+[^10]: Centers for Disease Control and Prevention (CDC). Milestones by 2 Years. *Learn the Signs. Act Early.* https://www.cdc.gov/act-early/milestones/2-years.html
