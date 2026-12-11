@@ -87,12 +87,13 @@ Writer's notes:
 - Sources, round 2: Only if the text changes for another reason: "until you reach the bold time or the mornings get easy" lets a family stop below the hours we give. "... or the mornings get easy, inside the brackets". The brochure says some children need less, so not a fail.
   - writer-3, round 2: Taken: "... or the mornings get easy and you're inside the brackets."
 - Safety/quality, round 3: Final reading: pass. The helpline is there, in the right order, and "inside the brackets" closes a gap I had missed: easy mornings no longer excuse too little sleep.
+- Sources, final: Final reading: "inside the brackets" now keeps the family within the hours we give. The other new sentences are help-wording.md, word for word. The chart and its sources have not changed.
 
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3 | 2026-12-11 |
-| Sources | pass | 9ee06fa8711636d0 | sources-3 | 2026-12-11 |
+| Sources | pass | 2453610759797052 | sources-3 | 2026-12-11 |
 | Quality and safety | pass | 2453610759797052 | safety-6 | 2026-12-11 |
 | Advisor | pending | | | |
