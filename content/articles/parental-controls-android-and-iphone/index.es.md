@@ -24,7 +24,7 @@ Lo comprobamos en las páginas de ayuda de Apple y Google el 11 de diciembre de 
 | Tu teléfono | El teléfono de tu hijo | Quién lo gestiona y desde dónde | Lo que no puedes hacer |
 | --- | --- | --- | --- |
 | Android | Android | Tú, en la app Family Link; o en el teléfono de tu hijo, Ajustes (Configuración) > Controles parentales (Android 17 o posterior)[^1][^2] | Usar Family Link si vives en un país distinto del de tu hijo, o donde no está disponible[^1] |
-| Android | iPhone | Un adulto de tu grupo familiar de Apple, desde su iPhone, iPad o Mac; después tú, en el iPhone de tu hijo, con un código de Tiempo de Uso (Tiempo en pantalla)[^3][^4] | Usar Family Link: no puede supervisar un iPhone[^1] |
+| Android | iPhone | Un adulto de tu grupo familiar de Apple, desde su iPhone, iPad o Mac; después tú, en el iPhone de tu hijo, con un código de Tiempo de uso (Tiempo en pantalla)[^3][^4] | Usar Family Link: no puede supervisar un iPhone[^1] |
 | iPhone | Android | Tú, en la app Family Link de tu iPhone (iOS 16 o posterior); o en el teléfono de tu hijo (Android 17 o posterior)[^1][^2] | Usar Family Link si vives en un país distinto del de tu hijo[^1] |
 | iPhone | iPhone | Tú: Ajustes (Configuración) > Familia > nombre de tu hijo, como en nuestra [lista para el primer día](/articles/set-up-childs-new-phone)[^5] | Usar los nuevos controles hasta que todos los dispositivos de la familia tengan la versión 27[^10] |
 
@@ -32,7 +32,7 @@ Lo comprobamos en las páginas de ayuda de Apple y Google el 11 de diciembre de 
 
 1. **Mira quién está en el grupo familiar.** Todos los padres, madres o tutores de un grupo familiar de Apple pueden gestionar los controles del niño.[^3] Si el teléfono llegó de la otra casa, acuerda con el otro progenitor quién configura qué. ¿Tienes miedo de alguien del grupo? Detente y consulta primero a un servicio de ayuda contra la violencia doméstica ([Find A Helpline](https://findahelpline.com) los recoge por país).
 2. **Busca al adulto que tiene un dispositivo Apple.** La persona organizadora del grupo familiar debe ser un adulto y crea el grupo desde su propio dispositivo. Puede designar a cualquier otro adulto del grupo como padre, madre o tutor: Ajustes > Familia > nombre de ese adulto > Designar como Padre/Madre/Tutor/Tutora (Configuración > Familia > nombre de ese adulto > Definir como padre/tutor).[^3] El abuelo o la abuela que eligió el iPhone puede ser esa persona.
-3. **Bloquéalo.** Apple dice que el código de Tiempo de Uso se puede configurar desde el dispositivo de un padre o una madre "o directamente en el de tu hijo o hija". Sus pasos: Ajustes > Familia > nombre de tu hijo > Código y gestión > Bloquear ajustes de tiempo de uso (Configuración > Familia > nombre de tu hijo > Código y administración > Bloquear configuración de Tiempo en pantalla). Tu hijo sigue viendo los ajustes, pero no puede cambiarlos sin el código.[^4] Cuando tu hijo pida más tiempo, puede tocar "Aprobar en" su dispositivo y tú escribes el código.[^6]
+3. **Bloquéalo.** Apple dice que el código de Tiempo de uso se puede configurar desde el dispositivo de un padre o una madre "o directamente en el de tu hijo o hija". Sus pasos: Ajustes > Familia > nombre de tu hijo > Código y gestión > Bloquear ajustes de tiempo de uso (Configuración > Familia > nombre de tu hijo > Código y administración > Bloquear configuración de Tiempo en pantalla). Tu hijo sigue viendo los ajustes, pero no puede cambiarlos sin el código.[^4] Cuando tu hijo pida más tiempo, puede tocar "Aprobar en" su dispositivo y tú escribes el código.[^6]
 4. **¿No hay ningún adulto con un dispositivo Apple?** Las páginas de ayuda de Apple explican cómo crear un grupo familiar desde el iPhone, iPad o Mac de un adulto. No encontramos ninguna página de Apple que explique cómo hacerlo sin uno, así que no vamos a suponer nada. Pregunta al soporte de Apple antes de comprar un dispositivo o una app.
 
 Una cuenta de Google en el iPhone de tu hijo no es supervisión. Google explica que en un iPhone tu hijo puede cerrar sesión en Chrome, o usar otro navegador, y entonces su filtro deja de aplicarse.[^7] Un filtro en el router de casa cubre todos los dispositivos conectados a tu wifi, sea cual sea la marca, pero solo en casa.[^8]
@@ -53,7 +53,7 @@ Prueba primero las herramientas gratuitas de arriba. Configures lo que configure
 
 1. Inventa un código con tu hijo: un destello corto y uno largo para cada letra que haga falta, o golpes en una puerta.
 2. Escríbelo en dos papeles, uno para cada uno.
-3. Apaga las luces. Uno manda una palabra con destellos de un lado a otro de la habitación, o del jardín con un adulto fuera; el otro la descifra en el papel. Después, cambian los papeles.
+3. Apaga las luces. Uno manda una palabra con destellos de un lado a otro de la habitación, o del jardín con un adulto fuera; el otro la descifra en el papel. Después, al revés.
 
 Apunta la linterna a la pared, nunca a los ojos de nadie.
 
@@ -63,7 +63,7 @@ Apunta la linterna a la pared, nunca a los ojos de nadie.
 
 [^3]: Apple Support (9 de noviembre de 2026). How to set up Family Sharing on your iPhone or iPad (Cómo configurar En Familia en el iPhone o iPad). https://support.apple.com/108380
 
-[^4]: Apple Support. Set, change, and manage a Screen Time passcode (Configurar, cambiar y gestionar un código de Tiempo de Uso). https://support.apple.com/guide/child-safety/set-change-and-manage-a-screen-time-passcode-ty3v2rlzjie5/web
+[^4]: Apple Support. Set, change, and manage a Screen Time passcode (Configurar, cambiar y gestionar un código de Tiempo de uso). https://support.apple.com/guide/child-safety/set-change-and-manage-a-screen-time-passcode-ty3v2rlzjie5/web
 
 [^5]: Apple Support (26 de octubre de 2026). Set up parental controls to manage your child's iPhone or iPad (Configurar el control parental para gestionar el iPhone o iPad de tu hijo). https://support.apple.com/105121
 
