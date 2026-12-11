@@ -64,11 +64,13 @@ Round 1 answers (writer-5k, 2026-12-11, new Text c8a86f0866fe46e0):
 
 Round 2, quality and safety (safety-k, 2026-12-11, Text c8a86f0866fe46e0): both required fixes are in ("Our view: not banned..."; "As of 11 December 2026, if your child..."), and the description no longer opens "No." (156 characters). "the youngest minors" (sources fix) changes nothing for safety. No new problem. Pass.
 
+Writer, follow-ups (2026-12-11), editor-f: one sentence added after the KIDS Act sentence: "Elsewhere, Australia's law has required the big platforms to keep under-16s off accounts since December 2025 (link /articles/do-social-media-bans-work), and the UK has draft rules for under-16s (link /articles/uk-under-16-social-media-ban)." Both facts come from the linked articles. No other change. New Text 699c70ee5a1eefd8, 678 words. This sentence goes back to the source checker.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
 | ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             |         | c8a86f0866fe46e0 | writer-5k | 2026-12-11 |
+| Writer             |         | 699c70ee5a1eefd8 | writer-5k | 2026-12-11 |
 | Sources            | pass    | c8a86f0866fe46e0 | sources-k | 2026-12-11 |
 | Quality and safety | pass    | c8a86f0866fe46e0 | safety-k  | 2026-12-11 |
 | Translator fr      |         |                  |           |            |

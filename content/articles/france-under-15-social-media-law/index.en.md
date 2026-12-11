@@ -29,7 +29,7 @@ In decision n° 2026-911 DC of 14 August 2026, the Conseil constitutionnel struc
 | Phones are now banned in lycées | True from la rentrée 2026-2027: the ban on pupils using phones that covered collèges now covers lycées too. Each school sets the details and its exceptions in its règlement intérieur. Use for medical reasons stays allowed[^3][^7] |
 | A new ban is on its way | On 14 September 2026 the government sent the European Commission a narrower draft. We found no bill before Parliament on 11 December 2026, and a Sénat committee calls its future uncertain[^5] |
 
-That narrower draft would ban networks for under-15s only if they have a risky feature, such as endless scrolling, videos that play by themselves or live streaming. Children aged 13 to 15 could still join with a parent's express permission.[^6] It is a draft sent to Brussels, not a law. The EU is also negotiating its own rules for children online, the proposed KIDS Act, which is not law either.[^5]
+That narrower draft would ban networks for under-15s only if they have a risky feature, such as endless scrolling, videos that play by themselves or live streaming. Children aged 13 to 15 could still join with a parent's express permission.[^6] It is a draft sent to Brussels, not a law. The EU is also negotiating its own rules for children online, the proposed KIDS Act, which is not law either.[^5] Elsewhere, Australia's law has required the big platforms to keep under-16s off accounts since December 2025 ([do social media bans work?](/articles/do-social-media-bans-work)), and the UK has draft rules for under-16s ([the UK's planned ban](/articles/uk-under-16-social-media-ban)).
 
 ## Deciding without a law
 
