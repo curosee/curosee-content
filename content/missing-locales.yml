@@ -109,12 +109,18 @@ articles:
   kids-bypassing-screen-limits:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
+  my-parents-are-always-on-phones:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   parental-controls-android-and-iphone:
     locales: [fr, ar, fa]
     reason: due 2026-12-25
   partner-always-on-phone:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
+  phone-away-for-exams:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   phone-contract-for-kids:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
