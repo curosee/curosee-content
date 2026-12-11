@@ -116,14 +116,16 @@ Writer, follow-ups (2026-12-11), editor-f: from safety-f's note (record 21bfa38)
 
 Second safety (safety2-f), follow-up round 2, read in Arabic: only the blackmail paragraph link changed, to child-blackmailed-online; every step is still in the paragraph itself (stay, «الذنب ليس ذنبك», coping, don't pay or send more, no copying or showing any sexual picture, names and dates, police or child protection, no confronting). Not blocking: that article has no ar version yet (missing-locales, due 2026-12-25), so Arabic readers reach the "other languages" page until then. Pass.
 
+Sources, follow-up 2 (sources-f, 2026-12-11, Text 3656dce918413235): the blackmail link (ar and en) now goes to /articles/child-blackmailed-online, which matches the paragraph and is published in en; no fact changed. Note, not blocking: it has no ar version yet (missing-locales.yml, due 2026-12-25), so ar readers get the "other languages" page until then; the steps themselves are in the paragraph. Pass.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
 | ------------------ | -------------------- | ---------------- | --------------- | ---------- |
 | Writer             | written              | 3656dce918413235 | writer-4g       | 2026-12-11 |
-| Sources            | pass                 | cfa811270099f9bc | sources-f       | 2026-12-11 |
-| Quality and safety | pass | 3656dce918413235 | safety-f | 2026-12-11 |
-| Second safety      | pass | 3656dce918413235 | safety2-f | 2026-12-11 |
+| Sources            | pass                 | 3656dce918413235 | sources-f       | 2026-12-11 |
+| Quality and safety | pass                 | 3656dce918413235 | safety-f        | 2026-12-11 |
+| Second safety      | pass                 | 3656dce918413235 | safety2-f       | 2026-12-11 |
 | Translator en      | translated (machine) |                  | translator-ar-1 | 2026-12-11 |
 | Language en        | pass                 | 211f6bd9dbdc0177 | language-en-f   | 2026-12-11 |
 | Advisor            | pass                 | 64923d1b19666ed0 | advisor         | 2026-12-11 |

@@ -74,13 +74,15 @@ Sources, follow-up (sources-f, 2026-12-11, Text 699c70ee5a1eefd8): new sentence 
 
 Writer, follow-ups (2026-12-11), editor-f: from safety-f's note (record 21bfa38), on the coordinator's instruction: "has required the big platforms to keep under-16s off accounts" is now "has required the big platforms to take reasonable steps to keep under-16s off accounts", matching do-social-media-bans-work ("take reasonable steps to stop under-16s from creating or keeping an account"). New Text f41dc5f4ed3ed98e, 682 words.
 
+Sources, follow-up 2 (sources-f, 2026-12-11, Text f41dc5f4ed3ed98e): "required the big platforms to take reasonable steps to keep under-16s off accounts since December 2025" now matches do-social-media-bans-work and the law's wording; my earlier non-blocking note is done. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             |         | f41dc5f4ed3ed98e | writer-5k | 2026-12-11 |
-| Sources            | pass    | 699c70ee5a1eefd8 | sources-f | 2026-12-11 |
-| Quality and safety | pass | f41dc5f4ed3ed98e | safety-f | 2026-12-11 |
+| Sources            | pass    | f41dc5f4ed3ed98e | sources-f | 2026-12-11 |
+| Quality and safety | pass    | f41dc5f4ed3ed98e | safety-f  | 2026-12-11 |
 | Translator fr      |         |                  |           |            |
 | Language fr        | pending |                  |           |            |
 | Advisor            | pass    | c8a86f0866fe46e0 | advisor   | 2026-12-11 |
