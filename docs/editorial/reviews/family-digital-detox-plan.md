@@ -61,12 +61,15 @@ Writer's notes:
 - Safety/quality, round 2: SAFETY, small, same bullet: "Then read "When to get help" below" is plain text, for a parent with a panicking child beside them. Make it the link, `[When to get help](#when-to-get-help)`. Open.
 - Safety/quality, round 2: Length: to pay for it, cut "For adults, reviews of social media breaks disagree..." with its two footnotes (a family page), or "A guest won't join in".
 - Safety/quality, round 2: Only if you like: "A child panics" is also how a parent of a six-year-old will read a tantrum. "Grumbling is fine. Panic is different: give it back, tonight, ..."
+- Sources, round 2: Everything from round 1 is fixed. The clicks, read in the code (not tried in a browser): "Our own rule" is screen 1, "Phone-free time" and 7 days are screen 2, "Screen-free times" is screen 4, so "two screens later" is right. It can be left empty. 23 days can be typed under "Other", then "Use this". Both new cards suit 6 and over.
+- Sources, round 2: New, the threat: "stay with them and say it isn't their fault. Send nothing, pay nothing and delete nothing ... a helpline or the police today": yes, [Internet Watch Foundation](https://www.iwf.org.uk/resources/sextortion/parents-and-carers/): not to blame, don't pay or engage, don't delete images or messages, contact the police. "Don't look at, copy or forward them": yes, [UK government](https://www.gov.uk/government/publications/sharing-nudes-and-semi-nudes-advice-for-education-settings-working-with-children-and-young-people/sharing-nudes-and-semi-nudes-how-to-respond-to-an-incident-overview), March 2024, written for schools: "Never view, copy, print, share, store or save". No footnote needed, unless the text changes: then the first one.
+- Sources, round 2: Only if the text changes for another reason: a newcomer must first press "Start a challenge".
 
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3 | 2026-12-11 |
-| Sources | fail: the first two sentences are false about our own tool; "a small lift" leaves out the review that found none | 817341c1a51b0ac2 | sources-3 | 2026-12-11 |
+| Sources | pass | e79903778ddf2ba8 | sources-3 | 2026-12-11 |
 | Quality and safety | fail: SAFETY, the new blackmail lines forget the screenshot, the school, the confrontation, and to ask how the child is coping | e79903778ddf2ba8 | safety-6 | 2026-12-11 |
 | Advisor | pending | | | |
