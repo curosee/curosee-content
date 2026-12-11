@@ -20,7 +20,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 03b1a92e2e55e4e4
+  sourceHash: d517f608f642b983
 draft: true
 draftReason: Rewritten health piece on sleep, mood, attention and WHO/AAP age guidance (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 aliases:
@@ -56,7 +56,7 @@ Il s'agissait d'études « photographiques », à un moment donné : elles mo
 
 ## Les écrans ont-ils un effet sur le langage et le développement ?
 
-Pour les bébés et les tout-petits, le temps passé avec des personnes compte le plus. Une étude japonaise portant sur plus de 7 000 enfants a montré que les enfants qui passaient 4 heures ou plus par jour devant un écran à 1 an avaient plusieurs fois plus de risque d'un retard de communication à 2 ans. À 4 ans, l'écart était plus petit, mais toujours là. Des liens plus faibles apparaissaient dès 1 heure par jour.[^3] Seuls 4 enfants sur 100 environ regardaient 4 heures ou plus.
+Pour les bébés et les tout-petits, le temps passé avec des personnes compte le plus. Une étude japonaise portant sur plus de 7 000 enfants a montré que les enfants qui passaient 4 heures ou plus par jour devant un écran à 1 an avaient plusieurs fois plus de risque d'un retard de communication à 2 ans. À 4 ans, l'écart était plus petit, mais toujours là. À 2 ans, des liens plus faibles apparaissaient dès 1 heure par jour.[^3] Seuls 4 enfants sur 100 environ regardaient 4 heures ou plus.
 
 Une étude canadienne portant sur environ 2 400 enfants a montré que plus d'écrans à 2 et 3 ans était suivi de scores légèrement plus bas à un bilan de développement, un ou deux ans plus tard.[^4] Là encore, l'effet était faible.
 

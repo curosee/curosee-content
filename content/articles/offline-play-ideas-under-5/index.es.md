@@ -66,7 +66,7 @@ Elige una idea de cada columna a lo largo de la semana. Cada una dura de 5 a 15 
 |---|---|---|---|---|
 | 0-1 | Boca abajo sobre una manta, despierto y vigilado, con un juguete justo fuera de su alcance | Sujetar y agitar una cuchara grande de madera | Una cesta de objetos grandes y seguros para tocar: un cuenco de metal, un recipiente grande de plástico | Cucú-tras y copiar las caras del otro |
 | 1-2 | Gatear por un camino de cojines en el suelo | Meter tapas grandes, que no quepan en su boca, en una caja con una ranura | Pasar agua de un vaso a otro en la bañera, contigo al alcance de la mano | Dar de comer a un peluche con una cuchara |
-| 3-5 | Andar como animales: saltar como una rana, gatear como un oso, andar como un cangrejo | Hacer rulos y aplastar plastilina | Un paseo, de la mano cerca de la calle, para recoger hojas y piedras grandes; nada a la boca | Construir una cabaña (una manta sobre una mesa pesada sin nada encima, sin cuerdas) y jugar a las casitas, a la tienda o a los médicos |
+| 3-5 | Andar como animales: saltar como una rana, gatear como un oso, andar como un cangrejo | Hacer rulos y aplastar plastilina | Un paseo para recoger hojas y piedras grandes; de la mano si hay calles cerca, y nada a la boca | Construir una cabaña (una manta sobre una mesa pesada sin nada encima, sin cuerdas) y jugar a las casitas, a la tienda o a los médicos |
 
 ## ¿Y si vivimos en un piso pequeño o llueve?
 
@@ -85,7 +85,7 @@ Para los niños mayores, nuestro artículo sobre [el aburrimiento y el juego](/a
 - **Cualquier objeto pequeño puede atragantar.** Mantén las monedas, las pelotas pequeñas y los juguetes con piezas pequeñas lejos de los menores de 3 años, y los globos lejos de los menores de 8.[^4][^5]
 - **Pilas de botón e imanes:** guárdalos fuera del alcance de todos los niños. Si un niño ha podido tragarse uno, ve de inmediato a urgencias, aunque parezca estar bien. No le des nada de comer ni de beber, salvo que te lo indique el servicio de urgencias, y no le provoques el vómito.[^6]
 - **Nada de cuerdas, cordones, cintas ni pañuelos** en los juegos de bebés y niños pequeños: pueden estrangular.[^5]
-- **Agua:** quédate todo el tiempo al alcance de la mano, aunque sean unos centímetros en un cuenco o en la bañera, y aunque haya un niño mayor. Abre primero el agua fría y comprueba que el agua no queme. Vacíala justo después.[^5]
+- **Agua:** quédate todo el tiempo al alcance de la mano, aunque sean unos centímetros en un cuenco o en la bañera, y aunque haya un niño mayor. Abre primero el agua fría y comprueba que el agua no esté caliente. Vacíala justo después.[^5]
 - **El tiempo boca abajo** es solo para un bebé despierto y al que estás vigilando. Para dormir, ponlo boca arriba, en una cuna despejada, sin cojines ni almohadas.[^7]
 - **Nada de trepar por los muebles.** Fija a la pared las estanterías, las cómodas y la tele, porque pueden volcarse.[^8] Usa cojines sobre una alfombra, lejos de bordes duros.
 

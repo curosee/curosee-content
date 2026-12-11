@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: b0ff469183024dd9
+  sourceHash: 8dd2dabc0081f440
 draft: true
 draftReason: "Rewritten health and age-guidance piece (ages 0-3). Publish after a human or owner review of the English source and of each translation (AGENTS.md publishing rule for health pieces)."
 aliases:
@@ -92,7 +92,7 @@ Todos los padres tienen días en que una pantalla les da diez minutos para cocin
 
 ## Prueba esto sin pantallas
 
-**Narra la cocina: un juego de conversación de 10 minutos.** De 0 a 3 años. Necesitas una olla vacía, una cuchara de madera y algunas cosas de cocina seguras, demasiado grandes para tragarlas.
+**Narra la cocina: un juego de conversación de 10 minutos.** De 0 a 3 años. Necesitas una olla vacía, una cuchara de madera y algunas cosas de cocina seguras, demasiado grandes para atragantarse.
 
 1. Juega antes o después de cocinar, lejos del fuego, de las ollas calientes y de las bebidas calientes. Pon a tu bebé en el suelo, donde pueda verte, nunca sobre la encimera ni sobre la mesa, o sienta a tu hijo en el suelo con una olla vacía y una cuchara.
 2. Haz como que cocinas y di lo que haces con palabras cortas: "Agua en la olla. ¡Chof! Ahora la zanahoria. Una zanahoria naranja".

@@ -20,7 +20,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 03b1a92e2e55e4e4
+  sourceHash: d517f608f642b983
 draft: true
 draftReason: Rewritten health piece on sleep, mood, attention and WHO/AAP age guidance (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 aliases:
@@ -56,7 +56,7 @@ Eran estudios de un solo momento, así que muestran un patrón, no una prueba. E
 
 ## ¿Afectan las pantallas al lenguaje y al desarrollo?
 
-Para bebés y niños pequeños, lo que más importa es el tiempo con personas. Un estudio japonés con más de 7000 niños encontró que los niños con 4 horas o más de pantalla al día al año de edad tenían una probabilidad varias veces mayor de retraso en la comunicación a los 2 años. A los 4 años la diferencia era menor, pero seguía ahí. Había relaciones más pequeñas desde 1 hora al día.[^3] Solo unos 4 de cada 100 niños del estudio veían 4 horas o más.
+Para bebés y niños pequeños, lo que más importa es el tiempo con personas. Un estudio japonés con más de 7000 niños encontró que los niños con 4 horas o más de pantalla al día al año de edad tenían una probabilidad varias veces mayor de retraso en la comunicación a los 2 años. A los 4 años la diferencia era menor, pero seguía ahí. A los 2 años había relaciones más pequeñas desde 1 hora al día.[^3] Solo unos 4 de cada 100 niños del estudio veían 4 horas o más.
 
 Un estudio canadiense con unos 2400 niños encontró que más pantalla a los 2 y 3 años iba seguida de puntuaciones algo más bajas en una revisión del desarrollo uno o dos años después.[^4] De nuevo, el efecto era pequeño.
 

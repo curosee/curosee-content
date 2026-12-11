@@ -89,7 +89,7 @@ Every parent has days when a screen buys ten minutes to cook, shower or simply b
 
 ## Try this offline
 
-**Narrate the kitchen: a 10-minute talking game.** For ages 0 to 3. You need an empty pot, a wooden spoon and a few safe kitchen things, too big to swallow.
+**Narrate the kitchen: a 10-minute talking game.** For ages 0 to 3. You need an empty pot, a wooden spoon and a few safe kitchen things, too big to choke on.
 
 1. Play before or after cooking, away from the cooker, hot pans and hot drinks. Put your baby on the floor where they can see you, never on a worktop or table, or sit your toddler on the floor with an empty pot and a spoon.
 2. Pretend to cook, and say what you are doing in short words: "Water in the pot. Splash! Now the carrot. An orange carrot."

@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: b0ff469183024dd9
+  sourceHash: 8dd2dabc0081f440
 draft: true
 draftReason: "Rewritten health and age-guidance piece (ages 0-3). Publish after a human or owner review of the English source and of each translation (AGENTS.md publishing rule for health pieces)."
 aliases:
@@ -92,7 +92,7 @@ Tous les parents ont des jours où un écran offre dix minutes pour cuisiner, se
 
 ## À essayer hors écran
 
-**Raconter la cuisine : un jeu de paroles de 10 minutes.** De 0 à 3 ans. Il vous faut une casserole vide, une cuillère en bois et quelques objets de cuisine sans danger, trop gros pour être avalés.
+**Raconter la cuisine : un jeu de paroles de 10 minutes.** De 0 à 3 ans. Il vous faut une casserole vide, une cuillère en bois et quelques objets de cuisine sans danger, trop gros pour que votre enfant s'étouffe avec.
 
 1. Jouez avant ou après la cuisine, loin de la cuisinière, des casseroles chaudes et des boissons chaudes. Installez votre bébé par terre, là où il peut vous voir, jamais sur un plan de travail ni sur une table, ou asseyez votre tout-petit par terre avec une casserole vide et une cuillère.
 2. Faites semblant de cuisiner et dites ce que vous faites en mots courts : « De l'eau dans la casserole. Plouf ! Maintenant la carotte. Une carotte orange. »
@@ -109,7 +109,7 @@ Parlez-en à votre médecin, à votre pédiatre ou à la PMI si :
 
 - vous vous inquiétez de l'audition de votre enfant, ou s'il ne réagit pas aux voix et aux sons ;
 - votre tout-petit ne commence pas à utiliser des mots ;
-- votre enfant vous regarde, vous rend votre sourire, pointe du doigt ou fait coucou rarement, ou semble moins intéressé par les personnes que par les objets.
+- votre enfant vous regarde rarement, vous rend rarement votre sourire, pointe rarement du doigt ou fait rarement coucou, ou semble moins intéressé par les personnes que par les objets.
 
 Vérifier tôt, c'est toujours possible. Poser une question ne veut pas dire que quelque chose ne va pas.
 

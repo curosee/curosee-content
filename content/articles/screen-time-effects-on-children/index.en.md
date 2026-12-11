@@ -53,7 +53,7 @@ These were snapshot studies, so they show a pattern rather than proof. Lost time
 
 ## Does screen time affect language and development?
 
-For babies and toddlers, time with people matters most. A Japanese study of more than 7,000 children found that children with 4 or more hours of screen time a day at age 1 were several times more likely to have a delay in communication at age 2. At age 4 the gap was smaller, but still there. Smaller links appeared from 1 hour a day.[^3] Only about 4 in 100 children in the study watched for 4 hours or more.
+For babies and toddlers, time with people matters most. A Japanese study of more than 7,000 children found that children with 4 or more hours of screen time a day at age 1 were several times more likely to have a delay in communication at age 2. At age 4 the gap was smaller, but still there. At age 2, smaller links appeared from 1 hour a day.[^3] Only about 4 in 100 children in the study watched for 4 hours or more.
 
 A Canadian study of about 2,400 children found that more screen time at ages 2 and 3 was followed by slightly lower scores on a development check a year or two later.[^4] Again, the effect was small.
 
