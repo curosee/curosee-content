@@ -73,6 +73,7 @@ writer-3c notes:
   - Not blocking: "Era una foto fija, así que no puede decir si jugar moldeó..." reads translated. Write: "Era una foto fija, así que no permite saber si jugar moldeó...".
   - Not blocking: table, "En casa, deja fuera las palabras de drogas. Describe lo que pasa" loses "instead". Write: "En casa, deja fuera las palabras de drogas. En su lugar, describe lo que pasa".
 - Translator es, polish (2026-12-11): applied the language checker's optional suggestions: one quotation style (straight quotes, as in the body and other es articles; the description had «»); "así que no permite saber si jugar moldeó..."; table "En su lugar, describe lo que pasa". Not applied: "vídeo/video", which the checker left to the advisor.
+- Language es, polish re-check (language-es-2, 2026-12-11): Pass, on es Text a7fbb5beac66ed1b. Checked only the polish edits against the English: the description's quotes now match the body, "no permite saber" keeps the snapshot caveat, "En su lugar, describe lo que pasa" renders "Describe what happens instead". No fact or number changed.
 
 ## Verdicts
 
@@ -82,5 +83,5 @@ writer-3c notes:
 | Sources            | pass    | 6fa2bbc9482037ba | sources-ce        | 2026-12-11 |
 | Quality and safety | pass    | 6fa2bbc9482037ba | safety-ce         | 2026-12-11 |
 | Translator es      | written |                  | translator-polish | 2026-12-11 |
-| Language es        | pass    | b2a2831f07e109d7 | language-es-1     | 2026-12-11 |
+| Language es        | pass    | a7fbb5beac66ed1b | language-es-2     | 2026-12-11 |
 | Advisor            | pass    | 6fa2bbc9482037ba | advisor           | 2026-12-11 |
