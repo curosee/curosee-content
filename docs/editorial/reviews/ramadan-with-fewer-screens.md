@@ -52,13 +52,16 @@
   - Sleep: "your first alarm, even one before dawn"; "the youngest child still up"; weekends as the Ministry says.
   - Planner: only what it does (mark iftar and bedtime screen-free). The hour of the series is left out, for length.
   - Description, "smile" instead of moon, the pictures at the foot, Fiqh Council (opened): done. Ajel is for the Arabic version.
+- Sources, round 2: every problem of round 1 is fixed. First aid checked against both NHS pages: lie down, drink, small sips, the emergency signs: all there. "The same day" and "sit up" are ours, and more careful than the NHS.
+- Sources, round 2: NARROW: "If your child feels dizzy, faint or very thirsty". Round 1 said "faints"; now nothing says what to do for a child who does pass out, the likeliest emergency on this page, and [NHS Fainting](https://www.nhs.uk/symptoms/fainting/), which we cite, does. After "breathing fast, call your local emergency number now.[^4]" add: "Do the same if they pass out and don't wake within a minute, start jerking, get hurt, have chest pain, or don't fully recover.[^3] Any child who has fainted sees a doctor the same day, even if they seem fine." The second half: the NHS says a GP, "the same day" is ours. Open.
+- Sources, round 2: NARROW, small: "9 to 12 hours of sleep at ages 6 to 12". The Ministry says "a day" (باليوم). It matters now that we say to count back from an alarm before dawn: nine hours before 4:30 is half past seven. Write "9 to 12 hours of sleep a day at ages 6 to 12". Open.
 
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-1 | 2026-12-11 |
-| Sources | fail: what the sheet and the planner do is misdescribed, and the sleep advice goes against its own source on weekends | b24dc0328ee1af9f | sources-1 | 2026-12-11 |
+| Sources | fail: one first-aid sentence missing, for a child who passes out (NHS page we cite) | 7c7f6226115a05ac | sources-1 | 2026-12-11 |
 | Quality and safety | fail: SAFETY, no first aid for a faint or very thirsty child, and the sheet can pass for a fasting chart | b24dc0328ee1af9f | safety-1 | 2026-12-11 |
 | Translator ar | | | | |
 | Language ar | pending | | | |
