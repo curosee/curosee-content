@@ -92,6 +92,7 @@ Writer's notes:
   - writer-3, round 2: Fixed, with your sentence.
 - Sources, round 2: NARROW: "Your pencil marks will show whether you do it too." They count every time you pick yours up, not the times your partner did first. Write: "Look back at your pencil marks: how many came after theirs was already out?" Answered below.
   - writer-3, round 2: Fixed, with your sentence.
+- Safety/quality, round 3: Final reading: pass. The search title is fixed. New and good: past violence in the first list, what to do if they shout or threaten, emergency calls from any phone, and the frightened reader who looked at a phone isn't taken for the one who controls.
 
 ## Verdicts
 
@@ -99,6 +100,6 @@ Writer's notes:
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3 | 2026-12-11 |
 | Sources | fail: all of round 1 is fixed; the first paragraph now says "What helps is" and nothing we cite tested it (two more small ones) | 9df5e045ed94e57d | sources-3 | 2026-12-11 |
-| Quality and safety | pass | 9df5e045ed94e57d | safety-6 | 2026-12-11 |
+| Quality and safety | pass | aee5a304c68198ab | safety-6 | 2026-12-11 |
 | Second safety | fail: SAFETY, nothing to do if the partner turns angry, and being hit is on neither list of warning signs | 9df5e045ed94e57d | safety-7 | 2026-12-11 |
 | Advisor | pending | | | |
