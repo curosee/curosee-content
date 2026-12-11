@@ -83,6 +83,18 @@ Pass. Sensitive: compared word by word. Safety: "Mantén fuera de su alcance tod
 
 Pass. Diff a7ec500 checked: every round 1 note applied as written, nothing else changed. None.
 
+### Language fr (language-fr-1, round 1)
+
+Safety: complete. "Gardez hors de sa portée tout ce qui est assez petit pour être avalé" kept; the CDC "ne pas attendre" with "ou si vous êtes inquiet"; "Consultez bientôt un médecin ou la PMI" (PMI for health visitor: right for France) with all four signs, including "à 9 mois, la plupart des bébés font différents sons comme « mamamama »"; "autisme compris"; "Demander ne veut pas dire que quelque chose ne va pas"; WHO "déconseille tout écran avant 1 an, et aussi pour les enfants d'un an". No French commission line added, as ruled. Facts: about 6 900 babies, 9 months, 72 %, 41 minutes, 2 %, 7 097, four bands, 4 hours, footnotes [^1]-[^5], three links: all match. sourceHash 30af0fe7d8ae6678 = source, status machine, title 56, description 160. Reads as French.
+
+Problems: None blocking. Optional:
+
+- Description: "Éteignez, sans culpabiliser, et voyez la semaine." "voyez la semaine" is unclear. Write: "Éteignez sans culpabiliser, regardez la semaine." (159 characters).
+
+### Language fr (language-fr-1, round 2)
+
+Checked the diff (1e6b9b3): description "Éteignez sans culpabiliser, regardez la semaine." (159). The course link text is now the French title from the site, "Familles avisées face aux écrans" (course-names.md), path unchanged. Nothing else changed. No new problem: hash, sourceHash, status, title length and U+00A0 typography checked again. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -95,4 +107,6 @@ Pass. Diff a7ec500 checked: every round 1 note applied as written, nothing else 
 | Language ar        | pass    | 208ee3ffa76c1ff6 | language-ar-1   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-2 | 2026-12-11 |
 | Language es        | pass    | c7b04c0352487a34 | language-es-1   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
+| Language fr        | pass    | 633840202961698c | language-fr-1   | 2026-12-11 |
 | Advisor            | pass    | d125a2c2a1917161 | advisor         | 2026-12-11 |

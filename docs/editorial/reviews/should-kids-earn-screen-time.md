@@ -68,6 +68,21 @@ Pass. Safety: "Deja que un adulto guarde los cuchillos afilados" keeps the knife
 
 Pass. Diff b38b3c0 checked: every round 1 note applied as written, nothing else changed. None.
 
+### Language fr (language-fr-1, round 1)
+
+Safety: "Laissez les couteaux pointus à ranger par un adulte" keeps the rule; the sticker chart "dès 3 ans" and "le temps d'écran n'est jamais la récompense" kept. Facts: 62 children of one and a half to five, 10 048 aged 12 and 13, « comme récompense ou comme punition », the table, ten minutes, three hours, both footnotes and three links match. "Screen-Smart Families" in English as ruled; "tableau à gommettes" is the glossary term. sourceHash 3aed821e9afda684 = source, status machine, title 55.
+
+Problems: None blocking. Optional, but I would take the first three:
+
+- Title "Faut-il faire gagner du temps d'écran avec les tâches ?" sounds translated. Write: "Faut-il payer les tâches ménagères en temps d'écran ?" (52 characters).
+- "Laissez les couteaux pointus à ranger par un adulte." is clumsy, and "sharp" is "tranchants". Write: "Les couteaux tranchants, c'est un adulte qui les range."
+- Table: "ou quand l'enfant arrête d'aider sans paie" is ambiguous. Write: "ou quand l'enfant n'aide plus sans être payé".
+- "Samedi, 10 h." has plain spaces. Write "Samedi, 10 h."
+
+### Language fr (language-fr-1, round 2)
+
+Checked the diff (94a047f): title "Faut-il payer les tâches ménagères en temps d'écran ?" (53), "Samedi, 10 h." with U+00A0, "n'aide plus sans être payé", "Les couteaux tranchants, c'est un adulte qui les range." (the knife rule kept). The course link text is now the French title from the site, "Familles avisées face aux écrans" (course-names.md), path unchanged. Nothing else changed. No new problem: hash, sourceHash, status, title length and U+00A0 typography checked again. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -79,4 +94,6 @@ Pass. Diff b38b3c0 checked: every round 1 note applied as written, nothing else 
 | Language ar        | pass    | 596b2ccb12ba05b0 | language-ar-1   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-2 | 2026-12-11 |
 | Language es        | pass    | b3f0271f96006a29 | language-es-1   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
+| Language fr        | pass    | 61e7c0d8db414390 | language-fr-1   | 2026-12-11 |
 | Advisor            | pass    | eec619d802525301 | advisor         | 2026-12-11 |

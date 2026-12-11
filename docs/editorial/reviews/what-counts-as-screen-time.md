@@ -93,6 +93,20 @@ Pass. No safety sentence beyond the age guidance, which matches the source (WHO 
 
 Pass. Diff 7d2758f checked: every round 1 note applied as written, nothing else changed. None.
 
+### Language fr (language-fr-1, round 1)
+
+Safety: nothing to lose here (no help section in the source); "Oui, avant 5 ans" for background TV, the 51 parents and 20 %, the commission's "zéro écran avant trois ans et très peu avant six ans" and "Avant cinq ans, cela ne suffit pas" all match. Facts: every table cell, number, footnote [^1]-[^8] and both links match; footnote glosses only translated. sourceHash bd0b5a9425321f8b = source, status machine, title 57 characters (drops "e-readers" to fit; fine). Calculator labels "Vidéos et télévision", "École ou travail", "de loisir" and the co-viewing box match messages/fr.json. Glossary: OMS, AAP, commission d'experts sur l'exposition des jeunes aux écrans (2024), écrans de loisir. Reads as French.
+
+Problems: None blocking. Optional:
+
+- "À 22 h, ils prennent quand même sur le sommeil" has plain spaces; most fr articles use U+00A0 in times. Write "À 22 h, ils prennent quand même sur le sommeil".
+- Heading "Maintenant, remplissez-le": "le" points forward to a calculator not yet named. Write "## Maintenant, faites le calcul" (and leave the in-page text as is).
+- Step 4: "Mettez-vous d'accord sur une autre chose à faire à la place demain, et mettez-le dans le troisième." Write: "Mettez-vous d'accord sur ce que vous ferez à la place demain, et mettez le papier dans le troisième."
+
+### Language fr (language-fr-1, round 2)
+
+Checked the diff (806a3f2): the three optional fixes applied as written ("À 22 h" now with U+00A0, "## Maintenant, faites le calcul", step 4 "ce que vous ferez ... mettez le papier"). Nothing else changed. No new problem: hash, sourceHash, status, title length and U+00A0 typography checked again. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -104,4 +118,6 @@ Pass. Diff 7d2758f checked: every round 1 note applied as written, nothing else 
 | Language ar        | pass    | 410c591dc571b068 | language-ar-1   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-2 | 2026-12-11 |
 | Language es        | pass    | 68519390a66f815b | language-es-1   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
+| Language fr        | pass    | 7e33618565bd5ae1 | language-fr-1   | 2026-12-11 |
 | Advisor            | pass    | 3bf5e1717704abcb | advisor         | 2026-12-11 |

@@ -95,6 +95,20 @@ Pass. Every table cell matches the source: ages, figures, years and what each co
 
 Pass. Diff a5ba36d checked: every round 1 note applied as written, nothing else changed. None.
 
+### Language fr (language-fr-1, round 1)
+
+Safety: no help section in the source. Every age rule matches: WHO "Déconseillé avant 2 ans", 1 hour at 2 to 4; UK 1 hour at 2 to 5, none at meals or in the hour before bed, 5-16 guidance not yet published; France no screens under 3, none or rare until 6, « modérée et contrôlée » after 6 (the commission's own words, per the Sources notes); Spain « il n'existe pas de durée sûre », under 1 hour at 7 to 12, under 2 at 13 to 16; Canada and Australia 2 hours; Sweden's bands. "Une famille qui suit un pays moins strict n'est pas en échec" kept. Facts: all table cells, 54 studies, "toutes sauf une", 25 with no link, 2017/2019/2020, footnotes [^1]-[^12] in the same places, both links. "variable très imparfaite" is the commission's wording. SCPE is CSEP's French acronym. sourceHash 920dedce58b0347e = source, status machine, title 59, seo title 58. Reads as French.
+
+Problems: None blocking. Optional:
+
+- Australia row: "Les écrans pour le plaisir, assis sans bouger" while every other row uses the glossary's "écrans de loisir". Write "Les écrans de loisir, assis sans bouger".
+- Offline step 1: "à un grand-parent ou à un parent plus âgé": "parent" reads as mother or father. Write "à un grand-parent ou à un membre plus âgé de la famille".
+- "Pour l'OMS, l'AAP et la France, tranche d'âge par tranche d'âge, voyez notre [guide par âge]": "voyez" is stiff. Write "... consultez notre [guide par âge](/articles/screen-time-by-age)".
+
+### Language fr (language-fr-1, round 2)
+
+Checked the diff (ea71fe2): the three optional fixes applied as written ("écrans de loisir" in the Australia row, "un membre plus âgé de la famille", "consultez"). Nothing else changed. No new problem: hash, sourceHash, status, title length and U+00A0 typography checked again. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -106,4 +120,6 @@ Pass. Diff a5ba36d checked: every round 1 note applied as written, nothing else 
 | Language ar        | pass    | 3fef15091e2e4cfe | language-ar-1   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-2 | 2026-12-11 |
 | Language es        | pass    | 57b8e1df5d1a0909 | language-es-1   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
+| Language fr        | pass    | b1ed74032e140472 | language-fr-1   | 2026-12-11 |
 | Advisor            | pass    | 15ca7c4d485b6e63 | advisor         | 2026-12-11 |
