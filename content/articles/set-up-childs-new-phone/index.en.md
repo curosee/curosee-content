@@ -9,8 +9,7 @@ category: parental-education
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: New article, being checked
+draft: false
 ---
 
 The birthday cake is iced, the phone is charged, and your child is finally asleep. Set the phone up in two half-hours: tonight alone, for the account, the approvals and the night-time; tomorrow together, for the rest. But first decide one thing that isn't in any menu: where this phone will sleep.

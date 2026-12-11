@@ -11,8 +11,7 @@ seo:
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: New article, being checked
+draft: false
 ---
 
 Two bites in, the cartoon ends, and the mouth closes. If your toddler won't eat without TV or a phone, keep the food as it is and let the screen go first: one small step every two days, at one calm meal. We'd choose breakfast, when nobody is worn out and the day has other meals.

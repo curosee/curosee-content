@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 8dd2dabc0081f440
+  sourceHash: 9bf4ff449c4e3503
 draft: false
 aliases:
   - /articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau

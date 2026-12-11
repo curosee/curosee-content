@@ -11,8 +11,7 @@ seo:
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: New article, being checked
+draft: false
 ---
 
 It's 9.15, your eight-year-old is doing cartwheels, and school starts at 8. To find a bedtime by age, count back from the morning. Children of 6 to 12 need 9 to 12 hours of sleep,[^1] so one who gets up at 7 should be asleep between 7 and 10. Aim for the middle, 8.30, fifteen minutes at a time.

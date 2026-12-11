@@ -116,4 +116,4 @@ Writer's notes:
 | Sources | pass | 3700607a06c81309 | sources-3 | 2026-12-11 |
 | Quality and safety | pass | 3700607a06c81309 | safety-6 | 2026-12-11 |
 | Second safety | pass | 3700607a06c81309 | safety-7 | 2026-12-11 |
-| Advisor | pending | | | |
+| Advisor | pass | 3700607a06c81309 | advisor | 2026-12-11 |

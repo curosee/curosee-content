@@ -89,7 +89,7 @@ A short, warm repair teaches your child that people come before screens, and tha
 3. Spend that time on a snack, a chat, or whatever your child wants to show you.
 4. If it works, make it 30 minutes, or add a second basket time at dinner.
 
-Print our [blank family agreement](/print/family-agreement-blank) and write down the parents' own promises too. Our [guide to family screen rules](/articles/family-screen-rules) can help you agree on the rest.
+Print our [blank family agreement](/print/family-agreement-blank) and write down the parents' own promises too. Our [guide to family screen rules](/articles/family-screen-rules) can help you agree on the rest. If it's your partner's phone that worries you, read [how to bring it up](/articles/partner-always-on-phone).
 
 *This article is general information, not medical advice. If you are worried about your child, or feel low or overwhelmed yourself, talk to your doctor or a qualified professional.*
 

@@ -61,7 +61,7 @@ Children copy what they see. If adults check messages at the table, children wil
 
 ## What if my child will only eat with a screen?
 
-You are not the only one. If your child eats well otherwise, change it step by step rather than all at once. Here is one way to do it. It is practical advice, not a tested programme, so go at your child's pace.
+You are not the only one. If your child eats well otherwise, change it step by step rather than all at once. Here is one way to do it. It is practical advice, not a tested programme, so go at your child's pace. For ages 1 to 3, use our [14-day plan for toddlers](/articles/toddler-wont-eat-without-screen) instead.
 
 - **Week 1:** keep the show, but sit at the table together and chat during it.
 - **Week 2:** choose a shorter episode that ends before the meal does.

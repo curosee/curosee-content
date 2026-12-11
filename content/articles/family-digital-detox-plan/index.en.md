@@ -9,8 +9,7 @@ category: screen-time-alternatives
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: New article, being checked
+draft: false
 ---
 
 Everyone has said "less phone", at New Year, at Nowruz or last night at dinner, each of them holding one. A year is a lot to promise. We'd try a family digital detox of seven hours: one a day for a week, parents first. [Our free challenge](/tools/detox-challenge) lets you tick off each day.

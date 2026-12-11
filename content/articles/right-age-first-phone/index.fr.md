@@ -21,7 +21,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 059aed5f783d83bc
+  sourceHash: 201ccb31d67d0381
 draft: false
 aliases:
   - /articles/la-france-veut-reguler-le-temps-decran-des-enfants

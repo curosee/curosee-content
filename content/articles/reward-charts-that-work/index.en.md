@@ -11,8 +11,7 @@ seo:
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: New article, being checked
+draft: false
 ---
 
 "Is that all I get?" Print [a 7-day chart](/print/sticker-chart-7) and start again. Monday's was magic; by Thursday your child wants a better prize. This time, choose one habit they can manage, say out loud what you saw them do, and keep the prize tiny. After a week, let the chart fade.

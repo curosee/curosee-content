@@ -65,4 +65,4 @@
 | Writer | written | | writer-1 | 2026-12-11 |
 | Sources | pass | 2df893bfbc961bb3 | sources-1 | 2026-12-11 |
 | Quality and safety | pass | 2df893bfbc961bb3 | safety-1 | 2026-12-11 |
-| Advisor | pending | | | |
+| Advisor | pass | 2df893bfbc961bb3 | advisor | 2026-12-11 |

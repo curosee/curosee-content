@@ -21,7 +21,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: db33edff134485a8
+  sourceHash: 43eb603231f12b1e
 draft: false
 aliases:
   - /articles/conseils-pour-une-meilleure-utilisation-des-ecrans-chez-les-jeunes-et-les-enfants

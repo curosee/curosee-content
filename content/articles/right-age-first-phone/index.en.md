@@ -84,7 +84,7 @@ A first phone does not have to be a smartphone. Small steps let your child pract
 4. **Keep phones out of bedrooms at night.** Pick one charging spot for the whole family.
 5. **Add features one by one.** Internet, then a messaging app, then perhaps social media, each after a talk and a trial period.
 
-[Parental controls work best when they are open and agreed](/articles/parental-controls-and-trust), not secret. Explain what you can see and why, and loosen them as trust grows.
+[Parental controls work best when they are open and agreed](/articles/parental-controls-and-trust), not secret. Explain what you can see and why, and loosen them as trust grows. Our [first-day checklist](/articles/set-up-childs-new-phone) shows where to tap.
 
 ## What if all their friends already have one?
 

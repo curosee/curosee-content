@@ -87,7 +87,7 @@ Rotate a few items every couple of weeks, so it feels new. Expect some mess; tid
 
 ## What is the 10-minute rule?
 
-When your child says "I'm bored", agree to wait 10 minutes before any screen. Point to the "yes" corner or the boredom jar, then step back. If they find nothing, that's fine too: it may get easier with practice. For more ideas by age and time, try our [activity finder](/printables/activities).
+When your child says "I'm bored", agree to wait 10 minutes before any screen. Point to the "yes" corner or the boredom jar, then step back. If they find nothing, that's fine too: it may get easier with practice. For more ideas by age and time, try our [activity finder](/printables/activities). For a full house, we have [eight family games](/articles/family-games-yalda-nowruz).
 
 ## What ideas can go in the boredom jar?
 

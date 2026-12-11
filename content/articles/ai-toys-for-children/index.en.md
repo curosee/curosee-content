@@ -9,8 +9,7 @@ category: parental-education
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: New article, being checked
+draft: false
 ---
 
 It's the week before Christmas, there's a talking bear in your basket, and its box says it makes friends. We'd put it back. This year we wouldn't buy an AI toy for a child under ten. The American group Common Sense Media tested five: most promised to keep secrets, and most would explain or help find dangerous things like matches.[^1]

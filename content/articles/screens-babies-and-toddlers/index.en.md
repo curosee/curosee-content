@@ -95,7 +95,7 @@ Every parent has days when a screen buys ten minutes to cook, shower or simply b
 3. Pause and wait. Answer every sound, word or bang as if it were part of the conversation.
 4. Let your toddler copy you: stir the empty pot, tap, pass you things, say the words back.
 
-Print the [activity cards for ages 0 to 2](/printables/activity-cards-ages-0-2) for more everyday games. For more ideas, read our [offline play ideas for under-5s](/articles/offline-play-ideas-under-5) and our [guide to screen time by age](/articles/screen-time-by-age).
+Print the [activity cards for ages 0 to 2](/printables/activity-cards-ages-0-2) for more everyday games. For more ideas, read our [offline play ideas for under-5s](/articles/offline-play-ideas-under-5) and our [guide to screen time by age](/articles/screen-time-by-age). If meals only work with a cartoon on, try our [14-day plan for toddlers](/articles/toddler-wont-eat-without-screen). Before you buy a talking toy, read [what we think of AI toys](/articles/ai-toys-for-children).
 
 ## When to get help
 

@@ -93,4 +93,4 @@
 | Writer | | | writer-2 | 2026-12-11 |
 | Sources | pass | eb23c778a4edb088 | sources-2 | 2026-12-11 |
 | Quality and safety | pass | eb23c778a4edb088 | safety-2 | 2026-12-11 |
-| Advisor | pending | | | |
+| Advisor | pass | eb23c778a4edb088 | advisor | 2026-12-11 |

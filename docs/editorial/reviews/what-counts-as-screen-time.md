@@ -82,4 +82,4 @@
 | Writer | | | writer-2 | 2026-12-11 |
 | Sources | pass | 3bf5e1717704abcb | sources-2 | 2026-12-11 |
 | Quality and safety | pass | 3bf5e1717704abcb | safety-2 | 2026-12-11 |
-| Advisor | pending | | | |
+| Advisor | pass | 3bf5e1717704abcb | advisor | 2026-12-11 |

@@ -81,4 +81,4 @@ Writer's notes:
 | Writer | written | | writer-3 | 2026-12-11 |
 | Sources | pass | 6e19dbf5f4733bb6 | sources-3 | 2026-12-11 |
 | Quality and safety | pass | 6e19dbf5f4733bb6 | safety-6 | 2026-12-11 |
-| Advisor | pending | | | |
+| Advisor | pass | 6e19dbf5f4733bb6 | advisor | 2026-12-11 |

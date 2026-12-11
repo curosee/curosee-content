@@ -11,13 +11,13 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
   family-games-yalda-nowruz:
-    locales: [fr, es, ar, fa]
+    locales: [fr, es, ar]
     reason: due 2027-01-01
   partner-always-on-phone:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
   ramadan-with-fewer-screens:
-    locales: [fr, es, ar, fa]
+    locales: [fr, es, fa]
     reason: due 2027-01-01
   reward-charts-that-work:
     locales: [fr, es, ar, fa]

@@ -116,4 +116,4 @@
 | Writer | | | writer-2 | 2026-12-11 |
 | Sources | pass | 14ce88690d46ab4a | sources-2 | 2026-12-11 |
 | Quality and safety | pass | 14ce88690d46ab4a | safety-2 | 2026-12-11 |
-| Advisor | pending | | | |
+| Advisor | pass | 14ce88690d46ab4a | advisor | 2026-12-11 |

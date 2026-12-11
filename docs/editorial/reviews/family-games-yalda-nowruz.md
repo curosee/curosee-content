@@ -73,4 +73,4 @@
 | Quality and safety | pass | b7f2d35c83fe427a | safety-1 | 2026-12-11 |
 | Translator fa | written | | translator-fa-1 | 2026-12-11 |
 | Language fa | pass | aa50f6ab4ec37177 | language-fa-1 | 2026-12-11 |
-| Advisor | pending | | | |
+| Advisor | pass | b7f2d35c83fe427a | advisor | 2026-12-11 |

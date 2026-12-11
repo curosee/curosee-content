@@ -104,4 +104,4 @@ Writer's notes:
 | Sources | pass | aee5a304c68198ab | sources-3 | 2026-12-11 |
 | Quality and safety | pass | aee5a304c68198ab | safety-6 | 2026-12-11 |
 | Second safety | pass | aee5a304c68198ab | safety-7 | 2026-12-11 |
-| Advisor | pending | | | |
+| Advisor | pass | aee5a304c68198ab | advisor | 2026-12-11 |

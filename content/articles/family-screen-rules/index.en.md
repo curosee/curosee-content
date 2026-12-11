@@ -69,7 +69,7 @@ Keep the first meeting short and light. You can always add to it later.
 3. **Write it down** (5 minutes) on a sheet of paper or our [blank family agreement](/print/family-agreement-blank). Use your child's words. Younger children can draw a picture next to each rule.
 4. **Sign and set a review date** (3 minutes). Put it where everyone sees it and choose a date about three months away.
 
-If you prefer to fill it in on a screen, our [media plan tool](/tools/media-plan) walks you through the same steps. To plan the week, try the [family scheduler](/tools/family-scheduler).
+If you prefer to fill it in on a screen, our [media plan tool](/tools/media-plan) walks you through the same steps. To plan the week, try the [family scheduler](/tools/family-scheduler). To start with one week, try our [family digital detox plan](/articles/family-digital-detox-plan). To practise one rule, see [how to use a reward chart](/articles/reward-charts-that-work).
 
 ## How do you make screen transitions easier?
 

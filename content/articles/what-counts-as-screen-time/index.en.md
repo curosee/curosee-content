@@ -9,8 +9,7 @@ category: screen-exposure
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: New article, being checked
+draft: false
 ---
 
 You say last night's film counts as screen time. The other parent says it doesn't: you all watched together. Yes, TV counts, and so do videos and most games, though together is the best way to watch. Homework and a call with Grandma don't. For the rest, ask what it replaced: sleep, play or talk.

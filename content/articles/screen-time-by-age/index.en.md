@@ -84,7 +84,7 @@ If the answers are mostly yes, the exact number of minutes matters less. If not,
 Rules work best when children help make them and when adults follow them too.
 
 - **Make a family plan together.** Our [media plan tool](/tools/media-plan) walks you through devices, times and places.
-- **See where the time goes.** The [screen-time calculator](/tools/screen-time) shows a typical day at a glance, so you can talk about it calmly.
+- **See where the time goes.** The [screen-time calculator](/tools/screen-time) shows a typical day at a glance, so you can talk about it calmly. Not sure what to count? We [sorted twelve everyday things](/articles/what-counts-as-screen-time).
 - **Start with screen-free places and times.** Bedrooms, meals and the hour before bed are a good first step at any age.[^3]
 - **Prefer shared devices for younger children.** A family tablet in the living room makes it easier to watch together.
 - **Plan the first phone.** No single age suits every child. The [first phone article](/articles/right-age-first-phone) compares the French milestones with other advice.

@@ -9,8 +9,7 @@ category: screen-time-alternatives
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: New article, being checked
+draft: false
 ---
 
 The pomegranates are open, the korsi is out, and half the room is looking at a phone. Leave the phones alone: they belong to your guests, and a basket starts an argument. Start a game instead: gol ya pooch, silent film, a chain of poems. Here are eight, for ages 4 to 84, with nothing to buy.

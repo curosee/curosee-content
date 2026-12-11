@@ -11,8 +11,7 @@ seo:
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: New article, being checked
+draft: false
 ---
 
 You're telling a story. "Mm-hm," says your partner, to the phone. We'd ask one small question, kindly: a moment together without phones, which they are free to refuse. That is for a partner you feel safe with. If you are afraid of how yours would react, start with the next section.

@@ -20,7 +20,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 50d3f0d9810e111e
+  sourceHash: 016ab8f079614e09
 draft: false
 aliases:
   - /articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants
