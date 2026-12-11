@@ -62,6 +62,7 @@
 - Language fa, round 1: small. «شاید خودش صدایش را کم کند»: whose voice? «شاید خودش صدای تلویزیون را کم کند». «تخم‌مرغ هر کس زودتر ترک بخورد، باخته است»: «هر کس تخم‌مرغش زودتر ترک بخورد، باخته است». «خواهرتان از تورنتو توی آن است»: «خواهرتان از تورنتو با آن تماس تصویری گرفته». «هر بزرگ‌تر دیگر فامیل»: «هر بزرگ‌تر دیگری از فامیل». «جورابی گلوله‌شده را پشت کمرتان»: «یک جوراب گلوله‌شده را پشتتان». «بنویسید و یلدای سال بعد بازش کنید»: «روی کاغذی بنویسید و یلدای سال بعد بازش کنید».
 - Language fa, round 1: keep. «الکی» is right: it is the children's own word for "made up", with no scolding in it. «یک بزرگسال بین کرسی و بچه‌ها بنشیند» already says today's English sentence. The games are played so (Hamshahri and Persian Wikipedia opened). Numbers, links, footnotes, شما, letters and digits are right. sourceHash is stale, as expected.
 - Translator fa, round 1: every Language fa correction is made, the two SAFETY ones first, and sourceHash is 20b788e0833b9c63. Two small differences from the wording given. Charcoal: the lit manghal stays beside the glowing charcoal, as the advisor asked: «منقلِ روشن، یا زغالی را که بیرون روشن شده و گل انداخته، هم داخل نیاورید». Choking: «و مغزهای دیگر» added after «گردو», or the list would leave out peanuts and cashews, which the source's "nuts" covers.
+- Language fa, round 2: both SAFETY problems and every other correction of round 1 are fixed. «و مغزهای دیگر» is clear: after four named nuts, nobody reads "brains". The charcoal sentence, lit manghal and glowing charcoal together, reads well enough and loses nothing. sourceHash is current. Pass.
 
 ## Verdicts
 
@@ -71,5 +72,5 @@
 | Sources | pass | b7f2d35c83fe427a | sources-1 | 2026-12-11 |
 | Quality and safety | pass | b7f2d35c83fe427a | safety-1 | 2026-12-11 |
 | Translator fa | written | | translator-fa-1 | 2026-12-11 |
-| Language fa | fail: glowing charcoal, and the under-5s warning in the table | 17e9abed8caa82a8 | language-fa-1 | 2026-12-11 |
+| Language fa | pass | aa50f6ab4ec37177 | language-fa-1 | 2026-12-11 |
 | Advisor | pending | | | |
