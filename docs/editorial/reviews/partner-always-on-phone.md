@@ -77,13 +77,17 @@ Writer's notes:
 - Second safety, round 1: SAFETY: being hit is never mentioned. "If your partner reads your messages, tracks where you are, hides or forbids your phone, or keeps you from people you love, this isn't a phone problem" and "A partner who reads your messages, tracks where you are, keeps you from family or friends, or frightens you may be abusing you." Someone who was hit "only once" and wouldn't call it fear finds their case in neither list, and goes on to the three steps. First list: "If your partner has ever hit, hurt or threatened you or the children, reads your messages, ...". Second: "A partner who hurts or threatens you, reads your messages, ...". (The NHS page you already cite lists both: the source checker can confirm.)
 - Second safety, round 1: SAFETY: "If your partner looks at your phone, read this on one they can't see". Then we send them to a helpline, and the call stays in that same phone's list. "If your partner looks at your phone, read this, and call a helpline, on one they can't see, such as a friend's.[^1] In an emergency, call from any phone." (A library's is a computer: it can't call.)
 - Second safety, round 1: Not blocking: "They say it's work. **Believe them.**" An order we can't stand behind for the reader whose partner hides debts or an illness. "Take it as a no." Not blocking either: "If you have searched your partner's phone... yours to stop" also reaches someone who looked because they were frightened; add "If you looked because you are afraid of them, go to [When to get help](#when-to-get-help)."
+- Sources, round 2: Everything from round 1 is fixed. New sentences checked: the pages you visit can be traced (Queensland), it isn't your fault, no need to wait for an emergency, plan before leaving (NHS), most of the 196 were women, they let it go first (Carnelley, table 1), the course.
+- Sources, round 2: NARROW, the worst: "What helps is one small question". It is the sentence search engines will quote, and no source we cite tested it. Write: "We'd ask one small question, kindly: a moment together without phones, which they are free to refuse." Open.
+- Sources, round 2: NARROW: "In a study of 141 couples ..., both felt closer on the days when the mother had shared some good news." True, but the game no longer mentions good news, so the study now seems to back any story. Put it back in step 2: "One of you finishes a story that was cut short this week. Good news is a fine start." Open.
+- Sources, round 2: NARROW: "Your pencil marks will show whether you do it too." They count every time you pick yours up, not the times your partner did first. Write: "Look back at your pencil marks: how many came after theirs was already out?" Open.
 
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3 | 2026-12-11 |
-| Sources | fail: the sentence on control says more than its NHS source and names signs the NHS does not list; three more to narrow | ac89555e7af71a44 | sources-3 | 2026-12-11 |
+| Sources | fail: all of round 1 is fixed; the first paragraph now says "What helps is" and nothing we cite tested it (two more small ones) | 9df5e045ed94e57d | sources-3 | 2026-12-11 |
 | Quality and safety | pass | 9df5e045ed94e57d | safety-6 | 2026-12-11 |
 | Second safety | fail: SAFETY, nothing to do if the partner turns angry, and being hit is on neither list of warning signs | 9df5e045ed94e57d | safety-7 | 2026-12-11 |
 | Advisor | pending | | | |
