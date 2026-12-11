@@ -24,13 +24,24 @@
 
 ## Problems
 
+- Safety/quality, round 1: SAFETY, the worst: "If your child faints, or refuses to eat or drink, see a doctor the same day." **Leaving out the sentence about a faint, confused or very thirsty child is dangerous: put it in.** This page is read in the hour before iftar, by someone whose child may have had no water since dawn. Three faults. (1) It never says to give a drink: a dizzy child and "the same day" read as "after iftar". (2) "Refuses to eat or drink" describes any child who is fasting, so in Ramadan it is either noise or a ruling. (3) A confused child, or one who is hard to wake, is an emergency, not a same-day visit (NHS, [Dehydration](https://www.nhs.uk/conditions/dehydration/), opened 2026-12-11). Write: "**If your child feels dizzy, faint or very thirsty, let them lie down and give them a drink straight away, whatever the time. Then ask your doctor the same day.** If they are confused, unusually sleepy, hard to wake or breathing fast, call your local emergency number now. Never pour a drink into the mouth of a child who isn't fully awake. This is health advice, for any child in any month." No ruling: it never names fasting. Then: "A child who still won't eat or drink when the table is laid needs a doctor the same day. If your child has an illness or takes medicine, ask your doctor before Ramadan begins, and don't change a dose or its time on your own." Add the NHS footnote. Open.
+- Safety/quality, round 1: SAFETY: the parent won't scroll that far. After "take health questions to your doctor" add: "If your child feels unwell before iftar, read 'When to get help' first." Open.
+- Safety/quality, round 1: SAFETY: the sheet itself says "30 days. One sticker for every day you try." On a kitchen wall in Ramadan, that is a fasting chart, whatever our text says, and a child will push through dizziness for a sticker. We mention the heading, not this line. Write: "The sheet says 'One sticker for every day you try'. Before you hang it, write across the top 'One small job a day', so that nobody, aunts included, takes it for a fasting chart." Open.
+- Safety/quality, round 1: SAFETY, small: "Look for the moon" needs "from the ground, with a grown-up" (windows, balconies, roofs). "Arrange the dates (an adult removes the stones)": add "and cuts them small for under-5s". "Do your brother's job in secret" → "as a surprise, do a brother's or sister's job": we don't teach children to keep secrets from adults. Open.
+- Safety/quality, round 1: SAFETY, small: footnote 3 sends the parent to a page on how children should fast. The sentence it supports is only about bedtime: find a sleep source, or keep footnote 2 alone. Open.
+- Safety/quality, round 1: Culture: "one dinner a week to run, from menu to music". Music in Ramadan is a religious question in many of these homes. Write "from menu to last plate".
+- Safety/quality, round 1: Quality, the kit doesn't work yet. (1) The list is on a phone: in an article about fewer screens, the child chooses from Mum's. Write: "Copy the list onto 30 slips and drop them in a bowl. One slip a day, one sticker." (2) "Adds a sticker": which? Link `/print/sticker-sheet`? Its stickers are 29 mm wide and the 30-day boxes hold 16 mm (seen in the app's templates), and they say "Screen-free day". So: "a star drawn with a felt pen is enough". (3) Tell them to fill in the line "When we finish, we'll celebrate by..." at the foot of the sheet: that is Eid.
+- Safety/quality, round 1: Quality, the list: a third could be any wet Tuesday ("Match all the socks", "Tidy one drawer", "Give every place a spoon"). Trade five for things that only happen this month: take a plate to the night guard, ask Grandma for one recipe and write it down, learn to fold qatayef, write the Eid cards, record a grandparent's Ramadan story. Mark the ones a 4-year-old can do alone ("Read two pages aloud" isn't one).
+- Safety/quality, round 1: Quality, sleep: the parent's real question is missing: the night is cut in two. Without a ruling: "If your house gets up before dawn, count from that alarm." "Choose one the youngest person in the room can watch" invites a baby to the sofa: "the youngest child still up".
+- Safety/quality, round 1: Quality, keep: "the cartoon feels like your only helper"; "Draw a moon in the box and go to bed: no speech, no double job tomorrow"; "Never for fasting, or for what anyone ate". Format, length, title, seo.title: fine. The description says "while the family waits for iftar", but a third of the list comes after it. The basket overlaps with `screens-at-the-dinner-table` in one linked sentence: fine.
+
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-1 | 2026-12-11 |
 | Sources | pending | | | |
-| Quality and safety | pending | | | |
+| Quality and safety | fail: SAFETY, no first aid for a faint or very thirsty child, and the sheet can pass for a fasting chart | b24dc0328ee1af9f | safety-1 | 2026-12-11 |
 | Translator ar | | | | |
 | Language ar | pending | | | |
 | Advisor | pending | | | |
