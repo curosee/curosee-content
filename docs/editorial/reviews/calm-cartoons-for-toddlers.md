@@ -25,6 +25,18 @@
 
 | Source | What was read | Supports |
 | --- | --- | --- |
+| [Kostyrka-Allchorne et al. (2017), Acta Paediatrica](https://doi.org/10.1111/apa.13770) | abstract read (Europe PMC) | 70 children aged 2 to 4½ in Essex preschools; same four-minute film of a narrator reading a story, 102 cuts or 22; after the fast version, children shifted attention between toys more often. "About 25 cuts a minute and about 5" is 102/4 and 22/4 |
+| [Lillard et al. (2015), Developmental Psychology](https://doi.org/10.1037/a0039097) | abstract read (Europe PMC) | Three studies, 160 + 60 + 80 = 300 children aged 4 and 6; EF lower after 10-20 minutes of fast, fantastical shows than after a slow, realistic show or play (study 1); a fast, fantastical educational show did the same (study 2, compared with reading a book); study 3, "only fantastical shows, regardless of their pacing, disrupted 4-year-olds' EF". Lillard & Peterson 2011 not cited |
+| [EYSTAG (2026), Screen use by children aged under 5](https://www.gov.uk/government/publications/screen-use-by-children-aged-under-5) ([PDF](https://assets.publishing.service.gov.uk/media/69c53daf4a06660f085442a7/EYSTAG_report.pdf)) | full PDF read, pp. 8-9 | The table: fast visual content (frequent cuts, camera pans, vivid colours, things moving; good composition = slow, static shots), fast sound (rapid speech, several characters at once, dense backing tracks; speech against silence is easier), good content repeats and retells the story just after it happened ("How it ends"). p. 8: "Evidence is limited, so a precautionary approach..." |
+| [Best Start in Life, Screen time for under 5s](https://beststartinlife.gov.uk/screen-time-under-5s) | page (updated 29 June 2026) | "Slow-paced, predictable content is better for young brains"; "simple stories, fewer scene changes and characters speaking slowly" |
+| [CuroSee content recommender](https://curosee.com/en/tools/content-recommender) | live page and app messages (messages/en.json, `toolContentRecommender`) | Asks age, interests, what to find and worries; suggests apps, games, shows, books and websites. It has no pace filter, hence "run anything it suggests through the count" |
+
+Writer's notes:
+
+- The kinds of video that "often count slow/fast" are our view, from the brief; no show is named.
+- "Impossible events: things fly, transform and explode" is our illustration of Lillard's "fantastical".
+- No claim of brain damage, ADHD or long-term effects; the evidence paragraph says the studies measured minutes-later effects.
+- The `When to get help` section is left out: not sensitive and not about sleep, food, development, mood, aggression, bullying or abuse.
 
 ## Problems
 
@@ -32,7 +44,7 @@
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
-| Writer | | | | |
+| Writer | written | | writer-3a | 2026-12-11 |
 | Sources | pending | | | |
 | Quality and safety | pending | | | |
 | Advisor | pending | | | |
