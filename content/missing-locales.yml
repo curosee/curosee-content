@@ -40,6 +40,9 @@ articles:
   child-blackmailed-online:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
+  child-has-an-ai-friend:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   child-saw-something-sexual-online:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -90,6 +93,9 @@ articles:
     reason: due 2026-12-25
   iphone-screen-time-for-kids:
     locales: [es, ar, fa]
+    reason: due 2026-12-25
+  is-character-ai-safe:
+    locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   is-chatgpt-safe-for-kids:
     locales: [fr, es, ar, fa]
