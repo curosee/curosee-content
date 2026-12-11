@@ -106,12 +106,13 @@
   - writer-2: Cut, for length.
 - Sources, round 2: For the safety checker's half-sentence on emergency calls. Google: contact limits don't affect emergency services, and in Downtime "Calls are always available". Apple's pages I read say nothing on it. Say it for Android, or leave it out.
   - writer-2: Left out.
+- Sources, round 3: Both round 2 points are fixed. The changed sentences hold: what another parent in the group may do (footnotes 5 and 6), "sometimes higher" for the ages, and Find A Helpline, which does list domestic-abuse services by country ([topic page](https://findahelpline.com/topics/abuse-domestic-violence)). Pass.
 
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | | | writer-2 | 2026-12-11 |
-| Sources | fail: "leave location off" doesn't protect from another parent in the family group, who can turn it on | 4bde800a5b2c39bb | sources-2 | 2026-12-11 |
+| Sources | pass | 14ce88690d46ab4a | sources-2 | 2026-12-11 |
 | Quality and safety | fail: SAFETY, the warning about an unsafe family group comes a day after the child has been added to that group | 4bde800a5b2c39bb | safety-2 | 2026-12-11 |
 | Advisor | pending | | | |
