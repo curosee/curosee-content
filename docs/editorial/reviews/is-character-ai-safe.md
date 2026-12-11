@@ -97,6 +97,8 @@ Writer, follow-ups (2026-12-11), editor-f: links to the AI cluster, no new claim
 
 Quality and safety, follow-ups (2026-12-11), safety-f: pass. All three link texts match their targets (child-has-an-ai-friend, child-blackmailed-online, is-chatgpt-safe-for-kids, which does cover teen settings). Minor, not safety: "First steps: when someone threatens to share pictures of your child" reads oddly when a chat turned sexual with no threat; "If there is a picture or a threat, the next steps: ..." would fit better. No new claim.
 
+Quality and safety, round 2 (2026-12-11), safety-f: pass on 36642aa8723b4922 (fc85d5f): "If there is a picture or a threat, the next steps are in …" now fits the link. Nothing else changed.
+
 Second safety (safety2-f), follow-up: two links added and one repointed, all published; the ChatGPT link only names where teen settings are, after "we wouldn't help a teen back onto an adult account", and steers to no companion app; the picture sentence, police step and self-harm paragraph are unchanged. Pass.
 
 Sources, follow-up (sources-f, 2026-12-11, Text 93914344219caf3f): the "first steps" link now goes to /articles/child-blackmailed-online; new links to child-has-an-ai-friend and is-chatgpt-safe-for-kids, all published. No claim or footnote changed. Pass.
@@ -109,6 +111,6 @@ Writer, follow-ups (2026-12-11), editor-f: from safety-f's note (record 21bfa38)
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             | written | 36642aa8723b4922 | writer-5j | 2026-12-11 |
 | Sources            | pass    | 93914344219caf3f | sources-f | 2026-12-11 |
-| Quality and safety | pass | 93914344219caf3f | safety-f | 2026-12-11 |
+| Quality and safety | pass | 36642aa8723b4922 | safety-f | 2026-12-11 |
 | Second safety      | pass    | 93914344219caf3f | safety2-f | 2026-12-11 |
 | Advisor            | pass    | 4b7c6bb38122c521 | advisor   | 2026-12-11 |

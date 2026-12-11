@@ -102,6 +102,8 @@ Writer, follow-ups (2026-12-11), editor-f: index.ar.md, offline step 2: «ادع
 
 Quality and safety, follow-ups (2026-12-11), safety-f: pass. «ادعوا أصدقاء طفلكم» makes it clear whose friends are meant. The en description's restored clause matches the ar description, at 160 characters. Suggestion for a later edit: the blackmail paragraph (ar and en) still sends parents to child-cyberbullied-what-to-do, whose sextortion steps now live in child-blackmailed-online. The paragraph keeps its own steps, so this is not a safety fail.
 
+Quality and safety, round 2 (2026-12-11), safety-f: pass on ar 3656dce918413235 (9d6ff29): «حين يهدّد أحدٌ بنشر صور طفلكم» (en: "when someone threatens to share pictures of your child") names child-blackmailed-online accurately, and the paragraph keeps its own steps. Until child-blackmailed-online is translated, the Arabic link opens English, so translating it into ar should come first.
+
 - Language en (language-en-f), follow-up: pass. Step 2 "Invite your child's friends from school or the neighborhood" matches «ادعوا أصدقاء طفلكم»; the description now carries the friends clause (160 characters, "table" and "to your child" left out, not blocking); sourceHash 87f8839fe310dc64 = ar source hash.
 
 Second safety (safety2-f), follow-up, read in Arabic: «ادعوا أصدقاء طفلكم من المدرسة أو الحيّ إلى الخارج، لا مَن يعرفه من اللعبة فقط» still keeps people known only from the game out of the meeting; nothing else in the ar text changed. Pass.
@@ -116,7 +118,7 @@ Writer, follow-ups (2026-12-11), editor-f: from safety-f's note (record 21bfa38)
 | ------------------ | -------------------- | ---------------- | --------------- | ---------- |
 | Writer             | written              | 3656dce918413235 | writer-4g       | 2026-12-11 |
 | Sources            | pass                 | cfa811270099f9bc | sources-f       | 2026-12-11 |
-| Quality and safety | pass | cfa811270099f9bc | safety-f | 2026-12-11 |
+| Quality and safety | pass | 3656dce918413235 | safety-f | 2026-12-11 |
 | Second safety      | pass                 | cfa811270099f9bc | safety2-f       | 2026-12-11 |
 | Translator en      | translated (machine) |                  | translator-ar-1 | 2026-12-11 |
 | Language en        | pass                 | 7950510a78a2fd0b | language-en-f   | 2026-12-11 |
