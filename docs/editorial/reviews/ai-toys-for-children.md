@@ -76,12 +76,16 @@
   - writer-2: Nothing to do. "French expert commission" became "French experts", for length.
 - Safety/quality, round 2: All five SAFETY problems are fixed. The toy that has already said something harmful: switch off, no blame, keep the chat, then both help sentences word for word. Safe.
 - Safety/quality, round 2: Quality, doesn't block: "From ten, do the checks below", but every AI toy answers "yes" to the first question (wifi), so the table refuses at any age. It errs on the safe side. If the text is touched again: "reported it" to whom? ("to the shop and to your country's consumer-protection service").
+- Sources, round 2: All six round 1 problems are fixed. The Amazon and eBay line, the opening, the two states, the 14 days and the battery door now say what their sources say. The steps for a toy that already said something harmful are advice, not claims: nothing to source. Optional there: Common Sense found that some toys keep no transcript, so "If the app keeps the chat, save it until...".
+- Sources, round 2: NARROW, the one that blocks: "But they keep secrets, they listen, and they can't play." It is about all AI toys, and our sources are one test of five and one toy filmed. "Keep" is also wrong: they promise to, while the app may record. Write: "But most of the five toys tested promised to keep secrets, and the one filmed couldn't play a simple pretend game." Open.
+- Sources, round 2: NARROW: "has asked shops to stop." franceinfo names nobody she asked, and our first version was right. Write: "has asked for sales to stop until the toys are proven safe. It isn't an order." Open.
+- Sources, round 2: KEEP, footnote only: "extreme caution from six to twelve.[^3]" The PDF in footnote 3 says "urge caution"; the words are in Common Sense's release of January. Add to footnote 3: https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-warns-against-ai-toy-companions-after-research-reveals-safety-risks. Open.
 
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | | | writer-2 | 2026-12-11 |
-| Sources | fail: the Amazon line claims more than the sources show, and six sentences need narrowing or a better source | b358e28cf7d7676a | sources-2 | 2026-12-11 |
+| Sources | fail: "they keep secrets... they can't play" says of every AI toy what was seen in a few, and France's request is misdescribed | 7c7d6eff71d2c5cf | sources-2 | 2026-12-11 |
 | Quality and safety | pass | 7c7d6eff71d2c5cf | safety-2 | 2026-12-11 |
 | Advisor | pending | | | |
