@@ -75,6 +75,20 @@ writer-3c notes:
 - Translator es, polish (2026-12-11): applied the language checker's optional suggestions: one quotation style (straight quotes, as in the body and other es articles; the description had «»); "así que no permite saber si jugar moldeó..."; table "En su lugar, describe lo que pasa". Not applied: "vídeo/video", which the checker left to the advisor.
 - Language es, polish re-check (language-es-2, 2026-12-11): Pass, on es Text a7fbb5beac66ed1b. Checked only the polish edits against the English: the description's quotes now match the body, "no permite saber" keeps the snapshot caveat, "En su lugar, describe lo que pasa" renders "Describe what happens instead". No fact or number changed.
 
+### Language fr (language-fr-4, round 1)
+
+Safety: "demandez l'avis de votre médecin avant de donner un complément alimentaire à un enfant" and "Si votre enfant prend un médicament, ne l'arrêtez pas et ne le modifiez pas sans l'avis de son médecin" are as strong as the source. "Laissez de côté les « jeûnes de dopamine » extrêmes" and the products line kept. No drug words added: "On ne peut pas s'en « détoxifier »" keeps the claim in quotation marks. The dopamine-detox and "comme la cocaïne" rows keep "Elle n'a pas étudié la cocaïne".
+
+Facts: 1990s monkeys; London 1998, eight healthy men aged 36 to 46, tank game for money, striatum, more when they played better; amphetamine comparison and "huit adultes, d'aucun enfant", results varied; Canada, seven volunteers, favourite meal; Europe, 154 fourteen-year-olds, grey matter, losing; snapshot, adaptation; 50-50 as "une chance sur deux"; The Scientist; course link text "Pourquoi mon enfant est-il scotché à cet écran ?" = course-names.md, path unchanged, first module free. Table: five rows, every cell carries the source's claim and footnote markers ([^3][^4], [^3], [^2], [^5], [^6]). Six footnotes, all identifiers unchanged; "mis à jour en 2025" translated. sourceHash 327bcd88a1cdb076, status machine, title 60, description 153. Typography U+00A0 throughout.
+
+Language: natural and clear ("lève le poing", "à table", "caisse" for a loot box, "booster" in quotation marks).
+
+Problems: None blocking. Optional:
+
+- "La dopamine aide le cerveau à apprendre ce qui vaut la peine d'y revenir." The "y" has nothing to point to. Write: "La dopamine aide le cerveau à apprendre ce à quoi il vaut la peine de revenir."
+- "la prochaine vidéo, qui sera peut-être la drôle" is a little stiff. Could be: "la prochaine vidéo, qui sera peut-être celle qui fait rire".
+- Table header "Ce que montrent les preuves": "Ce que montrent les études" sounds more natural.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -84,4 +98,6 @@ writer-3c notes:
 | Quality and safety | pass    | 6fa2bbc9482037ba | safety-ce         | 2026-12-11 |
 | Translator es      | written |                  | translator-polish | 2026-12-11 |
 | Language es        | pass    | a7fbb5beac66ed1b | language-es-2     | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-4   | 2026-12-11 |
+| Language fr        | pass    | 2686f6a730df6563 | language-fr-4     | 2026-12-11 |
 | Advisor            | pass    | 6fa2bbc9482037ba | advisor           | 2026-12-11 |

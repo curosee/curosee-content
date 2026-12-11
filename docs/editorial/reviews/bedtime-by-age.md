@@ -15,14 +15,14 @@
 
 ## Sources
 
-| Source | What was read | Supports |
-| --- | --- | --- |
-| [Paruthi et al. 2016, AASM](https://doi.org/10.5664/jcsm.5866) | full text (two pages), from the [University of Washington copy](https://depts.washington.edu/dbpeds/pediatricsleepdurationconsensus.pdf) | All hours in the chart: 1-2 years 11-14 and 3-5 years 10-13 (both "including naps"), 6-12 years 9-12, 13-18 years 8-10 |
-| [WHO 2019](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more) | press release | WHO (2019) gives the same hours for ages 1 to 4 (1-2 years 11-14, 3-4 years 10-13) |
-| [Réseau Morphée 2020](https://reseau-morphee.fr/wp-content/uploads/2021/01/Brochure-le-sommeil-de-lenfant-Reseau-Morphee-2020-12-18.pdf) | full brochure text (French, ages 3 to 10) | Nine in ten three-year-olds nap, half of four-year-olds (p. 5); a child short of sleep can be tired, cross or bouncing off the walls (p. 3); start from the hour the child really falls asleep; hold each fifteen-minute step four days (its "bedtime fading" method, p. 14); shifting the weekend wake-up by more than an hour is "comme changer de fuseau horaire" |
-| [Mindell et al. 2010](https://doi.org/10.1016/j.sleep.2009.04.012) | abstract, read through the Europe PMC API (PMC and PubMed refused) | A survey of 29,287 children under three... clearly later... slept less in total. (The countries are Australia, Canada, New Zealand, UK and US against 12 Asian ones) |
-| [AAP, HealthyChildren](https://www.healthychildren.org/English/healthy-living/sleep/Pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx) | page | From puberty, the body clock can shift by up to two hours |
-| [Royal Children's Hospital Melbourne](https://www.rch.org.au/kidsinfo/fact_sheets/childhood_obstructive_sleep_apnoea_osa/) | page | Loud snoring, pauses, gasping: see a doctor |
+| Source                                                                                                                                                   | What was read                                                                                                                            | Supports                                                                                                                                                                                                                                                                                                                                                             |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Paruthi et al. 2016, AASM](https://doi.org/10.5664/jcsm.5866)                                                                                           | full text (two pages), from the [University of Washington copy](https://depts.washington.edu/dbpeds/pediatricsleepdurationconsensus.pdf) | All hours in the chart: 1-2 years 11-14 and 3-5 years 10-13 (both "including naps"), 6-12 years 9-12, 13-18 years 8-10                                                                                                                                                                                                                                               |
+| [WHO 2019](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more)                                          | press release                                                                                                                            | WHO (2019) gives the same hours for ages 1 to 4 (1-2 years 11-14, 3-4 years 10-13)                                                                                                                                                                                                                                                                                   |
+| [Réseau Morphée 2020](https://reseau-morphee.fr/wp-content/uploads/2021/01/Brochure-le-sommeil-de-lenfant-Reseau-Morphee-2020-12-18.pdf)                 | full brochure text (French, ages 3 to 10)                                                                                                | Nine in ten three-year-olds nap, half of four-year-olds (p. 5); a child short of sleep can be tired, cross or bouncing off the walls (p. 3); start from the hour the child really falls asleep; hold each fifteen-minute step four days (its "bedtime fading" method, p. 14); shifting the weekend wake-up by more than an hour is "comme changer de fuseau horaire" |
+| [Mindell et al. 2010](https://doi.org/10.1016/j.sleep.2009.04.012)                                                                                       | abstract, read through the Europe PMC API (PMC and PubMed refused)                                                                       | A survey of 29,287 children under three... clearly later... slept less in total. (The countries are Australia, Canada, New Zealand, UK and US against 12 Asian ones)                                                                                                                                                                                                 |
+| [AAP, HealthyChildren](https://www.healthychildren.org/English/healthy-living/sleep/Pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx) | page                                                                                                                                     | From puberty, the body clock can shift by up to two hours                                                                                                                                                                                                                                                                                                            |
+| [Royal Children's Hospital Melbourne](https://www.rch.org.au/kidsinfo/fact_sheets/childhood_obstructive_sleep_apnoea_osa/)                               | page                                                                                                                                     | Loud snoring, pauses, gasping: see a doctor                                                                                                                                                                                                                                                                                                                          |
 
 Writer's notes:
 
@@ -30,12 +30,12 @@ Writer's notes:
 - Example: up at 7.00, age 6-12: 7.00 minus 12 h = 7.00 pm; 7.00 minus 9 h = 10.00 pm; halfway 8.30 pm.
 - The script: `for wake in (360,390,420,450): for lo,hi in ((9,12),(10,13),(9,12),(8,10)): early=(wake-hi*60)%1440; late=(wake-lo*60)%1440; mid=(early+late)//2` (minutes since midnight). Its output:
 
-| Up at | 1-2 (9-12 h) | 3-5 (10-13 h) | 6-12 (9-12 h) | 13-18 (8-10 h) |
-| --- | --- | --- | --- | --- |
-| 6.00 | 6.00 to 9.00, middle 7.30 | 5.00 to 8.00, middle 6.30 | 6.00 to 9.00, middle 7.30 | 8.00 to 10.00, middle 9.00 |
-| 6.30 | 6.30 to 9.30, middle 8.00 | 5.30 to 8.30, middle 7.00 | 6.30 to 9.30, middle 8.00 | 8.30 to 10.30, middle 9.30 |
-| 7.00 | 7.00 to 10.00, middle 8.30 | 6.00 to 9.00, middle 7.30 | 7.00 to 10.00, middle 8.30 | 9.00 to 11.00, middle 10.00 |
-| 7.30 | 7.30 to 10.30, middle 9.00 | 6.30 to 9.30, middle 8.00 | 7.30 to 10.30, middle 9.00 | 9.30 to 11.30, middle 10.30 |
+| Up at | 1-2 (9-12 h)               | 3-5 (10-13 h)             | 6-12 (9-12 h)              | 13-18 (8-10 h)              |
+| ----- | -------------------------- | ------------------------- | -------------------------- | --------------------------- |
+| 6.00  | 6.00 to 9.00, middle 7.30  | 5.00 to 8.00, middle 6.30 | 6.00 to 9.00, middle 7.30  | 8.00 to 10.00, middle 9.00  |
+| 6.30  | 6.30 to 9.30, middle 8.00  | 5.30 to 8.30, middle 7.00 | 6.30 to 9.30, middle 8.00  | 8.30 to 10.30, middle 9.30  |
+| 7.00  | 7.00 to 10.00, middle 8.30 | 6.00 to 9.00, middle 7.30 | 7.00 to 10.00, middle 8.30 | 9.00 to 11.00, middle 10.00 |
+| 7.30  | 7.30 to 10.30, middle 9.00 | 6.30 to 9.30, middle 8.00 | 7.30 to 10.30, middle 9.00 | 9.30 to 11.30, middle 10.30 |
 
 - Our own view: starting in the middle, the two-hour nap, feeding the children first. No source for them.
 - Under-1s are left out on purpose: a lights-out time makes no sense with several naps and night feeds.
@@ -89,11 +89,29 @@ Writer's notes:
 - Safety/quality, round 3: Final reading: pass. The helpline is there, in the right order, and "inside the brackets" closes a gap I had missed: easy mornings no longer excuse too little sleep.
 - Sources, final: Final reading: "inside the brackets" now keeps the family within the hours we give. The other new sentences are help-wording.md, word for word. The chart and its sources have not changed.
 
+### Language fr (language-fr-4, round 1)
+
+The 24-hour chart, as asked: I converted every source cell (wake-up times a.m., all others p.m.) and compared it by script with the French table. All 20 cells match: 4 wake-up times, 4 bold times and 8 range ends per row, e.g. 6.30 / **8.00** (6.30-9.30) → 6 h 30 / **20 h 00** (18 h 30-21 h 30); 7.30, 13 to 18 → **22 h 30** (21 h 30-23 h 30). The prose times match too: 9.15 → 21 h 15, school at 8 → 8 h, up at 7, asleep 19 h-22 h, middle 20 h 30, 10.30 → 22 h 30, dinner at nine → 21 h, 7.30 → 19 h 30, four in the afternoon → 16 h. Column headers (2-hour nap, no nap) kept.
+
+"Intenable" for "bouncing off the walls": right. It is what French parents say of a child who can't keep still and won't be managed, and it keeps the point that a tired child may look wired, not sleepy.
+
+Safety: "Si votre enfant a du mal à respirer, ou si quelqu'un est en danger immédiat, appelez tout de suite le numéro d'urgence local" then the rest of the help wording word for word; the second help-wording sentence word for word. Doctor list complete: loud snoring most nights, gasps or stops breathing, worn out despite plenty of sleep, sleeps far more than the chart, can't settle after weeks; teen low for weeks "rapidement".
+
+Facts: AASM 2016 hours (11-14 and 10-13 with naps, 9-12, 8-10), WHO 2019 same for 1 to 4 (glossary name "Organisation mondiale de la santé (OMS)"), nine in ten three-year-olds and half of four-year-olds nap, one hour of nap = one hour later, four days (Réseau Morphée, 3 to 10), fifteen minutes, weekend within an hour, up to two hours later from puberty, 29 287 children under three, twelve Asian countries and regions vs five English-speaking. The AASM gloss "(Académie américaine de médecine du sommeil, 2016)" is a translation, no new fact. Links unchanged; tool name "Sommeil et écrans" and chart label « Lumière éteinte » match messages/fr.json. Six footnotes unchanged. sourceHash 803abd0943e3284a, status machine, title 54, seo.title 58, description 159.
+
+Problems: None blocking. Optional:
+
+- Step 3: "ou jusqu'à ce que les matins deviennent faciles alors que vous êtes dans la fourchette": "alors que" can read as "whereas". Write: "ou jusqu'à ce que les matins deviennent faciles et que vous soyez dans la fourchette".
+- "À notre avis, à un enfant qui vient d'entrer dans une colonne conviennent ses heures les plus tôt, et à celui qui va la quitter, les plus tardives." The inversion is heavy. Write: "À notre avis, un enfant qui vient d'entrer dans une colonne a besoin de ses heures les plus tôt, et celui qui va la quitter, des plus tardives."
+- "décale d'une heure plus tard la colonne": "décale la colonne des 3 à 5 ans d'une heure plus tard" reads more easily.
+
 ## Verdicts
 
-| Check | Verdict | Text | By | Date |
-| --- | --- | --- | --- | --- |
-| Writer | written | | writer-3 | 2026-12-11 |
-| Sources | pass | 2453610759797052 | sources-3 | 2026-12-11 |
-| Quality and safety | pass | 2453610759797052 | safety-6 | 2026-12-11 |
-| Advisor | pass | 2453610759797052 | advisor | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written |                  | writer-3        | 2026-12-11 |
+| Sources            | pass    | 2453610759797052 | sources-3       | 2026-12-11 |
+| Quality and safety | pass    | 2453610759797052 | safety-6        | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-4 | 2026-12-11 |
+| Language fr        | pass    | 80a55faccb904cd7 | language-fr-4   | 2026-12-11 |
+| Advisor            | pass    | 2453610759797052 | advisor         | 2026-12-11 |

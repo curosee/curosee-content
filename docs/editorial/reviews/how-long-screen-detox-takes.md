@@ -74,12 +74,27 @@ writer-3c notes:
 - Safety/quality, round 2: both SAFETY problems of round 1 are fixed: the full under-5 food rule (nuts, seeds, popcorn, hard sweets, grapes in quarters, seated with you there) and "don't contact the person yourself, even if you know them". Second safety's points are in too: the direct question, and a doctor the same day for not eating or drinking, or fainting. The opening now says "No study we found", and there is a `seo.title` (47). The changed sentences bring no new problem. 835 words, accepted by the advisor for safety content. Pass.
 - Second safety (safety2-a), round 2: my three SAFETY problems are fixed: the direct question, "don't contact the person yourself, even if you know them", and a doctor the same day for not eating or drinking, or fainting. The full under-5 food rule is in too. Re-read three ways and against the checklist: no new problem. Pass.
 
+### Language fr (language-fr-4, round 1)
+
+Safety: complete. The panic paragraph ("rendez-le-lui ce soir et restez près de lui", "Tu ne vas pas te faire gronder", "Ne punissez jamais un enfant parce qu'il vous en a parlé", no opening, copying or sending a sexual picture), hitting ("mettez chacun en sécurité d'abord ; la pause peut attendre"), the sudden-aggression line, the teenager line, the full under-5 food rule (fruits à coque, graines, pop-corn, bonbons durs, raisins en quatre dans la longueur, assis, avec vous) and "pas de plaque, pas de four [...] et vous restez à côté" are all there. Blackmail paragraph: stay with them, not their fault, coping, don't pay/reply/send, don't contact the person "même si vous la connaissez", block and report but "n'effacez rien", no open/screenshot/copy/forward, not to the school, write down, helpline or police "aujourd'hui": all kept. Both help-wording sentences are word for word the fr text of help-wording.md, in order, plus the direct question « Est-ce que tu penses à te tuer ? ». Doctor: low mood for weeks, sleep, lost skills; not eating or drinking or fainting "le jour même"; "n'attendez pas qu'elle se termine". Anchor `#quand-demander-de-laide` matches the heading (same as the other fr articles).
+
+Facts: the UK study, as asked. "Dans une étude britannique sur une journée sans téléphone, seule l'envie de le reprendre a changé." Wilcockson 2019 measured craving for the smartphone during 24 hours without it (Europe PMC abstract: "only craving was affected"; Lancaster University news: "A 24-hour period of abstinence from your smartphone induces cravings"). "L'envie de le reprendre" (the urge to get the phone back) is that craving, and like the source it gives no direction. Correct. Norway: 127, 18 to 48, a weekend, withdrawal and FoMO up, mood not worse, scores highest at the start in both groups. Denmark: 89 families, two weeks. Child psychiatrist's four-week plan as "un plan, pas une mesure". 14 days, print twice, 20 minutes, ages 6 and up. Five footnotes in the same places, the five links unchanged ("Royaume-Uni" in [^5] is a translated country name, fine). sourceHash 61158755eee38b1a = source, status machine, title 56, seo.title 50, description 157. U+00A0 before : ; ? and inside « ».
+
+Language: reads as French written for a French parent ("Râler, c'est normal ; paniquer, non", "des portes qui claquent", "Le nouveau 17 heures"). The title drops "What to expect, week by week" to stay within 60; fine.
+
+Problems: None blocking. Optional:
+
+- Step 2: "pas de couteau pointu" is the usual home phrase, but the source says "sharp". If you want it exact: "pas de couteau tranchant".
+- Description: "et les signaux d'alerte" is vaguer than the source ("the signs that it isn't about the screen"). Could be: "et quand ce n'est pas l'écran" (check 160 characters).
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             | written |                  | writer-3c  | 2026-12-11 |
-| Sources            | pass    | 7a10234df2e44620 | sources-ce | 2026-12-11 |
-| Quality and safety | pass    | 7a10234df2e44620 | safety-ce  | 2026-12-11 |
-| Second safety      | pass    | 7a10234df2e44620 | safety2-a  | 2026-12-11 |
-| Advisor            | pass    | 7a10234df2e44620 | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written |                  | writer-3c       | 2026-12-11 |
+| Sources            | pass    | 7a10234df2e44620 | sources-ce      | 2026-12-11 |
+| Quality and safety | pass    | 7a10234df2e44620 | safety-ce       | 2026-12-11 |
+| Second safety      | pass    | 7a10234df2e44620 | safety2-a       | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-4 | 2026-12-11 |
+| Language fr        | pass    | 9343e451d379ec0d | language-fr-4   | 2026-12-11 |
+| Advisor            | pass    | 7a10234df2e44620 | advisor         | 2026-12-11 |
