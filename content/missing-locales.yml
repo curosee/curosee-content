@@ -17,10 +17,10 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   bedtime-by-age:
-    locales: [es, ar, fa]
+    locales: [es, fa]
     reason: due 2027-01-01
   bedtime-routine-chart:
-    locales: [es, ar, fa]
+    locales: [es, fa]
     reason: due 2026-12-25
   block-adult-sites-home-router:
     locales: [fr, es, fa]
@@ -59,7 +59,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   dopamine-and-screens:
-    locales: [ar, fa]
+    locales: [fa]
     reason: due 2026-12-25
   explain-ai-to-a-child:
     locales: [fr, es, ar, fa]
@@ -83,7 +83,7 @@ articles:
     locales: [fr, fa]
     reason: due 2026-12-25
   how-long-screen-detox-takes:
-    locales: [es, ar, fa]
+    locales: [es, fa]
     reason: due 2026-12-25
   how-many-hours-of-video-games:
     locales: [fr, es, ar, fa]
@@ -122,7 +122,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   phones-out-of-the-bedroom:
-    locales: [es, ar, fa]
+    locales: [es, fa]
     reason: due 2026-12-25
   phones-without-internet-for-kids:
     locales: [es, ar, fa]
@@ -149,7 +149,7 @@ articles:
     locales: [fr, es, fa]
     reason: due 2026-12-25
   screens-before-school:
-    locales: [es, ar, fa]
+    locales: [es, fa]
     reason: due 2026-12-25
   set-up-childs-new-phone:
     locales: [fr, es, ar, fa]

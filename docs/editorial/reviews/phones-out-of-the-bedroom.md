@@ -86,6 +86,19 @@ Problems: None blocking. Optional:
 - Table: "le groupe attend le matin": "la conversation de groupe attend le matin" is clearer.
 - Description: "Décidez du changement en journée" loses "agree". Write: "Mettez-vous d'accord en journée" (check 160 characters).
 
+### Language ar (language-ar-3, round 1)
+
+1. Tool name. "اكتبوا ذلك في [خطتنا الإعلامية العائلية](/tools/media-plan) واطبعوها." The link goes to the tool, whose title on the site (messages/ar.json toolsPage.tools.mediaPlan.title, toolMediaPlan.meta.title) is "خطة الإعلام العائلية". Correction: "اكتبوا ذلك في أداة [خطة الإعلام العائلية](/tools/media-plan) واطبعوا الخطة." (For the advisor: the glossary term is "خطة إعلامية عائلية" and the UI is not aligned with it; the link follows the UI.)
+
+Safety all there: knock tonight if crying or scared; don't wait for the morning if frightened; stay with them, thank them, not your fault, how are you coping; both help-wording.md sentences; never punish; same day, keep, block a stranger rather than delete, don't block someone you may know yet, don't pay or send, don't contact; no open/screenshot/copy/forward/show, school included; names, dates, threats. "اطلبوا المشورة من الشرطة" still sends the parent to the police; another trusted adult or a helpline offered. No secret tracking. Numbers (155, 13 to 16, three weeks, June 2020, 684, six in ten, an hour) and footnotes match. sourceHash aac7eebecc7e03bc; title 51 characters.
+
+Optional: "فلا تحظروه بعد" → "فلا تحظروه الآن" ("بعد" can be read as "afterwards").
+Optional: "واطلبوا المشورة من الشرطة" → "وتواصلوا مع الشرطة" (more direct; meaning is already kept).
+
+### Language ar (language-ar-3, round 2)
+
+None. Fixed as given (08c2993): "أداة [خطة الإعلام العائلية](/tools/media-plan) واطبعوا الخطة", the tool's site title. Optional "فلا تحظروه الآن" and "وتواصلوا مع الشرطة" applied; the police step is now more direct, every other safety step unchanged.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -96,4 +109,6 @@ Problems: None blocking. Optional:
 | Second safety      | pass    | deb0deb133e3adbe | safety2-d       | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-4 | 2026-12-11 |
 | Language fr        | pass    | bd3804eaddce1c5f | language-fr-4   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
+| Language ar        | pass    | 839eb79ac317174f | language-ar-3   | 2026-12-11 |
 | Advisor            | pass    | deb0deb133e3adbe | advisor         | 2026-12-11 |

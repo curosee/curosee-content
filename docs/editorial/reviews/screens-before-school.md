@@ -63,6 +63,17 @@
 - Translator fr, polish (2026-12-11): applied the language checker's optional suggestions: "Tenez-vous-en au plan"; "notre guide du planning des écrans de la semaine"; "« Est-ce que la télé pourrait rester éteinte... ? »" (the second sentence was already there); "suit la file » jusque dehors"; "Promettre le dessin animé une fois l'enfant habillé ramène cette bataille à la même porte"; "à condition de noter comment".
 - Language fr, polish re-check (language-fr-2, 2026-12-11): checked the six polish changes against the English: 7 h 30 and 8 h unchanged, "Promettre le dessin animé une fois l'enfant habillé" keeps "cartoon as the prize" meaning, "à condition de noter comment", "guide du planning des écrans de la semaine", the grandparent request, "Tenez-vous-en au plan", "jusque dehors" for "out of the door"; no safety line touched; U+00A0 correct. Pass.
 
+### Language ar (language-ar-3, round 1)
+
+None. Facts: 167 children aged 3½ to 6½ against 109, 44% against 22%, "a link, not proof"; 60 four-year-olds, 9 minutes, only 4-year-olds, dip length unknown; "neither study shows" kept. Safety: under 3 nothing small enough to swallow, chunky crayons only, within arm's reach; never a sticker for "no screen", never screen time as the prize; speech therapist or doctor soon; worry and bullying signs, ask gently, teacher and doctor. Tool link text is the site's "مخطط وقت الشاشة للعائلة". sourceHash 32a2a99e2c1d1545; title 58 characters.
+
+Optional: "أوشك على الانتهاء!" → "أوشك أن ينتهي!" (the cartoon is nearly over, not the child).
+Optional: "جدول الملصقات لأربعة عشر يومًا" → "جدول الملصقات: 14 يومًا" (the printable's title on the site).
+
+### Language ar (language-ar-3, round 2)
+
+None. Optional wordings applied (517a043): "أوشك أن ينتهي!" and "جدول الملصقات: 14 يومًا" (the printable's site title). Nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -72,4 +83,6 @@
 | Quality and safety | pass    | f91074c5312a558f | safety-ce         | 2026-12-11 |
 | Translator fr      | written |                  | translator-polish | 2026-12-11 |
 | Language fr        | pass    | 597b910108aecf1f | language-fr-2     | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-4   | 2026-12-11 |
+| Language ar        | pass    | 414c5e123956e00a | language-ar-3     | 2026-12-11 |
 | Advisor            | pass    | f91074c5312a558f | advisor           | 2026-12-11 |

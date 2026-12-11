@@ -105,6 +105,20 @@ Problems: None blocking. Optional:
 - "À notre avis, à un enfant qui vient d'entrer dans une colonne conviennent ses heures les plus tôt, et à celui qui va la quitter, les plus tardives." The inversion is heavy. Write: "À notre avis, un enfant qui vient d'entrer dans une colonne a besoin de ses heures les plus tôt, et celui qui va la quitter, des plus tardives."
 - "décale d'une heure plus tard la colonne": "décale la colonne des 3 à 5 ans d'une heure plus tard" reads more easily.
 
+### Language ar (language-ar-3, round 1)
+
+1. Unclear instruction. "إن كان الاستيقاظ أبعد من ذلك، فأضيفوا الفارق نفسه إلى موعد الليل." "أبعد" is a distance word: a parent whose child wakes before 6:00 can read it as "outside the table" and add the gap the wrong way. The source means: for a later wake-up, move bedtime later by the same amount. Correction: "وإن كان طفلكم يستيقظ بعد 7:30، فأخّروا موعد النوم بالفارق نفسه."
+2. Heading that doesn't mean anything. "## من موعد نوم الليلة إلى الموعد العريض" ("the wide time"). Correction: "## من موعد نوم الليلة إلى الموعد المكتوب بخط عريض".
+
+Everything else matches: all 48 table times and ranges, the hour bands (AASM 2016, WHO 2019 for 1 to 4), nine in ten and half for naps, four days, fifteen minutes, within an hour, up to two hours later, 29,287 children (written 29287), twelve Asian and five English-speaking. Help: the breathing sentence plus both help-wording.md sentences, in order; doctor list complete. Printable link text is the site's "جدول روتين النوم الفارغ", chart labels "إطفاء الأنوار" and "ملابس النوم" as printed, tool "النوم والشاشات". sourceHash 803abd0943e3284a; title 45 characters.
+
+Optional: "في أيام المدرسة، نُطعم الأطفال أولًا" → "وفي أيام المدرسة، نقترح أن تُطعموا الأطفال أولًا" (the source is our suggestion, "we'd").
+Optional: "واذهبوا قريبًا أيضًا" → "وراجعوا الطبيب قريبًا أيضًا" (says where to go).
+
+### Language ar (language-ar-3, round 2)
+
+None. Fixed as given (30cf78e): "وإن كان طفلكم يستيقظ بعد 7:30، فأخّروا موعد النوم بالفارق نفسه." and the heading "إلى الموعد المكتوب بخط عريض". Optional "نقترح أن تُطعموا" and "وراجعوا الطبيب قريبًا" applied. Table, help and doctor sentences unchanged.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -114,4 +128,6 @@ Problems: None blocking. Optional:
 | Quality and safety | pass    | 2453610759797052 | safety-6        | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-4 | 2026-12-11 |
 | Language fr        | pass    | 80a55faccb904cd7 | language-fr-4   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
+| Language ar        | pass    | 9510b89365bcd22c | language-ar-3   | 2026-12-11 |
 | Advisor            | pass    | 2453610759797052 | advisor         | 2026-12-11 |

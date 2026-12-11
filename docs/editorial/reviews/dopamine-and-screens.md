@@ -89,6 +89,18 @@ Problems: None blocking. Optional:
 - "la prochaine vidéo, qui sera peut-être la drôle" is a little stiff. Could be: "la prochaine vidéo, qui sera peut-être celle qui fait rire".
 - Table header "Ce que montrent les preuves": "Ce que montrent les études" sounds more natural.
 
+### Language ar (language-ar-3, round 1)
+
+1. Meaning reversed. "ففي أثناء الاستراحة، لا تتلقّى العادة مكافأة فحسب. لكنها لا تُمحى، وتغييرها يتطلّب تعلّمًا جديدًا، وهذا يستغرق وقتًا." "لا ... فحسب" reads as "the habit doesn't merely get a reward". The source says the habit simply isn't being rewarded, and hasn't been unlearned. Correction: "ففي أثناء الاستراحة، كل ما يحدث أن العادة لا تتلقّى مكافأة. فهي لم تُمحَ، وتغييرها يتطلّب تعلّمًا جديدًا، وهذا يستغرق وقتًا."
+
+Everything else matches: eight men aged 36 to 46, 1998, seven volunteers, 154 fourteen-year-olds, 50-50 as "خمسين في المئة", the 1990s; the supplement and medicine sentences keep "ask your doctor" and "don't stop or change it without their doctor". Course link text is the site title "لماذا طفلي ملتصق بتلك الشاشة؟". sourceHash 327bcd88a1cdb076; title 39 characters.
+
+Optional: "الأمفيتامين، وهو مخدّر منشّط" → "الأمفيتامين، وهو عقار منشّط" ("مخدّر" suggests a narcotic or anaesthetic; amphetamine is a stimulant).
+
+### Language ar (language-ar-3, round 2)
+
+None. Fixed as given (909f0fd): "كل ما يحدث أن العادة لا تتلقّى مكافأة. فهي لم تُمحَ، ..." now says the habit simply isn't rewarded and hasn't been unlearned. Optional "عقار منشّط" applied. Nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -100,4 +112,6 @@ Problems: None blocking. Optional:
 | Language es        | pass    | a7fbb5beac66ed1b | language-es-2     | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-4   | 2026-12-11 |
 | Language fr        | pass    | 2686f6a730df6563 | language-fr-4     | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-4   | 2026-12-11 |
+| Language ar        | pass    | 38510f51633c969c | language-ar-3     | 2026-12-11 |
 | Advisor            | pass    | 6fa2bbc9482037ba | advisor           | 2026-12-11 |

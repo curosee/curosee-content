@@ -65,6 +65,16 @@ Problems: None blocking. Optional:
 - "Une coche est une carte de la soirée, pas un prix": "pas une récompense" sounds more natural.
 - Description drops "not you" ("le tableau dit la suite"). Could be: "et c'est le tableau, pas vous, qui dit la suite" if it fits in 160.
 
+### Language ar (language-ar-3, round 1)
+
+1. Number weakened. "ونام الأطفال الذين لديهم روتين ليلي أكثر بساعة من الذين لم يكن لديهم روتين قط." says "an hour more"; the source says "more than an hour longer". Correction: "وزاد نوم الأطفال الذين لديهم روتين ليلي بأكثر من ساعة على نوم الذين لم يكن لديهم روتين قط."
+
+Everything else matches: 10,085 mothers (written 10085), under six, 14 countries and regions, NHS 30 minutes and 30 to 60 minutes, CAF 30 minutes at most, Johnson & Johnson sponsorship, "a link and not proof". Safety: under 3 no stickers (mouths), stay beside a young child in the bath the whole time, never take a tick back or the story away, night terrors after 12 or new after 5, breathing → emergency number now. The six step labels are the printed chart's. sourceHash a261e4e474fd8d72; title 43 characters.
+
+### Language ar (language-ar-3, round 2)
+
+None. Fixed as given (2cd7d7d): "وزاد نوم ... بأكثر من ساعة على نوم ..." keeps "more than an hour". Nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -74,4 +84,6 @@ Problems: None blocking. Optional:
 | Quality and safety | pass    | a407a6c82d5532a0 | safety-df       | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-4 | 2026-12-11 |
 | Language fr        | pass    | db4a99579673b88c | language-fr-4   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
+| Language ar        | pass    | 5977c190ae9ca1cd | language-ar-3   | 2026-12-11 |
 | Advisor            | pass    | a407a6c82d5532a0 | advisor         | 2026-12-11 |

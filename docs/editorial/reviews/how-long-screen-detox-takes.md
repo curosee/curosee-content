@@ -87,6 +87,17 @@ Problems: None blocking. Optional:
 - Step 2: "pas de couteau pointu" is the usual home phrase, but the source says "sharp". If you want it exact: "pas de couteau tranchant".
 - Description: "et les signaux d'alerte" is vaguer than the source ("the signs that it isn't about the screen"). Could be: "et quand ce n'est pas l'écran" (check 160 characters).
 
+### Language ar (language-ar-3, round 1)
+
+None. Safety: the panic paragraph keeps "tonight", "sit with them", "never punish" and "don't open, copy or send"; the blackmail paragraph keeps stay with them, not your fault, don't pay, reply or send, don't contact even if known, block and report, delete nothing, no screenshot/copy/forward, not to the school, and "اطلبوا المشورة من خط مساعدة أو من الشرطة اليوم" still sends the parent to a helpline or the police, today. Both help-wording.md sentences word for word, then the plain question. Grapes in quarters lengthways, seated, adult there; no stove, oven or sharp knife. Every number, link and footnote matches; sourceHash 61158755eee38b1a; title 59 characters. "التوق إليها" for "craving" is right: the UK study measured craving for the phone.
+
+Optional: "مزاج منخفض أو ضعف في الأكل أو نوم سيئ، لا يتحسّن" → "حزن أو ضيق، أو قلّة في الأكل، أو نوم سيئ، لا يزول" ("مزاج منخفض" reads translated).
+Optional: "إنه اليوم الثاني من العطلة" drops "Sunday"; fine as an adaptation (the weekend differs by country), no change needed.
+
+### Language ar (language-ar-3, round 2)
+
+None. Only the optional table cell changed, as given (d40d18a): "حزن أو ضيق، أو قلّة في الأكل، أو نوم سيئ، لا يزول". Nothing else in the file moved; sourceHash unchanged.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -97,4 +108,6 @@ Problems: None blocking. Optional:
 | Second safety      | pass    | 7a10234df2e44620 | safety2-a       | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-4 | 2026-12-11 |
 | Language fr        | pass    | 9343e451d379ec0d | language-fr-4   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
+| Language ar        | pass    | 0383ab039db98475 | language-ar-3   | 2026-12-11 |
 | Advisor            | pass    | 7a10234df2e44620 | advisor         | 2026-12-11 |
