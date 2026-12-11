@@ -4,6 +4,9 @@ articles:
   age-checks-and-face-scans:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
+  ai-for-homework:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   ai-toys-for-children:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
@@ -58,6 +61,9 @@ articles:
   dopamine-and-screens:
     locales: [fr, ar, fa]
     reason: due 2026-12-25
+  explain-ai-to-a-child:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   family-digital-detox-plan:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
@@ -84,6 +90,9 @@ articles:
     reason: due 2026-12-25
   iphone-screen-time-for-kids:
     locales: [es, ar, fa]
+    reason: due 2026-12-25
+  is-chatgpt-safe-for-kids:
+    locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   is-roblox-safe:
     locales: [fr, es, ar, fa]
