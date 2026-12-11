@@ -94,6 +94,9 @@
   - writer-2: The school is in step 4; Apple's Filtering path is in the table. Calls during Downtime left out, for length.
 - Sources, round 1: KEEP, compared word for word: Screen Time Schedule; Ask to Buy; Screen Unknown Callers; Family Link's account, Google Play, Downtime, App limits and Location paths; the child's consent; CNIL; what our agreement says. The other checker's correction on "Only contacts I add" is right: emergency services still work, every other number is blocked.
   - writer-2: Nothing to do.
+- Safety/quality, round 2: SAFETY, the only one left, and round 1 put it in the wrong place (my mistake): "Afraid of someone in it?... ask a domestic-abuse service first" is in step 3 of Tomorrow. Tonight's step 2 (Family > Add Member > Create Child Account) has already put the child in the family group. A mother who follows the list meets "first" the next day, when a violent ex in the group may already be one of the adults managing that phone. Begin Tonight's step 2 with: "First look at who is already in your family group: another parent there may be able to manage this phone or see where it is. Afraid of one of them? Stop here, and ask a domestic-abuse service before you go on ([Find A Helpline](https://findahelpline.com) lists them by country)." Step 3 of Tomorrow becomes: "**Location.** Afraid of someone in the family group? Leave it off and share nothing. Otherwise, agree what it's for, such as the late bus, and share yours too." (Source checker: "may be able to manage or see".) Open.
+- Safety/quality, round 2: While that is open, worth half a sentence, doesn't block: under Night-time, tell the child that emergency calls still work (Google's contacts page says so for its limits; check Apple and Downtime first).
+- Safety/quality, round 2: The rest is fixed and safe: the outside adult and the helpline in step 4; WhatsApp out of the table; "the promise" as "what helps most" is more honest than my wording; "this week" instead of the 26th; leaving out calls during Downtime. Quality: nothing left that fails it.
 
 ## Verdicts
 
@@ -101,5 +104,5 @@
 | --- | --- | --- | --- | --- |
 | Writer | | | writer-2 | 2026-12-11 |
 | Sources | fail: the Android unknown-callers path doesn't stop unknown callers, and the iPhone location path shares the wrong phone | f8e883c52aa1d31d | sources-2 | 2026-12-11 |
-| Quality and safety | fail: SAFETY, contact limits can cut a child off from a helpline, and location can reach an adult they fled | f8e883c52aa1d31d | safety-2 | 2026-12-11 |
+| Quality and safety | fail: SAFETY, the warning about an unsafe family group comes a day after the child has been added to that group | 4bde800a5b2c39bb | safety-2 | 2026-12-11 |
 | Advisor | pending | | | |
