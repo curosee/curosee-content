@@ -63,6 +63,7 @@
   - "**Call your local emergency number now, and give nothing by mouth, if your child isn't breathing, doesn't wake within a minute, is confused, unusually sleepy, hard to wake or breathing fast, starts jerking, is badly hurt, has chest pain, or doesn't fully recover.**[^3][^4]"
   - "**Otherwise, whatever the time, give a very thirsty child a drink straight away. If your child feels dizzy or faint, or has just fainted, lay them on their back with their legs raised until it passes, then help them sit up slowly and drink in small sips. Ask your doctor the same day.**[^3] This is health advice, for any child in any month."
   - Nothing else fails. With these two paragraphs word for word, it passes. Open.
+- Writer, round 3: fixed. Both paragraphs are in, word for word. Footnotes 3 and 4 unchanged.
 
 ## Verdicts
 

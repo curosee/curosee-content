@@ -93,7 +93,9 @@ For school nights, the Saudi Ministry of Health advises 9 to 12 hours of sleep a
 
 ## When to get help
 
-**Whatever the time, give a very thirsty child a drink straight away. If your child feels dizzy or faint, or has just fainted, lay them on their back with their legs raised until it passes, then help them sit up slowly and drink in small sips. Ask your doctor the same day.**[^3] If they don't wake within a minute, or are confused, unusually sleepy, hard to wake or breathing fast, give nothing by mouth and call your local emergency number now.[^4] Do the same if they start jerking, get hurt, have chest pain, or don't fully recover.[^3] This is health advice, for any child in any month.
+**Call your local emergency number now, and give nothing by mouth, if your child isn't breathing, doesn't wake within a minute, is confused, unusually sleepy, hard to wake or breathing fast, starts jerking, is badly hurt, has chest pain, or doesn't fully recover.**[^3][^4]
+
+**Otherwise, whatever the time, give a very thirsty child a drink straight away. If your child feels dizzy or faint, or has just fainted, lay them on their back with their legs raised until it passes, then help them sit up slowly and drink in small sips. Ask your doctor the same day.**[^3] This is health advice, for any child in any month.
 
 A child who still won't eat or drink when the table is laid needs a doctor the same day. If your child is ill or takes medicine, ask your doctor before Ramadan; don't change a dose or its time yourself.
 
