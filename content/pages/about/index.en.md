@@ -7,7 +7,7 @@ sourceLocale: en
 translation:
   status: source
 draft: true
-draftReason: "About page with the founder's note, needs the owner's review before publication (AGENTS.md); then translate and set draft to false in every locale"
+draftReason: "Approved by the owner on 2026-12-11; set to false once fr, es, ar and fa carry the founder's note"
 legacy:
   wpId: 147
   wpUrl: https://cms.curosee.com/about/
@@ -46,7 +46,7 @@ Everything is free, in English, French, Spanish, Arabic and Persian.
 
 - **We start from evidence.** We rely on published research and on the advice of public health and children's health organizations, such as the World Health Organization. When they disagree, we say so.
 - **We are open about AI.** Unless we say otherwise, our articles are written, checked and translated by specialized AI agents, following written rules on sources, safety and tone. They can still make mistakes. If you spot one, please [tell us](/contact).
-- **We know our limits.** CuroSee gives general information. It does not replace a doctor or a therapist. If you or someone close to you needs help now, see our [help page](/help).
+- **We know our limits.** CuroSee gives general information. It does not replace a doctor or a therapist. If someone is in immediate danger, call your local emergency number now. Look for a free helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go to a doctor, a hospital or an adult you trust.
 - **We respect your privacy.** No ads, and we don't sell your data. An account is optional and only needs an email address. Read our [privacy policy](/privacy).
 
 ## Say hello
