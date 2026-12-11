@@ -25,7 +25,7 @@ En Ille-et-Vilaine, des chercheurs ont comparé 167 enfants de 3 ans et demi à 
 
 Dans une expérience américaine, 60 enfants de 4 ans ont regardé pendant 9 minutes un dessin animé au rythme rapide ou un dessin animé éducatif, ou bien ont dessiné. Juste après, le groupe du dessin animé rapide a moins bien réussi des jeux qui testent la maîtrise de soi et la mémoire. Seuls des enfants de 4 ans ont été testés, et les auteurs ne savent pas combien de temps dure cette baisse.[^3]
 
-Aucune de ces deux études ne montre qu'un dessin animé au petit-déjeuner fait du mal à votre enfant. Notre raison est pratique. Un écran allumé à 7 h 30 doit s'éteindre à 8 h, à la porte d'entrée, quand tout le monde est pressé. Un dessin animé en récompense une fois habillé déplace cette bataille à la même porte, et apprend aux enfants à tout faire à la va-vite. Le week-end peut se passer autrement, à condition d'écrire comment.
+Aucune de ces deux études ne montre qu'un dessin animé au petit-déjeuner fait du mal à votre enfant. Notre raison est pratique. Un écran allumé à 7 h 30 doit s'éteindre à 8 h, à la porte d'entrée, quand tout le monde est pressé. Promettre le dessin animé une fois l'enfant habillé ramène cette bataille à la même porte, et apprend aux enfants à tout faire à la va-vite. Le week-end peut se passer autrement, à condition de noter comment.
 
 ## Six étapes, dès la veille au soir
 
@@ -33,14 +33,14 @@ Aucune de ces deux études ne montre qu'un dessin animé au petit-déjeuner fait
 2. **Couchez la télécommande et la tablette.** Dans un tiroir ou sur une étagère en hauteur, hors de vue. Dites : « Les jours d'école, la tablette dort dans le tiroir. Elle sort après l'école. »
 3. **Donnez à votre enfant une tâche à la place du dessin animé.** De 3 à 5 ans, s'habiller seul, avec les vêtements posés dans l'ordre. De 6 à 10 ans, les dents, l'assiette dans l'évier, puis la file des chaussures ci-dessous. Dites : « C'est toi qui t'occupes de t'habiller. Appelle-moi quand tu as fini. »
 4. **Rangez aussi votre téléphone.** Sur le chargeur ou dans votre sac jusqu'à ce que la porte se referme. Dites : « Mon téléphone dort aussi jusqu'à ce qu'on soit partis. » Lisez une fois les messages de l'école ou du groupe de parents, s'il le faut, puis reposez le téléphone.
-5. **Planifiez la semaine une seule fois.** Marquez les matins d'école « Sans écran » dans notre [Planning familial](/tools/family-scheduler) et imprimez la semaine ; notre planning des écrans de la semaine montre comment.
+5. **Planifiez la semaine une seule fois.** Marquez les matins d'école « Sans écran » dans notre [Planning familial](/tools/family-scheduler) et imprimez la semaine ; notre guide du planning des écrans de la semaine montre comment.
 6. **Comptez les soirs, pas les matins.** Sur un [tableau à gommettes de 14 jours](/print/sticker-chart-14), votre enfant reçoit une gommette pour chaque soir où la file des chaussures était prête. Repliez le titre : ici, le tableau compte les files de chaussures. Jamais de gommette pour « pas d'écran », et jamais de temps d'écran en récompense. [Notre guide des tableaux de récompenses](/articles/reward-charts-that-work) explique comment faire.
 
 ## Le lève-tôt de 5 h 30, la télé de mamie et trois matins grognons
 
 - **Un petit est debout à 5 h 30.** Gardez une boîte d'objets calmes réservée aux matins très tôt : des livres cartonnés, un puzzle à grosses pièces, des crayons. Avant 3 ans, rien d'assez petit pour être avalé, seulement de gros crayons, et vous restez à portée de bras. Si c'est la fatigue qui pèse sur les matins, [l'heure du coucher selon l'âge](/articles/bedtime-by-age) vous aide à compter à rebours depuis l'heure du réveil.
-- **Un grand-parent s'occupe des matins, télé allumée.** Demandez une seule chose : « La télé pourrait-elle rester éteinte jusqu'à ce qu'ils partent à l'école ? Les matins se passent mieux pour nous comme ça. » Confiez-lui aussi la file des chaussures.
-- **Les trois premiers matins sont grognons.** Tenez le plan et répétez la même phrase à chaque fois. Pour les écrans du week-end, [éteindre sans crise](/articles/screen-time-tantrums) donne les mots.
+- **Un grand-parent s'occupe des matins, télé allumée.** Demandez une seule chose : « Est-ce que la télé pourrait rester éteinte jusqu'à ce qu'ils partent à l'école ? Les matins se passent mieux pour nous comme ça. » Confiez-lui aussi la file des chaussures.
+- **Les trois premiers matins sont grognons.** Tenez-vous-en au plan et répétez la même phrase à chaque fois. Pour les écrans du week-end, [éteindre sans crise](/articles/screen-time-tantrums) donne les mots.
 
 ## À essayer hors écran
 
@@ -48,7 +48,7 @@ Aucune de ces deux études ne montre qu'un dessin animé au petit-déjeuner fait
 
 1. Le soir, votre enfant aligne ses chaussures, son manteau et son cartable près de la porte d'entrée, dans l'ordre où il les met.
 2. Demandez : « La file est prête ? » Votre enfant vérifie et répond oui.
-3. Le matin, votre enfant « suit la file » jusqu'à la porte, et vous suivez votre enfant.
+3. Le matin, votre enfant « suit la file » jusque dehors, et vous suivez votre enfant.
 
 ## Quand demander de l'aide
 
