@@ -61,6 +61,16 @@ Problems: None blocking. Optional:
 - "Ceux qui jouaient le plus aux jeux vidéo ont vu leurs scores d'intelligence augmenter un peu" says "the most", the source says "more" (a trend, not the top group). Write: "Ceux qui jouaient davantage aux jeux vidéo ont vu leurs scores d'intelligence augmenter un peu".
 - "un moins bon contrôle de soi": "une moins bonne maîtrise de soi" is the more usual French.
 
+### Language es (language-es-4, round 1)
+
+Pass. Safety compared word by word: "no hay nada que tratar"; doctor or school if concentration, sleep, mood or grades drop and stay down for weeks; doctor soon for lost skills; both help-wording.md sentences word for word; disclaimer. Facts: Oxford University Press, 2024, the quoted definition with "supuesto", 230 %, 2023 to 2024, Thoreau 1854 _Walden_, generación Z and Alfa, Griffith 2025, 71 estudios, 98 299 personas, moderate links with attention and self-control, weaker with mental health and strongest for stress and anxiety, no link with body image or self-esteem, snapshots, self-estimates, Asia, both directions; Sweden and the Netherlands, 9855 niños de 9 a 10 años, two years, gaming small rise, social media no difference, video rise that faded; course «Tu teléfono no es tu jefe» with the first module free, every link and footnotes 1-4 match. The gloss «podredumbre cerebral» helps and adds no fact. Frontmatter: sourceHash a92f4990da643855 matches, status machine, title 48 characters, description 155. Language: reads as written in Spanish; ¿ « » correct.
+
+- Optional: "pregúntale por su propio deslizar" sounds translated: "pregúntale por el rato que pasa deslizando en el móvil".
+
+### Language es (language-es-4, round 2)
+
+Pass. "pregúntale por el rato que pasa deslizando en el móvil" applied; nothing else changed. sourceHash a92f4990da643855, machine, title 48.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -72,4 +82,6 @@ Problems: None blocking. Optional:
 | Language ar        | pass                                        | 820338eea8c91ca5 | language-ar-1   | 2026-12-11 |
 | Translator fr      | written                                     |                  | translator-fr-4 | 2026-12-11 |
 | Language fr        | pass                                        | c1c2c5fd765392da | language-fr-4   | 2026-12-11 |
+| Translator es      | written                                     |                  | translator-es-4 | 2026-12-11 |
+| Language es        | pass                                        | 11d02fcbeb263eac | language-es-4   | 2026-12-11 |
 | Advisor            | pass                                        | a5449cb84a9cafaf | advisor         | 2026-12-11 |

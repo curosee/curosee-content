@@ -80,6 +80,33 @@ Pass. Safety compared word by word: objects too big for the mouth with no cuerda
 - Optional (neutral Spanish, leísmo): "al borde de gritar o de zarandearle" → "al borde de gritar o de zarandearlo".
 - Optional (neutral Spanish): "un táper de plástico" → "un recipiente de plástico"; "con el peque" → "con el niño".
 
+### Language fr (language-fr-3, round 1)
+
+Safety: objects too big for the mouth, no strings, cords or batteries; the pot "bien loin de la cuisinière, des casseroles chaudes et des boissons chaudes"; the phone out of sight and not on a high shelf; swap rather than pull; nothing to punish; "mettez-le dans un endroit sûr ... sortez quelques minutes. Ne secouez jamais un enfant. Appelez quelqu'un." all kept. The four warning signs and the CDC milestone (« au moins trois mots, sans compter « maman » ou « papa » ») match. The help sentence matches help-wording.md word for word. Facts: 20 months, 893 children, 22 %, 16 minutes, the half hour, UK 2026 guidance (no screens under 2 except shared family activities), "influence fortement" and "très peu susceptible d'être nocif", footnotes [^1]-[^5] and every link in place. Course link text is the French site title. sourceHash beef7fd16149e61d = source, status machine, title 56, description 154. U+00A0 typography correct.
+
+Ruling on "higher odds" → « un risque plus élevé »: accepted, as in do-screens-cause-autism. French has no everyday word for odds ("cote" reads as betting), « risque » is how French health writing renders an odds ratio for parents, and the sentence gives no number, so nothing is overstated.
+
+Problems: None blocking. Optional:
+
+- "Consultez bientôt votre médecin ou la PMI si votre enfant :". The source's "health visitor" is a general pointer, not a UK-attributed claim, so naming the French counterpart is an allowed adaptation, but the PMI exists only in France and the fr page is read in Belgium, Switzerland, Quebec and Africa too; "bientôt" is also weaker than "soon" reads. Write « Consultez sans tarder un médecin ou un professionnel de la petite enfance (en France, la PMI) si votre enfant : ».
+- « Si ses cris vous mènent au bord de hurler ou de secouer votre enfant » is stiff. Write « Si ses cris vous poussent à bout, au point de vouloir crier ou secouer votre enfant ». Keep the rest of the paragraph as it is.
+
+### Language fr (language-fr-3, round 2)
+
+Checked the diff (999a981): both optional fixes applied as written (« vous poussent à bout, au point de vouloir crier ou secouer votre enfant », with the safe place, step out, « Ne secouez jamais un enfant » and « Appelez quelqu'un » unchanged; « Consultez sans tarder un médecin ou un professionnel de la petite enfance (en France, la PMI) »). Nothing else changed; sourceHash, status, title 56, typography checked again. None.
+
+### Language fa (language-fa-2, round 1)
+
+- SAFETY (fail): table row "آشپزی": "... روی زمین، جایی که آن‌ها را می‌بینید، دور از اجاق، ماهیتابه‌های داغ و نوشیدنی‌های داغ". The source says "well away from the cooker, hot pans and hot drinks": "well" is lost, and "pans" (any pan on the hob, saucepans included) became only frying pans (ماهیتابه). Write: "یک قابلمهٔ خالی و یک قاشق چوبی روی زمین، جایی که آن‌ها را می‌بینید، کاملاً دور از اجاق، قابلمه و ماهیتابهٔ داغ و نوشیدنی‌های داغ".
+- Safety, otherwise no problem: "too big to fit in your child's mouth, with no strings, cords or batteries" all kept; phone "not on a high shelf your child will climb to reach" kept; the breaking-point paragraph keeps the cot ("تخت نوزادش"), "a room you have made safe", "چند دقیقه بیرون بروید", "هرگز کودک را تکان ندهید" and "به کسی زنگ بزنید"; "nothing to punish" kept; offline ball "too big for the mouth" and "nothing nearby that can tip" kept. The danger help-wording sentence is word for word as in help-wording.md. Health visitor as "مراقب سلامت".
+- Facts: no problem. ۲۰ ماهه، ۱۴ روزه، ۰ تا ۲ سال، هشت بازی، UK ۲۰۲۶، زیر ۲ و زیر ۵، ۸۹۳ کودک ۱۸ ماهه، ۲۲٪، ۱۶ دقیقه، نیم ساعت، ۵ دقیقه، ۱ تا ۲ و نیم سالگی: all match. Both quotes from the UK panel kept as quotes. Five headings numbered ۱-۵, table five rows, footnotes 1-5 unchanged, all links unchanged. Activity cards link "کارت‌های فعالیت" as in messages/fa.json; course link text "چرا فرزندم به آن صفحه‌نمایش چسبیده است؟" as in course-names.md. Frontmatter: sourceHash beef7fd16149e61d matches, status machine, title 55 characters, description 151.
+- Language: reads as Persian; the two spoken quotes sound like a parent. Script, digits, ZWNJ, punctuation right.
+- Optional: step 1 "یک هفته، هر بار که گوشی به دست کودک داده شد و کسی که آن را داد را بنویسید." has two "را" and reads stiffly. Clearer: "یک هفته، هر بار که گوشی به دست کودک داده شد، بنویسید چه لحظه‌ای بود و چه کسی آن را داد." Optional: "تا یک سراشیبی کوتاه بسازد" → "تا یک سراشیبی ملایم بسازد" (the source means a gentle slope).
+
+### Language fa (language-fa-2, round 2)
+
+- Fixed: the "Cooking" row now reads "کاملاً دور از اجاق، قابلمه و ماهیتابهٔ داغ و نوشیدنی‌های داغ". Optional notes also applied (step 1 rewritten, "سراشیبی ملایم"). The diff touches nothing else. None.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -92,4 +119,8 @@ Pass. Safety compared word by word: objects too big for the mouth with no cuerda
 | Language ar        | pass                                        | 96325db491f4480a | language-ar-1   | 2026-12-11 |
 | Translator es      | written                                     |                  | translator-es-3 | 2026-12-11 |
 | Language es        | pass                                        | 91e63f39f5e31e95 | language-es-3   | 2026-12-11 |
+| Translator fr      | written                                     |                  | translator-fr-3 | 2026-12-11 |
+| Language fr        | pass                                        | e73fbd806c754d5f | language-fr-3   | 2026-12-11 |
+| Translator fa      | written                                     |                  | translator-fa-2 | 2026-12-11 |
+| Language fa        | pass                                        | 1e50f58d73691080 | language-fa-2   | 2026-12-11 |
 | Advisor            | pass                                        | bb44f3eedf411b15 | advisor         | 2026-12-11 |

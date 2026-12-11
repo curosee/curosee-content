@@ -91,6 +91,31 @@ Optional: "وتقول الكلية الملكية أن تحتفلوا بالنج
 
 None. Only the optional wordings changed, as given: "خمس دقائق أخرى" (opening and heading) and "وتنصح الكلية الملكية بأن تحتفلوا". Nothing else changed.
 
+### Language fr (language-fr-3, round 1)
+
+Safety: obstacle course « Rien qui puisse basculer, rien à escalader, pas d'escalier. Vous vérifiez le parcours avant le premier passage. »; "separate everyone and make them safe first"; « Un enfant qui devient soudain agressif est peut-être maltraité par quelqu'un : posez-lui la question, doucement, une fois le calme revenu. »; "support and understanding, not punishment", don't take the console away; the help sentence and the crisis sentence word for word as help-wording.md, with « Est-ce que tu penses à te tuer ? ». Facts: 27 studies, 1 620 and 1 249; Swedish review; NHS and Royal College advice as in the source, no hours given ("nous ne donnons pas de nombre d'heures"); footnotes [^1]-[^4] (including [^3][^4]) and every link in place. Glossary: « plan média familial ». sourceHash dbac821b7efdffda = source, status machine, title 59, description 154. U+00A0 typography correct. Reads as French.
+
+Problems: None blocking. Optional:
+
+- Offline step 1: « votre enfant dessine un parcours au sol » can read as drawing on the floor. Write « votre enfant invente un parcours au sol ».
+- « Un plan que votre enfant peut voir se souvient à votre place. » Write « Un plan que votre enfant peut voir se charge de s'en souvenir à votre place. »
+
+### Language fr (language-fr-3, round 2)
+
+Checked the diff (cae8366): « votre enfant invente un parcours » and « se charge de s'en souvenir à votre place » applied as written; the obstacle-course safety line is unchanged. Nothing else changed. None.
+
+### Language fa (language-fa-2, round 1)
+
+- SAFETY (fail): "کودکی که ناگهان پرخاشگر می‌شود، ممکن است کسی به او آسیب بزند: وقتی اوضاع آرام شد، با ملایمت بپرسید." The source says "may be being hurt by someone": the aggression may be a sign of harm happening now. "ممکن است کسی به او آسیب بزند" reads as "someone might hurt him" (later), so the warning sign is lost. Write: "کودکی که ناگهان پرخاشگر می‌شود، شاید کسی دارد به او آسیب می‌زند: وقتی اوضاع آرام شد، با ملایمت از او بپرسید."
+- Safety, otherwise no problem: "اول همه را از هم جدا کنید و در امان نگه دارید", "so angry that someone could be hurt", "نه تنبیه" (twice) and "برای این کنسول را از او نگیرید", the last hour before bed, "If evenings stay very hard, tell your child's doctor", and the obstacle course's "nothing that can tip, nothing to climb, no stairs, you check it first" all kept. Both help-wording sentences word for word, in order; the direct question «داری به خودکشی فکر می‌کنی؟» is right (see do-screens-cause-adhd for the ruling).
+- Facts: no problem. ساعت ۱۰ صبح، نه ساله، ساعت هفت، پنج دقیقه، ۲۷ پژوهش، ۱٬۶۲۰ و ۱٬۲۴۹، two or three slots، ۲۰ دقیقه، ۵ تا ۱۲ سالگی: all match. Planner name "برنامه‌ریز زمان صفحه برای خانواده" and its labels «صفحه آزاد»، «محدود»، «بدون صفحه» as in messages/fa.json; "برنامهٔ رسانه‌ای خانواده" as in messages and glossary. Footnotes 1-4 unchanged and in place, all links unchanged. Frontmatter: sourceHash dbac821b7efdffda matches, status machine, title 58 characters, description 157.
+- Language: reads as Persian; the spoken lines to the child sound right. Script, digits, ZWNJ, punctuation right.
+- Optional: "حتی اگر نیمه‌کاره باشند" says "even if half-finished"; the source means endings that went only partly well: "حتی اگر فقط تا حدی خوب پیش رفته باشند". Optional: "استفادهٔ زیاد یا سخت‌رها" → "استفادهٔ زیاد یا استفاده‌ای که دست کشیدن از آن سخت است". Optional: "عصرها از همه سخت‌تر است" / "اگر عصرها همچنان خیلی سخت ماند" → "شب‌ها", since the advice is about the hour before bed.
+
+### Language fa (language-fa-2, round 2)
+
+- Fixed: "کودکی که ناگهان پرخاشگر می‌شود، شاید کسی دارد به او آسیب می‌زند: وقتی اوضاع آرام شد، با ملایمت از او بپرسید." Optional notes also applied ("تا حدی خوب پیش رفته باشند", "استفاده‌ای که دست کشیدن از آن سخت است", "شب‌ها" twice), meaning unchanged against the source. The diff touches nothing else. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -103,4 +128,8 @@ None. Only the optional wordings changed, as given: "خمس دقائق أخرى"
 | Language es        | pass    | b85df921ab7c911c | language-es-3   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
 | Language ar        | pass    | 7d41fe2240636d0d | language-ar-2   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |
+| Language fr        | pass    | e4db65e9ef6743ed | language-fr-3   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
+| Language fa        | pass    | 6d1a952a3f406625 | language-fa-2   | 2026-12-11 |
 | Advisor            | pass    | c17fbb305c49d96a | advisor         | 2026-12-11 |

@@ -98,6 +98,16 @@ Optional: "إنه اليوم الثاني من العطلة" drops "Sunday"; fin
 
 None. Only the optional table cell changed, as given (d40d18a): "حزن أو ضيق، أو قلّة في الأكل، أو نوم سيئ، لا يزول". Nothing else in the file moved; sourceHash unchanged.
 
+### Language es (language-es-4, round 1)
+
+Pass. Safety compared word by word: the blackmail paragraph (quédate con él, no es culpa suya, cómo lo está llevando, no pagues, no respondas ni envíes nada, no contactes tú con esa persona aunque la conozcas, bloquea y denuncia pero no borres nada, real o hecha con IA, no la abras, no hagas capturas, no la copies ni la reenvíes, no se la enseñes al colegio, anota, pide ayuda hoy a una línea de ayuda o a la policía); panic (devuélveselo esta noche y siéntate con él, "Nunca castigues a un niño por contártelo", no abras, copies ni envíes ninguna imagen sexual); violence (separa a todos y ponlos a salvo primero; un niño que de repente se vuelve agresivo puede estar sufriendo daño: pregúntale); the food activity (nada de fogones, horno ni cuchillos afilados, tú a su lado, menores de cinco años sin frutos secos, semillas, palomitas ni caramelos duros, uvas a lo largo en cuartos, sentado y contigo); doctor the same day for not eating or drinking or fainting, "no esperes a que termine"; both help-wording.md sentences word for word. Direct question, flagged for language-es-3's ruling and not judged here: "Pregúntale con claridad: «¿Estás pensando en suicidarte?»" (it names dying plainly). Facts: 8 años, once veces, plan de cuatro semanas (a plan, not a measurement), Noruega 127 personas de 18 a 48 años, a weekend, both groups highest at the start, the UK one-day study ("solo cambiaron las ganas de usarlo"), Danish trial 89 families after two weeks, 14 días, all table cells, every link (tool «Reto familiar de descanso de pantallas»; #cuándo-pedir-ayuda matches the Spanish heading) and footnotes 1-5 match. Frontmatter: sourceHash 61158755eee38b1a matches, status machine, title 59 characters, seo.title 48, description 158. Language: reads as written in Spanish ("portazos", "No te has metido en ningún lío"); ¿ « » correct.
+
+- Optional (neutral Spanish): "Nada de fogones" is clear in Spain but rural in much of Latin America: "Nada de fuego ni cocina encendida".
+
+### Language es (language-es-4, round 2)
+
+Pass. "Nada de fuego, cocina encendida, horno ni cuchillos afilados" keeps every item of the safety line. «¿Estás pensando en suicidarte?» is the ruled house form. Nothing else changed; sourceHash 61158755eee38b1a, machine, title 59.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -110,4 +120,6 @@ None. Only the optional table cell changed, as given (d40d18a): "حزن أو ض�
 | Language fr        | pass    | 9343e451d379ec0d | language-fr-4   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
 | Language ar        | pass    | 0383ab039db98475 | language-ar-3   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-4 | 2026-12-11 |
+| Language es        | pass    | 33c9876e500bdcec | language-es-4   | 2026-12-11 |
 | Advisor            | pass    | 7a10234df2e44620 | advisor         | 2026-12-11 |

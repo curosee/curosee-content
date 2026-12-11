@@ -119,6 +119,19 @@ Optional: "واذهبوا قريبًا أيضًا" → "وراجعوا الطب�
 
 None. Fixed as given (30cf78e): "وإن كان طفلكم يستيقظ بعد 7:30، فأخّروا موعد النوم بالفارق نفسه." and the heading "إلى الموعد المكتوب بخط عريض". Optional "نقترح أن تُطعموا" and "وراجعوا الطبيب قريبًا" applied. Table, help and doctor sentences unchanged.
 
+### Language es (language-es-4, round 1)
+
+Pass. Every time converted to the 24-hour clock checked against the source: 21:15, 8:00, 7:00, 19:00-22:00, 20:30, all 16 table cells and their ranges, 22:30 and 19:30. Safety compared word by word: "Si a tu hijo le cuesta respirar, o alguien está en peligro inmediato" plus the rest of the danger sentence from help-wording.md, the self-harm sentence word for word, every sign for the doctor (ronca fuerte, deja de respirar un momento, agotado pese a dormir mucho, duerme mucho más de lo que dice la tabla, sigue sin calmarse tras varias semanas, adolescente que duerme mal y lleva semanas decaído), disclaimer. Facts: AASM 2016, OMS 2019 for 1 to 4, the four ranges with naps included, nueve de cada diez a los tres años y la mitad a los cuatro, one hour of nap shifts the 3-to-5 column one hour, cuatro días from the French network for 3 to 10, weekends within an hour, up to two hours later from puberty, 29 287 niños, twelve Asian countries and regions against five English-speaking ones, every link, «Luces apagadas» and pijama as on the printed chart, footnotes 1-6 match. Frontmatter: sourceHash 803abd0943e3284a matches, status machine, title 58 characters, seo.title 57, description 158. Language: reads as written in Spanish; ¿ « » correct.
+
+- Optional (recommended): "un niño al que le falta sueño puede estar cansado, gruñón o subirse por las paredes". The idiom also means "furious", which repeats "gruñón" and can hide the sign that matters, a tired child who is overactive. Plainer: "puede estar cansado, gruñón o no parar quieto".
+- Optional: "se ahoga" for "gasps" is understood; "boquea" or "le falta el aire" is closer (same in bedtime-routine-chart).
+- Optional: title "Sueño por edad y tabla" is clipped: "¿A qué hora debe acostarse mi hijo? Horas de sueño y tabla" (58 characters).
+- Optional: "da las mismas para la edad de 1 a 4 años" → "da las mismas para los niños de 1 a 4 años".
+
+### Language es (language-es-4, round 2)
+
+Pass. New title "¿A qué hora debe acostarse mi hijo? Horas de sueño y tabla" (58); "no parar quieto", "le falta el aire" and "para los niños de 1 a 4 años" applied, no sign lost. Nothing else changed; sourceHash 803abd0943e3284a, machine.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -130,4 +143,6 @@ None. Fixed as given (30cf78e): "وإن كان طفلكم يستيقظ بعد 7:
 | Language fr        | pass    | 80a55faccb904cd7 | language-fr-4   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
 | Language ar        | pass    | 9510b89365bcd22c | language-ar-3   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-4 | 2026-12-11 |
+| Language es        | pass    | fc8a0f625d2d7256 | language-es-4   | 2026-12-11 |
 | Advisor            | pass    | 2453610759797052 | advisor         | 2026-12-11 |
