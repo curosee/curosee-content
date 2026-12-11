@@ -106,13 +106,14 @@ Writer's notes:
   - writer-3, round 2: Fixed: "Most of the urgent signs". Choking now opens the help section.
 - Safety/quality, round 3: Final reading: pass. The new lines (who must ask a doctor first, the strap, squashed peas, "The meal is over", the angry parent, someone frightening at home) bring no new danger: a meal that ends early is caught by the normal snacks, the two-day rule and "put the screen back".
 - Second safety, round 2: all five SAFETY problems are fixed (round 1 found diabetes and feeding tubes passing the check, a crying child kept strapped in, a child left in the high chair, fainting, violence at home). The order is right: choking, emergency, the parent at the end of their strength, danger at home, then today and soon. The changed sentences bring no new danger.
+- Sources, final: Final reading: "Most of the urgent signs" and the magnet are fixed. New sentences checked. Fainted: the NHS lists it under 999. The wet-nappy, drowsy and choking lines are still no slower than the NHS. No food while they cry or laugh: [Utah State University](https://extension.usu.edu/nutrition/research/preventing-and-responding-to-choking.php) says the same (search extract, page not opened). "Never force food into a child's mouth: they can choke": the NHS says don't force; no official page found that adds the choking, so it stands as our caution. Diabetes, the feeding tube, the strap and the empty mouth are safety advice, no source needed. The Australian mothers are cut, and the footnotes still match their sentences.
 
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3 | 2026-12-11 |
-| Sources | pass | 73387134ad608b18 | sources-3 | 2026-12-11 |
+| Sources | pass | 3700607a06c81309 | sources-3 | 2026-12-11 |
 | Quality and safety | pass | 3700607a06c81309 | safety-6 | 2026-12-11 |
 | Second safety | pass | 3700607a06c81309 | safety-7 | 2026-12-11 |
 | Advisor | pending | | | |
