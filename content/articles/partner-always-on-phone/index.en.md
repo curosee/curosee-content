@@ -7,7 +7,7 @@ updated: "2026-12-11"
 author: curosee-team
 category: parental-education
 seo:
-  title: "Partner always on the phone? Three lines to say tonight"
+  title: "Partner always on the phone? How to bring it up"
 sourceLocale: en
 translation:
   status: source
@@ -15,11 +15,11 @@ draft: true
 draftReason: New article, being checked
 ---
 
-You're telling a story. "Mm-hm," says your partner, to the phone. What helps is one small question, asked kindly: a moment together without phones, which they are free to refuse. That is for a partner you feel safe with. If you are afraid of how yours would react, start with the next section.
+You're telling a story. "Mm-hm," says your partner, to the phone. We'd ask one small question, kindly: a moment together without phones, which they are free to refuse. That is for a partner you feel safe with. If you are afraid of how yours would react, start with the next section.
 
 ## Before you say anything
 
-If your partner reads your messages, tracks where you are, hides or forbids your phone, or keeps you from people you love, this isn't a phone problem. The same is true if you have changed what you do because you fear their reaction. It isn't your fault. Don't raise it with them. Go to [When to get help](#when-to-get-help), and read it on a phone or computer they can't see, such as a friend's or a library's. The pages you visit can be traced.[^1]
+If your partner has ever hit, hurt or threatened you or the children, reads your messages, tracks where you are, hides or forbids your phone, or keeps you from people you love, this isn't a phone problem. The same is true if you have changed what you do because you fear their reaction. It isn't your fault. Don't raise it with them. Go to [When to get help](#when-to-get-help), and read it on a phone or computer they can't see, such as a friend's or a library's. The pages you visit can be traced.[^1]
 
 ## The question, when it's safe to ask
 
@@ -40,17 +40,17 @@ For two weeks, 173 couples kept a daily record. On the days when they felt techn
 
 ## What if it's me?
 
-A team at Southampton, in England, asked 196 people, most of them women, what they did when their partner was on the phone. Mostly they let it go. Next came picking up their own, far more out of boredom than revenge.[^4] Your pencil marks will show whether you do it too.
+A team at Southampton, in England, asked 196 people, most of them women, what they did when their partner was on the phone. Mostly they let it go. Next came picking up their own, far more out of boredom than revenge.[^4] Look back at your pencil marks: how many came after theirs was already out?
 
-There is a harder side to this question. If you have searched your partner's phone, hidden it, or frightened them over it, leave this page's advice alone. That can be control, and it is yours to stop. A doctor or a [helpline](https://findahelpline.com) can help you.
+There is a harder side to this question. If you have searched your partner's phone, hidden it, or frightened them over it, leave this page's advice alone. That can be control, and it is yours to stop. A doctor or a [helpline](https://findahelpline.com) can help you. If you looked because you are afraid of them, go to [When to get help](#when-to-get-help).
 
 If it's only nerves, the first module of our course [Words That Open Doors](/courses/words-that-open-doors) is free. It helps you prepare for a hard conversation.
 
 ## When it doesn't go well
 
-- **They say no.** Leave it there. You don't need to know why.
-- **They say it's work.** Believe them.
-- **They say you're worse.** "Maybe. I'm counting."
+- **They shout, threaten you, or you feel afraid.** Stop, and don't bring it up again. Get yourself and the children away from them if you can, and call your local emergency number if you are in danger. Later, go to [When to get help](#when-to-get-help).
+- **They say no, or that it's work.** Take it as a no. You don't need to know why.
+- **They say you're worse.** Let it pass, and leave it there.
 - **They say yes, then forget.** Let that evening go by without a comment.
 - **Weeks pass and you feel alone in it.** Leave the phone out and ask, "Are you all right?" Heavy scrolling sometimes goes with feeling lonely or low.[^3] A doctor can help, and so can a couples' counsellor if you both feel safe. If your partner talks about dying or not wanting to be alive, get help today and don't leave them alone. If you are afraid of them, keep away and call your local emergency number instead.
 
@@ -59,7 +59,7 @@ If it's only nerves, the first module of our course [Words That Open Doors](/cou
 **The end of the story** (10 minutes, two grown-ups who both want to, something warm to drink)
 
 1. Sit side by side, facing a window. Your own phone stays in another room. Theirs is up to them.
-2. One of you finishes a story that was cut short this week.
+2. One of you finishes a story that was cut short this week. Good news is a fine start.
 3. The other may say only one thing: "And then?"
 4. Swap. Either of you can stop at any time.
 
@@ -67,13 +67,13 @@ In a study of 141 couples with a ten-month-old, both felt closer on the days whe
 
 ## When to get help
 
-If your partner looks at your phone, read this on one they can't see, such as a friend's or a library's.[^1]
-
-A partner who reads your messages, tracks where you are, keeps you from family or friends, or frightens you may be abusing you.[^6] We'd say the same of one who hides or forbids your phone. Don't confront them, and don't tell them you are asking for help or thinking of leaving. Plan that with a helpline. If the children are frightened or hurt, say so when you ask. You don't have to wait for an emergency.[^6]
+If your partner looks at your phone, read this, and call a helpline, on one they can't see, such as a friend's.[^1] In an emergency, call from any phone.
 
 If someone is in immediate danger, call your local emergency number now. Look for a free helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go to a doctor, a hospital or an adult you trust.
 
 If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them.
+
+A partner who hurts or threatens you, reads your messages, tracks where you are, keeps you from family or friends, or frightens you may be abusing you.[^6] We'd say the same of one who hides or forbids your phone. Don't confront them, and don't tell them you are asking for help or thinking of leaving. Plan that with a helpline. If the children are frightened or hurt, say so when you ask. You don't have to wait for an emergency.[^6]
 
 This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.
 
