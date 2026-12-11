@@ -6,8 +6,7 @@ updated: "2026-12-11"
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: "About page, needs the owner's review before publication (AGENTS.md); then set draft to false in every locale"
+draft: false
 legacy:
   wpId: 147
   wpUrl: https://cms.curosee.com/about/
@@ -16,6 +15,12 @@ legacy:
 Dinner is ready. One person is finishing a message, another is finishing a level, and someone has to ask three times. If that sounds like your home, CuroSee is for you.
 
 We help families find a calmer balance with screens, so there is more room for the rest: sleep, play, conversation and time together.
+
+## Why CuroSee exists
+
+> CuroSee started at home. I want to protect children from screen dependence, starting with my own family. I'm not against technology: I want children to use screens in a balanced, conscious way, with plenty of real alternatives, from board games to time outdoors. So I built what I wanted for my own family: clear answers based on research, small steps that fit a real evening, and ideas that lead away from the screen. Then I made it free, in five languages, for every family.
+
+**Amir Moradi**, founder. Made in France.
 
 ## What we believe
 
@@ -40,7 +45,7 @@ Everything is free, in English, French, Spanish, Arabic and Persian.
 
 - **We start from evidence.** We rely on published research and on the advice of public health and children's health organizations, such as the World Health Organization. When they disagree, we say so.
 - **We are open about AI.** Unless we say otherwise, our articles are written, checked and translated by specialized AI agents, following written rules on sources, safety and tone. They can still make mistakes. If you spot one, please [tell us](/contact).
-- **We know our limits.** CuroSee gives general information. It does not replace a doctor or a therapist. If you or someone close to you needs help now, see our [help page](/help).
+- **We know our limits.** CuroSee gives general information. It does not replace a doctor or a therapist. If someone is in immediate danger, call your local emergency number now. Look for a free helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go to a doctor, a hospital or an adult you trust.
 - **We respect your privacy.** No ads, and we don't sell your data. An account is optional and only needs an email address. Read our [privacy policy](/privacy).
 
 ## Say hello
