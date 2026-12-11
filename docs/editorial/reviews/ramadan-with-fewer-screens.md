@@ -17,10 +17,11 @@
 
 | Source | What was read | Supports |
 | --- | --- | --- |
-| [Ajel](https://ajel.sa/guide/ramadan/ramadan-date), in Arabic | page (Umm al-Qura calendar: Monday 8 February 2027; Sunday 7 if the moon is seen on the 6th) | "in 2027 Ramadan is expected around 8 February; the moon decides" |
+| [Fiqh Council of North America](https://fiqhcouncil.org/calendar/) | page (Monday 8 February 2027) | "Ramadan 2027 is expected around 8 February". [Ajel](https://ajel.sa/guide/ramadan/ramadan-date) agrees (Umm al-Qura) |
 | [Saudi Ministry of Health, نوم الطلاب](https://www.moh.gov.sa/HealthAwareness/EducationalContent/Miscellaneous/Pages/024.aspx), in Arabic | page (modified 27 Dhu al-Hijja 1447) | "9 to 12 hours of sleep at ages 6 to 12, and 8 to 10 hours for teenagers" (the page says 13 to 18) |
-| [Saudi Ministry of Health, صيام الأطفال](https://www.moh.gov.sa/awarenessplateform/SeasonalAndFestivalHealth/Educational-Content/Pages/Children-Fasting.aspx), in Arabic | page (modified 25 Sha'ban 1446) | "keep the same bedtime every day and not to stay up with the television". The page also gives advice on children fasting: left out, as the brief asks |
-| Our own sheet (`/print/sticker-chart-30`) | its template in the app | "The sheet is headed 'Our screen-free challenge'"; numbers, not dates. The 30-day sheet has no writing lines |
+| [NHS, Fainting](https://www.nhs.uk/symptoms/fainting/) | page (reviewed 17 August 2026) | "let them lie down, then help them sit up and drink"; "Ask your doctor the same day" (the page: see a GP after fainting; the same day is ours) |
+| [NHS, Dehydration](https://www.nhs.uk/conditions/dehydration/) | page (reviewed 1 May 2026) | "confused, unusually sleepy, hard to wake or breathing fast, call your local emergency number now"; small sips |
+| Our own sheet (`/print/sticker-chart-30`) | its template in the app | "It says 'One sticker for every day you try'"; our stickers don't fit its boxes; the pictures and the last line at the foot |
 
 ## Problems
 
@@ -42,6 +43,15 @@
 - Sources, round 1: NARROW, footnote 1 (the sentence stays): Ajel is a news site. Better and opened: the Fiqh Council of North America's calendar, 1 Ramadan 1448 = Monday 8 February 2027. "Fiqh Council of North America. Islamic calendar, 1448 AH (2026-27). Read 11 December 2026. https://fiqhcouncil.org/calendar/". Keep Ajel beside it in the Arabic version (Umm al-Qura, same day). Some countries may start a day earlier or later: "around" and "the moon decides" cover it. Open.
 - Sources, round 1: Checked for safety-1's new "When to get help" text: the NHS page on [dehydration](https://www.nhs.uk/conditions/dehydration/) (reviewed 1 May 2026) supports it: confused, sleepier than normal, hard to wake or many quick breaths is 999; drowsy, dizzy on standing or fast breathing is an urgent GP appointment. Use it as the footnote. "Faint" is not on it: that part is ours.
 - Sources, round 1: KEEP: 9 to 12 hours at 6 to 12, 8 to 10 for teenagers (13 to 18), footnote 2, page changed in June 2026. It gives nothing for ages 4 and 5. The link to `/articles/screens-at-the-dinner-table` is broken on this branch; the article is in `feat/content-cleanup`, and does say phones in a basket. Don't publish this one first.
+- Writer, round 1: every point above is fixed, in the text of round 2. In detail:
+  - SAFETY first aid: your wording, with one change to check: "let them lie down, then help them sit up and drink in small sips", because drinking flat on one's back is a choking risk. Footnotes: NHS Fainting (opened: lie down, some water, see a GP after any faint) and NHS Dehydration (opened). A pointer to it now stands before the list.
+  - SAFETY fasting chart: "Rename the sheet" is step 1, and says the star is for the job, never for fasting or what anyone ate.
+  - SAFETY small: moon from the ground with a grown-up, dates stoned and cut small, a surprise instead of a secret. Footnote on children's fasting removed.
+  - The kit: 30 slips in a bowl, stars drawn with a pen, the line for Eid. "Music" is gone with its sentence.
+  - The list: now bullets, with the jobs a 4-year-old can do in bold. New: Grandma's recipe, qatayef, the night guard, Eid cards, the paper chain, a grandparent's Ramadan story. Out: socks, drawer, spoons, shoebox and others.
+  - Sleep: "your first alarm, even one before dawn"; "the youngest child still up"; weekends as the Ministry says.
+  - Planner: only what it does (mark iftar and bedtime screen-free). The hour of the series is left out, for length.
+  - Description, "smile" instead of moon, the pictures at the foot, Fiqh Council (opened): done. Ajel is for the Arabic version.
 
 ## Verdicts
 
