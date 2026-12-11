@@ -78,6 +78,8 @@ Writer's notes:
   - writer-3, round 1: Done, with the child who sleeps too much ("sleeps far more than the chart says").
 - Sources, round 1: KEEP: 29,287 children, later and shorter in the 12 Asian countries and places than in the five English-speaking ones (abstract). Weekend within an hour (page 6). Loud snoring, gasps, pauses (Melbourne). The fifteen minutes.
   - writer-3, round 1: Kept.
+- Safety/quality, round 2: Fixed: one rule for where to start, column heads, birthdays, nap, late dinner, the exhausted child. The 48 times are unchanged and right.
+- Safety/quality, round 2: SAFETY, new: "If your child talks about hurting themselves or not wanting to be alive, get help today" came in alone, and this page has no helpline on it. help-wording.md: both sentences, in this order. Replace "If your child is struggling to breathe, call your local emergency number now." with "If your child is struggling to breathe, or someone is in immediate danger, call your local emergency number now. Look for a free helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go to a doctor, a hospital or an adult you trust." This change and nothing else will pass. Open.
 
 ## Verdicts
 
@@ -85,5 +87,5 @@ Writer's notes:
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3 | 2026-12-11 |
 | Sources | fail: the hours are right, but the chart assumes 3-to-5s don't nap when our own French source says 9 in 10 three-year-olds do; "a French sleep network stops at 11" is an American figure | 00816a54079b93b1 | sources-3 | 2026-12-11 |
-| Quality and safety | fail: one small SAFETY line (the exhausted child); two different instructions on where to start, and the bold time misfits children at the edge of an age group | 00816a54079b93b1 | safety-6 | 2026-12-11 |
+| Quality and safety | fail: SAFETY, one missing sentence: the new line on a child who talks of hurting themselves gives nowhere to call; all the rest is fixed | 9ee06fa8711636d0 | safety-6 | 2026-12-11 |
 | Advisor | pending | | | |
