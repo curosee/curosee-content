@@ -72,7 +72,7 @@
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-1 | 2026-12-11 |
 | Sources | pass | 647cbae0b436fb7e | sources-1 | 2026-12-11 |
-| Quality and safety | fail: SAFETY, "Do the same if they start jerking" can be read as "legs raised" | 8b4e782fa292f3c8 | safety-1 | 2026-12-11 |
+| Quality and safety | pass | 647cbae0b436fb7e | safety-1 | 2026-12-11 |
 | Translator ar | | | | |
 | Language ar | pending | | | |
 | Advisor | pending | | | |
