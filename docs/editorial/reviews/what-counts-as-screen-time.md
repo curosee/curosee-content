@@ -27,11 +27,23 @@
 
 ## Problems
 
+- Safety/quality, round 1: SAFETY, the worst: "What didn't happen because of it?" If the answer is "nothing", leave it alone." No age. A parent of an 18-month-old on a rainy Sunday reads that an hour and a half of film is fine, when WHO (2019) says none at that age and an hour at most from 2 to 4 (`screen-time.yml`). The paragraph before makes it worse: "The French commission wouldn't give families a number of hours at all", without saying that the same report advises no screens before three and very few before six. Write: "From age five, if the answer is 'nothing', leave it alone. Under five, it isn't enough: there, [the advice is about hours too](/articles/screen-time-by-age)." And: "The French commission, which advises no screens before three and very few before six, refused to give older children a number." Open.
+- Safety/quality, round 1: SAFETY, same sentence: the test sees time, not the film. A frightening video that pushes out nothing also passes. Add: "and it was a film you'd let them watch". Open.
+- Safety/quality, round 1: Quality, the biggest: the rule breaks on its own table. "For fun, and sitting still" makes the e-reader count (it doesn't) and Grandma's call count (it doesn't). In the game below, the judge will put that call, and a paper book, in "Fun, sitting still", then the family gives up reading. The description says it louder: "anything on a screen for fun". Finish the rule: "Watching or playing on a screen, for fun, sitting still. Reading and talking are something else." Use it in the first paragraph, the description, section 1 and the bowl ("Watching and playing, sitting still").
+- Safety/quality, round 1: Quality, "E-reader: It's a book." Not a reason, and a parent will read "tablet with a reading app". "No, if books are all it does. On a tablet, the next video is one tap away."
+- Safety/quality, round 1: Quality, the ending undoes the opening. "You're right" hands one parent a win to wave at the other; the end says "nobody had to win". Make both right at once: "You're right: it counts. They're right too: together is the best way to watch." That is our view, and more useful.
+- Safety/quality, round 1: Quality, first paragraph: "ask what it pushed out" means nothing when quoted alone. "ask what it replaced: sleep, play or talk".
+- Safety/quality, round 1: Quality, "for fun" stands on WHO's advice for under-fives and one country. WHO (2020) says "recreational screen time" for ages 5 to 17, and it is already in `screen-time.yml`: one half-sentence covers most readers. Homework: "It's work" is right, but add "at 10 p.m. it still takes sleep".
+- Safety/quality, round 1: Quality, calculator: it says where three things go and forgets the two in our title. "E-readers and calls: leave them out."
+- Safety/quality, round 1: Quality, tics: the two-beat reply. "The lesson, no. The game after the lesson, yes." / "Out of breath, no. Only thumbs moving, yes." / "The minutes are identical. The evenings aren't." / "It counts. And it was lovely." (The phone article has two more: "The late bus, yes. Checking every hour, no.") Keep the film; write the two table cells as sentences. "Worries about the same thing as us" puts us before the AAP: turn it round.
+- Safety/quality, round 1: Quality, for the advisor: the draft of `screen-time-by-age` answers "Do video calls count?" and "Does homework count?" in its FAQ. When this is published, cut both there and link here. Both article links are broken today (old folder names), also in `set-up-childs-new-phone`.
+- Safety/quality, round 1: Quality, keep: "everything that lights up", "five more minutes of map" (the joke survives translation), "You, scrolling next to them", "pushes out nothing but rain", the twelve-row table: it is the thing only we have. Title, format, length: fine.
+
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | | | writer-2 | 2026-12-11 |
 | Sources | pending | | | |
-| Quality and safety | pending | | | |
+| Quality and safety | fail: SAFETY, "leave it alone" is said for a child of any age; and the rule contradicts its own table | 95850162a350ac7b | safety-2 | 2026-12-11 |
 | Advisor | pending | | | |
