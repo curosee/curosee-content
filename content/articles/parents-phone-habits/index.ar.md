@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 2ca7e96239db2519
+  sourceHash: d11d58fe1c74e69c
 draft: false
 aliases:
   - /articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants

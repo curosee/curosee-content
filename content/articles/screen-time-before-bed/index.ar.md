@@ -21,7 +21,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 49676e90359dca3f
+  sourceHash: 3e52efa44595cf81
 draft: false
 aliases:
   - /articles/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant

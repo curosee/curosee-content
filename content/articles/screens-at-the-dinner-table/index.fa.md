@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: cfa96c52e7dc2551
+  sourceHash: f42d4d6d1e029941
 draft: false
 aliases:
   - /articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication

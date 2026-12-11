@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: dd1adbf9a647c7c1
+  sourceHash: ac756921aad8a41c
 draft: false
 aliases:
   - /articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage

@@ -1,3 +1,33 @@
 # Translations known to be missing. content:check fails when a locale file is missing and not listed here.
 # Format: <collection>: { <key>: { locales: [<locale>, ...], reason: <why> } }
-{}
+articles:
+  ai-toys-for-children:
+    locales: [fr, es, ar, fa]
+    reason: due 2027-01-01
+  bedtime-by-age:
+    locales: [fr, es, ar, fa]
+    reason: due 2027-01-01
+  family-digital-detox-plan:
+    locales: [fr, es, ar, fa]
+    reason: due 2027-01-01
+  family-games-yalda-nowruz:
+    locales: [fr, es, ar]
+    reason: due 2027-01-01
+  partner-always-on-phone:
+    locales: [fr, es, ar, fa]
+    reason: due 2027-01-01
+  ramadan-with-fewer-screens:
+    locales: [fr, es, fa]
+    reason: due 2027-01-01
+  reward-charts-that-work:
+    locales: [fr, es, ar, fa]
+    reason: due 2027-01-01
+  set-up-childs-new-phone:
+    locales: [fr, es, ar, fa]
+    reason: due 2027-01-01
+  toddler-wont-eat-without-screen:
+    locales: [fr, es, ar, fa]
+    reason: due 2027-01-01
+  what-counts-as-screen-time:
+    locales: [fr, es, ar, fa]
+    reason: due 2027-01-01

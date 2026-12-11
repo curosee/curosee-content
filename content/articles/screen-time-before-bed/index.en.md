@@ -103,7 +103,7 @@ Many children are used to a show before bed, and changing it can feel hard at fi
 3. Read a story together, or let older children read on their own.
 4. Finish with five minutes of quiet talk: one good thing about today, one thing to look forward to tomorrow.
 
-Print our [blank bedtime chart](/print/bedtime-chart-blank), write in your steps and let your child tick them off. To look at your whole evening routine, try our [sleep risk calculator](/tools/sleep-risk-calculator).
+Print our [blank bedtime chart](/print/bedtime-chart-blank), write in your steps and let your child tick them off. To look at your whole evening routine, try our [sleep risk calculator](/tools/sleep-risk-calculator). Not sure what time to aim for? See our [bedtimes by age](/articles/bedtime-by-age).
 
 ## When to get help
 
