@@ -73,6 +73,7 @@
   - Facts, small: "اختاروا مفاجأة العيد واكتبوها". A surprise written on the kitchen wall isn't one; the source says a treat, and our sheet's last line reads "عندما ننتهي، سنحتفل بـ…". Write: "**اختاروا شيئًا ممتعًا للعيد** واكتبوه في السطر الأخير." Open.
 - Language ar, round 1: advice, not needed to pass. "وحدّدوا الإفطار ووقت النوم بلا شاشات في" limps; use the tool's own label: "وضعوا علامة "بلا شاشات" على وقت الإفطار ووقت النوم في". "وإن جاء مساء لا رغبة فيه لأحد" sounds translated: "وفي المساء الذي لا يرغب فيه أحد في أي مهمة، ارسموا ابتسامة واذهبوا إلى النوم." "أسكتوا كل صوت" → "أطفئوا كل ما يصدر صوتًا". Keep: "قبل أول ليلة من رمضان", "رمضان أيام زمان", "لا على السطح ولا في الشرفة", "برطمان" (it is our printable's name).
 - Translator ar, round 1: all five fixed, and the three tips taken. First aid untouched. "أحد الكبار" in all four places. One wording to check: "بعد أن يبرد العجين والحشو" instead of "بعد أن تبرد", because sambousa and briouats are folded before they are cooked.
+- Language ar, round 2: all five are fixed, and nothing else moved but the three tips; both first-aid paragraphs are unchanged. "بعد أن يبرد العجين والحشو": better than mine, keep it. It is right for all three (folded before cooking) and safer, because it names the hot filling too.
 
 ## Verdicts
 
@@ -82,5 +83,5 @@
 | Sources | pass | 647cbae0b436fb7e | sources-1 | 2026-12-11 |
 | Quality and safety | pass | 647cbae0b436fb7e | safety-1 | 2026-12-11 |
 | Translator ar | written | | translator-ar-1 | 2026-12-11 |
-| Language ar | fail: "شخص كبير" isn't clearly an adult; four words that jar (first aid is right) | b6910da8750ae085 | language-ar-1 | 2026-12-11 |
+| Language ar | pass | 8ce1f5bcbe3b672e | language-ar-1 | 2026-12-11 |
 | Advisor | pending | | | |
