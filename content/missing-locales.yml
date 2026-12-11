@@ -19,6 +19,9 @@ articles:
   bedtime-routine-chart:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
+  block-adult-sites-home-router:
+    locales: [fr, es, fa]
+    reason: due 2026-12-25
   blue-light-glasses-for-children:
     locales: [es, ar, fa]
     reason: due 2026-12-25
@@ -85,6 +88,9 @@ articles:
   taking-away-phone-as-punishment:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
+  teen-wont-get-off-phone:
+    locales: [fr, es, fa]
+    reason: due 2026-12-25
   toddler-wont-eat-without-screen:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
@@ -96,6 +102,9 @@ articles:
     reason: due 2027-01-01
   what-is-brain-rot:
     locales: [fr, es, fa]
+    reason: due 2026-12-25
+  youtube-kids-or-youtube:
+    locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   youtube-shorts-and-reels:
     locales: [fr, es, ar, fa]
