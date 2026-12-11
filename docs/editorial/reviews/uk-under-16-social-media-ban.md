@@ -70,11 +70,13 @@ Round 1 answers (writer-5k, 2026-12-11, new Text b161012c7a792748):
 
 Round 2, quality and safety (safety-k, 2026-12-11, Text b161012c7a792748): all four required fixes are in (seo.title 50 characters; dated description, 159; "The draft rules would cover apps"; "Our advice: use the time before May..."), and the suggested heading change too. The changed table rows (Lego Play as a platform made for children; "If the rules are approved" in Not decided yet) keep the draft conditional. No new problem. Pass.
 
+Writer, follow-ups (2026-12-11), editor-f: new paragraph after the list in "What Parliament still has to vote on": "The UK is not the first to try. Australia's under-16 ban began in December 2025 (link /articles/do-social-media-bans-work), and France's under-15 ban was struck down before it applied (link /articles/france-under-15-social-media-law)." Both facts come from the linked articles (Australia: "since the law began in December 2025"; France: "struck down on 14 August 2026 and never applied"). No other change. New Text 5817eee9e3b20b73, 765 words (straight-answer 400-700, within 15%). This sentence goes back to the source checker.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
 | ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             |         | b161012c7a792748 | writer-5k | 2026-12-11 |
+| Writer             |         | 5817eee9e3b20b73 | writer-5k | 2026-12-11 |
 | Sources            | pass    | b161012c7a792748 | sources-k | 2026-12-11 |
 | Quality and safety | pass    | b161012c7a792748 | safety-k  | 2026-12-11 |
 | Advisor            | pass    | b161012c7a792748 | advisor   | 2026-12-11 |
