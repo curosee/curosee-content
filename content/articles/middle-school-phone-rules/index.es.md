@@ -3,7 +3,7 @@ translationKey: middle-school-phone-rules
 title: "Pantallas de los 10 a los 14 años: guía para padres"
 description: Cuando tu hijo ya tiene móvil, céntrate en normas para los grupos, deberes sin avisos, el móvil fuera del dormitorio por la noche y una actividad sin pantallas.
 date: "2024-02-08"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/boy-and-girl-outdoors.webp
@@ -11,15 +11,15 @@ imageAlt: Un niño y una niña algo mayor están sentados al aire libre bajo los
 imageCredit: Izzy Park / Unsplash
 faq:
   - q: Mi hijo recibe 200 mensajes cada noche. ¿Es un problema?
-    a: No por sí solo. Los grupos de chat muy activos son normales a esta edad. Se convierte en un problema si los mensajes le quitan el sueño, le distraen de los deberes o le generan ansiedad. Enséñale a silenciar un grupo o activar un modo concentración, acordad una hora para que el móvil vaya a su sitio de carga y recuérdale que nunca tiene que contestar al momento.
+    a: No por sí solo. Los grupos de chat muy activos son frecuentes a esta edad. Se convierte en un problema si los mensajes le quitan el sueño, le distraen de los deberes o le generan ansiedad. Enséñale a silenciar un grupo o activar un modo concentración, acuerda con él una hora para que el móvil vaya a su sitio de carga y recuérdale que nunca tiene que contestar al momento.
   - q: Han dejado a mi hijo fuera de un grupo de chat. ¿Qué hago?
     a: "Escucha primero y toma en serio su dolor: que te dejen fuera en internet puede doler tanto como en el patio. Evita contactar directamente con otros niños. Ayúdale a pensar con quién le gusta pasar tiempo y organiza un encuentro cara a cara. Si la exclusión es intencionada y repetida, o va con mensajes crueles, trátala como acoso y habla con el centro."
   - q: ¿Debe mi hijo llevar el móvil al colegio o instituto?
-    a: Las normas varían según el país y el centro, y muchos piden ya que los móviles estén apagados o guardados durante la jornada. Apoya la norma del centro, para que tu hijo no quede atrapado entre dos tipos de expectativas. Si necesitas localizarle, acordad hacerlo a través de secretaría o al final del día.
+    a: Las normas varían según el país y el centro, y muchos piden ya que los móviles estén apagados o guardados durante la jornada. Apoya la norma del centro, para que tu hijo no quede atrapado entre dos tipos de expectativas. Si necesitas localizarle, acuerden hacerlo a través de secretaría o al final del día.
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 6bc6633f5183ed72
+  sourceHash: fdee2f6728d3bbf5
 draft: true
 draftReason: Rewritten age-guidance piece (WHO, AAP and French commission table for ages 10 to 14, plus sleep advice) (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 aliases:
@@ -29,19 +29,19 @@ legacy:
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/
 ---
 
-Cuando tu hijo ya tiene móvil, la pregunta deja de ser "¿cuándo?" y pasa a ser "¿cómo?". Entre el final de primaria y los primeros años de secundaria, más o menos de los 10 a los 14 años, cuatro hábitos ayudan más: normas claras para los grupos de chat, deberes sin notificaciones, el móvil aparcado fuera del dormitorio por la noche y al menos una actividad sin pantallas. Hablar a menudo importa más que cualquier ajuste, porque los problemas en internet se arreglan mejor pronto.
+Cuando tu hijo ya tiene móvil, la pregunta deja de ser "¿cuándo?" y pasa a ser "¿cómo?". Entre el final de primaria y los primeros años de secundaria, más o menos de los 10 a los 14 años, cuatro hábitos pueden ayudar: normas claras para los grupos de chat, deberes sin notificaciones, el móvil aparcado fuera del dormitorio por la noche y al menos una actividad sin pantallas. Sigue hablando con tu hijo: los problemas en internet se arreglan mejor pronto.
 
 ## Lo esencial
 
 - No hay una edad perfecta para el primer móvil; la madurez y las normas familiares importan más.
-- Los grupos de chat son hoy el centro de la vida social, así que acordad pronto unas normas.
-- Las notificaciones y el uso nocturno son las mayores amenazas para los deberes y el sueño.
-- Lo que tu hijo hace con el móvil importa más que el total de minutos.
+- Gran parte de la vida social pasa por los grupos de chat, así que acuerda pronto unas normas con tu hijo.
+- Las notificaciones y el uso nocturno pueden perjudicar los deberes y el sueño.
+- Lo que tu hijo hace con el móvil importa, no solo el número de minutos.
 - Un club, un deporte o una afición sin pantallas da a las amistades un segundo hogar.
 
 ## ¿Qué dicen las recomendaciones sobre el móvil a esta edad?
 
-La OMS, la Academia Estadounidense de Pediatría (AAP) y la comisión francesa no dan un número de horas diarias para esta edad, pero difieren sobre el móvil.
+La OMS, la Academia Estadounidense de Pediatría (AAP) y la comisión francesa no dan un número de horas diarias para esta edad (algunos países sí), pero difieren sobre el móvil.
 
 | | Consejos para 10 a 14 años |
 |---|---|
@@ -49,7 +49,7 @@ La OMS, la Academia Estadounidense de Pediatría (AAP) y la comisión francesa n
 | **AAP (2026)** | No hay una edad segura única para el primer móvil; valora si tu hijo está preparado. Mantén el dormitorio y la hora antes de dormir sin pantallas, y vigila las apps diseñadas para seguir deslizando.[^2] |
 | **Comisión de expertos francesa sobre las pantallas (2024)** | Nada de móvil antes de los 11; desde los 11, un móvil sin internet; desde los 13, internet pero sin redes sociales; desde los 15, redes sociales, pero solo plataformas con un diseño ético.[^3] |
 
-Difieren porque se fijan en preguntas distintas. La OMS se centra en la actividad física y el sueño, la AAP en el contexto y el diseño de las apps, y la comisión francesa adopta un enfoque prudente y por etapas. Cualquiera de ellas es un punto de partida razonable. Nuestro artículo sobre [la edad del primer móvil](/articles/right-age-first-phone) va más allá. Esta guía trata de la vida después de que llega el móvil.
+Difieren porque se fijan en preguntas distintas. La OMS se centra en la actividad física y el tiempo sentado, la AAP en el contexto y el diseño de las apps, y la comisión francesa adopta un enfoque prudente y por etapas. Cualquiera de ellas es un punto de partida razonable. Nuestro artículo sobre [la edad del primer móvil](/articles/right-age-first-phone) va más allá. Esta guía trata de la vida después de que llega el móvil.
 
 ## ¿Qué normas de casa ayudan con los grupos de chat?
 
@@ -58,15 +58,15 @@ Los grupos pueden ser divertidos y de apoyo, pero también agobiantes y a veces 
 1. **Escribe solo lo que dirías cara a cara.** Los mensajes se pueden capturar y compartir.
 2. **Pregunta antes de compartir una foto de otra persona.** Siempre.
 3. **No tienes que contestar al momento.** Silencia los grupos muy activos durante los deberes, las comidas y por la noche.
-4. **Si algo te hace sentir mal, haz una captura y cuéntaselo a un adulto.** Puedes salir de un grupo que se ha vuelto cruel.
+4. **Si algo te hace sentir mal, cuéntaselo a un adulto de confianza.** No perderás el móvil por ello. Haz una captura de los mensajes crueles, pero nunca captures, guardes ni reenvíes una foto de alguien desnudo o de contenido sexual: solo cuéntanoslo. Cuando nos lo hayas contado, puedes salir de un grupo que se ha vuelto cruel.
 
-Escribid las normas juntos y acordad qué pasa si se incumplen. Nuestro artículo sobre [control parental y ajustes de seguridad](/articles/parental-controls-and-trust) explica cómo configurar el silencio, los modos concentración y la privacidad.
+Escriban las normas juntos y acuerden qué pasa si se incumplen las normas 1 a 3. Nunca castigues a tu hijo por contarte un problema, aunque lo cuente tarde. Nuestro artículo sobre [control parental y confianza](/articles/parental-controls-and-trust) explica qué pueden y qué no pueden hacer los ajustes.
 
 ## ¿Cómo puede hacer los deberes sin notificaciones constantes?
 
-Cada vibración roba atención, y volver a concentrarse lleva tiempo. A muchas familias les ayudan estos pasos:
+Cada vibración roba atención, y volver a concentrarse lleva tiempo. Estos pasos pueden ayudar:
 
-- Durante los deberes, el móvil se queda en otra habitación, o boca abajo con un modo concentración activado.
+- Durante los deberes, el móvil se queda en otra habitación, en silencio.
 - Tu hijo mira los mensajes en descansos planificados, por ejemplo cada 30 minutos.
 - Si los deberes necesitan pantalla, cierra antes las demás apps y pestañas.
 
@@ -84,23 +84,31 @@ Enfadarse con los amigos es parte de crecer, pero en internet puede ser público
 
 También ayuda saber qué dicen los estudios sobre el móvil y las amistades:
 
-- **Lo que hacen importa más que los minutos.** Un estudio con más de 46 000 adolescentes en China encontró que la mayoría de los usos del móvil no se relacionaban con sus relaciones con padres, amigos o profesores. Los videojuegos tenían una pequeña relación negativa, y usar el móvil para aprender o informarse, pequeñas relaciones positivas.[^5]
+- **Lo que hacen importa.** Un estudio con más de 46 000 adolescentes en China encontró que la mayoría de los usos del móvil tenían, como mucho, un vínculo muy débil con sus relaciones con padres, amigos o profesores. Los videojuegos tenían una pequeña relación negativa, y usar el móvil para aprender o informarse, pequeñas relaciones positivas.[^5]
 - **Los adolescentes más jóvenes podrían ser más sensibles a las redes sociales.** Un estudio británico estimó que un mayor uso de redes sociales predecía una satisfacción vital algo menor un año después a ciertas edades: hacia los 11 a 13 años en las chicas y los 14 a 15 en los chicos.[^6] Son estimaciones basadas en lo que los propios adolescentes declararon. Los efectos fueron pequeños y describen medias, no a cada niño.
 
 ## ¿Por qué mantener un club o deporte sin pantallas?
 
-Un club, un deporte, un grupo de música o un grupo juvenil da a tu hijo amigos que le conocen en la vida real. Cuando un grupo de chat va mal, esas amistades siguen ahí. Las actividades regulares también dan confianza y estructuran la semana. Si el dinero escasea, busca opciones gratuitas en el colegio, la biblioteca o los centros cívicos.
+Un club, un deporte, un grupo de música o un grupo juvenil da a tu hijo amigos que le conocen en la vida real. Cuando un grupo de chat va mal, esas amistades siguen ahí. Si el dinero escasea, busca opciones gratuitas en el colegio, la biblioteca o los centros cívicos.
+
+## Cuándo pedir ayuda
+
+Si alguien amenaza o chantajea a tu hijo, o un adulto lo contacta de forma preocupante, quédate con él y dile que no es culpa suya. No pagues, no envíes nada más, no borres nada y no te enfrentes a esa persona, aunque la conozcas. Nunca captures, copies ni reenvíes una imagen sexual, aunque sea falsa: anota nombres, fechas y amenazas, y pregunta a la policía o a un servicio de protección de la infancia qué hacer. Nuestra guía sobre [ciberacoso y riesgos en internet](/articles/child-cyberbullied-what-to-do) explica qué hacer después.
+
+Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país. Busca una línea de ayuda gratuita en [Find A Helpline](https://findahelpline.com). Si no hay ninguna para tu país, acude a un médico, a un hospital o a un adulto de confianza.
+
+Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy y quédate con él.
 
 ## Prueba esto sin pantallas
 
 **Planea un encuentro cara a cara** (10 minutos para planearlo, de 10 a 14 años, necesitas un calendario)
 
 1. Pregunta a tu hijo a qué amigo le gustaría ver en persona esta semana.
-2. Elegid juntos un plan sencillo: un paseo, una vuelta en bici, hacer galletas o un juego en casa.
+2. Elijan juntos un plan sencillo: un paseo, una vuelta en bici, hacer galletas o un juego en casa.
 3. Ayúdale con la parte práctica: un mensaje a los padres del amigo, una hora, quién lleva y trae.
-4. Después, pregúntale qué le gustó. Convertidlo en costumbre.
+4. Después, pregúntale qué le gustó. Conviértanlo en costumbre.
 
-Imprimible: pronto habrá entre los imprimibles de CuroSee un acuerdo familiar sobre el móvil, con espacio para vuestras normas de los grupos. Mientras tanto, una lista escrita a mano en la nevera sirve igual de bien esta noche.
+Imprimible: escribe las normas de los grupos en nuestro [acuerdo familiar en blanco](/print/family-agreement-blank). Una lista escrita a mano en la nevera sirve igual de bien.
 
 Este artículo ofrece información general y no sustituye el consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 

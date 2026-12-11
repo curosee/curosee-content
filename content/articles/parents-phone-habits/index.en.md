@@ -1,21 +1,21 @@
 ---
 translationKey: parents-phone-habits
-title: "Your own phone habits: how parents' screen use affects kids"
-description: "Small, repeated phone interruptions during family time matter more than perfection. What research shows, and simple ways to protect the moments that count."
+title: "Your own phone habits: does parents' screen use affect kids?"
+description: "You do not need to be perfect. What research says about phone interruptions in family time, and simple ways to protect the moments that count."
 date: "2024-02-23"
 updated: "2026-12-11"
 author: curosee-team
-category: screen-exposure
+category: parental-education
 image: /media/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants/cover.webp
 imageAlt: A baby lies on a soft rug reaching up, while an adult nearby looks at a tablet
 imageCredit: Alex Bodini / Unsplash
 faq:
   - q: Is it bad to text while feeding my baby?
-    a: "An occasional message is not a problem. Feeds are one of the times when babies look at your face and answer you with sounds, so try to keep most of them mostly phone-free, especially when your baby is awake and alert. For long night feeds, an audiobook or a podcast keeps your eyes free for your baby."
+    a: "An occasional message is nothing to feel guilty about. Feeds are one of the times when babies look at your face and answer you with sounds, so try to keep most of them mostly phone-free, especially when your baby is awake and alert. For long night feeds, an audiobook or a podcast keeps your eyes free for your baby."
   - q: What if I get work emergencies at home?
     a: "Some jobs need you to be reachable, and that is fine. Make it predictable: set a special ringtone for urgent contacts and silence everything else. When you must answer, tell your child what is happening and when you will be back: \"This is work, I need two minutes, then we finish the puzzle.\" Then come back as promised."
   - q: Should my kids be allowed to call me out on my phone use?
-    a: "Yes, if you set it up as a friendly family rule, not a trap. Agree on a signal, such as a word or a tap on the table, that anyone can use when someone picks up a phone at a phone-free time. Children usually enjoy reminding adults, and it makes the rules feel fair for everyone."
+    a: "Yes, if you set it up as a friendly family rule, not a trap. Agree on a signal, such as a word or a tap on the table, that anyone can use when someone picks up a phone at a phone-free time. Children often enjoy reminding adults, and it can make the rules feel fairer."
 sourceLocale: en
 translation:
   status: source
@@ -32,22 +32,22 @@ Children notice when a phone pulls your attention away. Research links frequent 
 ## Key takeaways
 
 - A 2025 review of 21 studies linked parents' technology use around young children with slightly weaker thinking skills, more emotional and behaviour difficulties, and more screen time for the child.[^1]
-- The links are small, and most studies cannot show cause. Stress and challenging behaviour can also lead parents to pick up their phones more.[^2][^4]
+- Most of these studies cannot show cause. Stress and challenging behaviour can also lead parents to pick up their phones more.[^2][^4]
 - Parents' own screen habits go hand in hand with their children's screen time.[^3]
 - The American Academy of Pediatrics (AAP, 2026) suggests putting your own phone down during meals and bedtime.[^6]
-- When you slip, a quick, warm repair matters more than guilt.
+- When you slip, a quick, warm repair is a good next step. No guilt needed.
 
 ## What does research show?
 
 Researchers use the word "technoference" for the small interruptions technology causes in time together: a glance at a message mid-story, a call during dinner.
 
 - **Interruptions and behaviour.** In a US study of 170 families with children around age 3, parents who found their phone hard to put down reported more interruptions. More interruptions by mothers were linked with more behaviour difficulties reported by both parents. The authors stress that the direction is unclear: a child's difficult behaviour may also push tired parents toward their phones.[^2]
-- **What babies do.** In a small study (2018), the mothers of 50 babies and toddlers aged 7 to 24 months stopped playing, turned to a mobile device and did not respond. The children became more upset and tried harder to get their mother's attention, and those whose mothers said they used mobile devices more often recovered less when play started again.[^7]
+- **What babies do.** In a small lab study (2018), mothers of 50 babies and toddlers aged 7 to 24 months were asked to stop playing, use a mobile device and not respond. As in the classic "still face" test, the babies became more upset and made more attempts to get their mother's attention. Those whose mothers said they used mobile devices more often recovered less when play started again.[^7]
 - **The bigger picture.** A 2025 review pooled 21 studies with 14,900 participants in 10 countries, with children from birth to age 4. Parents' technology use in front of their child was linked with lower thinking skills, more emotional and behaviour difficulties, weaker attachment and more screen time for the child. All the effects were small.[^1]
-- **Children copy habits.** A review of 30 studies found that when parents cut their own screen time, their young children's screen time tended to fall too.[^3]
+- **Habits go together.** A review of 30 studies found that when parents cut their own screen time, their young children's screen time tended to fall too.[^3]
 - **Stress plays a part.** A Swiss study of 462 families found that young children had more screen time when parents felt more stressed.[^4] Phones and screens are often a coping tool, which is a reason for support, not blame.
 
-These studies mostly show links, not proof of cause. They point in the same direction, though: small, repeated interruptions add up, and small changes can help.
+These studies mostly show links, not proof of cause. They point in the same direction, though, so small changes are worth trying.
 
 ## Which moments matter most?
 
@@ -78,7 +78,7 @@ Some phones cannot go in a drawer: on-call jobs, shift work, a sick relative, me
 
 Everyone gets pulled into their phone sometimes. What matters is what happens next. Try: "Sorry, I was on my phone when you were telling me about your drawing. Can you show me again?"
 
-A short, warm repair teaches your child that people come before screens, and that mistakes can be fixed. It works better than guilt, for both of you.
+A short, warm repair teaches your child that people come before screens, and that mistakes can be fixed. We think that helps more than guilt, for both of you.
 
 ## Try this offline
 
@@ -89,9 +89,9 @@ A short, warm repair teaches your child that people come before screens, and tha
 3. Spend that time on a snack, a chat, or whatever your child wants to show you.
 4. If it works, make it 30 minutes, or add a second basket time at dinner.
 
-Print the ["phones are napping" table sign](/printables) for the basket, or a family media agreement with space for parents' own commitments. Our [guide to family screen rules](/articles/family-screen-rules) can help you agree on the rest, and the [wellbeing dashboard](/tools/wellbeing-dashboard) lets you notice how the change feels.
+Print our [blank family agreement](/print/family-agreement-blank) and write down the parents' own promises too. Our [guide to family screen rules](/articles/family-screen-rules) can help you agree on the rest.
 
-*This article is general information, not medical advice. If you are worried about your child, talk to your doctor or a qualified professional.*
+*This article is general information, not medical advice. If you are worried about your child, or feel low or overwhelmed yourself, talk to your doctor or a qualified professional.*
 
 [^1]: Toledo-Vargas M, Chong KH, Maddren CI, Howard SJ, Wakefield B, Okely AD (2025). Parental technology use in a child's presence and health and development in the early years: a systematic review and meta-analysis. *JAMA Pediatrics*, 179(7), 730-737. https://doi.org/10.1001/jamapediatrics.2025.0682
 

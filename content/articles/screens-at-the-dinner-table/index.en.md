@@ -3,7 +3,7 @@ translationKey: screens-at-the-dinner-table
 title: "Screens at the dinner table: how to bring back family meals"
 description: Screen-free family meals give children time to talk and to enjoy their food. Start with one meal a week and a simple table game that makes it fun.
 date: "2024-02-29"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: parental-education
 image: /media/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication/cover.webp
@@ -11,9 +11,9 @@ imageAlt: A mother, father and daughter raising their glasses together over a sh
 imageCredit: Pablo Merchan Montes / Unsplash
 faq:
   - q: My child will only eat while watching cartoons. What can I do?
-    a: Change one small thing at a time. First keep the show but sit together, then switch to a shorter episode, then to music or an audio story, and finally to table talk. Serve small portions of familiar food, avoid pressure to finish, and let your child help set the table. Most children adjust within a few weeks.
+    a: If your child eats very few foods or is losing weight, talk to your doctor first. Otherwise, change one small thing at a time. First keep the show but sit together, then switch to a shorter episode, then to music or an audio story, and finally to table talk. Serve small portions of familiar food, avoid pressure to finish, and let your child help set the table. If meals get harder, go back a step.
   - q: Is it OK to have the TV on in the background during meals?
-    a: It is better switched off. Background TV draws attention away from food and from each other, even when nobody is really watching. A review of 13 studies linked eating with the TV on to fewer fruits and vegetables and more sugary drinks. Quiet music is a good middle ground if silence feels strange.
+    a: It is better switched off. Background TV draws attention away from food and from each other, even when nobody is really watching. A review of 13 studies linked eating with the TV on to fewer fruits and vegetables and more sugary drinks, even at family meals. Quiet music is a good middle ground if silence feels strange.
   - q: How can we have family meals when parents work shifts?
     a: Any meal counts. Breakfast, a weekend lunch or an after-school snack with whoever is home works just as well as dinner. Research on family meals found similar links whether one parent or the whole family was there. Pick the meal that fits your week and protect it, even if it is only twice a week.
 sourceLocale: en
@@ -31,9 +31,9 @@ Screen-free family meals give children time to talk, to be listened to and to en
 
 ## Key takeaways
 
-- Family meals are a simple, daily chance to talk and connect, and children notice when phones are put away.
-- Research links more frequent family meals with better diet quality, at all ages and in many countries.
-- Eating in front of a screen makes it harder to pay attention to food, and is linked to poorer food choices.
+- Family meals are a simple, daily chance to talk and connect.
+- Research links more frequent family meals with better diet quality, for younger and older children, in many countries.
+- Eating in front of the TV is linked to poorer food choices, even at family meals.
 - Start small: one screen-free meal a week, with phones in a basket for everyone, adults included.
 - Breakfast, lunch or a snack together count as much as dinner.
 
@@ -41,15 +41,15 @@ Screen-free family meals give children time to talk, to be listened to and to en
 
 Meals are one of the few times when the whole family sits in one place. Without screens, they become a time to share news, laugh and practise conversation.
 
-The research is encouraging. A 2018 meta-analysis of 57 studies found that children who ate more often with their family had better overall diet quality.[^2] The link held for younger and older children, across countries and income levels, and whether one parent or the whole family was at the table.
+A 2018 meta-analysis of 57 studies found that children who ate more often with their family had better overall diet quality.[^2] The link held for younger and older children, across countries and income levels, and whether one parent or the whole family was at the table.
 
-Screens at the table seem to work the other way. A review of 13 studies found that eating while watching TV was linked to eating fewer fruits and vegetables and drinking more sugary drinks.[^1] Distraction also matters: when people eat while distracted, they tend to eat more, both at that meal and later, because they keep less track of what they have eaten.[^3]
+Screens at the table seem to work the other way. A review of 13 studies found that eating while watching TV was linked to eating fewer fruits and vegetables and drinking more sugary drinks. Eating together did not make up for having the TV on.[^1] In experiments, people who ate while distracted tended to eat more, both at that meal and later.[^3] We don't know how far that applies to children.
 
 The AAP (2026) says mealtimes, together with bedrooms, are good places to start screen-free habits.[^4]
 
 ## How do you start screen-free meals?
 
-Begin with one meal a week and build from there. Small wins last longer than big rules.
+Begin with one meal a week and build from there.
 
 1. **Pick one meal** that is usually calm, such as Sunday lunch or Wednesday dinner.
 2. **Give phones a bed.** Put a basket or box on a shelf away from the table. Everyone's phone goes in, including the adults'.
@@ -61,20 +61,18 @@ Children copy what they see. If adults check messages at the table, children wil
 
 ## What if my child will only eat with a screen?
 
-This is very common, especially with toddlers and young children. Change it step by step rather than all at once.
+You are not the only one. If your child eats well otherwise, change it step by step rather than all at once. Here is one way to do it. It is practical advice, not a tested programme, so go at your child's pace.
 
 - **Week 1:** keep the show, but sit at the table together and chat during it.
 - **Week 2:** choose a shorter episode that ends before the meal does.
 - **Week 3:** swap the video for music or an audio story.
 - **Week 4:** try table talk or a simple game instead.
 
-Serve small portions with at least one food your child already likes. Let them help, for example by setting the table or pouring water. Avoid pressure to finish the plate.
-
-If your child eats a very narrow range of foods, is losing weight, or meals are causing a lot of distress, talk to your doctor or health visitor.
+Serve small portions with at least one food your child already likes. Let them help, for example by setting the table or pouring water. Avoid pressure to finish the plate. If your child eats very few foods or is losing weight, see "When to get help" before you change anything.
 
 ## How do you share meals with teens and busy schedules?
 
-Teens often have clubs, homework and friends, and parents may work late or in shifts. Flexibility helps more than strict rules.
+Teens often have clubs, homework and friends, and parents may work late or in shifts. Flexibility can help more than strict rules.
 
 - **Any shared meal counts.** A late snack, a weekend brunch or breakfast before school all work.
 - **Let teens shape it.** They can pick the music, the menu or the topic once a week.
@@ -87,18 +85,26 @@ Yes. In the 2018 meta-analysis, the type of meal (breakfast, lunch or dinner) di
 
 To write screen-free meals into your family rules, try our [media plan tool](/tools/media-plan).
 
+## When to get help
+
+Talk to your doctor soon if your child eats only a very narrow range of foods, is losing weight, starts avoiding meals, or if meals cause a lot of distress.
+
+Get medical help the same day if your child faints, loses weight fast, or refuses food or drink. Never force a child to eat.
+
+This article is general information, not medical advice.
+
 ## Try this offline
 
 Play "High, low, funny" at your next meal.
 
 1. Phones go in the basket and the TV goes off.
 2. Each person shares three things from their day: a high (the best moment), a low (something hard) and something funny.
-3. Everyone else just listens. No advice, no fixing, only "thank you for sharing".
+3. Everyone else just listens and says "thank you for sharing". If something worries you, such as someone hurting or frightening your child, ask about it alone with them the same day.
 4. The youngest person chooses who goes next.
 
 **Time:** 15 minutes. **Ages:** 4 and up. **You need:** nothing, just a meal together.
 
-Print our dinner conversation cards and a "phones are napping" table tent to fold and colour together from our [printables](/printables).
+For more things to do together, print our [family activity cards](/printables/activity-cards-together).
 
 ## Sources
 
