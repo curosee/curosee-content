@@ -74,12 +74,26 @@ Second safety, round 2 (safety2-d, 2026-12-11). Pass. Re-read the whole article 
 
 Quality and safety, round 2 (safety-df, 2026-12-11). Pass. I re-checked the changed sentences against the Safety checklist. Opening: "knock and ask how they are tonight" if they seem scared or upset, and the rule waits for daylight. A parent no longer leaves a distressed teen alone overnight. Missing-phone section: "If they seem frightened or upset, don't wait for the morning." Threat paragraph: "If they mention hurting themselves or not wanting to be alive, get help today and stay with them (below)" is now next to the steps. Blocking now matches `child-cyberbullied-what-to-do`: block a stranger, don't block yet if it may be someone you know. The paragraph links that article, which is published. My round 1 recommendations are all done. The Siebers sentence changed only in its evidence wording (social media in the last hour, a medium-sized link), which is for the source checker. Minor: the first paragraph is now 61 words, one over the 60-word target. At 887 words the article is within the 920 ceiling, and the advisor accepts the length.
 
+### Language fr (language-fr-4, round 1)
+
+Safety: opening "Si vous l'entendez pleurer, ou s'il semble avoir peur ou être bouleversé, frappez et demandez-lui comment il va ce soir" kept with "ce soir". Missing phone: "S'il semble effrayé ou bouleversé, n'attendez pas le matin". Fear paragraph complete: stay, thank, not their fault, coping; the help-wording sentence word for word with "(voir plus bas)"; "Ne le punissez jamais pour cela"; same day; keep messages, block a stranger rather than delete, don't block someone you may know, don't pay or send, don't contact the sender; sexual picture: no open, screenshot, copy, forward or showing to anyone "pas même à l'école"; write down and police; another trusted adult or a helpline. No secret tracking or router cut ("box internet", a good local word). Both help-wording sentences word for word. Doctor line kept.
+
+Facts: 1 h 10, 15-year-old; Dutch study, 155 teenagers 13 to 16, three weeks, after-bed use worse, day and last hour as a whole no link but social media in it yes, games strongest, videos none, one school, June 2020, medium link; Sweden's agency and Spain's paediatricians; table five rows (22 h 30); 684 South Australian teenagers, six in ten, at least sometimes, plain yes; Canadian Paediatric Society, at least an hour; glossary "plan média familial"; tool name "Sommeil et écrans"; worry page 5 minutes, 10 to 17. Links and five footnotes unchanged ("Texte intégral gratuit", "l'Agence de santé publique de Suède", "réaffirmé en 2025" translated). sourceHash aac7eebecc7e03bc, status machine, title 55, description 159.
+
+Problems: None blocking. Optional:
+
+- `Quand demander de l'aide`: "semble déprimé" is stronger and more clinical than "seems low". Write: "semble avoir le moral bas ou replié sur lui-même".
+- Table: "le groupe attend le matin": "la conversation de groupe attend le matin" is clearer.
+- Description: "Décidez du changement en journée" loses "agree". Write: "Mettez-vous d'accord en journée" (check 160 characters).
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             | written |                  | writer-3d  | 2026-12-11 |
-| Sources            | pass    | deb0deb133e3adbe | sources-df | 2026-12-11 |
-| Quality and safety | pass    | deb0deb133e3adbe | safety-df  | 2026-12-11 |
-| Second safety      | pass    | deb0deb133e3adbe | safety2-d  | 2026-12-11 |
-| Advisor            | pass    | deb0deb133e3adbe | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written |                  | writer-3d       | 2026-12-11 |
+| Sources            | pass    | deb0deb133e3adbe | sources-df      | 2026-12-11 |
+| Quality and safety | pass    | deb0deb133e3adbe | safety-df       | 2026-12-11 |
+| Second safety      | pass    | deb0deb133e3adbe | safety2-d       | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-4 | 2026-12-11 |
+| Language fr        | pass    | bd3804eaddce1c5f | language-fr-4   | 2026-12-11 |
+| Advisor            | pass    | deb0deb133e3adbe | advisor         | 2026-12-11 |

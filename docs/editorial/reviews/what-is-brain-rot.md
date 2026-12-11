@@ -48,6 +48,19 @@ writer-3c notes:
 - Language ar (language-ar-1), round 1, checked and fine. "Nothing to cure": "التعفّن الدماغي ("brain rot") كلمة للمزاح، وليس مرضًا، فلا يوجد ما يحتاج إلى علاج" in the first paragraph and "ولا يوجد ما يحتاج إلى علاج" in the description; "a worry, not a condition" and "no illness behind it" kept. `When to get help`: both sentences complete (concentration, sleep, mood or school results down for weeks: doctor or school; lost skills such as words, reading or things they used to manage: a doctor soon). Both help-wording sentences are word for word the ar text of help-wording.md, danger first, then hurting themselves ("اليوم" and "وابقوا معه" kept). Course title "هاتفك ليس مديرك": no Arabic title exists; it is natural Arabic and keeps the meaning (advisor: reuse it if the course gets an ar version). "لقطات لحظية" for snapshots: the English is also a metaphor, and the sentence explains it at once ("تقيس الأشخاص مرة واحدة"); clear for a parent. "ميم": the usual Arabic loanword, in quotation marks; fine. Facts: Oxford University Press, 2024, the quoted definition with "المفترض", 230%, 2023 and 2024, Thoreau, 1854, _Walden_, TikTok, Gen Z and Gen Alpha; Griffith University, Australia, 2025, 71 studies, 98,299 people, moderate links, mental health weaker, strongest for stress and anxiety, same in young people and adults, no link with body image or self-esteem; snapshots, self-guessed use, mostly Asia, both directions; Sweden and the Netherlands, 9,855 American children, 9 to 10, two years, gaming small rise, social media no difference, videos faded; "doesn't prove that screens are good": all kept. The 4 footnotes (5 markers) and the 3 links are the same as the source. Title and first paragraph keep the main_query (التعفّن الدماغي عند الأطفال); description 145 characters. Arabic comma and question mark, Western digits, no Latin punctuation in the prose, no HTML. The sock rally: 10 minutes, 4 and up, all four steps kept.
 - Language ar (language-ar-1), round 2: both corrections applied word for word ("مكتوبة للمراهقين"; "من يجدون أصلًا صعوبة في الانتباه أو يعانون من القلق"). The sentences around them are unchanged and read naturally; nothing else in the article changed. Closed.
 
+### Language fr (language-fr-4, round 1)
+
+Safety: "un mot pour rire, pas une maladie : il n'y a donc rien à soigner" (first paragraph and description), "une inquiétude, pas un trouble", "il n'y a aucune maladie" behind online symptom lists. `Quand demander de l'aide`: doctor or school if concentration, sleep, mood or school results drop "et restent bas pendant des semaines"; "Consultez rapidement un médecin" for lost skills (mots, lecture, choses qu'il savait faire). Both help-wording sentences are word for word the fr text, in order. "elle ne prouve pas que les écrans sont bons pour les enfants" kept.
+
+Facts: Oxford University Press, 2024, the definition with "supposée", 230 % (U+00A0), 2023 and 2024, Thoreau, 1854, _Walden_, TikTok, génération Z and Alpha; Griffith University, Australia, 2025, 71 studies, 98 299 people, moderate, mental health weaker, strongest for stress and anxiety, young people and adults alike, no link with body image or self-esteem; snapshots, self-estimated use, mostly Asia, both directions; Sweden and the Netherlands, 9 855 American children, 9 to 10, two years. Course link "Votre téléphone n'est pas votre patron" = course-names.md. The added gloss "(littéralement « pourriture du cerveau »)" explains the English word, no new fact. Four footnotes (five markers), three links unchanged. sourceHash a92f4990da643855, status machine, title 59, description 153.
+
+Language: reads well; the questions to the child are in natural spoken French ("Comment tu te sens après ?").
+
+Problems: None blocking. Optional:
+
+- "Ceux qui jouaient le plus aux jeux vidéo ont vu leurs scores d'intelligence augmenter un peu" says "the most", the source says "more" (a trend, not the top group). Write: "Ceux qui jouaient davantage aux jeux vidéo ont vu leurs scores d'intelligence augmenter un peu".
+- "un moins bon contrôle de soi": "une moins bonne maîtrise de soi" is the more usual French.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -57,4 +70,6 @@ writer-3c notes:
 | Quality and safety | pass                                        | a5449cb84a9cafaf | safety-ce       | 2026-12-11 |
 | Translator ar      | translated (machine), round 1 fixes applied |                  | translator-ar-1 | 2026-12-11 |
 | Language ar        | pass                                        | 820338eea8c91ca5 | language-ar-1   | 2026-12-11 |
+| Translator fr      | written                                     |                  | translator-fr-4 | 2026-12-11 |
+| Language fr        | pass                                        | c1c2c5fd765392da | language-fr-4   | 2026-12-11 |
 | Advisor            | pass                                        | a5449cb84a9cafaf | advisor         | 2026-12-11 |

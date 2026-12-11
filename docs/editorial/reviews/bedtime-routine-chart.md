@@ -51,13 +51,27 @@ Quality and safety, round 1 (safety-df, 2026-12-11). Pass.
 
 - Sources, round 1: KEEP, everything checked. Chart (`messages/en.json` print.tools.bedtime and registry id `bedtime-chart-blank`): six steps in that order, "Sticker", "Our favourite bedtime story this week". NHS sleep page: "around 30 minutes before the time that your child usually falls asleep", "30 to 60 minutes before bed" (reviewed 31 Mar 2023; its next review was due 31 Mar 2026, the page is still live and unchanged). Mindell et al. 2015 (abstract via Europe PMC): mothers of 10,085 children aged 0-5, dose-dependent association; AASM release (7 May 2015): "10,085 mothers from 14 countries", "more than an hour longer per night than children who never had a bedtime routine", APPSA funding and "sponsored by Johnson & Johnson". CAF (30 Oct 2025): "Répétée chaque soir dans le même ordre", "30 minutes maximum". RCH OSA: loud snoring, pauses, chokes or gasps, see your GP. NHS night terrors (reviewed 24 Nov 2025): after 12, starting after 5, frequent nightmares. "A link and not proof" is said.
 
+### Language fr (language-fr-4, round 1)
+
+The added glosses, as asked: "Le NHS, le service de santé britannique," only says what the NHS is; "La Caisse d'allocations familiales (Caf)" names the agency the source calls "France's family benefits agency", the same name as in footnote [^4]. Neither adds a fact. Both fine.
+
+Safety: "Avant 3 ans, dessinez vous-même les coches et laissez de côté les autocollants : les tout-petits les mettent à la bouche"; "restez à côté d'un jeune enfant dans le bain, du début à la fin"; "Ne retirez jamais une coche, et ne supprimez jamais l'histoire pour punir". Doctor list complete (loud snoring, gasps or pauses, night terrors after 12 or starting after 5, frequent nightmares, can't settle after weeks) and "Si votre enfant a du mal à respirer, appelez tout de suite le numéro d'urgence local".
+
+Facts: 7.50 p.m. → 19 h 50; NHS 30 minutes and 30 to 60 minutes; 10 085 mothers, under six, 14 countries and regions, more than an hour, mothers' reports, a link not proof, Johnson & Johnson; Caf, 30 minutes at most. The six step names, "Autocollant" and « Notre histoire du soir préférée cette semaine » are exactly the labels of the printable in messages/fr.json (print.tools.bedtime). Brief: title keeps "routine du soir" and "à imprimer". Links and six footnotes unchanged. sourceHash a261e4e474fd8d72, status machine, title 60, description 153.
+
+Problems: None blocking. Optional:
+
+- "Quand une étape est discutée": "contestée" is closer to "argued about".
+- "Une coche est une carte de la soirée, pas un prix": "pas une récompense" sounds more natural.
+- Description drops "not you" ("le tableau dit la suite"). Could be: "et c'est le tableau, pas vous, qui dit la suite" if it fits in 160.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             | written |                  | writer-3d  | 2026-12-11 |
-| Sources            | pass    | a407a6c82d5532a0 | sources-df | 2026-12-11 |
-| Quality and safety | pass    | a407a6c82d5532a0 | safety-df  | 2026-12-11 |
-| Translator fr      |         |                  |            |            |
-| Language fr        | pending |                  |            |            |
-| Advisor            | pass    | a407a6c82d5532a0 | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written |                  | writer-3d       | 2026-12-11 |
+| Sources            | pass    | a407a6c82d5532a0 | sources-df      | 2026-12-11 |
+| Quality and safety | pass    | a407a6c82d5532a0 | safety-df       | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-4 | 2026-12-11 |
+| Language fr        | pass    | db4a99579673b88c | language-fr-4   | 2026-12-11 |
+| Advisor            | pass    | a407a6c82d5532a0 | advisor         | 2026-12-11 |
