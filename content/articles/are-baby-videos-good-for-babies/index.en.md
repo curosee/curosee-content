@@ -9,8 +9,7 @@ category: screen-exposure
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: New article, being checked
+draft: false
 ---
 
 Your sister swears Ms Rachel got her son talking. Your 10-month-old has no words yet, and you need twenty minutes to shower. Under 2, babies learn words far better from the person in front of them than from a screen. Under 18 months we'd skip Ms Rachel and sensory videos, and borrow her tricks instead.

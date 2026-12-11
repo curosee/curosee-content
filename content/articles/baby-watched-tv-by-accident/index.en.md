@@ -9,8 +9,7 @@ category: screen-exposure
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: New article, being checked
+draft: false
 ---
 
 Your four-month-old spent half an hour on Grandma's lap, facing the football, before you noticed. We wouldn't worry about one afternoon. The studies that find links asked parents about a usual day, counted in hours. Switch it off when you notice, don't try to make up for it, and look at your usual week.

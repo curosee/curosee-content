@@ -9,8 +9,7 @@ category: parental-education
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: New article, being checked
+draft: false
 ---
 
 It's 5.30, you need twenty minutes to cook, and yesterday's cartoon ended with your three-year-old running laps of the flat. "Calm" is something you can check yourself before you trust a label: count the camera cuts for one minute, listen for one voice at a time, and notice things that couldn't happen in real life. Then watch your child afterwards.
