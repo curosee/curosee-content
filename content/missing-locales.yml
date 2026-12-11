@@ -25,7 +25,13 @@ articles:
   blue-light-glasses-for-children:
     locales: [es, ar, fa]
     reason: due 2026-12-25
+  boredom-jar-ideas:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   calm-cartoons-for-toddlers:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
+  dinner-conversation-starters:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   do-screens-cause-adhd:
@@ -45,6 +51,9 @@ articles:
     reason: due 2027-01-01
   free-fire-and-pubg-for-kids:
     locales: [fr, es, fa]
+    reason: due 2026-12-25
+  games-to-play-with-nothing:
+    locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   get-toddler-off-phone:
     locales: [fr, es, fa]
@@ -117,6 +126,9 @@ articles:
     reason: due 2026-12-25
   teen-wont-get-off-phone:
     locales: [fr, es, fa]
+    reason: due 2026-12-25
+  ten-days-without-screens:
+    locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   tiktok-age-and-risks:
     locales: [fr, ar, fa]
