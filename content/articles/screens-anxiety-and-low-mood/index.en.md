@@ -93,9 +93,9 @@ Pick a relaxed moment, side by side rather than face to face. Keep your tone cur
 
 Listen without fixing straight away. Thank them for telling you. Ask what would help. If they don't want to talk, leave the door open: "Whenever you're ready, I'm here."
 
-If they tell you that someone is hurting or threatening them, say it is not their fault. Don't confront that person, even if you know them, and don't delete anything.[^8] Get help the same day from a child-protection service, a doctor, a helpline or the police, starting with the one that is safest for your child.
+But if your child seems hopeless, says goodbye as if for good, hurts themselves, or you are worried about their safety for any other reason, do not wait for them to be ready.[^6] Ask directly and calmly: "Are you thinking about dying, or about killing yourself?" Asking does not put the idea in their head.[^5] If the answer is yes, or you are not sure, get help today and stay with them. Don't shout, don't punish them, and don't promise to keep it secret.[^7] Don't take the phone away as a punishment: it can be their link to friends. But ask whether someone on it is threatening them or telling them to hurt themselves. If so, don't leave them alone with it: look at it together, and don't delete anything. If there are sexual pictures, don't open, copy or send them.
 
-But if your child seems hopeless, says goodbye as if for good, hurts themselves, or you are worried about their safety for any other reason, do not wait for them to be ready.[^6] Ask directly and calmly: "Are you thinking about dying, or about killing yourself?" Asking does not put the idea in their head.[^5] If the answer is yes, or you are not sure, get help today and stay with them. Don't shout, don't punish them, don't take their phone away, and don't promise to keep it secret.[^7]
+If they tell you that someone is hurting or threatening them, say it is not their fault. Keep your child away from that person, but don't confront them, even if you know them, and don't delete anything.[^8] Get help the same day from a child-protection service, a doctor, a helpline or the police, starting with the one that is safest for your child.
 
 If someone in your family is struggling with screen use and you are not sure how to help, our course [Someone I Love Is Lost in Screens](/courses/someone-i-love-lost-in-screens) offers step-by-step support.
 
@@ -135,6 +135,6 @@ This article is general information, not medical advice. If you are worried abou
 [^4]: National Academies of Sciences, Engineering, and Medicine (2024). *Social Media and Adolescent Health*. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396
 [^5]: Dazzi T, Gribble R, Wessely S, Fear NT (2014). Does asking about suicide and related behaviours induce suicidal ideation? What is the evidence? *Psychological Medicine*, 44(16), 3361-3363. https://doi.org/10.1017/S0033291714001299
 [^6]: National Institute of Mental Health (US). Warning Signs of Suicide. https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide
-[^7]: US national suicide prevention lifeline. Help Someone Else. https://988lifeline.org/help-someone-else/
+[^7]: MyHealth.Alberta.ca (Government of Alberta, Canada). Talking About Suicide to Someone You're Worried About. https://myhealth.alberta.ca/Health/pages/conditions.aspx?hwid=acl8543&lang=en
 [^8]: Kids Helpline (Australia). Responding to disclosures of child abuse. https://kidshelpline.com.au/parents/issues/responding-disclosures-child-abuse
 [^9]: National Health Service (UK). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ and Poisoning. https://www.nhs.uk/conditions/poisoning/

@@ -100,7 +100,7 @@ If someone is in immediate danger, call your local emergency number now. Look fo
 
 If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them.
 
-**If someone is getting hurt,** make everyone safe first: move other children away and put hard objects out of reach. If your child suddenly becomes much more aggressive, ask gently whether someone has hurt or frightened them.
+**If someone is getting hurt,** make everyone safe first: move other children away and put hard objects out of reach. If your child suddenly becomes much more aggressive, ask gently whether someone has hurt or frightened them. If the answer is yes, or you are not sure, keep your child away from that person, don't confront anyone yourself, and get help the same day from a doctor, a helpline or a child-protection service.
 
 **If you feel close to losing control yourself,** first put your child somewhere safe: a baby or toddler in their cot, an older child in a room with nothing dangerous. Never shake or hit a child. Step into the next room, call someone you trust, and check on your child every few minutes.[^6]
 

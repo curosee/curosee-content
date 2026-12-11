@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 6cda48227a01d7f1
+  sourceHash: dc22d2e850e76a31
 draft: true
 draftReason: "YMYL mental-health piece rewritten in TASK-024: needs a human (qualified) review of the source and translations, or explicit owner approval of machine translations, before publishing."
 aliases:
@@ -96,9 +96,9 @@ legacy:
 
 استمعوا دون محاولة الحلّ فورًا. اشكروه لأنه أخبركم. اسألوا عمّا يساعده. إن لم يرد الحديث، اتركوا الباب مفتوحًا: «متى كنت مستعدًا، أنا هنا».
 
-وإن أخبركم أن أحدًا يؤذيه أو يهدّده، فقولوا له إن الذنب ليس ذنبه. لا تواجهوا ذلك الشخص، حتى لو كنتم تعرفونه، ولا تحذفوا أي شيء.[^8] اطلبوا المساعدة في اليوم نفسه من جهة لحماية الطفل أو طبيب أو خط مساعدة أو الشرطة، وابدؤوا بالجهة الأكثر أمانًا لطفلكم.
+لكن إن بدا طفلكم يائسًا، أو أخذ يودّع من حوله كأنه راحل، أو آذى نفسه، أو كنتم قلقين على سلامته لأي سبب آخر، فلا تنتظروا حتى يستعدّ.[^6] اسألوه مباشرة وبهدوء: «هل تفكّر في الموت أو في إنهاء حياتك؟» السؤال لا يزرع الفكرة في رأسه.[^5] وإن أجاب بنعم، أو لم تكونوا متأكدين، فاطلبوا المساعدة اليوم وابقوا معه. لا تصرخوا عليه، ولا تعاقبوه، ولا تعدوه بكتمان الأمر.[^7] ولا تأخذوا هاتفه عقابًا له، فقد يكون صلته بأصدقائه. لكن اسألوه هل يهدّده أحد عبر الهاتف أو يدفعه إلى إيذاء نفسه. وإن كان الأمر كذلك، فلا تتركوه وحده مع الهاتف: انظروا فيه معه، ولا تحذفوا أي شيء. وإن كانت هناك صور جنسية، فلا تفتحوها ولا تنسخوها ولا ترسلوها.
 
-لكن إن بدا طفلكم يائسًا، أو أخذ يودّع من حوله كأنه راحل، أو آذى نفسه، أو كنتم قلقين على سلامته لأي سبب آخر، فلا تنتظروا حتى يستعدّ.[^6] اسألوه مباشرة وبهدوء: «هل تفكّر في الموت أو في إنهاء حياتك؟» السؤال لا يزرع الفكرة في رأسه.[^5] وإن أجاب بنعم، أو لم تكونوا متأكدين، فاطلبوا المساعدة اليوم وابقوا معه. لا تصرخوا عليه، ولا تعاقبوه، ولا تأخذوا هاتفه، ولا تعدوه بكتمان الأمر.[^7]
+وإن أخبركم أن أحدًا يؤذيه أو يهدّده، فقولوا له إن الذنب ليس ذنبه. أبعدوا طفلكم عن ذلك الشخص، لكن لا تواجهوه، حتى لو كنتم تعرفونه، ولا تحذفوا أي شيء.[^8] اطلبوا المساعدة في اليوم نفسه من جهة لحماية الطفل أو طبيب أو خط مساعدة أو الشرطة، وابدؤوا بالجهة الأكثر أمانًا لطفلكم.
 
 إن كان أحد أفراد عائلتكم يعاني مع الشاشات ولا تعرفون كيف تساعدونه، تقدّم دورتنا [شخص أحبه ضائع في الشاشات](/courses/someone-i-love-lost-in-screens) دعمًا خطوة بخطوة.
 
@@ -138,6 +138,6 @@ legacy:
 [^4]: National Academies of Sciences, Engineering, and Medicine (2024). *Social Media and Adolescent Health*. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396
 [^5]: Dazzi T, Gribble R, Wessely S, Fear NT (2014). Does asking about suicide and related behaviours induce suicidal ideation? What is the evidence? *Psychological Medicine*, 44(16), 3361-3363. https://doi.org/10.1017/S0033291714001299
 [^6]: National Institute of Mental Health (US). Warning Signs of Suicide. https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide
-[^7]: US national suicide prevention lifeline. Help Someone Else. https://988lifeline.org/help-someone-else/
+[^7]: MyHealth.Alberta.ca (Government of Alberta, Canada). Talking About Suicide to Someone You're Worried About. https://myhealth.alberta.ca/Health/pages/conditions.aspx?hwid=acl8543&lang=en
 [^8]: Kids Helpline (Australia). Responding to disclosures of child abuse. https://kidshelpline.com.au/parents/issues/responding-disclosures-child-abuse
 [^9]: National Health Service (UK). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ and Poisoning. https://www.nhs.uk/conditions/poisoning/

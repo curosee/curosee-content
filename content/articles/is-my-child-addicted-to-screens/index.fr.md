@@ -21,7 +21,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 88fc790fa577edc8
+  sourceHash: df019b1748c5d355
 draft: true
 draftReason: Rewritten mental-health piece (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 aliases:
@@ -75,7 +75,9 @@ Pensez aux derniers mois, pas à un seul mauvais week-end. Demandez-vous :
 
 Si vous répondez oui à une ou deux questions, commencez par les étapes ci-dessous. Si vous répondez oui à plusieurs, ou si les problèmes durent depuis des mois, parlez-en à un professionnel. Si l'humeur ou la sécurité de votre enfant vous inquiète, ne comptez pas les réponses : allez directement à « Quand demander de l'aide », plus bas.
 
-Gardez en tête que le lien peut aller dans les deux sens. Une grande revue publiée en 2025 a montré que les enfants qui allaient déjà mal sur le plan émotionnel jouaient ensuite davantage, et que jouer davantage était suivi de plus de difficultés.[^3] Parfois, l'écran est une façon de faire face à autre chose. Un changement soudain peut être le signe que quelqu'un fait du mal à votre enfant.[^5] Et un enfant peut cacher une menace ou un harcèlement en ligne par peur de perdre son téléphone.[^6] Quand vous êtes seul avec lui, demandez-lui calmement : « Est-ce que quelqu'un te fait du mal ou te fait peur ? » S'il répond oui, ou si vous avez un doute, ne le punissez pas et ne lui prenez pas son téléphone. Allez directement à « Quand demander de l'aide », plus bas.
+Gardez en tête que le lien peut aller dans les deux sens. Une grande revue publiée en 2025 a montré que les enfants qui allaient déjà mal sur le plan émotionnel jouaient ensuite davantage, et que jouer davantage était suivi de plus de difficultés.[^3] Parfois, l'écran est une façon de faire face à autre chose.
+
+Un changement soudain peut être le signe que quelqu'un fait du mal à votre enfant.[^5] Et un enfant peut cacher une menace ou un harcèlement en ligne par peur de perdre son téléphone.[^6] Quand vous êtes seul avec lui, demandez-lui calmement : « Est-ce que quelqu'un te fait du mal ou te fait peur ? » S'il répond oui, ou si vous avez un doute, ne le punissez pas et ne lui prenez pas son téléphone. Allez directement à « Quand demander de l'aide », plus bas.
 
 ## Pourquoi certaines applis sont-elles si difficiles à lâcher ?
 
@@ -103,7 +105,7 @@ S'il s'est gravement blessé, s'il a avalé quelque chose de dangereux, ou si vo
 
 **Si votre enfant frappe quelqu'un ou casse des objets,** mettez d'abord tout le monde en sécurité et éloignez les autres enfants. Ne lui arrachez pas l'appareil des mains et ne rendez pas les coups. Plus tard, au calme, demandez-lui doucement si quelqu'un lui a fait du mal ou lui a fait peur. Si vous sentez que vous pourriez lui faire du mal, assurez-vous qu'il est en lieu sûr, sortez de la pièce et appelez une personne de confiance.
 
-**Si quelqu'un menace votre enfant, le fait chanter ou lui fait du mal,** en ligne ou à la maison, agissez aujourd'hui. Restez avec lui, dites-lui que ce n'est pas sa faute et demandez-lui s'il pense à mourir. Ne payez pas, n'effacez rien, ne répondez pas à cette personne et n'allez pas l'affronter, même si vous la connaissez.[^9][^10] Regardez le téléphone ensemble et notez les pseudos, mais ne faites jamais de capture d'écran ni de copie d'une image sexuelle, ne la transférez pas et ne la montrez à personne.[^11] Contactez un service de protection de l'enfance, un médecin, une ligne d'écoute ou la police, en commençant par le plus sûr pour votre enfant. Notre guide sur [le cyberharcèlement et les risques en ligne](/articles/child-cyberbullied-what-to-do) explique la suite.
+**Si quelqu'un menace votre enfant, le fait chanter ou lui fait du mal,** en ligne ou à la maison, agissez aujourd'hui. Restez avec lui, tenez-le à l'écart de cette personne, dites-lui que ce n'est pas sa faute et demandez-lui s'il pense à mourir. Ne payez pas, n'effacez rien, ne répondez pas à cette personne et n'allez pas l'affronter, même si vous la connaissez.[^9][^10] Regardez le téléphone ensemble et notez les pseudos, mais ne faites jamais de capture d'écran ni de copie d'une image sexuelle, ne la transférez pas et ne la montrez à personne.[^11] Contactez un service de protection de l'enfance, un médecin, une ligne d'écoute ou la police, en commençant par le plus sûr pour votre enfant. Notre guide sur [le cyberharcèlement et les risques en ligne](/articles/child-cyberbullied-what-to-do) explique la suite.
 
 Parlez-en à votre médecin traitant, au pédiatre de votre enfant ou à un psychologue si :
 

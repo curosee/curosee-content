@@ -21,7 +21,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 88fc790fa577edc8
+  sourceHash: df019b1748c5d355
 draft: true
 draftReason: Rewritten mental-health piece (TASK-024). Needs human review of the English source and owner approval for machine translations before publishing (AGENTS.md, health and safety pieces).
 aliases:
@@ -75,7 +75,9 @@ Piensa en los últimos meses, no en un mal fin de semana. Pregúntate:
 
 Si respondes que sí a una o dos, empieza por los pasos de abajo. Si respondes que sí a varias, o los problemas duran meses, habla con un profesional. Si te preocupa el ánimo o la seguridad de tu hijo, no cuentes las respuestas: ve directamente a "Cuándo pedir ayuda", más abajo.
 
-Recuerda que la relación puede ir en ambos sentidos. Una gran revisión de 2025 encontró que los niños que ya lo estaban pasando mal emocionalmente jugaban más después, y que jugar más iba seguido de más problemas.[^3] A veces, la pantalla es una forma de afrontar otra cosa. Un cambio repentino puede ser señal de que alguien le está haciendo daño.[^5] Y un niño puede ocultar una amenaza o un acoso en internet por miedo a perder el móvil.[^6] Cuando estén a solas, pregúntale con calma: "¿Alguien te hace daño o te da miedo?" Si dice que sí, o si tienes dudas, no lo castigues y no le quites el móvil. Ve directamente a "Cuándo pedir ayuda", más abajo.
+Recuerda que la relación puede ir en ambos sentidos. Una gran revisión de 2025 encontró que los niños que ya lo estaban pasando mal emocionalmente jugaban más después, y que jugar más iba seguido de más problemas.[^3] A veces, la pantalla es una forma de afrontar otra cosa.
+
+Un cambio repentino puede ser señal de que alguien le está haciendo daño a tu hijo.[^5] Y un niño puede ocultar una amenaza o un acoso en internet por miedo a perder el móvil.[^6] Cuando estén a solas, pregúntale con calma: "¿Alguien te hace daño o te da miedo?" Si dice que sí, o si tienes dudas, no lo castigues y no le quites el móvil. Ve directamente a "Cuándo pedir ayuda", más abajo.
 
 ## ¿Por qué cuesta tanto soltar algunas apps?
 
@@ -103,7 +105,7 @@ Si se ha hecho mucho daño, ha tragado algo peligroso o no puedes mantenerlo a s
 
 **Si tu hijo pega a alguien o rompe cosas,** primero pon a todos a salvo y aparta a los demás niños. No le arranques el dispositivo de las manos y no respondas con golpes. Más tarde, con calma, pregúntale con suavidad si alguien le ha hecho daño o lo ha asustado. Si sientes que podrías hacerle daño, asegúrate de que está en un lugar seguro, sal de la habitación y llama a alguien de confianza.
 
-**Si alguien amenaza a tu hijo, lo chantajea o le hace daño,** en internet o en casa, actúa hoy mismo. Quédate con él, dile que no es culpa suya y pregúntale si está pensando en morir. No pagues, no borres nada, no respondas a esa persona y no te enfrentes a ella, aunque la conozcas.[^9][^10] Revisa el teléfono con él y anota los nombres de usuario, pero nunca hagas capturas ni copias de una imagen sexual, ni la reenvíes ni se la enseñes a nadie.[^11] Contacta con un servicio de protección de la infancia, un médico, una línea de ayuda o la policía, empezando por lo más seguro para tu hijo. Nuestra guía sobre [ciberacoso y riesgos en internet](/articles/child-cyberbullied-what-to-do) explica los siguientes pasos.
+**Si alguien amenaza a tu hijo, lo chantajea o le hace daño,** en internet o en casa, actúa hoy mismo. Quédate con él, mantenlo lejos de esa persona, dile que no es culpa suya y pregúntale si está pensando en morir. No pagues, no borres nada, no respondas a esa persona y no te enfrentes a ella, aunque la conozcas.[^9][^10] Revisa el teléfono con él y anota los nombres de usuario, pero nunca hagas capturas ni copias de una imagen sexual, ni la reenvíes ni se la enseñes a nadie.[^11] Contacta con un servicio de protección de la infancia, un médico, una línea de ayuda o la policía, empezando por lo más seguro para tu hijo. Nuestra guía sobre [ciberacoso y riesgos en internet](/articles/child-cyberbullied-what-to-do) explica los siguientes pasos.
 
 Habla con tu médico de familia, con el pediatra de tu hijo o con un psicólogo si:
 

@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 6cda48227a01d7f1
+  sourceHash: dc22d2e850e76a31
 draft: true
 draftReason: "YMYL mental-health piece rewritten in TASK-024: needs a human (qualified) review of the source and translations, or explicit owner approval of machine translations, before publishing."
 aliases:
@@ -96,9 +96,9 @@ Choisissez un moment détendu, côte à côte plutôt que face à face. Gardez u
 
 Écoutez sans chercher à régler le problème tout de suite. Remerciez-le de vous en parler. Demandez ce qui l'aiderait. S'il ne veut pas parler, laissez la porte ouverte : « Quand tu seras prêt, je suis là. »
 
-S'il vous dit que quelqu'un lui fait du mal ou le menace, dites-lui que ce n'est pas sa faute. N'allez pas affronter cette personne, même si vous la connaissez, et n'effacez rien.[^8] Demandez de l'aide le jour même à un service de protection de l'enfance, un médecin, une ligne d'écoute ou la police, en commençant par le plus sûr pour votre enfant.
+Mais si votre enfant semble sans espoir, fait ses adieux ou se fait du mal, ou si vous craignez pour sa sécurité pour une autre raison, n'attendez pas qu'il soit prêt.[^6] Demandez-lui directement et calmement : « Est-ce que tu penses à mourir, ou à te tuer ? » Poser la question ne lui met pas l'idée en tête.[^5] S'il répond oui, ou si vous avez un doute, demandez de l'aide aujourd'hui et restez avec lui. Ne criez pas, ne le punissez pas et ne promettez pas de garder le secret.[^7] Ne lui prenez pas son téléphone pour le punir : c'est parfois son lien avec ses amis. Mais demandez-lui si quelqu'un, par téléphone ou en ligne, le menace ou le pousse à se faire du mal. Si oui, ne le laissez pas seul avec le téléphone : regardez-le ensemble et n'effacez rien. S'il y a des images sexuelles, ne les ouvrez pas, ne les copiez pas et ne les envoyez pas.
 
-Mais si votre enfant semble sans espoir, fait ses adieux ou se fait du mal, ou si vous craignez pour sa sécurité pour une autre raison, n'attendez pas qu'il soit prêt.[^6] Demandez-lui directement et calmement : « Est-ce que tu penses à mourir, ou à te tuer ? » Poser la question ne lui met pas l'idée en tête.[^5] S'il répond oui, ou si vous avez un doute, demandez de l'aide aujourd'hui et restez avec lui. Ne criez pas, ne le punissez pas, ne lui prenez pas son téléphone et ne promettez pas de garder le secret.[^7]
+S'il vous dit que quelqu'un lui fait du mal ou le menace, dites-lui que ce n'est pas sa faute. Tenez votre enfant à l'écart de cette personne, mais n'allez pas l'affronter, même si vous la connaissez, et n'effacez rien.[^8] Demandez de l'aide le jour même à un service de protection de l'enfance, un médecin, une ligne d'écoute ou la police, en commençant par le plus sûr pour votre enfant.
 
 Si un membre de votre famille a du mal avec les écrans et que vous ne savez pas comment l'aider, notre cours [Quelqu'un que j'aime est perdu dans les écrans](/courses/someone-i-love-lost-in-screens) propose un accompagnement pas à pas.
 
@@ -138,6 +138,6 @@ Cet article est une information générale, pas un avis médical. Si vous êtes 
 [^4]: National Academies of Sciences, Engineering, and Medicine (2024). *Social Media and Adolescent Health*. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396
 [^5]: Dazzi T, Gribble R, Wessely S, Fear NT (2014). Does asking about suicide and related behaviours induce suicidal ideation? What is the evidence? *Psychological Medicine*, 44(16), 3361-3363. https://doi.org/10.1017/S0033291714001299
 [^6]: National Institute of Mental Health (US). Warning Signs of Suicide. https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide
-[^7]: US national suicide prevention lifeline. Help Someone Else. https://988lifeline.org/help-someone-else/
+[^7]: MyHealth.Alberta.ca (Government of Alberta, Canada). Talking About Suicide to Someone You're Worried About. https://myhealth.alberta.ca/Health/pages/conditions.aspx?hwid=acl8543&lang=en
 [^8]: Kids Helpline (Australia). Responding to disclosures of child abuse. https://kidshelpline.com.au/parents/issues/responding-disclosures-child-abuse
 [^9]: National Health Service (UK). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ and Poisoning. https://www.nhs.uk/conditions/poisoning/

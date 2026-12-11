@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 9bdb5c091becbcf7
+  sourceHash: 4dabf5e38332397e
 draft: true
 draftReason: Rewritten December 2026 (YMYL, neurodevelopmental conditions); needs human review or owner approval of machine translations before publishing
 aliases:
@@ -82,9 +82,13 @@ Elige las herramientas con el docente, para que encajen con cómo aprende tu hij
 
 ## Cuándo pedir ayuda
 
+Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país. Busca una línea de ayuda gratuita en [Find A Helpline](https://findahelpline.com). Si no hay ninguna para tu país, acude a un médico, a un hospital o a un adulto de confianza.
+
+Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy y quédate con él.
+
 No esperes a ver si con menos pantallas mejora.
 
-**Si tu hijo pierde palabras o habilidades que ya tenía,** consulta pronto a un médico, y hoy mismo si ha sido de repente. Pregúntale también, con suavidad, si alguien le hace daño o le da miedo. Si dice que sí, busca ayuda ese mismo día en un médico, una línea de ayuda o un servicio de protección de la infancia.
+**Si tu hijo pierde palabras o habilidades que ya tenía,** consulta pronto a un médico, y hoy mismo si ha sido de repente. Pregúntale también, con suavidad, si alguien le hace daño o le da miedo. Si dice que sí, o si tienes dudas, mantenlo lejos de esa persona, no te enfrentes a nadie por tu cuenta y busca ayuda ese mismo día en un médico, una línea de ayuda o un servicio de protección de la infancia.
 
 **Si tu hijo pequeño habla mucho menos que otros niños de su edad,** no responde a su nombre o rara vez señala cosas, consulta también pronto a un médico.
 

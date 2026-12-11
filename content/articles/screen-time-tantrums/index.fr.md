@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: ae8e3c4e1076f9fe
+  sourceHash: e301e5c1667a90a4
 draft: false
 aliases:
   - /articles/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant
@@ -101,7 +101,7 @@ Si quelqu'un est en danger immédiat, appelez tout de suite le numéro d'urgence
 
 Si votre enfant parle de se faire du mal ou de ne plus vouloir vivre, demandez de l'aide aujourd'hui et restez avec lui.
 
-**Si quelqu'un reçoit des coups ou risque d'être blessé,** mettez d'abord tout le monde en sécurité : éloignez les autres enfants et les objets durs. Si votre enfant devient soudain beaucoup plus agressif, demandez-lui doucement si quelqu'un lui a fait du mal ou peur.
+**Si quelqu'un reçoit des coups ou risque d'être blessé,** mettez d'abord tout le monde en sécurité : éloignez les autres enfants et les objets durs. Si votre enfant devient soudain beaucoup plus agressif, demandez-lui doucement si quelqu'un lui a fait du mal ou peur. S'il répond oui, ou si vous avez un doute, tenez-le à l'écart de cette personne, n'allez affronter personne vous-même et demandez de l'aide le jour même à un médecin, une ligne d'écoute ou un service de protection de l'enfance.
 
 **Si vous sentez que vous allez perdre le contrôle,** mettez d'abord votre enfant en lieu sûr : un bébé ou un tout-petit dans son lit à barreaux, un plus grand dans une pièce sans danger. Ne secouez et ne frappez jamais un enfant. Passez dans la pièce d'à côté, appelez quelqu'un de confiance et allez voir votre enfant à quelques minutes d'intervalle.[^6]
 

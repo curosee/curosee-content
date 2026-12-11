@@ -74,7 +74,9 @@ Think about the last few months, not one bad weekend. Ask yourself:
 
 If you answer yes to one or two, start with the steps below. If you answer yes to several, or the problems have lasted months, talk to a professional. If you are worried about your child's mood or safety, don't count the answers: go straight to "When to get help" below.
 
-Remember that the link can run both ways. A large 2025 review found that children who were already struggling emotionally went on to game more, and that more gaming was followed by more problems.[^3] Sometimes the screen is a way of coping with something else. A sudden change can be a sign that someone is hurting your child.[^5] And a child may hide a threat or bullying online for fear of losing the phone.[^6] When you are alone together, ask calmly: "Is anyone hurting you or scaring you?" If the answer is yes, or you are not sure, don't punish your child and don't take the phone away. Go straight to "When to get help" below.
+Remember that the link can run both ways. A large 2025 review found that children who were already struggling emotionally went on to game more, and that more gaming was followed by more problems.[^3] Sometimes the screen is a way of coping with something else.
+
+A sudden change can be a sign that someone is hurting your child.[^5] And a child may hide a threat or bullying online for fear of losing the phone.[^6] When you are alone together, ask calmly: "Is anyone hurting you or scaring you?" If the answer is yes, or you are not sure, don't punish your child and don't take the phone away. Go straight to "When to get help" below.
 
 ## Why are some apps so hard to put down?
 
@@ -102,7 +104,7 @@ If they have hurt themselves badly, have swallowed something dangerous, or you c
 
 **If your child hits people or breaks things,** first make everyone safe and move other children away. Don't pull the device out of their hands, and don't hit back. Later, when things are calm, ask gently whether someone has hurt or frightened them. If you feel you might hurt your child, make sure they are somewhere safe, leave the room and call someone you trust.
 
-**If someone is threatening, blackmailing or hurting your child,** online or at home, act today. Stay with your child, say it is not their fault, and ask whether they are thinking about dying. Do not pay, do not delete anything, and do not reply to that person or confront them, even if you know them.[^9][^10] Go through the phone together and note the usernames, but never screenshot, copy, forward or show anyone a sexual image.[^11] Contact a child-protection service, a doctor, a helpline or the police, starting with the one that is safest for your child. Our guide to [cyberbullying and online risks](/articles/child-cyberbullied-what-to-do) explains the next steps.
+**If someone is threatening, blackmailing or hurting your child,** online or at home, act today. Stay with your child, keep them away from that person, say it is not their fault, and ask whether they are thinking about dying. Do not pay, do not delete anything, and do not reply to that person or confront them, even if you know them.[^9][^10] Go through the phone together and note the usernames, but never screenshot, copy, forward or show anyone a sexual image.[^11] Contact a child-protection service, a doctor, a helpline or the police, starting with the one that is safest for your child. Our guide to [cyberbullying and online risks](/articles/child-cyberbullied-what-to-do) explains the next steps.
 
 Talk to your family doctor, your child's paediatrician or a psychologist if:
 

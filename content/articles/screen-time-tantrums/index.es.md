@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: ae8e3c4e1076f9fe
+  sourceHash: e301e5c1667a90a4
 draft: false
 aliases:
   - /articles/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant
@@ -101,7 +101,7 @@ Si alguien está en peligro inmediato, llama ahora al número de emergencias de 
 
 Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy y quédate con él.
 
-**Si alguien está recibiendo golpes o puede salir herido,** primero pon a todos a salvo: aleja a los demás niños y los objetos duros. Si tu hijo se vuelve de pronto mucho más agresivo, pregúntale con suavidad si alguien le ha hecho daño o lo ha asustado.
+**Si alguien está recibiendo golpes o puede salir herido,** primero pon a todos a salvo: aleja a los demás niños y los objetos duros. Si tu hijo se vuelve de pronto mucho más agresivo, pregúntale con suavidad si alguien le ha hecho daño o lo ha asustado. Si dice que sí, o si tienes dudas, mantenlo lejos de esa persona, no te enfrentes a nadie por tu cuenta y busca ayuda ese mismo día en un médico, una línea de ayuda o un servicio de protección de la infancia.
 
 **Si sientes que vas a perder el control,** primero deja a tu hijo en un lugar seguro: un bebé o un niño pequeño en su cuna, uno mayor en una habitación sin peligros. Nunca sacudas ni pegues a un niño. Ve a la habitación de al lado, llama a alguien de confianza y ve a ver a tu hijo cada pocos minutos.[^6]
 

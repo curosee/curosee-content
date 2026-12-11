@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 9bdb5c091becbcf7
+  sourceHash: 4dabf5e38332397e
 draft: true
 draftReason: Rewritten December 2026 (YMYL, neurodevelopmental conditions); needs human review or owner approval of machine translations before publishing
 aliases:
@@ -82,9 +82,13 @@ Choisissez ces outils avec l'enseignant, pour qu'ils correspondent à la façon 
 
 ## Quand demander de l'aide
 
+Si quelqu'un est en danger immédiat, appelez tout de suite le numéro d'urgence local. Cherchez une ligne d'écoute gratuite sur [Find A Helpline](https://findahelpline.com). S'il n'y en a pas pour votre pays, adressez-vous à un médecin, à un hôpital ou à un adulte de confiance.
+
+Si votre enfant parle de se faire du mal ou de ne plus vouloir vivre, demandez de l'aide aujourd'hui et restez avec lui.
+
 N'attendez pas de voir si moins d'écrans suffit.
 
-**Si votre enfant perd des mots ou des acquis,** consultez vite un médecin, et dès aujourd'hui si c'est arrivé d'un coup. Demandez-lui aussi, doucement, si quelqu'un lui fait du mal ou lui fait peur. S'il répond oui, demandez de l'aide le jour même à un médecin, une ligne d'écoute ou un service de protection de l'enfance.
+**Si votre enfant perd des mots ou des acquis,** consultez vite un médecin, et dès aujourd'hui si c'est arrivé d'un coup. Demandez-lui aussi, doucement, si quelqu'un lui fait du mal ou lui fait peur. S'il répond oui, ou si vous avez un doute, tenez-le à l'écart de cette personne, n'allez affronter personne vous-même et demandez de l'aide le jour même à un médecin, une ligne d'écoute ou un service de protection de l'enfance.
 
 **Si votre jeune enfant parle beaucoup moins que les enfants de son âge,** ne réagit pas à son prénom ou montre rarement du doigt, consultez vite un médecin aussi.
 

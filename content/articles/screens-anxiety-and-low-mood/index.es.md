@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 6cda48227a01d7f1
+  sourceHash: dc22d2e850e76a31
 draft: true
 draftReason: "YMYL mental-health piece rewritten in TASK-024: needs a human (qualified) review of the source and translations, or explicit owner approval of machine translations, before publishing."
 aliases:
@@ -96,9 +96,9 @@ Elige un momento relajado, uno al lado del otro en vez de cara a cara. Usa un to
 
 Escucha sin intentar arreglarlo enseguida. Dale las gracias por contártelo. Pregunta qué le ayudaría. Si no quiere hablar, deja la puerta abierta: «Cuando quieras, aquí estoy».
 
-Si te cuenta que alguien le hace daño o lo amenaza, dile que no es culpa suya. No te enfrentes a esa persona, aunque la conozcas, y no borres nada.[^8] Busca ayuda ese mismo día en un servicio de protección de la infancia, un médico, una línea de ayuda o la policía, empezando por lo más seguro para tu hijo.
+Pero si tu hijo parece sin esperanza, se despide como si fuera para siempre o se hace daño, o si te preocupa su seguridad por cualquier otro motivo, no esperes a que quiera hablar.[^6] Pregúntale directamente y con calma: «¿Estás pensando en morir o en quitarte la vida?». Preguntarlo no le mete la idea en la cabeza.[^5] Si dice que sí, o si tienes dudas, busca ayuda hoy y quédate con él. No le grites, no lo castigues y no prometas guardar el secreto.[^7] No le quites el móvil como castigo: puede ser su vínculo con sus amigos. Pero pregúntale si alguien lo amenaza por el móvil o lo empuja a hacerse daño. Si es así, no lo dejes a solas con el móvil: míralo con él y no borres nada. Si hay imágenes sexuales, no las abras, no las copies y no las envíes.
 
-Pero si tu hijo parece sin esperanza, se despide como si fuera para siempre o se hace daño, o si te preocupa su seguridad por cualquier otro motivo, no esperes a que quiera hablar.[^6] Pregúntale directamente y con calma: «¿Estás pensando en morir o en quitarte la vida?». Preguntarlo no le mete la idea en la cabeza.[^5] Si dice que sí, o si tienes dudas, busca ayuda hoy y quédate con él. No le grites, no lo castigues, no le quites el móvil y no prometas guardar el secreto.[^7]
+Si te cuenta que alguien le hace daño o lo amenaza, dile que no es culpa suya. Mantén a tu hijo lejos de esa persona, pero no te enfrentes a ella, aunque la conozcas, y no borres nada.[^8] Busca ayuda ese mismo día en un servicio de protección de la infancia, un médico, una línea de ayuda o la policía, empezando por lo más seguro para tu hijo.
 
 Si alguien de tu familia tiene dificultades con las pantallas y no sabes cómo ayudar, nuestro curso [Alguien a quien quiero está perdido en las pantallas](/courses/someone-i-love-lost-in-screens) ofrece apoyo paso a paso.
 
@@ -138,6 +138,6 @@ Este artículo es información general, no consejo médico. Si te preocupa tu hi
 [^4]: National Academies of Sciences, Engineering, and Medicine (2024). *Social Media and Adolescent Health*. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396
 [^5]: Dazzi T, Gribble R, Wessely S, Fear NT (2014). Does asking about suicide and related behaviours induce suicidal ideation? What is the evidence? *Psychological Medicine*, 44(16), 3361-3363. https://doi.org/10.1017/S0033291714001299
 [^6]: National Institute of Mental Health (US). Warning Signs of Suicide. https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide
-[^7]: US national suicide prevention lifeline. Help Someone Else. https://988lifeline.org/help-someone-else/
+[^7]: MyHealth.Alberta.ca (Government of Alberta, Canada). Talking About Suicide to Someone You're Worried About. https://myhealth.alberta.ca/Health/pages/conditions.aspx?hwid=acl8543&lang=en
 [^8]: Kids Helpline (Australia). Responding to disclosures of child abuse. https://kidshelpline.com.au/parents/issues/responding-disclosures-child-abuse
 [^9]: National Health Service (UK). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ and Poisoning. https://www.nhs.uk/conditions/poisoning/

@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 6cda48227a01d7f1
+  sourceHash: dc22d2e850e76a31
 draft: true
 draftReason: "YMYL mental-health piece rewritten in TASK-024: needs a human (qualified) review of the source and translations, or explicit owner approval of machine translations, before publishing."
 aliases:
@@ -96,9 +96,9 @@ legacy:
 
 بدون عجله برای حل کردن گوش کنید. از او تشکر کنید که گفت. بپرسید چه چیزی کمکش می‌کند. اگر نخواست حرف بزند، در را باز بگذارید: «هر وقت آماده بودی، من هستم.»
 
-اگر گفت کسی به او آسیب می‌زند یا تهدیدش می‌کند، بگویید تقصیر او نیست. با آن شخص روبه‌رو نشوید، حتی اگر او را می‌شناسید، و چیزی را پاک نکنید.[^8] همان روز از یک نهاد حمایت از کودکان، پزشک، خط کمک یا پلیس کمک بگیرید و از جایی شروع کنید که برای فرزندتان امن‌تر است.
+اما اگر فرزندتان ناامید به نظر می‌رسد، طوری خداحافظی می‌کند که انگار آخرین بار است، به خودش آسیب می‌زند، یا به هر دلیل دیگری نگران جانش هستید، منتظر نمانید تا آماده شود.[^6] مستقیم و با آرامش بپرسید: «به مردن یا تمام کردن زندگی‌ات فکر می‌کنی؟» پرسیدن، این فکر را در سرش نمی‌اندازد.[^5] اگر جوابش بله بود، یا مطمئن نبودید، همین امروز کمک بگیرید و کنارش بمانید. سرش داد نزنید، تنبیهش نکنید و قول ندهید که به کسی نمی‌گویید.[^7] گوشی‌اش را برای تنبیه نگیرید، چون ممکن است راه ارتباطش با دوستانش باشد. اما بپرسید آیا کسی از راه گوشی تهدیدش می‌کند یا او را به آسیب زدن به خودش وامی‌دارد. اگر این‌طور است، او را با گوشی تنها نگذارید: با هم به آن نگاه کنید و چیزی را پاک نکنید. اگر تصویر جنسی در آن هست، آن را باز نکنید، کپی نکنید و برای کسی نفرستید.
 
-اما اگر فرزندتان ناامید به نظر می‌رسد، طوری خداحافظی می‌کند که انگار آخرین بار است، به خودش آسیب می‌زند، یا به هر دلیل دیگری نگران جانش هستید، منتظر نمانید تا آماده شود.[^6] مستقیم و با آرامش بپرسید: «به مردن یا تمام کردن زندگی‌ات فکر می‌کنی؟» پرسیدن، این فکر را در سرش نمی‌اندازد.[^5] اگر جوابش بله بود، یا مطمئن نبودید، همین امروز کمک بگیرید و کنارش بمانید. سرش داد نزنید، تنبیهش نکنید، گوشی‌اش را نگیرید و قول ندهید که به کسی نمی‌گویید.[^7]
+اگر گفت کسی به او آسیب می‌زند یا تهدیدش می‌کند، بگویید تقصیر او نیست. فرزندتان را از آن شخص دور نگه دارید، اما با آن شخص روبه‌رو نشوید، حتی اگر او را می‌شناسید، و چیزی را پاک نکنید.[^8] همان روز از یک نهاد حمایت از کودکان، پزشک، خط کمک یا پلیس کمک بگیرید و از جایی شروع کنید که برای فرزندتان امن‌تر است.
 
 اگر یکی از اعضای خانواده با صفحه‌نمایش مشکل دارد و نمی‌دانید چطور کمکش کنید، دورهٔ ما [کسی که دوستش دارم در صفحه‌نمایش گم شده](/courses/someone-i-love-lost-in-screens) حمایتی گام‌به‌گام ارائه می‌دهد.
 
@@ -138,6 +138,6 @@ legacy:
 [^4]: National Academies of Sciences, Engineering, and Medicine (2024). *Social Media and Adolescent Health*. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396
 [^5]: Dazzi T, Gribble R, Wessely S, Fear NT (2014). Does asking about suicide and related behaviours induce suicidal ideation? What is the evidence? *Psychological Medicine*, 44(16), 3361-3363. https://doi.org/10.1017/S0033291714001299
 [^6]: National Institute of Mental Health (US). Warning Signs of Suicide. https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide
-[^7]: US national suicide prevention lifeline. Help Someone Else. https://988lifeline.org/help-someone-else/
+[^7]: MyHealth.Alberta.ca (Government of Alberta, Canada). Talking About Suicide to Someone You're Worried About. https://myhealth.alberta.ca/Health/pages/conditions.aspx?hwid=acl8543&lang=en
 [^8]: Kids Helpline (Australia). Responding to disclosures of child abuse. https://kidshelpline.com.au/parents/issues/responding-disclosures-child-abuse
 [^9]: National Health Service (UK). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ and Poisoning. https://www.nhs.uk/conditions/poisoning/

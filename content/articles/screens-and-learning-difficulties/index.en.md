@@ -79,9 +79,13 @@ Choose tools with the teacher, so they match how your child is taught at school.
 
 ## When to get help
 
+If someone is in immediate danger, call your local emergency number now. Look for a free helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go to a doctor, a hospital or an adult you trust.
+
+If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them.
+
 Don't wait to see whether less screen time helps.
 
-**If your child loses words or skills they used to have,** see a doctor soon, and today if it happened suddenly. Ask gently, too, whether someone is hurting or frightening them. If the answer is yes, get help the same day from a doctor, a helpline or a child-protection service.
+**If your child loses words or skills they used to have,** see a doctor soon, and today if it happened suddenly. Ask gently, too, whether someone is hurting or frightening them. If the answer is yes, or you are not sure, keep your child away from that person, don't confront anyone yourself, and get help the same day from a doctor, a helpline or a child-protection service.
 
 **If your young child talks much less than other children of that age,** does not respond to their name or rarely points, see a doctor soon too.
 
