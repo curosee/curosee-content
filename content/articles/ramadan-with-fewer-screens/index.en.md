@@ -81,7 +81,7 @@ On the evening nobody wants to, draw a smile and go to bed.
 
 We'd keep one Ramadan series, chosen for the youngest child still up, with every phone [in a basket](/articles/screens-at-the-dinner-table).
 
-For school nights, the Saudi Ministry of Health advises 9 to 12 hours of sleep at ages 6 to 12, 8 to 10 for teenagers, and the usual bedtime at weekends too.[^2] Count back from your first alarm, even one before dawn. Late episodes can wait until tomorrow. Mark iftar and bedtime screen-free in our [planner](/tools/family-scheduler).
+For school nights, the Saudi Ministry of Health advises 9 to 12 hours of sleep a day at ages 6 to 12, 8 to 10 for teenagers, and the usual bedtime at weekends too.[^2] Count back from your first alarm, even one before dawn. Mark iftar and bedtime screen-free in our [planner](/tools/family-scheduler).
 
 ## Try this offline
 
@@ -93,7 +93,7 @@ For school nights, the Saudi Ministry of Health advises 9 to 12 hours of sleep a
 
 ## When to get help
 
-**If your child feels dizzy, faint or very thirsty, let them lie down, then help them sit up and drink in small sips, straight away, whatever the time. Ask your doctor the same day.**[^3] If they are confused, unusually sleepy, hard to wake or breathing fast, call your local emergency number now.[^4] Never pour a drink into the mouth of a child who isn't fully awake. This is health advice, for any child in any month.
+**Whatever the time, give a very thirsty child a drink straight away. If your child feels dizzy or faint, or has just fainted, lay them on their back with their legs raised until it passes, then help them sit up slowly and drink in small sips. Ask your doctor the same day.**[^3] If they don't wake within a minute, or are confused, unusually sleepy, hard to wake or breathing fast, give nothing by mouth and call your local emergency number now.[^4] Do the same if they start jerking, get hurt, have chest pain, or don't fully recover.[^3] This is health advice, for any child in any month.
 
 A child who still won't eat or drink when the table is laid needs a doctor the same day. If your child is ill or takes medicine, ask your doctor before Ramadan; don't change a dose or its time yourself.
 
