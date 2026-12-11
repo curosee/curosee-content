@@ -7,7 +7,7 @@ sourceLocale: en
 translation:
   status: source
 draft: true
-draftReason: "About page, needs the owner's review before publication (AGENTS.md); then set draft to false in every locale"
+draftReason: "About page with the founder's note, needs the owner's review before publication (AGENTS.md); then translate and set draft to false in every locale"
 legacy:
   wpId: 147
   wpUrl: https://cms.curosee.com/about/
@@ -16,6 +16,12 @@ legacy:
 Dinner is ready. One person is finishing a message, another is finishing a level, and someone has to ask three times. If that sounds like your home, CuroSee is for you.
 
 We help families find a calmer balance with screens, so there is more room for the rest: sleep, play, conversation and time together.
+
+## Why CuroSee exists
+
+> CuroSee started at home. I want to protect children from screen dependence, starting with my own family. I'm not against technology: I want children to use screens in a balanced, conscious way, with plenty of real alternatives, from board games to time outdoors. So I built what I wanted for my own family: clear answers based on research, small steps that fit a real evening, and ideas that lead away from the screen. Then I made it free, in five languages, for every family.
+
+**Amir Moradi**, founder. Made in France.
 
 ## What we believe
 
