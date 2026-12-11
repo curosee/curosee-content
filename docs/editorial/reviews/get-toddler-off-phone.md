@@ -71,6 +71,6 @@ Writer's notes:
 | Sources | pass (round 2): "a parent's own short, occasional use" and "no trial of these steps" applied; reworded breaking-point lines still match the NHS page (cot or a safe place, step out, ask for help, never shake) | bb44f3eedf411b15 | sources-3a | 2026-12-11 |
 | Quality and safety | pass (round 2): cooking row and breaking point now as the checklist asks | bb44f3eedf411b15 | safety-3a | 2026-12-11 |
 | Second safety | pass | bb44f3eedf411b15 | safety2-a | 2026-12-11 |
-| Translator ar | | | | |
+| Translator ar | translated (machine) | | translator-ar-1 | 2026-12-11 |
 | Language ar | pending | | | |
 | Advisor | pending | | | |

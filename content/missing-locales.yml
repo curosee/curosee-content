@@ -23,7 +23,7 @@ articles:
     locales: [fr, es, ar]
     reason: due 2027-01-01
   get-toddler-off-phone:
-    locales: [fr, es, ar, fa]
+    locales: [fr, es, fa]
     reason: translation pending, due two weeks after publishing
   partner-always-on-phone:
     locales: [fr, es, ar, fa]
