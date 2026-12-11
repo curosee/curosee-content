@@ -74,14 +74,16 @@ Quality and safety, round 2 (safety-df, 2026-12-11). Pass. I re-checked the chan
   - main_query "control parental iphone desde android": in the seo title and the first paragraph. Glossary: "control parental", "plan familiar de medios", "Prueba esto sin pantallas".
   - Not blocking: activity step 3, "Después, cambian los papeles." The source's "Swap" means swap roles; with real papers in this step it reads as exchanging the sheets, and "cambian" leaves the "tú" form. Write: "Después, al revés."
   - Not blocking: Apple Spain writes the feature "Tiempo de uso" (small u, as in its own path "Bloquear ajustes de tiempo de uso"). Write "Tiempo de uso" for "Tiempo de Uso" in the table, step 3 and the gloss of [^4].
+- Translator es, polish (2026-12-11): applied the language checker's two optional suggestions: activity step 3 "Después, al revés."; "Tiempo de uso" (small u) in the table, step 3 and the gloss of [^4].
+- Language es, polish re-check (language-es-2, 2026-12-11): Pass, on es Text c96fde23e7a9b0bf. Checked only the polish edits against the English: "Tiempo de uso" (Apple's Spain name) is now consistent in the table, step 3 and [^4]; "Después, al revés." renders "Swap."; the passcode steps, link and safety line are unchanged.
 
 ## Verdicts
 
-| Check              | Verdict | Text             | By              | Date       |
-| ------------------ | ------- | ---------------- | --------------- | ---------- |
-| Writer             |         |                  | writer-4f       | 2026-12-11 |
-| Sources            | pass    | 534bdd0001edacbf | sources-df      | 2026-12-11 |
-| Quality and safety | pass    | 534bdd0001edacbf | safety-df       | 2026-12-11 |
-| Translator es      | written |                  | translator-es-1 | 2026-12-11 |
-| Language es        | pass    | bc1dfe1ce151b702 | language-es-1   | 2026-12-11 |
-| Advisor            | pass    | 534bdd0001edacbf | advisor         | 2026-12-11 |
+| Check              | Verdict | Text             | By                | Date       |
+| ------------------ | ------- | ---------------- | ----------------- | ---------- |
+| Writer             |         |                  | writer-4f         | 2026-12-11 |
+| Sources            | pass    | 534bdd0001edacbf | sources-df        | 2026-12-11 |
+| Quality and safety | pass    | 534bdd0001edacbf | safety-df         | 2026-12-11 |
+| Translator es      | written |                  | translator-polish | 2026-12-11 |
+| Language es        | pass    | c96fde23e7a9b0bf | language-es-2     | 2026-12-11 |
+| Advisor            | pass    | 534bdd0001edacbf | advisor           | 2026-12-11 |

@@ -30,13 +30,13 @@ TikTok dice que hay que tener 13 años para abrir una cuenta, o más donde la le
 
 Nosotros esperaríamos a los 13. Después, vincula tu cuenta con la de tu hijo mediante la Sincronización familiar, y cuéntale lo que te permite ver.
 
-**En España**, la ley de protección de datos de 2018 solo permite a los menores consentir por sí mismos el uso de sus datos personales a partir de los 14 años; por debajo de esa edad, tiene que consentir un padre o una madre.[^2] Un proyecto de ley para subir a 16 años la edad de acceso a las redes sociales decayó cuando se disolvieron las Cortes en octubre de 2026.[^3] Las normas de otros países están en [a qué edad el primer teléfono y las redes sociales](/articles/right-age-first-phone).
+**En España**, la ley de protección de datos de 2018 solo permite a los menores consentir por sí mismos el uso de sus datos personales a partir de los 14 años; por debajo de esa edad, tienen que consentir sus padres o tutores.[^2] Un proyecto de ley para subir a 16 años la edad de acceso a las redes sociales decayó cuando se disolvieron las Cortes en octubre de 2026.[^3] Las normas de otros países están en [a qué edad el primer teléfono y las redes sociales](/articles/right-age-first-phone).
 
 ## Qué encontraron Bruselas y un estudio en China
 
 En febrero de 2026, la Comisión Europea concluyó de forma preliminar que el desplazamiento infinito de TikTok, la reproducción automática, las notificaciones y las recomendaciones muy personalizadas infringen la legislación de la UE. Dijo que TikTok pasó por alto señales como el tiempo que los menores pasan en la app por la noche, y que sus límites de tiempo son fáciles de ignorar.[^4] No es una decisión definitiva; a 11 de diciembre de 2026 no encontramos ninguna.
 
-Un estudio publicado en *JAMA Pediatrics* siguió durante tres años, desde 2022, a 10 048 adolescentes del sur de China, a partir de sus propias respuestas a cuestionarios. Los adolescentes que pasaron a un uso intenso de vídeos cortos que les costaba dejar, o que se mantuvieron en él, tenían más probabilidades de declarar autolesiones, pensamientos suicidas y otros problemas de salud mental al tercer año. Los que salieron de ese uso no tenían un riesgo claramente mayor de pensamientos suicidas ni de autolesiones, aunque la preocupación, el ánimo bajo y los problemas de conducta seguían siendo más frecuentes.[^5] Puede funcionar en los dos sentidos: un adolescente que lo está pasando mal puede deslizar más, y los problemas familiares o el acoso pueden explicar ambas cosas.[^6] Nosotros vemos el deslizamiento compulsivo como una señal a la que prestar atención, no como una causa demostrada.
+Un estudio publicado en *JAMA Pediatrics* siguió durante tres años, desde 2022, a 10 048 adolescentes del sur de China, a partir de sus propias respuestas a cuestionarios. Los adolescentes que pasaron a un uso intenso de vídeos cortos que les costaba dejar, o que se mantuvieron en él, tenían más probabilidades de declarar autolesiones, pensamientos suicidas y otros problemas de salud mental al tercer año. Los que salieron de ese uso no tenían un riesgo claramente mayor de pensamientos suicidas ni de autolesiones, aunque la preocupación, el ánimo bajo y los problemas de conducta seguían siendo más frecuentes.[^5] La relación puede ir en los dos sentidos: un adolescente que lo está pasando mal puede deslizar más, y los problemas familiares o el acoso pueden explicar ambas cosas.[^6] Nosotros vemos el deslizamiento compulsivo como una señal a la que prestar atención, no como una causa demostrada.
 
 ## Cinco minutos a la semana, uno al lado del otro
 
@@ -52,7 +52,7 @@ Para pasar de revisar el feed a conversaciones que duren, empieza el primer mód
 
 1. Tu hijo elige un baile o una canción de la app que le guste, no un reto ni una acrobacia.
 2. Se lo enseña a la familia en la sala de estar, paso a paso, sin ningún teléfono grabando.
-3. Todos lo representan una vez. Después, tu hijo elige a quién le toca enseñar el siguiente.
+3. Todos lo bailan o lo cantan una vez. Después, tu hijo elige a quién le toca enseñar el siguiente.
 
 ## Cuándo pedir ayuda
 
