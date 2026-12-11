@@ -31,9 +31,15 @@ articles:
   how-long-screen-detox-takes:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
+  kids-bypassing-screen-limits:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   partner-always-on-phone:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
+  phone-contract-for-kids:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   phones-out-of-the-bedroom:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -50,6 +56,9 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
   should-kids-earn-screen-time:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
+  taking-away-phone-as-punishment:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   toddler-wont-eat-without-screen:
