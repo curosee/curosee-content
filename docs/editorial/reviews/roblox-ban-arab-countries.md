@@ -108,11 +108,13 @@ Second safety (safety2-f), follow-up, read in Arabic: «ادعوا أصدقاء 
 
 Sources, follow-up (sources-f, 2026-12-11, Text cfa811270099f9bc): ar offline step 2 wording only («ادعوا أصدقاء طفلكم»), no fact changed; the en description's restored clause matches the article. Pass.
 
+Writer, follow-ups (2026-12-11), editor-f: from safety-f's note (record 21bfa38), on the coordinator's instruction: the blackmail paragraph's link now goes to /articles/child-blackmailed-online instead of /articles/child-cyberbullied-what-to-do. In index.ar.md the link text «ماذا تفعلون في أول 24 ساعة» is now «حين يهدّد أحدٌ بنشر صور طفلكم»; in index.en.md "what to do in the first 24 hours" is now "when someone threatens to share pictures of your child". child-blackmailed-online has no ar version yet, so Arabic readers reach the English page. New ar Text 3656dce918413235, sourceHash 8ce085d8b8c2cced, 804 words; en translation.sourceHash set to 8ce085d8b8c2cced, en Text 211f6bd9dbdc0177. Language en needs a new read.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
 | ------------------ | -------------------- | ---------------- | --------------- | ---------- |
-| Writer             | written              | cfa811270099f9bc | writer-4g       | 2026-12-11 |
+| Writer             | written              | 3656dce918413235 | writer-4g       | 2026-12-11 |
 | Sources            | pass                 | cfa811270099f9bc | sources-f       | 2026-12-11 |
 | Quality and safety | pass | cfa811270099f9bc | safety-f | 2026-12-11 |
 | Second safety      | pass                 | cfa811270099f9bc | safety2-f       | 2026-12-11 |
