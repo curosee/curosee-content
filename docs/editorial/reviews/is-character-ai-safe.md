@@ -93,11 +93,13 @@ Writer fixes, round 2 (writer-5j, 2026-12-11):
 
 Quality and safety, round 3 (safety-j, 2026-12-11, on Text 4b7c6bb38122c521): pass. Checked the changes: the sexual-picture sentence (don't open it; never screenshot, copy, send on or show the school, real or AI-made, even to report it; note names and dates; police) is stronger than before; the deletion cell keeps "ask the police first, and don't download or share the chats" with the footnote moved. The 63-word opening stays, as the advisor accepted.
 
+Writer, follow-ups (2026-12-11), editor-f: links to the AI cluster, no new claims: "More on why an AI friend can matter so much: [my child has an AI friend]." at the end of the first paragraph of "If your teen has been on it"; "If they turn to a general chatbot instead, [is ChatGPT safe for kids?] covers teen settings." before "Agree what fills the evenings instead". New Text 7fd8bf2469c34fa1, 771 words (straight-answer 400-700, within 15%). Not changed (outside this brief): the "First steps" link still goes to /articles/child-cyberbullied-what-to-do, whose sextortion section is now a short summary pointing to /articles/child-blackmailed-online.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
 | ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | 4b7c6bb38122c521 | writer-5j | 2026-12-11 |
+| Writer             | written | 7fd8bf2469c34fa1 | writer-5j | 2026-12-11 |
 | Sources            | pass    | 4b7c6bb38122c521 | sources-j | 2026-12-11 |
 | Quality and safety | pass    | 4b7c6bb38122c521 | safety-j  | 2026-12-11 |
 | Second safety      | pass    | 4b7c6bb38122c521 | safety2-a | 2026-12-11 |
