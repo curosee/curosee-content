@@ -24,6 +24,9 @@
 //   a draft in every locale)
 // - crisis resources: content/guidelines/crisis-resources.yml schema and cross-checks (scripts/lib/crisis.mjs);
 //   the generated "help lines by country" section of content/pages/help/ matches the file (npm run help:build)
+// - editorial plan: docs/editorial/plan.csv (unique slugs and main queries), every published article is in it, new
+//   articles have a passed review record, a source and a link to a tool, course or printable; length by format
+//   (scripts/lib/editorial.mjs)
 //
 // Usage: node scripts/content-check.mjs [--strict] [--quiet]
 //   --strict  warnings fail too    --quiet  only print errors and the summary
@@ -53,6 +56,7 @@ import {
   MEDIA_WARN_BYTES,
   ROOT,
 } from './lib/config.mjs';
+import { PLAN_FILE, REVIEWS_DIR, checkEditorial, parsePlan } from './lib/editorial.mjs';
 import { parseFrontmatter } from './lib/frontmatter.mjs';
 import { bodyHash } from './lib/hash.mjs';
 import { duplicateParagraphs, footnotes } from './lib/lint.mjs';
@@ -296,6 +300,31 @@ if (crisis) {
     const next = withNumbersSection(entry.body, crisis.data, locale);
     if (next === null) error(entry.file, `missing heading "## ${crisis.data.labels.numbersHeading[locale]}" (generated from crisis-resources.yml)`);
     else if (next.trim() !== entry.body.trim()) error(entry.file, 'help lines are out of date with content/guidelines/crisis-resources.yml: run npm run help:build');
+  }
+}
+
+// ---------------------------------------------------------------------------------------------
+// Editorial plan and review records (docs/editorial): scripts/lib/editorial.mjs.
+const planFile = path.join(ROOT, PLAN_FILE);
+if (!existsSync(planFile)) error(planFile, 'missing file');
+else {
+  let plan = null;
+  try {
+    plan = parsePlan(await readFile(planFile, 'utf8'));
+  } catch (e) {
+    error(planFile, /** @type {Error} */ (e).message);
+  }
+  if (plan) {
+    const articles = [...(entries.get('articles')?.values() ?? [])].flatMap((byLocale) =>
+      [...byLocale.values()].map(({ key, locale, file, body, data }) => ({ key, locale, file, body, sourceLocale: data.sourceLocale, published: data.draft !== true })),
+    );
+    /** @type {Record<string, string>} */
+    const reviews = {};
+    for (const { slug } of plan) {
+      const file = path.join(ROOT, REVIEWS_DIR, `${slug}.md`);
+      if (KEY_RE.test(slug) && existsSync(file)) reviews[slug] = await readFile(file, 'utf8');
+    }
+    for (const i of checkEditorial({ plan, articles, reviews })) (i.level === 'error' ? error : warn)(i.file, i.message);
   }
 }
 

@@ -35,6 +35,9 @@ function author(locale) {
   return `---\ntranslationKey: team\nname: Team ${locale}\nsourceLocale: en\ntranslation: ${locale === 'en' ? '{ status: source }' : '{ status: machine }'}\n---\n\nBio.\n`;
 }
 
+const PLAN_HEAD = 'n,topic,slug,title,format,status,sensitive,wave,languages,main_query,leads_to,owner,review_by,origin';
+const PLAN = 'docs/editorial/plan.csv';
+
 /** @param {(root: string) => void} [mutate] */
 function fixture(mutate) {
   const root = mkdtempSync(path.join(tmpdir(), 'content-check-'));
@@ -47,6 +50,8 @@ function fixture(mutate) {
     writeFileSync(path.join(root, 'content', 'articles', 'sample', `index.${l}.md`), article(l));
     writeFileSync(path.join(root, 'content', 'authors', 'team', `index.${l}.md`), author(l));
   }
+  mkdirSync(path.join(root, 'docs', 'editorial', 'reviews'), { recursive: true });
+  writeFileSync(path.join(root, PLAN), `${PLAN_HEAD}\n1,Topic,sample,Sample,kit,published,,1,all,sample question,,,,existing\n`);
   mutate?.(root);
   return root;
 }
@@ -275,4 +280,43 @@ test('redirect targets must stay on curosee.com', () => {
   assert.match(bad.out, /redirects\.0\.to/);
   const ok = run(fixture((root) => write(root, 'content/redirects.generated.json', redirects('https://curosee.com/en/articles/sample'))));
   assert.equal(ok.code, 0, ok.out);
+});
+
+// ---------------------------------------------------------------------------------------------
+// Editorial plan (the rules themselves are tested in scripts/lib/editorial.test.mjs).
+
+test('the editorial plan is checked against the articles and their review records', () => {
+  const unlisted = run(fixture((root) => write(root, PLAN, `${PLAN_HEAD}\n`)));
+  assert.equal(unlisted.code, 1);
+  assert.match(unlisted.out, /published but not listed in docs\/editorial\/plan\.csv/);
+
+  const newRow = `${PLAN_HEAD}\n1,Topic,sample,Sample,kit,published,,2,en,sample question,,,,new\n`;
+  const unreviewed = run(fixture((root) => write(root, PLAN, newRow)));
+  assert.equal(unreviewed.code, 1);
+  assert.match(unreviewed.out, /no review record docs\/editorial\/reviews\/sample\.md/);
+
+  const record = ['Sources', 'Quality and safety', 'Language fr', 'Language es', 'Language ar', 'Language fa', 'Advisor'].map((c) => `| ${c} | pass | a | b |`);
+  const reviewed = run(
+    fixture((root) => {
+      write(root, PLAN, newRow);
+      write(root, 'docs/editorial/reviews/sample.md', record.join('\n'));
+      for (const l of LOCALES) write(root, `content/articles/sample/index.${l}.md`, article(l, {}, 'Text.[^1] [Print it](/printables)\n\n[^1]: Doe (2020).'));
+    }),
+  );
+  assert.equal(reviewed.code, 0, reviewed.out);
+});
+
+test('a missing or unreadable editorial plan fails', () => {
+  const missing = run(fixture((root) => rmSync(path.join(root, PLAN))));
+  assert.equal(missing.code, 1);
+  assert.match(missing.out, /docs\/editorial\/plan\.csv\n.*missing file/);
+  const broken = run(fixture((root) => write(root, PLAN, `${PLAN_HEAD}\n1,Phones, rules,sample\n`)));
+  assert.equal(broken.code, 1);
+  assert.match(broken.out, /line 2 has 4 fields/);
+});
+
+test('printables and print pages are known routes', () => {
+  const body = '[a](/printables) [b](/printables/screen-free-week) [c](/print/sticker-chart-14) [d](/nowhere)';
+  const { out } = run(fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', {}, body))));
+  assert.deepEqual(out.match(/unknown app route \S+/g), ['unknown app route /nowhere']);
 });

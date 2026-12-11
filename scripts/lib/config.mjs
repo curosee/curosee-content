@@ -65,6 +65,7 @@ export const KNOWN_APP_ROUTES = [
   '/articles',
   '/courses',
   '/tools',
+  '/printables',
   '/contact',
   '/about',
   '/privacy',
@@ -76,4 +77,5 @@ export const KNOWN_APP_ROUTES = [
   '/register',
   '/dashboard',
 ];
-export const KNOWN_APP_ROUTE_PREFIXES = ['/courses/', '/tools/'];
+/** `/print/<id>` is the print page of one printable (no account needed); `/printables/<slug>` its library page. */
+export const KNOWN_APP_ROUTE_PREFIXES = ['/courses/', '/tools/', '/printables/', '/print/'];
