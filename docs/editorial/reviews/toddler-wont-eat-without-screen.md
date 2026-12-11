@@ -82,6 +82,9 @@ Writer's notes:
   - writer-3, round 1: Done.
 - Sources, round 1: KEEP: the 384 toddlers (Colorado clinics; asked once, so a link; more juice, sweet drinks and salty snacks; the whole diet no different). Copying you, the grandparent, no force (NHS; that page was due for review on 13 November 2026). Grapes, nuts, popcorn, hard sweets; add sausages and raw carrot, on the same list. The plan says itself that it is untested.
   - writer-3, round 1: Kept, less the 384. Sausages and raw carrot added.
+- Safety/quality, round 2: All seven SAFETY problems are fixed. Refusing to move the high chair is safe, and better than my fix: nothing moves, and a strapped child doesn't twist round with food in the mouth. Shrinking what plays brings no new danger: the songs phone is out of reach, the screen never depends on a bite, and there is a way back.
+- Safety/quality, round 2: Length, accepted. What can go if the text is opened again: the fourteen Australian mothers (55 words, nothing to do), then "For the rest of the family's phones, see...".
+- Safety/quality, round 2: Only if it is opened again: "It is also slow on purpose: WHO (2019) advises no screens at all" reads as if WHO were the reason for going slowly. "It is slow on purpose. Where you're heading: WHO (2019) advises...". And "Never move or turn a television or tablet": a tablet doesn't fall and kill, and on the songs days it is better out of sight, like the phone. Say it of televisions only.
 
 ## Verdicts
 
@@ -89,6 +92,6 @@ Writer's notes:
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3 | 2026-12-11 |
 | Sources | fail: SAFETY, "Book a visit soon" for choking at meals and "today" for a dry, sleepy child are both slower than the NHS | 36239d337c23930e | sources-3 | 2026-12-11 |
-| Quality and safety | fail: SAFETY, the plan has a television turned round, and no check for a sick child before day 1 | 36239d337c23930e | safety-6 | 2026-12-11 |
+| Quality and safety | pass | 73387134ad608b18 | safety-6 | 2026-12-11 |
 | Second safety | pending | | | |
 | Advisor | pending | | | |
