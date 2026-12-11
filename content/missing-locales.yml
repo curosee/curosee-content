@@ -31,6 +31,9 @@ articles:
   calm-cartoons-for-toddlers:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
+  child-blackmailed-online:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   dinner-conversation-starters:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -90,6 +93,9 @@ articles:
     reason: due 2026-12-25
   phones-without-internet-for-kids:
     locales: [es, ar, fa]
+    reason: due 2026-12-25
+  posting-photos-of-children:
+    locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   ramadan-with-fewer-screens:
     locales: [fr, es, fa]
