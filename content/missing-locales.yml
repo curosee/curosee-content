@@ -19,6 +19,9 @@ articles:
   bedtime-routine-chart:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
+  blue-light-glasses-for-children:
+    locales: [es, ar, fa]
+    reason: due 2026-12-25
   calm-cartoons-for-toddlers:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -66,6 +69,9 @@ articles:
     reason: due 2026-12-25
   screens-and-speech-delay:
     locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
+  screens-before-school:
+    locales: [es, ar, fa]
     reason: due 2026-12-25
   set-up-childs-new-phone:
     locales: [fr, es, ar, fa]
