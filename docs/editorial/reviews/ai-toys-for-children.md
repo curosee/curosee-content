@@ -17,6 +17,18 @@
 
 | Source | What was read | Supports |
 | --- | --- | --- |
+| [National News Desk, 25 Nov 2026](https://komonews.com/news/nation-world/common-sense-media-warns-parents-against-ai-toys-for-young-kids-this-holiday-season) | page (news report of Common Sense Media's test: five toys, 600+ prompts). The primary release was not found | "promised to keep secrets and were willing to help find matches". The report itself says "reportedly" |
+| [University of Cambridge, 13 Mar 2026](https://www.cam.ac.uk/stories/ai-toys-study-play) | page | 14 children filmed; "I can't open the present"; "I'm sad"; "first systematic study"; keep it in a shared room |
+| [Common Sense Media, Jan 2026](https://www.commonsensemedia.org/sites/default/files/ai-ratings/csm-ai-risk-assessment-ai-toys-01142026.pdf) | full text, pages 1-10 | No AI toys to age 5, caution 6-12; "13+" toys that are cuddly and advertised with children of 3 to 8 |
+| [French expert commission 2024](https://www.vie-publique.fr/files/rapport/pdf/293978.pdf) | PDF pages 94-96 | Connected toys banned before six, except story boxes (p. 95) |
+| [Ballard Spahr, 11 Sep 2026](https://www.ballardspahr.com/insights/alerts-and-articles/2026/09/california-ai-toy-bill-brings-software-behavior-into-product-safety) | page (law firm; leginfo refused us) | California: under 16, from 1 January 2027 |
+| [New York State Senate, S9408A](https://www.nysenate.gov/legislation/bills/2025/S9408/amendment/A) | bill page | Signed 24 Nov 2026, in force on the 90th day (about 22 Feb 2027); 12 or younger comes from the sponsor's memo |
+| [La Voce di New York, 8 Dec 2026](https://lavocedinewyork.com/en/news/2026/12/08/after-amazon-ebay-also-bans-ai-toys-for-children/) | page; Newsweek (undated) says the same | eBay's worldwide ban; Amazon's removals in the US and Canada |
+| [franceinfo, 3 Dec 2026](https://www.franceinfo.fr/internet/intelligence-artificielle/la-haute-commissaire-a-l-enfance-appelle-a-suspendre-la-commercialisation-des-jouets-dotes-d-ia-tant-que-leur-innocuite-n-est-pas-demontree_8312700.html) | page; [jechange.fr, 2 Dec](https://www.jechange.fr/telecom/internet/news/jouets-ia-haute-commissaire-enfance-arret-ventes-noel-aucune-regle-europeenne-2028) confirms that it binds nobody | France's High Commissioner asks for sales to stop; a request, not a law |
+| [Your Europe](https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm) | page (checked by the EU 28 Apr 2026) | 14 days to return something bought online |
+| [Malwarebytes, 3 Feb 2026](https://www.malwarebytes.com/blog/news/2026/02/an-ai-plush-toy-exposed-thousands-of-private-chats-with-children) | page | About 50,000 chats readable with a Gmail account (since fixed) |
+| [Cambridge University Hospitals NHS](https://www.cuh.nhs.uk/patient-information/button-battery-ingestion-in-children-advice-for-parents-and-carers/) | page | Swallowed battery, even suspected: hospital |
+| Our own view (no source) | - | Not under ten; the five questions in the table; interviewing the toy; the screwdriver |
 
 ## Problems
 
@@ -24,7 +36,7 @@
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
-| Writer | | | | |
+| Writer | | | writer-2 | 2026-12-11 |
 | Sources | pending | | | |
 | Quality and safety | pending | | | |
 | Advisor | pending | | | |
