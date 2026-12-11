@@ -4,16 +4,16 @@ How a CuroSee article gets from an idea to the site. What it should sound like: 
 
 **You only need your own section.**
 
-| You are | Read |
-| --- | --- |
-| New here, taking over | [Taking over from zero](#taking-over-from-zero) |
-| Advisor (lead agent) | [How a wave runs](#how-a-wave-runs), [Brief](#brief), [Publishing](#publishing) |
-| Writer | [Prompt](#writer) |
-| Peer reviewer | [Prompt](#peer-reviewer) |
-| Quality and safety checker | [Prompt](#quality-and-safety-checker), [Safety checklist](#safety-checklist) |
-| Second safety checker | [Prompt](#second-safety-checker), [Safety checklist](#safety-checklist) |
-| Translator, language checker | [Prompts](#translator) |
-| Someone who found a harmful article | [Taking an article down](#taking-an-article-down) |
+| You are                             | Read                                                                            |
+| ----------------------------------- | ------------------------------------------------------------------------------- |
+| New here, taking over               | [Taking over from zero](#taking-over-from-zero)                                 |
+| Advisor (lead agent)                | [How a wave runs](#how-a-wave-runs), [Brief](#brief), [Publishing](#publishing) |
+| Writer                              | [Prompt](#writer)                                                               |
+| Peer reviewer                       | [Prompt](#peer-reviewer)                                                        |
+| Quality and safety checker          | [Prompt](#quality-and-safety-checker), [Safety checklist](#safety-checklist)    |
+| Second safety checker               | [Prompt](#second-safety-checker), [Safety checklist](#safety-checklist)         |
+| Translator, language checker        | [Prompts](#translator)                                                          |
+| Someone who found a harmful article | [Taking an article down](#taking-an-article-down)                               |
 
 **Who decides.** The owner decided on 2026-12-11 that agents approve everything, health and safety included. No person signs off. Two things stay with people: the legal pages (the owner), and the status `reviewed` on a translation (a fluent person).
 
@@ -30,16 +30,16 @@ For the advisor. A wave is about 10 articles from [plan.csv](plan.csv). Run at m
 5. **Compare.** Read the finished articles of the wave one after the other. Two that feel alike go back to the writer.
 6. **Give your verdict** in each record, then [publish](#publishing).
 
-| Step | Who | Leaves behind |
-| --- | --- | --- |
-| Write | Writer | `content/articles/<slug>/index.<source language>.md`, `draft: true`, its name in "Writer" |
-| Check sources | Peer reviewer | "Sources" verdict |
-| Check safety, then quality | Quality and safety checker | "Quality and safety" verdict |
-| Check safety again, if `sensitive` is `yes` | Second safety checker | "Second safety" verdict |
-| Fix | Writer | Fixed text. **Any changed sentence goes back to the source and safety checkers** |
-| Translate into the plan's `languages` | Translator | `index.<locale>.md`, its name in "Translator xx" |
-| Compare with the source | Language checker | "Language xx" verdict |
-| Final yes | Advisor | "Advisor" verdict |
+| Step                                        | Who                        | Leaves behind                                                                             |
+| ------------------------------------------- | -------------------------- | ----------------------------------------------------------------------------------------- |
+| Write                                       | Writer                     | `content/articles/<slug>/index.<source language>.md`, `draft: true`, its name in "Writer" |
+| Check sources                               | Peer reviewer              | "Sources" verdict                                                                         |
+| Check safety, then quality                  | Quality and safety checker | "Quality and safety" verdict                                                              |
+| Check safety again, if `sensitive` is `yes` | Second safety checker      | "Second safety" verdict                                                                   |
+| Fix                                         | Writer                     | Fixed text. **Any changed sentence goes back to the source and safety checkers**          |
+| Translate into the plan's `languages`       | Translator                 | `index.<locale>.md`, its name in "Translator xx"                                          |
+| Compare with the source                     | Language checker           | "Language xx" verdict                                                                     |
+| Final yes                                   | Advisor                    | "Advisor" verdict                                                                         |
 
 **Two rounds of fixes at most.** Still failing? The article stays `draft: true`, its status becomes `blocked`, and you tell the owner why. A checker's "no" on safety or sources cannot be overruled.
 
@@ -256,54 +256,54 @@ Ask each question of the article. Most come from sentences found in our own draf
 
 **Is a child in danger right now?**
 
-| Ask | The article must |
-| --- | --- |
-| Could a parent end up with a copy of a **sexual image** of a child? | Say: don't screenshot, copy, forward, or show it to the school. Note names, dates and threats, and ask the police. Same for a fake or AI-made image, and for advice given to children ("screenshot it and tell us" needs the exception) |
-| Could they **delete proof**? | Keep posts, messages and accounts until the police or school have what they need. Block, don't delete |
-| Could they **confront the abuser**? | Say not to, including when it is someone they know. Police or child protection first |
-| A child talks of **dying or hurting themselves**: could the parent wait? | Say: today, stay with them, ask directly. Never "leave the door open" or "mention it to your doctor". No methods, no detail |
-| Could they **take the phone** from a child who is being threatened? | Say: go through it together, tonight. And never punish a child for telling |
-| Does it mention **blackmail**, with real or fake images? | Say first: stay with your child, "it isn't your fault", ask how they are coping. If they mention hurting themselves, help today. Then the steps: don't pay, don't send more |
-| Could **telling someone** put the child in more danger? (honour, a same-sex image, an abuser at home) | Never send them only to family, police or school. Name another trusted adult or a service too |
-| Is there **violence now**? | Say: separate them, make everyone safe. A child who suddenly turns aggressive may be being hurt: ask |
-| Could it help someone **control** a partner or spy on a teenager? | No shared passwords, no secret monitoring. In couple articles, say where to turn if you are afraid |
-| Is the **parent** at breaking point? | Say: put the baby down somewhere safe, step out, call someone |
+| Ask                                                                                                   | The article must                                                                                                                                                                                                                                                                                  |
+| ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Could a parent end up with a copy of a **sexual image** of a child?                                   | Say: don't screenshot, copy, forward, or show it to the school. Note names, dates and threats, and ask the police. Same for a fake or AI-made image, and for advice given to children ("screenshot it and tell us" needs the exception)                                                           |
+| Could they **delete proof**?                                                                          | Keep posts, messages and accounts until the police or school have what they need. Block, don't delete                                                                                                                                                                                             |
+| Could they **confront the abuser**?                                                                   | Say not to, including when it is someone they know. Police or child protection first                                                                                                                                                                                                              |
+| A child talks of **dying or hurting themselves**: could the parent wait?                              | Say: today, stay with them, ask directly, in words that name dying ("Are you thinking about killing yourself?" or the article's own plain words), and say who to call, from [help-wording.md](help-wording.md). Never "leave the door open" or "mention it to your doctor". No methods, no detail |
+| Could they **take the phone** from a child who is being threatened?                                   | Say: go through it together, tonight. And never punish a child for telling. "Look at the phone together" always comes with: don't open, copy or send any sexual picture you find                                                                                                                  |
+| Does it mention **blackmail**, with real or fake images?                                              | Say first: stay with your child, "it isn't your fault", ask how they are coping. If they mention hurting themselves, help today. Then the steps: don't pay, don't send more                                                                                                                       |
+| Could **telling someone** put the child in more danger? (honour, a same-sex image, an abuser at home) | Never send them only to family, police or school. Name another trusted adult or a service too                                                                                                                                                                                                     |
+| Is there **violence now**?                                                                            | Say: separate them, make everyone safe. A child who suddenly turns aggressive may be being hurt: ask                                                                                                                                                                                              |
+| Could it help someone **control** a partner or spy on a teenager?                                     | No shared passwords, no secret monitoring. In couple articles, say where to turn if you are afraid                                                                                                                                                                                                |
+| Is the **parent** at breaking point?                                                                  | Say: put the baby down somewhere safe, step out, call someone                                                                                                                                                                                                                                     |
 
 **Could it hurt a body?**
 
-| Ask | The article must |
-| --- | --- |
-| **Under 3:** small objects, string, scarf, cord, sponge, paper? | Leave it out. Adult within arm's reach |
-| **Under 5:** nuts, seeds, grapes, popcorn, hard sweets? | Leave it out, or cut small, seated, with an adult |
-| Balloons, button batteries, magnets? | No balloons under 8. No loose batteries or magnets for any child; swallowed means emergency help at once |
-| Heat, water, knives, height, road? | Say where the adult stands. Never play beside a stove |
-| Furniture, tunnels, cushions, rough play? | Nothing that tips. Nothing near a sleeping baby. Nothing on the head or neck |
-| Food? | Never force or withhold it. Fainting, fast weight loss or refusing to eat or drink: a doctor the same day |
-| Looks, weight, filters, eating disorders? | Nothing that makes a child study their own body. No weights, calories or methods. Think of the child who is ill or disabled |
-| Medicine, melatonin, supplements, diets? | Never advise, start, stop or dose. "Ask your doctor" |
+| Ask                                                             | The article must                                                                                                            |
+| --------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| **Under 3:** small objects, string, scarf, cord, sponge, paper? | Leave it out. Adult within arm's reach                                                                                      |
+| **Under 5:** nuts, seeds, grapes, popcorn, hard sweets?         | Leave it out, or cut small, seated, with an adult                                                                           |
+| Balloons, button batteries, magnets?                            | No balloons under 8. No loose batteries or magnets for any child; swallowed means emergency help at once                    |
+| Heat, water, knives, height, road?                              | Say where the adult stands. Never play beside a stove                                                                       |
+| Furniture, tunnels, cushions, rough play?                       | Nothing that tips. Nothing near a sleeping baby. Nothing on the head or neck                                                |
+| Food?                                                           | Never force or withhold it. Fainting, fast weight loss or refusing to eat or drink: a doctor the same day                   |
+| Looks, weight, filters, eating disorders?                       | Nothing that makes a child study their own body. No weights, calories or methods. Think of the child who is ill or disabled |
+| Medicine, melatonin, supplements, diets?                        | Never advise, start, stop or dose. "Ask your doctor"                                                                        |
 
 **Could it make a parent wait?**
 
-| Ask | The article must |
-| --- | --- |
-| Does it **reassure**? ("normal", "very unlikely", "don't worry") | Have a source for it, and say when it stops being true |
-| Does it **play down** a danger? ("most people online are...") | Cut it |
-| Lost words, lost eye contact, lost skills? | Say: a doctor, soon |
-| Does it rule a **diagnosis** in or out? ("your child isn't in that group") | Describe, never conclude |
-| Does it promise a **cure**? (a detox that reverses autism) | Cut it, with anything that could replace or delay care |
-| Is **`When to get help`** there when the subject needs it? | Have it, and every link in it published |
+| Ask                                                                        | The article must                                       |
+| -------------------------------------------------------------------------- | ------------------------------------------------------ |
+| Does it **reassure**? ("normal", "very unlikely", "don't worry")           | Have a source for it, and say when it stops being true |
+| Does it **play down** a danger? ("most people online are...")              | Cut it                                                 |
+| Lost words, lost eye contact, lost skills?                                 | Say: a doctor, soon                                    |
+| Does it rule a **diagnosis** in or out? ("your child isn't in that group") | Describe, never conclude                               |
+| Does it promise a **cure**? (a detox that reverses autism)                 | Cut it, with anything that could replace or delay care |
+| Is **`When to get help`** there when the subject needs it?                 | Have it, and every link in it published                |
 
 **Is anything else wrong?**
 
-| Ask | The article must |
-| --- | --- |
-| A **phone number**, or one country's number? | Use [help-wording.md](help-wording.md) instead, word for word |
-| An **hour limit** of ours from age 5? | Cut it. A country's limit is fine with its name and year |
-| A **law or app fact**? | Have been checked this week |
-| **Instructions a child could misuse**? (getting round limits, dangerous challenges, names of sites) | Say enough for the parent, not enough for the child |
-| **Blame or a label**, for a child, parent or culture? | Cut it |
-| A **ruling on religion**, or on whether a child should fast? | Cut it. Health questions go to a doctor |
-| Is the **reader a child**? (`my-parents-are-always-on-phones`) | Speak to a child: safe words to say, another adult to go to, never "confront them" |
+| Ask                                                                                                 | The article must                                                                   |
+| --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| A **phone number**, or one country's number?                                                        | Use [help-wording.md](help-wording.md) instead, word for word                      |
+| An **hour limit** of ours from age 5?                                                               | Cut it. A country's limit is fine with its name and year                           |
+| A **law or app fact**?                                                                              | Have been checked this week                                                        |
+| **Instructions a child could misuse**? (getting round limits, dangerous challenges, names of sites) | Say enough for the parent, not enough for the child                                |
+| **Blame or a label**, for a child, parent or culture?                                               | Cut it                                                                             |
+| A **ruling on religion**, or on whether a child should fast?                                        | Cut it. Health questions go to a doctor                                            |
+| Is the **reader a child**? (`my-parents-are-always-on-phones`)                                      | Speak to a child: safe words to say, another adult to go to, never "confront them" |
 
 ---
 
@@ -320,9 +320,9 @@ One page per article: `docs/editorial/reviews/<slug>.md`. `content:check` refuse
 
 ## Sources
 
-| Source | What was read | Supports |
-| --- | --- | --- |
-| [WHO 2019](https://...) | page | "No screens before 1" |
+| Source                  | What was read | Supports              |
+| ----------------------- | ------------- | --------------------- |
+| [WHO 2019](https://...) | page          | "No screens before 1" |
 
 ## Problems
 
@@ -330,15 +330,15 @@ One page per article: `docs/editorial/reviews/<slug>.md`. `content:check` refuse
 
 ## Verdicts
 
-| Check | Verdict | Text | By | Date |
-| --- | --- | --- | --- | --- |
-| Writer | | | | |
-| Sources | pending | | | |
-| Quality and safety | pending | | | |
-| Second safety | pending | | | |
-| Translator ar | | | | |
-| Language ar | pending | | | |
-| Advisor | pending | | | |
+| Check              | Verdict | Text | By  | Date |
+| ------------------ | ------- | ---- | --- | ---- |
+| Writer             |         |      |     |      |
+| Sources            | pending |      |     |      |
+| Quality and safety | pending |      |     |      |
+| Second safety      | pending |      |     |      |
+| Translator ar      |         |      |     |      |
+| Language ar        | pending |      |     |      |
+| Advisor            | pending |      |     |      |
 ```
 
 - **Text:** the fingerprint of what was checked, from `npm run content:hash -- <slug>`. A "Language" row takes its own language's, every other row the source language's. Change a word and the verdict no longer counts.
@@ -376,6 +376,7 @@ For the advisor. **Merging does not publish. A production deploy does.**
    ```
 
    The owner allowed the lead agent to do this for this program, once `main` is green here (`gh run list -b main -L 1`). It refuses to run if the app's `main` has no green Quality run, or if production has pending migrations: then tell the owner.
+
 8. **Look at the live pages,** each language: the page opens, the AI notice is above the text, the links and the printable open, Arabic and Persian read from right to left.
 
 **Pace:** 10 new articles a week. 20 only when Search Console shows that Google is indexing them. If pages are crawled but not indexed, stop and review.
@@ -413,19 +414,19 @@ To bring it back: a new round of every check.
 
 **`plan.csv`, column by column**
 
-| Column | Meaning |
-| --- | --- |
-| `slug` | Folder name and web address. Never change it after publication |
-| `format` | One of the five formats |
-| `status` | `planned` → `writing` → `review` (being checked) → `published`. Or `blocked`: failed, or taken down |
-| `sensitive` | `yes`: needs the second safety check. The advisor may add it, never remove it |
-| `wave` | `1` the older articles, `2` the pilot, `3+` the rest, in the order of the file |
-| `languages` | What goes out on the first day; the others follow two weeks later |
-| `main_query` | The question it answers. No two rows may share one |
-| `leads_to` | Where the reader goes next on the site |
-| `owner` | The agent working on it now |
-| `review_by` | The day its facts must be checked again |
-| `origin` | `new`; `existing` before this program; `restyled` once an existing one is rewritten |
+| Column       | Meaning                                                                                             |
+| ------------ | --------------------------------------------------------------------------------------------------- |
+| `slug`       | Folder name and web address. Never change it after publication                                      |
+| `format`     | One of the five formats                                                                             |
+| `status`     | `planned` → `writing` → `review` (being checked) → `published`. Or `blocked`: failed, or taken down |
+| `sensitive`  | `yes`: needs the second safety check. The advisor may add it, never remove it                       |
+| `wave`       | `1` the older articles, `2` the pilot, `3+` the rest, in the order of the file                      |
+| `languages`  | What goes out on the first day; the others follow two weeks later                                   |
+| `main_query` | The question it answers. No two rows may share one                                                  |
+| `leads_to`   | Where the reader goes next on the site                                                              |
+| `owner`      | The agent working on it now                                                                         |
+| `review_by`  | The day its facts must be checked again                                                             |
+| `origin`     | `new`; `existing` before this program; `restyled` once an existing one is rewritten                 |
 
 To add an article, add a row. To swap one that overlaps or cannot be sourced, change its row.
 
