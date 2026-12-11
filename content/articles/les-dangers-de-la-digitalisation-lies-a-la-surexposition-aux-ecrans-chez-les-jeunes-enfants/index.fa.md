@@ -13,7 +13,7 @@ translation:
   status: machine
   sourceHash: 669ebe26cc40c885
 draft: true
-draftReason: "Merged into /articles/negative-effects-of-screen-time-on-children-what-science-says by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/les-dangers-de-la-digitalisation-lies-a-la-surexposition-aux-ecrans-chez-les-jeunes-enfants to the target's aliases."
+draftReason: "Merged into /articles/screen-time-effects-on-children by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/les-dangers-de-la-digitalisation-lies-a-la-surexposition-aux-ecrans-chez-les-jeunes-enfants to the target's aliases."
 legacy:
   wpId: 487
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-dangers-de-la-digitalisation-lies-a-la-surexposition-aux-ecrans-chez-les-jeunes-enfants/

@@ -13,7 +13,7 @@ translation:
   status: machine
   sourceHash: 82861b01b71cbab6
 draft: true
-draftReason: "Merged into /articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/utilisation-des-ecrans-chez-les-adolescents-impact-sur-lien-social-en-milieu-scolaire to the target's aliases."
+draftReason: "Merged into /articles/middle-school-phone-rules by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/utilisation-des-ecrans-chez-les-adolescents-impact-sur-lien-social-en-milieu-scolaire to the target's aliases."
 legacy:
   wpId: 939
   wpUrl: https://cms.curosee.com/articles/screen-exposure/utilisation-des-ecrans-chez-les-adolescents-impact-sur-lien-social-en-milieu-scolaire/

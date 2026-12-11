@@ -13,7 +13,7 @@ translation:
   status: machine
   sourceHash: 2f55dc2003e3371a
 draft: true
-draftReason: "Merged into /articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/addiction-aux-ecrans-comprendre-prevenir-et-agir-contre-ce-trouble-psychologique to the target's aliases."
+draftReason: "Merged into /articles/is-my-child-addicted-to-screens by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/addiction-aux-ecrans-comprendre-prevenir-et-agir-contre-ce-trouble-psychologique to the target's aliases."
 legacy:
   wpId: 661
   wpUrl: https://cms.curosee.com/articles/screen-exposure/addiction-aux-ecrans-comprendre-prevenir-et-agir-contre-ce-trouble-psychologique/

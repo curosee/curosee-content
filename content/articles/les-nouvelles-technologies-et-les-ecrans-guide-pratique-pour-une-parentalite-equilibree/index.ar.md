@@ -13,7 +13,7 @@ translation:
   status: machine
   sourceHash: 353eba855e8e8a44
 draft: true
-draftReason: "Merged into /articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/les-nouvelles-technologies-et-les-ecrans-guide-pratique-pour-une-parentalite-equilibree to the target's aliases."
+draftReason: "Merged into /articles/family-screen-rules by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/les-nouvelles-technologies-et-les-ecrans-guide-pratique-pour-une-parentalite-equilibree to the target's aliases."
 legacy:
   wpId: 669
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-nouvelles-technologies-et-les-ecrans-guide-pratique-pour-une-parentalite-equilibree/

@@ -12,7 +12,7 @@ sourceLocale: fr
 translation:
   status: source
 draft: true
-draftReason: "Merged into /articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/surexposition-aux-ecrans-prevenir-lisolement-social-des-la-petite-enfance to the target's aliases."
+draftReason: "Merged into /articles/screens-babies-and-toddlers by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/surexposition-aux-ecrans-prevenir-lisolement-social-des-la-petite-enfance to the target's aliases."
 legacy:
   wpId: 841
   wpUrl: https://cms.curosee.com/articles/screen-exposure/surexposition-aux-ecrans-prevenir-lisolement-social-des-la-petite-enfance/

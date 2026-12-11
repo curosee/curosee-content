@@ -11,7 +11,7 @@ sourceLocale: fr
 translation:
   status: source
 draft: true
-draftReason: "Merged into /articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/dependance-aux-ecrans-aux-jeux-sociaux-mobiles-chez-les-etudiants-universitaires to the target's aliases."
+draftReason: "Merged into /articles/when-gaming-becomes-a-problem by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/dependance-aux-ecrans-aux-jeux-sociaux-mobiles-chez-les-etudiants-universitaires to the target's aliases."
 legacy:
   wpId: 279
   wpUrl: https://cms.curosee.com/articles/research-findings/dependance-aux-ecrans-aux-jeux-sociaux-mobiles-chez-les-etudiants-universitaires/

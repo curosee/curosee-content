@@ -13,7 +13,7 @@ translation:
   status: machine
   sourceHash: cb547b3704d7f348
 draft: true
-draftReason: "Merged into /articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/les-defis-des-familles-contemporaines-a-lere-du-numerique-constats-et-recommandations to the target's aliases."
+draftReason: "Merged into /articles/family-screen-rules by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/les-defis-des-familles-contemporaines-a-lere-du-numerique-constats-et-recommandations to the target's aliases."
 legacy:
   wpId: 870
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-defis-des-familles-contemporaines-a-lere-du-numerique-constats-et-recommandations/

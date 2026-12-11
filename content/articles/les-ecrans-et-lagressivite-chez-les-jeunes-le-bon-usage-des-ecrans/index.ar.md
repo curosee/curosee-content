@@ -13,7 +13,7 @@ translation:
   status: machine
   sourceHash: f2428c2a08a5ced2
 draft: true
-draftReason: "Merged into /articles/ecran-et-agressivite-chez-les-jeunes-enfants by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/les-ecrans-et-lagressivite-chez-les-jeunes-le-bon-usage-des-ecrans to the target's aliases."
+draftReason: "Merged into /articles/violent-games-and-aggression by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/les-ecrans-et-lagressivite-chez-les-jeunes-le-bon-usage-des-ecrans to the target's aliases."
 legacy:
   wpId: 689
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-ecrans-et-lagressivite-chez-les-jeunes-le-bon-usage-des-ecrans/

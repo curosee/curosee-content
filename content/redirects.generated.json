@@ -4,704 +4,704 @@
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-ecrans-et-lestime-de-soi-chez-les-enfants/",
-      "to": "https://curosee.com/fr/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants",
+      "to": "https://curosee.com/fr/articles/social-media-and-body-image",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-lestime-de-soi-chez-les-enfants"
+        "key": "social-media-and-body-image"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-ecrans-et-lestime-de-soi-chez-les-enfants",
-      "to": "/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants",
+      "to": "/articles/social-media-and-body-image",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-lestime-de-soi-chez-les-enfants"
+        "key": "social-media-and-body-image"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants/",
-      "to": "https://curosee.com/fr/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants",
+      "to": "https://curosee.com/fr/articles/screens-and-social-skills",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecrans-et-capacites-sociales-et-emotionnelles-des-enfants"
+        "key": "screens-and-social-skills"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants",
-      "to": "/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants",
+      "to": "/articles/screens-and-social-skills",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecrans-et-capacites-sociales-et-emotionnelles-des-enfants"
+        "key": "screens-and-social-skills"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants/",
-      "to": "https://curosee.com/fr/articles/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants",
+      "to": "https://curosee.com/fr/articles/screens-and-learning-difficulties",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants"
+        "key": "screens-and-learning-difficulties"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants",
-      "to": "/articles/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants",
+      "to": "/articles/screens-and-learning-difficulties",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants"
+        "key": "screens-and-learning-difficulties"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant/",
-      "to": "https://curosee.com/fr/articles/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant",
+      "to": "https://curosee.com/fr/articles/screen-time-before-bed",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-les-troubles-du-sommeil-chez-lenfant"
+        "key": "screen-time-before-bed"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant",
-      "to": "/articles/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant",
+      "to": "/articles/screen-time-before-bed",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-les-troubles-du-sommeil-chez-lenfant"
+        "key": "screen-time-before-bed"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/research-findings/dependance-aux-ecrans-aux-jeux-sociaux-mobiles-chez-les-etudiants-universitaires/",
-      "to": "https://curosee.com/fr/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse",
+      "to": "https://curosee.com/fr/articles/when-gaming-becomes-a-problem",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse"
+        "key": "when-gaming-becomes-a-problem"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/research-findings/dependance-aux-ecrans-aux-jeux-sociaux-mobiles-chez-les-etudiants-universitaires",
-      "to": "/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse",
+      "to": "/articles/when-gaming-becomes-a-problem",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse"
+        "key": "when-gaming-becomes-a-problem"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/dependance-aux-jeux-en-ligne-et-relations-familiales/",
-      "to": "https://curosee.com/fr/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse",
+      "to": "https://curosee.com/fr/articles/when-gaming-becomes-a-problem",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse"
+        "key": "when-gaming-becomes-a-problem"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/dependance-aux-jeux-en-ligne-et-relations-familiales",
-      "to": "/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse",
+      "to": "/articles/when-gaming-becomes-a-problem",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse"
+        "key": "when-gaming-becomes-a-problem"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/limpact-de-la-dependance-aux-ecrans-sur-lestime-de-soi/",
-      "to": "https://curosee.com/fr/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants",
+      "to": "https://curosee.com/fr/articles/social-media-and-body-image",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-lestime-de-soi-chez-les-enfants"
+        "key": "social-media-and-body-image"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/limpact-de-la-dependance-aux-ecrans-sur-lestime-de-soi",
-      "to": "/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants",
+      "to": "/articles/social-media-and-body-image",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-lestime-de-soi-chez-les-enfants"
+        "key": "social-media-and-body-image"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/research-findings/le-stress-et-lutilisation-des-ecrans-comprendre-et-gerer-limpact-sur-notre-bien-etre/",
-      "to": "https://curosee.com/fr/articles/stress-et-reseaux-sociaux-un-lien-complexe",
+      "to": "https://curosee.com/fr/articles/help-teens-with-fomo",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
+        "key": "help-teens-with-fomo"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/research-findings/le-stress-et-lutilisation-des-ecrans-comprendre-et-gerer-limpact-sur-notre-bien-etre",
-      "to": "/articles/stress-et-reseaux-sociaux-un-lien-complexe",
+      "to": "/articles/help-teens-with-fomo",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
+        "key": "help-teens-with-fomo"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/research-findings/stress-et-reseaux-sociaux-un-lien-complexe/",
-      "to": "https://curosee.com/fr/articles/stress-et-reseaux-sociaux-un-lien-complexe",
+      "to": "https://curosee.com/fr/articles/help-teens-with-fomo",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
+        "key": "help-teens-with-fomo"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/research-findings/stress-et-reseaux-sociaux-un-lien-complexe",
-      "to": "/articles/stress-et-reseaux-sociaux-un-lien-complexe",
+      "to": "/articles/help-teens-with-fomo",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
+        "key": "help-teens-with-fomo"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux/",
-      "to": "https://curosee.com/fr/articles/stress-et-reseaux-sociaux-un-lien-complexe",
+      "to": "https://curosee.com/fr/articles/help-teens-with-fomo",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
+        "key": "help-teens-with-fomo"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/limpact-du-stress-et-des-facteurs-demographiques-sur-lutilisation-des-ecrans-et-des-reseaux-sociaux",
-      "to": "/articles/stress-et-reseaux-sociaux-un-lien-complexe",
+      "to": "/articles/help-teens-with-fomo",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
+        "key": "help-teens-with-fomo"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/research-findings/effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants/",
-      "to": "https://curosee.com/fr/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "https://curosee.com/fr/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/research-findings/effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants",
-      "to": "/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/parental-education/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans/",
-      "to": "https://curosee.com/fr/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans",
+      "to": "https://curosee.com/fr/articles/talk-about-screens-without-fighting",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans"
+        "key": "talk-about-screens-without-fighting"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/parental-education/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans",
-      "to": "/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans",
+      "to": "/articles/talk-about-screens-without-fighting",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans"
+        "key": "talk-about-screens-without-fighting"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/parental-education/anxiete-et-addiction-aux-ecrans/",
-      "to": "https://curosee.com/fr/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "https://curosee.com/fr/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/parental-education/anxiete-et-addiction-aux-ecrans",
-      "to": "/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/%d8%a7%d9%84%d9%82%d9%84%d9%82-%d9%88%d8%a7%d9%84%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/",
-      "to": "https://curosee.com/ar/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "https://curosee.com/ar/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/%d8%a7%d9%84%d9%82%d9%84%d9%82-%d9%88%d8%a7%d9%84%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa",
-      "to": "/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/%d8%a7%d9%84%d9%82%d9%84%d9%82-%d9%88%d8%a7%d9%84%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa",
-      "to": "/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "encoded-slug"
     },
     {
       "scope": "app",
       "from": "/articles/القلق-والإدمان-على-الشاشات",
-      "to": "/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "encoded-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d8%b6-%d9%84%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/%d8%af%d9%88%d8%b1-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d9%82%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d9%88%d8%a7%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d9%81%d9%8a-%d8%aa/",
-      "to": "https://curosee.com/ar/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans",
+      "to": "https://curosee.com/ar/articles/talk-about-screens-without-fighting",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans"
+        "key": "talk-about-screens-without-fighting"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d8%b6-%d9%84%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/%d8%af%d9%88%d8%b1-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d9%82%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d9%88%d8%a7%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d9%81%d9%8a-%d8%aa",
-      "to": "/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans",
+      "to": "/articles/talk-about-screens-without-fighting",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans"
+        "key": "talk-about-screens-without-fighting"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/%d8%af%d9%88%d8%b1-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d9%82%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d9%88%d8%a7%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d9%81%d9%8a-%d8%aa",
-      "to": "/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans",
+      "to": "/articles/talk-about-screens-without-fighting",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans"
+        "key": "talk-about-screens-without-fighting"
       },
       "source": "encoded-slug"
     },
     {
       "scope": "app",
       "from": "/articles/دور-العلاقة-بين-الوالدين-والأطفال-في-ت",
-      "to": "/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans",
+      "to": "/articles/talk-about-screens-without-fighting",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans"
+        "key": "talk-about-screens-without-fighting"
       },
       "source": "encoded-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/%d8%aa%d9%88%d8%b9%d9%8a%d8%a9-%d8%a7%d9%84%d8%a2%d8%a8%d8%a7%d8%a1/%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a5/",
-      "to": "https://curosee.com/ar/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "https://curosee.com/ar/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/%d8%aa%d9%88%d8%b9%d9%8a%d8%a9-%d8%a7%d9%84%d8%a2%d8%a8%d8%a7%d8%a1/%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a5",
-      "to": "/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%a5%d8%af%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d9%88%d8%a7%d9%84%d8%af%d9%8a%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a5",
-      "to": "/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "encoded-slug"
     },
     {
       "scope": "app",
       "from": "/articles/تأثير-إدمان-الوالدين-على-الشاشات-على-إ",
-      "to": "/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "encoded-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d8%b6-%d9%84%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88%d8%a7%d9%84%d8%b9%d9%88%d8%a7%d9%85%d9%84-%d8%a7%d9%84%d8%af%d9%8a%d9%85%d9%88%d8%ba%d8%b1/",
-      "to": "https://curosee.com/ar/articles/stress-et-reseaux-sociaux-un-lien-complexe",
+      "to": "https://curosee.com/ar/articles/help-teens-with-fomo",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
+        "key": "help-teens-with-fomo"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d8%b6-%d9%84%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88%d8%a7%d9%84%d8%b9%d9%88%d8%a7%d9%85%d9%84-%d8%a7%d9%84%d8%af%d9%8a%d9%85%d9%88%d8%ba%d8%b1",
-      "to": "/articles/stress-et-reseaux-sociaux-un-lien-complexe",
+      "to": "/articles/help-teens-with-fomo",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
+        "key": "help-teens-with-fomo"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88%d8%a7%d9%84%d8%b9%d9%88%d8%a7%d9%85%d9%84-%d8%a7%d9%84%d8%af%d9%8a%d9%85%d9%88%d8%ba%d8%b1",
-      "to": "/articles/stress-et-reseaux-sociaux-un-lien-complexe",
+      "to": "/articles/help-teens-with-fomo",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
+        "key": "help-teens-with-fomo"
       },
       "source": "encoded-slug"
     },
     {
       "scope": "app",
       "from": "/articles/تأثير-الضغط-النفسي-والعوامل-الديموغر",
-      "to": "/articles/stress-et-reseaux-sociaux-un-lien-complexe",
+      "to": "/articles/help-teens-with-fomo",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
+        "key": "help-teens-with-fomo"
       },
       "source": "encoded-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d8%b6-%d9%84%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%88%d8%a7%d8%b5%d9%84-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9/",
-      "to": "https://curosee.com/ar/articles/stress-et-reseaux-sociaux-un-lien-complexe",
+      "to": "https://curosee.com/ar/articles/help-teens-with-fomo",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
+        "key": "help-teens-with-fomo"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d8%b6-%d9%84%d9%84%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa/%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%88%d8%a7%d8%b5%d9%84-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9",
-      "to": "/articles/stress-et-reseaux-sociaux-un-lien-complexe",
+      "to": "/articles/help-teens-with-fomo",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
+        "key": "help-teens-with-fomo"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/%d8%a7%d9%84%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d9%88-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%88%d8%a7%d8%b5%d9%84-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9",
-      "to": "/articles/stress-et-reseaux-sociaux-un-lien-complexe",
+      "to": "/articles/help-teens-with-fomo",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
+        "key": "help-teens-with-fomo"
       },
       "source": "encoded-slug"
     },
     {
       "scope": "app",
       "from": "/articles/الضغط-النفسي-و-شبكات-التواصل-الاجتماع",
-      "to": "/articles/stress-et-reseaux-sociaux-un-lien-complexe",
+      "to": "/articles/help-teens-with-fomo",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
+        "key": "help-teens-with-fomo"
       },
       "source": "encoded-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-dangers-de-la-depression-causee-par-lusage-des-ecrans-chez-les-enfants/",
-      "to": "https://curosee.com/fr/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes",
+      "to": "https://curosee.com/fr/articles/screens-anxiety-and-low-mood",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes"
+        "key": "screens-anxiety-and-low-mood"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-dangers-de-la-depression-causee-par-lusage-des-ecrans-chez-les-enfants",
-      "to": "/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes",
+      "to": "/articles/screens-anxiety-and-low-mood",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes"
+        "key": "screens-anxiety-and-low-mood"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/",
-      "to": "https://curosee.com/fr/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage",
+      "to": "https://curosee.com/fr/articles/bored-kids-without-screens",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage"
+        "key": "bored-kids-without-screens"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage",
-      "to": "/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage",
+      "to": "/articles/bored-kids-without-screens",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage"
+        "key": "bored-kids-without-screens"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage-2/",
-      "to": "https://curosee.com/fr/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage",
+      "to": "https://curosee.com/fr/articles/bored-kids-without-screens",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage"
+        "key": "bored-kids-without-screens"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage-2",
-      "to": "/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage",
+      "to": "/articles/bored-kids-without-screens",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage"
+        "key": "bored-kids-without-screens"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-dangers-de-la-digitalisation-lies-a-la-surexposition-aux-ecrans-chez-les-jeunes-enfants/",
-      "to": "https://curosee.com/fr/articles/negative-effects-of-screen-time-on-children-what-science-says",
+      "to": "https://curosee.com/fr/articles/screen-time-effects-on-children",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "negative-effects-of-screen-time-on-children-what-science-says"
+        "key": "screen-time-effects-on-children"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-dangers-de-la-digitalisation-lies-a-la-surexposition-aux-ecrans-chez-les-jeunes-enfants",
-      "to": "/articles/negative-effects-of-screen-time-on-children-what-science-says",
+      "to": "/articles/screen-time-effects-on-children",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "negative-effects-of-screen-time-on-children-what-science-says"
+        "key": "screen-time-effects-on-children"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/",
-      "to": "https://curosee.com/fr/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes",
+      "to": "https://curosee.com/fr/articles/screens-anxiety-and-low-mood",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes"
+        "key": "screens-anxiety-and-low-mood"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes",
-      "to": "/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes",
+      "to": "/articles/screens-anxiety-and-low-mood",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes"
+        "key": "screens-anxiety-and-low-mood"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant/",
-      "to": "https://curosee.com/fr/articles/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant",
+      "to": "https://curosee.com/fr/articles/screen-time-tantrums",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant"
+        "key": "screen-time-tantrums"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant",
-      "to": "/articles/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant",
+      "to": "/articles/screen-time-tantrums",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant"
+        "key": "screen-time-tantrums"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/lisolement-social-menace-t-il-les-enfants-surexposes-aux-ecrans/",
-      "to": "https://curosee.com/fr/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants",
+      "to": "https://curosee.com/fr/articles/screens-and-social-skills",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecrans-et-capacites-sociales-et-emotionnelles-des-enfants"
+        "key": "screens-and-social-skills"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/lisolement-social-menace-t-il-les-enfants-surexposes-aux-ecrans",
-      "to": "/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants",
+      "to": "/articles/screens-and-social-skills",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecrans-et-capacites-sociales-et-emotionnelles-des-enfants"
+        "key": "screens-and-social-skills"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants/",
-      "to": "https://curosee.com/fr/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants",
+      "to": "https://curosee.com/fr/articles/is-my-child-addicted-to-screens",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-dangers-de-laddiction-aux-ecrans-chez-les-enfants"
+        "key": "is-my-child-addicted-to-screens"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants",
-      "to": "/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants",
+      "to": "/articles/is-my-child-addicted-to-screens",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-dangers-de-laddiction-aux-ecrans-chez-les-enfants"
+        "key": "is-my-child-addicted-to-screens"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-dangers-de-la-passivite-liee-a-une-surexposition-aux-ecrans-des-enfants/",
-      "to": "https://curosee.com/fr/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage",
+      "to": "https://curosee.com/fr/articles/bored-kids-without-screens",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage"
+        "key": "bored-kids-without-screens"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-dangers-de-la-passivite-liee-a-une-surexposition-aux-ecrans-des-enfants",
-      "to": "/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage",
+      "to": "/articles/bored-kids-without-screens",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage"
+        "key": "bored-kids-without-screens"
       },
       "source": "wp-permalink"
     },
@@ -730,308 +730,308 @@
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/ecran-et-agressivite-chez-les-jeunes-enfants/",
-      "to": "https://curosee.com/fr/articles/ecran-et-agressivite-chez-les-jeunes-enfants",
+      "to": "https://curosee.com/fr/articles/violent-games-and-aggression",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecran-et-agressivite-chez-les-jeunes-enfants"
+        "key": "violent-games-and-aggression"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/ecran-et-agressivite-chez-les-jeunes-enfants",
-      "to": "/articles/ecran-et-agressivite-chez-les-jeunes-enfants",
+      "to": "/articles/violent-games-and-aggression",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecran-et-agressivite-chez-les-jeunes-enfants"
+        "key": "violent-games-and-aggression"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-dangers-de-la-surexposition-des-enfants-aux-ecrans-comment-proteger-nos-jeunes-de-lecran/",
-      "to": "https://curosee.com/fr/articles/negative-effects-of-screen-time-on-children-what-science-says",
+      "to": "https://curosee.com/fr/articles/screen-time-effects-on-children",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "negative-effects-of-screen-time-on-children-what-science-says"
+        "key": "screen-time-effects-on-children"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-dangers-de-la-surexposition-des-enfants-aux-ecrans-comment-proteger-nos-jeunes-de-lecran",
-      "to": "/articles/negative-effects-of-screen-time-on-children-what-science-says",
+      "to": "/articles/screen-time-effects-on-children",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "negative-effects-of-screen-time-on-children-what-science-says"
+        "key": "screen-time-effects-on-children"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants/",
-      "to": "https://curosee.com/fr/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants",
+      "to": "https://curosee.com/fr/articles/child-cyberbullied-what-to-do",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants"
+        "key": "child-cyberbullied-what-to-do"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants",
-      "to": "/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants",
+      "to": "/articles/child-cyberbullied-what-to-do",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants"
+        "key": "child-cyberbullied-what-to-do"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-dangers-de-laddiction-aux-ecrans-tout-ce-quil-faut-savoir/",
-      "to": "https://curosee.com/fr/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants",
+      "to": "https://curosee.com/fr/articles/is-my-child-addicted-to-screens",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-dangers-de-laddiction-aux-ecrans-chez-les-enfants"
+        "key": "is-my-child-addicted-to-screens"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-dangers-de-laddiction-aux-ecrans-tout-ce-quil-faut-savoir",
-      "to": "/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants",
+      "to": "/articles/is-my-child-addicted-to-screens",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-dangers-de-laddiction-aux-ecrans-chez-les-enfants"
+        "key": "is-my-child-addicted-to-screens"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation/",
-      "to": "https://curosee.com/fr/articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation",
+      "to": "https://curosee.com/fr/articles/screens-and-homework",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation"
+        "key": "screens-and-homework"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation",
-      "to": "/articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation",
+      "to": "/articles/screens-and-homework",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation"
+        "key": "screens-and-homework"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents/",
-      "to": "https://curosee.com/fr/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents",
+      "to": "https://curosee.com/fr/articles/screens-and-childrens-eyes",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents"
+        "key": "screens-and-childrens-eyes"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents",
-      "to": "/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents",
+      "to": "/articles/screens-and-childrens-eyes",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents"
+        "key": "screens-and-childrens-eyes"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-ecrans-et-ladolescent-trouver-lequilibre-dans-lutilisation-et-la-socialisation/",
-      "to": "https://curosee.com/fr/articles/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite",
+      "to": "https://curosee.com/fr/articles/parental-controls-and-trust",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite"
+        "key": "parental-controls-and-trust"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-ecrans-et-ladolescent-trouver-lequilibre-dans-lutilisation-et-la-socialisation",
-      "to": "/articles/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite",
+      "to": "/articles/parental-controls-and-trust",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite"
+        "key": "parental-controls-and-trust"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/medias-numeriques-promotion-dune-utilisation-saine-chez-les-jeunes-enfants-et-les-adolescents/",
-      "to": "https://curosee.com/fr/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun",
+      "to": "https://curosee.com/fr/articles/screen-time-by-age",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "screen-time-for-kids-how-to-keep-it-healthy-and-fun"
+        "key": "screen-time-by-age"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/medias-numeriques-promotion-dune-utilisation-saine-chez-les-jeunes-enfants-et-les-adolescents",
-      "to": "/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun",
+      "to": "/articles/screen-time-by-age",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "screen-time-for-kids-how-to-keep-it-healthy-and-fun"
+        "key": "screen-time-by-age"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/addiction-aux-ecrans-comprendre-prevenir-et-agir-contre-ce-trouble-psychologique/",
-      "to": "https://curosee.com/fr/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants",
+      "to": "https://curosee.com/fr/articles/is-my-child-addicted-to-screens",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-dangers-de-laddiction-aux-ecrans-chez-les-enfants"
+        "key": "is-my-child-addicted-to-screens"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/addiction-aux-ecrans-comprendre-prevenir-et-agir-contre-ce-trouble-psychologique",
-      "to": "/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants",
+      "to": "/articles/is-my-child-addicted-to-screens",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-dangers-de-laddiction-aux-ecrans-chez-les-enfants"
+        "key": "is-my-child-addicted-to-screens"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-nouvelles-technologies-et-les-ecrans-guide-pratique-pour-une-parentalite-equilibree/",
-      "to": "https://curosee.com/fr/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants",
+      "to": "https://curosee.com/fr/articles/family-screen-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants"
+        "key": "family-screen-rules"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-nouvelles-technologies-et-les-ecrans-guide-pratique-pour-une-parentalite-equilibree",
-      "to": "/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants",
+      "to": "/articles/family-screen-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants"
+        "key": "family-screen-rules"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse/",
-      "to": "https://curosee.com/fr/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse",
+      "to": "https://curosee.com/fr/articles/when-gaming-becomes-a-problem",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse"
+        "key": "when-gaming-becomes-a-problem"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse",
-      "to": "/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse",
+      "to": "/articles/when-gaming-becomes-a-problem",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse"
+        "key": "when-gaming-becomes-a-problem"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-ecrans-et-lagressivite-chez-les-jeunes-le-bon-usage-des-ecrans/",
-      "to": "https://curosee.com/fr/articles/ecran-et-agressivite-chez-les-jeunes-enfants",
+      "to": "https://curosee.com/fr/articles/violent-games-and-aggression",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecran-et-agressivite-chez-les-jeunes-enfants"
+        "key": "violent-games-and-aggression"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-ecrans-et-lagressivite-chez-les-jeunes-le-bon-usage-des-ecrans",
-      "to": "/articles/ecran-et-agressivite-chez-les-jeunes-enfants",
+      "to": "/articles/violent-games-and-aggression",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecran-et-agressivite-chez-les-jeunes-enfants"
+        "key": "violent-games-and-aggression"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/la-france-veut-reguler-le-temps-decran-des-enfants/",
-      "to": "https://curosee.com/fr/articles/la-france-veut-reguler-le-temps-decran-des-enfants",
+      "to": "https://curosee.com/fr/articles/right-age-first-phone",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "la-france-veut-reguler-le-temps-decran-des-enfants"
+        "key": "right-age-first-phone"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/la-france-veut-reguler-le-temps-decran-des-enfants",
-      "to": "/articles/la-france-veut-reguler-le-temps-decran-des-enfants",
+      "to": "/articles/right-age-first-phone",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "la-france-veut-reguler-le-temps-decran-des-enfants"
+        "key": "right-age-first-phone"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants/",
-      "to": "https://curosee.com/fr/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants",
+      "to": "https://curosee.com/fr/articles/family-screen-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants"
+        "key": "family-screen-rules"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants",
-      "to": "/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants",
+      "to": "/articles/family-screen-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants"
+        "key": "family-screen-rules"
       },
       "source": "wp-permalink"
     },
@@ -1060,66 +1060,66 @@
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/conseils-pour-une-meilleure-utilisation-des-ecrans-chez-les-jeunes-et-les-enfants/",
-      "to": "https://curosee.com/fr/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun",
+      "to": "https://curosee.com/fr/articles/screen-time-by-age",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "screen-time-for-kids-how-to-keep-it-healthy-and-fun"
+        "key": "screen-time-by-age"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/conseils-pour-une-meilleure-utilisation-des-ecrans-chez-les-jeunes-et-les-enfants",
-      "to": "/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun",
+      "to": "/articles/screen-time-by-age",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "screen-time-for-kids-how-to-keep-it-healthy-and-fun"
+        "key": "screen-time-by-age"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau/",
-      "to": "https://curosee.com/fr/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau",
+      "to": "https://curosee.com/fr/articles/screens-babies-and-toddlers",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau"
+        "key": "screens-babies-and-toddlers"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau",
-      "to": "/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau",
+      "to": "/articles/screens-babies-and-toddlers",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau"
+        "key": "screens-babies-and-toddlers"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents/",
-      "to": "https://curosee.com/fr/articles/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents",
+      "to": "https://curosee.com/fr/articles/social-media-and-teen-friendships",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents"
+        "key": "social-media-and-teen-friendships"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents",
-      "to": "/articles/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents",
+      "to": "/articles/social-media-and-teen-friendships",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents"
+        "key": "social-media-and-teen-friendships"
       },
       "source": "wp-permalink"
     },
@@ -1148,110 +1148,110 @@
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/lexposition-aux-ecrans-et-la-desocialisation-precoce-des-enfants-un-seul-facteur-a-prendre-en-compte/",
-      "to": "https://curosee.com/fr/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau",
+      "to": "https://curosee.com/fr/articles/screens-babies-and-toddlers",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau"
+        "key": "screens-babies-and-toddlers"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/lexposition-aux-ecrans-et-la-desocialisation-precoce-des-enfants-un-seul-facteur-a-prendre-en-compte",
-      "to": "/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau",
+      "to": "/articles/screens-babies-and-toddlers",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau"
+        "key": "screens-babies-and-toddlers"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/",
-      "to": "https://curosee.com/fr/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite",
+      "to": "https://curosee.com/fr/articles/middle-school-phone-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite"
+        "key": "middle-school-phone-rules"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite",
-      "to": "/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite",
+      "to": "/articles/middle-school-phone-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite"
+        "key": "middle-school-phone-rules"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/dynamiques-familiales-autour-des-pratiques-decrans-la-relation-parents-enfants-en-question/",
-      "to": "https://curosee.com/fr/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans",
+      "to": "https://curosee.com/fr/articles/talk-about-screens-without-fighting",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans"
+        "key": "talk-about-screens-without-fighting"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/dynamiques-familiales-autour-des-pratiques-decrans-la-relation-parents-enfants-en-question",
-      "to": "/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans",
+      "to": "/articles/talk-about-screens-without-fighting",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans"
+        "key": "talk-about-screens-without-fighting"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/le-role-des-parents-face-aux-ecrans-chez-les-adolescents-pour-construire-un-tissu-social-solide/",
-      "to": "https://curosee.com/fr/articles/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite",
+      "to": "https://curosee.com/fr/articles/parental-controls-and-trust",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite"
+        "key": "parental-controls-and-trust"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/le-role-des-parents-face-aux-ecrans-chez-les-adolescents-pour-construire-un-tissu-social-solide",
-      "to": "/articles/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite",
+      "to": "/articles/parental-controls-and-trust",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite"
+        "key": "parental-controls-and-trust"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation/",
-      "to": "https://curosee.com/fr/articles/les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation",
+      "to": "https://curosee.com/fr/articles/video-games-and-friendships",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation"
+        "key": "video-games-and-friendships"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation",
-      "to": "/articles/les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation",
+      "to": "/articles/video-games-and-friendships",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation"
+        "key": "video-games-and-friendships"
       },
       "source": "wp-permalink"
     },
@@ -1280,44 +1280,44 @@
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant/",
-      "to": "https://curosee.com/fr/articles/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant",
+      "to": "https://curosee.com/fr/articles/background-tv-and-toddlers",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant"
+        "key": "background-tv-and-toddlers"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant",
-      "to": "/articles/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant",
+      "to": "/articles/background-tv-and-toddlers",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant"
+        "key": "background-tv-and-toddlers"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-ecrans-et-leur-impact-sur-les-competences-sociales-et-emotionnelles-des-preadolescents/",
-      "to": "https://curosee.com/fr/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite",
+      "to": "https://curosee.com/fr/articles/middle-school-phone-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite"
+        "key": "middle-school-phone-rules"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-ecrans-et-leur-impact-sur-les-competences-sociales-et-emotionnelles-des-preadolescents",
-      "to": "/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite",
+      "to": "/articles/middle-school-phone-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite"
+        "key": "middle-school-phone-rules"
       },
       "source": "wp-permalink"
     },
@@ -1346,44 +1346,44 @@
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/surexposition-aux-ecrans-prevenir-lisolement-social-des-la-petite-enfance/",
-      "to": "https://curosee.com/fr/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau",
+      "to": "https://curosee.com/fr/articles/screens-babies-and-toddlers",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau"
+        "key": "screens-babies-and-toddlers"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/surexposition-aux-ecrans-prevenir-lisolement-social-des-la-petite-enfance",
-      "to": "/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau",
+      "to": "/articles/screens-babies-and-toddlers",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau"
+        "key": "screens-babies-and-toddlers"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/parental-education/gestion-positive-des-ecrans-chez-les-enfants-et-les-adolescents-tout-en-privilegiant-les-interactions-reelles/",
-      "to": "https://curosee.com/fr/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants",
+      "to": "https://curosee.com/fr/articles/family-screen-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants"
+        "key": "family-screen-rules"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/parental-education/gestion-positive-des-ecrans-chez-les-enfants-et-les-adolescents-tout-en-privilegiant-les-interactions-reelles",
-      "to": "/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants",
+      "to": "/articles/family-screen-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants"
+        "key": "family-screen-rules"
       },
       "source": "wp-permalink"
     },
@@ -1412,44 +1412,44 @@
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/",
-      "to": "https://curosee.com/fr/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant",
+      "to": "https://curosee.com/fr/articles/offline-play-ideas-under-5",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant"
+        "key": "offline-play-ideas-under-5"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant",
-      "to": "/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant",
+      "to": "/articles/offline-play-ideas-under-5",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant"
+        "key": "offline-play-ideas-under-5"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-defis-des-familles-contemporaines-a-lere-du-numerique-constats-et-recommandations/",
-      "to": "https://curosee.com/fr/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants",
+      "to": "https://curosee.com/fr/articles/family-screen-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants"
+        "key": "family-screen-rules"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-defis-des-familles-contemporaines-a-lere-du-numerique-constats-et-recommandations",
-      "to": "/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants",
+      "to": "/articles/family-screen-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants"
+        "key": "family-screen-rules"
       },
       "source": "wp-permalink"
     },
@@ -1478,44 +1478,44 @@
     {
       "scope": "cms-host",
       "from": "/articles/parental-education/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants/",
-      "to": "https://curosee.com/fr/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants",
+      "to": "https://curosee.com/fr/articles/choose-good-videos-for-kids",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants"
+        "key": "choose-good-videos-for-kids"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/parental-education/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants",
-      "to": "/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants",
+      "to": "/articles/choose-good-videos-for-kids",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants"
+        "key": "choose-good-videos-for-kids"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite/",
-      "to": "https://curosee.com/fr/articles/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite",
+      "to": "https://curosee.com/fr/articles/parental-controls-and-trust",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite"
+        "key": "parental-controls-and-trust"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite",
-      "to": "/articles/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite",
+      "to": "/articles/parental-controls-and-trust",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite"
+        "key": "parental-controls-and-trust"
       },
       "source": "wp-permalink"
     },
@@ -1544,66 +1544,66 @@
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/comment-les-ecrans-dans-les-familles-impactent-sur-la-sphere-domestique/",
-      "to": "https://curosee.com/fr/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants",
+      "to": "https://curosee.com/fr/articles/family-screen-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants"
+        "key": "family-screen-rules"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/comment-les-ecrans-dans-les-familles-impactent-sur-la-sphere-domestique",
-      "to": "/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants",
+      "to": "/articles/family-screen-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants"
+        "key": "family-screen-rules"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/les-reseaux-sociaux-pour-le-maintien-du-lien-social-ou-source-de-stress/",
-      "to": "https://curosee.com/fr/articles/stress-et-reseaux-sociaux-un-lien-complexe",
+      "to": "https://curosee.com/fr/articles/help-teens-with-fomo",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
+        "key": "help-teens-with-fomo"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/les-reseaux-sociaux-pour-le-maintien-du-lien-social-ou-source-de-stress",
-      "to": "/articles/stress-et-reseaux-sociaux-un-lien-complexe",
+      "to": "/articles/help-teens-with-fomo",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
+        "key": "help-teens-with-fomo"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants/",
-      "to": "https://curosee.com/fr/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "https://curosee.com/fr/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
-      "to": "/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "wp-permalink"
     },
@@ -1632,154 +1632,154 @@
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/utilisation-des-ecrans-chez-les-adolescents-impact-sur-lien-social-en-milieu-scolaire/",
-      "to": "https://curosee.com/fr/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite",
+      "to": "https://curosee.com/fr/articles/middle-school-phone-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite"
+        "key": "middle-school-phone-rules"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/utilisation-des-ecrans-chez-les-adolescents-impact-sur-lien-social-en-milieu-scolaire",
-      "to": "/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite",
+      "to": "/articles/middle-school-phone-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite"
+        "key": "middle-school-phone-rules"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/consommation-responsable-des-ecrans-chez-les-adultes-en-presence-des-enfants/",
-      "to": "https://curosee.com/fr/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "https://curosee.com/fr/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/consommation-responsable-des-ecrans-chez-les-adultes-en-presence-des-enfants",
-      "to": "/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/omnipresence-des-ecrans-preserver-les-competences-sociales-des-enfants-dans-un-monde-numerique/",
-      "to": "https://curosee.com/fr/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants",
+      "to": "https://curosee.com/fr/articles/screens-and-social-skills",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecrans-et-capacites-sociales-et-emotionnelles-des-enfants"
+        "key": "screens-and-social-skills"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/omnipresence-des-ecrans-preserver-les-competences-sociales-des-enfants-dans-un-monde-numerique",
-      "to": "/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants",
+      "to": "/articles/screens-and-social-skills",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecrans-et-capacites-sociales-et-emotionnelles-des-enfants"
+        "key": "screens-and-social-skills"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/omnipresence-des-ecrans-a-lere-du-numerique-conseils-pour-developper-les-habiletes-sociales-des-enfants/",
-      "to": "https://curosee.com/fr/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants",
+      "to": "https://curosee.com/fr/articles/screens-and-social-skills",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecrans-et-capacites-sociales-et-emotionnelles-des-enfants"
+        "key": "screens-and-social-skills"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/omnipresence-des-ecrans-a-lere-du-numerique-conseils-pour-developper-les-habiletes-sociales-des-enfants",
-      "to": "/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants",
+      "to": "/articles/screens-and-social-skills",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecrans-et-capacites-sociales-et-emotionnelles-des-enfants"
+        "key": "screens-and-social-skills"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication/",
-      "to": "https://curosee.com/fr/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication",
+      "to": "https://curosee.com/fr/articles/screens-at-the-dinner-table",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication"
+        "key": "screens-at-the-dinner-table"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication",
-      "to": "/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication",
+      "to": "/articles/screens-at-the-dinner-table",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication"
+        "key": "screens-at-the-dinner-table"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/parental-education/screen-time-for-kids-how-to-keep-it-healthy-and-fun/",
-      "to": "https://curosee.com/en/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun",
+      "to": "https://curosee.com/en/articles/screen-time-by-age",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "screen-time-for-kids-how-to-keep-it-healthy-and-fun"
+        "key": "screen-time-by-age"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/parental-education/screen-time-for-kids-how-to-keep-it-healthy-and-fun",
-      "to": "/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun",
+      "to": "/articles/screen-time-by-age",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "screen-time-for-kids-how-to-keep-it-healthy-and-fun"
+        "key": "screen-time-by-age"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "cms-host",
       "from": "/articles/parental-education/negative-effects-of-screen-time-on-children-what-science-says/",
-      "to": "https://curosee.com/en/articles/negative-effects-of-screen-time-on-children-what-science-says",
+      "to": "https://curosee.com/en/articles/screen-time-effects-on-children",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "negative-effects-of-screen-time-on-children-what-science-says"
+        "key": "screen-time-effects-on-children"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/parental-education/negative-effects-of-screen-time-on-children-what-science-says",
-      "to": "/articles/negative-effects-of-screen-time-on-children-what-science-says",
+      "to": "/articles/screen-time-effects-on-children",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "negative-effects-of-screen-time-on-children-what-science-says"
+        "key": "screen-time-effects-on-children"
       },
       "source": "wp-permalink"
     },
@@ -1808,264 +1808,264 @@
     {
       "scope": "cms-host",
       "from": "/articles/non-classifiee/ecrans-5/",
-      "to": "https://curosee.com/fr/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "https://curosee.com/fr/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "app",
       "from": "/articles/non-classifiee/ecrans-5",
-      "to": "/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/ecrans-5/",
-      "to": "https://curosee.com/fr/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "https://curosee.com/fr/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/ecrans-5",
-      "to": "/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/non-classifiee/ecrans-6/",
-      "to": "https://curosee.com/fr/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite",
+      "to": "https://curosee.com/fr/articles/middle-school-phone-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite"
+        "key": "middle-school-phone-rules"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "app",
       "from": "/articles/non-classifiee/ecrans-6",
-      "to": "/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite",
+      "to": "/articles/middle-school-phone-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite"
+        "key": "middle-school-phone-rules"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/ecrans-6/",
-      "to": "https://curosee.com/fr/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite",
+      "to": "https://curosee.com/fr/articles/middle-school-phone-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite"
+        "key": "middle-school-phone-rules"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/ecrans-6",
-      "to": "/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite",
+      "to": "/articles/middle-school-phone-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite"
+        "key": "middle-school-phone-rules"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/non-classifiee/ecrans-7/",
-      "to": "https://curosee.com/fr/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "https://curosee.com/fr/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "app",
       "from": "/articles/non-classifiee/ecrans-7",
-      "to": "/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/ecrans-7/",
-      "to": "https://curosee.com/fr/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "https://curosee.com/fr/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/ecrans-7",
-      "to": "/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/non-classifiee/ecrans-8/",
-      "to": "https://curosee.com/fr/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants",
+      "to": "https://curosee.com/fr/articles/screens-and-social-skills",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecrans-et-capacites-sociales-et-emotionnelles-des-enfants"
+        "key": "screens-and-social-skills"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "app",
       "from": "/articles/non-classifiee/ecrans-8",
-      "to": "/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants",
+      "to": "/articles/screens-and-social-skills",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecrans-et-capacites-sociales-et-emotionnelles-des-enfants"
+        "key": "screens-and-social-skills"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/ecrans-8/",
-      "to": "https://curosee.com/fr/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants",
+      "to": "https://curosee.com/fr/articles/screens-and-social-skills",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecrans-et-capacites-sociales-et-emotionnelles-des-enfants"
+        "key": "screens-and-social-skills"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/ecrans-8",
-      "to": "/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants",
+      "to": "/articles/screens-and-social-skills",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecrans-et-capacites-sociales-et-emotionnelles-des-enfants"
+        "key": "screens-and-social-skills"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/non-classifiee/ecrans-9/",
-      "to": "https://curosee.com/fr/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants",
+      "to": "https://curosee.com/fr/articles/screens-and-social-skills",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecrans-et-capacites-sociales-et-emotionnelles-des-enfants"
+        "key": "screens-and-social-skills"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "app",
       "from": "/articles/non-classifiee/ecrans-9",
-      "to": "/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants",
+      "to": "/articles/screens-and-social-skills",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecrans-et-capacites-sociales-et-emotionnelles-des-enfants"
+        "key": "screens-and-social-skills"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/ecrans-9/",
-      "to": "https://curosee.com/fr/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants",
+      "to": "https://curosee.com/fr/articles/screens-and-social-skills",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecrans-et-capacites-sociales-et-emotionnelles-des-enfants"
+        "key": "screens-and-social-skills"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/ecrans-9",
-      "to": "/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants",
+      "to": "/articles/screens-and-social-skills",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecrans-et-capacites-sociales-et-emotionnelles-des-enfants"
+        "key": "screens-and-social-skills"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/non-classifiee/ecrans-10/",
-      "to": "https://curosee.com/fr/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication",
+      "to": "https://curosee.com/fr/articles/screens-at-the-dinner-table",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication"
+        "key": "screens-at-the-dinner-table"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "app",
       "from": "/articles/non-classifiee/ecrans-10",
-      "to": "/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication",
+      "to": "/articles/screens-at-the-dinner-table",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication"
+        "key": "screens-at-the-dinner-table"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/ecrans-10/",
-      "to": "https://curosee.com/fr/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication",
+      "to": "https://curosee.com/fr/articles/screens-at-the-dinner-table",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication"
+        "key": "screens-at-the-dinner-table"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/ecrans-10",
-      "to": "/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication",
+      "to": "/articles/screens-at-the-dinner-table",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication"
+        "key": "screens-at-the-dinner-table"
       },
       "source": "wp-legacy-slug"
     },
@@ -2116,44 +2116,44 @@
     {
       "scope": "cms-host",
       "from": "/articles/non-classifiee/reseaux-sociaux-2/",
-      "to": "https://curosee.com/fr/articles/stress-et-reseaux-sociaux-un-lien-complexe",
+      "to": "https://curosee.com/fr/articles/help-teens-with-fomo",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
+        "key": "help-teens-with-fomo"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "app",
       "from": "/articles/non-classifiee/reseaux-sociaux-2",
-      "to": "/articles/stress-et-reseaux-sociaux-un-lien-complexe",
+      "to": "/articles/help-teens-with-fomo",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
+        "key": "help-teens-with-fomo"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "cms-host",
       "from": "/articles/screen-exposure/reseaux-sociaux-2/",
-      "to": "https://curosee.com/fr/articles/stress-et-reseaux-sociaux-un-lien-complexe",
+      "to": "https://curosee.com/fr/articles/help-teens-with-fomo",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
+        "key": "help-teens-with-fomo"
       },
       "source": "wp-legacy-slug"
     },
     {
       "scope": "app",
       "from": "/articles/screen-exposure/reseaux-sociaux-2",
-      "to": "/articles/stress-et-reseaux-sociaux-un-lien-complexe",
+      "to": "/articles/help-teens-with-fomo",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "stress-et-reseaux-sociaux-un-lien-complexe"
+        "key": "help-teens-with-fomo"
       },
       "source": "wp-legacy-slug"
     },
@@ -3322,253 +3322,253 @@
     {
       "scope": "app",
       "from": "/articles/addiction-aux-ecrans-comprendre-prevenir-et-agir-contre-ce-trouble-psychologique",
-      "to": "/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants",
+      "to": "/articles/is-my-child-addicted-to-screens",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-dangers-de-laddiction-aux-ecrans-chez-les-enfants"
+        "key": "is-my-child-addicted-to-screens"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/les-dangers-de-laddiction-aux-ecrans-tout-ce-quil-faut-savoir",
-      "to": "/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants",
+      "to": "/articles/is-my-child-addicted-to-screens",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-dangers-de-laddiction-aux-ecrans-chez-les-enfants"
+        "key": "is-my-child-addicted-to-screens"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/anxiete-et-addiction-aux-ecrans",
-      "to": "/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/anxiety-and-screen-addiction",
-      "to": "/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/consommation-responsable-des-ecrans-chez-les-adultes-en-presence-des-enfants",
-      "to": "/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/effet-de-laddiction-parentale-aux-ecrans-sur-laddiction-de-leurs-enfants",
-      "to": "/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/parental-screen-addiction-effect-on-children",
-      "to": "/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants",
+      "to": "/articles/parents-phone-habits",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants"
+        "key": "parents-phone-habits"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/comment-les-ecrans-dans-les-familles-impactent-sur-la-sphere-domestique",
-      "to": "/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants",
+      "to": "/articles/family-screen-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants"
+        "key": "family-screen-rules"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/gestion-positive-des-ecrans-chez-les-enfants-et-les-adolescents-tout-en-privilegiant-les-interactions-reelles",
-      "to": "/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants",
+      "to": "/articles/family-screen-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants"
+        "key": "family-screen-rules"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/les-defis-des-familles-contemporaines-a-lere-du-numerique-constats-et-recommandations",
-      "to": "/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants",
+      "to": "/articles/family-screen-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants"
+        "key": "family-screen-rules"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/les-nouvelles-technologies-et-les-ecrans-guide-pratique-pour-une-parentalite-equilibree",
-      "to": "/articles/les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants",
+      "to": "/articles/family-screen-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-guide-parental-pour-mieux-gerer-lusage-des-ecrans-par-les-enfants"
+        "key": "family-screen-rules"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/dependance-aux-ecrans-aux-jeux-sociaux-mobiles-chez-les-etudiants-universitaires",
-      "to": "/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse",
+      "to": "/articles/when-gaming-becomes-a-problem",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse"
+        "key": "when-gaming-becomes-a-problem"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/dependance-aux-jeux-en-ligne-et-relations-familiales",
-      "to": "/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse",
+      "to": "/articles/when-gaming-becomes-a-problem",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse"
+        "key": "when-gaming-becomes-a-problem"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/les-dangers-de-la-digitalisation-lies-a-la-surexposition-aux-ecrans-chez-les-jeunes-enfants",
-      "to": "/articles/negative-effects-of-screen-time-on-children-what-science-says",
+      "to": "/articles/screen-time-effects-on-children",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "negative-effects-of-screen-time-on-children-what-science-says"
+        "key": "screen-time-effects-on-children"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/les-dangers-de-la-surexposition-des-enfants-aux-ecrans-comment-proteger-nos-jeunes-de-lecran",
-      "to": "/articles/negative-effects-of-screen-time-on-children-what-science-says",
+      "to": "/articles/screen-time-effects-on-children",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "negative-effects-of-screen-time-on-children-what-science-says"
+        "key": "screen-time-effects-on-children"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/les-dangers-de-la-passivite-liee-a-une-surexposition-aux-ecrans-des-enfants",
-      "to": "/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage",
+      "to": "/articles/bored-kids-without-screens",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage"
+        "key": "bored-kids-without-screens"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage-2",
-      "to": "/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage",
+      "to": "/articles/bored-kids-without-screens",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage"
+        "key": "bored-kids-without-screens"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/les-ecrans-et-lagressivite-chez-les-jeunes-le-bon-usage-des-ecrans",
-      "to": "/articles/ecran-et-agressivite-chez-les-jeunes-enfants",
+      "to": "/articles/violent-games-and-aggression",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "ecran-et-agressivite-chez-les-jeunes-enfants"
+        "key": "violent-games-and-aggression"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/les-ecrans-et-leur-impact-sur-les-competences-sociales-et-emotionnelles-des-preadolescents",
-      "to": "/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite",
+      "to": "/articles/middle-school-phone-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite"
+        "key": "middle-school-phone-rules"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/utilisation-des-ecrans-chez-les-adolescents-impact-sur-lien-social-en-milieu-scolaire",
-      "to": "/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite",
+      "to": "/articles/middle-school-phone-rules",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite"
+        "key": "middle-school-phone-rules"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/lexposition-aux-ecrans-et-la-desocialisation-precoce-des-enfants-un-seul-facteur-a-prendre-en-compte",
-      "to": "/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau",
+      "to": "/articles/screens-babies-and-toddlers",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau"
+        "key": "screens-babies-and-toddlers"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/surexposition-aux-ecrans-prevenir-lisolement-social-des-la-petite-enfance",
-      "to": "/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau",
+      "to": "/articles/screens-babies-and-toddlers",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau"
+        "key": "screens-babies-and-toddlers"
       },
       "source": "editorial-merge"
     },
     {
       "scope": "app",
       "from": "/articles/limpact-de-la-dependance-aux-ecrans-sur-lestime-de-soi",
-      "to": "/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants",
+      "to": "/articles/social-media-and-body-image",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "les-ecrans-et-lestime-de-soi-chez-les-enfants"
+        "key": "social-media-and-body-image"
       },
       "source": "editorial-merge"
     }

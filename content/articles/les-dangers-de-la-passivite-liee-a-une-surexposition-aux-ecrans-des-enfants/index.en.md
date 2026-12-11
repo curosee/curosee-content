@@ -13,7 +13,7 @@ translation:
   status: machine
   sourceHash: 4776eea0d4cff576
 draft: true
-draftReason: "Merged into /articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/les-dangers-de-la-passivite-liee-a-une-surexposition-aux-ecrans-des-enfants to the target's aliases."
+draftReason: "Merged into /articles/bored-kids-without-screens by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/les-dangers-de-la-passivite-liee-a-une-surexposition-aux-ecrans-des-enfants to the target's aliases."
 legacy:
   wpId: 542
   wpUrl: https://cms.curosee.com/articles/screen-exposure/les-dangers-de-la-passivite-liee-a-une-surexposition-aux-ecrans-des-enfants/

@@ -11,7 +11,7 @@ sourceLocale: ar
 translation:
   status: source
 draft: true
-draftReason: "Merged into /articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/anxiety-and-screen-addiction to the target's aliases."
+draftReason: "Merged into /articles/parents-phone-habits by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/anxiety-and-screen-addiction to the target's aliases."
 legacy:
   wpId: 378
   wpSlug: القلق-والإدمان-على-الشاشات

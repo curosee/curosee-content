@@ -10,7 +10,7 @@ translation:
   status: machine
   sourceHash: fc1f848c8bf3f4a9
 draft: true
-draftReason: "Merged into /articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/dependance-aux-jeux-en-ligne-et-relations-familiales to the target's aliases."
+draftReason: "Merged into /articles/when-gaming-becomes-a-problem by the TASK-024 editorial triage (duplicate topic). A redirect is in content/redirects.generated.json. When the target is rewritten, absorb anything useful, delete this folder and add /articles/dependance-aux-jeux-en-ligne-et-relations-familiales to the target's aliases."
 legacy:
   wpId: 297
   wpUrl: https://cms.curosee.com/articles/screen-exposure/dependance-aux-jeux-en-ligne-et-relations-familiales/
