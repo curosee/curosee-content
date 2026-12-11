@@ -54,6 +54,7 @@
 - Safety/quality, round 2: all four SAFETY problems of round 1 are fixed (haft sang, tea and korsi, under-5s, what is in the fist), and the new text brings no new one. Pass.
 - SAFETY, raised by translator-fa-1 after the round 2 pass: the article names a korsi with a heater, some homes still put charcoal (a manghal) under it, and nothing warned of carbon monoxide. Fixed by writer-1, beside the korsi warning: "Never burn charcoal or light a barbecue indoors, even to warm a korsi, even with a window open: carbon monoxide has no smell and can kill.[^7]" Nothing else changed. The Persian needs the same sentence and footnote 7.
 - Sources, round 3: the charcoal sentence matches [Tox Info Suisse](https://www.toxinfo.ch/gefahr_kohlenmonoxid_beim_grillieren_in_innenraumen_en) (opened, updated April 2023): indoors, windows open, odourless, death. "To warm a korsi" is ours; the danger is the same. Not a source problem: in "One adult sits between it and the children", "it" now follows carbon monoxide; "the korsi" would be clearer.
+- Safety/quality, round 3: the charcoal sentence is right and strong enough: "never", the open window and the korsi are the three things a parent would argue with. Pass. SAFETY for the Persian, whose readers own the korsi: families light the charcoal outdoors and bring it in once it glows, believing it is then safe. Say so there: "not even embers lit outside" (منقل و زغال، حتی زغالی که بیرون گل انداخته). The [CDC](https://www.cdc.gov/carbon-monoxide/about/index.html) (opened): "Burning charcoal - red, gray, black, or white - gives off CO." Language checker fa: without the whole sentence, the Persian fails.
 
 ## Verdicts
 
@@ -61,7 +62,7 @@
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-1 | 2026-12-11 |
 | Sources | pass | 18a3ed53906b8a31 | sources-1 | 2026-12-11 |
-| Quality and safety | pass | 4ed85bfc1da62b99 | safety-1 | 2026-12-11 |
+| Quality and safety | pass | 18a3ed53906b8a31 | safety-1 | 2026-12-11 |
 | Translator fa | written | | translator-fa-1 | 2026-12-11 |
 | Language fa | pending | | | |
 | Advisor | pending | | | |
