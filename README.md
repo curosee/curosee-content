@@ -39,7 +39,7 @@ Every Markdown file starts with YAML frontmatter. The schemas are strict (unknow
 `scripts/lib/schema.mjs`; JSON Schema copies are in `schema/` (`npm run schema:build`). Article example:
 
 ```yaml
-translationKey: les-ecrans-et-lestime-de-soi-chez-les-enfants # == folder name
+translationKey: social-media-and-body-image # == folder name
 title: Screens and self-esteem in children
 description: 120–160 characters, a standalone answer-style summary
 date: "2023-08-02"            # first published (same in every locale)
@@ -184,11 +184,14 @@ fails when the generated help-line section of `content/pages/help/` is out of da
 
 Articles and the About page were migrated from the WordPress-backed cache tables of the app database with
 `scripts/migrate/` (`npm run migrate:export` then `npm run migrate:wordpress`; needs the local Supabase container).
-The migration cleans ChatGPT paste residue, turns `REF [^n^]` markers into footnotes, downloads the referenced images
-(originals, converted to WebP), and writes `content/redirects.generated.json`. Articles that still fail (unresolved
-citations, duplicates, untranslated text, problems listed in the launch content review) are `draft: true` with a
-`draftReason`. Duplicate posts (`DUPLICATE_OF` in `scripts/migrate/editorial-flags.mjs`) stay as drafts, and their old
-URLs and aliases point at the surviving article. Per-article details are in `scripts/migrate/report.json`.
+The migration cleaned ChatGPT paste residue, turned `REF [^n^]` markers into footnotes, downloaded the referenced images
+(originals, converted to WebP), and wrote the first `content/redirects.generated.json`. Per-article details are in
+`scripts/migrate/report.json`, under the old article keys. Do not re-run the migration: since then the articles have been
+rewritten, renamed to short English slugs or deleted, and the redirects edited to match.
+
+When you rename an article, add its old path to `aliases` in every locale and change the redirects that target it. When
+you delete one, send its old paths to the closest article that stays, in one hop, with a rule whose `source` is
+`editorial-merge`.
 
 ## License
 

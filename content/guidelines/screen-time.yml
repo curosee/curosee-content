@@ -6,8 +6,13 @@
 #
 # Rules:
 # - Attribute every position to its body and year ("WHO (2019) says..."). Never write "experts say".
-# - Never invent a number. The only numeric daily limits any of the three bodies give are WHO's
-#   for ages 2-4. No body sets a daily number for school-age children or teens.
+# - Never invent a number. WHO (2019/2020), the AAP (2026) and the French commission (2024) give no
+#   daily number from age 5. Under 5, WHO is the only one of the three that does.
+# - Some countries and national paediatric bodies do set a daily number from age 5: Canada (2016),
+#   Australia (2019), Sweden (2024), Spain's AEP (2025). So never write "no health body sets a
+#   number" or "only WHO gives numbers". Name the bodies that give none.
+# - CuroSee itself recommends no hour limit from age 5, in tools and the chatbot too. Articles may
+#   show the countries' figures, each with its country or body and year.
 # - AAP's 2016 statements were replaced in January 2026. Quote them only as history, with the year.
 # - Present disagreements with `presentation` below. Do not pick a winner silently.
 #
@@ -154,6 +159,115 @@ sources:
       - 'p.95: occasional, short video calls (for example with grandparents) are not condemned.'
       - 'p.101 (Proposition 13): "avant 11 ans : pas de téléphone ; à partir de 11 ans : téléphone sans connexion Internet ; à partir de 13 ans : téléphone connecté sans accès aux réseaux sociaux ni aux contenus illégaux ; à partir de 15 ans : accès complémentaire aux réseaux sociaux éthiques."'
 
+  # National positions. Articles may show these figures, attributed; tools and the chatbot do not.
+  # Ids must not start with who-, aap- or fr-: the app credits those prefixes as the three main bodies.
+  ca-2016:
+    body: Canadian Society for Exercise Physiology (CSEP), Canada
+    title: 'Canadian 24-Hour Movement Guidelines for the Children and Youth (5-17 years): An Integration of Physical Activity, Sedentary Behaviour, and Sleep'
+    year: 2016
+    published: 2016-06-16
+    scope: Ages 5-17, recreational screen time
+    status: current
+    urls:
+      publication: https://csepguidelines.ca/guidelines/children-youth/
+      announcement: https://www.canada.ca/en/public-health/services/health-promotion/healthy-living/physical-activity/24-hour-movement-guidelines-children-youth.html
+    verified:
+      date: 2026-12-11
+      notes: >-
+        Both pages read. The CSEP page carries the wording and no year; the Government of Canada
+        page (dated 2016-06-16) says the guidelines were "launched in June 2016".
+    quotes:
+      - '"No more than 2 hours per day of recreational screen time;" (5-17 years)'
+
+  au-2019:
+    body: Australian Government Department of Health (now Health, Disability and Ageing), Australia
+    title: 'Australian 24-Hour Movement Guidelines for Children and Young People (5 to 17 years): An Integration of Physical Activity, Sedentary Behaviour, and Sleep'
+    year: 2019
+    scope: Ages 5-17, recreational screen time
+    status: current
+    urls:
+      publication: https://extranet.who.int/ncdccs/Data/AUS_B13_brochure-24hr-guidelines-5-17yrs.pdf # the Department's brochure, hosted by WHO
+      statistics: https://www.abs.gov.au/articles/childrens-physical-activity-screen-time-and-sleep
+      methodology: https://www.abs.gov.au/statistics/detailed-methodology-information/concepts-sources-methods/intergenerational-health-and-mental-health-study-concepts-sources-and-methods/2020-24/physical-activity-collections/physical-activity-guidelines
+    verified:
+      date: 2026-12-11
+      notes: >-
+        health.gov.au refuses automated requests (403), so it was not read. The Department's own
+        brochure was read in full from WHO's document store. The Australian Bureau of Statistics
+        article (2026-06-30) still reports the 2-hour figure, and its methodology page says the
+        Department released these guidelines in 2019.
+    quotes:
+      - 'Brochure: "Sedentary recreational screen time should be limited to 2 hours per day. This does not include screen-based activities for educational uses."'
+      - 'ABS: "The 24-Hour Movement Guidelines recommend that children and young people spend no more than 2 hours each day engaged in sedentary screen activity, not including screen time for study-related purposes."'
+
+  se-2024:
+    body: Folkhälsomyndigheten (Public Health Agency of Sweden)
+    title: Hjälp ditt barn på nätet
+    year: 2024
+    published: 2024-09-02
+    scope: Ages 0-18, leisure screen time (school work and assistive technology not counted)
+    status: current
+    urls:
+      publication: https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/
+      ages6to12: https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/till-dig-som-har-barn-i-aldern-6-12-ar/
+      healthService: https://www.1177.se/liv--halsa/sunda-vanor/barn-och-skarmar/
+      announcement: https://arkiv.regeringen.se/pressmeddelanden/2024/09/rekommendationer-om-digital-medieanvandning-for-barn-och-unga/
+    verified:
+      date: 2026-12-11
+      notes: >-
+        All four pages read. The year is that of the government announcement (2 September 2024).
+        The agency calls the hours a rule of thumb ("en bra tumregel"). 1177.se, the public health
+        service, gives the same hours.
+    quotes:
+      - '"Barn 0–2 år ska helst inte använda skärmar alls." (ages 0-2: preferably no screens at all)'
+      - '"Barn 2–5 år: max 1 timme per dag." (ages 2-5: at most 1 hour a day)'
+      - '"Barn 6–12 år: max 1–2 timmar per dag." (ages 6-12: at most 1-2 hours a day)'
+      - '"Ungdomar 13–18 år: max 2–3 timmar per dag." (ages 13-18: at most 2-3 hours a day)'
+
+  uk-2026:
+    body: UK Government (Department for Education)
+    title: New screen time guidance for parents of under-5s
+    year: 2026
+    published: 2026-03-26
+    scope: Under 5s (England's "Best Start in Life" guidance)
+    status: current
+    urls:
+      publication: https://www.gov.uk/government/news/new-screen-time-guidance-for-parents-of-under-5s
+      parentGuidance: https://beststartinlife.gov.uk/screen-time-under-5s
+    verified:
+      date: 2026-12-11
+      notes: >-
+        Press release and parent page read; the parent page (updated 2026-06-29) says "Try to keep
+        it to 1 hour a day. Less if possible." Guidance for ages 5-16 was announced for autumn 2026
+        (gov.uk, 8 June 2026); no published version was found on 2026-12-11.
+    quotes:
+      - '"Under 2s: Avoiding screen time other than for shared activities that encourage bonding, interaction and conversation."'
+      - '"2 to 5-year-olds: Trying to keep it to no more than one hour a day. Avoid at mealtimes and in the hour before bed."'
+
+  es-aep-2025:
+    body: Asociación Española de Pediatría (AEP), Spain
+    title: Plan Digital Familiar, recomendaciones por edad
+    year: 2025
+    published: 2025-06-01 # journal article by the AEP's health promotion committee
+    citation: Salmerón-Ruiz MA, et al. An Pediatr (Engl Ed). 2025;102(6):503876
+    doi: 10.1016/j.anpede.2025.503876
+    scope: Ages 0-16, school work and homework included (a paediatric association, not the government)
+    status: current
+    urls:
+      publication: https://plandigitalfamiliar.aeped.es/
+      journal: https://www.analesdepediatria.org/en-impact-digital-media-on-development-articulo-S2341287925001528
+    verified:
+      date: 2026-12-11
+      notes: >-
+        AEP's family site, its age infographic (PDF) and the journal article read; all give the same
+        hours. Press reports say the AEP first announced them in December 2024, but aeped.es refuses
+        automated requests (403), so the year here is that of the article. The Ministry of Youth
+        and Children's expert report (2024) could not be opened (certificate error) and is not used.
+    quotes:
+      - '"0 a 6 años: Cero pantallas, no existe un tiempo seguro." (ages 0-6: no screens; short supervised social contact excepted)'
+      - '"7 a 12 años: Menos de una hora (incluyendo el tiempo escolar y los deberes)." (ages 7-12: less than 1 hour)'
+      - '"13 a 16 años: Menos de dos horas (incluyendo el tiempo escolar y los deberes)." (ages 13-16: less than 2 hours)'
+
 # Exact positions by age band. `who`, `aap` and `fr` are short English paraphrases for writers; quote
 # the `sources[].quotes` when exact wording matters. `plain` is reader-facing text per locale.
 ageBands:
@@ -199,11 +313,11 @@ ageBands:
     aap: "No time limit. Family media plan, screen-free zones (bedrooms, mealtimes, the hour before bed), shared rather than personal devices, talk about ads and privacy. (aap-2026)"
     fr: "Moderate and controlled exposure. Recreational screens hardly fit on school days. No phone before 11. (fr-2024-commission)"
     plain:
-      en: "No major health body sets a daily number for this age. WHO asks families to limit recreational screen time. The AAP suggests a family media plan and screen-free bedrooms and meals. French experts advise moderate, supervised use and no phone of their own before 11."
-      fr: "Aucune grande autorité de santé ne fixe de durée quotidienne à cet âge. L'OMS demande de limiter les écrans de loisir. L'AAP conseille un plan média familial, sans écran dans la chambre ni à table. Les experts français recommandent un usage modéré et encadré, et pas de téléphone personnel avant 11 ans."
-      es: "Ningún gran organismo de salud fija una cantidad diaria a esta edad. La OMS pide limitar las pantallas de ocio. La AAP propone un plan familiar de medios, sin pantallas en el dormitorio ni en la mesa. Los expertos franceses aconsejan un uso moderado y supervisado, y nada de teléfono propio antes de los 11."
-      ar: "لا تحدّد أي هيئة صحية كبرى مدة يومية لهذا العمر. تطلب منظمة الصحة العالمية الحدّ من الشاشات الترفيهية. وتقترح الأكاديمية الأمريكية لطب الأطفال خطة إعلامية عائلية وغرف نوم ووجبات بلا شاشات. وينصح الخبراء الفرنسيون باستخدام معتدل تحت الإشراف، وبلا هاتف شخصي قبل 11 سنة."
-      fa: "هیچ نهاد بهداشتی بزرگی برای این سن مدت روزانه تعیین نکرده است. سازمان جهانی بهداشت می‌خواهد زمان تفریحی پای صفحه‌نمایش محدود شود. آکادمی اطفال آمریکا برنامهٔ رسانه‌ای خانواده و اتاق خواب و وعده‌های غذایی بدون صفحه‌نمایش را پیشنهاد می‌کند. کارشناسان فرانسوی استفادهٔ معتدل و با نظارت و نداشتن گوشی شخصی پیش از ۱۱ سالگی را توصیه می‌کنند."
+      en: "WHO, the AAP and French experts set no daily number for this age; some countries, such as Sweden (2024), do. WHO asks families to limit recreational screen time. The AAP suggests a family media plan and screen-free bedrooms and meals. French experts advise moderate, supervised use and no phone of their own before 11."
+      fr: "L'OMS, l'AAP et les experts français ne fixent aucune durée quotidienne à cet âge ; certains pays en fixent une, comme la Suède (2024). L'OMS demande de limiter les écrans de loisir. L'AAP conseille un plan média familial, sans écran dans la chambre ni à table. Les experts français recommandent un usage modéré et encadré, et pas de téléphone personnel avant 11 ans."
+      es: "La OMS, la AAP y los expertos franceses no fijan una cantidad diaria a esta edad; algunos países sí, como Suecia (2024). La OMS pide limitar las pantallas de ocio. La AAP propone un plan familiar de medios, sin pantallas en el dormitorio ni en la mesa. Los expertos franceses aconsejan un uso moderado y supervisado, y nada de teléfono propio antes de los 11."
+      ar: "لا تحدّد منظمة الصحة العالمية ولا الأكاديمية الأمريكية لطب الأطفال ولا الخبراء الفرنسيون مدة يومية لهذا العمر، لكنّ بعض الدول تحدّدها، مثل السويد (2024). تطلب منظمة الصحة العالمية الحدّ من الشاشات الترفيهية. وتقترح الأكاديمية الأمريكية خطة إعلامية عائلية وغرف نوم ووجبات بلا شاشات. وينصح الخبراء الفرنسيون باستخدام معتدل تحت الإشراف، وبلا هاتف شخصي قبل 11 سنة."
+      fa: "سازمان جهانی بهداشت، آکادمی اطفال آمریکا و کارشناسان فرانسوی برای این سن مدت روزانه‌ای تعیین نکرده‌اند؛ اما برخی کشورها، مانند سوئد (۲۰۲۴)، تعیین کرده‌اند. سازمان جهانی بهداشت می‌خواهد زمان تفریحی پای صفحه‌نمایش محدود شود. آکادمی اطفال آمریکا برنامهٔ رسانه‌ای خانواده و اتاق خواب و وعده‌های غذایی بدون صفحه‌نمایش را پیشنهاد می‌کند. کارشناسان فرانسوی استفادهٔ معتدل و با نظارت و نداشتن گوشی شخصی پیش از ۱۱ سالگی را توصیه می‌کنند."
 
   - id: age-11-12
     ages: 11-12 years
@@ -211,11 +325,11 @@ ageBands:
     aap: "No time limit and no single safe age for a first phone; judge your child's readiness. Prefer shared devices; keep bedrooms and the hour before bed screen-free. (aap-2026)"
     fr: "From 11, if a child has a phone, a phone without internet access. (fr-2024-commission, Proposition 13)"
     plain:
-      en: "There is no daily number for this age. French experts suggest that a first phone at 11 should not connect to the internet. The AAP says no single age is right for a first phone; look at your child's maturity and agree rules together."
-      fr: "Il n'existe pas de durée quotidienne pour cet âge. Les experts français proposent qu'un premier téléphone à 11 ans ne se connecte pas à Internet. L'AAP estime qu'aucun âge n'est idéal pour un premier téléphone : regardez la maturité de votre enfant et fixez les règles ensemble."
-      es: "No hay una cantidad diaria para esta edad. Los expertos franceses proponen que el primer teléfono, a los 11, no tenga conexión a internet. La AAP dice que no hay una edad única para el primer teléfono; fíjate en la madurez de tu hijo y acordad las normas juntos."
-      ar: "لا توجد مدة يومية محدّدة لهذا العمر. يقترح الخبراء الفرنسيون أن يكون أول هاتف في سنّ 11 بلا اتصال بالإنترنت. وتقول الأكاديمية الأمريكية لطب الأطفال إنه لا يوجد عمر واحد مناسب لأول هاتف؛ انظروا إلى نضج طفلكم واتفقوا على القواعد معًا."
-      fa: "برای این سن مدت روزانه‌ای تعیین نشده است. کارشناسان فرانسوی پیشنهاد می‌کنند نخستین گوشی در ۱۱ سالگی به اینترنت وصل نشود. آکادمی اطفال آمریکا می‌گوید سن واحدی برای نخستین گوشی وجود ندارد؛ به پختگی فرزندتان نگاه کنید و قواعد را با هم توافق کنید."
+      en: "WHO, the AAP and French experts set no daily number for this age; some countries, such as Sweden (2024), do. French experts suggest that a first phone at 11 should not connect to the internet. The AAP says no single age is right for a first phone; look at your child's maturity and agree rules together."
+      fr: "L'OMS, l'AAP et les experts français ne fixent aucune durée quotidienne à cet âge ; certains pays en fixent une, comme la Suède (2024). Les experts français proposent qu'un premier téléphone à 11 ans ne se connecte pas à Internet. L'AAP estime qu'aucun âge n'est idéal pour un premier téléphone : regardez la maturité de votre enfant et fixez les règles ensemble."
+      es: "La OMS, la AAP y los expertos franceses no fijan una cantidad diaria a esta edad; algunos países sí, como Suecia (2024). Los expertos franceses proponen que el primer teléfono, a los 11, no tenga conexión a internet. La AAP dice que no hay una edad única para el primer teléfono; fíjate en la madurez de tu hijo y acordad las normas juntos."
+      ar: "لا تحدّد منظمة الصحة العالمية ولا الأكاديمية الأمريكية لطب الأطفال ولا الخبراء الفرنسيون مدة يومية لهذا العمر، لكنّ بعض الدول تحدّدها، مثل السويد (2024). يقترح الخبراء الفرنسيون أن يكون أول هاتف في سنّ 11 بلا اتصال بالإنترنت. وتقول الأكاديمية الأمريكية إنه لا يوجد عمر واحد مناسب لأول هاتف؛ انظروا إلى نضج طفلكم واتفقوا على القواعد معًا."
+      fa: "سازمان جهانی بهداشت، آکادمی اطفال آمریکا و کارشناسان فرانسوی برای این سن مدت روزانه‌ای تعیین نکرده‌اند؛ اما برخی کشورها، مانند سوئد (۲۰۲۴)، تعیین کرده‌اند. کارشناسان فرانسوی پیشنهاد می‌کنند نخستین گوشی در ۱۱ سالگی به اینترنت وصل نشود. آکادمی اطفال آمریکا می‌گوید سن واحدی برای نخستین گوشی وجود ندارد؛ به پختگی فرزندتان نگاه کنید و قواعد را با هم توافق کنید."
 
   - id: age-13-14
     ages: 13-14 years
@@ -223,11 +337,11 @@ ageBands:
     aap: "No time limit. Watch for compulsive-use design, sleep loss and peer pressure; talk about ads, influencers and privacy. (aap-2026)"
     fr: "From 13, an internet-connected phone is possible, without access to social networks or illegal content. No social networks before 15. (fr-2024-commission)"
     plain:
-      en: "No daily number here either. French experts say a smartphone with internet is possible from 13, but without social media until 15. The AAP focuses on sleep, design tricks that keep teens scrolling, and regular conversations."
-      fr: "Pas de durée quotidienne non plus. Les experts français estiment qu'un smartphone connecté est possible dès 13 ans, mais sans réseaux sociaux avant 15 ans. L'AAP insiste sur le sommeil, les mécanismes conçus pour faire défiler sans fin et le dialogue régulier."
-      es: "Tampoco hay una cantidad diaria. Los expertos franceses consideran posible un smartphone con internet desde los 13, pero sin redes sociales hasta los 15. La AAP se centra en el sueño, en los diseños que empujan a seguir deslizando y en hablar con frecuencia."
-      ar: "لا توجد مدة يومية هنا أيضًا. يرى الخبراء الفرنسيون أن الهاتف الذكي المتصل بالإنترنت ممكن من سنّ 13، ولكن بلا شبكات تواصل اجتماعي حتى 15. وتركّز الأكاديمية الأمريكية لطب الأطفال على النوم، وعلى حيل التصميم التي تُبقي المراهقين يتصفّحون، وعلى الحوار المنتظم."
-      fa: "اینجا هم مدت روزانه‌ای در کار نیست. کارشناسان فرانسوی می‌گویند گوشی هوشمند با اینترنت از ۱۳ سالگی ممکن است، اما بدون شبکه‌های اجتماعی تا ۱۵ سالگی. آکادمی اطفال آمریکا بر خواب، ترفندهای طراحی که نوجوانان را به پیمایش بی‌پایان وامی‌دارد و گفت‌وگوی منظم تأکید می‌کند."
+      en: "WHO, the AAP and French experts set no daily number here either; some countries, such as Sweden (2024), do. French experts say a smartphone with internet is possible from 13, but without social media until 15. The AAP focuses on sleep, design tricks that keep teens scrolling, and regular conversations."
+      fr: "À cet âge non plus, l'OMS, l'AAP et les experts français ne fixent pas de durée quotidienne ; certains pays en fixent une, comme la Suède (2024). Les experts français estiment qu'un smartphone connecté est possible dès 13 ans, mais sans réseaux sociaux avant 15 ans. L'AAP insiste sur le sommeil, les mécanismes conçus pour faire défiler sans fin et le dialogue régulier."
+      es: "La OMS, la AAP y los expertos franceses tampoco fijan aquí una cantidad diaria; algunos países sí, como Suecia (2024). Los expertos franceses consideran posible un smartphone con internet desde los 13, pero sin redes sociales hasta los 15. La AAP se centra en el sueño, en los diseños que empujan a seguir deslizando y en hablar con frecuencia."
+      ar: "لا تحدّد منظمة الصحة العالمية ولا الأكاديمية الأمريكية لطب الأطفال ولا الخبراء الفرنسيون مدة يومية هنا أيضًا، لكنّ بعض الدول تحدّدها، مثل السويد (2024). يرى الخبراء الفرنسيون أن الهاتف الذكي المتصل بالإنترنت ممكن من سنّ 13، ولكن بلا شبكات تواصل اجتماعي حتى 15. وتركّز الأكاديمية الأمريكية على النوم، وعلى حيل التصميم التي تُبقي المراهقين يتصفّحون، وعلى الحوار المنتظم."
+      fa: "اینجا هم سازمان جهانی بهداشت، آکادمی اطفال آمریکا و کارشناسان فرانسوی مدت روزانه‌ای تعیین نکرده‌اند؛ اما برخی کشورها، مانند سوئد (۲۰۲۴)، تعیین کرده‌اند. کارشناسان فرانسوی می‌گویند گوشی هوشمند با اینترنت از ۱۳ سالگی ممکن است، اما بدون شبکه‌های اجتماعی تا ۱۵ سالگی. آکادمی اطفال آمریکا بر خواب، ترفندهای طراحی که نوجوانان را به پیمایش بی‌پایان وامی‌دارد و گفت‌وگوی منظم تأکید می‌کند."
 
   - id: age-15-17
     ages: 15-17 years
@@ -248,7 +362,7 @@ commonGround:
   - id: less-is-better-young
     text: "For young children, less screen time is better, and an adult watching with them matters."  # who-2019, fr-2024-commission, aap-2026 (co-use)
   - id: no-number-older
-    text: "No major body sets a daily number for school-age children or teens. Focus on sleep, movement, family time and content quality."  # who-2020, aap-2026, fr-2024-commission
+    text: "WHO, the AAP and the French commission set no daily number from age 5; some countries do, such as Canada (2016), Australia (2019) and Sweden (2024). Focus on sleep, movement, family time and content quality."  # who-2020, aap-2026, fr-2024-commission
   - id: protect-sleep-meals
     text: "Keep bedrooms, mealtimes and the hour before bed screen-free."  # aap-2026; consistent with fr-2024-commission
   - id: plan-together
@@ -261,7 +375,9 @@ presentation:
     - Show the positions side by side, in the same order (WHO, AAP, France), in a short list or a table.
     - Explain why they differ in one sentence. WHO looks at physical activity and sleep in under-5s. The AAP looks at context, content quality and platform design, and dropped time limits. The French commission takes a precautionary view and sets age milestones for devices and social media.
     - Then give one practical, offline next step that fits all three. Never imply that a family is failing because it follows a less strict body.
-    - For a single number, use only WHO's under-5 figures, attributed. Never give a daily number for ages 5 and over.
+    - For a single number, use only WHO's under-5 figures, attributed. CuroSee recommends no daily number for ages 5 and over.
+    - Articles may show the daily figures that some countries set from age 5, each with its country or body and year (`sources`, for example "Sweden (2024)"). They are that country's advice, never CuroSee's.
+    - Never write that no health body sets a number from age 5, or that only WHO gives numbers. Name the three bodies that give none, and say that some countries do.
     - Never present AAP 2016 positions (18-month split, "1 hour for 2-5") as current AAP advice. They may appear only as history ("Until 2026, the AAP recommended...").
     - Local readers may want their national guidance first. A French-language page may lead with the French commission, but still shows WHO and AAP.
   example:
@@ -273,7 +389,7 @@ presentation:
       They differ because each looks at a different question. All three agree that play, books and time together matter most at this age.
   tools:
     - Tools may show a default that is clearly labelled with its source (for example "WHO (2019): up to 1 hour").
-    - For ages 5 and over, tools show the "no daily number" message and the family practices from commonGround, not invented hour limits.
+    - For ages 5 and over, tools and the chatbot give no hour limit, neither an invented one nor a country's. They show the band's `plain` text and the family practices from commonGround.
 
 # Places known to contradict this file (found by the launch review, docs/review/2026-12-launch/content.md H5).
 # Remove an entry once the fix is merged.
@@ -283,9 +399,9 @@ knownConflicts:
   - where: curosee/digital-wellbeing-courses courses/02_screen_smart_families/02_screen_smart_families.md (around line 160)
     problem: '"Under 18 months: The AAP and WHO are aligned" is wrong and uses the superseded AAP 2016 split.'
   - where: curosee/curosee.com messages/*.json toolMediaPlan.fallback.ageBand
-    problem: '"6-12: 1-2 hours/day" and "13-17: 2-3 hours/day" have no source. No body sets these numbers.'
-  - where: migrated articles (for example WordPress posts 462, 591, 724)
-    problem: "French 3-6-9-12 style rules stated without a source or a date."
+    problem: '"6-12: 1-2 hours/day" and "13-17: 2-3 hours/day" were shown without a source. They match Sweden (2024) only; tools give no hour limit from age 5.'
+  - where: curosee/curosee.com messages/*.json (screen-time tool, "How the score works"), src/lib/chat/system-prompt.ts, src/lib/media-plan/prompt.ts
+    problem: 'They say no health body sets a daily number from age 5. Some countries do; only the reason is wrong, the "give no hour limit" instruction stays.'
   - where: curosee/digital-wellbeing-courses, references to an "AAP 2024 guideline review"
     problem: "No such review is known. Use aap-2026 instead."
 
