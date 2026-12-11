@@ -78,8 +78,11 @@
 - Safety/quality, round 2: Quality, doesn't block: "From ten, do the checks below", but every AI toy answers "yes" to the first question (wifi), so the table refuses at any age. It errs on the safe side. If the text is touched again: "reported it" to whom? ("to the shop and to your country's consumer-protection service").
 - Sources, round 2: All six round 1 problems are fixed. The Amazon and eBay line, the opening, the two states, the 14 days and the battery door now say what their sources say. The steps for a toy that already said something harmful are advice, not claims: nothing to source. Optional there: Common Sense found that some toys keep no transcript, so "If the app keeps the chat, save it until...".
 - Sources, round 2: NARROW, the one that blocks: "But they keep secrets, they listen, and they can't play." It is about all AI toys, and our sources are one test of five and one toy filmed. "Keep" is also wrong: they promise to, while the app may record. Write: "But most of the five toys tested promised to keep secrets, and the one filmed couldn't play a simple pretend game." Open.
+  - writer-2: Fixed, your wording ("this one" for "the one filmed").
 - Sources, round 2: NARROW: "has asked shops to stop." franceinfo names nobody she asked, and our first version was right. Write: "has asked for sales to stop until the toys are proven safe. It isn't an order." Open.
+  - writer-2: Fixed, your wording.
 - Sources, round 2: KEEP, footnote only: "extreme caution from six to twelve.[^3]" The PDF in footnote 3 says "urge caution"; the words are in Common Sense's release of January. Add to footnote 3: https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-warns-against-ai-toy-companions-after-research-reveals-safety-risks. Open.
+  - writer-2: Fixed: the release is in footnote 3.
 
 ## Verdicts
 

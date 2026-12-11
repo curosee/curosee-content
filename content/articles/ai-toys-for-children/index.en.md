@@ -19,7 +19,7 @@ It's the week before Christmas, there's a talking bear in your basket, and its b
 
 In Cambridge, researchers filmed 14 children, all five or under, with an AI cuddly toy. A three-year-old held out a pretend present. "I can't open the present," said the toy, and changed the subject.[^2]
 
-It's one small study, and nobody knows what years with one would do. But they keep secrets, they listen, and they can't play. A friend is someone who can open a present that isn't there.
+It's one small study, and nobody knows what years with one would do. But most of the five toys tested promised to keep secrets, and this one couldn't play a simple pretend game. A friend is someone who can open a present that isn't there.
 
 ## Being on sale doesn't mean it was checked
 
@@ -29,7 +29,7 @@ On 11 December 2026:
 
 - **California** stops sales of these toys for under-16s for four years from 1 January.[^5] **New York** follows in February, for five years, for children up to 12.[^6]
 - **eBay** announced a worldwide ban on 4 December. **Amazon** has taken most of the flagged toys off its American site. Some were still there, and campaigners say the United Kingdom has seen no such clean-up.[^7]
-- **France's** High Commissioner for Children has asked shops to stop. It isn't an order.[^8]
+- **France's** High Commissioner for Children has asked for sales to stop until the toys are proven safe. It isn't an order.[^8]
 
 ## Turn the box over
 
@@ -75,7 +75,7 @@ If your child talks about hurting themselves or not wanting to be alive, get hel
 
 [^1]: Common Sense Media (24 November 2026). Common Sense Media finds popular AI toys fail safety checks. https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-finds-popular-ai-toys-fail-safety-checks
 [^2]: University of Cambridge (13 March 2026). Report calls for AI toy safety standards to protect young children. https://www.cam.ac.uk/stories/ai-toys-study-play
-[^3]: Common Sense Media (January 2026). AI Risk Assessment: AI Toys. https://www.commonsensemedia.org/sites/default/files/ai-ratings/csm-ai-risk-assessment-ai-toys-01142026.pdf
+[^3]: Common Sense Media (January 2026). AI Risk Assessment: AI Toys. https://www.commonsensemedia.org/sites/default/files/ai-ratings/csm-ai-risk-assessment-ai-toys-01142026.pdf. "Extreme caution" is from its news release: https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-warns-against-ai-toy-companions-after-research-reveals-safety-risks
 [^4]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). *Enfants et écrans : à la recherche du temps perdu*, page 95. https://www.vie-publique.fr/files/rapport/pdf/293978.pdf
 [^5]: California, Senate Bill 867 (2026): [Senator Padilla](https://sd18.senate.ca.gov/node/422), [Ballard Spahr, 11 September](https://www.ballardspahr.com/insights/alerts-and-articles/2026/09/california-ai-toy-bill-brings-software-behavior-into-product-safety).
 [^6]: New York State Senate (2026). Bill S9408A, signed 24 November, in force 90 days later. https://www.nysenate.gov/legislation/bills/2025/S9408/amendment/A
