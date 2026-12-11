@@ -72,12 +72,13 @@ Writer's notes:
 - Sources, round 2: Only if the text changes for another reason: a newcomer must first press "Start a challenge".
   - writer-3, round 2: Taken: 'press "Start a challenge"'.
 - Safety/quality, round 3: Final reading: pass. The blackmail paragraph is complete: coping first, no reply, payment or confrontation, nothing deleted, no screenshot, nothing to the school, a helpline or the police today. The help section is a link.
+- Sources, final: Final reading: the clicks are right. The threat lines are the Internet Watch Foundation's (not their fault, don't pay or engage, delete nothing, police), and the picture lines the UK government's ("Never view, copy, print, share"); the footnote's title matches the page. The same page suggests telling the school, if the child agrees: no clash, we only say not to show it the picture. The adult reviews are cut, with nothing left hanging on them.
 
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3 | 2026-12-11 |
-| Sources | pass | e79903778ddf2ba8 | sources-3 | 2026-12-11 |
+| Sources | pass | 6e19dbf5f4733bb6 | sources-3 | 2026-12-11 |
 | Quality and safety | pass | 6e19dbf5f4733bb6 | safety-6 | 2026-12-11 |
 | Advisor | pending | | | |
