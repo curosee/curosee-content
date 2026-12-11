@@ -68,12 +68,26 @@ Writer's notes:
 - Safety/quality, round 2 (safety-bh): re-read whole. New heading and opening; help lead "See a doctor soon, whatever the screens" keeps lost words as no-wait. The heading still shares a shape with autism's ("the tests and the talk, in the same week" / "the check and the screens, together"), but each now names its own content: accepted. All round 1 points fixed. Pass.
 - Second safety (safety2-a), round 1: read three ways and against the checklist. Nothing found: a hearing test and a speech assessment this week, whatever the screens, with "watchful waiting is not recommended"; lost words or babbling to a doctor soon; "nobody can promise they will close the gap, or by when", so fewer screens never replace the check; autism neither ruled in nor out; the bilingual reassurance has its source; no blame ("nobody should be blaming you"); WHO hours with name and year; the snack is cut small, seated, adult right beside, no nuts, whole grapes or popcorn. Pass.
 
+### Language ar (language-ar-2, round 1)
+
+None. Safety: a hearing check and a speech assessment "whatever the screens", booked this week; "watchful waiting is not recommended for late talkers" quoted; "Fewer screens do not replace a speech assessment or therapy, and nobody can promise they will close the gap, or by when"; autism only by assessment; the three go-soon bullets, loss of any skill included; the snack activity keeps the high chair or table, you right beside them, no nuts, whole grapes or popcorn, cut small. The first help-wording sentence is word for word the ar text (the source has only that one). Facts: 7,097 children (written 7097), age one, two, 4 hours, almost five times, 1 to 2 hours, about one and a half times, age four, 2 hours, 4 hours, 42 studies, Jazan, 282 children aged 6 to 9, 409, about 6 in 10, 3 hours, WHO 2019 (none at one, at most an hour at two to four, less is better), 5 minutes, ages 1 to 3, five seconds: all match, as do the 7 footnotes and the 4 links. Link texts: "القرب أولًا" is the pocket aid's ar title; "عائلات ذكية في استخدام الشاشات" is the Arabic site title of the course. Title 46 characters, description 149; sourceHash c8462d912431bc5b is the source's; status machine. Arabic punctuation, Western digits, plural أنتم.
+
+Optional: "الانتظار والمراقبة غير موصى به" → "الانتظار والمراقبة غير موصى بهما" (two nouns).
+Optional: "وتقول هيئة الصحة البريطانية أن تتحدّثوا إلى طفلكم" → "وتنصح هيئة الصحة البريطانية بأن تتحدّثوا إلى طفلكم".
+Optional: "أعلى بنحو خمس مرات تقريبًا" → "أعلى بنحو خمس مرات" ("بنحو" already says "almost").
+
+### Language ar (language-ar-2, round 2)
+
+None. Only the three optional wordings changed, as given: "أعلى بنحو خمس مرات"، "غير موصى بهما"، "وتنصح هيئة الصحة البريطانية بأن تتحدّثوا". Numbers and the quoted advice unchanged.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             | written | c3edc63ec21f6955 | writer-4b  | 2026-12-11 |
-| Sources            | pass    | c3edc63ec21f6955 | sources-bh | 2026-12-11 |
-| Quality and safety | pass    | c3edc63ec21f6955 | safety-bh  | 2026-12-11 |
-| Second safety      | pass    | c3edc63ec21f6955 | safety2-a  | 2026-12-11 |
-| Advisor            | pass    | c3edc63ec21f6955 | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written | c3edc63ec21f6955 | writer-4b       | 2026-12-11 |
+| Sources            | pass    | c3edc63ec21f6955 | sources-bh      | 2026-12-11 |
+| Quality and safety | pass    | c3edc63ec21f6955 | safety-bh       | 2026-12-11 |
+| Second safety      | pass    | c3edc63ec21f6955 | safety2-a       | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
+| Language ar        | pass    | 1ba49bcd84732552 | language-ar-2   | 2026-12-11 |
+| Advisor            | pass    | c3edc63ec21f6955 | advisor         | 2026-12-11 |

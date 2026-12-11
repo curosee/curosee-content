@@ -63,6 +63,17 @@ Pass. Safety compared word by word: the window game keeps "cerrada o bloqueada",
 - Optional: Try this step 2, "and guess together what it will be" became "pregúntale qué cree que será", which loses "together". Write: "Luego, espera a que pase lo siguiente y adivina con él qué será".
 - Optional: "dibujos" alone is mostly Spain; "dibujos animados" is understood everywhere. The title is at 60 characters, so only in the first line: "y los dibujos animados de ayer acabaron...".
 
+### Language ar (language-ar-2, round 1)
+
+None. Safety: the window activity keeps every guard: a window that is shut or locked, the child on your lap or beside you, nothing below it to climb on, blind cords tied up out of reach ("مع ربط حبال الستائر بعيدًا عن متناوله"), and "(... نافذة أو باب شرفة يبقى مغلقًا)" in the header. "Under 2" sends to the 0-3 guide. The evidence limits are kept: short studies, minutes later not months, "limited" and "precautionary". Facts: 5.30, twenty minutes, three-year-old, one minute, about 25 cuts against 5 or 6, 70 children aged 2 to 4½, four minutes, 102 or 22 cuts, three studies, 300 children aged 4 and 6, 10 to 20 minutes, 2026, ages 2 to 6, 0 to 3, 10 minutes, 2 to 5: all match, as do the 5 x 3 table, the 4 footnotes and the 5 links. Title 45 characters, description 150; sourceHash 89bed83c7ffeb389 is the source's; status machine. Arabic punctuation, Western digits, plural أنتم. The link text "أداة اقتراح المحتوى" is the one other ar articles use.
+
+Optional: "فيلمًا قصصيًا مدته أربع دقائق، مُنتَجًا بطريقتين" → "فيلمًا قصصيًا مدته أربع دقائق، بنسختين مختلفتين في المونتاج" (the source says "edited", not "produced").
+Optional: "مع هدوء حول الكلمات" → "مع لحظات صمت بين الكلمات" (reads less translated).
+
+### Language ar (language-ar-2, round 2)
+
+None. Only the two optional wordings changed, as given: "بنسختين مختلفتين في المونتاج" and "مع لحظات صمت بين الكلمات". Facts (102 or 22 cuts) unchanged.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -72,4 +83,6 @@ Pass. Safety compared word by word: the window game keeps "cerrada o bloqueada",
 | Quality and safety | pass    | 4228adb3d97fd1d9 | safety-3a       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-3 | 2026-12-11 |
 | Language es        | pass    | 221a3dd3f665d5ff | language-es-3   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
+| Language ar        | pass    | 421617fa162b5f6e | language-ar-2   | 2026-12-11 |
 | Advisor            | pass    | 4228adb3d97fd1d9 | advisor         | 2026-12-11 |

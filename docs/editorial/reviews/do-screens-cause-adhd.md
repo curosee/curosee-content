@@ -88,6 +88,18 @@ Facts: 28 studies, 8324 children, four years, about age 10, eight-year-old, 89 f
 - Optional: "es una condición que puede afectar" is a calque; "es un trastorno que puede afectar".
 - Optional (neutral Spanish): "y se vale reírse" is Latin American colloquial; "y está permitido reírse". "Antes de la próxima tutoría" is Spain school language; "Antes de la próxima reunión con la maestra" reads everywhere.
 
+### Language ar (language-ar-2, round 1)
+
+- Fail (evidence sentence, meaning changed): "لكنها لا تُظهر أنه يُخفي الاضطراب." "يُخفي" means "hides, conceals", so the sentence now says the trial doesn't show that fewer screens mask ADHD. The source: "It doesn't show that it makes ADHD go away." Write: "لكنها لا تُظهر أنه يُزيل الاضطراب."
+
+Checked and fine: both help-wording sentences are word for word the ar text of help-wording.md, in order, followed by the plain question "هل تفكّر في قتل نفسك؟". "Ask your doctor about an assessment now", the cost of waiting a term, "Only an assessment can say", "lazy"/"naughty", medicine questions to the child's doctor, "This is a game, not a treatment" and our-view framing on gaming are all kept. Facts: eight-year-old, 28 studies, 8,324 children (written 8324), four years, about age 10, 89 families, 181 children, three hours a week each, two weeks, 74 children aged 6 to 12, one week, 15 minutes, ages 4 to 10: all match, as do the 7 footnotes and the 4 links. The course link text "لماذا طفلي ملتصق بتلك الشاشة؟" is the Arabic site title. Title 44 characters (drops "What the studies show", fine for length), description 150; sourceHash 85b66b5d570a90e9 is the source's; status machine. Arabic punctuation, Western digits, plural أنتم. "أصفر" for "amber" is the right local word.
+
+Optional: "يسري في العائلات" (description, first paragraph, NHS paragraph) is a calque of "runs in families"; "كثيرًا ما يتكرّر في العائلة الواحدة" reads more naturally.
+
+### Language ar (language-ar-2, round 2)
+
+None. The round-1 fail is fixed as written: "لكنها لا تُظهر أنه يُزيل الاضطراب." The optional "يسري في العائلات" became "يتكرّر في العائلة الواحدة" in all three places (description now 159 characters). No other change; sourceHash and status unchanged.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -98,4 +110,6 @@ Facts: 28 studies, 8324 children, four years, about age 10, eight-year-old, 89 f
 | Second safety      | pass    | 479612830be41215 | safety2-a       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-3 | 2026-12-11 |
 | Language es        | pass    | 83881084459192bf | language-es-3   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
+| Language ar        | pass    | 217edf9813e65527 | language-ar-2   | 2026-12-11 |
 | Advisor            | pass    | 479612830be41215 | advisor         | 2026-12-11 |
