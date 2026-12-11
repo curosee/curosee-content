@@ -9,8 +9,7 @@ category: parental-education
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: New article, being checked
+draft: false
 ---
 
 Your phone lights up on the sofa and your 20-month-old gets there first, swiping to the videos. You take it back; the screaming starts. To get a toddler off the phone, find the moments when adults hand it over, such as the car seat or a visit. Replace one at a time, and keep your phone out of sight.
