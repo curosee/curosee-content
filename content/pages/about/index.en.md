@@ -6,8 +6,7 @@ updated: "2026-12-11"
 sourceLocale: en
 translation:
   status: source
-draft: true
-draftReason: "Approved by the owner on 2026-12-11; set to false once fr, es, ar and fa carry the founder's note"
+draft: false
 legacy:
   wpId: 147
   wpUrl: https://cms.curosee.com/about/

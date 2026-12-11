@@ -7,8 +7,7 @@ sourceLocale: en
 translation:
   status: machine
   sourceHash: "9026d5176e7c32c3"
-draft: true
-draftReason: "Approved by the owner on 2026-12-11; set to false after the language check"
+draft: false
 ---
 
 La cena está lista. Alguien termina un mensaje, alguien termina una partida y hay que llamar tres veces. Si eso se parece a tu casa, CuroSee es para ti.
@@ -17,7 +16,7 @@ Ayudamos a las familias a encontrar un equilibrio más tranquilo con las pantall
 
 ## Por qué existe CuroSee
 
-> CuroSee nació en casa. Quiero proteger a los niños de la dependencia de las pantallas, empezando por mi propia familia. No estoy en contra de la tecnología: quiero que los niños usen las pantallas de forma equilibrada y consciente, con muchas alternativas reales, desde los juegos de mesa hasta el tiempo al aire libre. Así que creé lo que quería para mi propia familia: respuestas claras basadas en la investigación, pasos pequeños que caben en una tarde de verdad e ideas que alejan de la pantalla. Después lo hice gratis, en cinco idiomas, para todas las familias.
+> CuroSee nació en casa. Quiero proteger a los niños de la dependencia de las pantallas, empezando por mi propia familia. No estoy en contra de la tecnología: quiero que los niños usen las pantallas de forma equilibrada y consciente, con muchas alternativas reales, desde los juegos de mesa hasta el tiempo al aire libre. Así que creé lo que quería para mi propia familia: respuestas claras basadas en la investigación, pasos pequeños que caben en una tarde cualquiera e ideas que alejan de la pantalla. Después lo hice gratis, en cinco idiomas, para todas las familias.
 
 **Amir Moradi**, fundador. Hecho en Francia.
 
