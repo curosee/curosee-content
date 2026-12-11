@@ -26,13 +26,23 @@
 
 ## Problems
 
+- Safety/quality, round 1: SAFETY: "play haft sang: one team knocks down a tower of seven flat stones, then tries to rebuild it without being hit." Hit by what? Read to the letter, the stones. And a Sizdah Bedar picnic is often beside a river or a road. Write: "On Sizdah Bedar, choose open grass, with a grown-up standing between the children and any road or water. Build a tower of seven yoghurt pots. One team rolls a soft ball to knock it down, then rebuilds it while the others try to touch them with the ball, legs only." Open.
+- Safety/quality, round 1: SAFETY: children jump, mime and wave their arms in a full room where tea is poured, a korsi is on, candles may be lit and a knife has just opened the pomegranates. Nothing says so. The checklist asks where the adult stands. Put first, under "Three moves before the tea goes cold": "Move the tea first. Samovar, hot glasses, candles and the fruit knife go up high, and nobody plays on or under the korsi. One adult sits between it and the children." Also say "the korsi is out", not "warm": a charcoal korsi in a closed room can poison a family, so we don't paint it as cosy. Open.
+- Safety/quality, round 1: SAFETY: the choking advice for under-5s hides under "If the smallest guest is two". The games start at 4, and the parent of a 4-year-old skips that section. Make the heading "If a guest is under five" and the list "nuts, seeds, pomegranate seeds, whole grapes, popcorn and hard sweets". Open.
+- Safety/quality, round 1: SAFETY: "Hold out two fists to the most restless child" never says what is in the fist. At Yalda it will be a chickpea, and the restless child may be three. The sock below can't help: it doesn't fit in a fist. In the first paragraph write "Hide a ring"; in the table, "hides a ring or a coin (never with under-5s in the game)"; for a toddler, "hide Grandpa's rolled sock behind your back, left or right". Open.
+- Safety/quality, round 1: Quality, first paragraph: it names no game, so alone it answers nothing, and section 1 repeats it in another order (first the child, then the judge; below, first the judge). Name three games in it ("gol ya pooch, silent film, a chain of poems") and cut the fists or the judge from one of the two.
+- Safety/quality, round 1: Quality, our view: "Don't collect the phones" is the best line here, but it has no reason, and our other two articles of the wave and `screens-at-the-dinner-table` say to use a basket. Half a sentence settles it: "They belong to your guests, and a basket starts an argument that a game doesn't." Then: "Read the table once, then put this phone away too": the parent is the one holding the list.
+- Safety/quality, round 1: Quality, table: five columns on a phone means scrolling sideways in the dark. Three are enough: Game, For ("4+, 3 or more, 5 minutes"), How to play. Say what happens on a mistake in Hop. `korsi`, `ajil` and `Sizdah Bedar` are never explained to the English reader (one half-sentence each).
+- Safety/quality, round 1: Quality, small: Grandpa judges and owns the television, Grandma tells the stories. Swap one. "The story only Grandma knows" is for a grandparent: add "or any older relative, on the phone too", for the family whose grandmother is ill, forgetful or gone.
+- Safety/quality, round 1: Quality, keep as they are: "If your family plays by other rules, your family is right", the fights-over-points draw, "Let her choose what to tell: some memories are heavy". Format, length, title and description: fine. Nothing said twice with `bored-kids-without-screens`.
+
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-1 | 2026-12-11 |
 | Sources | pending | | | |
-| Quality and safety | pending | | | |
+| Quality and safety | fail: SAFETY, three places (haft sang, hot tea and candles, under-5s) | 9565f0b739323982 | safety-1 | 2026-12-11 |
 | Translator fa | | | | |
 | Language fa | pending | | | |
 | Advisor | pending | | | |
