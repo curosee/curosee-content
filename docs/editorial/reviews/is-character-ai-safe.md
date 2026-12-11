@@ -101,11 +101,13 @@ Second safety (safety2-f), follow-up: two links added and one repointed, all pub
 
 Sources, follow-up (sources-f, 2026-12-11, Text 93914344219caf3f): the "first steps" link now goes to /articles/child-blackmailed-online; new links to child-has-an-ai-friend and is-chatgpt-safe-for-kids, all published. No claim or footnote changed. Pass.
 
+Writer, follow-ups (2026-12-11), editor-f: from safety-f's note (record 21bfa38), on the coordinator's instruction: the link intro "First steps:" is now "If there is a picture or a threat, the next steps are in [when someone threatens to share pictures of your child]." Nothing else. New Text 36642aa8723b4922, 783 words.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
 | ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | 93914344219caf3f | writer-5j | 2026-12-11 |
+| Writer             | written | 36642aa8723b4922 | writer-5j | 2026-12-11 |
 | Sources            | pass    | 93914344219caf3f | sources-f | 2026-12-11 |
 | Quality and safety | pass | 93914344219caf3f | safety-f | 2026-12-11 |
 | Second safety      | pass    | 93914344219caf3f | safety2-f | 2026-12-11 |
