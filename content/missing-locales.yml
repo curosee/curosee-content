@@ -11,7 +11,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
   are-baby-videos-good-for-babies:
-    locales: [es, ar, fa]
+    locales: [ar, fa]
     reason: due 2026-12-25
   audiobooks-instead-of-screens:
     locales: [fr, es, ar, fa]
@@ -32,7 +32,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   calm-cartoons-for-toddlers:
-    locales: [fr, es, ar, fa]
+    locales: [fr, ar, fa]
     reason: due 2026-12-25
   child-blackmailed-online:
     locales: [fr, es, ar, fa]
@@ -50,10 +50,10 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   do-screens-cause-adhd:
-    locales: [fr, es, ar, fa]
+    locales: [fr, ar, fa]
     reason: due 2026-12-25
   do-screens-cause-autism:
-    locales: [fr, es, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   do-social-media-bans-work:
     locales: [fr, es, ar, fa]
@@ -80,7 +80,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   get-toddler-off-phone:
-    locales: [fr, es, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   how-long-screen-detox-takes:
     locales: [fr, es, ar, fa]
@@ -143,7 +143,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   screen-rules-child-with-adhd:
-    locales: [fr, es, ar, fa]
+    locales: [fr, ar, fa]
     reason: due 2026-12-25
   screens-and-speech-delay:
     locales: [fr, es, ar, fa]

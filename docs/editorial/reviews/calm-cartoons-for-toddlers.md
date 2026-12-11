@@ -56,11 +56,20 @@ Writer's notes:
 - Advisor: verdict note from the Sources row moved here: round 2): "in a lab or a preschool", last row marked as ours, "dense" music, "5 or 6" applied; no new factual claim
 - Advisor: verdict note from the Quality and safety row moved here: round 2): suggestions applied; changed sentences raise nothing new
 
+### Language es (language-es-3, round 1)
+
+Pass. Safety compared word by word: the window game keeps "cerrada o bloqueada", "sin nada debajo a lo que pueda trepar" and the blind cords "atados fuera de su alcance"; "siempre cerrada" in the materials line; the under-2 bullet points to the 0-3 guide. Facts: 25 and 5 or 6 cuts a minute, 70 niños de 2 a 4 años y medio, 102 or 22 cuts, four-minute film, three studies with 300 children aged 4 and 6, 10 to 20 minutes, UK 2026, every table cell, both tool links, the three article links and footnotes 1-4 match. Frontmatter: sourceHash 89bed83c7ffeb389 matches, status machine, title 60 characters, description 157. Language: natural, ¿ and « » correct.
+
+- Optional: Try this step 2, "and guess together what it will be" became "pregúntale qué cree que será", which loses "together". Write: "Luego, espera a que pase lo siguiente y adivina con él qué será".
+- Optional: "dibujos" alone is mostly Spain; "dibujos animados" is understood everywhere. The title is at 60 characters, so only in the first line: "y los dibujos animados de ayer acabaron...".
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             | written |                  | writer-3a  | 2026-12-11 |
-| Sources            | pass    | 4228adb3d97fd1d9 | sources-3a | 2026-12-11 |
-| Quality and safety | pass    | 4228adb3d97fd1d9 | safety-3a  | 2026-12-11 |
-| Advisor            | pass    | 4228adb3d97fd1d9 | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written |                  | writer-3a       | 2026-12-11 |
+| Sources            | pass    | 4228adb3d97fd1d9 | sources-3a      | 2026-12-11 |
+| Quality and safety | pass    | 4228adb3d97fd1d9 | safety-3a       | 2026-12-11 |
+| Translator es      | written |                  | translator-es-3 | 2026-12-11 |
+| Language es        | pass    | 221a3dd3f665d5ff | language-es-3   | 2026-12-11 |
+| Advisor            | pass    | 4228adb3d97fd1d9 | advisor         | 2026-12-11 |
