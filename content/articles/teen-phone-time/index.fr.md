@@ -30,12 +30,12 @@ Trois enquêtes ont interrogé les adolescents eux-mêmes. Les voici côte à c�
 | Enquête | Qui | Quand | Question posée | Ce qu'ils ont répondu |
 | --- | --- | --- | --- | --- |
 | EnCLASS, France[^1] | 11 398 élèves de 11 à 18 ans environ | 2024 | Passez-vous trop de temps sur les réseaux sociaux ? | Oui : 45 % au collège, de 11 à 15 ans (51 % des filles, 39 % des garçons), 65 % au lycée, de 15 à 18 ans |
-| Pew Research Center, États-Unis[^3] | 1 391 ados de 13 à 17 ans | Automne 2024 | Passez-vous trop de temps sur les réseaux sociaux ? | Oui : 45 %, contre 27 % en 2023. Et 44 % avaient réduit les réseaux sociaux |
+| Pew Research Center, États-Unis[^3] | 1 391 ados de 13 à 17 ans | Automne 2024 | Passez-vous trop de temps sur les réseaux sociaux ? | Oui : 45 %, contre 27 % en 2023. Et 44 % avaient réduit leur temps sur les réseaux sociaux |
 | HBSC, OMS Europe[^2] | Près de 280 000 jeunes de 11, 13 et 15 ans, dans 44 pays et régions | 2022 | Signes d'usage problématique, comme ne pas arriver à se contrôler ou délaisser d'autres activités | 11 % (13 % des filles, 9 % des garçons), contre 7 % en 2018 |
 
 ## Demandez-lui avant de fixer un chiffre
 
-Montrez le rapport à votre ado et posez une seule question : « Est-ce le temps que tu veux y passer ? » Si la réponse est non, aidez-le d'abord à faire ce qu'il aimerait : quelle appli réduire, quelle soirée garder libre, où dort le téléphone. Nous commencerions par là, avant tout chiffre de votre part : mieux vaut soutenir un changement qu'il a choisi que faire respecter un changement qu'il n'a pas choisi. Lisez le rapport ensemble, pas dans son dos ([contrôle parental et confiance](/articles/parental-controls-and-trust)).
+Montrez le rapport à votre ado et posez une seule question : « Est-ce le temps que tu veux y passer ? » Si la réponse est non, aidez-le d'abord à faire ce qu'il aimerait : quelle appli réduire, quelle soirée garder libre, où dort le téléphone. Nous commencerions par là, avant tout chiffre de votre part : nous préférons soutenir un changement qu'il a choisi plutôt que d'en imposer un qu'il n'a pas choisi. Lisez le rapport ensemble, pas dans son dos ([contrôle parental et confiance](/articles/parental-controls-and-trust)).
 
 La commission d'experts sur l'exposition des jeunes aux écrans (2024), l'Organisation mondiale de la santé (OMS) et l'Académie américaine de pédiatrie (AAP) ne fixent aucune durée quotidienne à cet âge ; certains pays en fixent une, comme le montre notre [comparaison par pays](/articles/screen-time-advice-by-country).
 
@@ -55,7 +55,7 @@ Regardez ce que les heures remplacent : le sommeil, l'école, les amis, le spor
 
 ## Quand demander de l'aide
 
-Parlez-en à votre médecin si, pendant plusieurs semaines, votre ado dort mal, laisse tomber ses amis ou le sport, décroche à l'école, semble abattu ou irritable, ou veut réduire et n'y arrive pas.
+Parlez-en à votre médecin si, pendant plusieurs semaines, votre ado dort mal, laisse tomber ses amis ou le sport, prend du retard à l'école, semble abattu ou irritable, ou veut réduire et n'y arrive pas.
 
 Si quelqu'un est en danger immédiat, appelez tout de suite le numéro d'urgence local. Cherchez une ligne d'écoute gratuite sur [Find A Helpline](https://findahelpline.com). S'il n'y en a pas pour votre pays, adressez-vous à un médecin, à un hôpital ou à un adulte de confiance.
 

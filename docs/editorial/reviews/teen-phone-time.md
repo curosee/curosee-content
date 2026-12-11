@@ -76,15 +76,16 @@ Quality and safety, round 2 (safety-df, 2026-12-11). Pass. I re-checked the chan
 - Language fr, round 1: Language, not blocking: "Et 44 % avaient réduit les réseaux sociaux" (in the table). Write: "Et 44 % avaient réduit leur temps sur les réseaux sociaux".
 - Language fr, round 1: KEEP (asked about): the course title "Raising Humans in a Digital World" in English. Neither content/, messages/fr.json nor the local copy of digital-wellbeing-courses (03.yml has fr only for challenges, not the course title) has a French title, and other fr articles keep English course titles too (e.g. "Words That Open Doors"). "le GPS" for maps: what a French parent calls Maps or Waze. Also KEEP "Ado de 14 ans : quel temps d'écran est normal ?", "le groupe pour les devoirs", "L'après-midi organisé par votre ado", "des tickets de bus".
 - Language fr, round 1: Note for the advisor, not the translator's: /articles/what-counts-as-screen-time and /articles/screen-time-advice-by-country are "en" only in plan.csv, so in French those two links land on "Pas encore disponible dans cette langue".
+- Translator fr, polish (2026-12-11): applied the language checker's three optional suggestions: "prend du retard à l'école" (doctor signs, no longer stronger than "falls behind"); "nous préférons soutenir un changement qu'il a choisi plutôt que d'en imposer un qu'il n'a pas choisi."; table "avaient réduit leur temps sur les réseaux sociaux".
 
 ## Verdicts
 
-| Check              | Verdict | Text             | By              | Date       |
-| ------------------ | ------- | ---------------- | --------------- | ---------- |
-| Writer             | written |                  | writer-3d       | 2026-12-11 |
-| Sources            | pass    | 82921d37a14a85b4 | sources-df      | 2026-12-11 |
-| Quality and safety | pass    | 82921d37a14a85b4 | safety-df       | 2026-12-11 |
-| Second safety      | pass    | 82921d37a14a85b4 | safety2-d       | 2026-12-11 |
-| Translator fr      | written |                  | translator-fr-1 | 2026-12-11 |
-| Language fr        | pass    | 2457d8989459a190 | language-fr-1   | 2026-12-11 |
-| Advisor            | pass    | 82921d37a14a85b4 | advisor         | 2026-12-11 |
+| Check              | Verdict | Text             | By                | Date       |
+| ------------------ | ------- | ---------------- | ----------------- | ---------- |
+| Writer             | written |                  | writer-3d         | 2026-12-11 |
+| Sources            | pass    | 82921d37a14a85b4 | sources-df        | 2026-12-11 |
+| Quality and safety | pass    | 82921d37a14a85b4 | safety-df         | 2026-12-11 |
+| Second safety      | pass    | 82921d37a14a85b4 | safety2-d         | 2026-12-11 |
+| Translator fr      | written |                  | translator-polish | 2026-12-11 |
+| Language fr        | pass    | 2457d8989459a190 | language-fr-1     | 2026-12-11 |
+| Advisor            | pass    | 82921d37a14a85b4 | advisor           | 2026-12-11 |
