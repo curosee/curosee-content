@@ -3,9 +3,10 @@
 Articles, pages, guidelines, offline activities and printable card content for [curosee.com](https://curosee.com),
 in English, French, Spanish, Arabic and Persian.
 
-- **Edited by** AI agents (via pull requests) and human editors (via Sveltia CMS on `editor.curosee.com`).
-- **Published by** the CuroSee app, which reads this repository at build time. Merging to `main` publishes: a workflow asks the app to rebuild (setup and manual fallback: [docs/DEPLOY_TRIGGER.md](docs/DEPLOY_TRIGGER.md)).
-- **Rules** for writing, translation, SEO and GEO/AEO: see [AGENTS.md](AGENTS.md) and `.claude/skills/`.
+- **Written and checked by** AI agents (via pull requests); people can edit too (via Sveltia CMS on `editor.curosee.com`).
+- **Published by** the CuroSee app, which reads this repository at build time. Merging to `main` does not publish; the app's **Deploy to Production** workflow does ([docs/DEPLOY_TRIGGER.md](docs/DEPLOY_TRIGGER.md)).
+- **The article program** (editorial line, roles, the list of 100): [docs/editorial/playbook.md](docs/editorial/playbook.md).
+- **Rules** for everything else: [AGENTS.md](AGENTS.md) and `.claude/skills/`.
 
 ## Layout
 
@@ -38,7 +39,7 @@ Every Markdown file starts with YAML frontmatter. The schemas are strict (unknow
 `scripts/lib/schema.mjs`; JSON Schema copies are in `schema/` (`npm run schema:build`). Article example:
 
 ```yaml
-translationKey: les-ecrans-et-lestime-de-soi-chez-les-enfants # == folder name
+translationKey: social-media-and-body-image # == folder name
 title: Screens and self-esteem in children
 description: 120–160 characters, a standalone answer-style summary
 date: "2023-08-02"            # first published (same in every locale)
@@ -158,6 +159,7 @@ npm test                  # tooling tests
 npm run schema:build      # regenerate schema/*.schema.json after editing scripts/lib/schema.mjs, crisis.mjs, pocket-aids.mjs or activities-schema.mjs
 npm run help:build        # rewrite the "help lines by country" section of content/pages/help/ from crisis-resources.yml
 npm run activities:build  # regenerate data/activities.json after editing content/activities or materials.yml
+npm run content:hash -- <key>   # print the sourceHash for translations and the Text for review records
 npm run activities:hash   # print (or --write) translation sourceHash values for activities
 npm run pocket-aids:hash -- <set> [locale…]   # record the source hash in up-to-date pocket-aid translations
 ```
@@ -170,6 +172,10 @@ asterisks, quote/backtick-only lines and source entries cut off after an opening
 warning. It warns (no failure) on citation template placeholders such as `[Titre de l’article]` and on redirects whose
 target is a draft in every locale.
 
+It checks `docs/editorial/plan.csv` against the articles (`scripts/lib/editorial.mjs`): unique questions, every published
+article listed, and for new and rewritten articles a passed review record, sources and a link to a tool, course or printable. Length
+outside the format is a warning.
+
 It also validates `content/guidelines/crisis-resources.yml` (schema and cross-checks in `scripts/lib/crisis.mjs`) and
 fails when the generated help-line section of `content/pages/help/` is out of date with it: edit the YAML, then run
 `npm run help:build`. Only entries with `status: verified` are ever rendered.
@@ -178,11 +184,14 @@ fails when the generated help-line section of `content/pages/help/` is out of da
 
 Articles and the About page were migrated from the WordPress-backed cache tables of the app database with
 `scripts/migrate/` (`npm run migrate:export` then `npm run migrate:wordpress`; needs the local Supabase container).
-The migration cleans ChatGPT paste residue, turns `REF [^n^]` markers into footnotes, downloads the referenced images
-(originals, converted to WebP), and writes `content/redirects.generated.json`. Articles that still fail (unresolved
-citations, duplicates, untranslated text, problems listed in the launch content review) are `draft: true` with a
-`draftReason`. Duplicate posts (`DUPLICATE_OF` in `scripts/migrate/editorial-flags.mjs`) stay as drafts, and their old
-URLs and aliases point at the surviving article. Per-article details are in `scripts/migrate/report.json`.
+The migration cleaned ChatGPT paste residue, turned `REF [^n^]` markers into footnotes, downloaded the referenced images
+(originals, converted to WebP), and wrote the first `content/redirects.generated.json`. Per-article details are in
+`scripts/migrate/report.json`, under the old article keys. Do not re-run the migration: since then the articles have been
+rewritten, renamed to short English slugs or deleted, and the redirects edited to match.
+
+When you rename an article, add its old path to `aliases` in every locale and change the redirects that target it. When
+you delete one, send its old paths to the closest article that stays, in one hop, with a rule whose `source` is
+`editorial-merge`.
 
 ## License
 

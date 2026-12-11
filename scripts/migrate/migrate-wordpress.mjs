@@ -8,8 +8,9 @@
 //   wp-posts.json  WP REST /wp/v2/posts?_fields=id,slug,link (real permalinks, optional)
 //
 // Usage: node scripts/migrate/migrate-wordpress.mjs [--input .tmp] [--skip-media]
-// The output is committed; re-running overwrites migrated entries (rm -rf content/articles first
-// if keys changed).
+// Kept for reference only, do not re-run: it deletes content/articles and overwrites
+// content/redirects.generated.json, and both have been edited since (articles rewritten, renamed
+// and deleted).
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';

@@ -6,6 +6,8 @@ import { mkdtempSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { parseFrontmatter } from './lib/frontmatter.mjs';
+import { textFingerprint } from './lib/hash.mjs';
 
 const SCRIPT = path.join(path.dirname(fileURLToPath(import.meta.url)), 'content-check.mjs');
 const LOCALES = ['en', 'fr', 'es', 'ar', 'fa'];
@@ -35,6 +37,9 @@ function author(locale) {
   return `---\ntranslationKey: team\nname: Team ${locale}\nsourceLocale: en\ntranslation: ${locale === 'en' ? '{ status: source }' : '{ status: machine }'}\n---\n\nBio.\n`;
 }
 
+const PLAN_HEAD = 'n,topic,slug,title,format,status,sensitive,wave,languages,main_query,leads_to,owner,review_by,origin';
+const PLAN = 'docs/editorial/plan.csv';
+
 /** @param {(root: string) => void} [mutate] */
 function fixture(mutate) {
   const root = mkdtempSync(path.join(tmpdir(), 'content-check-'));
@@ -47,6 +52,8 @@ function fixture(mutate) {
     writeFileSync(path.join(root, 'content', 'articles', 'sample', `index.${l}.md`), article(l));
     writeFileSync(path.join(root, 'content', 'authors', 'team', `index.${l}.md`), author(l));
   }
+  mkdirSync(path.join(root, 'docs', 'editorial', 'reviews'), { recursive: true });
+  writeFileSync(path.join(root, PLAN), `${PLAN_HEAD}\n1,Topic,sample,Sample,kit,published,,1,all,sample question,,,,existing\n`);
   mutate?.(root);
   return root;
 }
@@ -275,4 +282,54 @@ test('redirect targets must stay on curosee.com', () => {
   assert.match(bad.out, /redirects\.0\.to/);
   const ok = run(fixture((root) => write(root, 'content/redirects.generated.json', redirects('https://curosee.com/en/articles/sample'))));
   assert.equal(ok.code, 0, ok.out);
+});
+
+// ---------------------------------------------------------------------------------------------
+// Editorial plan (the rules themselves are tested in scripts/lib/editorial.test.mjs).
+
+test('the editorial plan is checked against the articles and their review records', () => {
+  const unlisted = run(fixture((root) => write(root, PLAN, `${PLAN_HEAD}\n`)));
+  assert.equal(unlisted.code, 1);
+  assert.match(unlisted.out, /published but not listed in docs\/editorial\/plan\.csv/);
+
+  const newRow = `${PLAN_HEAD}\n1,Topic,sample,Sample,kit,published,,2,en,sample question,,,,new\n`;
+  const unreviewed = run(fixture((root) => write(root, PLAN, newRow)));
+  assert.equal(unreviewed.code, 1);
+  assert.match(unreviewed.out, /no review record docs\/editorial\/reviews\/sample\.md/);
+
+  const text = (l, body = 'Text.[^1] [Print it](/printables/screen-free-week)\n\n[^1]: Doe (2020). https://doi.org/10.1/x') => article(l, {}, body);
+  const reviewedRepo = (sourceText) =>
+    fixture((root) => {
+      write(root, PLAN, newRow);
+      const stamp = (l) => {
+        const { data, body } = parseFrontmatter(text(l));
+        return textFingerprint(data, body);
+      };
+      const rows = [`| Writer | | | w | d |`];
+      for (const c of ['Sources', 'Quality and safety', 'Advisor']) rows.push(`| ${c} | pass | ${stamp('en')} | ${c} | d |`);
+      for (const l of LOCALES.slice(1)) rows.push(`| Translator ${l} | | | t | d |`, `| Language ${l} | pass | ${stamp(l)} | c | d |`);
+      write(root, 'docs/editorial/reviews/sample.md', `## Verdicts\n\n${rows.join('\n')}\n`);
+      for (const l of LOCALES) write(root, `content/articles/sample/index.${l}.md`, text(l));
+      if (sourceText) write(root, 'content/articles/sample/index.en.md', text('en', sourceText));
+    });
+  const reviewed = run(reviewedRepo());
+  assert.equal(reviewed.code, 0, reviewed.out);
+  const changed = run(reviewedRepo('Changed.[^1] [Print it](/printables/screen-free-week)\n\n[^1]: Doe (2020). https://doi.org/10.1/x'));
+  assert.equal(changed.code, 1);
+  assert.match(changed.out, /"Sources" is not for this version of the text/);
+});
+
+test('a missing or unreadable editorial plan fails', () => {
+  const missing = run(fixture((root) => rmSync(path.join(root, PLAN))));
+  assert.equal(missing.code, 1);
+  assert.match(missing.out, /docs\/editorial\/plan\.csv\n.*missing file/);
+  const broken = run(fixture((root) => write(root, PLAN, `${PLAN_HEAD}\n1,Phones, rules,sample\n`)));
+  assert.equal(broken.code, 1);
+  assert.match(broken.out, /line 2 has 4 fields/);
+});
+
+test('printables and print pages are known routes', () => {
+  const body = '[a](/printables) [b](/printables/screen-free-week) [c](/print/sticker-chart-14) [d](/printables/activities/x) [e](/nowhere) [f](/print/bingo)';
+  const { out } = run(fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', {}, body))));
+  assert.deepEqual(out.match(/unknown app route \S+/g), ['unknown app route /nowhere', 'unknown app route /print/bingo']);
 });

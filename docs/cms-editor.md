@@ -141,7 +141,7 @@ Read-only people cannot sign in (Sveltia needs Write). Reviewers who only commen
 
 1. Go to `https://editor.curosee.com` and click **Sign In with GitHub**.
 2. Pick a collection, open an entry. The left pane is English; the right pane shows another language (switch it with the language menu). Fields marked `*` are required. The counters show the length limits.
-3. **Save** creates or updates your pull request on GitHub. The status menu at the top shows *Draft*, *In review* or *Ready*. There is no Publish button: a reviewer merges the pull request on GitHub after the automatic checks pass. The site updates after the next build.
+3. **Save** creates or updates your pull request on GitHub. The status menu at the top shows *Draft*, *In review* or *Ready*. There is no Publish button: a reviewer merges the pull request on GitHub after the automatic checks pass. Merging does not publish: the site updates at the app's next production deploy.
 4. **New article:** fill in the English version first (title, description, URL key, category, text). The URL key becomes the address and the folder name and never changes after the first save. The other four languages must exist before the pull request can pass `content:check`: the translation step adds them, or the reviewer lists them in `content/missing-locales.yml` with a reason.
 5. **Translations:** set *Translation status* honestly. Only a fluent person sets *checked*, and fills in *Checked by*. Read [human-review.md](human-review.md) and [editorial-policy.md](editorial-policy.md).
 6. **Hide a language version:** turn on *Draft* in that language and say why in *Why it is a draft*.

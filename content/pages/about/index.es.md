@@ -2,11 +2,11 @@
 translationKey: about
 title: "Acerca de CuroSee"
 description: "CuroSee ayuda a las familias a encontrar un equilibrio con las pantallas: cursos, herramientas, artículos e imprimibles gratis en cinco idiomas."
-updated: "2026-12-10"
+updated: "2026-12-11"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "5af5a59c33e24b34"
+  sourceHash: "a5a024035caae0cd"
 draft: true
 draftReason: "About page, needs the owner's review before publication (AGENTS.md); then set draft to false in every locale"
 ---
@@ -37,7 +37,7 @@ Todo es gratis, en español, inglés, francés, árabe y persa.
 ## Cómo trabajamos
 
 - **Partimos de la evidencia.** Nos apoyamos en investigaciones publicadas y en las recomendaciones de organismos de salud pública y de salud infantil, como la Organización Mundial de la Salud. Cuando no están de acuerdo, lo decimos.
-- **Somos transparentes con la IA.** Usamos IA para escribir y traducir, con reglas escritas sobre fuentes, seguridad y tono. Aun así puede equivocarse. Si ves un error, [avísanos](/contact).
+- **Somos transparentes con la IA.** Salvo que digamos lo contrario, nuestros artículos los escriben, comprueban y traducen agentes de IA especializados, con reglas escritas sobre fuentes, seguridad y tono. Aun así pueden equivocarse. Si ves un error, [avísanos](/contact).
 - **Conocemos nuestros límites.** CuroSee da información general. No sustituye a un médico ni a un terapeuta. Si tú o alguien cercano necesita ayuda ahora, visita nuestra [página de ayuda](/help).
 - **Respetamos tu privacidad.** Sin publicidad, y no vendemos tus datos. La cuenta es opcional y solo pide un correo. Lee nuestra [política de privacidad](/privacy).
 
