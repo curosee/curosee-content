@@ -28,7 +28,8 @@ backend:
     deleteMedia: 'content(media): delete {{path}}'
 
 # Every save goes to a branch (cms/<collection>/<key>) and a pull request. Collections set `publish: false`, so nothing
-# is merged from the CMS: merging to main publishes, and that happens on GitHub after content:check and a review.
+# is merged from the CMS: that happens on GitHub after content:check and a review. The site changes at the app's next
+# production deploy.
 publish_mode: editorial_workflow
 
 site_url: https://curosee.com
@@ -92,7 +93,7 @@ collections:
     label_singular: Article
     icon: article
     description: >-
-      Articles on curosee.com. Saving opens a pull request; a reviewer publishes it. Read docs/editorial-policy.md first.
+      Articles on curosee.com. Saving opens a pull request; it is published after a review and a deploy. Read docs/editorial-policy.md first.
     folder: content/articles
     path: '{{slug}}/index'
     extension: md

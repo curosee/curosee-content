@@ -13,8 +13,8 @@ id: glossary
 lastUpdated: 2026-12-10
 status: needs-native-review
 
-# Never translated, never transliterated, never inflected. Wrap in <bdi> inside RTL text when the
-# term is Latin script and sits next to punctuation or numbers.
+# Never translated, never transliterated, never inflected. No <bdi> or other HTML around them: content:check
+# refuses it.
 doNotTranslate:
   - CuroSee # brand: capital C, capital S, one word. Never "Curosee", "curosee" or "Curo See".
   - YouTube

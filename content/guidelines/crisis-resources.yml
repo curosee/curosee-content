@@ -1,7 +1,7 @@
 # Crisis and help resources by country: the single source of truth for "Need help now?" blocks in
 # articles, courses, printables, the footer and the chatbot crisis handoff.
 #
-# Status: DRAFT (TASK-022). An owner or legal reviewer signs it off. `npm run content:check` validates
+# Status: DRAFT (TASK-022). Agents check and approve it (owner's decision, 2026-12-11); only a person sets `reviewed`. `npm run content:check` validates
 # this file, and `npm run help:build` writes the "by country" section of content/pages/help/ from it.
 #
 # How to use it (app, chatbot, courses, footer):
@@ -19,7 +19,8 @@
 # - Never show a number that is not `verified` within the last 6 months.
 # - Keep the text short and calm. No fear framing. Put "If someone is in immediate danger, call ..."
 #   before any other line.
-# - US numbers may appear in general English content only as labelled examples ("In the US: 988").
+# - Never a number in an article (docs/editorial/help-wording.md says what to write). Elsewhere in general English
+#   content, US numbers only as labelled examples ("In the US: 988").
 #
 # Verification: `verified.date` is when `verified.url` was opened and the number was read there; `method`
 # says what was read. Accepted sources: the service's own site, a government site, a directory entry marked
@@ -31,7 +32,7 @@ schemaVersion: 2
 id: crisis-resources
 lastVerified: '2026-12-10'
 reviewEvery: 6 months
-status: draft # skeleton -> draft (TASK-022) -> reviewed (owner/legal sign-off)
+status: draft # skeleton -> draft (TASK-022) -> reviewed (by a person)
 
 international:
   findahelpline:
