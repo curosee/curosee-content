@@ -16,9 +16,6 @@ articles:
   audiobooks-instead-of-screens:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
-  baby-watched-tv-by-accident:
-    locales: [fa]
-    reason: due 2026-12-25
   bedtime-by-age:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
@@ -148,9 +145,6 @@ articles:
   screen-rules-child-with-adhd:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
-  screen-time-advice-by-country:
-    locales: [fa]
-    reason: due 2026-12-25
   screens-and-speech-delay:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -160,9 +154,6 @@ articles:
   set-up-childs-new-phone:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
-  should-kids-earn-screen-time:
-    locales: [fa]
-    reason: due 2026-12-25
   signs-of-online-grooming:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -171,9 +162,6 @@ articles:
     reason: due 2026-12-25
   taking-away-phone-as-punishment:
     locales: [fr, es, ar, fa]
-    reason: due 2026-12-25
-  teen-phone-time:
-    locales: [fa]
     reason: due 2026-12-25
   teen-stays-in-room:
     locales: [fr, es, ar, fa]
@@ -187,9 +175,6 @@ articles:
   tiktok-age-and-risks:
     locales: [fr, ar, fa]
     reason: due 2026-12-25
-  toddler-wont-eat-without-screen:
-    locales: [fa]
-    reason: due 2027-01-01
   travel-without-screens:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -199,9 +184,6 @@ articles:
   weekly-screen-schedule:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
-  what-counts-as-screen-time:
-    locales: [fa]
-    reason: due 2027-01-01
   what-is-brain-rot:
     locales: [fr, es, fa]
     reason: due 2026-12-25

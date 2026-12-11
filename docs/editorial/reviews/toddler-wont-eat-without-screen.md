@@ -149,6 +149,18 @@ Problems: None blocking. Optional:
 
 Checked the diff (8568fa5): title "Mon enfant ne mange pas sans écran : un repas d'abord" (53), "déconseille tout écran à un an, et conseille au maximum une heure par jour de deux à quatre ans" (WHO meaning unchanged), "## Comment mener un petit-déjeuner". No safety sentence touched. No new problem: hash, sourceHash, status, title length and U+00A0 typography checked again. None.
 
+### Language fa (language-fa-1, round 1)
+
+- SAFETY (fail): "بدون غذا در تخت نوزادش یا جای امن دیگری بگذارید". The source says "put them in their cot with no food". "یا جای امن دیگری" brings back the exact wording the second safety check removed in round 1: "put your child down somewhere safe" was rejected because, to a parent at the end of their strength, a strapped-in child in the high chair "IS somewhere safe" (and so is a sofa or an adult bed, from which a toddler left alone can fall). The cot is named on purpose: a closed place with sides, no food. Write: "بدون غذا در تخت نوزادش بگذارید". Optional in the same sentence: "تخت نرده‌دارش" says more clearly what a cot is for a child of 2 or 3. If cots are not usual in Iranian homes, that is a question for the advisor and the safety checkers about the source, not a change a translation can make.
+- Ruling on "مغزهای کامل (مثل پسته و بادام)" (source: "No whole nuts"): no change to the safety advice. "مثل" marks examples, not a closed list, so every whole nut stays excluded; pistachios and almonds are the nuts Iranian children are most often offered, which is the point of localizing. Keep. Optional: "مغزهای درسته (مثل پسته و بادام)" is the more everyday word.
+- Safety, otherwise: no problem. Kept as strong as the source: "تا او تأیید نکرده شروع نکنید" and every condition in the list; "شروع نکنید" for a frightening adult at home with the in-page link; the strap "هرگز برای نگه داشتن کودک سر میز"; no food while crying; grapes in tiny pieces; the TV "هرگز ... جابه‌جا نکنید یا نچرخانید: ممکن است بیفتد و او را بکشد"; "در کل روز کمتر می‌خورد: متوقف کنید ... به پزشک مراجعه کنید"; "هرگز به‌زور غذا در دهان کودک نگذارید"; first aid "فوراً" and "حتی اگر بیرون آمد، به پزشک مراجعه کنید"; all five emergency signs, "همین امروز" and "به‌زودی" lists complete, "حتی اگر حالش خوب به نظر می‌رسد" kept. The help-wording sentence is word for word as in docs/editorial/help-wording.md.
+- Facts: no problem. 14 days, 1 to 3 years, the seven table rows, two days running, WHO (2019) and its hours, 20 to 30 minutes, four food groups, 12 hours, eight waking hours, 5 minutes, ages 1 and up; seven footnotes in the same places, seven links unchanged. In-page link "#چه-زمانی-کمک-بگیریم" equals github-slugger's id for the heading "چه زمانی کمک بگیریم" (checked with the slugger). Frontmatter: sourceHash a95f9156e066eb6d matches, status machine, title 56 characters, seo title 57, description 156.
+- Language, optional: "کودکان نوپا خوردن غذاهای تازه را ... یاد می‌گیرند": "تازه" can read as "fresh". Write: "غذاهای جدید".
+
+### Language fa (language-fa-1, round 2)
+
+- Fixed: "بدون غذا در تخت نوزادش بگذارید", as the source; "یا جای امن دیگری" is gone. Optional "مغزهای درسته (مثل پسته و بادام)" taken; the ruling stands (examples, every whole nut still excluded). The diff touches nothing else. Optional "غذاهای جدید" not taken; it stays optional. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -163,4 +175,6 @@ Checked the diff (8568fa5): title "Mon enfant ne mange pas sans écran : un repa
 | Language es        | pass    | 462139d0cffde6b3 | language-es-1   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
 | Language fr        | pass    | 8d3bf085491c0d28 | language-fr-1   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
+| Language fa        | pass    | f897eaa763c73d36 | language-fa-1   | 2026-12-11 |
 | Advisor            | pass    | 3700607a06c81309 | advisor         | 2026-12-11 |
