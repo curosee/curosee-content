@@ -64,6 +64,7 @@
 - Language fr, round 1: KEEP: "Achetez pour cette seule mission", "Une liste courte demande un téléphone simple", "Le piège de la 4G", "Hors de France, demandez à votre opérateur...", "La marche de l'appel test", "mamie". "outil Plan médias familial" matches the tool's page title; note that the UI itself is split (nav "Plan média familial", page "Plan médias familial", glossary "plan média familial"): a messages/ question, not the translator's.
 - Language fr, round 1: Note for the advisor, not the translator's: /articles/set-up-childs-new-phone and /articles/phone-contract-for-kids are "en" only in plan.csv, so in French those links land on "Pas encore disponible dans cette langue".
 - Translator fr, polish (2026-12-11): applied the language checker's five optional suggestions: "un téléphone « brique » ou « à clapet »" (the commission's words); "_Une montre connectée pour enfant_"; "Quelles applis de messagerie peut-il utiliser ?"; "est remplacé par autre chose pendant l'appel"; "quelque chose n'allait pas".
+- Language fr, polish re-check (language-fr-2, 2026-12-11): checked the five polish changes against the English: « brique » ou « à clapet » (the commission's words), "montre connectée pour enfant", "applis de messagerie", "est remplacé par autre chose", "quelque chose n'allait pas"; the promise, 11 ans, 2G/3G dates and the 4G test unchanged; U+00A0 correct. Pass.
 
 ## Verdicts
 
@@ -73,5 +74,5 @@
 | Sources            | pass    | 91c6319e947a9249 | sources-ce        | 2026-12-11 |
 | Quality and safety | pass    | 91c6319e947a9249 | safety-ce         | 2026-12-11 |
 | Translator fr      | written |                  | translator-polish | 2026-12-11 |
-| Language fr        | pass    | 40dbca210078e8fa | language-fr-1     | 2026-12-11 |
+| Language fr        | pass    | a597e3db7bb64272 | language-fr-2     | 2026-12-11 |
 | Advisor            | pass    | 91c6319e947a9249 | advisor           | 2026-12-11 |

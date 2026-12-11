@@ -58,6 +58,7 @@ Left out, because not confirmed this week: the menu path for group privacy (faq.
 - Language fr, round 1: Language, not blocking: "Si c'est déjà commencé, les premières étapes sont ici". Write: "Si cela a déjà commencé, les premières étapes sont ici".
 - Language fr, round 1: KEEP: "un soir de semaine", "Nous le traiterions comme un lieu public", "ou où tout le monde s'acharne sur lui", "pris pour cible devant trente personnes", "Quatre-vingt-dix vibrations, c'est plus facile à ignorer depuis la cuisine", "Un groupe familial sur papier", "qui va chercher mamie ?". Reads as written in French.
 - Translator fr, polish (2026-12-11): applied the language checker's two optional suggestions: "si le réglage Confidentialité > Groupes est sur « Mes contacts »"; "Si cela a déjà commencé".
+- Language fr, polish re-check (language-fr-2, 2026-12-11): checked the two polish changes against the English: "si le réglage Confidentialité > Groupes est sur « Mes contacts »" keeps who can add the child and the footnotes [^3][^5]; "Si cela a déjà commencé" with the link unchanged; U+00A0 correct. Pass.
 
 ## Verdicts
 
@@ -67,5 +68,5 @@ Left out, because not confirmed this week: the menu path for group privacy (faq.
 | Sources            | pass    | 64526b3c49483a07 | sources-bh        | 2026-12-11 |
 | Quality and safety | pass    | 64526b3c49483a07 | safety-bh         | 2026-12-11 |
 | Translator fr      | written |                  | translator-polish | 2026-12-11 |
-| Language fr        | pass    | 00054e1c1232e4e6 | language-fr-1     | 2026-12-11 |
+| Language fr        | pass    | 1892a9ed2058240c | language-fr-2     | 2026-12-11 |
 | Advisor            | pass    | 64526b3c49483a07 | advisor           | 2026-12-11 |

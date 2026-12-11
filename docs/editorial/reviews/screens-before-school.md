@@ -61,6 +61,7 @@
 - Language fr, round 1: Language, not blocking: "Un dessin animé en récompense une fois habillé déplace cette bataille à la même porte" leaves "habillé" without a subject. Write: "Promettre le dessin animé une fois l'enfant habillé ramène cette bataille à la même porte". And "à condition d'écrire comment" is odd; write "à condition de noter comment".
 - Language fr, round 1: KEEP (asked about): "La file des chaussures" and "suit la file": "file" is what lets the child "suivre la file"; "rangée" would break step 3. "à la va-vite": natural, and it says what "rush" means here (doing things fast and badly to get the prize). Also KEEP: "pourquoi ça coince", "Couchez la télécommande et la tablette", "les messages de l'école ou du groupe de parents" for "the school chat", "Le lève-tôt de 5 h 30, la télé de mamie et trois matins grognons", "orthophoniste". Reads as written in French.
 - Translator fr, polish (2026-12-11): applied the language checker's optional suggestions: "Tenez-vous-en au plan"; "notre guide du planning des écrans de la semaine"; "« Est-ce que la télé pourrait rester éteinte... ? »" (the second sentence was already there); "suit la file » jusque dehors"; "Promettre le dessin animé une fois l'enfant habillé ramène cette bataille à la même porte"; "à condition de noter comment".
+- Language fr, polish re-check (language-fr-2, 2026-12-11): checked the six polish changes against the English: 7 h 30 and 8 h unchanged, "Promettre le dessin animé une fois l'enfant habillé" keeps "cartoon as the prize" meaning, "à condition de noter comment", "guide du planning des écrans de la semaine", the grandparent request, "Tenez-vous-en au plan", "jusque dehors" for "out of the door"; no safety line touched; U+00A0 correct. Pass.
 
 ## Verdicts
 
@@ -70,5 +71,5 @@
 | Sources            | pass    | f91074c5312a558f | sources-ce        | 2026-12-11 |
 | Quality and safety | pass    | f91074c5312a558f | safety-ce         | 2026-12-11 |
 | Translator fr      | written |                  | translator-polish | 2026-12-11 |
-| Language fr        | pass    | 0ead3e97da23d75a | language-fr-1     | 2026-12-11 |
+| Language fr        | pass    | 597b910108aecf1f | language-fr-2     | 2026-12-11 |
 | Advisor            | pass    | f91074c5312a558f | advisor           | 2026-12-11 |
