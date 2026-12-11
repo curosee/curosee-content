@@ -93,6 +93,16 @@ Pass. Safety compared word by word: the shower sentence (cuna, corralito, otro a
 - Optional (neutral Spanish, leísmo): "Canta mientras le cambias, le vistes o le das de comer" → "Canta mientras lo cambias, lo vistes o le das de comer".
 - Optional: "logopeda" is the Spain word; for both sides of the Atlantic, "un logopeda (terapeuta del habla y el lenguaje)".
 
+### Language ar (language-ar-2, round 1)
+
+None. Safety: the shower sentence keeps the exact places, the cot and a playpen ("في سريره أو في سياج اللعب"), and the other adult at home, and "keep singing" is there. "A video is never the answer" ("ليس أبدًا الحلّ"), the CDC's "not to wait", the four go-soon signs, the NHS self-referral to a speech and language therapist and "Asking does not mean something is wrong" are all kept. Facts: 10 months, twenty minutes, under 2, under 18 months, 12 to 18 months, a month, 59 reports, up to 6, WHO 2019, UK 2026, 18 months to 2, count to five, 5 minutes, 6 to 24 months, three or more words: all match, as do every table cell, the 9 footnotes and the 2 links. The course link text "عائلات ذكية في استخدام الشاشات" is the Arabic site title. The WHO sentence follows the screen-time.yml plain wording. Title 46 characters, description 144; sourceHash 3b177261e7779688 is the source's; status machine. Arabic punctuation, Western digits, plural أنتم, straight quotes as in batch ar-1. The source's typo "Netflix; On YouTube" comes out as "YouTube وNetflix؛ وعلى YouTube", which reads correctly (a full stop and a new sentence would be fine too).
+
+Optional: "وتقول هيئة الصحة البريطانية (NHS) أيضًا أن تمنحوه وقتًا ليجيب" → "وتنصح هيئة الصحة البريطانية (NHS) أيضًا بأن تمنحوه وقتًا ليجيب" (after "تقول" Arabic uses إنّ, not أنْ).
+
+### Language ar (language-ar-2, round 2)
+
+None. Only the optional table-cell wording changed, as given: "وتنصح هيئة الصحة البريطانية (NHS) أيضًا بأن تمنحوه وقتًا ليجيب". Nothing else changed.
+
 Writer, follow-ups (2026-12-11), editor-f: punctuation only: "Her videos are on YouTube and Netflix; On YouTube," is now "Her videos are on YouTube and Netflix. On YouTube,". New Text c8e7b601a0417860, 734 words.
 
 Quality and safety, follow-ups (2026-12-11), safety-f: pass. Punctuation only ("; On" became ". On"). Note: index.fr.md is on origin/main (#42) but not on this branch. That is branch drift, not a deletion, and the fr text already reads ". Sur YouTube".
@@ -113,4 +123,6 @@ Sources, follow-up (sources-f, 2026-12-11, Text c8e7b601a0417860): punctuation o
 | Language fr        | pass    | 04e8cf1c3f617590 | language-fr-1   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-3 | 2026-12-11 |
 | Language es        | pass    | cd1ece0a008d4482 | language-es-3   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
+| Language ar        | pass    | b4fc14710a6c8323 | language-ar-2   | 2026-12-11 |
 | Advisor            | pass    | c8e7b601a0417860 | advisor         | 2026-12-11 |

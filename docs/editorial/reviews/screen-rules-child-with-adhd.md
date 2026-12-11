@@ -80,6 +80,17 @@ Pass. Safety compared word by word: rules as support not punishment, "no le quit
 - Optional: the planner labels. The tool's buttons say «Con pantallas», «Limitado», «Sin pantallas» (messages/es.json toolFamilyScheduler.slotStates); the printed sheet says «Pantallas sí». The article's «Pantallas sí» matches the printout; «Con pantallas» would match what the parent clicks.
 - Optional (neutral Spanish, leísmo): "Tu hijo lo recorre y tú le cronometras" → "tú lo cronometras".
 
+### Language ar (language-ar-2, round 1)
+
+None. Safety: "if your child often gets so angry that someone could be hurt", "separate everyone and make them safe first" ("فافصلوا الجميع عن بعضهم واحرصوا على سلامتهم أولًا"), "A child who suddenly turns aggressive may be being hurt by someone: ask, gently, once things are calm", "don't take the console away for it" and "support and understanding, not punishment" are all kept. Both help-wording sentences are word for word the ar text of help-wording.md, in order, with the plain question "هل تفكّر في قتل نفسك؟". Obstacle course: nothing that can tip, nothing to climb, no stairs, you check it before the first run. Facts: Saturday 10 a.m., nine-year-old, since seven, 27 studies, 1,620 and 1,249 (written 1620, 1249), half-hour or one-hour blocks, two or three slots, the last hour before bed, 20 minutes, ages 5 to 12: all match, as do the 4 footnotes and the 7 links. The planner labels "الشاشات مسموحة"، "محدود"، "بلا شاشات" and the tool name "مخطط وقت الشاشة للعائلة" match messages/ar.json; "خطتكم الإعلامية العائلية" uses the glossary term. Title 51 characters, description 156; sourceHash dbac821b7efdffda is the source's; status machine. Arabic punctuation, Western digits, plural أنتم.
+
+Optional: "خمس دقائق فقط" → "خمس دقائق أخرى" (the source is "five more minutes"; "فقط" is also a natural child's plea, so either works).
+Optional: "وتقول الكلية الملكية أن تحتفلوا بالنجاحات الصغيرة" → "وتنصح الكلية الملكية بأن تحتفلوا بالنجاحات الصغيرة" (after "تقول", إنّ not أنْ).
+
+### Language ar (language-ar-2, round 2)
+
+None. Only the optional wordings changed, as given: "خمس دقائق أخرى" (opening and heading) and "وتنصح الكلية الملكية بأن تحتفلوا". Nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -90,4 +101,6 @@ Pass. Safety compared word by word: rules as support not punishment, "no le quit
 | Second safety      | pass    | c17fbb305c49d96a | safety2-a       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-3 | 2026-12-11 |
 | Language es        | pass    | b85df921ab7c911c | language-es-3   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
+| Language ar        | pass    | 7d41fe2240636d0d | language-ar-2   | 2026-12-11 |
 | Advisor            | pass    | c17fbb305c49d96a | advisor         | 2026-12-11 |
