@@ -72,5 +72,5 @@ Writer's notes:
 | Writer | written | | writer-3a | 2026-12-11 |
 | Sources | fail: "not from a screen, however well the show is made" overstates the evidence (less, not nothing); Kidadl and the newborn clause cut; Ms Rachel techniques on Northeastern alone; 4 small narrows (see Problems) | 91d9fd0002f51e4b | sources-3a | 2026-12-11 |
 | Quality and safety | fail: the shower scene the article opens with is left without an answer, which leaves a safety gap (Problems) | 91d9fd0002f51e4b | safety-3a | 2026-12-11 |
-| Second safety | pass | 91d9fd0002f51e4b | safety2-a | 2026-12-11 |
+| Second safety | pass | ca4f9fdca6c1fe81 | safety2-a | 2026-12-11 |
 | Advisor | pending | | | |

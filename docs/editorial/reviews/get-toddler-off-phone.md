@@ -68,7 +68,7 @@ Writer's notes:
 | Writer | written | | writer-3a | 2026-12-11 |
 | Sources | fail: "very unlikely to be harmful" is about the parent's own use and reads as the child's; "no trial" narrowed (see Problems) | 10dc4924b460c0e8 | sources-3a | 2026-12-11 |
 | Quality and safety | fail: SAFETY, the cooking row puts a toddler on the kitchen floor without keeping them clear of hot pans and drinks (Problems) | 10dc4924b460c0e8 | safety-3a | 2026-12-11 |
-| Second safety | pass | 10dc4924b460c0e8 | safety2-a | 2026-12-11 |
+| Second safety | pass | bb44f3eedf411b15 | safety2-a | 2026-12-11 |
 | Translator ar | | | | |
 | Language ar | pending | | | |
 | Advisor | pending | | | |
