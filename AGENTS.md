@@ -2,20 +2,22 @@
 
 Rules for AI agents (and humans) working in **curosee/curosee-content**: the articles, pages, guidelines, offline activities and printable card content of [curosee.com](https://curosee.com), in `en`, `fr`, `es`, `ar`, `fa` (RTL: `ar`, `fa`).
 
-The app reads this repo at build time. **Merging to `main` publishes.** The GitHub plan has no branch protection, so these rules are the protection: follow them even when nothing technically stops you.
+The app reads this repo when it is built, so **merging does not publish: a production deploy does** (`docs/editorial/playbook.md` → Publishing). Nothing on GitHub protects `main`, so these rules are the protection: follow them even when nothing technically stops you.
 
 ## Read first
 
 | When you... | Read |
 |---|---|
-| write or edit any content | `.claude/skills/content-writing/SKILL.md` |
+| have a role in the article program (writer, checker, translator...) | your section of `docs/editorial/playbook.md`, nothing else first |
+| take over the program | `docs/editorial/playbook.md` → Taking over from zero |
+| write or edit any text | `docs/editorial/editorial-line.md`, then `.claude/skills/content-writing/SKILL.md` |
 | translate or update a locale file | `.claude/skills/content-translation/SKILL.md` |
-| set titles, descriptions, slugs, FAQ, links | `.claude/skills/seo-geo/SKILL.md` |
+| set titles, descriptions, slugs, links | `.claude/skills/seo-geo/SKILL.md` |
 | work on a course (repo curosee/digital-wellbeing-courses) | `.claude/skills/course-authoring/SKILL.md` |
 | state any age-based screen guidance | `content/guidelines/screen-time.yml` |
 | mention help lines or emergencies | `content/guidelines/crisis-resources.yml` |
 | choose a term in any locale | `content/guidelines/glossary.yml` |
-| review a PR as a human | `docs/human-review.md` |
+| are a person who wants to review | `docs/human-review.md` |
 
 The skills are plain Markdown; agents without skill support read them directly.
 
@@ -36,7 +38,7 @@ Frontmatter per locale file. The authoritative definition is the strict zod sche
 | `category` | same | enum key; labels in `content/taxonomies/` |
 | `tags` | same | curated English keys |
 | `image` / `imageAlt` | same / translated | alt required when image is set |
-| `faq` | translated | optional, visible on page, FAQPage JSON-LD |
+| `faq` | translated | optional, visible on the page; usually left out |
 | `seo` | translated | optional `{ title, noindex }` |
 | `sourceLocale` | same | which file is the original |
 | `translation` | translated | `{ status: source\|machine\|reviewed, sourceHash }`, tooling-managed |
@@ -52,50 +54,44 @@ materials from `content/taxonomies/materials.yml`, hazards, pictogram). All 5 lo
 `npm run activities:build` and commit `data/activities.json` (the app imports it). Child-safety rules are enforced by
 `content:check` (README → "Offline activities"); treat them as a floor, not a substitute for judgment.
 
-Body conventions (articles): answer-first paragraph, `## Key takeaways`, question H2s, `## Try this offline` with a printable suggestion, `## When to get help` where relevant, footnote sources, health disclaimer. Details in `content-writing`; localized heading strings in `glossary.yml` → `headings`.
+The body of an article takes one of five formats: `docs/editorial/editorial-line.md`.
 
 ## Workflow for agents
 
-1. **Branch** from `main`: `content/<key>` (new or edited piece), `i18n/<locale>-<key>` (translation), `fix/<topic>`, `docs/<topic>`. One topic per branch.
-2. **Edit** only what the task needs. Don't edit another piece "while you're there" without saying so in the PR.
-3. **Verify** before committing:
-   - every link and DOI opened, and the cited title, authors and year match;
-   - age guidance matches `screen-time.yml`; help lines come from `crisis-resources.yml`;
-   - no AI residue (see `content-writing`);
-   - `npm run content:check` passes. If the command doesn't exist yet in your checkout, say so in the PR and check the frontmatter by hand.
-4. **Commit** with a conventional message (`content: add screen-time-before-bed`, `i18n(fa): screen-time-before-bed`, `fix: correct WHO citation in ...`).
-5. **Open a PR to `main`** with: what changed and why, sources you opened, translation status per locale, printable catalog IDs suggested, the skill checklist(s) ticked, and anything you could not verify.
-6. **Never** push to `main`, merge your own PR, force-push someone else's branch, or commit secrets, personal data or real children's details.
+1. **Branch** from `main`: `content/<topic>`, `i18n/<locale>-<key>`, `fix/<topic>`, `docs/<topic>`. One topic per branch.
+2. **Edit** only what the task needs.
+3. **Verify:** `npm run content:check` and `npm test` pass, every link and source you added was opened.
+4. **Commit** with a conventional message (`content: write <slug>`, `i18n(fa): <slug>`, `fix: correct WHO year in <slug>`).
+5. **Open a PR to `main`:** what changed and why, languages, anything you could not verify.
+6. **Never** push to `main`, merge work that only its author has checked, force-push someone else's branch, or commit secrets, personal data or real children's details.
 
-## Translation status rules
+## Who approves
 
-- `source`: the original. Exactly one file per key.
-- `machine`: AI or tool translation, not checked by a person. Agents only ever set this.
-- `reviewed`: a fluent human checked it against the source. Only a human sets this, and records their name or handle in the PR.
-- A translation is **stale** when its `sourceHash` no longer matches the source body. Update stale translations in the same PR as the source change, or list them in the PR as follow-up.
-- **Publishing:** a piece is published when `draft: false`; then every locale file present is public.
-  - General pieces may publish with `machine` translations.
-  - Health and safety pieces (sleep, mental health, crisis, bullying, abuse, age guidance) need the source and each published locale `reviewed`. Until then, leave that locale file out, unless the owner has approved `machine` for that piece (write it in the PR).
-  - Legal pages (`privacy`, `terms`, `cookie`, `legal-notice`) always need human review; `[PLACEHOLDERS]` stay until the owner fills them.
+The owner decided on 2026-12-11 that **agents approve everything, health and safety included. No person has to sign off.** In exchange:
 
-## Review expectations
+- The writer, the source checker and the safety checker of an article are different agents. Sensitive articles get a second, independent safety check.
+- A "no" on safety or sources is final. After two rounds the article stays unpublished.
+- Every new article leaves a record in `docs/editorial/reviews/`, or `content:check` fails.
+- The lead agent merges, once every check has passed.
 
-Every PR gets an independent review before merge (an agent reviewer and, where listed below, a human).
+**Still the owner's:** the legal pages (`privacy`, `terms`, `cookie`, `legal-notice`; their `[PLACEHOLDERS]` stay), and publishing the About and help pages.
 
-**Agent reviewers check:** schema and `content:check`, the skill checklists, that every citation resolves and matches, guideline and help-line consistency, residue, links and alt text, RTL rendering notes for `ar`/`fa`.
+## Translation status
 
-**Humans must review** (see `docs/human-review.md`):
-- any new or rewritten health/safety piece before `draft: false`;
-- translations moving to `reviewed`;
-- legal pages and the About page;
-- changes to `content/guidelines/*.yml` (screen time, crisis resources, glossary);
-- anything an agent flagged as "could not verify".
+- `source`: the original. One file per key.
+- `machine`: translated by an agent, checked by another. Agents only ever set this. It can be published.
+- `reviewed`: a fluent **person** compared it with the source. Only a person sets this. Never claim it, on the page or in the file.
+- **Stale:** its `sourceHash` no longer matches the source (`npm run content:hash -- <key>`). Update it in the same PR as the source.
+
+A piece is public when `draft` is not `true`; then every language file present is public.
 
 ## Red lines
 
-- No invented facts, statistics, citations, quotes, testimonials, experts or credentials.
+- No invented facts, statistics, citations, quotes, people, experts or credentials. No claim that a person or an expert reviewed a text.
 - No diagnosis, medication or supplement advice; no fear framing; no shaming of children or parents.
-- No unverified phone numbers; no single country's help line shown as universal.
+- No help-line or emergency number typed into an article (wording: playbook → Safety checklist). Numbers live in `crisis-resources.yml` only.
+- No sexual image of a child copied, ever, and no advice that leads a parent to do it.
+- A site that refuses automated reading is left alone: no retry, no posing as a browser.
 - No third-party hotlinked images; no tracking pixels or scripts in Markdown.
 - No real children's names, photos, schools or locations.
 
@@ -107,6 +103,7 @@ AGENTS.md / CLAUDE.md        agent rules (CLAUDE.md imports this file)
 content/articles|pages|authors|activities|pocket-aids|taxonomies/
 content/guidelines/          screen-time.yml, crisis-resources.yml, glossary.yml (sources of truth)
 media/                       images (WebP, ≤ 1 MB)
+docs/editorial/              the article program: editorial-line.md, playbook.md, plan.csv, reviews/
 docs/                        human-review.md, editorial-policy.md, cms-editor.md
 scripts/                     migration and validation tooling (content:check)
 editor/                      Sveltia CMS for editor.curosee.com (config.yml mirrors scripts/lib schemas)

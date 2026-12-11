@@ -2,7 +2,7 @@
 translationKey: about
 title: About CuroSee
 description: CuroSee helps families find a calmer balance with screens, with free courses, tools, articles and printables in five languages. Here is how we work.
-updated: "2026-12-10"
+updated: "2026-12-11"
 sourceLocale: en
 translation:
   status: source
@@ -39,7 +39,7 @@ Everything is free, in English, French, Spanish, Arabic and Persian.
 ## How we work
 
 - **We start from evidence.** We rely on published research and on the advice of public health and children's health organizations, such as the World Health Organization. When they disagree, we say so.
-- **We are open about AI.** We use AI to help write and translate, following written rules on sources, safety and tone. It can still make mistakes. If you spot one, please [tell us](/contact).
+- **We are open about AI.** Unless we say otherwise, our articles are written, checked and translated by specialized AI agents, following written rules on sources, safety and tone. They can still make mistakes. If you spot one, please [tell us](/contact).
 - **We know our limits.** CuroSee gives general information. It does not replace a doctor or a therapist. If you or someone close to you needs help now, see our [help page](/help).
 - **We respect your privacy.** No ads, and we don't sell your data. An account is optional and only needs an email address. Read our [privacy policy](/privacy).
 

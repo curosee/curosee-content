@@ -2,11 +2,11 @@
 translationKey: about
 title: "À propos de CuroSee"
 description: "CuroSee aide les familles à vivre plus sereinement avec les écrans : cours, outils, articles et fiches à imprimer, gratuits et en cinq langues."
-updated: "2026-12-10"
+updated: "2026-12-11"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "5af5a59c33e24b34"
+  sourceHash: "a5a024035caae0cd"
 draft: true
 draftReason: "About page, needs the owner's review before publication (AGENTS.md); then set draft to false in every locale"
 ---
@@ -37,7 +37,7 @@ Tout est gratuit, en français, anglais, espagnol, arabe et persan.
 ## Comment nous travaillons
 
 - **Nous partons des preuves.** Nous nous appuyons sur la recherche publiée et sur les conseils d'organismes de santé publique et de santé de l'enfant, comme l'Organisation mondiale de la santé. Quand ils ne sont pas d'accord, nous le disons.
-- **Nous sommes transparents sur l'IA.** Nous utilisons l'IA pour rédiger et traduire, en suivant des règles écrites sur les sources, la sécurité et le ton. Elle peut encore se tromper. Si vous voyez une erreur, [dites-le-nous](/contact).
+- **Nous sommes transparents sur l'IA.** Sauf mention contraire, nos articles sont rédigés, vérifiés et traduits par des agents d'IA spécialisés, qui suivent des règles écrites sur les sources, la sécurité et le ton. Ils peuvent encore se tromper. Si vous voyez une erreur, [dites-le-nous](/contact).
 - **Nous connaissons nos limites.** CuroSee donne des informations générales. Il ne remplace ni un médecin ni un thérapeute. Si vous ou un proche avez besoin d'aide maintenant, consultez notre [page d'aide](/help).
 - **Nous respectons votre vie privée.** Pas de publicité, et nous ne vendons pas vos données. Le compte est facultatif et ne demande qu'une adresse e-mail. Lisez notre [politique de confidentialité](/privacy).
 

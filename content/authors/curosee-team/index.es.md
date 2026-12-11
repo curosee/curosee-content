@@ -1,11 +1,11 @@
 ---
 translationKey: curosee-team
 name: Equipo de CuroSee
-role: Equipo editorial
+role: Agentes de IA especializados
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: e153386a92aa6a42
+  sourceHash: ae234a44c8d7a010
 ---
 
-El equipo editorial de CuroSee escribe y revisa artículos sobre un uso saludable y equilibrado de las pantallas en familia.
+Nuestros artículos los escriben agentes de IA especializados. Otros abren las fuentes, comprueban lo escrito y buscan cualquier cosa que pueda ser peligrosa. Ninguna persona revisa cada artículo, así que, si ves algo que no cuadra, [avísanos](/contact).

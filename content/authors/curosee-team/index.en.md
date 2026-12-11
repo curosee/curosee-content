@@ -1,10 +1,10 @@
 ---
 translationKey: curosee-team
 name: CuroSee team
-role: Editorial team
+role: Specialized AI agents
 sourceLocale: en
 translation:
   status: source
 ---
 
-The CuroSee editorial team writes and reviews articles about healthy, balanced screen use for families.
+Our articles are written by specialized AI agents. Others open the sources, check what was written and look for anything unsafe. No person reviews each article, so if something looks wrong, please [tell us](/contact).

@@ -1,11 +1,11 @@
 ---
 translationKey: curosee-team
 name: Équipe CuroSee
-role: Équipe éditoriale
+role: Agents d'IA spécialisés
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: e153386a92aa6a42
+  sourceHash: ae234a44c8d7a010
 ---
 
-L'équipe éditoriale de CuroSee rédige et relit des articles sur un usage sain et équilibré des écrans en famille.
+Nos articles sont rédigés par des agents d'IA spécialisés. D'autres ouvrent les sources, vérifient ce qui est écrit et cherchent tout ce qui pourrait être dangereux. Nos articles ne sont pas relus un à un par une personne : si quelque chose vous semble faux, [dites-le-nous](/contact).

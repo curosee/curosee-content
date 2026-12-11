@@ -1,6 +1,6 @@
 ---
 name: seo-geo
-description: Search (SEO) and answer-engine (GEO/AEO) rules for CuroSee content - titles and meta descriptions, slugs and redirects, what the app must emit for canonical and hreflang, internal links, FAQ and HowTo structured data, answer-first structure, E-E-A-T signals (author, expert reviewer, dates, sources), llms.txt, and image alt text. Use when writing or reviewing frontmatter, choosing a slug, planning internal links, preparing a piece for AI answers, or checking an app page's metadata.
+description: Search (SEO) and answer-engine (GEO/AEO) rules for CuroSee content - titles and meta descriptions, slugs and redirects, what the app must emit for canonical and hreflang, internal links, structured data, quotable answers, trust signals (author, dates, sources), llms.txt, and image alt text. Use when writing or reviewing frontmatter, choosing a slug, planning internal links, preparing a piece for AI answers, or checking an app page's metadata.
 ---
 
 # SEO and GEO/AEO
@@ -37,39 +37,38 @@ Content agents don't write these tags, but they rely on them. A page is correct 
 
 If you see one of these broken, open an issue in the app repo; don't work around it in content.
 
-## Answer-first structure (GEO/AEO)
+## Answers that can be quoted
 
-Answer engines quote short, self-contained passages. Structure every article so each part can be lifted out:
-1. The first 40-60 words answer the title directly (see `content-writing`).
-2. H2s are real questions in the reader's words ("Is YouTube Kids safe for a 5-year-old?"). Each section starts with a 1-2 sentence direct answer, then the detail.
-3. Definitions in the first sentence where a term is introduced.
-4. Facts carry their source and year inline ("WHO (2019) recommends...") plus a footnote.
-5. Comparisons as small tables (WHO vs AAP vs France, from `screen-time.yml`).
-6. One canonical page per topic. Before writing, search `content/articles` for an existing piece on the same intent; extend it instead of creating a near duplicate. Duplicates are merged with `aliases`.
+Search engines and AI assistants quote short passages that stand alone. The shape of an article comes from its format (`docs/editorial/editorial-line.md`); within it:
+
+1. The first paragraph answers the title in 40-60 words.
+2. A heading is a question only when parents type that question. Its section then opens with the answer.
+3. A term is explained where it first appears.
+4. A fact carries its source and year in the sentence ("WHO (2019) advises...") and a footnote.
+5. Comparisons are small tables. They get quoted most.
+6. **One page per question.** `main_query` in `docs/editorial/plan.csv` is unique, and `content:check` enforces it. Never one page per age, per app version or per country that says nearly the same thing.
 
 ## Structured data
 
-The app generates JSON-LD from frontmatter. Content must make it truthful:
-- **Article:** needs `title`, `description`, `date`, `updated`, `author` (a real `content/authors/<key>` entry), `image`. The publisher is CuroSee (Organization) in the app.
-- **FAQPage:** fill `faq` with 3-5 questions people actually ask and answers of 40-80 words. The app shows them on the page; never put Q&A in `faq` that is not visible. Google restricted FAQ rich results to a few authoritative government and health sites in 2023 and reportedly stopped showing them in 2026, so don't expect a Google snippet. The value is for answer engines and other search engines that read the markup. Keep it honest.
-- **HowTo:** Google deprecated HowTo rich results in 2023 (see the Google Search Central post "Changes to HowTo and FAQ rich results", August 2023). Don't add HowTo-specific content for SEO. A clear numbered "Try this offline" section is enough; the app may mark it up if it chooses.
-- **BreadcrumbList / Course:** app-generated; names must be localized.
+The app writes it from the frontmatter. Content only has to be true.
 
-## E-E-A-T (experience, expertise, authority, trust)
+- **Article:** `title`, `description`, `date`, `updated`, `author`.
+- **FAQ:** optional, and usually not there. Google stopped showing FAQ results in May 2026, so never add one for search. Add one only for a real question the text doesn't cover.
+- **HowTo:** no longer shown by Google. Nothing to do.
 
-- **Author:** `author` points to a real author file with name, role, short bio, credentials and links (`sameAs`). "CuroSee team" is an Organization author, not a Person.
-- **Expert review:** health pieces should name a qualified reviewer in the author/reviewer data when one exists. Never invent a reviewer or credentials.
-- **Dates:** `date` (first published) and `updated` (last substantive review in this locale) are always set and visible. Update `updated` only for real changes, not typo fixes. Review health pieces at least every 12 months.
-- **Sources:** footnotes that resolve (see `content-writing`). Official guidance linked directly.
-- **Transparency pages:** About, editorial policy (`docs/editorial-policy.md` is the draft), contact, and help resources must exist and be linked from the footer.
-- **Experience:** practical, tested suggestions ("Try this offline") and real-life framing, never fake testimonials.
+## Trust
+
+- **Author:** `curosee-team` means AI agents, and the page says so. A named person is the author only if that person wrote it. Never invent a reviewer or credentials.
+- **Dates:** change `updated` only for a real change.
+- **Sources:** footnotes that open and say what we say.
+- **Pace:** Google treats many thin pages published at once as spam. 10 new articles a week, each with something only CuroSee has.
 
 ## Internal links
 
-- Each article links to at least 2 related pieces: one course or tool, and one article or printable. Use descriptive anchor text ("our screen-time calculator", not "click here").
+- Each article links to at least one tool, course or printable (`content:check` fails without it) and to its topic's main guide. Use descriptive anchor text ("our screen-time calculator", not "click here").
 - Link from the most relevant sentence, not a list dump at the end. 3-6 contextual links per 1,000 words is plenty.
-- Courses: `/courses/<slug>` (for example `/courses/screen-smart-families`). Tools: `/tools/screen-time`, `/tools/sleep-risk-calculator`, `/tools/media-plan`, `/tools/family-scheduler`, `/tools/detox-challenge`, `/tools/content-recommender`, `/tools/wellbeing-dashboard`. Check that the route still exists before linking.
-- No orphan pages: when you publish a new piece, add a link to it from at least one existing related piece (separate commit in the same PR).
+- Courses: `/courses/<slug>` (for example `/courses/screen-smart-families`). Tools: `/tools/screen-time`, `/tools/sleep-risk-calculator`, `/tools/media-plan`, `/tools/family-scheduler`, `/tools/detox-challenge`, `/tools/content-recommender`. Printables: `docs/editorial/editorial-line.md` → What only CuroSee has.
+- No orphan pages: when a new article is published, the topic's main guide links to it.
 
 ## llms.txt
 
@@ -78,7 +77,7 @@ The app generates `/llms.txt` (and optionally `/llms-full.txt`) from this repo, 
 - Evidence pages for the core topics (screen time by age, sleep, social media age, gaming), each pointing to `content/guidelines/*.yml` positions.
 - Nothing in `draft: true` appears there.
 
-Suggested top-level description for the generator: "CuroSee: free, evidence-based help for families who want a healthier balance with screens. Courses, articles, tools and printables in English, French, Spanish, Arabic and Persian."
+Suggested top-level description for the generator: "CuroSee: free, sourced help for families who want a healthier balance with screens. Courses, articles, tools and printables in English, French, Spanish, Arabic and Persian."
 
 ## Images
 
@@ -92,11 +91,9 @@ Suggested top-level description for the generator: "CuroSee: free, evidence-base
 - [ ] title ≤ 60 chars (or seo.title), no brand suffix, no fear words
 - [ ] description 120-160 chars, standalone answer, page language
 - [ ] slug: ASCII kebab-case, 3-6 words; renamed slugs added to aliases
-- [ ] first 40-60 words answer the title; H2s are questions with a direct first sentence
-- [ ] facts carry body + year inline and a resolving footnote
-- [ ] faq: 3-5 visible, honest Q&As (or none)
-- [ ] author is a real author file; date and updated set; reviewer only if real
-- [ ] ≥ 2 internal links (course/tool + article/printable), descriptive anchors, routes exist
-- [ ] no near-duplicate of an existing piece; new piece linked from an existing one
+- [ ] first 40-60 words answer the title
+- [ ] facts carry body + year inline and a footnote that opens
+- [ ] a link to a tool, course or printable, and to the topic's main guide
+- [ ] main_query unique in plan.csv; the main guide links here
 - [ ] image local WebP with localized alt
 ```
