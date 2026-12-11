@@ -34,12 +34,18 @@ articles:
   partner-always-on-phone:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
+  phones-out-of-the-bedroom:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   ramadan-with-fewer-screens:
     locales: [fr, es, fa]
     reason: due 2027-01-01
   reward-charts-that-work:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
+  screen-time-advice-by-country:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   set-up-childs-new-phone:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
