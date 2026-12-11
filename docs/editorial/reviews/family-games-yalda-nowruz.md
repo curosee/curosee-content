@@ -59,6 +59,6 @@
 | Writer | written | | writer-1 | 2026-12-11 |
 | Sources | pass | 4ed85bfc1da62b99 | sources-1 | 2026-12-11 |
 | Quality and safety | pass | 4ed85bfc1da62b99 | safety-1 | 2026-12-11 |
-| Translator fa | | | | |
+| Translator fa | written | | translator-fa-1 | 2026-12-11 |
 | Language fa | pending | | | |
 | Advisor | pending | | | |
