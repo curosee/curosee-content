@@ -62,7 +62,7 @@
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-1 | 2026-12-11 |
 | Sources | pass | b7f2d35c83fe427a | sources-1 | 2026-12-11 |
-| Quality and safety | pass | 18a3ed53906b8a31 | safety-1 | 2026-12-11 |
+| Quality and safety | pass | b7f2d35c83fe427a | safety-1 | 2026-12-11 |
 | Translator fa | written | | translator-fa-1 | 2026-12-11 |
 | Language fa | pending | | | |
 | Advisor | pending | | | |
