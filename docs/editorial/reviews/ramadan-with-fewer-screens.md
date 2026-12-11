@@ -72,6 +72,7 @@
   - Culture: "القطايف أو البغرير". Nobody in Casablanca folds baghrir as a job, and nobody in Cairo or Riyadh knows it. What children fold in each: qatayef in Cairo, sambousa in Riyadh, briouats in Casablanca. Write: "أطوي القطايف أو السمبوسة أو البريوات، بعد أن تبرد." Open.
   - Facts, small: "اختاروا مفاجأة العيد واكتبوها". A surprise written on the kitchen wall isn't one; the source says a treat, and our sheet's last line reads "عندما ننتهي، سنحتفل بـ…". Write: "**اختاروا شيئًا ممتعًا للعيد** واكتبوه في السطر الأخير." Open.
 - Language ar, round 1: advice, not needed to pass. "وحدّدوا الإفطار ووقت النوم بلا شاشات في" limps; use the tool's own label: "وضعوا علامة "بلا شاشات" على وقت الإفطار ووقت النوم في". "وإن جاء مساء لا رغبة فيه لأحد" sounds translated: "وفي المساء الذي لا يرغب فيه أحد في أي مهمة، ارسموا ابتسامة واذهبوا إلى النوم." "أسكتوا كل صوت" → "أطفئوا كل ما يصدر صوتًا". Keep: "قبل أول ليلة من رمضان", "رمضان أيام زمان", "لا على السطح ولا في الشرفة", "برطمان" (it is our printable's name).
+- Translator ar, round 1: all five fixed, and the three tips taken. First aid untouched. "أحد الكبار" in all four places. One wording to check: "بعد أن يبرد العجين والحشو" instead of "بعد أن تبرد", because sambousa and briouats are folded before they are cooked.
 
 ## Verdicts
 
