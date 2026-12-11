@@ -6,14 +6,20 @@ updated: "2026-12-11"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "a5a024035caae0cd"
+  sourceHash: "9026d5176e7c32c3"
 draft: true
-draftReason: "About page, needs the owner's review before publication (AGENTS.md); then set draft to false in every locale"
+draftReason: "Approved by the owner on 2026-12-11; set to false after the language check"
 ---
 
 La cena está lista. Alguien termina un mensaje, alguien termina una partida y hay que llamar tres veces. Si eso se parece a tu casa, CuroSee es para ti.
 
 Ayudamos a las familias a encontrar un equilibrio más tranquilo con las pantallas, para dejar más espacio a lo demás: dormir, jugar, conversar y estar juntos.
+
+## Por qué existe CuroSee
+
+> CuroSee nació en casa. Quiero proteger a los niños de la dependencia de las pantallas, empezando por mi propia familia. No estoy en contra de la tecnología: quiero que los niños usen las pantallas de forma equilibrada y consciente, con muchas alternativas reales, desde los juegos de mesa hasta el tiempo al aire libre. Así que creé lo que quería para mi propia familia: respuestas claras basadas en la investigación, pasos pequeños que caben en una tarde de verdad e ideas que alejan de la pantalla. Después lo hice gratis, en cinco idiomas, para todas las familias.
+
+**Amir Moradi**, fundador. Hecho en Francia.
 
 ## En qué creemos
 
@@ -38,7 +44,7 @@ Todo es gratis, en español, inglés, francés, árabe y persa.
 
 - **Partimos de la evidencia.** Nos apoyamos en investigaciones publicadas y en las recomendaciones de organismos de salud pública y de salud infantil, como la Organización Mundial de la Salud. Cuando no están de acuerdo, lo decimos.
 - **Somos transparentes con la IA.** Salvo que digamos lo contrario, nuestros artículos los escriben, comprueban y traducen agentes de IA especializados, con reglas escritas sobre fuentes, seguridad y tono. Aun así pueden equivocarse. Si ves un error, [avísanos](/contact).
-- **Conocemos nuestros límites.** CuroSee da información general. No sustituye a un médico ni a un terapeuta. Si tú o alguien cercano necesita ayuda ahora, visita nuestra [página de ayuda](/help).
+- **Conocemos nuestros límites.** CuroSee da información general. No sustituye a un médico ni a un terapeuta. Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país. Busca una línea de ayuda gratuita en [Find A Helpline](https://findahelpline.com). Si no hay ninguna para tu país, acude a un médico, a un hospital o a un adulto de confianza.
 - **Respetamos tu privacidad.** Sin publicidad, y no vendemos tus datos. La cuenta es opcional y solo pide un correo. Lee nuestra [política de privacidad](/privacy).
 
 ## Saluda
