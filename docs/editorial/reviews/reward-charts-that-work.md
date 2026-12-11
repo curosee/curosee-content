@@ -55,6 +55,8 @@
   - Sources: NHS without "only", at its new address; CDC at its new address; "may have been". Deci with "laboratory" and Cameron 2001 (abstract opened).
   - Not done: "those were mostly puzzles" (the source checker couldn't check it). Shortened for length: "helping to change the sheets" and "Where a task was dull to begin with" ("With dull tasks").
 - Sources, round 2: every problem of round 1 is fixed. "When to get help": thirsty, peeing, thinner, tired is an urgent appointment, and sick, sleepy, confused or fast breathing is 999, on the NHS type 1 diabetes page; "this week" for wetting that returns is ours, stricter than the NHS. CDC, Welsh Government, NHS, Deci 1999 and Cameron 2001 sentences all match. I don't ask for "mostly puzzles". The two links to older articles still wait for `feat/content-cleanup`.
+- Safety/quality, round 2: all three SAFETY problems of round 1 are fixed ("When to get help", the little brother, the kiss for an aunt), and the new text brings no new one. Pass.
+- Safety/quality, round 2: the medical line: not needed. This isn't a health article, and its last section already sends the parent to a doctor, today or this week. "General information, not medical advice" just after it would only soften "today".
 
 ## Verdicts
 
@@ -62,5 +64,5 @@
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-1 | 2026-12-11 |
 | Sources | pass | 2df893bfbc961bb3 | sources-1 | 2026-12-11 |
-| Quality and safety | fail: SAFETY, no "When to get help" (bed-wetting, sudden change). Close to a pass | 3799c1f6f37221a2 | safety-1 | 2026-12-11 |
+| Quality and safety | pass | 2df893bfbc961bb3 | safety-1 | 2026-12-11 |
 | Advisor | pending | | | |
