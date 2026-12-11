@@ -64,13 +64,14 @@
   - "**Otherwise, whatever the time, give a very thirsty child a drink straight away. If your child feels dizzy or faint, or has just fainted, lay them on their back with their legs raised until it passes, then help them sit up slowly and drink in small sips. Ask your doctor the same day.**[^3] This is health advice, for any child in any month."
   - Nothing else fails. With these two paragraphs word for word, it passes. Open.
 - Writer, round 3: fixed. Both paragraphs are in, word for word. Footnotes 3 and 4 unchanged.
+- Sources, round 3: both open points of round 2 are fixed ("a day", the child who passes out). Every emergency sign is on one of the two NHS pages cited, and so are the minute, the back, the raised legs and the drink. "Nothing by mouth" is on neither: it is standard first aid, opened on MedlinePlus, [Shock](https://medlineplus.gov/ency/article/000039.htm) (reviewed October 2025): "Do not give the person anything by mouth". "Until it passes": [Healthdirect](https://www.healthdirect.gov.au/fainting). "The same day" and sitting up slowly are ours, and careful.
 
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-1 | 2026-12-11 |
-| Sources | fail: one first-aid sentence missing, for a child who passes out (NHS page we cite) | 7c7f6226115a05ac | sources-1 | 2026-12-11 |
+| Sources | pass | 647cbae0b436fb7e | sources-1 | 2026-12-11 |
 | Quality and safety | fail: SAFETY, "Do the same if they start jerking" can be read as "legs raised" | 8b4e782fa292f3c8 | safety-1 | 2026-12-11 |
 | Translator ar | | | | |
 | Language ar | pending | | | |
