@@ -12,8 +12,7 @@ sourceLocale: en
 translation:
   status: machine
   sourceHash: 9b3805fe948281bd
-draft: true
-draftReason: New article, being checked
+draft: false
 ---
 
 اطبعوا [جدول الملصقات لثلاثين يومًا](/print/sticker-chart-30) وعلّقوه قرب باب المطبخ. كل يوم، يسحب طفلكم من وعاء ورقةً فيها مهمة صغيرة، وينجزها، ثم يرسم نجمة في خانة ذلك اليوم. أعددناه لتلك الساعة التي تسبق الإفطار، حين تنتظركم الشوربة على النار ويبدو الكرتون المساعد الوحيد في البيت.
