@@ -95,6 +95,8 @@ Quality and safety, round 3 (safety-j, 2026-12-11, on Text 4b7c6bb38122c521): pa
 
 Writer, follow-ups (2026-12-11), editor-f: links to the AI cluster, no new claims: "More on why an AI friend can matter so much: [my child has an AI friend]." at the end of the first paragraph of "If your teen has been on it"; "If they turn to a general chatbot instead, [is ChatGPT safe for kids?] covers teen settings." before "Agree what fills the evenings instead". New Text 7fd8bf2469c34fa1, 771 words (straight-answer 400-700, within 15%). Then, on the coordinator's request, the "First steps" link now goes to /articles/child-blackmailed-online, text "when someone threatens to share pictures of your child" (was "when your child is bullied or threatened online", /articles/child-cyberbullied-what-to-do, whose sextortion section is now a short summary). New Text 93914344219caf3f, 772 words.
 
+Quality and safety, follow-ups (2026-12-11), safety-f: pass. All three link texts match their targets (child-has-an-ai-friend, child-blackmailed-online, is-chatgpt-safe-for-kids, which does cover teen settings). Minor, not safety: "First steps: when someone threatens to share pictures of your child" reads oddly when a chat turned sexual with no threat; "If there is a picture or a threat, the next steps: ..." would fit better. No new claim.
+
 Second safety (safety2-f), follow-up: two links added and one repointed, all published; the ChatGPT link only names where teen settings are, after "we wouldn't help a teen back onto an adult account", and steers to no companion app; the picture sentence, police step and self-harm paragraph are unchanged. Pass.
 
 Sources, follow-up (sources-f, 2026-12-11, Text 93914344219caf3f): the "first steps" link now goes to /articles/child-blackmailed-online; new links to child-has-an-ai-friend and is-chatgpt-safe-for-kids, all published. No claim or footnote changed. Pass.
@@ -105,6 +107,6 @@ Sources, follow-up (sources-f, 2026-12-11, Text 93914344219caf3f): the "first st
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             | written | 93914344219caf3f | writer-5j | 2026-12-11 |
 | Sources            | pass    | 93914344219caf3f | sources-f | 2026-12-11 |
-| Quality and safety | pass    | 4b7c6bb38122c521 | safety-j  | 2026-12-11 |
+| Quality and safety | pass | 93914344219caf3f | safety-f | 2026-12-11 |
 | Second safety      | pass    | 93914344219caf3f | safety2-f | 2026-12-11 |
 | Advisor            | pass    | 4b7c6bb38122c521 | advisor   | 2026-12-11 |

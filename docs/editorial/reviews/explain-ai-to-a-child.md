@@ -67,6 +67,8 @@ Quality and safety, round 2 (safety-j, 2026-12-11, on Text d41e0fc751288046): pa
 
 Writer, follow-ups (2026-12-11), editor-f: links to the AI cluster, no new claims: "If it has become a daily friend, see [my child has an AI friend]." after the friend answer; "and [AI for homework]" after the screens-and-homework link; "([is ChatGPT safe for kids?])" after "Use it together, on your account". New Text eb0198044cff4be9, 661 words.
 
+Quality and safety, follow-ups (2026-12-11), safety-f: pass. The new links are accurate. ai-for-homework agrees with "not in primary school, from about 11 with you beside them" (its own age table), and is-chatgpt-safe-for-kids backs "on your account". The sexual-content advice is unchanged. No new claim.
+
 Sources, follow-up (sources-f, 2026-12-11, Text eb0198044cff4be9): cross-links only (child-has-an-ai-friend, ai-for-homework, is-chatgpt-safe-for-kids), all published; [^3] still on the ChatGPT minimum age. Pass.
 
 ## Verdicts
@@ -75,7 +77,7 @@ Sources, follow-up (sources-f, 2026-12-11, Text eb0198044cff4be9): cross-links o
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             | written | eb0198044cff4be9 | writer-5j | 2026-12-11 |
 | Sources            | pass    | eb0198044cff4be9 | sources-f | 2026-12-11 |
-| Quality and safety | pass    | d41e0fc751288046 | safety-j  | 2026-12-11 |
+| Quality and safety | pass | eb0198044cff4be9 | safety-f | 2026-12-11 |
 | Translator es      |         |                  |           |            |
 | Language es        | pending |                  |           |            |
 | Advisor            | pass    | d41e0fc751288046 | advisor   | 2026-12-11 |

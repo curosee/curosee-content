@@ -86,6 +86,8 @@ Round 2, quality and safety (safety-k, 2026-12-11, Text 11c72b54bc7046c1): all f
 
 Writer, follow-ups (2026-12-11), editor-f: the sentence on other countries' rules now adds: "and two of them have their own articles: the UK's planned under-16 ban (link /articles/uk-under-16-social-media-ban) and social media under 15 in France (link /articles/france-under-15-social-media-law)." No new claim. No other change. New Text 19bac7a11177b4c2, 823 words.
 
+Quality and safety, follow-ups (2026-12-11), safety-f: pass. Both new link texts match their targets ("planned" fits the UK article, which is not law). Cross-links only, no new claim.
+
 Sources, follow-up (sources-f, 2026-12-11, Text 19bac7a11177b4c2): only change: links to uk-under-16-social-media-ban ("planned", matches its draft status) and france-under-15-social-media-law, both published. No claim or footnote changed. Pass.
 
 ## Verdicts
@@ -94,5 +96,5 @@ Sources, follow-up (sources-f, 2026-12-11, Text 19bac7a11177b4c2): only change: 
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             |         | 19bac7a11177b4c2 | writer-5k | 2026-12-11 |
 | Sources            | pass    | 19bac7a11177b4c2 | sources-f | 2026-12-11 |
-| Quality and safety | pass    | 11c72b54bc7046c1 | safety-k  | 2026-12-11 |
+| Quality and safety | pass | 19bac7a11177b4c2 | safety-f | 2026-12-11 |
 | Advisor            | pass    | 11c72b54bc7046c1 | advisor   | 2026-12-11 |

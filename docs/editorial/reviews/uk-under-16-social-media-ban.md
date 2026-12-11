@@ -72,6 +72,8 @@ Round 2, quality and safety (safety-k, 2026-12-11, Text b161012c7a792748): all f
 
 Writer, follow-ups (2026-12-11), editor-f: new paragraph after the list in "What Parliament still has to vote on": "The UK is not the first to try. Australia's under-16 ban began in December 2025 (link /articles/do-social-media-bans-work), and France's under-15 ban was struck down before it applied (link /articles/france-under-15-social-media-law)." Both facts come from the linked articles (Australia: "since the law began in December 2025"; France: "struck down on 14 August 2026 and never applied"). No other change. New Text 5817eee9e3b20b73, 765 words (straight-answer 400-700, within 15%). This sentence goes back to the source checker.
 
+Quality and safety, follow-ups (2026-12-11), safety-f: pass. The new paragraph matches the linked articles: Australia's law began in December 2025 (do-social-media-bans-work), and France's article 1 was struck down on 14 August 2026 and never applied (france-under-15-social-media-law, decision 2026-911 DC). Both link texts are accurate, and it sits well after the "If they are approved" list.
+
 Sources, follow-up (sources-f, 2026-12-11, Text 5817eee9e3b20b73): new paragraph checked. "Australia's under-16 ban began in December 2025": matches do-social-media-bans-work and SBS News (7 December 2026, its [^2]): "taking effect on 10 December 2025". "France's under-15 ban was struck down before it applied": matches france-under-15-social-media-law; décision n° 2026-911 DC (opened today) declares article 1 contrary to the Constitution, and it was due from 1 September 2026. Both linked articles are published. No footnote added or renumbered. Pass.
 
 ## Verdicts
@@ -80,5 +82,5 @@ Sources, follow-up (sources-f, 2026-12-11, Text 5817eee9e3b20b73): new paragraph
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             |         | 5817eee9e3b20b73 | writer-5k | 2026-12-11 |
 | Sources            | pass    | 5817eee9e3b20b73 | sources-f | 2026-12-11 |
-| Quality and safety | pass    | b161012c7a792748 | safety-k  | 2026-12-11 |
+| Quality and safety | pass | 5817eee9e3b20b73 | safety-f | 2026-12-11 |
 | Advisor            | pass    | b161012c7a792748 | advisor   | 2026-12-11 |

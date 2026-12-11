@@ -68,6 +68,8 @@ Writer's notes for the checkers: "He's 14" refers to the online friend, not the 
 
 Writer, follow-ups (2026-12-11), editor-f: the next-steps link in "If there are threats or pictures" now goes to /articles/child-blackmailed-online, text "when someone threatens to share pictures of your child" (was "when your child is threatened online", /articles/child-cyberbullied-what-to-do, whose sextortion section is now a short summary). Link only, no other change. New Text 3063ef44568489a2, 919 words.
 
+Quality and safety, follow-ups (2026-12-11), safety-f: pass. The repointed link text, "when someone threatens to share pictures of your child", matches /articles/child-blackmailed-online, which is the right next step for threats or pictures. The safety steps around it are unchanged. No new claim.
+
 Second safety (safety2-f), follow-up: only the next-steps link changed; /articles/child-blackmailed-online is published and fits the threats bullet, which still has "not your fault", the direct question, help today, and don't pay or send more. Pass.
 
 Sources, follow-up (sources-f, 2026-12-11, Text 3063ef44568489a2): only change: the "next steps" link now goes to /articles/child-blackmailed-online (published), which covers threats and pictures step by step. No claim or footnote changed. Pass.
@@ -78,6 +80,6 @@ Sources, follow-up (sources-f, 2026-12-11, Text 3063ef44568489a2): only change: 
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             |         | 3063ef44568489a2 | writer-5i | 2026-12-11 |
 | Sources            | pass    | 3063ef44568489a2 | sources-f | 2026-12-11 |
-| Quality and safety | pass    | 7f2e2edea0fec4d0 | safety-i  | 2026-12-11 |
+| Quality and safety | pass | 3063ef44568489a2 | safety-f | 2026-12-11 |
 | Second safety      | pass    | 3063ef44568489a2 | safety2-f | 2026-12-11 |
 | Advisor            | pass    | 7f2e2edea0fec4d0 | advisor   | 2026-12-11 |

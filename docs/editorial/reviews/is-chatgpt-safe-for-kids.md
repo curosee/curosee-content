@@ -76,6 +76,8 @@ Quality and safety, round 2 (safety-j, 2026-12-11, on Text b05816dfe900bac3): pa
 
 Writer, follow-ups (2026-12-11), editor-f: links to the AI cluster, no new claims: "[AI for homework] has rules by age" after the screens-and-homework link; "(my child has an AI friend)" after "ask about it the way you would ask about a new friend, without laughing"; "For younger children, the words are in [how to explain AI to a child]." before the course line. Links only. New Text ab7a3993a48895d0, 1,258 words.
 
+Quality and safety, follow-ups (2026-12-11), safety-f: pass. The three new links (ai-for-homework, which does have rules by age; child-has-an-ai-friend; explain-ai-to-a-child) have accurate texts and fit where they sit. No new claim.
+
 Second safety (safety2-f), follow-up: three cross-links only (AI for homework, my child has an AI friend, how to explain AI to a child), all published; no safety sentence changed. Pass.
 
 Sources, follow-up (sources-f, 2026-12-11, Text ab7a3993a48895d0): cross-links only (ai-for-homework "has rules by age", true; child-has-an-ai-friend; explain-ai-to-a-child), all published. No claim or footnote changed. Pass.
@@ -86,6 +88,6 @@ Sources, follow-up (sources-f, 2026-12-11, Text ab7a3993a48895d0): cross-links o
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             | written | ab7a3993a48895d0 | writer-5j | 2026-12-11 |
 | Sources            | pass    | ab7a3993a48895d0 | sources-f | 2026-12-11 |
-| Quality and safety | pass    | b05816dfe900bac3 | safety-j  | 2026-12-11 |
+| Quality and safety | pass | ab7a3993a48895d0 | safety-f | 2026-12-11 |
 | Second safety      | pass    | ab7a3993a48895d0 | safety2-f | 2026-12-11 |
 | Advisor            | pass    | b05816dfe900bac3 | advisor   | 2026-12-11 |

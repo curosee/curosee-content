@@ -85,6 +85,8 @@ Quality and safety, round 3 (safety-j, 2026-12-11, on Text 8fdebb37fcd427f7): pa
 
 Writer, follow-ups (2026-12-11), editor-f: links to the AI cluster, no new claims: "If your teen has used Character.AI, see [is Character.AI safe?]." after the Common Sense Media sentence; "; for the words to explain what an AI is, see [how to explain AI to a child]" after the AI toys link. New Text e9b028372cf046db, 785 words (straight-answer 400-700, within 15%).
 
+Quality and safety, follow-ups (2026-12-11), safety-f: pass. The links to is-character-ai-safe and explain-ai-to-a-child have accurate texts and fit where they sit. No new claim.
+
 Second safety (safety2-f), follow-up: two cross-links only (is Character.AI safe?, how to explain AI to a child), both published; the companion-apps-for-adults line and every safety step are unchanged. Pass.
 
 Sources, follow-up (sources-f, 2026-12-11, Text e9b028372cf046db): cross-links only (is-character-ai-safe, explain-ai-to-a-child), both published. No claim or footnote changed. Pass.
@@ -95,6 +97,6 @@ Sources, follow-up (sources-f, 2026-12-11, Text e9b028372cf046db): cross-links o
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             | written | e9b028372cf046db | writer-5j | 2026-12-11 |
 | Sources            | pass    | e9b028372cf046db | sources-f | 2026-12-11 |
-| Quality and safety | pass    | 8fdebb37fcd427f7 | safety-j  | 2026-12-11 |
+| Quality and safety | pass | e9b028372cf046db | safety-f | 2026-12-11 |
 | Second safety      | pass    | e9b028372cf046db | safety2-f | 2026-12-11 |
 | Advisor            | pass    | 8fdebb37fcd427f7 | advisor   | 2026-12-11 |

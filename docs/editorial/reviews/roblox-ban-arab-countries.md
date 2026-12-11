@@ -100,6 +100,8 @@ Writer's notes (writer-4g, 2026-12-11):
 
 Writer, follow-ups (2026-12-11), editor-f: index.ar.md, offline step 2: «ادعوا أصدقاءه» is now «ادعوا أصدقاء طفلكم» (Quality and safety round 4 note: the antecedent was far away in the numbered list). No other change in Arabic. New ar Text cfa811270099f9bc, sourceHash 87f8839fe310dc64, 804 words (straight-answer 400-700, at the 15% margin). index.en.md: the description restores the clause Language en said was dropped ("and find somewhere else for their friends"): now "Roblox is blocked in Egypt and several Arab countries to protect children. Each country's decision, date and source, how to explain it and where friends can go." (160 characters; "to your child" cut to fit 160). translation.sourceHash set to 87f8839fe310dc64. New en Text 7950510a78a2fd0b. The Language en verdict was on 884cf364e121439d and needs a new read.
 
+Quality and safety, follow-ups (2026-12-11), safety-f: pass. «ادعوا أصدقاء طفلكم» makes it clear whose friends are meant. The en description's restored clause matches the ar description, at 160 characters. Suggestion for a later edit: the blackmail paragraph (ar and en) still sends parents to child-cyberbullied-what-to-do, whose sextortion steps now live in child-blackmailed-online. The paragraph keeps its own steps, so this is not a safety fail.
+
 - Language en (language-en-f), follow-up: pass. Step 2 "Invite your child's friends from school or the neighborhood" matches «ادعوا أصدقاء طفلكم»; the description now carries the friends clause (160 characters, "table" and "to your child" left out, not blocking); sourceHash 87f8839fe310dc64 = ar source hash.
 
 Second safety (safety2-f), follow-up, read in Arabic: «ادعوا أصدقاء طفلكم من المدرسة أو الحيّ إلى الخارج، لا مَن يعرفه من اللعبة فقط» still keeps people known only from the game out of the meeting; nothing else in the ar text changed. Pass.
@@ -112,7 +114,7 @@ Sources, follow-up (sources-f, 2026-12-11, Text cfa811270099f9bc): ar offline st
 | ------------------ | -------------------- | ---------------- | --------------- | ---------- |
 | Writer             | written              | cfa811270099f9bc | writer-4g       | 2026-12-11 |
 | Sources            | pass                 | cfa811270099f9bc | sources-f       | 2026-12-11 |
-| Quality and safety | pass                 | 64923d1b19666ed0 | safety-g        | 2026-12-11 |
+| Quality and safety | pass | cfa811270099f9bc | safety-f | 2026-12-11 |
 | Second safety      | pass                 | cfa811270099f9bc | safety2-f       | 2026-12-11 |
 | Translator en      | translated (machine) |                  | translator-ar-1 | 2026-12-11 |
 | Language en        | pass                 | 7950510a78a2fd0b | language-en-f   | 2026-12-11 |

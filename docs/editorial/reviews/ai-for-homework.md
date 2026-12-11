@@ -65,6 +65,8 @@ Quality and safety, round 2 (safety-j, 2026-12-11, on Text b87d912d6024ad9c): pa
 
 Writer, follow-ups (2026-12-11), editor-f: one sentence of links added after the OpenAI minimum-age sentence: "For a primary-school child, start with [how to explain AI to a child]; for a teen's ChatGPT settings, see [is ChatGPT safe for kids?]." No new claims. New Text 96efadb8239bca22, 608 words.
 
+Quality and safety, follow-ups (2026-12-11), safety-f: pass. The new sentence of links is accurate: explain-ai-to-a-child is for primary age, and is-chatgpt-safe-for-kids covers teen settings. No new claim.
+
 Sources, follow-up (sources-f, 2026-12-11, Text 96efadb8239bca22): cross-links only (explain-ai-to-a-child, is-chatgpt-safe-for-kids), both published. No claim or footnote changed. Pass.
 
 ## Verdicts
@@ -73,5 +75,5 @@ Sources, follow-up (sources-f, 2026-12-11, Text 96efadb8239bca22): cross-links o
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             | written | 96efadb8239bca22 | writer-5j | 2026-12-11 |
 | Sources            | pass    | 96efadb8239bca22 | sources-f | 2026-12-11 |
-| Quality and safety | pass    | b87d912d6024ad9c | safety-j  | 2026-12-11 |
+| Quality and safety | pass | 96efadb8239bca22 | safety-f | 2026-12-11 |
 | Advisor            | pass    | b87d912d6024ad9c | advisor   | 2026-12-11 |

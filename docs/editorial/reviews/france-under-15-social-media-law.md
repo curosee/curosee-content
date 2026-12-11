@@ -66,6 +66,8 @@ Round 2, quality and safety (safety-k, 2026-12-11, Text c8a86f0866fe46e0): both 
 
 Writer, follow-ups (2026-12-11), editor-f: one sentence added after the KIDS Act sentence: "Elsewhere, Australia's law has required the big platforms to keep under-16s off accounts since December 2025 (link /articles/do-social-media-bans-work), and the UK has draft rules for under-16s (link /articles/uk-under-16-social-media-ban)." Both facts come from the linked articles. No other change. New Text 699c70ee5a1eefd8, 678 words. This sentence goes back to the source checker.
 
+Quality and safety, follow-ups (2026-12-11), safety-f: pass. The UK half matches uk-under-16-social-media-ban (draft rules, not law). Minor: "Australia's law has required the big platforms to keep under-16s off accounts" is a little stronger than do-social-media-bans-work ("take reasonable steps to stop under-16s from creating or keeping an account"); better: "to take reasonable steps to keep under-16s off accounts". Link texts are accurate.
+
 Sources, follow-up (sources-f, 2026-12-11, Text 699c70ee5a1eefd8): new sentence checked: Australia since December 2025 (SBS News: in effect 10 December 2025) and the UK's draft rules for under-16s match the linked, published articles. Not blocking: the law requires platforms to take "reasonable steps" (do-social-media-bans-work), so "required the big platforms to take reasonable steps to keep under-16s off accounts" would be more exact. No footnote changed. Pass.
 
 ## Verdicts
@@ -74,7 +76,7 @@ Sources, follow-up (sources-f, 2026-12-11, Text 699c70ee5a1eefd8): new sentence 
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             |         | 699c70ee5a1eefd8 | writer-5k | 2026-12-11 |
 | Sources            | pass    | 699c70ee5a1eefd8 | sources-f | 2026-12-11 |
-| Quality and safety | pass    | c8a86f0866fe46e0 | safety-k  | 2026-12-11 |
+| Quality and safety | pass | 699c70ee5a1eefd8 | safety-f | 2026-12-11 |
 | Translator fr      |         |                  |           |            |
 | Language fr        | pending |                  |           |            |
 | Advisor            | pass    | c8a86f0866fe46e0 | advisor   | 2026-12-11 |

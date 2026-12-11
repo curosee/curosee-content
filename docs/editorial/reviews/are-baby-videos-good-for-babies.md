@@ -73,6 +73,8 @@ Writer's notes:
 
 Writer, follow-ups (2026-12-11), editor-f: punctuation only: "Her videos are on YouTube and Netflix; On YouTube," is now "Her videos are on YouTube and Netflix. On YouTube,". New Text c8e7b601a0417860, 734 words.
 
+Quality and safety, follow-ups (2026-12-11), safety-f: pass. Punctuation only ("; On" became ". On"). Note: index.fr.md is on origin/main (#42) but not on this branch. That is branch drift, not a deletion, and the fr text already reads ". Sur YouTube".
+
 Second safety (safety2-f), follow-up: punctuation only ("Netflix. On YouTube"); no safety sentence changed. Pass.
 
 Sources, follow-up (sources-f, 2026-12-11, Text c8e7b601a0417860): punctuation only ("; On YouTube" to ". On YouTube"); [^6] still follows the YouTube sentence. Pass.
@@ -83,6 +85,6 @@ Sources, follow-up (sources-f, 2026-12-11, Text c8e7b601a0417860): punctuation o
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             | written | c8e7b601a0417860 | writer-3a | 2026-12-11 |
 | Sources            | pass    | c8e7b601a0417860 | sources-f | 2026-12-11 |
-| Quality and safety | pass    | ca4f9fdca6c1fe81 | safety-3a | 2026-12-11 |
+| Quality and safety | pass | c8e7b601a0417860 | safety-f | 2026-12-11 |
 | Second safety      | pass    | c8e7b601a0417860 | safety2-f | 2026-12-11 |
 | Advisor            | pass    | ca4f9fdca6c1fe81 | advisor   | 2026-12-11 |
