@@ -73,6 +73,8 @@ Writer, round 1 fixes (writer-5l, 2026-12-11):
 
 Quality and safety, round 2 (safety-l, 2026-12-11, Text a7124aac1eff0e3e): fixes 1-4 and 6 applied as worded (panic bullet has "tonight" and "not in trouble"; the friend-who-helps line; title 60; description 149; logbook step reworded). The sources fix ("In our version...") and the new heading "When a day goes wrong" checked: safe, and the exemptions still stand. 660 words, inside the margin. Not blocking: "Your school's logbook gives its exact rules" doesn't fit a family doing it on its own; "If your school runs it, its logbook gives the exact rules" would. Pass.
 
+Writer, follow-ups (2026-12-11), editor-f: checked the round 1 SOURCES narrowing of the challenge's rule. The published text already says "The challenge asks children to give up screens for fun ("écrans de loisirs"), such as games, videos and social media. Your school's logbook gives its exact rules. In our version, screens for school, homework and work stay." No change; Text still a7124aac1eff0e3e, 660 words.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
