@@ -10,6 +10,9 @@ articles:
   are-baby-videos-good-for-babies:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
+  audiobooks-instead-of-screens:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   baby-watched-tv-by-accident:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -118,6 +121,9 @@ articles:
   roblox-ban-arab-countries:
     locales: [fr, es, fa]
     reason: due 2026-12-25
+  screen-free-activities-for-teens:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   screen-rules-child-with-adhd:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -139,6 +145,9 @@ articles:
   signs-of-online-grooming:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
+  stop-scrolling-tired-parents:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   taking-away-phone-as-punishment:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -157,6 +166,9 @@ articles:
   toddler-wont-eat-without-screen:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
+  travel-without-screens:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   uk-under-16-social-media-ban:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
