@@ -97,12 +97,14 @@ Writer, follow-ups (2026-12-11), editor-f: links to the AI cluster, no new claim
 
 Second safety (safety2-f), follow-up: two links added and one repointed, all published; the ChatGPT link only names where teen settings are, after "we wouldn't help a teen back onto an adult account", and steers to no companion app; the picture sentence, police step and self-harm paragraph are unchanged. Pass.
 
+Sources, follow-up (sources-f, 2026-12-11, Text 93914344219caf3f): the "first steps" link now goes to /articles/child-blackmailed-online; new links to child-has-an-ai-friend and is-chatgpt-safe-for-kids, all published. No claim or footnote changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             | written | 93914344219caf3f | writer-5j | 2026-12-11 |
-| Sources            | pass    | 4b7c6bb38122c521 | sources-j | 2026-12-11 |
+| Sources            | pass    | 93914344219caf3f | sources-f | 2026-12-11 |
 | Quality and safety | pass    | 4b7c6bb38122c521 | safety-j  | 2026-12-11 |
-| Second safety      | pass | 93914344219caf3f | safety2-f | 2026-12-11 |
+| Second safety      | pass    | 93914344219caf3f | safety2-f | 2026-12-11 |
 | Advisor            | pass    | 4b7c6bb38122c521 | advisor   | 2026-12-11 |

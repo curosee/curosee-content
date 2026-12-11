@@ -70,12 +70,14 @@ Writer, follow-ups (2026-12-11), editor-f: the next-steps link in "If there are 
 
 Second safety (safety2-f), follow-up: only the next-steps link changed; /articles/child-blackmailed-online is published and fits the threats bullet, which still has "not your fault", the direct question, help today, and don't pay or send more. Pass.
 
+Sources, follow-up (sources-f, 2026-12-11, Text 3063ef44568489a2): only change: the "next steps" link now goes to /articles/child-blackmailed-online (published), which covers threats and pictures step by step. No claim or footnote changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             |         | 3063ef44568489a2 | writer-5i | 2026-12-11 |
-| Sources            | pass    | 7f2e2edea0fec4d0 | sources-i | 2026-12-11 |
+| Sources            | pass    | 3063ef44568489a2 | sources-f | 2026-12-11 |
 | Quality and safety | pass    | 7f2e2edea0fec4d0 | safety-i  | 2026-12-11 |
-| Second safety      | pass | 3063ef44568489a2 | safety2-f | 2026-12-11 |
+| Second safety      | pass    | 3063ef44568489a2 | safety2-f | 2026-12-11 |
 | Advisor            | pass    | 7f2e2edea0fec4d0 | advisor   | 2026-12-11 |

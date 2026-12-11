@@ -78,12 +78,14 @@ Writer, follow-ups (2026-12-11), editor-f: links to the AI cluster, no new claim
 
 Second safety (safety2-f), follow-up: three cross-links only (AI for homework, my child has an AI friend, how to explain AI to a child), all published; no safety sentence changed. Pass.
 
+Sources, follow-up (sources-f, 2026-12-11, Text ab7a3993a48895d0): cross-links only (ai-for-homework "has rules by age", true; child-has-an-ai-friend; explain-ai-to-a-child), all published. No claim or footnote changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             | written | ab7a3993a48895d0 | writer-5j | 2026-12-11 |
-| Sources            | pass    | b05816dfe900bac3 | sources-j | 2026-12-11 |
+| Sources            | pass    | ab7a3993a48895d0 | sources-f | 2026-12-11 |
 | Quality and safety | pass    | b05816dfe900bac3 | safety-j  | 2026-12-11 |
-| Second safety      | pass | ab7a3993a48895d0 | safety2-f | 2026-12-11 |
+| Second safety      | pass    | ab7a3993a48895d0 | safety2-f | 2026-12-11 |
 | Advisor            | pass    | b05816dfe900bac3 | advisor   | 2026-12-11 |

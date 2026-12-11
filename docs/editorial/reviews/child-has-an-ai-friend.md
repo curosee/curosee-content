@@ -87,12 +87,14 @@ Writer, follow-ups (2026-12-11), editor-f: links to the AI cluster, no new claim
 
 Second safety (safety2-f), follow-up: two cross-links only (is Character.AI safe?, how to explain AI to a child), both published; the companion-apps-for-adults line and every safety step are unchanged. Pass.
 
+Sources, follow-up (sources-f, 2026-12-11, Text e9b028372cf046db): cross-links only (is-character-ai-safe, explain-ai-to-a-child), both published. No claim or footnote changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             | written | e9b028372cf046db | writer-5j | 2026-12-11 |
-| Sources            | pass    | 8fdebb37fcd427f7 | sources-j | 2026-12-11 |
+| Sources            | pass    | e9b028372cf046db | sources-f | 2026-12-11 |
 | Quality and safety | pass    | 8fdebb37fcd427f7 | safety-j  | 2026-12-11 |
-| Second safety      | pass | e9b028372cf046db | safety2-f | 2026-12-11 |
+| Second safety      | pass    | e9b028372cf046db | safety2-f | 2026-12-11 |
 | Advisor            | pass    | 8fdebb37fcd427f7 | advisor   | 2026-12-11 |

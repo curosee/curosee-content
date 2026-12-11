@@ -104,14 +104,16 @@ Writer, follow-ups (2026-12-11), editor-f: index.ar.md, offline step 2: «ادع
 
 Second safety (safety2-f), follow-up, read in Arabic: «ادعوا أصدقاء طفلكم من المدرسة أو الحيّ إلى الخارج، لا مَن يعرفه من اللعبة فقط» still keeps people known only from the game out of the meeting; nothing else in the ar text changed. Pass.
 
+Sources, follow-up (sources-f, 2026-12-11, Text cfa811270099f9bc): ar offline step 2 wording only («ادعوا أصدقاء طفلكم»), no fact changed; the en description's restored clause matches the article. Pass.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
 | ------------------ | -------------------- | ---------------- | --------------- | ---------- |
 | Writer             | written              | cfa811270099f9bc | writer-4g       | 2026-12-11 |
-| Sources            | pass                 | 64923d1b19666ed0 | sources-g       | 2026-12-11 |
+| Sources            | pass                 | cfa811270099f9bc | sources-f       | 2026-12-11 |
 | Quality and safety | pass                 | 64923d1b19666ed0 | safety-g        | 2026-12-11 |
-| Second safety      | pass | cfa811270099f9bc | safety2-f | 2026-12-11 |
+| Second safety      | pass                 | cfa811270099f9bc | safety2-f       | 2026-12-11 |
 | Translator en      | translated (machine) |                  | translator-ar-1 | 2026-12-11 |
 | Language en        | pass                 | 7950510a78a2fd0b | language-en-f   | 2026-12-11 |
 | Advisor            | pass                 | 64923d1b19666ed0 | advisor         | 2026-12-11 |

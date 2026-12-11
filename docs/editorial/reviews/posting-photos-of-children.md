@@ -65,12 +65,14 @@ Writer, follow-ups (2026-12-11), editor-f: the first-steps link in the misuse pa
 
 Second safety (safety2-f), follow-up: only the first-steps link changed; /articles/child-blackmailed-online is published and fits a misused sexual picture; the picture sentence, report and no-confronting steps are unchanged. Pass.
 
+Sources, follow-up (sources-f, 2026-12-11, Text 5cac05f06a862b4e): only change: the "first steps" link now goes to /articles/child-blackmailed-online (published). No claim or footnote changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
 | ------------------ | ------- | ---------------- | --------- | ---------- |
 | Writer             |         | 5cac05f06a862b4e | writer-5i | 2026-12-11 |
-| Sources            | pass    | ce07329b14c53aa9 | sources-i | 2026-12-11 |
+| Sources            | pass    | 5cac05f06a862b4e | sources-f | 2026-12-11 |
 | Quality and safety | pass    | ce07329b14c53aa9 | safety-i  | 2026-12-11 |
-| Second safety      | pass | 5cac05f06a862b4e | safety2-f | 2026-12-11 |
+| Second safety      | pass    | 5cac05f06a862b4e | safety2-f | 2026-12-11 |
 | Advisor            | pass    | ce07329b14c53aa9 | advisor   | 2026-12-11 |

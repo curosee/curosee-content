@@ -55,11 +55,13 @@
 
 Writer, follow-ups (2026-12-11), editor-f: the heading "## The day it flops" (the same as in weekly-screen-schedule) is now "## When the contract gets broken". No other change. New Text 3a8a1339fdfa5930, 606 words.
 
+Sources, follow-up (sources-f, 2026-12-11, Text 3a8a1339fdfa5930): heading renamed "When the contract gets broken"; no link anywhere points to the old anchor. No claim or footnote changed. Pass.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             | written | 3a8a1339fdfa5930 | writer-3e  | 2026-12-11 |
-| Sources            | pass    | cf1272ef52899e3b | sources-ce | 2026-12-11 |
-| Quality and safety | pass    | cf1272ef52899e3b | safety-ce  | 2026-12-11 |
-| Advisor            | pass    | cf1272ef52899e3b | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By        | Date       |
+| ------------------ | ------- | ---------------- | --------- | ---------- |
+| Writer             | written | 3a8a1339fdfa5930 | writer-3e | 2026-12-11 |
+| Sources            | pass    | 3a8a1339fdfa5930 | sources-f | 2026-12-11 |
+| Quality and safety | pass    | cf1272ef52899e3b | safety-ce | 2026-12-11 |
+| Advisor            | pass    | cf1272ef52899e3b | advisor   | 2026-12-11 |
