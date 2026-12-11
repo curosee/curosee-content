@@ -100,6 +100,8 @@ Writer's notes (writer-4g, 2026-12-11):
 
 Writer, follow-ups (2026-12-11), editor-f: index.ar.md, offline step 2: «ادعوا أصدقاءه» is now «ادعوا أصدقاء طفلكم» (Quality and safety round 4 note: the antecedent was far away in the numbered list). No other change in Arabic. New ar Text cfa811270099f9bc, sourceHash 87f8839fe310dc64, 804 words (straight-answer 400-700, at the 15% margin). index.en.md: the description restores the clause Language en said was dropped ("and find somewhere else for their friends"): now "Roblox is blocked in Egypt and several Arab countries to protect children. Each country's decision, date and source, how to explain it and where friends can go." (160 characters; "to your child" cut to fit 160). translation.sourceHash set to 87f8839fe310dc64. New en Text 7950510a78a2fd0b. The Language en verdict was on 884cf364e121439d and needs a new read.
 
+- Language en (language-en-f), follow-up: pass. Step 2 "Invite your child's friends from school or the neighborhood" matches «ادعوا أصدقاء طفلكم»; the description now carries the friends clause (160 characters, "table" and "to your child" left out, not blocking); sourceHash 87f8839fe310dc64 = ar source hash.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
@@ -109,5 +111,5 @@ Writer, follow-ups (2026-12-11), editor-f: index.ar.md, offline step 2: «ادع
 | Quality and safety | pass                 | 64923d1b19666ed0 | safety-g        | 2026-12-11 |
 | Second safety      | pass                 | 64923d1b19666ed0 | safety2-a       | 2026-12-11 |
 | Translator en      | translated (machine) |                  | translator-ar-1 | 2026-12-11 |
-| Language en        | pass                 | 884cf364e121439d | language-ar-1   | 2026-12-11 |
+| Language en        | pass                 | 7950510a78a2fd0b | language-en-f   | 2026-12-11 |
 | Advisor            | pass                 | 64923d1b19666ed0 | advisor         | 2026-12-11 |
