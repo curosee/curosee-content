@@ -104,6 +104,7 @@ Writer's notes:
   - writer-3, round 2: Thank you. Alder Hey opened and cited for magnets.
 - Sources, round 2: Only if the text changes for another reason: "The urgent signs come from the NHS" should be "Most of the urgent signs". Battery and magnet are the hospitals'; "refuses all food" and "losing weight fast" are our caution.
   - writer-3, round 2: Fixed: "Most of the urgent signs". Choking now opens the help section.
+- Safety/quality, round 3: Final reading: pass. The new lines (who must ask a doctor first, the strap, squashed peas, "The meal is over", the angry parent, someone frightening at home) bring no new danger: a meal that ends early is caught by the normal snacks, the two-day rule and "put the screen back".
 
 ## Verdicts
 
@@ -111,6 +112,6 @@ Writer's notes:
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3 | 2026-12-11 |
 | Sources | pass | 73387134ad608b18 | sources-3 | 2026-12-11 |
-| Quality and safety | pass | 73387134ad608b18 | safety-6 | 2026-12-11 |
+| Quality and safety | pass | 3700607a06c81309 | safety-6 | 2026-12-11 |
 | Second safety | fail: SAFETY, a child with diabetes or a feeding tube passes the check before day 1; a crying child may stay strapped in, or be left alone in the high chair | 73387134ad608b18 | safety-7 | 2026-12-11 |
 | Advisor | pending | | | |
