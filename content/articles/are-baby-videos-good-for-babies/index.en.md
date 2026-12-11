@@ -30,7 +30,7 @@ Sensory videos show bright shapes and colours moving to music. Bright colours an
 
 WHO (2019) advises no screen time under 2, and UK guidance (2026) says to avoid it except for shared activities that encourage bonding and conversation.[^4][^5] Our [guide for ages 0 to 3](/articles/screens-babies-and-toddlers) also helps with the days you are running on empty.
 
-If a video goes on between 18 months and 2, Ms Rachel beats a light show. Choose one short episode, sit beside your child, and sing along. Her videos are on YouTube and Netflix; On YouTube, ads play, and the next video starts by itself unless you turn autoplay off.[^6]
+If a video goes on between 18 months and 2, Ms Rachel beats a light show. Choose one short episode, sit beside your child, and sing along. Her videos are on YouTube and Netflix. On YouTube, ads play, and the next video starts by itself unless you turn autoplay off.[^6]
 
 ## Her tricks, done by you
 

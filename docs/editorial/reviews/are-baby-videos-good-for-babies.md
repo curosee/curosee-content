@@ -71,11 +71,13 @@ Writer's notes:
 - Advisor: verdict note from the Sources row moved here: round 2): absolute removed, Kidadl and newborn clause cut, techniques and "works better from you" on Northeastern (Alper: pauses are "pseudo-interaction"), DeLoache, YouTube and NHS cells narrowed as written; the new shower sentence is practical advice, no source claim
 - Advisor: verdict note from the Quality and safety row moved here: round 2): shower answered safely; one capital-letter typo noted under Problems
 
+Writer, follow-ups (2026-12-11), editor-f: punctuation only: "Her videos are on YouTube and Netflix; On YouTube," is now "Her videos are on YouTube and Netflix. On YouTube,". New Text c8e7b601a0417860, 734 words.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By         | Date       |
 | ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             | written |                  | writer-3a  | 2026-12-11 |
+| Writer             | written | c8e7b601a0417860 | writer-3a  | 2026-12-11 |
 | Sources            | pass    | ca4f9fdca6c1fe81 | sources-3a | 2026-12-11 |
 | Quality and safety | pass    | ca4f9fdca6c1fe81 | safety-3a  | 2026-12-11 |
 | Second safety      | pass    | ca4f9fdca6c1fe81 | safety2-a  | 2026-12-11 |
