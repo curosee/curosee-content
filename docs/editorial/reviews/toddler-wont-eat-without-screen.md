@@ -135,6 +135,20 @@ Pass. Sensitive: compared every safety sentence word by word. "Before day 1": al
 
 Pass. Diff 2663bc5 checked: every round 1 note applied as written, nothing else changed. None.
 
+### Language fr (language-fr-1, round 1)
+
+Safety: complete, compared line by line. "Voyez d'abord votre médecin, et ne commencez pas avant son feu vert" with every condition (malade, diabète ou insuline, maladie suivie, régime médical, sonde, autiste ou se développe différemment, très mince, perd du poids ou n'en prend pas, tousse ou s'étouffe, quelques aliments); "Ne commencez pas" if someone hurts or frightens, with the anchor #quand-demander-de-laide matching the French heading; seat: "attaché, et vous à portée de main", "jamais à retenir un enfant à table", no food on the move or while crying, grapes in tiny pieces, no whole nuts, popcorn, hard sweets, sausage, raw carrot; the TV "peut tomber et tuer"; "remettez l'écran et voyez votre médecin. Remettre l'écran, c'est permis"; "Personne ne doit avoir faim pour apprendre cela"; "Ne forcez jamais de nourriture dans la bouche d'un enfant : il peut s'étouffer", no spoon chasing, bargaining or hand under the chin; choking first aid and "Même si l'aliment est ressorti, voyez un médecin"; all five emergency lines (battery or magnet "même s'il semble aller bien"); the breaking-point steps (bouche vide, lit à barreaux, sortez, appelez); "ce n'est pas votre faute"; the help-wording danger sentence word for word; every "aujourd'hui" and "bientôt" sign. Facts: ages 1 to 3, every plan row, 20 to 30 minutes, 12 hours, eight waking hours, WHO 2019, footnotes [^1]-[^7], links: all match. sourceHash a95f9156e066eb6d = source, status machine, title 56, seo title 54.
+
+Problems: None blocking. Optional:
+
+- "l'Organisation mondiale de la santé (OMS, 2019) conseille aucun écran à un an, et au maximum une heure par jour de deux à quatre ans" is ungrammatical ("conseille aucun"). Write: "l'Organisation mondiale de la santé (OMS, 2019) déconseille tout écran à un an, et conseille au maximum une heure par jour de deux à quatre ans".
+- Title "Il ne mange pas sans écran : commencez par un seul repas": "Il" has no antecedent in a search result. Write: "Mon enfant ne mange pas sans écran : un repas d'abord" (54 characters), or keep if the advisor likes the voice.
+- Heading "Comment se passe un petit-déjeuner" says "how it goes", not "how to run it". Write "## Comment mener un petit-déjeuner".
+
+### Language fr (language-fr-1, round 2)
+
+Checked the diff (8568fa5): title "Mon enfant ne mange pas sans écran : un repas d'abord" (53), "déconseille tout écran à un an, et conseille au maximum une heure par jour de deux à quatre ans" (WHO meaning unchanged), "## Comment mener un petit-déjeuner". No safety sentence touched. No new problem: hash, sourceHash, status, title length and U+00A0 typography checked again. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -147,4 +161,6 @@ Pass. Diff 2663bc5 checked: every round 1 note applied as written, nothing else 
 | Language ar        | pass    | 106643ac9fb9a6ed | language-ar-1   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-2 | 2026-12-11 |
 | Language es        | pass    | 462139d0cffde6b3 | language-es-1   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
+| Language fr        | pass    | 8d3bf085491c0d28 | language-fr-1   | 2026-12-11 |
 | Advisor            | pass    | 3700607a06c81309 | advisor         | 2026-12-11 |

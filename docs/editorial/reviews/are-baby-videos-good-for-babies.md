@@ -71,12 +71,28 @@ Writer's notes:
 - Advisor: verdict note from the Sources row moved here: round 2): absolute removed, Kidadl and newborn clause cut, techniques and "works better from you" on Northeastern (Alper: pauses are "pseudo-interaction"), DeLoache, YouTube and NHS cells narrowed as written; the new shower sentence is practical advice, no source claim
 - Advisor: verdict note from the Quality and safety row moved here: round 2): shower answered safely; one capital-letter typo noted under Problems
 
+### Language fr (language-fr-1, round 1)
+
+Safety: complete. Shower: "installez votre bébé dans son lit à barreaux ou dans un parc, ou douchez-vous quand un autre adulte est à la maison"; WHO "déconseille tout écran avant 2 ans" and the UK exception for shared activities; "Une vidéo n'est jamais la réponse à « mon enfant ne parle pas encore »"; doctor or PMI, and the self-referral to an orthophoniste kept as UK-only (right: in France it needs a prescription); "Les CDC [...] conseillent de ne pas attendre" with all four signs; "Demander ne veut pas dire que quelque chose ne va pas". No French commission line added, as ruled; "Netflix. Sur YouTube" as ruled. Facts: 12 to 18 months, one month, 59 reports, up to 6, footnotes [^1]-[^9] in the same places (six [^8]), two links: all match. "Screen-Smart Families" in English as ruled. sourceHash 3b177261e7779688 = source, status machine, title 55. "La chanson à trous" is a good French name.
+
+Problems: None blocking. Optional:
+
+- CDC sign: "essayer de dire trois mots ou plus en plus de « maman » ou « papa »" reads badly ("ou plus en plus"). Write: "essayer de dire au moins trois mots, sans compter « maman » ou « papa »".
+- Table: "Elle chante d'une voix chantante" repeats itself. Write: "Elle prend une voix chantante".
+- Title "Ms Rachel et vidéos sensorielles : bon pour les bébés ?": "bon" after a plural subject jars. Write: "Ms Rachel, vidéos sensorielles : bon pour bébé ?" (48 characters).
+
+### Language fr (language-fr-1, round 2)
+
+Checked the diff (def2426): title "Ms Rachel, vidéos sensorielles : bon pour bébé ?" (48), "Elle prend une voix chantante", CDC sign "essayer de dire au moins trois mots, sans compter « maman » ou « papa »" (same threshold as the source). The course link text is now the French title from the site, "Familles avisées face aux écrans" (course-names.md), path unchanged. Nothing else changed. No new problem: hash, sourceHash, status, title length and U+00A0 typography checked again. None.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             | written |                  | writer-3a  | 2026-12-11 |
-| Sources            | pass    | ca4f9fdca6c1fe81 | sources-3a | 2026-12-11 |
-| Quality and safety | pass    | ca4f9fdca6c1fe81 | safety-3a  | 2026-12-11 |
-| Second safety      | pass    | ca4f9fdca6c1fe81 | safety2-a  | 2026-12-11 |
-| Advisor            | pass    | ca4f9fdca6c1fe81 | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written |                  | writer-3a       | 2026-12-11 |
+| Sources            | pass    | ca4f9fdca6c1fe81 | sources-3a      | 2026-12-11 |
+| Quality and safety | pass    | ca4f9fdca6c1fe81 | safety-3a       | 2026-12-11 |
+| Second safety      | pass    | ca4f9fdca6c1fe81 | safety2-a       | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
+| Language fr        | pass    | 04e8cf1c3f617590 | language-fr-1   | 2026-12-11 |
+| Advisor            | pass    | ca4f9fdca6c1fe81 | advisor         | 2026-12-11 |
