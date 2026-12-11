@@ -13,6 +13,9 @@ articles:
   bedtime-by-age:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
+  bedtime-routine-chart:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   calm-cartoons-for-toddlers:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -37,6 +40,9 @@ articles:
   set-up-childs-new-phone:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
+  should-kids-earn-screen-time:
+    locales: [fr, es, ar, fa]
+    reason: due 2026-12-25
   toddler-wont-eat-without-screen:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
