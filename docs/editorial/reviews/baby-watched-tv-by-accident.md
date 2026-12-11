@@ -95,6 +95,18 @@ Problems: None blocking. Optional:
 
 Checked the diff (1e6b9b3): description "Éteignez sans culpabiliser, regardez la semaine." (159). The course link text is now the French title from the site, "Familles avisées face aux écrans" (course-names.md), path unchanged. Nothing else changed. No new problem: hash, sourceHash, status, title length and U+00A0 typography checked again. None.
 
+### Language fa (language-fa-1, round 1)
+
+- FACT (fail): course link text "[خانواده‌های هوشمند در برابر صفحه‌نمایش](/courses/screen-smart-families)". The Persian site shows the course as "خانواده‌های هوشمند در استفاده از صفحه‌نمایش". Write: "[خانواده‌های هوشمند در استفاده از صفحه‌نمایش](/courses/screen-smart-families)".
+- FACT (fail): table, England row: "۷۲٪ کمی زمان صفحه‌نمایش داشتند". "کمی" means "a little"; the source "72% had some screen time" means any at all (the same row then gives their average, 41 minutes). Write: "۷۲٪ مقداری زمان صفحه‌نمایش داشتند".
+- Safety: no problem. "هر چیزی را که آن‌قدر کوچک است که قورت داده شود دور از دسترس نگه دارید" kept; CDC "صبر نکنید" and the three triggers kept; the four "به‌زودی" signs and the 9-month note kept; "پرسیدن به این معنا نیست که مشکلی وجود دارد" kept; "نه اثبات اینکه صفحه‌نمایش باعث چیزی شده" kept. "مراقب سلامت" for health visitor is the right local role.
+- Facts, otherwise: no problem. Four months, half an hour, ۶٬۹۰۰ babies at 9 months, ۴۱ minutes, one and two hours, three hours (۲٪), ۷٬۰۹۷ children, four bands, age 2, 4 hours, under 5 and under 2, WHO (2019) and 1-year-olds, ۵ minutes, 0 to 12 months; five footnotes in the same places, three links unchanged. Frontmatter: sourceHash 30af0fe7d8ae6678 matches, status machine, title 46 characters, description 159.
+- Language, optional: "محتوای تند یا نامناسب": "تند" can read as harsh; "محتوای پرشتاب یا نامناسب" says "fast".
+
+### Language fa (language-fa-1, round 2)
+
+- Fixed: "۷۲٪ مقداری زمان صفحه‌نمایش داشتند" and the course link "[خانواده‌های هوشمند در استفاده از صفحه‌نمایش](/courses/screen-smart-families)". The diff touches nothing else. Optional "محتوای پرشتاب" not taken; it stays optional. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -109,4 +121,6 @@ Checked the diff (1e6b9b3): description "Éteignez sans culpabiliser, regardez l
 | Language es        | pass    | c7b04c0352487a34 | language-es-1   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
 | Language fr        | pass    | 633840202961698c | language-fr-1   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
+| Language fa        | pass    | a4dbc648a2c9810a | language-fa-1   | 2026-12-11 |
 | Advisor            | pass    | d125a2c2a1917161 | advisor         | 2026-12-11 |

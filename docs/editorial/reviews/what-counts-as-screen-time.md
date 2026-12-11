@@ -107,6 +107,17 @@ Problems: None blocking. Optional:
 
 Checked the diff (806a3f2): the three optional fixes applied as written ("À 22 h" now with U+00A0, "## Maintenant, faites le calcul", step 4 "ce que vous ferez ... mettez le papier"). Nothing else changed. No new problem: hash, sourceHash, status, title length and U+00A0 typography checked again. None.
 
+### Language fa (language-fa-1, round 1)
+
+- SAFETY (fail): "اگر جواب «هیچ چیز» است و فیلمی بود که از دیدنش راضی هستید، کاری به آن نداشته باشید." The source, "a film you're happy for them to see", was a SAFETY fix in round 1 (the film must suit the child). "از دیدنش راضی هستید" has no subject for "seeing" and reads most easily as "a film you enjoyed watching". Write: "اگر جواب «هیچ چیز» است و فیلمی بود که راضی هستید فرزندتان ببیند، کاری به آن نداشته باشید."
+- Safety, otherwise: no problem. "از پنج سالگی" and "زیر پنج سال این کافی نیست" kept; the commission's no screens before three and very few before six kept; "ساعت ۱۰ شب باز هم از خواب کم می‌کند" kept.
+- Facts: no problem. WHO 2019 and 2020, Sweden 2026 and ages 6 to 12, disability devices left out, twelve table rows, ۵۱ parents, one to three years, ۲۰٪, Toronto, the French commission (2024), AAP (2026), two minutes, nearest half hour, ۱۵ minutes, ages 5 and up; eight footnotes in the same places, both links unchanged. The calculator labels "ویدیو و تلویزیون" and "مدرسه یا کار" match messages/fa.json (toolScreenTime.form.categories). Frontmatter: sourceHash bd0b5a9425321f8b matches, status machine, title 56 characters, description 131.
+- Language, optional: title "زمان صفحه‌نمایش چیست؟" says "What is screen time?" rather than "what counts"; "چه چیزی زمان صفحه‌نمایش حساب می‌شود؟" is closer if it fits in 60 characters with the rest. "اگر نفسش را بند می‌آورد" can read as "stops their breathing"; "اگر به نفس‌نفس می‌افتد" is plainer.
+
+### Language fa (language-fa-1, round 2)
+
+- Fixed: "فیلمی بود که راضی هستید فرزندتان ببیند" restores the safety meaning. The diff touches nothing else. Optional items (the title, "نفسش را بند می‌آورد") were not taken; they stay optional. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -120,4 +131,6 @@ Checked the diff (806a3f2): the three optional fixes applied as written ("À 22 
 | Language es        | pass    | 68519390a66f815b | language-es-1   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
 | Language fr        | pass    | 7e33618565bd5ae1 | language-fr-1   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
+| Language fa        | pass    | 201d0b51c47a3ca8 | language-fa-1   | 2026-12-11 |
 | Advisor            | pass    | 3bf5e1717704abcb | advisor         | 2026-12-11 |

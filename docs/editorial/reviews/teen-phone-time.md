@@ -102,6 +102,17 @@ Pass. Safety: both help-wording sentences word for word, in order; the doctor li
 
 Pass. Diff 7a3047c checked: every round 1 note applied as written, nothing else changed. None.
 
+### Language fa (language-fa-1, round 1)
+
+- FACT (fail): course link text "[پرورش انسان در دنیای دیجیتال](/courses/raising-humans-digital-world)". The Persian site shows the course as "پرورش انسان‌ها در دنیای دیجیتال". Write: "[پرورش انسان‌ها در دنیای دیجیتال](/courses/raising-humans-digital-world)".
+- Safety: no problem. Both help-wording sentences are word for word as in docs/editorial/help-wording.md. The doctor paragraph keeps "چند هفته" and all five signs; "این یک سنجهٔ پیمایشی است، نه تشخیص" kept; "گزارش را با هم بخوانید، نه پشت سرش" kept; phones out "فقط برای موقعیت اضطراری". The link text "آیا فرزندم به صفحه‌نمایش معتاد است؟" is the title of that article in fa, so the glossary's avoid list does not apply.
+- Facts: no problem. ۶ ساعت و ۴۰ دقیقه, ۱۲٪, ۱۱٬۳۹۸, a quarter, one in ten, ۴۴ countries and regions, ۲۲٪, ۴۵٪ (۵۱٪ / ۳۹٪), ۶۵٪, ۱٬۳۹۱, ۴۵٪ against ۲۷٪ in 2023, ۴۴٪, ۲۸۰٬۰۰۰, ۱۱٪ (۱۳٪ / ۹٪) against ۷٪ in 2018: all match. Footnotes in the same places, seven links unchanged. Frontmatter: sourceHash a20d40b300e952ea matches, status machine, title 50 characters, description 157.
+- Language: reads as written in Persian; "صبح آخر هفته" for Sunday morning is the right adaptation. Glossary terms used (شبکه‌های اجتماعی، استفادهٔ مشکل‌ساز، سازمان جهانی بهداشت، آکادمی اطفال آمریکا). Nothing optional.
+
+### Language fa (language-fa-1, round 2)
+
+- Fixed: the course link now reads "[پرورش انسان‌ها در دنیای دیجیتال](/courses/raising-humans-digital-world)". The diff touches nothing else. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -116,4 +127,6 @@ Pass. Diff 7a3047c checked: every round 1 note applied as written, nothing else 
 | Language ar        | pass    | 742e1345d2dd1177 | language-ar-1     | 2026-12-11 |
 | Translator es      | written |                  | translator-es-2   | 2026-12-11 |
 | Language es        | pass    | 222562d0a98af48d | language-es-1     | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-1   | 2026-12-11 |
+| Language fa        | pass    | 208858438161f200 | language-fa-1     | 2026-12-11 |
 | Advisor            | pass    | 82921d37a14a85b4 | advisor           | 2026-12-11 |

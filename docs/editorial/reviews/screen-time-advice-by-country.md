@@ -109,6 +109,17 @@ Problems: None blocking. Optional:
 
 Checked the diff (ea71fe2): the three optional fixes applied as written ("écrans de loisir" in the Australia row, "un membre plus âgé de la famille", "consultez"). Nothing else changed. No new problem: hash, sourceHash, status, title length and U+00A0 typography checked again. None.
 
+### Language fa (language-fa-1, round 1)
+
+- None blocking.
+- Safety: no problem. The evidence sentences keep their strength: "شواهد برای تعیین یک آستانهٔ دقیق «ناکافی» بود", strong advice with low certainty, "همه را جز یکی «شواهد با کیفیت بسیار پایین»", ۲۵ found no link, observational explained, "خانواده‌ای که از کشوری با توصیهٔ کمتر سخت‌گیرانه پیروی می‌کند، کوتاهی نمی‌کند".
+- Facts: no problem. All eight table rows checked cell by cell (years, ages, hours, what each counts, the UK June 2026 note, France's weekly preference, Spain's "هیچ مقدار امنی وجود ندارد" and homework in bold); "۱۱ دسامبر ۲۰۲۶"; the 10-year-old example; ۵۴ studies; Sarah Rose and Staffordshire; the five bedroom and bedtime positions; ۲۰ minutes, ages 6 and up. Twelve footnotes in the same places, both links unchanged. Frontmatter: sourceHash 920dedce58b0347e matches, status machine, title 53 characters, seo title 50, description 153.
+- Language, optional: "پس از ۵ سالگی به بعد، سازمان جهانی بهداشت هیچ مرزی پیدا نکرد" reads as "after age 5" and loses "So". Write: "بنابراین از ۵ سالگی به بعد، سازمان جهانی بهداشت هیچ مرزی پیدا نکرد". The paragraph before the table is the first mention of the AAP: "آکادمی اطفال آمریکا (AAP)" there, as in the glossary. The description drops the keyword "زمان صفحه‌نمایش"; add it if it fits in 160 characters.
+
+### Language fa (language-fa-1, round 2)
+
+- Optional items taken: "بنابراین از ۵ سالگی به بعد" and "آکادمی اطفال آمریکا (AAP)" at the first mention. The diff touches nothing else. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -122,4 +133,6 @@ Checked the diff (ea71fe2): the three optional fixes applied as written ("écran
 | Language es        | pass    | 57b8e1df5d1a0909 | language-es-1   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
 | Language fr        | pass    | b1ed74032e140472 | language-fr-1   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
+| Language fa        | pass    | c1b558f32444c312 | language-fa-1   | 2026-12-11 |
 | Advisor            | pass    | 15ca7c4d485b6e63 | advisor         | 2026-12-11 |
