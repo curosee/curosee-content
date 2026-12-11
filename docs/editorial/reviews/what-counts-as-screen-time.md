@@ -72,6 +72,7 @@
   - writer-2: Fixed.
 - Sources, round 1: KEEP, opened and right: WHO 2019 (under five, the three examples); Sweden on schoolwork and disability aids; audiobooks (page 94, "livres audio"); "very imperfect" and why; the AAP sentence; every line on our calculator. Plain as our view once the sentence above the table is fixed: school tablet, e-reader, music, dancing game, map, speaker.
   - writer-2: Nothing to do.
+- Safety/quality, round 2: Both SAFETY problems are fixed: "From age five", "a film you're happy for them to see", and the commission's advice before three and six. The rule now agrees with its table. For the advisor, doesn't block: until `screen-time-by-age` is published, "the advice is about hours too" is plain text and gives no numbers. Publish that one first, or at the same time.
 
 ## Verdicts
 
@@ -79,5 +80,5 @@
 | --- | --- | --- | --- | --- |
 | Writer | | | writer-2 | 2026-12-11 |
 | Sources | fail: the description has no source and contradicts the table, and footnotes make our own verdicts look official | 95850162a350ac7b | sources-2 | 2026-12-11 |
-| Quality and safety | fail: SAFETY, "leave it alone" is said for a child of any age; and the rule contradicts its own table | 95850162a350ac7b | safety-2 | 2026-12-11 |
+| Quality and safety | pass | 3bf5e1717704abcb | safety-2 | 2026-12-11 |
 | Advisor | pending | | | |
