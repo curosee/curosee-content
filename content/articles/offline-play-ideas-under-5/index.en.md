@@ -77,7 +77,7 @@ You don't need a garden or a big living room to move.
 - **Stairs and corridors:** climbing stairs together or racing to the end of the corridor count as activity.
 - **Kitchen helper:** stirring, pouring and washing vegetables build hand skills.
 
-For older children, our list of [screen-free learning activities](/articles/10-screen-free-educational-apps-kids-will-actually-enjoy) has more ideas, and our article on [screen breaks](/articles/screens-and-childrens-eyes) explains why a little boredom is useful.
+For older children, our article on [what to do when a child is bored](/articles/bored-kids-without-screens) has more ideas, and explains why a little boredom is useful.
 
 ## How do you keep play safe?
 

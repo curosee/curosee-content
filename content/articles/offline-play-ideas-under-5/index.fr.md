@@ -20,7 +20,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: fe99aa98e1855a94
+  sourceHash: 1bb56264869011bf
 draft: true
 draftReason: "Rewritten December 2026 (health and age guidance: WHO 2019 movement guidance, developmental red flags); needs human review of the source and reviewed translations or owner approval of machine translations before publishing"
 aliases:
@@ -78,7 +78,7 @@ Pas besoin de jardin ni de grand salon pour bouger.
 - **Escaliers et couloirs :** monter les escaliers ensemble ou faire la course jusqu'au bout du couloir, c'est de l'activité.
 - **Petit commis en cuisine :** remuer, verser et laver les légumes développent l'habileté des mains.
 
-Pour les plus grands, notre liste d'[activités d'apprentissage sans écran](/articles/10-screen-free-educational-apps-kids-will-actually-enjoy) propose d'autres idées, et notre article sur [les pauses d'écran](/articles/screens-and-childrens-eyes) explique pourquoi un peu d'ennui est utile.
+Pour les plus grands, notre article sur [l'ennui et le jeu](/articles/bored-kids-without-screens) propose d'autres idées et explique pourquoi un peu d'ennui est utile.
 
 ## Comment jouer en sécurité ?
 

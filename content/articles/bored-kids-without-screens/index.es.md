@@ -3,7 +3,7 @@ translationKey: bored-kids-without-screens
 title: ¡Me aburro! Pantallas, aburrimiento y creatividad
 description: El aburrimiento es una pausa, no un problema. Unos minutos sin pantalla suelen llevar a los niños a inventar sus propios juegos. Qué decir y cómo prepararlo.
 date: "2023-12-06"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/children-playing-with-toys.webp
@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 4bcf024067fb1824
+  sourceHash: eccceee449fac7c4
 draft: false
 aliases:
   - /articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage
@@ -90,6 +90,17 @@ Cambia algunos objetos cada par de semanas para que parezca nuevo. Cuenta con al
 
 Cuando tu hijo diga "me aburro", acordad esperar 10 minutos antes de cualquier pantalla. Señala el rincón del "sí" o el bote de ideas y luego da un paso atrás. Muchas familias ven que los niños se ponen con algo en ese tiempo, y a veces se olvidan de la pantalla. Si no, tampoco pasa nada. Con la práctica es más fácil. Para más ideas de tiempo sin pantallas, lee nuestro artículo sobre [las pausas de pantalla en niños en edad escolar](/articles/screens-and-childrens-eyes).
 
+## ¿Qué ideas puedo poner en el bote?
+
+Funcionan mejor las ideas cortas, con cosas que ya tienes en casa. Aquí tienes cuatro para empezar.
+
+| Idea | Edades | Minutos | Qué necesitas |
+|---|---|---|---|
+| **Teatro de sombras:** hacer animales en la pared con las manos y representar una historia | 3-10 | 20 | Linterna o lámpara, una pared |
+| **Dados de cuentos:** dibujar seis imágenes pequeñas, sacar tres e inventar un cuento con ellas | 4-10 | 15 | Papel, lápiz |
+| **Mapa del tesoro:** esconder un objeto pequeño, dibujar el mapa y luego intercambiar los roles | 5-10 | 20-30 | Papel, lápiz, un objeto pequeño |
+| **Entrevista familiar:** hacer a un abuelo o una abuela cinco preguntas sobre su infancia | 6-12 | 20 | Papel, lápiz, un familiar |
+
 ## Prueba esto sin pantallas
 
 **Haced juntos un bote de ideas** (20 minutos, de 4 a 12 años, necesitas un tarro o una caja, papel y un bolígrafo)
@@ -99,7 +110,7 @@ Cuando tu hijo diga "me aburro", acordad esperar 10 minutos antes de cualquier p
 3. Doblad los papeles y metedlos en el bote.
 4. La próxima vez que alguien se aburra, saca un papel. Puede cambiarlo una vez.
 
-Imprimible: pronto habrá entre los imprimibles de CuroSee papeles para el bote de ideas de los días de lluvia. Mientras tanto, unos papeles escritos a mano sirven igual de bien hoy.
+Imprimible: nuestro [buscador de actividades](/printables/activities) sugiere ideas según la edad y el tiempo, con tarjetas que puedes imprimir y meter en el bote. Los papeles escritos a mano sirven igual de bien.
 
 [^1]: Mann S, Cadman R (2014). Does Being Bored Make Us More Creative? *Creativity Research Journal*, 26(2), 165-173. https://doi.org/10.1080/10400419.2014.901073
 [^2]: Yogman M, Garner A, Hutchinson J, Hirsh-Pasek K, Golinkoff RM; AAP Committee on Psychosocial Aspects of Child and Family Health; Council on Communications and Media (2018). The Power of Play: A Pediatric Role in Enhancing Development in Young Children. *Pediatrics*, 142(3), e20182058. https://doi.org/10.1542/peds.2018-2058

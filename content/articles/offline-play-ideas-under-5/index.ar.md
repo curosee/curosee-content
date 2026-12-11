@@ -18,7 +18,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: fe99aa98e1855a94
+  sourceHash: 1bb56264869011bf
 draft: true
 draftReason: "Rewritten December 2026 (health and age guidance: WHO 2019 movement guidance, developmental red flags); needs human review of the source and reviewed translations or owner approval of machine translations before publishing"
 aliases:
@@ -76,7 +76,7 @@ legacy:
 - **الدرج والممرات:** صعود الدرج معًا أو التسابق حتى آخر الممر يُحتسب نشاطًا.
 - **مساعد في المطبخ:** التحريك والسكب وغسل الخضار تنمّي مهارات اليدين.
 
-للأطفال الأكبر سنًّا، تضمّ قائمتنا عن [أنشطة التعلّم بلا شاشات](/articles/10-screen-free-educational-apps-kids-will-actually-enjoy) أفكارًا أخرى، ويشرح مقالنا عن [فترات الاستراحة من الشاشات](/articles/screens-and-childrens-eyes) لماذا يفيد قليل من الملل.
+للأطفال الأكبر سنًّا، يقدّم مقالنا عن [الملل واللعب](/articles/bored-kids-without-screens) أفكارًا أخرى، ويشرح لماذا يفيد قليل من الملل.
 
 ## كيف نحافظ على سلامة اللعب؟
 

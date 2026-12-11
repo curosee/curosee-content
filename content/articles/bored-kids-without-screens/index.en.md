@@ -3,7 +3,7 @@ translationKey: bored-kids-without-screens
 title: I'm bored! Screens, boredom and creativity
 description: Boredom is a pause, not a problem. A few minutes without a screen often lead children to invent their own play. Here is what to say and how to set it up.
 date: "2023-12-06"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/children-playing-with-toys.webp
@@ -89,6 +89,17 @@ Rotate a few items every couple of weeks, so it feels new. Expect some mess; tid
 
 When your child says "I'm bored", agree to wait 10 minutes before any screen. Point to the "yes" corner or the boredom jar, then step back. Many families find that children settle into something within that time, and sometimes the screen is forgotten. If not, that's fine too. It gets easier with practice. For more ideas for screen-free time, see our article on [screen breaks for school-age children](/articles/screens-and-childrens-eyes).
 
+## What ideas can go in the boredom jar?
+
+Short ideas with things you already have work best. Here are four to start with.
+
+| Idea | Ages | Minutes | What you need |
+|---|---|---|---|
+| **Shadow puppets:** make animals on a wall with your hands and act out a story | 3-10 | 20 | Flashlight or lamp, a wall |
+| **Story dice:** draw six small pictures, pick three and make up a story with them | 4-10 | 15 | Paper, pencil |
+| **Treasure map:** hide a small object, draw the map, then swap roles | 5-10 | 20-30 | Paper, pencil, a small object |
+| **Family interview:** ask a grandparent five questions about their childhood | 6-12 | 20 | Paper, pencil, a relative |
+
 ## Try this offline
 
 **Make a boredom jar together** (20 minutes, ages 4 to 12, you need a jar or box, paper and a pen)
@@ -98,7 +109,7 @@ When your child says "I'm bored", agree to wait 10 minutes before any screen. Po
 3. Fold the slips and put them in the jar.
 4. Next time someone is bored, they pick a slip. They can swap once.
 
-Printable: boredom-jar slips for rainy days will soon be in CuroSee's printables. Handwritten slips work just as well today.
+Printable: our [activity finder](/printables/activities) suggests ideas by age and time, with cards you can print and add to the jar. Handwritten slips work just as well.
 
 [^1]: Mann S, Cadman R (2014). Does Being Bored Make Us More Creative? *Creativity Research Journal*, 26(2), 165-173. https://doi.org/10.1080/10400419.2014.901073
 [^2]: Yogman M, Garner A, Hutchinson J, Hirsh-Pasek K, Golinkoff RM; AAP Committee on Psychosocial Aspects of Child and Family Health; Council on Communications and Media (2018). The Power of Play: A Pediatric Role in Enhancing Development in Young Children. *Pediatrics*, 142(3), e20182058. https://doi.org/10.1542/peds.2018-2058

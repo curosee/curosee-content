@@ -1786,22 +1786,22 @@
     {
       "scope": "cms-host",
       "from": "/articles/screen-time-alternatives/10-screen-free-educational-apps-kids-will-actually-enjoy/",
-      "to": "https://curosee.com/en/articles/10-screen-free-educational-apps-kids-will-actually-enjoy",
+      "to": "https://curosee.com/en/articles/bored-kids-without-screens",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "10-screen-free-educational-apps-kids-will-actually-enjoy"
+        "key": "bored-kids-without-screens"
       },
       "source": "wp-permalink"
     },
     {
       "scope": "app",
       "from": "/articles/screen-time-alternatives/10-screen-free-educational-apps-kids-will-actually-enjoy",
-      "to": "/articles/10-screen-free-educational-apps-kids-will-actually-enjoy",
+      "to": "/articles/bored-kids-without-screens",
       "status": 301,
       "target": {
         "collection": "articles",
-        "key": "10-screen-free-educational-apps-kids-will-actually-enjoy"
+        "key": "bored-kids-without-screens"
       },
       "source": "wp-permalink"
     },
@@ -2933,6 +2933,17 @@
       "target": {
         "collection": "articles",
         "key": "parents-phone-habits"
+      },
+      "source": "editorial-merge"
+    },
+    {
+      "scope": "app",
+      "from": "/articles/10-screen-free-educational-apps-kids-will-actually-enjoy",
+      "to": "/articles/bored-kids-without-screens",
+      "status": 301,
+      "target": {
+        "collection": "articles",
+        "key": "bored-kids-without-screens"
       },
       "source": "editorial-merge"
     }

@@ -3,7 +3,7 @@ translationKey: bored-kids-without-screens
 title: "\"أنا أشعر بالملل!\" الشاشات والملل والإبداع"
 description: الملل استراحة لا مشكلة. دقائق قليلة بلا شاشة كثيرًا ما تدفع الأطفال إلى ابتكار ألعابهم بأنفسهم. إليكم ما تقولونه وكيف تهيّئون المكان.
 date: "2023-12-06"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/children-playing-with-toys.webp
@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 4bcf024067fb1824
+  sourceHash: eccceee449fac7c4
 draft: false
 aliases:
   - /articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage
@@ -90,6 +90,17 @@ legacy:
 
 حين يقول طفلكم "أنا أشعر بالملل"، اتفقوا على الانتظار 10 دقائق قبل أي شاشة. أشيروا إلى ركن "نعم" أو برطمان الأفكار، ثم تنحّوا جانبًا. تلاحظ كثير من الأسر أن الأطفال ينشغلون بشيء خلال هذا الوقت، وأحيانًا تُنسى الشاشة. وإن لم يحدث ذلك، فلا بأس أيضًا. يصبح الأمر أسهل مع التكرار. لمزيد من الأفكار لأوقات بلا شاشات، اقرؤوا مقالنا عن [استراحات الشاشة للأطفال في سنّ المدرسة](/articles/screens-and-childrens-eyes).
 
+## ما الأفكار التي نضعها في برطمان الأفكار؟
+
+أفضل الأفكار هي القصيرة التي تكفيها أشياء موجودة لديكم. إليكم أربع أفكار للبداية.
+
+| الفكرة | الأعمار | الدقائق | ما تحتاجونه |
+|---|---|---|---|
+| **مسرح الظل:** صنع حيوانات باليدين على الجدار وتمثيل حكاية | 3-10 | 20 | مصباح، جدار |
+| **نرد الحكايات:** رسم ست صور صغيرة، وسحب ثلاث منها، وتأليف حكاية تجمعها | 4-10 | 15 | ورق، قلم |
+| **خريطة الكنز:** إخفاء غرض صغير، ورسم خريطة للوصول إليه، ثم تبادل الأدوار | 5-10 | 20-30 | ورق، قلم، غرض صغير |
+| **مقابلة عائلية:** طرح خمسة أسئلة على الجد أو الجدة عن طفولتهما | 6-12 | 20 | ورق، قلم، أحد الأقارب |
+
 ## جرّبوا هذا بعيدًا عن الشاشات
 
 **اصنعوا معًا برطمان الأفكار** (20 دقيقة، من 4 إلى 12 سنة، تحتاجون إلى برطمان أو علبة وورق وقلم)
@@ -99,7 +110,7 @@ legacy:
 3. اطووا القصاصات وضعوها في البرطمان.
 4. في المرة القادمة التي يشعر فيها أحد بالملل، يسحب قصاصة. ويمكنه تبديلها مرة واحدة.
 
-ورقة للطباعة: ستتوفّر قريبًا ضمن أوراق الطباعة في CuroSee قصاصات لبرطمان الأفكار في الأيام الممطرة. وتفي قصاصات مكتوبة باليد بالغرض اليوم.
+ورقة للطباعة: تقترح [أداة البحث عن نشاط](/printables/activities) لدينا أفكارًا بحسب العمر والوقت المتاح، مع بطاقات يمكنكم طباعتها وإضافتها إلى البرطمان. والقصاصات المكتوبة باليد تفي بالغرض أيضًا.
 
 [^1]: Mann S, Cadman R (2014). Does Being Bored Make Us More Creative? *Creativity Research Journal*, 26(2), 165-173. https://doi.org/10.1080/10400419.2014.901073
 [^2]: Yogman M, Garner A, Hutchinson J, Hirsh-Pasek K, Golinkoff RM; AAP Committee on Psychosocial Aspects of Child and Family Health; Council on Communications and Media (2018). The Power of Play: A Pediatric Role in Enhancing Development in Young Children. *Pediatrics*, 142(3), e20182058. https://doi.org/10.1542/peds.2018-2058

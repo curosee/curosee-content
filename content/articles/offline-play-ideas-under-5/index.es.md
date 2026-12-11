@@ -20,7 +20,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: fe99aa98e1855a94
+  sourceHash: 1bb56264869011bf
 draft: true
 draftReason: "Rewritten December 2026 (health and age guidance: WHO 2019 movement guidance, developmental red flags); needs human review of the source and reviewed translations or owner approval of machine translations before publishing"
 aliases:
@@ -78,7 +78,7 @@ No necesitas jardín ni un salón grande para moverte.
 - **Escaleras y pasillos:** subir escaleras juntos o echar una carrera hasta el final del pasillo cuenta como actividad.
 - **Ayudante de cocina:** remover, verter y lavar verduras desarrolla la habilidad de las manos.
 
-Para los niños mayores, nuestra lista de [actividades para aprender sin pantallas](/articles/10-screen-free-educational-apps-kids-will-actually-enjoy) tiene más ideas, y nuestro artículo sobre [las pausas de pantallas](/articles/screens-and-childrens-eyes) explica por qué un poco de aburrimiento es útil.
+Para los niños mayores, nuestro artículo sobre [el aburrimiento y el juego](/articles/bored-kids-without-screens) tiene más ideas y explica por qué un poco de aburrimiento es útil.
 
 ## ¿Cómo jugar de forma segura?
 

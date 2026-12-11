@@ -3,7 +3,7 @@ translationKey: bored-kids-without-screens
 title: "«\_Je m'ennuie\_!\_» Écrans, ennui et créativité"
 description: L'ennui est une pause, pas un problème. Quelques minutes sans écran poussent souvent l'enfant à inventer ses propres jeux. Quoi dire et comment s'organiser.
 date: "2023-12-06"
-updated: "2026-12-10"
+updated: "2026-12-11"
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/children-playing-with-toys.webp
@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 4bcf024067fb1824
+  sourceHash: eccceee449fac7c4
 draft: false
 aliases:
   - /articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage
@@ -90,6 +90,17 @@ Changez quelques objets toutes les deux semaines environ, pour que le coin parai
 
 Quand votre enfant dit « Je m'ennuie », convenez d'attendre 10 minutes avant tout écran. Montrez-lui le coin « oui » ou le bocal à idées, puis prenez du recul. Beaucoup de familles constatent que les enfants se lancent dans quelque chose pendant ce temps, et parfois l'écran est oublié. Sinon, ce n'est pas grave non plus. Cela devient plus facile avec l'habitude. Pour d'autres idées de moments sans écran, lisez notre article sur [les pauses d'écran chez les enfants d'âge scolaire](/articles/screens-and-childrens-eyes).
 
+## Quelles idées mettre dans le bocal ?
+
+Le plus simple : des idées courtes, avec ce que vous avez déjà à la maison. En voici quatre pour commencer.
+
+| Idée | Âge | Minutes | Matériel |
+|---|---|---|---|
+| **Théâtre d'ombres :** faire des animaux sur un mur avec les mains et jouer une histoire | 3-10 | 20 | Une lampe, un mur |
+| **Dés à histoires :** dessiner six petites images, en piocher trois et inventer une histoire avec | 4-10 | 15 | Papier, crayon |
+| **Carte au trésor :** cacher un petit objet, dessiner la carte, puis échanger les rôles | 5-10 | 20-30 | Papier, crayon, un petit objet |
+| **Interview de famille :** poser à un grand-parent cinq questions sur son enfance | 6-12 | 20 | Papier, crayon, un proche |
+
 ## À essayer hors écran
 
 **Fabriquer ensemble un bocal à idées** (20 minutes, de 4 à 12 ans, il vous faut un bocal ou une boîte, du papier et un stylo)
@@ -99,7 +110,7 @@ Quand votre enfant dit « Je m'ennuie », convenez d'attendre 10 minutes avant
 3. Pliez les papiers et mettez-les dans le bocal.
 4. La prochaine fois que quelqu'un s'ennuie, il pioche un papier. Il a le droit d'en changer une fois.
 
-Fiche à imprimer : des papiers pour le bocal à idées des jours de pluie seront bientôt disponibles dans les fiches à imprimer de CuroSee. Des papiers écrits à la main font très bien l'affaire aujourd'hui.
+Fiche à imprimer : notre outil [Trouver une activité hors écran](/printables/activities) propose des idées selon l'âge et le temps disponible, avec des cartes à imprimer et à glisser dans le bocal. Des papiers écrits à la main conviennent tout aussi bien.
 
 [^1]: Mann S, Cadman R (2014). Does Being Bored Make Us More Creative? *Creativity Research Journal*, 26(2), 165-173. https://doi.org/10.1080/10400419.2014.901073
 [^2]: Yogman M, Garner A, Hutchinson J, Hirsh-Pasek K, Golinkoff RM; AAP Committee on Psychosocial Aspects of Child and Family Health; Council on Communications and Media (2018). The Power of Play: A Pediatric Role in Enhancing Development in Young Children. *Pediatrics*, 142(3), e20182058. https://doi.org/10.1542/peds.2018-2058

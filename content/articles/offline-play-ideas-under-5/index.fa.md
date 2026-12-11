@@ -20,7 +20,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: fe99aa98e1855a94
+  sourceHash: 1bb56264869011bf
 draft: true
 draftReason: "Rewritten December 2026 (health and age guidance: WHO 2019 movement guidance, developmental red flags); needs human review of the source and reviewed translations or owner approval of machine translations before publishing"
 aliases:
@@ -78,7 +78,7 @@ legacy:
 - **پله‌ها و راهروها:** با هم از پله بالا رفتن یا مسابقه تا انتهای راهرو هم فعالیت حساب می‌شود.
 - **کمک‌دست آشپزخانه:** هم زدن، ریختن و شستن سبزی مهارت دست‌ها را پرورش می‌دهد.
 
-برای بچه‌های بزرگ‌تر، فهرست ما از [فعالیت‌های یادگیری بدون صفحه‌نمایش](/articles/10-screen-free-educational-apps-kids-will-actually-enjoy) ایده‌های بیشتری دارد و مقالهٔ ما دربارهٔ [استراحت از صفحه‌نمایش](/articles/screens-and-childrens-eyes) توضیح می‌دهد چرا کمی کسالت مفید است.
+برای بچه‌های بزرگ‌تر، مقالهٔ ما دربارهٔ [بی‌حوصلگی و بازی](/articles/bored-kids-without-screens) ایده‌های بیشتری دارد و توضیح می‌دهد چرا کمی بی‌حوصلگی مفید است.
 
 ## چطور بازی را ایمن نگه داریم؟
 
