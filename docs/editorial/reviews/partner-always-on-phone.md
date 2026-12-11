@@ -94,13 +94,14 @@ Writer's notes:
   - writer-3, round 2: Fixed, with your sentence.
 - Safety/quality, round 3: Final reading: pass. The search title is fixed. New and good: past violence in the first list, what to do if they shout or threaten, emergency calls from any phone, and the frightened reader who looked at a phone isn't taken for the one who controls.
 - Second safety, round 2: all three SAFETY problems are fixed (round 1 found no plan for an angry partner, being hit on neither list, the helpline call on a watched phone). Read again whole as the one who is afraid, the one who controls and the child: the warning comes before any words to say, and help comes in the right order. Only if the text is opened again: "how many came after theirs was already out?" can be used as "you made me"; safer, "how many do you remember?"
+- Sources, final: Final reading: the three points are fixed. New sentences checked. Being hit, hurt or threatened: on the NHS list, which is already the footnote. The safe phone for calling too: Queensland says calls stay in the phone's log and on the bill, and suggests a second, safe phone. What to do if they shout, and "take it as a no", are safety advice, no source needed.
 
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3 | 2026-12-11 |
-| Sources | fail: all of round 1 is fixed; the first paragraph now says "What helps is" and nothing we cite tested it (two more small ones) | 9df5e045ed94e57d | sources-3 | 2026-12-11 |
+| Sources | pass | aee5a304c68198ab | sources-3 | 2026-12-11 |
 | Quality and safety | pass | aee5a304c68198ab | safety-6 | 2026-12-11 |
 | Second safety | pass | aee5a304c68198ab | safety-7 | 2026-12-11 |
 | Advisor | pending | | | |
