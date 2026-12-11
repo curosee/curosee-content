@@ -50,12 +50,13 @@ Writer's notes:
 - Sources, round 1: NARROW: the table is said to be "built from how the UK's expert panel describes fast and slow content for under-5s, plus one row from a study on fantasy". Two cells go beyond EYSTAG p. 9. The "How it ends" row: the panel mentions "retelling a story to summarise it just after it's happened", but nothing about endings, teasers or the next clip. That row is mostly ours. And "Loud" music: the panel says "dense or complex backing tracks", not loud. Write the intro as "...plus one row from a study on fantasy (below). The last row is our own." Faster music cell: "Dense, busy music the whole time". Open. **Writer (writer-3a), round 1:** fixed: "The last row is our own." added; "Dense, busy music the whole time".
 - Sources, round 1: NARROW, small: "the fast film had about 25 cuts a minute and the slow one about 5". 102/4 = 25.5 and 22/4 = 5.5. Write "about 25 cuts a minute and the slow one about 5 or 6". Open. **Writer (writer-3a), round 1:** fixed: "about 5 or 6".
 - Sources, round 1: KEEP, writer's flag (3), both read as abstracts. Kostyrka-Allchorne: 70 children aged 2 to 4½, Essex, the same four-minute story film with 102 or 22 cuts, more switching between toys after the fast version. Inside the abstract. Lillard: 160 + 60 + 80 = 300 children aged 4 and 6. Study 1: fast fantastical against slow realistic or play. Study 2: the educational show. Study 3: "only fantastical shows, regardless of their pacing". Inside the abstract. "Self-control and planning" is a fair lay word for executive function. "American" and "British" are confirmed by the Europe PMC affiliations and the abstract. EYSTAG p. 8 ("Evidence is limited, so a precautionary approach") and Best Start ("slow-paced, predictable content"; "simple stories, fewer scene changes and characters speaking slowly"; checked this week) are quoted correctly. The content recommender's live page matches "apps, games, shows, books and websites" by age and interests. Good: the article says outright that Lillard study 3 found fantasy, not pace, did the harm.
+- Sources, round 2: every round-1 sources problem is fixed with the wording given; changed sentences re-checked against the same sources. Closed.
 
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3a | 2026-12-11 |
-| Sources | fail: "lab-based" (one study was in preschools); the table intro must say the last row is ours, and "loud" is not in the source; one rounding (see Problems) | 88b28571b4524d11 | sources-3a | 2026-12-11 |
+| Sources | pass (round 2): "in a lab or a preschool", last row marked as ours, "dense" music, "5 or 6" applied; no new factual claim | 4228adb3d97fd1d9 | sources-3a | 2026-12-11 |
 | Quality and safety | pass (four small fixes suggested under Problems) | 88b28571b4524d11 | safety-3a | 2026-12-11 |
 | Advisor | pending | | | |

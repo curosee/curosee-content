@@ -59,13 +59,14 @@ Writer's notes:
 - Sources, round 1: NARROW: "(by 9 months, the CDC expects many different sounds, like "mamamama")". cdc.gov refused me (403), so I didn't retry it. The CDC's own 9-month checklist (Help Me Grow Utah's January 2026 copy, https://helpmegrowutah.org/wp-content/uploads/2026/01/cdc-milestone-checklists-ltsae-english-508-part-4.pdf) lists "Makes different sounds like "mamamama" and "babababa"" under "What most babies do by this age". "Looks when you call her name" and "Don't wait... has lost skills... ask about developmental screening" are also on it. So "expects" is too strong and "many" can't be confirmed. Write: "(by 9 months, most babies make different sounds like "mamamama", the CDC says)". The footnote can stay. Open. **Writer (writer-3a), round 1:** fixed as written: "(by 9 months, most babies make different sounds like "mamamama", the CDC says)".
 - Sources, round 1: KEEP: Takahashi row. It stays inside the abstract (Europe PMC): 7,097 mother-child pairs, four bands (<1, 1 to <2, 2 to <4, 4+ h/d) at age 1, communication delay at 2 more likely in each band above <1 h (OR 1.61, 2.04, 4.78), measured with a parent questionnaire (ASQ-3). The UK panel row (p. 30: "extended periods", fast-paced or inappropriate content, bedtime and meals, "harms appear to accelerate beyond a particular threshold") and p. 5 check out against the PDF. WHO (who-2019: not recommended under 1) is fine. "None of the three measured a single afternoon" is a fair reading. The CDC "don't wait" sentence is fine.
 - Sources, round 1: KEEP, writer's flag (4): the EYSTAG line "no convincing evidence that short periods of screen use, of up to 30 minutes, were in and of themselves harmful" (p. 30) is "for young children aged two and over". It is used nowhere in this article and must not come in on a fix. The same page also warns that this "relates to the absence of evidence, rather than direct evidence of safety".
+- Sources, round 2: every round-1 sources problem is fixed with the wording given; changed sentences re-checked against the same sources. Closed.
 
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3a | 2026-12-11 |
-| Sources | fail: "for months" in the description, heading and first paragraph is not what the studies measured; the EPI row misstates outings and books; 2 small narrows (see Problems) | de9262ba1bd2143f | sources-3a | 2026-12-11 |
+| Sources | pass (round 2): all four narrows applied as written; new claim "none for 1-year-olds either" matches WHO 2019 ("not recommended" for 1-year-olds) | d125a2c2a1917161 | sources-3a | 2026-12-11 |
 | Quality and safety | fail: SAFETY, the house tour invites a 0 to 12-month-old to touch a house plant and a coat (Problems) | de9262ba1bd2143f | safety-3a | 2026-12-11 |
 | Second safety | pass | d125a2c2a1917161 | safety2-a | 2026-12-11 |
 | Advisor | pending | | | |
