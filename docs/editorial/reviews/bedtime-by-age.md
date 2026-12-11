@@ -42,11 +42,20 @@ Writer's notes:
 
 ## Problems
 
+- Safety/quality, round 1: The chart: all 48 times recomputed from the hours in the record, all right. The nap rule (an hour's nap, an hour later) is right too. Nothing on this page is dangerous.
+- Safety/quality, round 1: Quality, the biggest: where do I start? Three times the page says in the middle ("We'd start in the middle: 8.30", "where we'd begin", "start in the middle" in the description). Then "note when your child really falls asleep. Start there, even if it's 10.30". A parent who obeys the bold puts a 10.30 sleeper to bed at 8.30, for two hours of fighting. The bold is where you are going. Write "We'd aim for the middle" in all three, and end the first paragraph with tonight, since at 9.15 the 8.30 is gone: "Get there fifteen minutes at a time."
+- Safety/quality, round 1: Quality: does the bold suit each age? In the middle of a group, yes. At its edges, no. Up at 7, the four-year-old (7.30) goes to bed an hour before the toddler (8.30): every parent of two will think it is a mistake. A fifth birthday to a sixth gains an hour; a twelve-year-old at 8.30 becomes 10.00 at thirteen. Put the assumption in the column heads, "1 to 2 years, with a 2-hour nap" and "3 to 5 years, no nap", and add under the table: "Just moved up a column? Look towards the earlier times. About to move on? The later ones." (our view; say so).
+- Safety/quality, round 1: Quality, the late dinner: "let them come back to the table for the fruit". Dinner is at nine, the bold said 8.30: the child comes back when they should be asleep. And a family up at 9 in August finds no row. Write: "Up later than 7.30? Every half hour in the morning is half an hour at night." Fruit: "Feed the children at seven; the fruit at your table is tomorrow's breakfast" or cut. "you may not know a single child who is in bed at 7.30" speaks for three countries with a survey of none of them: "where dinner is at nine, 7.30 can sound like a joke".
+- Safety/quality, round 1: SAFETY, small: "Dragged out of bed, or asleep in the car? Try fifteen minutes earlier." A child who stops breathing at night is dragged out of bed too, however early the lamp goes off. Add: "Plenty of hours and still exhausted? See When to get help." There, add the teenager, who is in the chart: "or if your teenager sleeps badly and has seemed low for weeks." Open.
+- Safety/quality, round 1: Quality: babies. A parent of a ten-month-old searches "by age" too. One line under the hours: "Under one, there is no chart: naps and night feeds decide."
+- Safety/quality, round 1: Quality, tics: the lightest of the four. "The chart says when. For what to do with the tablet, see" reads like a leaflet: "Still a tablet in the way? See ...". Title is 69 characters, but the search title does the work. The table is our one thing nobody else has: read down, it answers tonight. Check it at phone width, five columns is the limit.
+- Safety/quality, round 1: Quality, keep: cartwheels at 9.15, the sharks, "still good company at four in the afternoon", and "The backwards evening", which teaches the same counting-back as the chart: the best offline step of the four. Nothing repeats `screen-time-before-bed`. The next writer: `bedtime-routine-chart` must not reuse it.
+
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
 | --- | --- | --- | --- | --- |
 | Writer | written | | writer-3 | 2026-12-11 |
 | Sources | pending | | | |
-| Quality and safety | pending | | | |
+| Quality and safety | fail: not for danger; two different instructions on where to start, and the bold time misfits children at the edge of an age group | 00816a54079b93b1 | safety-6 | 2026-12-11 |
 | Advisor | pending | | | |
