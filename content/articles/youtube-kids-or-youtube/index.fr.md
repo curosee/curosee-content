@@ -43,7 +43,7 @@ Dites-le en une phrase : « À 7 ans, c'est YouTube Kids. On regardera le vrai
 2. **Choisissez « Enfants plus âgés ».** Google le décrit comme proposant des contenus « généralement adaptés aux spectateurs âgés de 9 ans et plus ». Il peut contenir un langage un peu grossier et de la violence de dessin animé.[^2]
 3. **Connectez votre enfant avec ce compte** sur la tablette, puis déconnectez le vôtre. Votre propre compte n'a aucune de ces limites.
 
-Google propose les comptes supervisés aux enfants « de moins de 13 ans (ou n'ayant pas encore atteint l'âge autorisé dans votre pays ou région) ». Ensuite, un enfant qui gère son propre compte ne peut plus être supervisé avec ces contrôles. De 13 à 17 ans, Google propose à la place un compte ado supervisé : vous devez être d'accord tous les deux pour l'associer, et chacun de vous peut le désactiver.[^3][^9]
+Google propose les comptes supervisés aux enfants de moins de 13 ans, ou qui n'ont pas encore atteint l'âge autorisé dans leur pays ou leur région. Ensuite, un enfant qui gère son propre compte ne peut plus être supervisé avec ces contrôles. De 13 à 17 ans, Google propose à la place un compte ado supervisé : vous devez être d'accord tous les deux pour l'associer, et chacun de vous peut le désactiver.[^3][^9]
 
 ## Quand le verrou ne suffit pas
 
@@ -60,12 +60,12 @@ Google propose les comptes supervisés aux enfants « de moins de 13 ans (ou n'
 2. Toute la semaine, votre enfant choisit librement sur cette étagère, et seulement sur celle-là.
 3. Le dimanche, remplacez un objet, choisi ensemble.
 
-[^1]: YouTube Kids Help. Parental controls for YouTube Kids profiles (content settings; page read on 11 December 2026). https://support.google.com/youtubekids/answer/6172308?hl=en
-[^2]: YouTube Help. Choose content settings for supervised kid accounts on YouTube (page read on 11 December 2026). https://support.google.com/youtube/answer/10315823?hl=en
-[^3]: YouTube Kids Help. Understand YouTube & YouTube Kids options for your child (page read on 11 December 2026). https://support.google.com/youtubekids/answer/10495678
-[^4]: YouTube Kids Help. Set a custom passcode on YouTube Kids (page read on 11 December 2026). https://support.google.com/youtubekids/answer/6292172?hl=en
-[^5]: YouTube Help. Set up supervised kid accounts (page read on 11 December 2026). https://support.google.com/youtube/answer/10314074
-[^6]: YouTube Kids Help. Content policies for YouTube Kids (page read on 11 December 2026). https://support.google.com/youtubekids/answer/10938174?hl=en
-[^7]: YouTube Help. YouTube access restrictions for users under 16 in Australia (page read on 11 December 2026). https://support.google.com/youtube/answer/16758081
-[^8]: Google Australia. What's changing for under 16s and parents on YouTube in Australia (page read on 11 December 2026). https://blog.google/intl/en-au/products/whats-changing-on-youtube-in-australia/
-[^9]: YouTube Help. Supervised teen account (page read on 11 December 2026). https://support.google.com/youtube/answer/15253498?hl=en
+[^1]: YouTube Kids Help. Parental controls for YouTube Kids profiles (paramètres de contenu ; page consultée le 11 décembre 2026). https://support.google.com/youtubekids/answer/6172308?hl=en
+[^2]: YouTube Help. Choose content settings for supervised kid accounts on YouTube (page consultée le 11 décembre 2026). https://support.google.com/youtube/answer/10315823?hl=en
+[^3]: YouTube Kids Help. Understand YouTube & YouTube Kids options for your child (page consultée le 11 décembre 2026). https://support.google.com/youtubekids/answer/10495678
+[^4]: YouTube Kids Help. Set a custom passcode on YouTube Kids (page consultée le 11 décembre 2026). https://support.google.com/youtubekids/answer/6292172?hl=en
+[^5]: YouTube Help. Set up supervised kid accounts (page consultée le 11 décembre 2026). https://support.google.com/youtube/answer/10314074
+[^6]: YouTube Kids Help. Content policies for YouTube Kids (page consultée le 11 décembre 2026). https://support.google.com/youtubekids/answer/10938174?hl=en
+[^7]: YouTube Help. YouTube access restrictions for users under 16 in Australia (page consultée le 11 décembre 2026). https://support.google.com/youtube/answer/16758081
+[^8]: Google Australia. What's changing for under 16s and parents on YouTube in Australia (page consultée le 11 décembre 2026). https://blog.google/intl/en-au/products/whats-changing-on-youtube-in-australia/
+[^9]: YouTube Help. Supervised teen account (page consultée le 11 décembre 2026). https://support.google.com/youtube/answer/15253498?hl=en

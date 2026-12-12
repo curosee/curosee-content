@@ -106,6 +106,8 @@ Compared with `index.en.md`, and each Google quote with Google's Spanish help pa
 
 - Language es, round 2 (language-es-8): pass. All five quote corrections applied word for word (Niños mayores, edad estipulada, no revisamos manualmente, Australia as reported speech, «ver los vídeos...»); nothing else changed.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: Google quotes checked against the French help pages (kept); the supervised-account age line, which differed, is now reported speech (rule 7); footnote dates, 'consulté le' and glosses in French.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
