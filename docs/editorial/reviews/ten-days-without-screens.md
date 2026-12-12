@@ -77,6 +77,8 @@ Writer, follow-ups (2026-12-11), editor-f: checked the round 1 SOURCES narrowing
 
 Writer, follow-ups (2026-12-12), editor-en-f2: "A 10-year-old in the French challenge said the same." overstated the source. Reopened the PDF of _La Santé en action_ 474, p. 34 (https://www.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006829.pdf, one page, printed page 34): right after a 7-year-old boy ("J'ai adoré parler avec mes parents et faire des activités"), "L'expérience n'est pas toujours facile : « Parfois, je ne savais pas quoi faire », explique un autre, âgé de 10 ans." That is "sometimes I didn't know what to do", not "there's nothing to do". Now: "A 10-year-old in the French challenge said something similar.[^2]", with a new footnote 2 pointing at the PDF, p. 34; footnote 1 unchanged for the other claims. Nothing else changed. New en Text c076f2b10aa40ab9; Sources, Quality and safety and Advisor need to re-pass, and the translations need the same change.
 
+Sources re-check (sources-f2, 2026-12-12, Text c076f2b10aa40ab9): PDF spf00006829.pdf reopened (one page, printed page 34; metadata "La Santé en action n° 474"; "Eneko Jorajuria", "Un défi pour déconnecter les enfants"): « Parfois, je ne savais pas quoi faire », explique un autre, âgé de 10 ans, so "said something similar" holds; footnote 2's author, title, issue, page and URL match; footnotes are numbered by first appearance ([^1] in "Before day one", [^2] later); footnote 1 still supports the shared-challenge line ("Ce cadre partagé facilite une régulation de l'usage, difficile à réaliser seul") and every figure (2018, 682, 8½, 72%, 41%, strongly encouraged held longer, 61%), and its URL answers 200. Not blocking: [^1] and [^2] cite the same article in two styles ("474, 34" and "474, p. 34"); reusing [^1] would do. Pass.
+
 ### Language es (language-es-10, round 1)
 
 Checked against the source (unchanged on origin/main; sourceHash 348bd767580e4b20). Figures (2018, 682 pupils, 8 años y medio, 72 %, 41 %, 61 %) and the footnote match. The panic bullet is complete: phone back tonight, stay with them, ask, not in trouble, then the help link. The anchor #cuándo-pedir-ayuda matches the github-slugger id of "## Cuándo pedir ayuda" in family-digital-detox-plan (checked with github-slugger). Button labels match messages/es.json (Empezar un reto, Nuestra propia regla, ¿Cuántos días?, Otro, Lo que acordamos). «écrans de loisirs» is the French organisers' term, glossed by "pantallas de ocio". "Siéntense", "Elijan", "lean" are ustedes for things done together. No vosotros forms.
@@ -133,7 +135,7 @@ None.
 | Check              | Verdict | Text             | By               | Date       |
 | ------------------ | ------- | ---------------- | ---------------- | ---------- |
 | Writer             | written | c076f2b10aa40ab9 | editor-en-f2     | 2026-12-12 |
-| Sources            | pass    | a7124aac1eff0e3e | sources-l        | 2026-12-11 |
+| Sources            | pass    | c076f2b10aa40ab9 | sources-f2       | 2026-12-12 |
 | Quality and safety | pass    | a7124aac1eff0e3e | safety-l         | 2026-12-11 |
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
 | Language es        | pass    | dc18c27ef7065d82 | language-es-10   | 2026-12-11 |
