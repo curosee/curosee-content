@@ -110,6 +110,7 @@ Optional:
 - Swaps, accepted: jar → «قوطی» (a tin or box, which keeps the advice "safer than glass"); Saturday → «جمعه» (the Iranian weekend, scene detail); "make a den" → «با پتو کلبه بساز» (how a den is made, no new fact).
 - Optional: «قوطی جای بلند می‌رود» → «قوطی را جایی بلند بگذارید».
 - Optional: "played longer with each toy" → «با هر کدام مدت طولانی‌تری … بازی کردند» (now «بیشتر», which can read as "more often").
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: activity finder link text = site title.
 
 ## Verdicts
 
