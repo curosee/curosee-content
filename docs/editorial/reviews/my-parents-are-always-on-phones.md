@@ -99,12 +99,25 @@ Second safety (safety2-a), round 1, on Text 52f31b2e80ca33a6: read three ways (t
 
 Sources review, round 2 (sources-n, 2026-12-11, on Text 52f31b2e80ca33a6): the Croatia narrow applied word for word; "So your parents may already know" is gone and footnote 1 still covers both Pew figures. The other changes (opening, step 3, heading, "tell another one") add no claim. Nothing open on sources.
 
+### Language ar (language-ar-11, round 1)
+
+None.
+
+Checked: addressed to one teen throughout (singular «أنت»); «هل تفكّر في قتل نفسك؟», "That question is there to help you, and you can answer honestly" and "If the first adult doesn't listen, tell another one" all kept. The help paragraph is complete: nobody makes sure you eat, often left alone for a long time, someone hurts or frightens you, a grown-up drinks («يشرب الكحول») or shouts in a way that scares you, "Tell an adult you trust today" with the full list (teacher, school counsellor or nurse, doctor, friend's parent, someone in your family you feel safe with). "When nothing changes" keeps both lists (teacher, school counsellor or nurse, grandparent, aunt or uncle, friend's parent, doctor) and the line on a parent who seems very sad, scared or not like themselves. Both help-wording sentences word for word. Pew 1453 aged 13 to 17, "almost half" twice; Croatia 10 to 15, two years, 284 at the start, "a link, not proof"; offline step 10 and 20 minutes, ages 11 to 17. «الهاتف جانبًا، الآن!» for "Put it down!" as ruled; link «خطة الإعلام العائلية»; course «كلمات تفتح الأبواب». Footnotes: titles in English, dates, "Survey of ..." and «(كندا)» in Arabic. Headings as in the glossary. Title 45 characters, description 135, sourceHash 0749998c678ccf69 = source Hash, status machine.
+
+Optional (wording, not a fail):
+
+1. Step 3: "before you look at your phone" became «قبل النظر إلى الهاتف» (whose phone is unclear). Closer: «حين أعود إلى البيت، هل يمكن أن نتحدّث قبل أن تنظر إلى هاتفك؟ وسأضع هاتفي جانبًا أنا أيضًا.»
+2. Offline step 4: "ask them to pick another time" became «فاطلب اختيار موعد آخر» (who picks is lost). Closer: «وإن لم يكن الوقت مناسبًا، فاطلب منهم أن يختاروا موعدًا آخر.»
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             |         | 52f31b2e80ca33a6 | writer-5n | 2026-12-11 |
-| Sources            | pass    | 52f31b2e80ca33a6 | sources-n | 2026-12-11 |
-| Quality and safety | pass    | 52f31b2e80ca33a6 | safety-n  | 2026-12-11 |
-| Second safety      | pass    | 52f31b2e80ca33a6 | safety2-a | 2026-12-11 |
-| Advisor            | pass    | 52f31b2e80ca33a6 | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By               | Date       |
+| ------------------ | ------- | ---------------- | ---------------- | ---------- |
+| Writer             |         | 52f31b2e80ca33a6 | writer-5n        | 2026-12-11 |
+| Sources            | pass    | 52f31b2e80ca33a6 | sources-n        | 2026-12-11 |
+| Quality and safety | pass    | 52f31b2e80ca33a6 | safety-n         | 2026-12-11 |
+| Second safety      | pass    | 52f31b2e80ca33a6 | safety2-a        | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-12 | 2026-12-11 |
+| Language ar        | pass    | aa8c4b7ad92fd3c9 | language-ar-11   | 2026-12-11 |
+| Advisor            | pass    | 52f31b2e80ca33a6 | advisor          | 2026-12-11 |

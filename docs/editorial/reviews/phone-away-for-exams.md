@@ -79,13 +79,26 @@ Sources review, round 2 (sources-n, 2026-12-11, on Text 7ba5a1afde19acf4): both 
 
 Quality and safety, round 2 (safety-n, 2026-12-11, on Text 7ba5a1afde19acf4). All three round 1 points are fixed: the danger sentence now comes before the student's self-harm sentence; the title is 57 characters; the heading is "From now until exam day". The source checker's narrowing in the brain-drain paragraph adds no safety or quality issue. Pass.
 
+### Language ar (language-ar-11, round 1)
+
+None.
+
+Checked: the exam names (Konkur, bac, finals → التوجيهي، البكالوريا، الثانوية العامة; table «خطة طالب في التوجيهي») are local equivalents and change no fact (seven months before, "until June", "undo in July", the 10.40 pm / 9 pm / 10.30 pm plan all kept); "on Sundays" → «كل يوم جمعة» and "one weekend morning" → «صباح يوم عطلة واحد» follow the Arab weekend. Sleep figures 88, the month and week before, "the night before was not", Norway 7798 aged 16 to 19, "links, not proof"; brain-drain paragraph 2017, Switzerland 302, Canada 383, "no overall difference", 2024 review of 56 studies and 7093 people, "small drop in working memory" and "no clear effect" all kept. The teen-to-adult line keeps "today" («فأخبر شخصًا بالغًا تثق به اليوم»); both help-wording sentences word for word; the parent question «هل تفكّر في قتل نفسك؟». Help list (parent, teacher, school counsellor, doctor; weeks of bad sleep, low or worried over two weeks, hopeless) complete. Course link «أعد برمجة يومك», tool «تحدي استراحة الشاشات للعائلة» (the tool's ar title), «بطاقات بدل التصفّح» (the pocket aid's ar title). Footnotes: titles in English, the gloss of the BPS, "On Ward et al. ...", the date and "Sample size from the authors' 2021 preprint" in Arabic. Headings as in the glossary. Title 53 characters, description 128, sourceHash 792af2a44654136e = source Hash, status machine.
+
+Optional (wording, not a fail):
+
+1. The title drops "finals" (الثانوية العامة); the full list is in the first sentence, and the three names don't fit in 60 characters, so this is acceptable.
+2. The description adds «حتى يوم الامتحان» at the end ("then protect your sleep"). Closer: «... وأين ينام، ثم احمِ نومك.» (it would fall to about 112 characters, so keep it if the 120 minimum matters more).
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             |         | 7ba5a1afde19acf4 | writer-5n | 2026-12-11 |
-| Sources            | pass    | 7ba5a1afde19acf4 | sources-n | 2026-12-11 |
-| Quality and safety | pass    | 7ba5a1afde19acf4 | safety-n  | 2026-12-11 |
-| Translator fa      |         |                  |           |            |
-| Language fa        | pending |                  |           |            |
-| Advisor            | pass    | 7ba5a1afde19acf4 | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By               | Date       |
+| ------------------ | ------- | ---------------- | ---------------- | ---------- |
+| Writer             |         | 7ba5a1afde19acf4 | writer-5n        | 2026-12-11 |
+| Sources            | pass    | 7ba5a1afde19acf4 | sources-n        | 2026-12-11 |
+| Quality and safety | pass    | 7ba5a1afde19acf4 | safety-n         | 2026-12-11 |
+| Translator fa      |         |                  |                  |            |
+| Language fa        | pending |                  |                  |            |
+| Translator ar      | written |                  | translator-ar-12 | 2026-12-11 |
+| Language ar        | pass    | de827201007f2ee2 | language-ar-11   | 2026-12-11 |
+| Advisor            | pass    | 7ba5a1afde19acf4 | advisor          | 2026-12-11 |

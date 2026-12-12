@@ -115,14 +115,34 @@ Second safety (safety2-a), round 2, on Text 6151d1b0f7e396bb: the phone sentence
 
 Quality and safety, round 3 (safety-n, 2026-12-11, on Text 6151d1b0f7e396bb). Second safety's two changes checked: the scared-of-the-phone paragraph now carries the full checklist rule (no picture opened, screenshotted, copied, sent or shown to the school, real or AI-made; keep the messages; don't contact the person; police or child protection), and "Friends online: [...]" keeps the one-line link. No new problem. Pass.
 
+### Language ar (language-ar-11, round 1)
+
+1. SAFETY, "See a doctor soon": «راجعوا طبيبًا قريبًا» reads first as "see a nearby doctor" (the adjective agrees with «طبيبًا»), so the "soon" can be lost in the help sentence. In the same sentence, «أو إن لم يغادر البيت أو يذهب إلى المدرسة» leaves the second "not" implied. Write: «راجعوا طبيبًا في أقرب وقت إن بدا ابنكم منخفض المزاج أو سريع الانفعال معظم الأيام أسبوعين أو أكثر، أو إن تغيّرت عدة جوانب من الجوانب الخمسة طوال تلك المدة، أو إن لم يغادر البيت أو لم يذهب إلى المدرسة منذ أسابيع. واذهبوا في وقت أبكر إن كان الأمر شديدًا أو يزداد سوءًا.»
+
+Checked: warning signs table complete, every cell (the "Get help today" column: faints or refuses to eat or drink, suddenly scared of the phone, talks of hurting themselves or not wanting to be alive), two weeks or more everywhere; the phone paragraph keeps "tonight", "never punish", "don't open any picture", "Never screenshot, copy, send on or show the school ... even to report it", "don't contact the person, even someone you know", police or child-protection service. HAS «déprime» kept in French with a gloss, and the four signs (passing sadness, poor sleep, a dip at school, criticism of parents), "advises against treating it as an illness, while still keeping an eye on it" exact. Study 2675, about 14, one year, the low-to-moderate and high split, "one country, a link, not proof". "Sunday, 1 pm ... since Friday" → «السبت، الواحدة ظهرًا ... منذ مساء الخميس» follows the Arab weekend and changes no fact. «لا عتب عليك» for "I'm not cross" as ruled. Both help-wording sentences word for word, then «هل تفكّر في قتل نفسك؟» and "Asking does not put the idea in their head". Links «بطاقات القرب أولًا» (pocket aid title «القرب أولًا»), course «كلمات تفتح الأبواب». Footnotes: titles in English or French, reviewed/opened dates, "Australian Government" and the NLM gloss in Arabic. Headings as in the glossary. Title 48 characters, description 145, sourceHash 9ca4ed599072db65 = source Hash, status machine.
+
+Optional (wording, not a fail):
+
+1. "a low to moderate liking for it": «الميل المنخفض إلى المتوسط إلى الوحدة» can read as loneliness, which the study doesn't measure. Clearer: «إلى الانفراد».
+2. The description adds «واعرفوا متى تطلبون المساعدة», which the source doesn't have. Closer: «الباب المغلق وحده ليس علامة إنذار. راقبوا أي تغيّر في النوم والأكل والمدرسة والأصدقاء والمزاج يستمر أسبوعين أو أكثر.» (about 117 characters; keep the addition if the 120 minimum matters more).
+3. «ابنكم» and the title «ابني المراهق» say "son" where the source is neutral ("your teen"). Generic masculine is normal in Arabic; «ابني المراهق أو ابنتي» would include daughters if it fits.
+
+Translator ar (translator-ar-12), fix: safety sentence replaced with the full correction. Optional 1 applied («إلى الانفراد», pronoun «إليه»). Optional 2 applied in a form that stays above the 120 minimum: «الباب المغلق وحده ليس علامة إنذار. راقبوا لدى ابنكم المراهق أي تغيّر في النوم والأكل والمدرسة والأصدقاء والمزاج يستمر أسبوعين أو أكثر.» (134 characters, no added sentence). Optional 3 not applied: «ابني المراهق أو ابنتي» breaks the verb agreement in the title and every later sentence; generic masculine kept, as in earlier ar articles.
+
+### Language ar (language-ar-11, round 2)
+
+None. Checked bda3902: the safety sentence is now «راجعوا طبيبًا في أقرب وقت ... أو إن لم يغادر البيت أو لم يذهب إلى المدرسة منذ أسابيع», as corrected; «إلى الانفراد» with «إليه» agrees; the description (134 characters) drops the added sentence and «لدى ابنكم المراهق» only names who is watched, as the title does. Declining optional 3 is fine (generic masculine). Nothing else changed; sourceHash 9ca4ed599072db65 = source Hash, status machine.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             |         | 6151d1b0f7e396bb | writer-5n | 2026-12-11 |
-| Sources            | pass    | 6151d1b0f7e396bb | sources-n | 2026-12-11 |
-| Quality and safety | pass    | 6151d1b0f7e396bb | safety-n  | 2026-12-11 |
-| Second safety      | pass    | 6151d1b0f7e396bb | safety2-a | 2026-12-11 |
-| Translator fr      |         |                  |           |            |
-| Language fr        | pending |                  |           |            |
-| Advisor            | pass    | 6151d1b0f7e396bb | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By               | Date       |
+| ------------------ | ------- | ---------------- | ---------------- | ---------- |
+| Writer             |         | 6151d1b0f7e396bb | writer-5n        | 2026-12-11 |
+| Sources            | pass    | 6151d1b0f7e396bb | sources-n        | 2026-12-11 |
+| Quality and safety | pass    | 6151d1b0f7e396bb | safety-n         | 2026-12-11 |
+| Second safety      | pass    | 6151d1b0f7e396bb | safety2-a        | 2026-12-11 |
+| Translator fr      |         |                  |                  |            |
+| Language fr        | pending |                  |                  |            |
+| Translator ar      | written |                  | translator-ar-12 | 2026-12-11 |
+| Language ar        | pass    | 570721b9b86e482a | language-ar-11   | 2026-12-11 |
+| Advisor            | pass    | 6151d1b0f7e396bb | advisor          | 2026-12-11 |
