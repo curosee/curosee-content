@@ -86,6 +86,16 @@ Pass. Safety compared word by word: skip any device that can listen without the 
 
 Pass. Diff read: "así que prométele:" only; title kept at 58 characters (accepted). sourceHash 14f88ada74208ef2 matches, status machine.
 
+### Language fa (language-fa-4, round 1)
+
+- FAIL (facts, a stranger-safety check reversed): table row «آیا می‌تواند فقط از شماره‌های ذخیره‌شده تماس بگیرد؟». The source asks "Can it take calls only from saved numbers?", i.e. receive calls only from the contact list, which is why the next cell says «تماس کمتری از غریبه‌ها». «تماس گرفتن» is making a call, so a parent reading this to a shop assistant asks about blocking outgoing calls and buys a phone that still rings for any stranger. Write: «آیا می‌شود تنظیمش کرد که فقط از شماره‌های ذخیره‌شده تماس دریافت کند؟»
+- Everything else matches. Safety: skip any device that can listen in «بی‌خبر از فرزندتان»; the watch row (Germany's ban, «پایش صدا» / «گفت‌وگوی یک‌طرفه», «ما در هیچ کشوری چنین ساعتی نمی‌خریم»); the promise «هیچ‌وقت این گوشی را به خاطر اینکه به ما گفتی... از دست نمی‌دهی»; a stranger's messages: keep, block, delete nothing; a sexual picture real or AI: don't open, screenshot, copy, forward, don't show the school; note number, dates and words; «همین امروز از یک خط کمک یا پلیس بپرسید». Facts: ۱۱ ساله, the commission (glossary wording) ۲۰۲۴ from ۱۱ سالگی, 2G by the end of ۲۰۲۶ in mainland France, 3G in ۲۰۲۸ and ۲۰۲۹, the 4G/LTE test, outside France ask your network, ۳۰ دقیقه and ۹ تا ۱۳ سال; three footnotes and every link unchanged. "In September" → «از اول سال تحصیلی» and «اول سال تحصیلی» in the heading: right for an Iranian reader, nothing changed. 2G/3G/4G/LTE and WhatsApp in Latin: fine. Frontmatter: sourceHash 14f88ada74208ef2 matches, status machine, title 58, seo.title 39, description 148.
+- Optional: «برای همین یک کار بخرید» reads as "buy one job"; write «گوشی را فقط برای همین یک کار بخرید». «دبیرستان» for an ۱۱-year-old: in Iran that age is still in primary or starting دورهٔ اول متوسطه; «مدرسهٔ تازه‌اش» avoids it. «توافق‌نامهٔ خانوادگی خالی» could follow the printable's name in messages/fa.json, «توافق‌نامهٔ رسانه‌ای خانواده (خالی)»; «ابزار برنامهٔ رسانه‌ای» → «ابزار برنامهٔ رسانه‌ای خانواده».
+
+### Language fa (language-fa-4, round 2)
+
+- The round 1 failure is fixed: «آیا می‌شود تنظیمش کرد که فقط از شماره‌های ذخیره‌شده تماس دریافت کند؟» now asks about incoming calls, matching «تماس کمتری از غریبه‌ها». Optional changes in: «مدرسهٔ تازه‌اش», «گوشی را فقط برای همین یک کار بخرید». Tool link «ابزار برنامهٔ رسانه‌ای خانواده» uses messages/fa.json mediaPlanBuilder «برنامهٔ رسانه‌ای خانواده» exactly. Printable link «توافق‌نامهٔ رسانه‌ای خانواده (خالی)» has the same words as blankTitle in messages/fa.json; only the ezafe is spelled ـهٔ where fa.json writes «توافق‌نامه‌ی». Same name, same pronunciation, and ـهٔ is the house prose spelling (glossary, «برنامهٔ رسانه‌ای خانواده» in fa.json itself). Not a fail. Optional: copy the label letter for letter, «توافق‌نامه‌ی رسانه‌ای خانواده (خالی)», as bedtime-routine-chart does for its printed label. sourceHash 14f88ada74208ef2 unchanged.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -99,4 +109,6 @@ Pass. Diff read: "así que prométele:" only; title kept at 58 characters (accep
 | Language ar        | pass    | 1a09a3d8e0d78c49 | language-ar-4     | 2026-12-11 |
 | Translator es      | written |                  | translator-es-5   | 2026-12-11 |
 | Language es        | pass    | 5bc65dd07ad3ddf2 | language-es-5     | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-4   | 2026-12-11 |
+| Language fa        | pass    | 98f3119615371699 | language-fa-4     | 2026-12-11 |
 | Advisor            | pass    | 91c6319e947a9249 | advisor           | 2026-12-11 |

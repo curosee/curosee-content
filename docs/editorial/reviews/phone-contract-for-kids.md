@@ -78,6 +78,15 @@ Pass. Safety compared word by word: the sexual-picture line (nos lo cuentas, no 
 
 Pass. Diff read: "en el uso problemático de videojuegos ni en las apuestas" and "El cambio de bolígrafos". Nothing else changed. sourceHash 8830d1c754a79282 matches, status machine.
 
+### Language fa (language-fa-4, round 1)
+
+- None. Safety matches: the sexual-picture row «به ما می‌گویی. تو تنبیه نمی‌شوی، و ما آن را کپی نمی‌کنیم، برای کسی نمی‌فرستیم و به کسی نشان نمی‌دهیم»; «به خاطر اینکه به ما گفتی چیزی درست پیش نرفته، گوشی‌ات را از دست نمی‌دهی»; no shared passwords, reading every message or secret tracking; the telling promise holds «حتی در روز بد». The two quoted lines of the printable are exactly messages/fa.json print.tools.agreement.agree.apps and .tell. Facts: ۱۲ ساله, rule ۱۴, eight lines at most, INCIBE's two quotes, the seven table rows with ___ kept, a month to review, ۱٬۲۱۷ teenagers, ۱۳ و نیم on average, three times a year apart, gaming not phones, ۱۵ دقیقه and ۹ تا ۱۵ سال; two footnotes and five links unchanged. Frontmatter: sourceHash 8830d1c754a79282 matches, status machine, title 58 characters, description 150.
+- Optional: «پژوهشی از دو دانشگاه بلژیکی از ۱٬۲۱۷ نوجوان... پرسش کرد» is heavy; write «در پژوهشی از دو دانشگاه بلژیکی، از ۱٬۲۱۷ نوجوان با میانگین سنی ۱۳ و نیم سال سه بار، با فاصلهٔ یک سال، سؤال شد.» Heading «با هم نوشتنش» → «با هم بنویسیدش». «[توافق‌نامهٔ خانوادگی خالی ما را چاپ کنید]» could use the printable's name, «توافق‌نامهٔ رسانه‌ای خانواده (خالی)».
+
+### Language fa (language-fa-4, round 2)
+
+- None. Optional changes in: heading «با هم بنویسیدش», the Belgian study sentence (۱٬۲۱۷, ۱۳ و نیم, three times a year apart all kept). The printable link «توافق‌نامهٔ رسانه‌ای خانواده (خالی)» matches blankTitle word for word; the ezafe spelling differs (ـهٔ vs fa.json «توافق‌نامه‌ی»), not a fail, same optional note as phones-without-internet-for-kids. sourceHash 8830d1c754a79282 unchanged.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -89,4 +98,6 @@ Pass. Diff read: "en el uso problemático de videojuegos ni en las apuestas" and
 | Language ar        | pass    | 5ae896f07c23f097 | language-ar-4   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
 | Language es        | pass    | 640df72d847ea511 | language-es-5   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
+| Language fa        | pass    | 8cdc8a97d01841e5 | language-fa-4   | 2026-12-11 |
 | Advisor            | pass    | 3a8a1339fdfa5930 | advisor         | 2026-12-11 |

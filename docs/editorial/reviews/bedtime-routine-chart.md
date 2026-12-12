@@ -85,6 +85,15 @@ Pass. The six step labels and «Nuestro cuento favorito de esta semana» match t
 
 Pass. New title "Tabla de rutina para dormir: imprímela y haz que funcione" (57); "le falta el aire" applied, help paragraph otherwise unchanged. sourceHash a261e4e474fd8d72, machine.
 
+### Language fa (language-fa-4, round 1)
+
+- None. Safety matches: «در حمام، تمام مدت کنار کودک خردسال بمانید»; under 3 «تیک‌ها را خودتان بکشید و برچسب نگذارید»; «هرگز تیکی را پس نگیرید، و هرگز قصه را به‌عنوان تنبیه حذف نکنید»; falling asleep never on the chart; the doctor list (loud snoring, gasps or pauses, night terrors after ۱۲ or starting after ۵, frequent nightmares, can't settle after several weeks) and «اگر فرزندتان به‌سختی نفس می‌کشد، همین حالا با شمارهٔ اورژانس محلی تماس بگیرید» with no number. Facts: ۷:۵۰, NHS ۳۰ دقیقه and ۳۰ تا ۶۰ دقیقه, ۱۰٬۰۸۵ mothers, ۱۴ countries and regions, more than an hour, mothers' reports / a link not proof / Johnson & Johnson, CAF ۳۰ دقیقه at most, ۱۰ دقیقه and ۲ تا ۹ سال; six footnotes and five links unchanged. The six step names, «شب», «برچسب» and «قصه‌ی شب محبوب ما در این هفته» are the printed labels in messages/fa.json (print.tools.bedtime), so the ‌ی spelling there is right. Monday–Sunday became شنبه تا جمعه and the story basket moved from Sunday to Friday: the template prints the week in the locale's order (localWeekdays), so the article matches the paper, and the basket still sits on the last day before the new week; no fact changed. Frontmatter: sourceHash a261e4e474fd8d72 matches, status machine, title 44 characters, description 143.
+- Optional: «بگذارید چانه‌زدن را او به عهده بگیرد»: «او» for a chart reads oddly; write «بگذارید از این به بعد جدول جواب چانه‌زدن‌ها را بدهد». «در شبی دیروقت و خسته» → «شبی که دیر شده و همه خسته‌اند».
+
+### Language fa (language-fa-4, round 2)
+
+- None. Only the two optional sentences changed («بگذارید از این به بعد جدول جواب چانه‌زدن‌ها را بدهد», «شبی که دیر شده و همه خسته‌اند»); meaning and order kept, nothing else touched, sourceHash a261e4e474fd8d72 unchanged.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -98,4 +107,6 @@ Pass. New title "Tabla de rutina para dormir: imprímela y haz que funcione" (57
 | Language ar        | pass    | 5977c190ae9ca1cd | language-ar-3   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |
 | Language es        | pass    | 562954686a884d30 | language-es-4   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
+| Language fa        | pass    | 8cd4171eaa177682 | language-fa-4   | 2026-12-11 |
 | Advisor            | pass    | a407a6c82d5532a0 | advisor         | 2026-12-11 |

@@ -116,6 +116,15 @@ Pass. Safety compared word by word: knock and ask "esta misma noche" if crying o
 
 Pass. Diff since round 1 read in full: description "Pacta el cambio durante el día" (160 characters), "No te estoy regañando", "lámpara de mesita de noche", "Los que respondieron simplemente que sí". No other change; safety lines, help wording, facts and footnotes unchanged from round 1. sourceHash aac7eebecc7e03bc matches, status machine.
 
+### Language fa (language-fa-4, round 1)
+
+- None. Safety matches word by word: the opening «اگر صدای گریه می‌شنوید... در بزنید و بپرسید امشب حالش چطور است»; «اگر به نظر می‌رسد ترسیده یا ناراحت است، تا صبح صبر نکنید»; stay with your teen, thank them, «تقصیر او نیست», ask how they are coping; the self-harm sentence with «همین امروز» and «کنارش بمانید»; «هرگز او را به خاطرش تنبیه نکنید»; same day, keep, block rather than delete (don't block yet if it may be someone you know), don't pay or send, don't contact the sender; sexual picture: don't open, screenshot, copy, forward or show anyone «حتی به مدرسه», note names, dates and threats, ask the police; another trusted adult or a helpline. Both help-wording sentences are word for word. Facts: ۱:۱۰, ۱۵ ساله, ۱۵۵ teenagers ۱۳ تا ۱۶, three weeks, one school, ژوئن ۲۰۲۰, medium link, ۶۸۴ in South Australia, six in ten, ۱۰:۳۰, at least an hour (CPS), ۵ دقیقه and ۱۰ تا ۱۷ سال; five footnotes, every link and the five table rows unchanged. «برنامهٔ رسانه‌ای خانواده» and «سنجش خواب و صفحه‌نمایش» follow messages/fa.json (mediaPlanBuilder, sleepRiskCalculator); the cyberbullying link uses that article's fa title. Frontmatter: sourceHash aac7eebecc7e03bc matches, status machine, title 53 characters, description 150.
+- Optional: «گفتن «من ساعت ۱۰:۳۰ می‌روم»» can read as leaving the house; write «گفتن «من از ساعت ۱۰:۳۰ آفلاینم»». «پشت سرش» → «بی‌خبر از او». «صفحه را پایین و پایین می‌کشد» → «مدام صفحه را بالا و پایین می‌کند».
+
+### Language fa (language-fa-4, round 2)
+
+- None. Only the three optional phrases changed («من از ساعت ۱۰:۳۰ آفلاینم», «مدام صفحه را بالا و پایین می‌کند», «بی‌خبر از او»); ۱۰:۳۰ and the table kept, no safety sentence touched, sourceHash aac7eebecc7e03bc unchanged.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -130,4 +139,6 @@ Pass. Diff since round 1 read in full: description "Pacta el cambio durante el d
 | Language ar        | pass    | 839eb79ac317174f | language-ar-3   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
 | Language es        | pass    | 497404fbae88d29f | language-es-5   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
+| Language fa        | pass    | f791ff83b10a4d41 | language-fa-4   | 2026-12-11 |
 | Advisor            | pass    | deb0deb133e3adbe | advisor         | 2026-12-11 |
