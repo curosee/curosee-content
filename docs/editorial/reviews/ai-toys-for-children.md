@@ -149,6 +149,8 @@ Checked the diff (51a49db): the 11 footnote lines are the round 1 lines, charact
 - Cultural swap, accepted: "It's the week before Christmas" → «روزهای پیش از یلدا و کریسمس است». Christmas is kept and no fact depends on the date of the scene.
 - Optional: footnote 3, «از خبرنامهٔ آن است» → «از اطلاعیهٔ خبری آن است» ("news release", not a newsletter).
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: link text to the together cards = title «کارت‌های فعالیت بدون صفحه‌نمایش: همه با هم».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
