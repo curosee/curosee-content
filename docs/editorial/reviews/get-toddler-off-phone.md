@@ -107,6 +107,8 @@ Checked the diff (999a981): both optional fixes applied as written (« vous pous
 
 - Fixed: the "Cooking" row now reads "کاملاً دور از اجاق، قابلمه و ماهیتابهٔ داغ و نوشیدنی‌های داغ". Optional notes also applied (step 1 rewritten, "سراشیبی ملایم"). The diff touches nothing else. None.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: UK panel's two quoted phrases now reported speech (rule 7); deck link = « Cartes d'activités hors écran : 0 à 2 ans ».
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
