@@ -27,7 +27,7 @@ draft: false
 | Une dispute quand la tablette s'éteint | Appuyer soi-même sur le bouton d'arrêt (4 à 9 ans) | [14 jours](/print/sticker-chart-14) |
 | Les téléphones au dîner | Un [repas sans téléphones](/articles/screens-at-the-dinner-table) (toute la famille) | [30 jours](/print/sticker-chart-30) |
 
-Les âges et les durées sont nos suggestions. De 10 à 12 ans, c'est l'enfant qui choisit l'habitude. Les adolescents ont besoin d'[un accord](/print/family-agreement-blank). Avant 3 ans, oubliez le tableau : les gommettes finissent à la bouche. Avec un plus petit à la maison, gardez-les en hauteur et dessinez des étoiles.
+Les âges et les durées sont nos suggestions. De 10 à 12 ans, c'est l'enfant qui choisit l'habitude. Les adolescents ont besoin d'un [Accord familial sur les écrans (vierge)](/print/family-agreement-blank). Avant 3 ans, oubliez le tableau : les gommettes finissent à la bouche. Avec un plus petit à la maison, gardez-les en hauteur et dessinez des étoiles.
 
 Nos feuilles ont été conçues pour un défi sans écrans : repliez le titre et ignorez les étiquettes. Notre [planche d'autocollants](/print/sticker-sheet) ne convient qu'à la feuille de 7 jours ; pour les autres, dessinez des étoiles.
 
