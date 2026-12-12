@@ -147,6 +147,7 @@ Both required fixes are in, word for word: the description keeps «ningún estud
 - Optional, description: "most" is kept («بیشترشان»), but «هنوز در برنامه‌ها بودند» is vaguer than "still used the apps", which is the article's point (accounts fell, use didn't). Correction (155 characters): «تا ۱۱ دسامبر ۲۰۲۶ ممنوعیت استرالیا حساب زیر ۱۶ ساله‌ها را کم کرد، اما بیشترشان هنوز از برنامه‌ها استفاده می‌کردند و پژوهشی که یافتیم حالشان را نسنجیده بود.»
 - Optional: footnote 3 "(2026)" → «(۲۰۲۶)».
 - Round 2: fixed in 1f88290. The description now says «از برنامه‌ها استفاده می‌کردند», with «هیچ» kept, which is closer to the source (159 characters). The year in footnote 3 is now Persian digits. Nothing else changed. Pass.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: footnotes: dates, access notes and glosses in Arabic.
 
 ## Verdicts
 
