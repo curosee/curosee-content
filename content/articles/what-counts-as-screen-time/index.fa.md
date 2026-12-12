@@ -52,7 +52,7 @@ draft: false
 
 ## حالا آن را پر کنید
 
-[ماشین‌حساب زمان صفحه‌نمایش](/tools/screen-time) ما حدود دو دقیقه وقت می‌گیرد. تا نزدیک‌ترین نیم ساعت حدس بزنید:
+[محاسبه‌گر زمان صفحه](/tools/screen-time) ما حدود دو دقیقه وقت می‌گیرد. تا نزدیک‌ترین نیم ساعت حدس بزنید:
 
 - فیلم، سریال و YouTube زیر «ویدیو و تلویزیون» می‌روند.
 - تکالیف زیر «مدرسه یا کار» می‌رود. در جمع کل هست، اما جزو «برای سرگرمی» نیست.
@@ -68,11 +68,11 @@ draft: false
 3. فرزندتان داور است و هر تکه‌کاغذ را در یک کاسه می‌گذارد. بزرگ‌ترها می‌توانند از نظرشان دفاع کنند، اما تصمیم با داور است.
 4. یک تکه‌کاغذ از کاسهٔ اول بردارید. روی کاری که فردا به جایش انجام دهید توافق کنید و آن را در کاسهٔ سوم بیندازید.
 
-[^1]: World Health Organization (2019). To grow up healthy, children need to sit less and play more. https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
-[^2]: World Health Organization (2020). WHO guidelines on physical activity and sedentary behaviour. https://www.who.int/publications/i/item/9789240015128
-[^3]: Folkhälsomyndigheten, the Public Health Agency of Sweden (2026). Till dig som har barn i åldern 6-12 år. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/till-dig-som-har-barn-i-aldern-6-12-ar/
-[^4]: Kirkorian HL, Pempek TA, Murphy LA, Schmidt ME, Anderson DR (2009). The impact of background television on parent-child interaction. *Child Development*, 80(5), 1350-1359. https://pubmed.ncbi.nlm.nih.gov/19765004/. The 20% is from the journal's news release: https://www.eurekalert.org/news-releases/474382
+[^1]: World Health Organization (۲۰۱۹). To grow up healthy, children need to sit less and play more. https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
+[^2]: World Health Organization (۲۰۲۰). WHO guidelines on physical activity and sedentary behaviour. https://www.who.int/publications/i/item/9789240015128
+[^3]: Folkhälsomyndigheten، ادارهٔ سلامت عمومی سوئد (۲۰۲۶). Till dig som har barn i åldern 6-12 år. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/till-dig-som-har-barn-i-aldern-6-12-ar/
+[^4]: Kirkorian HL, Pempek TA, Murphy LA, Schmidt ME, Anderson DR (۲۰۰۹). The impact of background television on parent-child interaction. *Child Development*, 80(5), 1350-1359. https://pubmed.ncbi.nlm.nih.gov/19765004/. رقم ۲۰٪ از اطلاعیهٔ خبری مجله است: https://www.eurekalert.org/news-releases/474382
 [^5]: City of Toronto. Screen time. https://www.toronto.ca/community-people/children-parenting/pregnancy-and-parenting/parenting/screen-time/
-[^6]: Folkhälsomyndigheten, the Public Health Agency of Sweden (2026). Till dig som har barn i åldern 0-2 år. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/till-dig-som-har-barn-i-aldern-0-2-ar/
-[^7]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). *Enfants et écrans : à la recherche du temps perdu*, pages 36-37, 94 and 95. https://www.vie-publique.fr/files/rapport/pdf/293978.pdf
-[^8]: American Academy of Pediatrics (2026). Helping kids thrive in a digital world: AAP policy explained. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
+[^6]: Folkhälsomyndigheten، ادارهٔ سلامت عمومی سوئد (۲۰۲۶). Till dig som har barn i åldern 0-2 år. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/till-dig-som-har-barn-i-aldern-0-2-ar/
+[^7]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (۲۰۲۴). *Enfants et écrans : à la recherche du temps perdu*، صفحه‌های ۳۶ و ۳۷، ۹۴ و ۹۵. https://www.vie-publique.fr/files/rapport/pdf/293978.pdf
+[^8]: American Academy of Pediatrics (۲۰۲۶). Helping kids thrive in a digital world: AAP policy explained. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
