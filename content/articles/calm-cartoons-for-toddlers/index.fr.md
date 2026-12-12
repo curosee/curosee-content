@@ -36,7 +36,7 @@ Pour vous donner une idée : dans l'étude ci-dessous, le film rapide comptait 
 3. **Observez votre enfant pendant les dix minutes qui suivent la fin.** S'il joue tranquillement ou discute ensuite, gardez l'émission. S'il refait le tour de l'appartement en courant, essayez la suivante dans votre liste, la plus lente qui reste.
 4. **Notez ce que vous voyez.** Une ligne sur le frigo : l'émission, et ce qui s'est passé ensuite. Au bout d'une semaine, comparez les lignes.
 
-Notre [outil de recommandation de contenus](/tools/content-recommender) propose des émissions, des jeux et des livres selon l'âge et les centres d'intérêt. Passez aussi au test tout ce qu'il suggère. Pour les publicités, la lecture automatique et le reste de la qualité d'une vidéo, utilisez la [vérification en 60 secondes](/articles/choose-good-videos-for-kids).
+Notre outil [Applis, jeux et programmes adaptés à son âge](/tools/content-recommender) propose des émissions, des jeux et des livres selon l'âge et les centres d'intérêt. Passez aussi au test tout ce qu'il suggère. Pour les publicités, la lecture automatique et le reste de la qualité d'une vidéo, utilisez la [vérification en 60 secondes](/articles/choose-good-videos-for-kids).
 
 ## Pourquoi les coupes et l'imaginaire
 
@@ -44,7 +44,7 @@ Dans une étude britannique, 70 enfants de 2 à 4 ans et demi ont regardé le m�
 
 Dans trois études américaines menées auprès de 300 enfants de 4 et 6 ans, les enfants réussissaient moins bien des exercices de maîtrise de soi et de planification après 10 à 20 minutes d'une émission rapide et fantastique qu'après une émission lente et réaliste ou après avoir joué. Une émission éducative rapide et fantastique avait le même effet. Dans la troisième étude, l'imaginaire comptait plus que le rythme : seules les émissions fantastiques faisaient baisser les résultats, qu'elles soient rapides ou lentes.[^3] C'est pourquoi le test compte aussi les événements impossibles.
 
-Ces études étaient courtes, faites en laboratoire ou en école maternelle, et elles mesuraient ce qui se passait quelques minutes plus tard, pas sur des mois ou des années. Le groupe britannique juge les preuves limitées et ses conseils, de précaution.[^1] Les recommandations du gouvernement britannique (2026) conseillent des contenus « lents et prévisibles », avec des histoires simples, moins de changements de scène et des personnages qui parlent lentement.[^4] Une émission plus lente ne coûte rien, alors nous la choisirions quand même.
+Ces études étaient courtes, faites en laboratoire ou en école maternelle, et elles mesuraient ce qui se passait quelques minutes plus tard, pas sur des mois ou des années. Le groupe britannique juge les preuves limitées et ses conseils, de précaution.[^1] Les recommandations du gouvernement britannique (2026) conseillent des contenus lents et prévisibles, avec des histoires simples, moins de changements de scène et des personnages qui parlent lentement.[^4] Une émission plus lente ne coûte rien, alors nous la choisirions quand même.
 
 ## Quand ça ne marche pas
 
