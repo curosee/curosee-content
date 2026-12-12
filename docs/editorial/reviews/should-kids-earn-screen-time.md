@@ -94,6 +94,8 @@ Checked the diff (94a047f): title "Faut-il payer les tâches ménagères en temp
 
 - Fixed: the course link now reads "[خانواده‌های هوشمند در استفاده از صفحه‌نمایش](/courses/screen-smart-families)". The diff touches nothing else. None.
 
+Editor es, follow-ups (2026-12-12), editor-es-B: study wording «como premio o castigo» (translated) no longer in quotation marks.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
