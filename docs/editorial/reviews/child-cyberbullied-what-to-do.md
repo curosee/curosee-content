@@ -39,6 +39,8 @@ Editor fr, round 2 (2026-12-12), editor-fr-r2: carried over the 4c7b7897 source 
 
 Editor es, round 2 (2026-12-12), editor-es-r2: footnote 3, "UK Government" to «Gobierno del Reino Unido», as in the other es footnotes.
 
+Editor fa, round 2 fix (2026-12-12), editor-fa-r2, after language-fa-r2 (optional note): «گام‌به‌گام همراهتان می‌آیند» to «گام‌به‌گام راهنمایی‌تان می‌کنند».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
