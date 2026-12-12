@@ -175,6 +175,7 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: source file (ar): offline step 
 
 - Source re-check (safety-ar-f, 2026-12-12): pass. `git diff origin/main` on index.ar.md is only offline step 2, «لا مَن يعرفه من اللعبة فقط» → «لا مَن لا يعرفه إلا من اللعبة»; it reads naturally and says unambiguously that people the child knows only from the game are not invited (school and neighbourhood friends are). No fact, source claim or other safety sentence changed, so Sources, Quality and safety, Second safety and Advisor are refreshed to 4d3cb4dec79cce85.
 - Sources, re-check (sources-ar-f2, 2026-12-12): pass. `git diff origin/main` on index.ar.md is one line, offline step 2, «لا مَن يعرفه من اللعبة فقط» → «لا مَن لا يعرفه إلا من اللعبة»: wording only, no fact, figure, date, source claim or footnote changed, so the round 2 sourcing holds.
+- Second safety, re-check (safety2-ar-f, 2026-12-12): pass. `git diff origin/main` on index.ar.md is one line, offline step 2, now «ادعوا أصدقاء طفلكم من المدرسة أو الحيّ إلى الخارج، لا مَن لا يعرفه إلا من اللعبة»: read in context (steps 1 to 3), it invites school and neighbourhood friends and excludes, unambiguously, people the child knows only from the game (the old «من اللعبة فقط» could be read as "not only game friends"); no other sentence changed, and step 3 (adult between the children and the road, no hiding in anything that locks) is intact.
 
 ## Verdicts
 
@@ -183,7 +184,7 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: source file (ar): offline step 
 | Writer             | written              | 4d3cb4dec79cce85 | writer-4g       | 2026-12-11 |
 | Sources            | pass                 | 4d3cb4dec79cce85 | sources-ar-f2   | 2026-12-12 |
 | Quality and safety | pass                 | 4d3cb4dec79cce85 | safety-ar-f     | 2026-12-12 |
-| Second safety      | pass                 | 4d3cb4dec79cce85 | safety-ar-f     | 2026-12-12 |
+| Second safety      | pass                 | 4d3cb4dec79cce85 | safety2-ar-f    | 2026-12-12 |
 | Translator en      | translated (machine) |                  | translator-ar-1 | 2026-12-11 |
 | Language en        | pass                 | 211f6bd9dbdc0177 | language-en-f   | 2026-12-11 |
 | Translator fr      | written              |                  | translator-fr-6 | 2026-12-11 |
