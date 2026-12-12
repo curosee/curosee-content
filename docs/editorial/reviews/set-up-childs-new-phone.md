@@ -164,6 +164,8 @@ Problems: None blocking. Optional:
 
 Checked the diff (86fe1fd): "ce soir de votre côté", as suggested. Nothing else changed; table labels, sourceHash, status, title and typography checked again. None. The "Temps accordés" alignment note for iphone-screen-time-for-kids stands for the advisor.
 
+Editor es, follow-ups (2026-12-12), editor-es-B: tool link text now names the tool "Plan familiar de medios".
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
