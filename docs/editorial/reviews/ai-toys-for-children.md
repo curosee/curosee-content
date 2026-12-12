@@ -102,6 +102,17 @@ Checked and fine: "We wouldn't buy an AI toy for a child under ten"; Common Sens
 
 None. Fixed (4425c1b): The heading has no quotation marks now, and the toy's line is marked "(ترجمتنا)". Nothing else changed. sourceHash 61119d7e2ac75253 is still the source's.
 
+### Language es (language-es-9, round 1)
+
+Checked against the source (unchanged on origin/main; sourceHash 61119d7e2ac75253). Help wording (es) word for word; button-battery sentence ("de inmediato, aunque parezca estar bien"), ages (under ten, up to five, six to twelve, before six, 13+), laws and dates (California under-16 for four years from 1 January; New York, five years, up to 12), 14 days, 50.000 and all footnotes match. The toy's quoted line ("I can't open the present") is paraphrased without quotation marks, and the heading no longer shows it as a quote.
+
+Footnote 3: leaving "Extreme caution" in English is right there: the footnote names the exact English wording in Common Sense Media's release, and the Spanish gloss "(máxima precaución)" ties it to the body, where it is unquoted. Not a fail.
+
+None blocking. Optional:
+
+- Activity step 3, "Da las gracias y luego entrega un regalo suyo." reads as an order to the parent. → "Esa persona da las gracias y luego ofrece un regalo propio."
+- Activity step 1 mixes "Siéntense" and "Extiende". → "Siéntense muy juntos. Uno extiende los brazos como si llevara algo."
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -111,4 +122,6 @@ None. Fixed (4425c1b): The heading has no quotation marks now, and the toy's lin
 | Quality and safety | pass    | eb23c778a4edb088 | safety-2        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
 | Language ar        | pass    | 66cc70b01db25943 | language-ar-6   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-9 | 2026-12-11 |
+| Language es        | pass    | b103fc1e72524eb2 | language-es-9   | 2026-12-11 |
 | Advisor            | pass    | eb23c778a4edb088 | advisor         | 2026-12-11 |

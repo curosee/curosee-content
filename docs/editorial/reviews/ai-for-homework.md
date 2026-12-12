@@ -81,6 +81,14 @@ Optional:
 
 None. The optional note was taken (3f11dfc): "ومع إذن أحد الوالدين لمن هم دون 18 عامًا". Nothing else changed; sourceHash still ee7e2dc1946aa3ba.
 
+### Language es (language-es-9, round 1)
+
+Checked against origin/main source (sourceHash ee7e2dc1946aa3ba matches main). Ages (primary, 11 to 12, 13 and up), the France rules (4e, about 13), UNESCO 13, OpenAI 13 with permission under 18, the trial figures (about 1,000 students, +48 %, −17 %, +127 %), the table and footnotes match. The new links to explain-ai-to-a-child and is-chatgpt-safe-for-kids are there. Both English quotes are paraphrased without quotation marks; the child's prompt sentence is a line to type, not a quote of a source.
+
+None. Optional:
+
+- "cuentan como copiar" → "cuentan como hacer trampa" (clearer outside Spain).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -90,4 +98,6 @@ None. The optional note was taken (3f11dfc): "ومع إذن أحد الوالد�
 | Quality and safety | pass    | 96efadb8239bca22 | safety-f        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-9 | 2026-12-11 |
 | Language ar        | pass    | d52d81f852a42e37 | language-ar-8   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-9 | 2026-12-11 |
+| Language es        | pass    | 48c3941f8ef5cff1 | language-es-9   | 2026-12-11 |
 | Advisor            | pass    | 96efadb8239bca22 | advisor         | 2026-12-11 |
