@@ -111,6 +111,8 @@ Optional:
 - Optional: «قوطی جای بلند می‌رود» → «قوطی را جایی بلند بگذارید».
 - Optional: "played longer with each toy" → «با هر کدام مدت طولانی‌تری … بازی کردند» (now «بیشتر», which can read as "more often").
 
+Editor es, follow-ups (2026-12-12), editor-es-A: link text "buscador de actividades sin pantallas" and "Tarjetas de actividades sin pantallas: todos juntos".
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
