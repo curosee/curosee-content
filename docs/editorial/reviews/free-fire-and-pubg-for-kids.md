@@ -127,6 +127,7 @@ Compared with `index.en.md`. Every number, rating, price, date, footnote (8) and
 - Language es, round 2 (language-es-8): pass. WHO quote now reported speech; optional fixes applied (que tu hijo no envíe, ni ... ni ... ni, Si es un desconocido, Robar la bandera); nothing lost. Fix before publishing, grammar only: "Un niño que de repente se vuelve agresivo puede que alguien le esté haciendo daño:" is broken; write "Si un niño se vuelve agresivo de repente, puede que alguien le esté haciendo daño:".
 
 - Language es, round 2b (language-es-8): pass. b5fdc4d changes only that sentence, now "Si un niño se vuelve agresivo de repente, puede que alguien le esté haciendo daño:", grammatical and as strong as the source.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: WHO quote marked (ترجمتنا); content-recommender link text = site title; footnotes: dates, access notes and glosses in Arabic.
 
 ## Verdicts
 
