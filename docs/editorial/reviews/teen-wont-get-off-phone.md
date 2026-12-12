@@ -149,6 +149,8 @@ Optional:
 
 Checked the diff: "Si les prévenir semble risqué pour votre ado, trouvez aussi un autre adulte en qui il a confiance, ou une ligne d'écoute (voir plus bas).", as written, now the same meaning as the source; optional "a vraiment son mot à dire" and "consultez" applied. Nothing else changed; safety paragraphs, help wording, sourceHash, status, title and typography checked again. None.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: safety: «راجعوا طبيبًا قريبًا» → «راجعوا طبيبًا في أقرب وقت» ("soon"); footnotes 1-2 notes and dates in Arabic.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
