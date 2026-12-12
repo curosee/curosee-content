@@ -47,6 +47,6 @@ draft: false
 2. زمان صفحه‌نمایش امروز را روی صفحهٔ ساعت رنگ کنید، با همان رنگ برنامه‌ریز.
 3. آن را کنار ساعت واقعی بچسبانید. وقتی فرزندتان می‌پرسد «وقت صفحه‌نمایش است؟»، بگویید: «برو نگاه کن.»
 
-[^1]: Australian Government Department of Health (2019). Australian 24-Hour Movement Guidelines for Children and Young People (5 to 17 years): a guide for parents and educators. https://extranet.who.int/ncdccs/Data/AUS_B13_brochure-24hr-guidelines-5-17yrs.pdf
+[^1]: Australian Government Department of Health (۲۰۱۹). Australian 24-Hour Movement Guidelines for Children and Young People (5 to 17 years): a guide for parents and educators. https://extranet.who.int/ncdccs/Data/AUS_B13_brochure-24hr-guidelines-5-17yrs.pdf
 
-[^2]: World Health Organization (24 April 2019). To grow up healthy, children need to sit less and play more. https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
+[^2]: World Health Organization (۲۴ آوریل ۲۰۱۹). To grow up healthy, children need to sit less and play more. https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
