@@ -146,6 +146,8 @@ Optional: footnote 4, «según el preprint de los autores de 2021»: «según la
 
 Editor ar, round 2 (2026-12-12), editor-ar-r2: danger sentence in "متى تطلبون المساعدة" now the teen-voice ar form of help-wording.md (masculine singular: اتصل، ابحث، تجد، بلدك، فتوجّه، تثق), word for word.
 
+Editor fa, round 2 (2026-12-12), editor-fa-r2: the danger sentence in When to get help (addressed to the student) is now the teen-voiced fa form of help-wording.md (تو), word for word; the **برای والدین.** line keeps the شما form.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
