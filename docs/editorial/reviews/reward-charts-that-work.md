@@ -74,6 +74,16 @@
 
 None. SAFETY fixed word for word: «والتبوّل في الفراش الذي يعود بعد ستة أشهر لم يبلّل فيها الطفل فراشه يحتاج إلى طبيب هذا الأسبوع.» "Today", "now" and "this week" are unchanged (a63f9c9). Nothing else changed; sourceHash still current.
 
+### Language es (language-es-11, round 1)
+
+Checked: "Cuándo pedir ayuda" keeps all three levels (a doctor today; vomiting, sleepy, confused or breathing fast: «llama ahora al número de emergencias de tu país»; wetting back after six dry months: a doctor this week), and the frightened, aggressive or tearful child (put the chart away, ask gently, talk to your doctor). NHS: not the child's fault, punishing can make it worse. Never take a sticker back, never threaten to; dinner, cuddles and the story never the price; under 3 no chart, stickers up high. The CDC, Welsh Government and NHS points are reported speech, not quotes. Numbers (1999, 128 studies, 7/14/30 days, ages) and footnotes match. Title 57, seo.title 59, description 157; sourceHash current; no vosotros.
+
+Optional:
+
+- «hace mucho pis» → «orina mucho» (neutral in Spain and Latin America).
+- «Nunca quites una pegatina» → «Nunca quites una pegatina ya ganada» (the source's "take back").
+- «Pulsar yo el botón de apagar» → «Apagar yo la tableta» (reads more naturally on the chart).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -85,4 +95,6 @@ None. SAFETY fixed word for word: «والتبوّل في الفراش الذي 
 | Language fr        | pass    | 84b420d73b51ff70 | language-fr-11   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
 | Language ar        | pass    | 17407f5e90aef72d | language-ar-9    | 2026-12-11 |
+| Translator es      | written |                  | translator-es-11 | 2026-12-11 |
+| Language es        | pass    | 800fbc89528fbb33 | language-es-11   | 2026-12-11 |
 | Advisor            | pass    | 2df893bfbc961bb3 | advisor          | 2026-12-11 |

@@ -83,6 +83,14 @@
 - Optional: « Remercier la personne qui a cuisiné, en l'appelant par son prénom. » "By name" is not "first name", and a child calling Maman or Mamie by her first name is odd at a French table. Closer: « **Remercier la personne qui a cuisiné, en la nommant.** »
 - Optional, for the owner: the glossary says « tableau à gommettes », the printable's fr title says « Tableau d'autocollants », so the article says « gommettes » for the chart and « autocollants » for the sheet's stickers. Not wrong for a reader; align glossary and UI next time.
 
+### Language es (language-es-11, round 1)
+
+Checked: «Si el mes termina a los 29 días, la casilla 30 es para el Eid» is faithful. The source's "After 29 days" means a month that ends after 29 days; the conditional only says so plainly. The printed sheet line «Una pegatina por cada día que lo intentéis» matches `messages/es.json` (`stickerChart` subtitle) exactly, so it is accepted as a quote of our sheet (coordinator's ruling; the vosotros in the UI string is fixed separately). The star is for the job, «nunca por ayunar ni por lo que alguien haya comido». First aid compared word by word: every emergency sign, «no le des nada por la boca», «número de emergencias de tu país», «sea la hora que sea», legs raised until it passes, sit up slowly, small sips, the doctor the same day; the same-day doctor for a child who won't eat or drink, and the medicine sentence. The pointer to «Cuándo pedir ayuda» matches the heading. 30 jobs of 30, the same ones in bold; the moon from the ground with an adult; dates stoned and cut small. Saudi sleep figures "a day" kept. Link text «planificador familiar de pantallas» is the tool's own name. Title 57, seo.title 52, description 159; sourceHash current; no other vosotros.
+
+Optional:
+
+- «luego ayúdale a sentarse despacio» → «luego ayúdalo a sentarse despacio» (matches «túmbalo» just before, and is neutral for Latin America).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -94,4 +102,6 @@
 | Language ar        | pass    | 8ce1f5bcbe3b672e | language-ar-1    | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
 | Language fr        | pass    | 1829afab68826289 | language-fr-11   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-11 | 2026-12-11 |
+| Language es        | pass    | 48c04ff5b1ed09fd | language-es-11   | 2026-12-11 |
 | Advisor            | pass    | 647cbae0b436fb7e | advisor          | 2026-12-11 |

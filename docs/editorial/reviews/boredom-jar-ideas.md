@@ -95,6 +95,15 @@ Pass, on fr Text 52a82bd8cce611dc. Fixed: the description is the corrected sente
 
 None. Fixed: the card link is «بطاقات أنشطة بعيدًا عن الشاشات: الجميع معًا» (a26cbee). Nothing else changed; sourceHash still current.
 
+### Language es (language-es-11, round 1)
+
+Checked: every safety sentence is there and as strong as the source (the "with a grown-up" set with water, food and hide and seek; "solo" meaning you are in the next room; under 3 the jar up high, plastic not glass; the adult checks the first pile in "Tres montones"; scissors held by you for under-6s). The RCH sentence is given as reported speech, without quotation marks, so the quote rule is met. «Necesitas:» is the card's own label (`messages/es.json`, `youNeed`). Numbers, links and footnotes unchanged; title 57, description 160; sourceHash current; no vosotros.
+
+Optional:
+
+- «**Se saca una tarjeta y se puede cambiar una vez**, y a jugar.» The meaning is right ("one pick, one swap"), but it reads as a rule from a manual. Closer to the source's short slogan: «**Una tarjeta, un cambio**, y a jugar.»
+- «Los papelitos y las tarjetas pequeñas pueden atragantarle» → «pueden hacer que se atragante» (avoids the leísmo for readers in Latin America).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -106,4 +115,6 @@ None. Fixed: the card link is «بطاقات أنشطة بعيدًا عن الش
 | Language fr        | pass    | 52a82bd8cce611dc | language-fr-10   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
 | Language ar        | pass    | 1094b26766ebeedd | language-ar-9    | 2026-12-11 |
+| Translator es      | written |                  | translator-es-11 | 2026-12-11 |
+| Language es        | pass    | 700fbd6f4841019f | language-es-11   | 2026-12-11 |
 | Advisor            | pass    | 141366ac0280f570 | advisor          | 2026-12-11 |

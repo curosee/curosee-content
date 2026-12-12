@@ -87,6 +87,12 @@ Optional (wording, not a fail):
 2. «هذه صلة لا دليل» → «هذا ارتباط لا دليل» (the usual word for a correlation).
 3. «ما الذي سيضحك منه الناس في زماننا بعد 50 سنة؟» can be read as "people of our time". Clearer: «بعد 50 سنة، ما الذي سيضحك منه الناس حين يتذكّرون زماننا؟»
 
+### Language es (language-es-11, round 1)
+
+Checked: the self-harm line is complete (levántate de la mesa con él ahora, pregúntale directamente: «¿Estás pensando en suicidarte?»), and so is the line before it (thank them, keep the meal calm, talk alone the same day). The link `#cuándo-pedir-ayuda` is the github-slugger id of «Cuándo pedir ayuda» (run). "Don't confront them, even someone you know", and the police, a child protection service or a helpline. Both help-wording sentences are word for word as in `help-wording.md` for es, in order. 24 questions of 24; 703 fourteen-year-olds; footnote unchanged. Title 59, description 158; sourceHash current; no vosotros.
+
+Optional: none.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -98,4 +104,6 @@ Optional (wording, not a fail):
 | Language fr        | pass    | 4e02dbb9472bdb67 | language-fr-11   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
 | Language ar        | pass    | 738d0c6bf489a2b1 | language-ar-10   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-11 | 2026-12-11 |
+| Language es        | pass    | df59efaa32875089 | language-es-11   | 2026-12-11 |
 | Advisor            | pass    | e5b1d918a7c8af87 | advisor          | 2026-12-11 |
