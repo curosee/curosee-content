@@ -122,6 +122,8 @@ Sources, follow-up (sources-f, 2026-12-11, Text c8e7b601a0417860): punctuation o
 
 - Optional notes applied: "فعلاً کنار می‌گذاریم ... به کار می‌بریم" in the lead and the description (now 158 characters), "دست نگه دارید" in the offline step. The diff touches nothing else. None.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژول»; UK group's term پرشتاب no longer in quotation marks (our translation); footnote years and dates in Persian, pages and news-release note in Persian.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |

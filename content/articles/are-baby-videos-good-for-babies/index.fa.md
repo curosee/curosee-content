@@ -25,7 +25,7 @@ draft: false
 
 ## ویدیوهای حسی: پررنگ و شلوغ
 
-ویدیوهای حسی شکل‌ها و رنگ‌های روشنی را نشان می‌دهند که با موسیقی حرکت می‌کنند. رنگ‌های روشن و حرکت پیوسته بخشی از چیزی است که گروه کارشناسان بریتانیا محتوای «پرشتاب» می‌نامد و توصیه می‌کند از آن پرهیز شود. این گروه محتوای آرام با چهره‌ها، حرکت کم و پس‌زمینهٔ ساده را پیشنهاد می‌کند.[^3] این گروه همچنین یادآوری می‌کند که نوزادان تازه‌متولدشده هنوز نمی‌توانند چشمشان را روی صفحه‌نمایش ثابت نگه دارند.[^3]
+ویدیوهای حسی شکل‌ها و رنگ‌های روشنی را نشان می‌دهند که با موسیقی حرکت می‌کنند. رنگ‌های روشن و حرکت پیوسته بخشی از چیزی است که گروه کارشناسان بریتانیا محتوای پرشتاب می‌نامد و توصیه می‌کند از آن پرهیز شود. این گروه محتوای آرام با چهره‌ها، حرکت کم و پس‌زمینهٔ ساده را پیشنهاد می‌کند.[^3] این گروه همچنین یادآوری می‌کند که نوزادان تازه‌متولدشده هنوز نمی‌توانند چشمشان را روی صفحه‌نمایش ثابت نگه دارند.[^3]
 
 ## اگر استفاده می‌کنید، از ۱۸ ماهگی تا ۲ سالگی
 
@@ -45,7 +45,7 @@ draft: false
 | با دست اشاره و ایما می‌کند | حرکت‌ها به کودکان کمک می‌کند کلمه‌های آهنگ را به خاطر بسپارند؛ NHS پیشنهاد می‌کند وقتی اسم چیزها را می‌گویید به آن‌ها اشاره کنید[^8] | اشاره کنید و اسمش را بگویید: «نگاه کن، یه گربه.» |
 | نمی‌تواند اسم فرزند شما را بگوید | گفتن اسم کودک در ابتدا توجهش را جلب می‌کند[^8] | با اسمش شروع کنید، بعد صبر کنید |
 
-برای اینکه در خانه دربارهٔ زمان روشن شدن ویدیو توافق کنید، پودمان اول و رایگان دورهٔ ما، [خانواده‌های هوشمند در استفاده از صفحه‌نمایش](/courses/screen-smart-families)، را امتحان کنید.
+برای اینکه در خانه دربارهٔ زمان روشن شدن ویدیو توافق کنید، ماژول اول و رایگان دورهٔ ما، [خانواده‌های هوشمند در استفاده از صفحه‌نمایش](/courses/screen-smart-families)، را امتحان کنید.
 
 ## این را آفلاین امتحان کنید
 
@@ -70,20 +70,20 @@ draft: false
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: DeLoache JS, Chiong C, Sherman K, et al. (2010). Do babies learn from baby media? *Psychological Science*, 21(11), 1570-1574. https://doi.org/10.1177/0956797610384145
+[^1]: DeLoache JS, Chiong C, Sherman K, et al. (۲۰۱۰). Do babies learn from baby media? *Psychological Science*, 21(11), 1570-1574. https://doi.org/10.1177/0956797610384145
 
-[^2]: Strouse GA, Samson JE (2021). Learning from video: a meta-analysis of the video deficit in children ages 0 to 6 years. *Child Development*, 92(1), e20-e38. https://doi.org/10.1111/cdev.13429
+[^2]: Strouse GA, Samson JE (۲۰۲۱). Learning from video: a meta-analysis of the video deficit in children ages 0 to 6 years. *Child Development*, 92(1), e20-e38. https://doi.org/10.1111/cdev.13429
 
-[^3]: Early Years Screen Time Advisory Group (2026). Screen use by children aged under 5: independent report. Department for Education and Department of Health and Social Care, pp. 4, 9 and 22. https://www.gov.uk/government/publications/screen-use-by-children-aged-under-5
+[^3]: Early Years Screen Time Advisory Group (۲۰۲۶). Screen use by children aged under 5: independent report. Department for Education و Department of Health and Social Care، صفحه‌های ۴، ۹ و ۲۲. https://www.gov.uk/government/publications/screen-use-by-children-aged-under-5
 
-[^4]: World Health Organization (2019). To grow up healthy, children need to sit less and play more (news release, 24 April 2019). https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
+[^4]: World Health Organization (۲۰۱۹). To grow up healthy, children need to sit less and play more (اطلاعیهٔ خبری، ۲۴ آوریل ۲۰۱۹). https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
 
-[^5]: Best Start in Life, UK Government (2026). Screen time for under 5s. https://beststartinlife.gov.uk/screen-time-under-5s
+[^5]: Best Start in Life, UK Government (۲۰۲۶). Screen time for under 5s. https://beststartinlife.gov.uk/screen-time-under-5s
 
-[^6]: Bark (2026). Ms. Rachel: a YouTube channel review for parents. https://www.bark.us/content-review/ms-rachel-review/
+[^6]: Bark (۲۰۲۶). Ms. Rachel: a YouTube channel review for parents. https://www.bark.us/content-review/ms-rachel-review/
 
-[^7]: Mello-Klein C (2025). YouTube star Ms. Rachel is bringing her children's songs to Netflix. But are they good or bad for teaching children? Northeastern Global News. https://news.northeastern.edu/?p=252356
+[^7]: Mello-Klein C (۲۰۲۵). YouTube star Ms. Rachel is bringing her children's songs to Netflix. But are they good or bad for teaching children? Northeastern Global News. https://news.northeastern.edu/?p=252356
 
-[^8]: NHS (2023). Help your baby learn to talk. https://www.nhs.uk/baby/babys-development/play-and-learning/help-your-baby-learn-to-talk/
+[^8]: NHS (۲۰۲۳). Help your baby learn to talk. https://www.nhs.uk/baby/babys-development/play-and-learning/help-your-baby-learn-to-talk/
 
-[^9]: Centers for Disease Control and Prevention (2026). Milestones by 18 months. *Learn the Signs. Act Early.* https://www.cdc.gov/act-early/milestones/18-months.html
+[^9]: Centers for Disease Control and Prevention (۲۰۲۶). Milestones by 18 months. *Learn the Signs. Act Early.* https://www.cdc.gov/act-early/milestones/18-months.html
