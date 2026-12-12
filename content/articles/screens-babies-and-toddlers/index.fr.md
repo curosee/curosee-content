@@ -45,7 +45,7 @@ Les bébés et les tout-petits apprennent avec les personnes, le jeu et la parol
 Elles s'accordent pour dire que les personnes passent d'abord, mais elles placent la limite à des endroits différents.
 
 - **OMS (2019) :** les écrans sont déconseillés avant 1 an et pour les enfants de 1 an. À 2 ans, pas plus d'1 heure par jour de temps assis devant un écran ; moins, c'est mieux. La lecture et les histoires racontées par un adulte sont encouragées.[^1]
-- **Académie américaine de pédiatrie (AAP, 2026) :** pas de limite de temps fixe. Les bébés de moins de 18 mois « apprennent mieux par les interactions réelles ». L'accent est mis sur le fait de regarder ensemble, la qualité des contenus et des moments en famille sans écran.[^2]
+- **Académie américaine de pédiatrie (AAP, 2026) :** pas de limite de temps fixe. Les bébés de moins de 18 mois apprennent mieux par les interactions réelles. L'accent est mis sur le fait de regarder ensemble, la qualité des contenus et des moments en famille sans écran.[^2]
 - **Commission d'experts française (2024) :** pas d'écran avant 3 ans. Les appels vidéo courts et occasionnels avec la famille ne sont pas condamnés.[^3]
 
 Ces positions diffèrent parce que chacune répond à une question différente. L'OMS s'intéresse à l'activité et au sommeil des moins de 5 ans, l'AAP au contexte et à la qualité, et la commission française adopte une approche de précaution. Toutes trois s'accordent sur un point : les jeunes enfants apprennent mieux avec de vraies personnes, le jeu et la conversation.
@@ -98,7 +98,7 @@ Tous les parents ont des jours où un écran offre dix minutes pour cuisiner, se
 3. Faites une pause et attendez. Répondez à chaque son, mot ou bruit comme s'il faisait partie de la conversation.
 4. Laissez votre tout-petit vous imiter : remuer dans la casserole vide, taper, vous passer des objets, répéter les mots.
 
-Imprimez les [cartes d'activités 0-2 ans](/printables/activity-cards-ages-0-2) pour d'autres jeux du quotidien. Pour aller plus loin, lisez nos [idées de jeux sans écran avant 5 ans](/articles/offline-play-ideas-under-5) et notre [guide du temps d'écran par âge](/articles/screen-time-by-age).
+Imprimez les [Cartes d'activités hors écran : 0 à 2 ans](/printables/activity-cards-ages-0-2) pour d'autres jeux du quotidien. Pour aller plus loin, lisez nos [idées de jeux sans écran avant 5 ans](/articles/offline-play-ideas-under-5) et notre [guide du temps d'écran par âge](/articles/screen-time-by-age).
 
 ## Quand demander de l'aide
 
