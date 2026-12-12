@@ -117,6 +117,19 @@ Checked against origin/main (sourceHash b965dbc58d376168 is the main source hash
 - Optional: « Restez léger » is masculine for a "vous" reader; « Gardez un ton léger » fits every parent.
 - Optional: « qu'il veut se faire du mal ou ne plus vivre » could follow the help wording, « ou ne plus vouloir vivre ».
 
+### Language es (language-es-9, round 1)
+
+Checked against origin/main source (sourceHash b965dbc58d376168 matches main). Help wording (es) word for word, «¿Estás pensando en suicidarte?», "act today", "stay with them", the sexual-image exception, 72 %, ages 13-17, the settlement date and court, the table and all footnotes match. Course and printable titles are the site's.
+
+Footnote 1 now cites UNICEF LAC's Spanish page. I opened it (2026-12-11): it is real, has no date, its H1 is exactly "La inteligencia artificial y la infancia: oportunidades, riesgos y cómo acompañar su uso", and it carries the same content as the English page (same Ying Xu interview, robot vacuums and smart speakers, dependent relationships). Its Spanish wording of the quote is "muchos sistemas de IA, por diseño, son siempre complacientes y alentadores", so «siempre complacientes y alentadores» is UNICEF's own Spanish wording. The Cambridge quote is paraphrased without quotation marks.
+
+None blocking. Optional:
+
+- "son, por diseño, «siempre…»": "por diseño" is in UNICEF's text but not in our source sentence; fine to keep, or drop it to match the source.
+- "confidentes casi humanos, que parecen de verdad" is heavy. → "confidentes realistas, casi humanos".
+- "la familia acordó cerrarla con un acuerdo" repeats itself. → "la familia aceptó llegar a un acuerdo".
+- "y pregunta a la policía" → "y pregunta a la policía qué hacer" (as in the other es articles).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -129,4 +142,6 @@ Checked against origin/main (sourceHash b965dbc58d376168 is the main source hash
 | Language ar        | pass    | 3a136101bc82ced7 | language-ar-6   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
 | Language fr        | pass    | 7a57ba9dfbf52b53 | language-fr-8   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-9 | 2026-12-11 |
+| Language es        | pass    | 7772a9a73a01a883 | language-es-9   | 2026-12-11 |
 | Advisor            | pass    | e9b028372cf046db | advisor         | 2026-12-11 |

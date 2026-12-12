@@ -85,6 +85,16 @@ Optional:
 
 None. The three optional notes were taken (ac1eb7a): "ولا تشاركوه مع أحد", "إنه يُصغي إلى كلمات يعرفها" and "اتركوا معه ثلاث جمل". Nothing else changed; sourceHash still 09bb4d707fc7559f.
 
+### Language es (language-es-9, round 1)
+
+Checked against origin/main source (sourceHash 09bb4d707fc7559f matches main). The three sentences, the table by age, the sexual-content line ("no hagas captura de pantalla ni lo compartas… no es culpa suya"), homework ages, ChatGPT 13 and footnotes match. Printable title matches the site's deck title.
+
+Footnote 1 now cites UNICEF LAC's Spanish page. I opened it (2026-12-11): real, undated, H1 exactly as cited ("La inteligencia artificial y la infancia: oportunidades, riesgos y cómo acompañar su uso"), same content as the English page. Its Spanish text says "robots aspiradoras o los altavoces inteligentes… siguen instrucciones, reconocen patrones o responden a nuestras voces, pero no «piensan» ni «sienten» como las personas", which our unquoted sentence follows.
+
+None. Optional:
+
+- "Esta es una explicación sencilla de la inteligencia artificial para niños:" is longer than the source's "Here is a simple answer:". → "Esta es una respuesta sencilla:" if the keyword isn't needed here.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -92,8 +102,8 @@ None. The three optional notes were taken (ac1eb7a): "ولا تشاركوه مع
 | Writer             | written | eb0198044cff4be9 | writer-5j       | 2026-12-11 |
 | Sources            | pass    | eb0198044cff4be9 | sources-f       | 2026-12-11 |
 | Quality and safety | pass    | eb0198044cff4be9 | safety-f        | 2026-12-11 |
-| Translator es      |         |                  |                 |            |
-| Language es        | pending |                  |                 |            |
 | Translator ar      | written |                  | translator-ar-9 | 2026-12-11 |
 | Language ar        | pass    | 8e9f1475d79928ad | language-ar-8   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-9 | 2026-12-11 |
+| Language es        | pass    | 48114c3b3e793076 | language-es-9   | 2026-12-11 |
 | Advisor            | pass    | eb0198044cff4be9 | advisor         | 2026-12-11 |

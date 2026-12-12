@@ -135,6 +135,23 @@ Checked against origin/main (sourceHash b236605d7781134c is the main source hash
 - Checked and fine. Safety: under 18 the answer is no, and a teen who still can probably has an adult birthday on the account; the table's "if it ever turned sexual, ask the police first, and don't download or share the chats"; no mocking, no taking the phone as a punishment; the two questions; « Ce n'est pas ta faute. »; don't open a sexual picture and the picture sentence whole; note the account name and dates, ask the police; self-harm or a character that talked about dying: « agissez aujourd'hui. Restez avec lui et demandez : « Est-ce que tu penses à te tuer ? » »; we wouldn't help a teen back onto an adult account; both help-wording sentences word for word. Facts: 24 November 2025, US first; the Garante fine of 158 000 € and 120 days, no public follow-up as of 11 December 2026; Chapter 11, the 2 December buyer, under-18 accounts not transferred, Delaware court not yet approved, hearing moved to the week of 14 December; the January 2026 settlement in the Middle District of Florida, no liability admitted; footnotes 1-7 unchanged; course title as on the site. Title 58 characters, description 156; French spacing throughout.
 - Optional: « a annoncé que l'appli continuerait de fonctionner, et que les comptes des moins de 18 ans ... » reads better without the comma before « et que ».
 
+### Language es (language-es-9, round 1)
+
+Checked against origin/main source (sourceHash b236605d7781134c matches main). Help wording (es) word for word, «¿Estás pensando en suicidarte?», the sexual-image exception, the €158,000 / 120 days, dates, case and court details and the course title all match. No English quote is shown in quotation marks.
+
+1. Meaning (opening, the answer-first sentence). "¿Es seguro Character.AI para un menor de 18? La respuesta es no: desde finales de 2025, la app empezó a cerrar…" turns the source's answer to "can my teen still use it?" into a safety verdict the source doesn't give, with a reason that doesn't answer it. → "¿Puede un menor de 18 seguir usándolo? La respuesta es no: desde finales de 2025, la app empezó a cerrar el chat libre con personajes a los adolescentes, empezando por Estados Unidos."
+2. Meaning (description). "Character.AI cierra el chat libre…" is flat; the source says it "has been ending" it, gradually, country by country. → "Desde fines de 2025, Character.AI va cerrando el chat libre con personajes a menores de 18, primero en EE. UU. Si tu hijo aún chatea, mira su edad en la cuenta." (160 characters.)
+3. Footnote 4, reader-visible gloss left in English: "case no. 26-11603 (BLS)" → "caso n.º 26-11603 (BLS)".
+
+Optional:
+
+- "pregunta a la policía" (twice: body and table "pregunta antes a la policía") reads as asking the police a question; the other es articles say "pregunta a la policía qué hacer". → "pregunta a la policía qué hacer" / "pregunta antes a la policía qué hacer".
+- "acordaron cerrar con un acuerdo" repeats itself. → "llegaron a un acuerdo para cerrar varias demandas".
+
+### Language es (language-es-9, round 2)
+
+Diff 5ab4099 checked: fixes 1-3 applied word for word (opening "¿Puede un menor de 18 seguir usándolo? La respuesta es no", description with "va cerrando" at 160 characters, footnote 4 "caso n.º 26-11603 (BLS)"), and the optional ones taken ("pregunta a la policía qué hacer" in the body and table, "llegaron a un acuerdo para cerrar"). Safety sentences and help wording untouched; sourceHash still b236605d7781134c. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -147,4 +164,6 @@ Checked against origin/main (sourceHash b236605d7781134c is the main source hash
 | Language ar        | pass    | e78310808ffa3465 | language-ar-6   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
 | Language fr        | pass    | 05b07e55bd188525 | language-fr-8   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-9 | 2026-12-11 |
+| Language es        | pass    | 122fe08dc88d94e4 | language-es-9   | 2026-12-12 |
 | Advisor            | pass    | 36642aa8723b4922 | advisor         | 2026-12-11 |

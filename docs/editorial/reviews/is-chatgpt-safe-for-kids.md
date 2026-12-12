@@ -117,6 +117,21 @@ Checked against origin/main (sourceHash bef34d94fc00fbf0 is the main source hash
 
 - Checked fcbfd69: the description is the corrected one, with « et les filtres activés » (152 characters); the heading is « reliez les comptes en toute transparence »; the rule says « qui te met mal à l'aise »; French spacing kept; nothing else changed. The « (donc ni en France ni en Belgique) » gloss stays (coordinator ruling, consistent with my round 1 note). Pass.
 
+### Language es (language-es-9, round 1)
+
+Checked against origin/main source (sourceHash bef34d94fc00fbf0 matches main). Safety sentences, help wording (es, word for word), «¿Estás pensando en suicidarte?», ages, table cells, dates and footnotes all match. English quotes are paraphrased without quotation marks, so the translated-quotes rule holds. Footnote 8 is a description in the source too ("Press release on the lawsuit against OpenAI"), not the release's title, so translating it is fine.
+
+1. Fact (gender of a real official). "El 17 de noviembre de 2026, la fiscal general de Oregón demandó a OpenAI" → "El 17 de noviembre de 2026, el fiscal general de Oregón demandó a OpenAI". Oregon's attorney general is Dan Rayfield (OPB, footnote 9, uses "he").
+
+Optional:
+
+- Table, "Modo adolescente": "Se activa solo cuando…" can be read as "only when". → "Se activa automáticamente cuando…".
+- "Háganlo juntos, y dile lo que podrás y lo que no podrás ver" mixes ustedes and tú. → "Hazlo a su lado, y dile lo que podrás y lo que no podrás ver".
+
+### Language es (language-es-9, round 2)
+
+Diff a6c825b checked: fix 1 applied word for word ("el fiscal general de Oregón"), and both optional changes taken ("Se activa automáticamente cuando…", "Hazlo a su lado"). Nothing else changed; sourceHash still bef34d94fc00fbf0. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -129,4 +144,6 @@ Checked against origin/main (sourceHash bef34d94fc00fbf0 is the main source hash
 | Language ar        | pass    | 00941ac3bcd63455 | language-ar-6   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
 | Language fr        | pass    | b85432e1d60e7f26 | language-fr-8   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-9 | 2026-12-11 |
+| Language es        | pass    | ad8ad069edd54221 | language-es-9   | 2026-12-12 |
 | Advisor            | pass    | ab7a3993a48895d0 | advisor         | 2026-12-11 |
