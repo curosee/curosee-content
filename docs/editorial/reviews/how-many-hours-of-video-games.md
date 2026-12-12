@@ -116,6 +116,8 @@ None.
 
 - Optional: offline step 1 mixes "Elijan ... escriban" with "Mantén": "Elijan un juego al que pueda jugar toda la familia y escriban los nombres de los jugadores en una hoja. Mantengan las piezas pequeñas lejos de los menores de 3 años." "juega casi todas las tardes, a menudo más" → "juega casi todas las tardes, a menudo más de una hora".
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = tool title «محاسبه‌گر زمان صفحه»; footnote years and dates in Persian; English notes (parent explainer, pages, launched, quoted in, Sweden gloss, China notice) in Persian.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
