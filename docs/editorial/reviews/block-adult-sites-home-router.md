@@ -107,6 +107,12 @@ Optional, not blocking:
 
 Pass. Diff since round 1: «no pasa de la puerta de casa», «Eran más los que la habían visto», «que te hace sentir mal o te confunde» and «un sitio discreto». The message to the child keeps «No te vas a meter en un lío y no te voy a quitar el móvil». The safety paragraphs are untouched.
 
+### Language fr (language-fr-6, round 1)
+
+Pass. None.
+
+Checked. Safety, word for word: "it stops at the front door"; filter, don't log, "checking on another adult in secret is spying" (« surveiller un autre adulte en secret, c'est de l'espionnage ») with the domestic-abuse service; "No filter catches everything"; the not-covered column complete (mobile data, other wifi, pictures in apps, own DNS or VPN); "You won't be in trouble, and I won't take your phone"; don't punish, not their fault, listen before changing a rule; a sexual picture of a child, real or AI-made: don't open it again, screenshot, copy, forward, or show the school, names and dates, police or child protection; `When to get help`: straight away, stay with your child, not their fault, how they are coping, don't reply, pay or send, keep the messages and the account, don't delete, but don't screenshot, copy or forward any picture; both help-wording sentences exactly as the fr row. Facts: 1.1.1.3, 1.0.0.3, 2606:4700:4700::1113 and ::1003 unchanged, four UK providers, 2023, 1 000 young people aged 16 to 21, 13, 10 % by 9 (« dès 9 ans » keeps 9 included), social media more than adult sites, 10 minutes a week, ages 8 and up. 7 footnotes, 3 internal links; course link text « Élever des enfants dans un monde numérique » as in the course list. iPhone « Limiter les sites web pour adultes » matches French iOS; the Family Link label is reasonable. Title 53, description 153, status machine, sourceHash 694fd37a02be34de = source. U+00A0 typography right (also in « 1 000 » and « 10 % »). Reads as written in French (« box », « l'annuaire d'internet », « la boîte à questions »).
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -119,4 +125,6 @@ Pass. Diff since round 1: «no pasa de la puerta de casa», «Eran más los que 
 | Language ar        | pass                                        | b7295d28bb3d91d6 | language-ar-1   | 2026-12-11 |
 | Translator es      | written                                     |                  | translator-es-6 | 2026-12-11 |
 | Language es        | pass                                        | 01120aad29ad6fbc | language-es-6   | 2026-12-11 |
+| Translator fr      | written                                     |                  | translator-fr-6 | 2026-12-11 |
+| Language fr        | pass                                        | 71f548a0d3022250 | language-fr-6   | 2026-12-11 |
 | Advisor            | pass                                        | 1ca93e6f7415b76a | advisor         | 2026-12-11 |

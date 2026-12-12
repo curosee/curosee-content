@@ -118,6 +118,24 @@ Second safety (safety2-f), follow-up round 2, read in Arabic: only the blackmail
 
 Sources, follow-up 2 (sources-f, 2026-12-11, Text 3656dce918413235): the blackmail link (ar and en) now goes to /articles/child-blackmailed-online, which matches the paragraph and is published in en; no fact changed. Note, not blocking: it has no ar version yet (missing-locales.yml, due 2026-12-25), so ar readers get the "other languages" page until then; the steps themselves are in the paragraph. Pass.
 
+### Language fr (language-fr-6, round 1)
+
+Fail. Compared with `git show origin/main:content/articles/roblox-ban-arab-countries/index.ar.md`, the source as changed after this branch split.
+
+- SOURCE CHANGED (link): the ar blackmail paragraph now ends with [حين يهدّد أحدٌ بنشر صور طفلكم](/articles/child-blackmailed-online). The fr still has « Les étapes des premières heures : [ce qu'il faut faire dans les premières 24 heures](/articles/child-cyberbullied-what-to-do). » Write: « Les étapes des premières heures : [quand quelqu'un menace de diffuser les photos de votre enfant](/articles/child-blackmailed-online). »
+- SOURCE CHANGED (sourceHash): translation.sourceHash is c0d8d61a4babd360 (the old ar). It must be 8ce085d8b8c2cced, the hash of the ar source on origin/main.
+- SOURCE CHANGED (offline step 2): the ar now says « أصدقاء طفلكم » (your child's friends) instead of « أصدقاءه ». The fr « Invitez dehors ses amis de l'école ou du quartier » has the same unclear « ses » (the step before is about your own childhood). Write: « Invitez dehors les amis de votre enfant, de l'école ou du quartier, pas seulement ceux qu'il connaît par le jeu en ligne. »
+- FACT (dropped clause): the description leaves out the source's last clause « وتجدون لأصدقائه مكانًا آخر » (and find somewhere else for their friends). Write: "Roblox est bloqué en Égypte et dans plusieurs pays arabes pour protéger les enfants. Décision, date et source par pays, quoi dire et où retrouver ses amis." (155 characters).
+- FACT (quotations): our translations are in guillemets as if they were the sources' words: « les valeurs morales et éducatives des enfants et des jeunes », « Des risques sécuritaires, sociaux et comportementaux », « Des risques pour la sécurité des enfants », « restera indisponible sur la plupart des marchés du Moyen-Orient », « peuvent varier selon la région ». The sources are in Arabic or English. Keep the guillemets and add one line just under the table, before « En Égypte, le 13 septembre 2026 » : « Les citations sont traduites par nos soins. » (or drop the guillemets in all five).
+
+Checked and fine. Safety: we don't get round the law, even if a classmate says they have a way (the only mention of a way around); free Robux: install no app, open no link; blackmail: stay with them, « Ce n'est pas ta faute. », how they feel and cope, pay nothing, your child sends nothing more, keep the messages, don't screenshot, copy, send or show anyone any sexual picture, names, dates, threats, police or child protection, don't confront the person even if you know them; offline: an adult between the children and any road, nobody hides in a car, a boot or anything that locks; both help-wording sentences exactly as the fr row, then « Est-ce que tu penses à te tuer ? »; not medical or legal advice. Facts: every table row and cell (10 rows of countries, bodies, dates 1 and 4 February 2026, October 2025, June 2025, 13 August 2025, November 2025, 21 August and 29 October 2025, September 2025, 2020, December 2025, 13 October 2026, reasons, sources), the 13 September 2026 ruling (inadmissible, no direct personal interest, no ruling on lawfulness), June 2026 statement as the company's decision, 17 footnotes with Arabic titles kept and French glosses. Printable names match messages/fr.json. Title 59, seo title 58, description 158, status machine. U+00A0 typography right.
+
+Optional: the footnotes of English-titled sources keep English dates (« (1 February 2026, mis à jour le 2 février) », « (20 October 2025) », « (11 February 2026) », « (13 August 2025) », « (29 October 2025) », « (12 September 2025) », « (14 October 2026) », « (4 September 2025) », « (16 June 2026) », « (13 April 2026) » in [^1], [^3], [^4], [^5], [^7], [^8], [^9], [^10], [^13], [^17]) while the others are French (« (21 août 2025) »). Write them in French: « (1er février 2026, mis à jour le 2 février) », « (20 octobre 2025) » and so on.
+
+### Language fr (language-fr-6, round 2)
+
+Checked the diff (13d0da7) against origin/main's ar: the link is now « [quand quelqu'un menace de diffuser les photos de votre enfant](/articles/child-blackmailed-online) »; translation.sourceHash is 8ce085d8b8c2cced (the stale warning on this branch is expected, the branch still holds the old ar); step 2 « Invitez dehors les amis de votre enfant, de l'école ou du quartier »; the description ends « quoi dire et où retrouver ses amis. » (155); « Les citations sont traduites par nos soins. » sits under the table; the optional footnote dates are now French. All as written; nothing else changed; title 59 and typography checked again. None.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
@@ -128,4 +146,6 @@ Sources, follow-up 2 (sources-f, 2026-12-11, Text 3656dce918413235): the blackma
 | Second safety      | pass                 | 3656dce918413235 | safety2-f       | 2026-12-11 |
 | Translator en      | translated (machine) |                  | translator-ar-1 | 2026-12-11 |
 | Language en        | pass                 | 211f6bd9dbdc0177 | language-en-f   | 2026-12-11 |
+| Translator fr      | written              |                  | translator-fr-6 | 2026-12-11 |
+| Language fr        | pass                 | 28be310c43e850b0 | language-fr-6   | 2026-12-11 |
 | Advisor            | pass                 | 3656dce918413235 | advisor         | 2026-12-11 |

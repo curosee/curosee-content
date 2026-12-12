@@ -100,6 +100,20 @@ None.
 
 Checked: step 1 keeps "every parent or guardian in the group can manage the controls" and the domestic-abuse sentence whole: «از کسی در گروه می‌ترسید؟ دست نگه دارید و اول از یک نهاد حمایت در برابر خشونت خانگی کمک بخواهید» with the Find A Helpline link; step 4 keeps "we won't guess" and "ask Apple Support before you buy"; "a Google account isn't supervision" and the router filter "only at home"; torch never into someone's eyes. Facts: four table rows and every cell (Android ۱۷, iOS ۱۶, version ۲۷, "another country"), ۱۱ December ۲۰۲۶, ۳۰ minutes, ages ۸ to ۱۵; 10 footnotes and all links unchanged; tool name «برنامهٔ رسانه‌ای خانواده» as in messages/fa.json. The English-menu label note is acceptable; Latin script (32%) is the menu paths, product names and footnotes. Frontmatter: sourceHash 2ed601b4c04a0e42 matches, status machine, title 58, seo.title 60, description 158. ی/ک, ZWNJ, digits, punctuation correct.
 
+### Language fr (language-fr-6, round 1)
+
+Fail. One problem; everything else is right.
+
+- FACT (quotation): « Apple indique que le code Temps d'écran peut être défini depuis l'appareil d'un parent « ou directement sur l'appareil de votre enfant ». » Apple's own French page (support.apple.com/fr-fr/guide/child-safety/ty3v2rlzjie5/web) says « Vous définissez ce code sur votre propre appareil ou directement sur celui de votre enfant. », so the guillemets quote words Apple does not use; [^4] is the English page. Write: « Apple indique que le code Temps d'écran peut être défini depuis l'appareil d'un parent ou directement sur celui de votre enfant. » (no guillemets).
+
+Checked and fine. Safety: "Afraid of someone in the group? Stop" with a domestic-abuse service first (« service d'aide aux victimes de violences conjugales ou familiales », Find A Helpline by country); "A Google account on your child's iPhone isn't supervision"; the router filter only at home; tell your child what the controls do and what you can see (CNIL); the torch never into someone's eyes; an adult outside in the garden. Facts: every table cell (Android 17, iOS 16, version 27, the country limits of Family Link, "it can't supervise an iPhone"), 11 December 2026, the family organizer must be an adult, ages 8 to 15, 30 minutes: all kept. 10 footnotes, 2 internal links and the tool link match; tool name « Plan médias familial » matches messages/fr.json. Menu names « Code et gestion » and « Verrouiller les réglages Temps d'écran » match Apple's French page; « Définir comme parent/tuteur », « Approuver sur l'appareil », « Temps d'arrêt », « mode École » are reasonable and accepted unverified. Title 57, seo title 59, description 157, status machine, sourceHash 2ed601b4c04a0e42 = source. U+00A0 typography right. « box internet » for home router is the right French word.
+
+Optional: none.
+
+### Language fr (language-fr-6, round 2)
+
+Checked the diff (08ad5c4): « peut être défini depuis l'appareil d'un parent ou directement sur celui de votre enfant. », without guillemets, as written. Nothing else changed; sourceHash, status, title 57, description 157 and typography checked again. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -113,4 +127,6 @@ Checked: step 1 keeps "every parent or guardian in the group can manage the cont
 | Language ar        | pass    | 8227da75b5afd362 | language-ar-5     | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-5   | 2026-12-11 |
 | Language fa        | pass    | 9ed8553c79725b17 | language-fa-5     | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-6   | 2026-12-11 |
+| Language fr        | pass    | 956118f540ca1b37 | language-fr-6     | 2026-12-11 |
 | Advisor            | pass    | 534bdd0001edacbf | advisor           | 2026-12-11 |

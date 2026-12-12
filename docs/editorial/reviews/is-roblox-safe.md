@@ -101,6 +101,21 @@ Optional, not blocking:
 
 None. Fixed (da14b7d): the media-plan link now reads «خطة الإعلام العائلية»; the three optional notes applied as given. The direct question «هل تفكّر في قتل نفسك؟» is the ar ruling, unchanged. Nothing else changed in the diff.
 
+### Language fr (language-fr-6, round 1)
+
+Fail. Two quotation problems; everything else is right.
+
+- FACT (quotation): « a remplacé son PEGI 7 pour Roblox par la mention « accompagnement parental recommandé » : Roblox est « une plateforme aux contenus variés plutôt qu'un jeu individuel ».[^1] » [^1] is PEGI's English page, so both pairs of guillemets present our translation as PEGI's own words. Write: « a remplacé son PEGI 7 pour Roblox par la mention « parental guidance recommended » (accompagnement parental recommandé) : pour PEGI, Roblox est une plateforme aux contenus variés plutôt qu'un jeu individuel.[^1] »
+- FACT (quotation): « qui précise que les âges et les réglages « peuvent varier selon la région » » ([^2] and [^3] are English pages). Write: « qui précise que les âges et les réglages peuvent varier selon la région ».
+
+Checked and fine. Safety, word for word: chat left off from 5 to 8, only a linked parent can turn it on, nobody chats without an age check; Trusted Friends only, people known outside the game, plus people you have met; Oklahoma: "allegations, not a court's findings" (« des accusations, pas des conclusions d'un tribunal »); "You won't be in trouble"; the four steps (calm, not their fault; keep messages and account, delete nothing; never screenshot, copy, send on or show the school a sexual picture, real or AI-made, even to report it; names, dates, what was said, police or child protection; then report and block a stranger, don't confront someone you know); threatened: stay with them, how they are coping, don't pay or send more; small pieces away from children under 3; both help-wording sentences exactly as the fr row, then « Est-ce que tu penses à te tuer ? ». Facts: 2022, PEGI 7, June 2026, every table cell (5 to 8, 9 to 15, 16+, Minimal/Mild, Moderate, Restricted 18+, 13 and 16, 16 to 18), 11 December 2026, May 2026, as young as 5, 30 minutes, ages 5 to 10. 5 footnotes, 2 internal links, 2 tool links with names from messages/fr.json. Roblox labels (« Minimal », « Léger », « Modéré », « Restreint », « Amis de confiance », « Contrôle parental ») accepted. Title 57, description 159, status machine, sourceHash ffffc24f0805d067 = source. U+00A0 typography right.
+
+Optional: none.
+
+### Language fr (language-fr-6, round 2)
+
+Checked the diff (9ff3653): « la mention « parental guidance recommended » (accompagnement parental recommandé) : pour PEGI, Roblox est une plateforme aux contenus variés plutôt qu'un jeu individuel.[^1] » and « les âges et les réglages peuvent varier selon la région », as written, U+00A0 inside the new guillemets. Nothing else changed; sourceHash, status, title 57, description 159 checked again. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -113,4 +128,6 @@ None. Fixed (da14b7d): the media-plan link now reads «خطة الإعلام ا�
 | Language es        | pass    | 89d99a3bcf5c2a25 | language-es-6   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
 | Language ar        | pass    | 4ba656d7acee8326 | language-ar-5   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-6 | 2026-12-11 |
+| Language fr        | pass    | a7a2b519f3732ad4 | language-fr-6   | 2026-12-11 |
 | Advisor            | pass    | 250f3b4828627e5e | advisor         | 2026-12-11 |
