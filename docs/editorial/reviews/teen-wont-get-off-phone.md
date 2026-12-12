@@ -151,6 +151,8 @@ Checked the diff: "Si les prévenir semble risqué pour votre ado, trouvez aussi
 
 Editor ar, follow-ups (2026-12-12), editor-ar-B: safety: «راجعوا طبيبًا قريبًا» → «راجعوا طبيبًا في أقرب وقت» ("soon"); footnotes 1-2 notes and dates in Arabic.
 
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -160,7 +162,7 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: safety: «راجعوا طبيب
 | Quality and safety | pass                                        | fae6356763164372 | safety-df       | 2026-12-11 |
 | Second safety      | pass                                        | fae6356763164372 | safety2-d       | 2026-12-11 |
 | Translator ar      | translated (machine), round 1 fixes applied |                  | translator-ar-1 | 2026-12-11 |
-| Language ar        | pass                                        | 02ebac864a5749b7 | language-ar-1   | 2026-12-11 |
+| Language ar        | pass                                        | 8a05ef65593b7120 | language-ar-fB  | 2026-12-12 |
 | Translator es      | written                                     |                  | translator-es-6 | 2026-12-11 |
 | Language es        | pass                                        | e58220bfbcfe35c2 | language-es-6   | 2026-12-11 |
 | Translator fa      | written                                     |                  | translator-fa-5 | 2026-12-11 |

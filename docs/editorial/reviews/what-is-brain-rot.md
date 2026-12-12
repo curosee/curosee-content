@@ -82,6 +82,8 @@ Pass. "pregúntale por el rato que pasa deslizando en el móvil" applied; nothin
 
 Editor ar, follow-ups (2026-12-12), editor-ar-B: Oxford definition quote marked «(ترجمتنا)»; course link text «هاتفك ليس من يتحكم بك».
 
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -90,7 +92,7 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: Oxford definition quote marked 
 | Sources            | pass                                        | a5449cb84a9cafaf | sources-ce      | 2026-12-11 |
 | Quality and safety | pass                                        | a5449cb84a9cafaf | safety-ce       | 2026-12-11 |
 | Translator ar      | translated (machine), round 1 fixes applied |                  | translator-ar-1 | 2026-12-11 |
-| Language ar        | pass                                        | 820338eea8c91ca5 | language-ar-1   | 2026-12-11 |
+| Language ar        | pass                                        | 5081ea61a885ee0a | language-ar-fB  | 2026-12-12 |
 | Translator fr      | written                                     |                  | translator-fr-4 | 2026-12-11 |
 | Language fr        | pass                                        | c1c2c5fd765392da | language-fr-4   | 2026-12-11 |
 | Translator es      | written                                     |                  | translator-es-4 | 2026-12-11 |

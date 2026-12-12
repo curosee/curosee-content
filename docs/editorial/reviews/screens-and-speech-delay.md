@@ -128,6 +128,8 @@ Pass. Blocking fix done: "Dale el que intente agarrar, mire o intente decir." Op
 
 Editor ar, follow-ups (2026-12-12), editor-ar-B: quote from the American Family Physician review marked «(ترجمتنا)».
 
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -137,7 +139,7 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: quote from the American Family 
 | Quality and safety | pass    | c3edc63ec21f6955 | safety-bh       | 2026-12-11 |
 | Second safety      | pass    | c3edc63ec21f6955 | safety2-a       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
-| Language ar        | pass    | 1ba49bcd84732552 | language-ar-2   | 2026-12-11 |
+| Language ar        | pass    | e82419a7e1e6939a | language-ar-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |
 | Language fr        | pass    | a652028dc8a07975 | language-fr-3   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |

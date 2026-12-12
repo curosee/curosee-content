@@ -118,6 +118,8 @@ Checked the diff (cae8366): « votre enfant invente un parcours » and « se cha
 
 Editor ar, follow-ups (2026-12-12), editor-ar-B: /tools/media-plan link text «خطة الإعلام العائلية».
 
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -129,7 +131,7 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: /tools/media-plan link text «�
 | Translator es      | written |                  | translator-es-3 | 2026-12-11 |
 | Language es        | pass    | b85df921ab7c911c | language-es-3   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
-| Language ar        | pass    | 7d41fe2240636d0d | language-ar-2   | 2026-12-11 |
+| Language ar        | pass    | aab07920be9b8f47 | language-ar-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |
 | Language fr        | pass    | e4db65e9ef6743ed | language-fr-3   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |

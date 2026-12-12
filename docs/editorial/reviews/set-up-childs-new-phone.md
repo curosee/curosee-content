@@ -166,6 +166,8 @@ Checked the diff (86fe1fd): "ce soir de votre côté", as suggested. Nothing els
 
 Editor ar, follow-ups (2026-12-12), editor-ar-B: /tools/media-plan link text «خطة الإعلام العائلية»; footnotes 2-3 dates in Arabic.
 
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -174,7 +176,7 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: /tools/media-plan link text «�
 | Sources            | pass    | 14ce88690d46ab4a | sources-2       | 2026-12-11 |
 | Quality and safety | pass    | 14ce88690d46ab4a | safety-2        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
-| Language ar        | pass    | f3930195b0119f9a | language-ar-4   | 2026-12-11 |
+| Language ar        | pass    | 363a8d4e05d13f25 | language-ar-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
 | Language es        | pass    | 80879ebf2c551067 | language-es-5   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |

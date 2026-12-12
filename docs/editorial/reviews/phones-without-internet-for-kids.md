@@ -98,6 +98,8 @@ Pass. Diff read: "así que prométele:" only; title kept at 58 characters (accep
 
 Editor ar, follow-ups (2026-12-12), editor-ar-B: /tools/media-plan link text «خطة الإعلام العائلية»; footnotes 1-3: dates and report note in Arabic.
 
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -108,7 +110,7 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: /tools/media-plan link text «�
 | Translator fr      | written |                  | translator-polish | 2026-12-11 |
 | Language fr        | pass    | a597e3db7bb64272 | language-fr-2     | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-5   | 2026-12-11 |
-| Language ar        | pass    | 1a09a3d8e0d78c49 | language-ar-4     | 2026-12-11 |
+| Language ar        | pass    | 41d564d910879e98 | language-ar-fB    | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5   | 2026-12-11 |
 | Language es        | pass    | 5bc65dd07ad3ddf2 | language-es-5     | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-4   | 2026-12-11 |

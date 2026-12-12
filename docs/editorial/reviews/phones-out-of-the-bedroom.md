@@ -127,6 +127,8 @@ Pass. Diff since round 1 read in full: description "Pacta el cambio durante el d
 
 Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1, 2, 4, 5: notes, gloss and dates in Arabic.
 
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -138,7 +140,7 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1, 2, 4, 5: notes, gl
 | Translator fr      | written |                  | translator-fr-4 | 2026-12-11 |
 | Language fr        | pass    | bd3804eaddce1c5f | language-fr-4   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
-| Language ar        | pass    | 839eb79ac317174f | language-ar-3   | 2026-12-11 |
+| Language ar        | pass    | 90e38550ce9f892c | language-ar-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
 | Language es        | pass    | 497404fbae88d29f | language-es-5   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |

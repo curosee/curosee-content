@@ -122,6 +122,8 @@ Checked the diff (3ae9444): « Si un inconnu envoie des messages à votre ado o
 
 Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1-4, 6: dates, notes and gloss in Arabic.
 
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -133,7 +135,7 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1-4, 6: dates, notes 
 | Translator es      | written |                  | translator-polish | 2026-12-11 |
 | Language es        | pass    | 3cf499ed62e2d648 | language-es-2     | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-7   | 2026-12-11 |
-| Language ar        | pass    | c38ba7c8934c2f7e | language-ar-7     | 2026-12-11 |
+| Language ar        | pass    | ad2b70a894a91dfa | language-ar-fB    | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-7   | 2026-12-11 |
 | Language fr        | pass    | 02f591db6627065a | language-fr-7     | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-7   | 2026-12-11 |

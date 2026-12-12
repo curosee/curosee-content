@@ -130,6 +130,8 @@ Checked against origin/main (sourceHash b1adb31c5276f582 is the main source hash
 
 Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1-3: dates, version note and publisher gloss in Arabic.
 
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -141,7 +143,7 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1-3: dates, version n
 | Translator es      | written |                  | translator-es-8 | 2026-12-11 |
 | Language es        | pass    | b85b19872001eea7 | language-es-7   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
-| Language ar        | pass    | ab7d5405519983d3 | language-ar-6   | 2026-12-11 |
+| Language ar        | pass    | 33a354142e693053 | language-ar-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
 | Language fr        | pass    | 1a14bcaab8376930 | language-fr-8   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |

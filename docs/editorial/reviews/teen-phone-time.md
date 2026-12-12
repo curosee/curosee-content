@@ -115,6 +115,8 @@ Pass. Diff 7a3047c checked: every round 1 note applied as written, nothing else 
 
 Editor ar, follow-ups (2026-12-12), editor-ar-B: footnote 1 page note in Arabic.
 
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -126,7 +128,7 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: footnote 1 page note in Arabic.
 | Translator fr      | written |                  | translator-polish | 2026-12-11 |
 | Language fr        | pass    | dbceabd77654957e | language-fr-2     | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-2   | 2026-12-11 |
-| Language ar        | pass    | 742e1345d2dd1177 | language-ar-1     | 2026-12-11 |
+| Language ar        | pass    | 231538551b1243f0 | language-ar-fB    | 2026-12-12 |
 | Translator es      | written |                  | translator-es-2   | 2026-12-11 |
 | Language es        | pass    | 222562d0a98af48d | language-es-1     | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-1   | 2026-12-11 |

@@ -108,6 +108,8 @@ Compared with `index.en.md`, and each Google quote with Google's Spanish help pa
 
 Editor ar, follow-ups (2026-12-12), editor-ar-B: quotes from Google help pages marked «(ترجمتنا)»; footnotes 1-9: "page read on" dates in Arabic.
 
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -116,7 +118,7 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: quotes from Google help pages m
 | Sources            | pass    | 41bd7397d976c6cb | sources-g       | 2026-12-11 |
 | Quality and safety | pass    | 41bd7397d976c6cb | safety-g        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
-| Language ar        | pass    | dca9c59d26453d56 | language-ar-5   | 2026-12-11 |
+| Language ar        | pass    | 810390b18e2239a2 | language-ar-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
 | Language fr        | pass    | cc5c0290798c6935 | language-fr-7   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |

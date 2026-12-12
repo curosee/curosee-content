@@ -144,6 +144,8 @@ Both required fixes are in, word for word: the seo.title is now «Veto a las red
 
 Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1-4: dates and notes in Arabic.
 
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -152,7 +154,7 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1-4: dates and notes 
 | Sources            | pass    | 5817eee9e3b20b73 | sources-f        | 2026-12-11 |
 | Quality and safety | pass    | 5817eee9e3b20b73 | safety-f         | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-9  | 2026-12-11 |
-| Language ar        | pass    | e320cfa78222e399 | language-ar-8    | 2026-12-11 |
+| Language ar        | pass    | 5d2bae1d4eed4f84 | language-ar-fB   | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-9  | 2026-12-11 |
 | Language fr        | pass    | 27566aa954401df4 | language-fr-9    | 2026-12-11 |
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |

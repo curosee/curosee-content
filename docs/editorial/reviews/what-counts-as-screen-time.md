@@ -120,6 +120,8 @@ Checked the diff (806a3f2): the three optional fixes applied as written ("À 22 
 
 Editor ar, follow-ups (2026-12-12), editor-ar-B: footnote 7 page note in Arabic.
 
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -128,7 +130,7 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: footnote 7 page note in Arabic.
 | Sources            | pass    | 3bf5e1717704abcb | sources-2       | 2026-12-11 |
 | Quality and safety | pass    | 3bf5e1717704abcb | safety-2        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-2 | 2026-12-11 |
-| Language ar        | pass    | 410c591dc571b068 | language-ar-1   | 2026-12-11 |
+| Language ar        | pass    | ac57192960dc04b3 | language-ar-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-2 | 2026-12-11 |
 | Language es        | pass    | 68519390a66f815b | language-es-1   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |

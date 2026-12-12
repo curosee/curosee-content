@@ -127,6 +127,8 @@ Checked against origin/main (sourceHash 9ad040934394fd15 is the main source hash
 
 Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1-4: dates, publisher gloss and joiners in Arabic.
 
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -138,7 +140,7 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1-4: dates, publisher
 | Translator es      | written |                  | translator-es-8 | 2026-12-11 |
 | Language es        | pass    | 05c95425313eab17 | language-es-7   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
-| Language ar        | pass    | 65b42a9904a07b9b | language-ar-7   | 2026-12-11 |
+| Language ar        | pass    | f6db14e166f27bc7 | language-ar-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
 | Language fr        | pass    | 1c407b38f5e5a1f5 | language-fr-8   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |

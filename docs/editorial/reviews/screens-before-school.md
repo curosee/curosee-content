@@ -103,6 +103,8 @@ Pass. The required fix is in: "necesita pronto un médico o un logopeda (terapeu
 
 Editor ar, follow-ups (2026-12-12), editor-ar-B: French government quote marked «(ترجمتنا)»; footnotes 1-2: gloss, dates and note in Arabic.
 
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -113,7 +115,7 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: French government quote marked 
 | Translator fr      | written |                  | translator-polish | 2026-12-11 |
 | Language fr        | pass    | 597b910108aecf1f | language-fr-2     | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-4   | 2026-12-11 |
-| Language ar        | pass    | 414c5e123956e00a | language-ar-3     | 2026-12-11 |
+| Language ar        | pass    | 404028bf2999b1fb | language-ar-fB    | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5   | 2026-12-11 |
 | Language es        | pass    | c66af10654be1108 | language-es-5     | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-4   | 2026-12-11 |

@@ -92,6 +92,8 @@ Checked the diff (dcde641): "voyez" → "consultez", as suggested. Nothing else 
 
 Editor ar, follow-ups (2026-12-12), editor-ar-B: footnote 2 date in Arabic.
 
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -100,7 +102,7 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: footnote 2 date in Arabic.
 | Sources            | pass    | 00ea594bf95e7faa | sources-ce      | 2026-12-11 |
 | Quality and safety | pass    | 00ea594bf95e7faa | safety-ce       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
-| Language ar        | pass    | 0e64d82b4d500696 | language-ar-4   | 2026-12-11 |
+| Language ar        | pass    | 89a250f1311f6519 | language-ar-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
 | Language es        | pass    | 8977acc5f2f566de | language-es-5   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
