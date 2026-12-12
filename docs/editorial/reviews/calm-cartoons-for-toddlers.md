@@ -99,6 +99,8 @@ Checked the diff (ab503c2): the three optional fixes applied as written (« Celu
 
 - Optional note applied: «آرام‌ترین برنامهٔ دنیا» است. The diff touches nothing else. None.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = tool title «برنامه، بازی و سریال مناسب سن»; UK guidance's words (محتوای آرام و قابل‌پیش‌بینی) now reported speech; footnote years and dates in Persian, pages in Persian.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
