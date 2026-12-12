@@ -139,6 +139,7 @@ Diff a6c825b checked: fix 1 applied word for word ("el fiscal general de Oregón
 - Ten footnotes: reader-visible parts in Persian ([^8]'s descriptive title translated), source titles in English. Links and markers identical. Title 53, description 158, status machine. ی/ک, ZWNJ, digits, punctuation correct.
 - Latin share: 5.2% of letters outside footnotes (10.4% with them). Accepted: it is product and feature names (OpenAI 13, Gemini 8, Google 8, ChatGPT 7, Family Link 3, Persona, ChatGPT for Teens, KIDS Act, Find A Helpline) plus one setting name in parentheses after its Persian translation, «(reduce sensitive content)», so a parent can find it on an English screen.
 - Optional: «بعضی چیزها هرگز واردش نمی‌شوند.» reads as a description; «بعضی چیزها هرگز نباید واردش شوند.» matches the key takeaways. Offline step 1: «که اگر نبود، آن را در یک چت‌بات تایپ می‌کرد» is a little opaque; «سؤالی که معمولاً در یک چت‌بات تایپ می‌کرد» is plainer.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: footnotes: dates, access notes and glosses in Arabic.
 
 ## Verdicts
 
