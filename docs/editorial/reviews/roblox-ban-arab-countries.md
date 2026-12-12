@@ -179,6 +179,8 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: source file (ar): offline step 
 
 Editor en, round 2 (2026-12-12), editor-en-r2: offline step 2 "not only the ones they know from the game" → "not people they only know from the game" (matches the ar source: people known only from the game are not invited); sourceHash 8ce085d8b8c2cced → 6292683a8833547a.
 
+- Language en, round 2 (2026-12-12), language-en-r2: pass. `git diff origin/main` on index.en.md is two lines: offline step 2 "not only the ones they know from the game" → "Invite your child's friends from school or the neighborhood to play outside, not people they only know from the game.", which matches «لا مَن لا يعرفه إلا من اللعبة» exactly (school and neighborhood friends invited, people known only from the game excluded, no "not just" reading left), natural English; translation.sourceHash 6292683a8833547a = ar source hash; nothing else changed. en Text fbd903afb5c416e0.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
@@ -188,7 +190,7 @@ Editor en, round 2 (2026-12-12), editor-en-r2: offline step 2 "not only the ones
 | Quality and safety | pass                 | 4d3cb4dec79cce85 | safety-ar-f     | 2026-12-12 |
 | Second safety      | pass                 | 4d3cb4dec79cce85 | safety2-ar-f    | 2026-12-12 |
 | Translator en      | translated (machine) |                  | translator-ar-1 | 2026-12-11 |
-| Language en        | pass                 | 211f6bd9dbdc0177 | language-en-f   | 2026-12-11 |
+| Language en        | pass                 | fbd903afb5c416e0 | language-en-r2  | 2026-12-12 |
 | Translator fr      | written              |                  | translator-fr-6 | 2026-12-11 |
 | Language fr        | pass                 | 28be310c43e850b0 | language-fr-6   | 2026-12-11 |
 | Translator fa      | written              |                  | translator-fa-6 | 2026-12-11 |
