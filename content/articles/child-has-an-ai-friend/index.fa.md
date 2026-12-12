@@ -65,7 +65,7 @@ draft: false
 این مقاله اطلاعات عمومی است و توصیهٔ پزشکی نیست. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
 [^1]: UNICEF Latin America and the Caribbean (یونیسف، آمریکای لاتین و کارائیب). Artificial intelligence and childhood (بدون تاریخ). خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://www.unicef.org/lac/en/crianza/seguridad-proteccion/artificial-intelligence-childhood
-[^2]: University of Cambridge (دانشگاه کمبریج) (۱۵ ژوئیهٔ ۲۰۲۴). AI chatbots have shown they have an 'empathy gap' that children are likely to miss. دربارهٔ Kurian N. (2024), *Learning, Media and Technology*. https://cam.ac.uk/research/news/ai-chatbots-have-shown-they-have-an-empathy-gap-that-children-are-likely-to-miss
+[^2]: University of Cambridge (دانشگاه کمبریج) (۱۵ ژوئیهٔ ۲۰۲۴). AI chatbots have shown they have an 'empathy gap' that children are likely to miss. دربارهٔ Kurian N. (۲۰۲۴), *Learning, Media and Technology*. https://cam.ac.uk/research/news/ai-chatbots-have-shown-they-have-an-empathy-gap-that-children-are-likely-to-miss
 [^3]: Common Sense Media (۱۶ ژوئیهٔ ۲۰۲۵). Nearly 3 in 4 teens have used AI companions, new national survey finds. https://about.commonsensemedia.org/press-room/press-releases/nearly-3-in-4-teens-have-used-ai-companions-new-national-survey-finds
 [^4]: Character.AI (۲ دسامبر ۲۰۲۶). Character.AI announces successful completion of Section 363 sales auction. https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/
 [^5]: Fortune (۸ ژانویهٔ ۲۰۲۶). Google and Character.AI agree to settle lawsuits over teen suicides. https://fortune.com/2026/01/08/google-character-ai-settle-lawsuits-teenage-child-suicides-chatbots/
