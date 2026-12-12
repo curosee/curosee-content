@@ -123,6 +123,8 @@ Optional:
 
 - The DNS addresses are in backticks, the source has plain text. Harmless (keeps them left-to-right); keep.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote 2 connector in French ('dans').
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
