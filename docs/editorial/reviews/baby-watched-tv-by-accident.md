@@ -106,6 +106,7 @@ Checked the diff (1e6b9b3): description "Éteignez sans culpabiliser, regardez l
 ### Language fa (language-fa-1, round 2)
 
 - Fixed: "۷۲٪ مقداری زمان صفحه‌نمایش داشتند" and the course link "[خانواده‌های هوشمند در استفاده از صفحه‌نمایش](/courses/screen-smart-families)". The diff touches nothing else. Optional "محتوای پرشتاب" not taken; it stays optional. None.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: footnotes: dates, access notes and glosses in Arabic (pages, news release).
 
 ## Verdicts
 
