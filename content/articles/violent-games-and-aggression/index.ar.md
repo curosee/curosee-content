@@ -53,7 +53,7 @@ legacy:
 
 تشير الجمعية الأمريكية لعلم النفس إلى أن القليل جدًّا من هذه الأبحاث شمل أطفالًا دون 10 سنوات.[^3] لكننا نعرف أن الأطفال الصغار يتعلّمون بالتقليد، ويصعب عليهم أكثر التمييز بين الخيال والحقيقة.
 
-- **اختاروا محتوى مصنوعًا لعمرهم.** يقدّم مقالنا عن [اختيار فيديوهات وتطبيقات جيدة](/articles/choose-good-videos-for-kids) نصائح عملية، ويمكن أن تقترح [أداة اقتراح المحتوى](/tools/content-recommender) أفكارًا.
+- **اختاروا محتوى مصنوعًا لعمرهم.** يقدّم مقالنا عن [اختيار فيديوهات وتطبيقات جيدة](/articles/choose-good-videos-for-kids) نصائح عملية، ويمكن أن تقترح أداة [تطبيقات وألعاب وبرامج مناسبة للعمر](/tools/content-recommender) أفكارًا.
 - **شاهدوا والعبوا معًا** متى استطعتم، خاصة مع الألعاب أو البرامج الجديدة.
 - **سمّوا ما ترونه.** "إنه غاضب جدًّا. ماذا يمكنه أن يفعل بدلًا من الضرب؟"
 - **أوقفوا التشغيل التلقائي** كي لا يقود فيديو إلى ما هو أشدّ.
@@ -119,10 +119,10 @@ legacy:
 
 [^1]: Prescott AT, Sargent JD, Hull JG (2018). Metaanalysis of the relationship between violent video game play and physical aggression over time. *Proceedings of the National Academy of Sciences*, 115(40), 9882-9888. https://doi.org/10.1073/pnas.1611617114
 [^2]: Przybylski AK, Weinstein N (2019). Violent video game engagement is not associated with adolescents' aggressive behaviour: evidence from a registered report. *Royal Society Open Science*, 6(2), 171474. https://doi.org/10.1098/rsos.171474
-[^3]: American Psychological Association (2020). APA Resolution on Violent Video Games (February 2020 revision to the 2015 resolution). https://www.apa.org/about/policy/resolution-violent-video-games.pdf
+[^3]: American Psychological Association (2020). APA Resolution on Violent Video Games (مراجعة فبراير 2020 لقرار 2015). https://www.apa.org/about/policy/resolution-violent-video-games.pdf
 [^5]: PEGI. What do the labels mean? https://pegi.info/what-do-the-labels-mean
 [^6]: ESRB. Ratings guide. https://www.esrb.org/ratings-guide/
 
 [^8]: American Academy of Pediatrics (HealthyChildren.org). Where we stand: spanking. https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Where-We-Stand-Spanking.aspx
 
-[^9]: Cleveland Clinic. How to talk to your kids about tragedy (on being honest). https://health.clevelandclinic.org/how-to-talk-to-your-kids-about-tragedy/
+[^9]: Cleveland Clinic. How to talk to your kids about tragedy (عن الصدق مع الأطفال). https://health.clevelandclinic.org/how-to-talk-to-your-kids-about-tragedy/
