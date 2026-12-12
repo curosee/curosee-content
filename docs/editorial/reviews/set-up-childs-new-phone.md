@@ -144,6 +144,26 @@ Optional:
 
 Applied in 8278999: «ابزار برنامهٔ رسانه‌ای خانواده» and «مثل طبل با کف دست ضربش را بگیرید», word for word. The printable-name option was left as it was, which is fine. Nothing else changed. Pass.
 
+### Language fr (language-fr-5, round 1)
+
+Safety: complete. Family group: "Vous avez peur de l'une de ces personnes ? Arrêtez-vous ici, et contactez un service d'aide aux victimes de violences conjugales ou intrafamiliales avant d'aller plus loin" with Find A Helpline; location: "Laissez-la désactivée et ne partagez rien, même si un autre parent du groupe peut avoir la possibilité de l'activer"; one trusted adult who doesn't live with you and a free helpline for children, "Sinon, ces réglages peuvent bloquer cet appel", not WhatsApp, Snapchat or games; the promise with "jamais"; "Aucun filtre n'arrête tout"; Android needs the child's consent.
+
+Age list (reordered): "avant 15 ans en France, 13 ans dans la plupart des pays, 14 ans en Espagne et en Italie, 16 ans en Allemagne, et parfois plus tard encore". Same five facts as "below 13 in most countries, 14 in Spain and Italy, 15 in France, 16 in Germany, and sometimes higher"; only the order changes, France first for a French reader (the skill: lead with the reader's own country). "avant" governs every age. Fine.
+
+Menu labels, checked today on Apple's and Google's French help pages: Apple 102617 (Réglages > Famille > Ajouter un membre > Créer un compte Enfant), 105055 (Apps et sites web > Restrictions > Demander l'autorisation d'achat > Exiger l'approbation des achats), 105121 (Programme de Temps d'écran; Limites de temps; Filtrage > Limiter les sites web pour adultes; Contacts autorisés > Pendant le temps d'écran > Contacts uniquement), 111106 (Réglages > Apps > Téléphone > Filtrer les correspondants inconnus); Google 7039872 (Paramètres > Google Play > Autorisations d'achat et de téléchargement > Exiger une approbation pour > Tous les contenus: Family Link's tab is "Paramètres" in French), 15938652 (Temps d'écran > Programmations > Temps de déconnexion), 15843584 (Contacts, appels et messages > Ajouter un contact; Appels et messages autorisés > Uniquement les contacts que j'ajoute; Android 14), 7101025 (Temps d'écran > Limites de temps > Limites pour les applications). All match.
+
+"Limites de temps" or "Temps accordés" (Time Allowances): Apple's French uses both. Support article 105121, the page this article cites in [^5], gives the step-by-step path Réglages > Famille > [enfant] > « Limites de temps » (heading "Définir des limites de temps pour les apps"). The Child Safety guide azgjjn208bw9, cited by iphone-screen-time-for-kids, says « Temps accordés » throughout. I pick "Limites de temps", Apple's label in its menu path, so this article is right as it is. iphone-screen-time-for-kids fr (origin/main and this branch, table lines 38-40) says "Temps accordés", right for its own source but different from this article. Alignment for the advisor, when that article is next edited: keep "Temps accordés" and add once "(« Limites de temps » dans l'assistance Apple)". Not a fail here.
+
+Facts: 20 studies, version 27, 15 minutes, every age, 11 décembre 2026, [^1]-[^7] in the same places, every link: all match. sourceHash f91d74ccc5693535 = source, status machine, title 58, description 155. Typography fine.
+
+Problems: None blocking. Optional:
+
+- "ce soir seul" assumes a father. Write "ce soir de votre côté".
+
+### Language fr (language-fr-5, round 2)
+
+Checked the diff (86fe1fd): "ce soir de votre côté", as suggested. Nothing else changed; table labels, sourceHash, status, title and typography checked again. None. The "Temps accordés" alignment note for iphone-screen-time-for-kids stands for the advisor.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -157,4 +177,6 @@ Applied in 8278999: «ابزار برنامهٔ رسانه‌ای خانواده
 | Language es        | pass    | 80879ebf2c551067 | language-es-5   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
 | Language fa        | pass    | b10a6fd4deeba56a | language-fa-5   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
+| Language fr        | pass    | 358da2b6b0db51c3 | language-fr-5   | 2026-12-11 |
 | Advisor            | pass    | 14ce88690d46ab4a | advisor         | 2026-12-11 |

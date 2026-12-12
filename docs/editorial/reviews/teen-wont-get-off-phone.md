@@ -132,6 +132,23 @@ Optional:
 
 Applied in 3da33e4: «امشب توی گوشی چه خبر است؟», the link text «وقتی استفاده از صفحه‌نمایش مشکل‌ساز شده است» and the heading «تا حدی», word for word. The threat paragraph and the help sentences are unchanged. Pass.
 
+### Language fr (language-fr-5, round 1)
+
+Safety: "Prends-le et je me tue": "prenez-le au sérieux, aujourd'hui. Restez avec lui. Demandez-lui clairement : « Est-ce que tu penses à te tuer ? » Puis demandez de l'aide aujourd'hui"; violence and "peut-être lui-même victime de quelqu'un"; the threats paragraph complete (stay, not their fault, coping, self-harm today, never punish for telling, tonight together, keep messages and account, delete nothing, don't pay, send or contact, sexual picture to nobody, the school included, names, dates, threats, police or child protection); buttons under 3; doctor "sans tarder", more than two weeks; both help sentences word for word. Facts: 1 453, 13 to 17, 72 %, 44 %, 46 %, près de 280 000, 11 to 15, 44 pays, 36 %, two weeks, 18 h à 19 h for "six to seven", 30 minutes, 12 to 17 years, [^1] [^2], links: all match. Course "Des mots qui ouvrent des portes"; card « Quand le ton monte » = its fr title. sourceHash 41709e97424451be = source, status machine, title 50, description 155. Typography fine.
+
+Problems:
+
+- "Si votre ado ne se sent pas en sécurité à l'idée de leur parler, trouvez aussi un autre adulte en qui il a confiance, ou une ligne d'écoute (voir plus bas)." In the source, "If telling them feels unsafe for your teenager" means: if telling the police or child protection (you tell them, as the sentence before says) would put your teenager at risk (an abuser at home, honour, a same-sex image). The French makes it the teenager's own unease about talking to them, so a parent who reports in the child's place can think the warning doesn't apply. Write: "Si les prévenir semble risqué pour votre ado, trouvez aussi un autre adulte en qui il a confiance, ou une ligne d'écoute (voir plus bas)." (kids-bypassing-screen-limits fr already says "Si cela semble risqué pour votre enfant".)
+
+Optional:
+
+- "Votre ado obtient une vraie voix au chapitre sur autre chose": awkward idiom. Write "Votre ado a vraiment son mot à dire sur autre chose".
+- "voyez [comment parler des écrans sans se disputer]": write "consultez".
+
+### Language fr (language-fr-5, round 2)
+
+Checked the diff: "Si les prévenir semble risqué pour votre ado, trouvez aussi un autre adulte en qui il a confiance, ou une ligne d'écoute (voir plus bas).", as written, now the same meaning as the source; optional "a vraiment son mot à dire" and "consultez" applied. Nothing else changed; safety paragraphs, help wording, sourceHash, status, title and typography checked again. None.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -146,4 +163,6 @@ Applied in 3da33e4: «امشب توی گوشی چه خبر است؟», the link 
 | Language es        | pass                                        | e58220bfbcfe35c2 | language-es-6   | 2026-12-11 |
 | Translator fa      | written                                     |                  | translator-fa-5 | 2026-12-11 |
 | Language fa        | pass                                        | 2c6c343a448c55b1 | language-fa-5   | 2026-12-11 |
+| Translator fr      | written                                     |                  | translator-fr-5 | 2026-12-11 |
+| Language fr        | pass                                        | c094eb6f9fe8c00c | language-fr-5   | 2026-12-11 |
 | Advisor            | pass                                        | fae6356763164372 | advisor         | 2026-12-11 |
