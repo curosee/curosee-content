@@ -103,6 +103,8 @@ Optional:
 
 Checked the diff: "la surveillance à son insu", as written, so secret monitoring of any kind is ruled out again; optional "Si la facture dépasse le forfait" applied. Nothing else changed; sourceHash, status, title and typography checked again. None.
 
+Editor es, follow-ups (2026-12-12), editor-es-B: tool link text now names the tool "Plan familiar de medios".
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
