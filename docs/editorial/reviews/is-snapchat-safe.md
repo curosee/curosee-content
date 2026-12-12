@@ -120,6 +120,8 @@ Compared with `index.en.md`, and Snapchat's names with its Spanish help pages an
 
 - None. Fixed as written: six footnotes now Persian («بدون تاریخ»، «خوانده‌شده در ۱۱ دسامبر ۲۰۲۶»، «۱۰ نوامبر ۲۰۲۶»), description 155 characters with «چه کسی می‌تواند اضافه‌اش کند», «اینکه کجا هستی، فقط به ما در خانه مربوط است.». Optional notes applied: «استریک‌ها», «اگر به من بگویی، برنامه را از تو نمی‌گیرم.» (still the no-loss promise). Latin share 4.5%. Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French; Snapchat's 'biased, incorrect, harmful, or misleading' now reported speech (rule 7).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
