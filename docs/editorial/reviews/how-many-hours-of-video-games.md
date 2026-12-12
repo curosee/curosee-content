@@ -98,6 +98,16 @@ Optional: « Moins d'1 heure » (Spain row) reads better as « Moins d'une heure
 
 Checked the diff (2b03b86): the optional « Moins d'une heure » applied. Nothing else changed; sourceHash, status, title 60, description 155 checked again. None.
 
+### Language fa (language-fa-6, round 1)
+
+1. Translated quote (fail): WHO row, «بدون عدد: «محدودش کنید»» shows our own Persian as WHO's word. Drop the quotation marks: "بدون عدد: محدودش کنید[^1]".
+
+Checked and fine: no invented hour limit; WHO, AAP and the French commission give no number; every country figure keeps its body, year, ages and what it counts (Canada no more than 2 hours, Australia 2 hours, Sweden 1 to 2 and 2 to 3, Spain under 1 and under 2 with homework, China one hour 8 to 9 pm Fridays, Saturdays, Sundays and public holidays, a rule for companies not health advice). Oxford 2014: ages 10 to 15, under an hour slightly better, over three slightly worse, no difference between one and three, «کمتر از ۱٫۶٪», "neither a cause nor a safe amount" («نه علت را نشان می‌دهد و نه مقدار بی‌خطر را»). The country figure "as that country's advice, not as a medical line". Small pieces away from under-3s. «روزی یک ساعت بازی» is the other parent's words in the scene: fine. Glossary names: «سازمان جهانی بهداشت», «آکادمی اطفال آمریکا (AAP)», «کمیسیون کارشناسان فرانسه دربارهٔ صفحه‌نمایش‌ها (۲۰۲۴)». Links: «برنامه‌ریز زمان صفحه برای خانواده» and «محاسبه‌گر زمان صفحه‌نمایش» match messages/fa.json; «سؤال‌هایی بهتر از «چند ساعت؟»» matches the heading in screen-time-by-age fa; 9 footnotes and 5 links unchanged. Frontmatter: sourceHash 8ec72dfc472baa2e matches, status machine, title 40, description 151. ی/ک, ZWNJ, digits (٫ decimal), punctuation correct; Latin share 3%.
+
+### Language fa (language-fa-6, round 2)
+
+Fixed: WHO row «بدون عدد: محدودش کنید[^1]», without quotation marks; nothing else changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -109,4 +119,6 @@ Checked the diff (2b03b86): the optional « Moins d'une heure » applied. Nothin
 | Language ar        | pass    | 70eb04b8093275a3 | language-ar-5   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-6 | 2026-12-11 |
 | Language fr        | pass    | 86695b3e501e244f | language-fr-6   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |
+| Language fa        | pass    | 74956d1fbcb89998 | language-fa-6   | 2026-12-11 |
 | Advisor            | pass    | 5930d0b1142ef793 | advisor         | 2026-12-11 |

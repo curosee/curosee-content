@@ -116,6 +116,20 @@ Optional: none.
 
 Checked the diff (9ff3653): « la mention « parental guidance recommended » (accompagnement parental recommandé) : pour PEGI, Roblox est une plateforme aux contenus variés plutôt qu'un jeu individuel.[^1] » and « les âges et les réglages peuvent varier selon la région », as written, U+00A0 inside the new guillemets. Nothing else changed; sourceHash, status, title 57, description 159 checked again. None.
 
+### Language fa (language-fa-6, round 1)
+
+1. Translated quotes (fail): PEGI's and Roblox's words are our own Persian in «», shown as their words, with no mark: «راهنمایی والدین توصیه می‌شود»، «پلتفرمی با محتوای گوناگون است، نه یک محصول بازی واحد»، «ممکن است بسته به منطقه فرق کند». After «...نه یک محصول بازی واحد».[^1] add the sentence "نقل‌قول‌های PEGI و Roblox را خودمان از انگلیسی ترجمه کرده‌ایم." (or drop the quotation marks from all three).
+
+Checked and fine: the danger list keeps every step: stay calm, «تقصیر او نیست», keep messages and account, delete nothing, «هرگز» no screenshot, copy, send on or show the school, even to report it, real or AI-made; names, dates, what was said, police or child protection; report and block only once written down; someone you know: don't confront, police or child protection first. Threat: stay with them, how they are coping, don't pay, send nothing more. Suicide question «داری به خودکشی فکر می‌کنی؟»; both help-wording sentences word for word. Oklahoma: allegations, not a court's findings, kept. Facts: PEGI 7, 2022, June 2026, all table cells (Minimal/Mild, Moderate, Restricted 18+, 13 and 16, 16 to 18), 11 December 2026, May 2026, ages 5, 5 to 10, under 3; 5 footnotes and 5 links unchanged; tool links «برنامهٔ رسانه‌ای خانواده» and «ابزار پیشنهاد محتوا» match messages/fa.json; «بازی ویدیویی کی مشکل می‌شود؟» is that article's fa title. The added English-names note is a label note: acceptable. Frontmatter: sourceHash ffffc24f0805d067 matches, status machine, title 55, description 156. ی/ک, ZWNJ, digits, punctuation correct; Latin share 8%.
+
+Optional:
+
+- "and we would add people you have met" reads like a list addition: «و ما اضافه می‌کنیم کسانی که شما هم دیده‌اید» → «و به نظر ما بهتر است کسانی باشند که شما هم دیده‌اید».
+
+### Language fa (language-fa-6, round 2)
+
+Fixed: «نقل‌قول‌های PEGI و Roblox را خودمان از انگلیسی ترجمه کرده‌ایم» after the PEGI sentence, before all three quotes; Trusted Friends line now «به نظر ما بهتر است کسانی باشند که شما هم دیده‌اید»; nothing else changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -130,4 +144,6 @@ Checked the diff (9ff3653): « la mention « parental guidance recommended » (a
 | Language ar        | pass    | 4ba656d7acee8326 | language-ar-5   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-6 | 2026-12-11 |
 | Language fr        | pass    | a7a2b519f3732ad4 | language-fr-6   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |
+| Language fa        | pass    | 896477d6d3185f04 | language-fa-6   | 2026-12-11 |
 | Advisor            | pass    | 250f3b4828627e5e | advisor         | 2026-12-11 |

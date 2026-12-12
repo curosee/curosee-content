@@ -101,6 +101,20 @@ Optional: none.
 
 Checked the diff (3b45acf): the WHO sentence now reads « qu'il ne touche qu'une petite proportion des joueurs.[^7] », without guillemets, as written. Nothing else changed; sourceHash, status, title 57, description 155 and typography checked again. None.
 
+### Language fa (language-fa-6, round 1)
+
+1. Translated quote (fail): «سازمان جهانی بهداشت می‌گوید فقط «بخش کوچکی» از بازیکنان را درگیر می‌کند» shows our own Persian as WHO's words (WHO has no Persian version of this page). Drop the quotation marks: "سازمان جهانی بهداشت می‌گوید فقط بخش کوچکی از بازیکنان را درگیر می‌کند."
+
+Checked and fine: «فرزندم معتاد PUBG شده» is the parent's own words in the heading; the body uses «اختلال بازی» and a doctor's diagnosis. Danger paragraph keeps stay with your child, «تقصیر او نیست», how they are coping, don't pay, nothing more sent, keep messages, «هرگز» no screenshot, copy, send on or show the school, real or AI-made, names, dates, threats, police or child protection; someone you know: "don't confront or block them yet" («هنوز با او روبه‌رو نشوید و مسدودش نکنید»). A child who suddenly turns aggressive may be being hurt: ask, calmly. Doctor if sleep, mood or schoolwork changed for weeks. Microphone off only stops your child being heard. Suicide question «داری به خودکشی فکر می‌کنی؟»; both help-wording sentences word for word. Facts: 13+, PEGI 16 and its three notices, wait for 16, June 2026 (16+ for random items, 18 if chat can't be blocked or reported), HK$2 to HK$398, US$0.99 to US$99.99, 10 minutes, 50 and 100 players, squads of 4; table 7 rows; 8 footnotes, 7 links unchanged; course link text «چرا فرزندم به آن صفحه‌نمایش چسبیده است؟» matches course-names.md; tool link «ابزار پیشنهاد محتوا» matches messages/fa.json. Frontmatter: sourceHash 8689aa0f2bbcfb57 matches, status machine, title 47, description 157. ی/ک, ZWNJ, digits, punctuation correct; Latin share 9%.
+
+Optional:
+
+- Description: «اگر چت صوتی، خرید و تعداد بازی توافق شود» drops "first" and uses «چت» where the body says «گفت‌وگوی صوتی»: «اگر از قبل دربارهٔ گفت‌وگوی صوتی، خرید و تعداد مسابقه توافق کنید» (check it stays within 160).
+
+### Language fa (language-fa-6, round 2)
+
+Fixed: WHO's words without quotation marks; new description «Free Fire و PUBG در فروشگاه‌ها ردهٔ نوجوانان دارند. پیش از ۱۳ سالگی هنوز نه؛ از ۱۳ سالگی بله، اگر از قبل دربارهٔ گفت‌وگوی صوتی، خرید و تعداد مسابقه توافق کنید.» keeps both stores' teen rating, not yet before 13, yes from 13, and "first"; 159 characters ("PUBG" for PUBG Mobile is fine, the title names it in full); nothing else changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
@@ -113,4 +127,6 @@ Checked the diff (3b45acf): the WHO sentence now reads « qu'il ne touche qu'une
 | Language ar        | pass                 | a31a16e98f103448 | language-ar-1   | 2026-12-11 |
 | Translator fr      | written              |                  | translator-fr-6 | 2026-12-11 |
 | Language fr        | pass                 | b77c2cbc9f7452ce | language-fr-6   | 2026-12-11 |
+| Translator fa      | written              |                  | translator-fa-6 | 2026-12-11 |
+| Language fa        | pass                 | 3c0f392e130193d3 | language-fa-6   | 2026-12-11 |
 | Advisor            | pass                 | b0d504529d1c9d49 | advisor         | 2026-12-11 |

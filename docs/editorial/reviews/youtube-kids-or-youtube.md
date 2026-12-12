@@ -78,6 +78,20 @@ Optional: the title « lequel choisir et le verrouiller » is awkward; « You
 
 Checked the diff (c94ae4d): the Australian sentences are now reported speech with no quotation marks (« les parents perdraient la possibilité de superviser leur enfant, mais que YouTube Kids n'était pas concerné.[^7][^8] »); the under-13 quote is Google FR's own wording, « de moins de 13 ans (ou n'ayant pas encore atteint l'âge autorisé dans votre pays ou région) »; « proposant des contenus « généralement adaptés aux spectateurs âgés de 9 ans et plus » » matches Google FR. Optional title taken: « YouTube Kids ou YouTube : choisir et verrouiller » (48). Nothing else changed. None.
 
+### Language fa (language-fa-6, round 1)
+
+1. Translated quotes (fail): every Google quote is our own Persian in «», shown as Google's words, with no mark: «می‌دانیم سیستم‌های خودکارمان کامل نیستند و اشتباه خواهند کرد»، «فقط می‌تواند ویدیوها، کانال‌ها و مجموعه‌هایی را ببیند که شما دست‌چین کرده‌اید»، «نمی‌تواند جست‌وجو کند»، «YouTube Kids تأییدشان کرده است»، «به‌طور کلی با رده‌بندی‌های محتوا برای بینندگان ۹ سال به بالا هم‌خوان است»، «زیر ۱۳ سال (یا سن مربوط در کشور یا منطقهٔ شما)»، «همهٔ ویدیوها به‌دست انسان بررسی نشده‌اند»، «والدین امکان نظارت را از دست خواهند داد»، «YouTube Kids تحت تأثیر قرار نمی‌گیرد». The existing note comes before all of them, so extend it. Replace "نام منوها و سطح‌ها را به انگلیسی آورده‌ایم، همان‌طور که در اپ با زبان انگلیسی دیده می‌شوند." with "نام منوها و سطح‌ها را به انگلیسی آورده‌ایم، همان‌طور که در اپ با زبان انگلیسی دیده می‌شوند، و نقل‌قول‌های گوگل را خودمان از انگلیسی ترجمه کرده‌ایم." (Or use the exact wording of Google's Persian help pages, if they have these sentences.)
+
+Checked and fine: "Neither app is safe on its own" twice; under 2 neither app, with the link; passcode "your child has never seen you type"; search off in both YouTube Kids rows; your own account has none of these limits; "can no longer be supervised with these controls"; teen account: both agree to link, either can switch it off; Australia: 10 December 2025, under-16s signed out, YouTube Kids not affected; small toys off a shelf a child under 3 can reach. Facts: every age band, 4 digits, 9 footnotes and all 6 links unchanged; tool link «ابزار پیشنهاد محتوای ما» matches nav name «پیشنهاد محتوا» in messages/fa.json. The added English-menu note is a label note: acceptable. Latin share 15%, from YouTube names, English menu labels and footnotes. Frontmatter: sourceHash f4191459a928528c matches, status machine, title 50, description 159. ی/ک, ZWNJ, digits, punctuation correct.
+
+Optional:
+
+- "On Sunday" became «جمعه»: a fair local adaptation for a weekly swap; keep it, or «آخر هفته» if you want it to fit every Persian reader.
+
+### Language fa (language-fa-6, round 2)
+
+Fixed: the note now says «نقل‌قول‌های گوگل را خودمان از انگلیسی ترجمه کرده‌ایم» before every Google quote; «جمعه» → «آخر هفته»; nothing else changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -89,4 +103,6 @@ Checked the diff (c94ae4d): the Australian sentences are now reported speech wit
 | Language ar        | pass    | dca9c59d26453d56 | language-ar-5   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
 | Language fr        | pass    | cc5c0290798c6935 | language-fr-7   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |
+| Language fa        | pass    | f61bb805f4def6c9 | language-fa-6   | 2026-12-11 |
 | Advisor            | pass    | 41bd7397d976c6cb | advisor         | 2026-12-11 |
