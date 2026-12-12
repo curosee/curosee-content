@@ -96,6 +96,8 @@ Optional:
 
 - The optional fix is in (f636a61): link text «نظارت و اعتماد». Nothing else changed.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: optional note applied: « de la 4e à la 7e année au Canada (du CM1 à la 5e en France) ».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
