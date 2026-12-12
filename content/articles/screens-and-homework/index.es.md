@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 360a7311a6fd2b20
+  sourceHash: 311e39a63693271c
 draft: false
 aliases:
   - /articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation
@@ -35,7 +35,7 @@ Las pantallas pueden ayudar a aprender cuando un docente las usa con un propósi
 - El informe mundial de la UNESCO sobre educación (2023) encontró pocas pruebas sólidas del valor añadido de la tecnología digital en la educación.[^1]
 - El mismo informe revisó estudios de 14 países: los móviles tenían un pequeño efecto negativo en el aprendizaje, mayor en la universidad.[^1]
 - En la encuesta PISA 2022 de la OCDE, los estudiantes que se distraían con los dispositivos de otros en clase de matemáticas obtenían peores puntuaciones. Es una relación, no una prueba de causa.[^2]
-- Las normas estrictas reducen el uso del móvil en el colegio. Aún no está claro si mejoran las notas o el bienestar.[^3][^6]
+- Las normas estrictas reducen el uso del móvil en el colegio. Aún no está claro si mejoran las notas o el bienestar.[^3][^4]
 - En casa pueden ayudar cuatro normas sencillas: móvil en otra habitación, una tarea cada vez, un plan en papel y pausas regulares.
 
 ## ¿Las pantallas ayudan o perjudican el aprendizaje?
@@ -46,17 +46,11 @@ Las pantallas estorban cuando distraen. El informe de 2023 de la UNESCO, *Tecnol
 
 La encuesta PISA 2022 de la OCDE a jóvenes de 15 años preguntó directamente por la distracción. En los países de la OCDE, unos dos de cada tres estudiantes dijeron distraerse con dispositivos digitales en al menos algunas clases de matemáticas. Los estudiantes que se distraían con los dispositivos de otros en algunas, la mayoría o todas las clases obtenían 15 puntos menos en matemáticas que quienes rara vez se distraían.[^2] Es una relación, y pueden influir otros factores.
 
-La Sociedad Canadiense de Pediatría (2019) propone cuatro principios para las familias: una gestión saludable, un uso de pantallas con sentido, el ejemplo positivo de los adultos y un seguimiento equilibrado del tiempo de pantalla y del comportamiento.[^4]
+La Sociedad Canadiense de Pediatría (2019) propone cuatro principios para las familias: una gestión saludable, un uso de pantallas con sentido, el ejemplo positivo de los adultos y un seguimiento equilibrado del tiempo de pantalla y del comportamiento.[^5]
 
 ## ¿Funcionan las prohibiciones de móviles en el colegio?
 
-Las prohibiciones reducen el uso del móvil durante la jornada escolar. Aún no está claro si mejoran las notas o el bienestar.
-
-Muchos países y centros han restringido los móviles, y ya llegan los primeros estudios rigurosos.
-
-Un gran estudio de Estados Unidos (2026) analizó centros que guardan los móviles en fundas con cierre.[^6] Los alumnos usaban mucho menos el móvil. El primer año aumentaron los problemas de disciplina y el bienestar pareció bajar; después, ambos parecieron recuperarse. De media, los resultados en las pruebas apenas cambiaron, y no hubo una mejora clara de la atención en clase ni menos acoso en línea. Otro estudio de Estados Unidos, con más de 3 millones de estudiantes, encontró pequeñas mejoras: entre una y dos semanas de aprendizaje al año. Se publicó en noviembre de 2026 y aún no lo han revisado otros investigadores.[^7]
-
-En Inglaterra, unos investigadores compararon a 1227 alumnos de 12 a 15 años en 30 centros de secundaria. Los alumnos de centros con normas estrictas usaban menos el móvil y las redes sociales durante el horario escolar. Pero no los usaban menos en total, y su bienestar mental no era distinto del de los alumnos de centros con normas más flexibles.[^3] Este estudio mira un solo momento, así que no puede probar la causa. Los autores señalan que las políticas escolares necesitan seguir desarrollándose.
+Las prohibiciones reducen el uso del móvil durante la jornada escolar.[^3][^4] Aún no está claro si mejoran las notas o el bienestar. Nuestro artículo [¿Sirve de algo prohibir el móvil en el colegio?](/articles/do-school-phone-bans-help) repasa lo que encontraron los primeros estudios.
 
 Así que una prohibición en el colegio puede reducir los móviles en clase, pero lo que pasa en casa por la tarde sigue importando.
 
@@ -69,7 +63,7 @@ Cuatro normas cubren la mayoría de las situaciones.
 3. **Primero, un plan en papel.** Escribe las tareas y su orden antes de encender el dispositivo. Táchalas a medida que avanzas.
 4. **Pausas cortas.** Después de 20 a 30 minutos de trabajo, tómate unos minutos para moverte, beber agua o mirar por la ventana. Nuestro artículo sobre [las pantallas y los ojos de los niños](/articles/screens-and-childrens-eyes) lo explica mejor.
 
-Para lecturas largas, el papel suele tener una pequeña ventaja: una revisión de 54 estudios encontró una comprensión algo mejor de los textos informativos en papel que en pantalla.[^5]
+Para lecturas largas, el papel suele tener una pequeña ventaja: una revisión de 54 estudios encontró una comprensión algo mejor de los textos informativos en papel que en pantalla.[^6]
 
 ## ¿Qué puedo preguntar en el colegio de mi hijo?
 
@@ -104,10 +98,8 @@ Nuestro [planificador familiar](/tools/family-scheduler) puede ayudarte a organi
 
 [^3]: Goodyear VA, Randhawa A, Adab P, et al. (2025). School phone policies and their association with mental wellbeing, phone use, and social media use (SMART Schools): a cross-sectional observational study. *The Lancet Regional Health - Europe*, 51, 101211. https://doi.org/10.1016/j.lanepe.2025.101211
 
-[^4]: Canadian Paediatric Society, Digital Health Task Force (2019). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-408. https://doi.org/10.1093/pch/pxz095
+[^4]: Allcott H, Baron EJ, Dee T, Duckworth AL, Gentzkow M, Jacob B (2026). The Effects of School Phone Bans: National Evidence from Lockable Pouches. *The Quarterly Journal of Economics*. https://doi.org/10.1093/qje/qjag050
 
-[^5]: Delgado P, Vargas C, Ackerman R, Salmerón L (2018). Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension. *Educational Research Review*, 25, 23-38. https://doi.org/10.1016/j.edurev.2018.09.003
+[^5]: Canadian Paediatric Society, Digital Health Task Force (2019). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-408. https://doi.org/10.1093/pch/pxz095
 
-[^6]: Allcott H, Baron EJ, Dee T, Duckworth AL, Gentzkow M, Jacob B (2026). The Effects of School Phone Bans: National Evidence from Lockable Pouches. *The Quarterly Journal of Economics*. https://doi.org/10.1093/qje/qjag050
-
-[^7]: Oregon Public Broadcasting (17 de noviembre de 2026). Cell phone bans may improve student learning, study finds. https://www.opb.org/article/2026/11/17/cell-phone-bans-may-improve-student-learning-study-finds/
+[^6]: Delgado P, Vargas C, Ackerman R, Salmerón L (2018). Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension. *Educational Research Review*, 25, 23-38. https://doi.org/10.1016/j.edurev.2018.09.003
