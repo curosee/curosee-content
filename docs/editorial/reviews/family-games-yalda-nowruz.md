@@ -96,6 +96,8 @@ Checked: the carbon monoxide sentence is complete (nunca carbón ni barbacoa den
 
 Optional: none.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: printable link text "Tarjetas de actividades sin pantallas: todos juntos".
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
