@@ -80,6 +80,8 @@ Pass. "pregúntale por el rato que pasa deslizando en el móvil" applied; nothin
 
 - Optional notes applied: «زوال ادعایی» in the definition and «به واژهٔ «ادعایی» دقت کنید» both changed together, and «حاکی از آن است». The diff touches nothing else. None.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: Oxford definition marked « (notre traduction) » (rule 7).
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |

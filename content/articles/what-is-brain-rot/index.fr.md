@@ -17,7 +17,7 @@ Votre enfant de 12 ans rit devant une vidéo absurde : « C'est du pur brain r
 
 ## Un mot de l'année, pas un diagnostic
 
-Oxford University Press a élu « brain rot » mot de l'année 2024. Sa définition : « la détérioration supposée de l'état mental ou intellectuel d'une personne », attribuée à un excès de contenus en ligne futiles. L'usage du mot a augmenté de 230 % entre 2023 et 2024. Il n'est pas nouveau : Henry David Thoreau écrivait déjà « brain-rot » en 1854, dans *Walden*. Sa vie récente a commencé sur TikTok, chez la génération Z et la génération Alpha, les jeunes adultes, adolescents et enfants d'aujourd'hui, souvent pour se moquer d'eux-mêmes.[^1]
+Oxford University Press a élu « brain rot » mot de l'année 2024. Sa définition : « la détérioration supposée de l'état mental ou intellectuel d'une personne » (notre traduction), attribuée à un excès de contenus en ligne futiles. L'usage du mot a augmenté de 230 % entre 2023 et 2024. Il n'est pas nouveau : Henry David Thoreau écrivait déjà « brain-rot » en 1854, dans *Walden*. Sa vie récente a commencé sur TikTok, chez la génération Z et la génération Alpha, les jeunes adultes, adolescents et enfants d'aujourd'hui, souvent pour se moquer d'eux-mêmes.[^1]
 
 Notez le mot « supposée ». Le brain rot nomme une inquiétude, pas un trouble : derrière une liste de symptômes ou un remède trouvés en ligne, il n'y a aucune maladie. Quand votre enfant dit qu'une vidéo, c'est du brain rot, prenez-le donc d'abord comme la blague que c'est souvent.
 
