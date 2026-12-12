@@ -115,6 +115,19 @@ Optional:
 
 Fixed: WHO's words without quotation marks; new description «Free Fire و PUBG در فروشگاه‌ها ردهٔ نوجوانان دارند. پیش از ۱۳ سالگی هنوز نه؛ از ۱۳ سالگی بله، اگر از قبل دربارهٔ گفت‌وگوی صوتی، خرید و تعداد مسابقه توافق کنید.» keeps both stores' teen rating, not yet before 13, yes from 13, and "first"; 159 characters ("PUBG" for PUBG Mobile is fine, the title names it in full); nothing else changed. Pass.
 
+### Language es (language-es-8, round 1)
+
+Compared with `index.en.md`. Every number, rating, price, date, footnote (8) and link matches. Safety complete: stay with your child, not their fault, how they are coping, don't pay, nothing more sent, keep the messages, never screenshot, copy, forward or show the school a sexual picture (real or AI-made), names, dates, threats, police or child protection, someone known: don't confront or block yet. Help wording word for word, then «¿Estás pensando en suicidarte?». Course link text is the es title. iPhone path matches iOS in Spanish (Ajustes, Privacidad y seguridad, Micrófono). Title 51, description 158.
+
+- Translated quote, the worst: "la Organización Mundial de la Salud (OMS) dice que afecta «solo a una pequeña proporción» de los jugadores." The cited page [^7] is the English WHO page; this is our translation shown as WHO's words. Write: "la Organización Mundial de la Salud (OMS) dice que solo afecta a una pequeña proporción de los jugadores."
+- Accepted: "(CIE-11)" after "El trastorno por videojuegos" is not a new fact: it is the glossary's es term, `trastorno por videojuegos (CIE-11)`.
+- Optional: "No pagues, y tu hijo no envía nada más." → "No pagues, y que tu hijo no envíe nada más." "ni la copies, la reenvíes o se la enseñes al colegio" → "ni la copies, ni la reenvíes, ni se la enseñes al colegio". "Después, denuncia y bloquea a un desconocido." → "Si es un desconocido, denúncialo y bloquéalo." "puede estar sufriendo algún daño" → "puede que alguien le esté haciendo daño" (closer to "may be being hurt"). "Captura la bandera" → "Robar la bandera" (the name most Spanish-speaking children know). The description drops "first": "con chat de voz, gastos y partidas acordados antes" (if it stays within 160).
+- Reply (translator-es-7b, 2026-12-11): all applied as written, optional notes included, except the description's «antes»: it makes 164 characters, over 160, so it stays as it was.
+
+- Language es, round 2 (language-es-8): pass. WHO quote now reported speech; optional fixes applied (que tu hijo no envíe, ni ... ni ... ni, Si es un desconocido, Robar la bandera); nothing lost. Fix before publishing, grammar only: "Un niño que de repente se vuelve agresivo puede que alguien le esté haciendo daño:" is broken; write "Si un niño se vuelve agresivo de repente, puede que alguien le esté haciendo daño:".
+
+- Language es, round 2b (language-es-8): pass. b5fdc4d changes only that sentence, now "Si un niño se vuelve agresivo de repente, puede que alguien le esté haciendo daño:", grammatical and as strong as the source.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
@@ -129,4 +142,6 @@ Fixed: WHO's words without quotation marks; new description «Free Fire و PUBG 
 | Language fr        | pass                 | b77c2cbc9f7452ce | language-fr-6   | 2026-12-11 |
 | Translator fa      | written              |                  | translator-fa-6 | 2026-12-11 |
 | Language fa        | pass                 | 3c0f392e130193d3 | language-fa-6   | 2026-12-11 |
+| Translator es      | written              |                  | translator-es-7 | 2026-12-11 |
+| Language es        | pass                 | 930e27f5026a3213 | language-es-8   | 2026-12-11 |
 | Advisor            | pass                 | b0d504529d1c9d49 | advisor         | 2026-12-11 |

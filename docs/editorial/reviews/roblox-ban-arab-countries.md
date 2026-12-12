@@ -154,6 +154,23 @@ Optional:
 
 Fixed: the translated-quotes line under the table; description 155 with the friends point; «به دام انداختن»; «نپذیرفت»; step 2 «نه کسانی را که فقط از بازی می‌شناسد» per the coordinator's ruling, which is the source's meaning; sourceHash still 8ce085d8b8c2cced; nothing else changed. Pass.
 
+### Language es (language-es-8, round 1)
+
+Compared with the source `index.ar.md` as on `origin/main` (sourceHash `8ce085d8b8c2cced` matches it; the stale warning on this branch comes from the branch's older ar file). Every table row, date, body, footnote (17) and link (4) matches. Help wording is word for word, then «¿Estás pensando en suicidarte?». Title 58 characters, seo title 60, description 148.
+
+- SAFETY, the worst: offline step 2, "Invita a jugar fuera a los amigos de tu hijo del colegio o del barrio, no solo a los que conoce por el juego." In Spanish, "no solo a los que conoce por el juego" reads as "not just the game friends", so game friends are invited too. The source ("لا مَن يعرفه من اللعبة فقط") and second safety's fix exclude people known only from the game. Write: "Invita a jugar fuera a los amigos de tu hijo del colegio o del barrio, no a los que solo conoce por el juego." (For the caller, not es: the en file has the same ambiguity, "not only the ones they know from the game".)
+- Translated quotes: these are shown in « » as the sources' words, but no source has Spanish wording (Arabic or English sources), and they are not marked as translated. Drop the quotation marks:
+  - Egypt, reason: "Proteger «los valores morales y educativos de los niños y los jóvenes» y limitar daños psicológicos y de conducta" → "Proteger los valores morales y educativos de los niños y los jóvenes, y limitar daños psicológicos y de conducta"
+  - Iraq, reason: "«Riesgos de seguridad, sociales y de conducta», entre ellos el chantaje a menores" → "Riesgos de seguridad, sociales y de conducta, entre ellos el chantaje a menores"
+  - Kuwait, reason: "«Riesgos para la seguridad de los niños», explotación y contenido inapropiado" → "Riesgos para la seguridad de los niños, explotación y contenido inapropiado"
+  - "dijo que el chat «seguirá sin estar disponible en la mayoría de los mercados de Oriente Medio» hasta que" → "dijo que el chat seguirá sin estar disponible en la mayoría de los mercados de Oriente Medio hasta que"
+  - "y dice que las edades y los ajustes «pueden variar según la región»." → "y dice que las edades y los ajustes pueden variar según la región."
+- Accepted: "nada que se pueda cerrar" for "أي شيء يُقفَل" is broader than "locks" and keeps the danger (a child shut in). The printable link "[tarjetas con ideas para iniciar una conversación](/printables/conversation-starters)" matches what published es articles use ("ideas para iniciar una conversación", twice on main); "[tarjetas de actividades en familia]" matches screens-at-the-dinner-table.
+- Optional: "y busquen juntos otro lugar para sus amistades" adds "juntos", which the source doesn't have: "y ayúdale a encontrar otro lugar para sus amistades". "de cosas de ahí que les pueden hacer daño" is clumsy: "de cosas del juego que les pueden hacer daño".
+- Reply (translator-es-7b, 2026-12-11): all applied as written, optional notes included. Offline step 2 now reads «no a los que solo conoce por el juego».
+
+- Language es, round 2 (language-es-8): pass. Diff 0edc0be~1..434f3c4 checked: step 2 now "no a los que solo conoce por el juego" (excludes people known only from the game); the five translated quotes are now reported speech; "ayúdale a encontrar" and "cosas del juego" applied; nothing else changed, no fact or safety sentence lost.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
@@ -168,4 +185,6 @@ Fixed: the translated-quotes line under the table; description 155 with the frie
 | Language fr        | pass                 | 28be310c43e850b0 | language-fr-6   | 2026-12-11 |
 | Translator fa      | written              |                  | translator-fa-6 | 2026-12-11 |
 | Language fa        | pass                 | 6401cffb4f9e04a9 | language-fa-6   | 2026-12-11 |
+| Translator es      | written              |                  | translator-es-7 | 2026-12-11 |
+| Language es        | pass                 | 6ca431a573c943f2 | language-es-8   | 2026-12-11 |
 | Advisor            | pass                 | 3656dce918413235 | advisor         | 2026-12-11 |

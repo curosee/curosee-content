@@ -92,6 +92,20 @@ Optional:
 
 Fixed: the note now says «نقل‌قول‌های گوگل را خودمان از انگلیسی ترجمه کرده‌ایم» before every Google quote; «جمعه» → «آخر هفته»; nothing else changed. Pass.
 
+### Language es (language-es-8, round 1)
+
+Compared with `index.en.md`, and each Google quote with Google's Spanish help pages (`hl=es`, opened 11 December 2026). Ages, levels, steps, Australia date, footnotes (9) and links match. Google's Spanish names are right: «Aprobar contenido tú mismo/a», «Niños de preescolar», «Niños pequeños», «Niños mayores», «Crear contraseña», «Editar configuración», «Centro Familiar», «Añadir una cuenta infantil», «Sabemos que nuestros sistemas automatizados no son perfectos y cometen errores», «verificado previamente». Title 53, description 160.
+
+- Translated quotes, the worst: shown as Google's wording, but they are not what Google's Spanish pages say:
+  - "Google dice que incluye vídeos «generalmente alineados con la clasificación de contenido para espectadores mayores de 9 años»." Google (es): «por lo general, se ajustan a las clasificaciones de contenido para niños a partir de los 9 años». Write: "Google dice que sus vídeos «por lo general, se ajustan a las clasificaciones de contenido para niños a partir de los 9 años»."
+  - "Google ofrece cuentas supervisadas a niños «menores de 13 años (o de la edad aplicable en tu país o región)»." Google (es): «(o la edad estipulada en tu país o territorio)». Write: "Google ofrece cuentas supervisadas a niños menores de 13 años «(o la edad estipulada en tu país o territorio)»."
+  - "Google dice que «no todos los vídeos se han revisado manualmente»." Google (es): «no revisamos manualmente todos los vídeos». Write: "Google dice: «no revisamos manualmente todos los vídeos»."
+  - Australia: the two quotes come from English pages (the en-au blog; the Spanish support page has neither sentence). Write: "y Google dijo que los padres perderían la posibilidad de supervisar. Añadió que YouTube Kids no se ve afectado." (no quotation marks).
+  - Small: Google writes «solo podrán ver los vídeos, los canales y las colecciones que hayas seleccionado manualmente»; the article changes "podrán" inside the quote. Write: "tu hijo solo podrá «ver los vídeos, los canales y las colecciones que hayas seleccionado manualmente» y no podrá buscar."
+- Reply (translator-es-7b, 2026-12-11): all applied as written; the Australia sentences have no quotation marks.
+
+- Language es, round 2 (language-es-8): pass. All five quote corrections applied word for word (Niños mayores, edad estipulada, no revisamos manualmente, Australia as reported speech, «ver los vídeos...»); nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -105,4 +119,6 @@ Fixed: the note now says «نقل‌قول‌های گوگل را خودمان �
 | Language fr        | pass    | cc5c0290798c6935 | language-fr-7   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |
 | Language fa        | pass    | f61bb805f4def6c9 | language-fa-6   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-7 | 2026-12-11 |
+| Language es        | pass    | 26658f0f94b03235 | language-es-8   | 2026-12-11 |
 | Advisor            | pass    | 41bd7397d976c6cb | advisor         | 2026-12-11 |
