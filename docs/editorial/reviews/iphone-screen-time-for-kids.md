@@ -116,6 +116,8 @@ Optional:
 
 Applied in 2a3aa93: «دو ساعت است فرزندتان ...» and «او می‌گوید ...». Nothing else changed. Pass.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote dates and "no date on page, read" in Persian.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |

@@ -55,9 +55,9 @@ draft: false
 
 درپوش‌ها و نمک را از دسترس بچه‌های زیر ۳ سال دور نگه دارید.
 
-[^1]: Apple Support. Update your family devices to iOS 27, iPadOS 27, macOS 27, watchOS 27, and visionOS 27 (no date on page, read 11 December 2026). https://support.apple.com/guide/child-safety/jrzvk3ml3unm. Apple (14 September 2026). Apple's new child safety features now available. https://www.apple.com/newsroom/2026/09/apples-new-child-safety-features-now-available/
+[^1]: Apple Support. Update your family devices to iOS 27, iPadOS 27, macOS 27, watchOS 27, and visionOS 27 (بدون تاریخ در صفحه، خوانده‌شده در ۱۱ دسامبر ۲۰۲۶). https://support.apple.com/guide/child-safety/jrzvk3ml3unm. Apple (۱۴ سپتامبر ۲۰۲۶). Apple's new child safety features now available. https://www.apple.com/newsroom/2026/09/apples-new-child-safety-features-now-available/
 
-[^2]: CNIL (1 June 2021). Recommandation 5 : promouvoir des outils de contrôle parental respectueux de la vie privée et de l'intérêt de l'enfant. https://cnil.fr/fr/recommandation-5-promouvoir-des-outils-de-controle-parental-respectueux-de-la-vie-privee-et-de
+[^2]: CNIL (۱ ژوئن ۲۰۲۱). Recommandation 5 : promouvoir des outils de contrôle parental respectueux de la vie privée et de l'intérêt de l'enfant. https://cnil.fr/fr/recommandation-5-promouvoir-des-outils-de-controle-parental-respectueux-de-la-vie-privee-et-de
 
 [^3]: Apple Support. Set up Screen Time Schedules and Time Allowances. https://support.apple.com/guide/child-safety/set-screen-time-schedules-allowances-azgjjn208bw9/web
 
@@ -67,4 +67,4 @@ draft: false
 
 [^6]: Apple Support. Approve your child's purchases, downloads, and requests. https://support.apple.com/guide/child-safety/approve-childs-purchases-downloads-requests-dq4vly6fq1je/web
 
-[^7]: Apple Support (26 October 2026). Set up parental controls to manage your child's iPhone or iPad. https://support.apple.com/105121
+[^7]: Apple Support (۲۶ اکتبر ۲۰۲۶). Set up parental controls to manage your child's iPhone or iPad. https://support.apple.com/105121
