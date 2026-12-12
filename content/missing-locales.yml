@@ -13,9 +13,6 @@ articles:
   audiobooks-instead-of-screens:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
-  block-adult-sites-home-router:
-    locales: [fa]
-    reason: due 2026-12-25
   boredom-jar-ideas:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -50,22 +47,19 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   free-fire-and-pubg-for-kids:
-    locales: [es, fa]
+    locales: [es]
     reason: due 2026-12-25
   games-to-play-with-nothing:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   how-many-hours-of-video-games:
-    locales: [es, fa]
+    locales: [es]
     reason: due 2026-12-25
   is-character-ai-safe:
     locales: [fr, es, fa]
     reason: due 2026-12-25
   is-chatgpt-safe-for-kids:
     locales: [fr, es, fa]
-    reason: due 2026-12-25
-  is-roblox-safe:
-    locales: [fa]
     reason: due 2026-12-25
   is-snapchat-safe:
     locales: [es, fa]
@@ -89,7 +83,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
   roblox-ban-arab-countries:
-    locales: [es, fa]
+    locales: [es]
     reason: due 2026-12-25
   screen-free-activities-for-teens:
     locales: [fr, es, ar, fa]
@@ -119,7 +113,7 @@ articles:
     locales: [es, fa]
     reason: due 2026-12-25
   youtube-kids-or-youtube:
-    locales: [es, fa]
+    locales: [es]
     reason: due 2026-12-25
   youtube-shorts-and-reels:
     locales: [fa]

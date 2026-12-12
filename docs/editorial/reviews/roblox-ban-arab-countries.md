@@ -136,6 +136,24 @@ Optional: the footnotes of English-titled sources keep English dates (« (1 Febr
 
 Checked the diff (13d0da7) against origin/main's ar: the link is now « [quand quelqu'un menace de diffuser les photos de votre enfant](/articles/child-blackmailed-online) »; translation.sourceHash is 8ce085d8b8c2cced (the stale warning on this branch is expected, the branch still holds the old ar); step 2 « Invitez dehors les amis de votre enfant, de l'école ou du quartier »; the description ends « quoi dire et où retrouver ses amis. » (155); « Les citations sont traduites par nos soins. » sits under the table; the optional footnote dates are now French. All as written; nothing else changed; title 59 and typography checked again. None.
 
+### Language fa (language-fa-6, round 1)
+
+Compared with index.ar.md on origin/main (sourceHash 8ce085d8b8c2cced; this branch's older ar file makes content:hash call it stale, as expected). The fa follows the main source: the blackmail link to child-blackmailed-online and «دوستان فرزندتان» in step 2.
+
+1. Translated quotes (fail): the quoted reasons and statements are our own Persian of Arabic or English words, in «», with no mark: «ارزش‌های اخلاقی و تربیتی کودکان و نوجوانان»، «خطرهای امنیتی، اجتماعی و رفتاری»، «خطرهایی برای امنیت کودکان»، «در بیشتر بازارهای خاورمیانه همچنان در دسترس نخواهد بود»، «ممکن است بسته به منطقه فرق کند». Add one line just under the table, before «در مصر، دادگاه اداری...»: "نقل‌قول‌های این مقاله را خودمان از عربی و انگلیسی به فارسی ترجمه کرده‌ایم."
+2. Description drops a fact: the source ends "وكيف تشرحون الحجب لطفلكم وتجدون لأصدقائه مكانًا آخر"; the fa stops at «...چطور برای فرزندتان توضیح دهید». Write: "Roblox در مصر و چند کشور عربی برای محافظت از کودکان مسدود شد. جدول تصمیم هر کشور با تاریخ و منبع، چطور آن را توضیح دهید و برای دوستانش جای دیگری پیدا کنید." (155 characters).
+
+Checked and fine: every table row, body, date and source (Egypt 1 and 4 February 2026, Iraq October 2025, Oman June 2025, Qatar 13 August 2025 unconfirmed per The Peninsula, Palestine November 2025, Kuwait 21 August and 29 October 2025, Jordan September 2025 / 2020 / December 2025, Algeria September 2025 and 13 October 2026, Saudi Arabia and the UAE September 2025); the court of 13 September 2026 did not rule on legality; the chat decision is the company's, not a government's. Robux scam: no app, no link. Blackmail paragraph: stay with them, «تقصیر تو نیست.», feelings and coping, don't pay, child sends nothing more, keep messages, no screenshot, copy, send or show of any sexual picture, names, dates, threats, police or child protection, don't confront even someone you know. Offline: adult between children and any road, nobody hides in a car, box or anything that locks. Suicide question «داری به خودکشی فکر می‌کنی؟»; both help-wording sentences word for word; disclaimer matches the source (doctor or professional, no school). 17 footnotes, all URLs unchanged (glosses «به عربی» added: fine; ي/ك only inside Arabic source titles). Printable link texts «کارت‌های شروع گفت‌وگو» and «کارت‌های فعالیت «همه با هم»» match content/pocket-aids/conversation-starters «شروع گفت‌وگو» and the «همه با هم» deck in messages/fa.json. Frontmatter: status machine, title 60, seo title 50, description 149. ی/ک, ZWNJ, digits, punctuation correct; Latin share 5%.
+
+Optional:
+
+- «فریب دادن آن‌ها از طریق گفت‌وگو» for "استدراجهم" → «به دام انداختن آن‌ها از طریق گفت‌وگو» (luring is closer).
+- «دعوایی را ... رد کرد» for "عدم قبول" → «دعوایی را ... نپذیرفت» (procedural, which the rest of the sentence already says).
+
+### Language fa (language-fa-6, round 2)
+
+Fixed: the translated-quotes line under the table; description 155 with the friends point; «به دام انداختن»; «نپذیرفت»; step 2 «نه کسانی را که فقط از بازی می‌شناسد» per the coordinator's ruling, which is the source's meaning; sourceHash still 8ce085d8b8c2cced; nothing else changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
@@ -148,4 +166,6 @@ Checked the diff (13d0da7) against origin/main's ar: the link is now « [quand q
 | Language en        | pass                 | 211f6bd9dbdc0177 | language-en-f   | 2026-12-11 |
 | Translator fr      | written              |                  | translator-fr-6 | 2026-12-11 |
 | Language fr        | pass                 | 28be310c43e850b0 | language-fr-6   | 2026-12-11 |
+| Translator fa      | written              |                  | translator-fa-6 | 2026-12-11 |
+| Language fa        | pass                 | 6401cffb4f9e04a9 | language-fa-6   | 2026-12-11 |
 | Advisor            | pass                 | 3656dce918413235 | advisor         | 2026-12-11 |

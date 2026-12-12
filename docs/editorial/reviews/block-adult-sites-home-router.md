@@ -113,6 +113,16 @@ Pass. None.
 
 Checked. Safety, word for word: "it stops at the front door"; filter, don't log, "checking on another adult in secret is spying" (« surveiller un autre adulte en secret, c'est de l'espionnage ») with the domestic-abuse service; "No filter catches everything"; the not-covered column complete (mobile data, other wifi, pictures in apps, own DNS or VPN); "You won't be in trouble, and I won't take your phone"; don't punish, not their fault, listen before changing a rule; a sexual picture of a child, real or AI-made: don't open it again, screenshot, copy, forward, or show the school, names and dates, police or child protection; `When to get help`: straight away, stay with your child, not their fault, how they are coping, don't reply, pay or send, keep the messages and the account, don't delete, but don't screenshot, copy or forward any picture; both help-wording sentences exactly as the fr row. Facts: 1.1.1.3, 1.0.0.3, 2606:4700:4700::1113 and ::1003 unchanged, four UK providers, 2023, 1 000 young people aged 16 to 21, 13, 10 % by 9 (« dès 9 ans » keeps 9 included), social media more than adult sites, 10 minutes a week, ages 8 and up. 7 footnotes, 3 internal links; course link text « Élever des enfants dans un monde numérique » as in the course list. iPhone « Limiter les sites web pour adultes » matches French iOS; the Family Link label is reasonable. Title 53, description 153, status machine, sourceHash 694fd37a02be34de = source. U+00A0 typography right (also in « 1 000 » and « 10 % »). Reads as written in French (« box », « l'annuaire d'internet », « la boîte à questions »).
 
+### Language fa (language-fa-6, round 1)
+
+None.
+
+Checked: "by 9" → «۱۰٪ در ۹ سالگی یا پیش از آن، آن را دیده بودند» means "at 9 or earlier", the source's meaning. Sexual-picture paragraph keeps "don't open it again" («دیگر آن را باز نکنید»), screenshot, copy, forward, not to the school, names and dates, police or child protection. When to get help keeps "straight away", stay with your child, «تقصیر او نیست», how they are coping, don't reply, pay or send, keep the messages and the account and don't delete them, but don't screenshot, copy or forward any picture. "Filter, don't log": spying on another adult in secret, and the domestic-abuse service with Find A Helpline. Both help-wording sentences word for word, in order. No blame: calm, no punishment, «تقصیر او نیست». Facts: four UK providers, Cloudflare 1.1.1.3 / 1.0.0.3 and both IPv6 addresses exact, 2023, ۱٬۰۰۰ young people aged ۱۶ to ۲۱, average ۱۳, ۱۰٪; table 4 rows; 7 footnotes, 6 links unchanged; course link text «پرورش انسان‌ها در دنیای دیجیتال» matches course-names.md. "Router" as «مودم» is what Iranian households call it. Frontmatter: sourceHash 694fd37a02be34de matches, status machine, title 51, description 158. ی/ک, ZWNJ, digits, punctuation correct; Latin share 7%.
+
+Optional:
+
+- The DNS addresses are in backticks, the source has plain text. Harmless (keeps them left-to-right); keep.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -127,4 +137,6 @@ Checked. Safety, word for word: "it stops at the front door"; filter, don't log,
 | Language es        | pass                                        | 01120aad29ad6fbc | language-es-6   | 2026-12-11 |
 | Translator fr      | written                                     |                  | translator-fr-6 | 2026-12-11 |
 | Language fr        | pass                                        | 71f548a0d3022250 | language-fr-6   | 2026-12-11 |
+| Translator fa      | written                                     |                  | translator-fa-6 | 2026-12-11 |
+| Language fa        | pass                                        | 29067e3ea67bb783 | language-fa-6   | 2026-12-11 |
 | Advisor            | pass                                        | 1ca93e6f7415b76a | advisor         | 2026-12-11 |
