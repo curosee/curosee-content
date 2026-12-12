@@ -14,7 +14,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   boredom-jar-ideas:
-    locales: [fr, es, ar, fa]
+    locales: [es, ar, fa]
     reason: due 2026-12-25
   child-has-an-ai-friend:
     locales: [fa]
@@ -23,7 +23,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   do-school-phone-bans-help:
-    locales: [fr, fa]
+    locales: [fa]
     reason: due 2026-12-25
   do-social-media-bans-work:
     locales: [fa]
@@ -32,16 +32,16 @@ articles:
     locales: [fa]
     reason: due 2026-12-25
   family-digital-detox-plan:
-    locales: [fr, ar, fa]
+    locales: [ar, fa]
     reason: due 2027-01-01
   family-games-yalda-nowruz:
-    locales: [fr, es, ar]
+    locales: [es, ar]
     reason: due 2027-01-01
   france-under-15-social-media-law:
     locales: [fa]
     reason: due 2026-12-25
   games-to-play-with-nothing:
-    locales: [fr, es, ar, fa]
+    locales: [es, ar, fa]
     reason: due 2026-12-25
   is-character-ai-safe:
     locales: [fa]
@@ -80,7 +80,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   ten-days-without-screens:
-    locales: [fr, ar, fa]
+    locales: [ar, fa]
     reason: due 2026-12-25
   travel-without-screens:
     locales: [fr, es, ar, fa]

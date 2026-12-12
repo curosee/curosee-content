@@ -100,6 +100,14 @@ Optional:
 
 The required fix is in, word for word: «Efecto sobre los resultados de los exámenes cercano a cero de media.» The optional notes were taken too («el efecto sobre el bienestar pareció volverse positivo», «dale más de unas semanas», «¿Con quién te sentaste?»). Nothing else changed. Pass.
 
+### Language fr (language-fr-10, round 1)
+
+Pass, on fr Text aaf8c5584871843a. None.
+
+Checked. United States row: « Effet sur les résultats aux tests proche de zéro en moyenne » keeps that it is the ban's effect on scores that was near zero (not the scores); phone use fell, a hard first year (more discipline incidents, signs of a dip in wellbeing), both faded, wellbeing « semblait devenir positif »; no clear gain in attention, no clear drop in online bullying. Norway: girls, fewer visits for psychological symptoms and better grades, less bullying for both, larger effects for girls from low-income homes, 2024 paper read in summary only. Netherlands: agreement not a law, the medical exception, 317 schools, mostly school leaders, autumn 2024, 74,9 / 58,7 / 27,7 %, perceived not measured. England: 1 227 pupils aged 12 to 15, 30 schools (20 and 10), about 40 and 30 minutes, no difference in wellbeing or whole-day/weekend use, no cause. Review: five studies, modest effect, no clear effect on results, few and short-term. Summary paragraph and « sauf chez les filles en Norvège » kept. Emergency contact, health or caring exceptions, « Ne demandez pas à votre enfant de garder un téléphone caché ». Course link « Soyez le changement », first module free. Five footnotes, French dates and glosses (« publié en ligne le 11 mars 2026 », « Version antérieure », « résumé consulté le », « Kohnstamm Instituut et Oberon, en néerlandais »), titles in their language. No quoted third-party text (« Avec qui tu étais à la récré ? » is a suggested question). Title 54, description 160, status machine, sourceHash f5fa87a9d6f2554c = source, U+00A0 throughout.
+
+Optional: the description drops "depends on the study": « Le portable interdit à l'école, c'est moins de téléphone en journée. Pour les notes et le bien-être, ça dépend de l'étude : Norvège, Pays-Bas, Angleterre, États-Unis. » (156).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -111,4 +119,6 @@ The required fix is in, word for word: «Efecto sobre los resultados de los exá
 | Language ar        | pass    | 22aac8c0002e9688 | language-ar-8    | 2026-12-11 |
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
 | Language es        | pass    | 984c55e7a91edcb4 | language-es-10   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
+| Language fr        | pass    | aaf8c5584871843a | language-fr-10   | 2026-12-11 |
 | Advisor            | pass    | f2e80061ce50d06a | advisor          | 2026-12-11 |
