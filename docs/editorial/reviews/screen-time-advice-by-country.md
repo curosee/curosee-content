@@ -138,6 +138,8 @@ Editor es, follow-ups (2026-12-12), editor-es-B: translated quotes (AAP, French 
 
 Language es, follow-ups (2026-12-12), language-es-fB: pass. All seven former quotes now reported speech with the same meaning and source: AAP "simples límites de tiempo de pantalla" and "son un gran punto de partida", France "moderado y controlado" and "una variable muy imperfecta", Sweden "regla orientativa", WHO "insuficientes", Rose "pruebas de muy baja calidad"; footnotes 4-5 "Gobierno del Reino Unido". Optional: footnote 8 still says "Government of Canada"; "Gobierno de Canadá" would match footnotes 4-5.
 
+Editor es, round 2 (2026-12-12), editor-es-r2: footnote 8, "Government of Canada" to «Gobierno de Canadá», as in footnotes 4-5.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |

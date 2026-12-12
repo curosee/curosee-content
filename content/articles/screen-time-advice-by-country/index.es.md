@@ -84,7 +84,7 @@ Después, empieza por lo que comparten casi todos: el dormitorio, las comidas y 
 
 [^7]: Asociación Española de Pediatría (2025). Plan Digital Familiar. https://plandigitalfamiliar.aeped.es/
 
-[^8]: Canadian Society for Exercise Physiology (2016). Canadian 24-Hour Movement Guidelines for Children and Youth (5-17 years). https://csepguidelines.ca/guidelines/children-youth/. Presentadas en junio de 2016: Government of Canada, https://www.canada.ca/en/public-health/services/health-promotion/healthy-living/physical-activity/24-hour-movement-guidelines-children-youth.html. Lo que dejan fuera, según lo explica la ciudad de Toronto: https://www.toronto.ca/community-people/children-parenting/pregnancy-and-parenting/parenting/screen-time/
+[^8]: Canadian Society for Exercise Physiology (2016). Canadian 24-Hour Movement Guidelines for Children and Youth (5-17 years). https://csepguidelines.ca/guidelines/children-youth/. Presentadas en junio de 2016: Gobierno de Canadá, https://www.canada.ca/en/public-health/services/health-promotion/healthy-living/physical-activity/24-hour-movement-guidelines-children-youth.html. Lo que dejan fuera, según lo explica la ciudad de Toronto: https://www.toronto.ca/community-people/children-parenting/pregnancy-and-parenting/parenting/screen-time/
 
 [^9]: Australian Government Department of Health (2019). Australian 24-Hour Movement Guidelines for Children and Young People (5 to 17 years). https://extranet.who.int/ncdccs/Data/AUS_B13_brochure-24hr-guidelines-5-17yrs.pdf
 
