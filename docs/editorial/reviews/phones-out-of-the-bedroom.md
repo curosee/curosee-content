@@ -125,6 +125,8 @@ Pass. Diff since round 1 read in full: description "Pacta el cambio durante el d
 
 - None. Only the three optional phrases changed («من از ساعت ۱۰:۳۰ آفلاینم», «مدام صفحه را بالا و پایین می‌کند», «بی‌خبر از او»); ۱۰:۳۰ and the table kept, no safety sentence touched, sourceHash aac7eebecc7e03bc unchanged.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1, 2, 4, 5: notes, gloss and dates in Arabic.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
