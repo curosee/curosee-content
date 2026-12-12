@@ -84,7 +84,7 @@ Si la respuesta es casi siempre sí, el número exacto de minutos importa menos.
 
 Las normas funcionan mejor cuando los niños ayudan a crearlas y los adultos también las cumplen.
 
-- **Crea un plan familiar con todos.** Nuestra [herramienta de plan de medios](/tools/media-plan) te guía por dispositivos, horarios y lugares.
+- **Crea un plan familiar con todos.** Nuestra herramienta [Plan familiar de medios](/tools/media-plan) te guía por dispositivos, horarios y lugares.
 - **Mira en qué se va el tiempo.** La [calculadora de tiempo de pantalla](/tools/screen-time) muestra un día típico de un vistazo, para hablarlo con calma.
 - **Empieza por lugares y momentos sin pantallas.** Los dormitorios, las comidas y la hora antes de dormir son un buen primer paso a cualquier edad.[^3]
 - **Prefiere dispositivos compartidos para los más pequeños.** Una tableta familiar en el salón facilita ver contenido juntos.
@@ -112,5 +112,5 @@ Este artículo es información general, no consejo médico. Si te preocupa tu hi
 [^6]: American Academy of Pediatrics (2026). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media (las «5 C»: Child, Content, Calm, Crowding Out, Communication). https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/
 [^7]: Canadian Society for Exercise Physiology (2016). *Canadian 24-Hour Movement Guidelines for the Children and Youth (5-17 years)*. https://csepguidelines.ca/guidelines/children-youth/
 [^8]: Australian Government Department of Health (2019). *Australian 24-Hour Movement Guidelines for Children and Young People (5 to 17 years)*. https://extranet.who.int/ncdccs/Data/AUS_B13_brochure-24hr-guidelines-5-17yrs.pdf
-[^9]: Folkhälsomyndigheten (Public Health Agency of Sweden) (2024). *Hjälp ditt barn på nätet*. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/
+[^9]: Folkhälsomyndigheten (Agencia de Salud Pública de Suecia) (2024). *Hjälp ditt barn på nätet*. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/
 [^10]: Centers for Disease Control and Prevention (CDC). Milestones by 2 Years. *Learn the Signs. Act Early.* https://www.cdc.gov/act-early/milestones/2-years.html
