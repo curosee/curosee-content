@@ -122,6 +122,8 @@ Checked the diff (8803117): only the three footnote lines changed, and they are 
 - Optional: «اما مثل آدم‌ها فکر نمی‌کنند و احساس ندارند» → «اما مثل آدم‌ها فکر نمی‌کنند و احساس نمی‌کنند» (UNICEF: "don't think or feel the way people do"; «احساس ندارند» says a little more). «سیزده سال» → «۱۳ سال», as elsewhere.
 - Round 2: fixed in 5eab4f1. «یا دستیار صوتی گوشی» is gone, and «احساس نمی‌کنند» (the optional one) is applied too. Nothing else changed. Pass.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = title «کارت‌های فعالیت بدون صفحه‌نمایش: سن ۶ تا ۹».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
