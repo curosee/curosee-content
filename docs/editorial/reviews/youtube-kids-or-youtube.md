@@ -106,6 +106,8 @@ Compared with `index.en.md`, and each Google quote with Google's Spanish help pa
 
 - Language es, round 2 (language-es-8): pass. All five quote corrections applied word for word (Niños mayores, edad estipulada, no revisamos manualmente, Australia as reported speech, «ver los vídeos...»); nothing else changed.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: content tool link text matches its fa title «برنامه، بازی و سریال مناسب سن»; footnotes: 'page read on' dates in Persian.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
