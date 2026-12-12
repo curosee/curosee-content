@@ -25,7 +25,7 @@ draft: false
 
 | آنچه ویدیو می‌گوید | آنچه پژوهش‌ها یافته‌اند |
 | --- | --- |
-| «صفحه‌نمایش باعث اوتیسم می‌شود.» | مروری بر ۴۶ پژوهش با ۵۶۲٬۱۳۱ نفر در ابتدا ارتباطی پیدا کرد. وقتی نویسندگان اثر پژوهش‌هایی را که هرگز منتشر نشده بودند اصلاح کردند، این ارتباط کوچک شد و ممکن بود تصادفی باشد. ارتباط در پژوهش‌های روی کودکان از همه قوی‌تر بود، اما همهٔ پژوهش‌ها فقط مشاهده کرده بودند و بیشترشان در یک مقطع زمانی. آن‌ها نوشتند که ارتباط ادعاشده «به‌اندازهٔ کافی پشتوانه ندارد».[^4] |
+| «صفحه‌نمایش باعث اوتیسم می‌شود.» | مروری بر ۴۶ پژوهش با ۵۶۲٬۱۳۱ نفر در ابتدا ارتباطی پیدا کرد. وقتی نویسندگان اثر پژوهش‌هایی را که هرگز منتشر نشده بودند اصلاح کردند، این ارتباط کوچک شد و ممکن بود تصادفی باشد. ارتباط در پژوهش‌های روی کودکان از همه قوی‌تر بود، اما همهٔ پژوهش‌ها فقط مشاهده کرده بودند و بیشترشان در یک مقطع زمانی. آن‌ها نوشتند که ارتباط ادعاشده به‌اندازهٔ کافی پشتوانه ندارد.[^4] |
 | «تقصیر پدر و مادرهاست.» | NHS می‌گوید اوتیسم چیزی است که آدم با آن به دنیا می‌آید و علتش شناخته نشده، هرچند ممکن است در خانواده‌ها تکرار شود.[^5] وزارت بهداشت عربستان سعودی می‌گوید صفحه‌نمایش باعث اوتیسم نمی‌شود؛ علت آن ناشناخته است و به احتمال زیاد چند ژن با هم در آن نقش دارند.[^6] |
 | «بعد از یک ماه بدون صفحه‌نمایش خوب می‌شود.» | در برخی پژوهش‌ها، وقتی صفحه‌نمایش کم و بازی با پدر یا مادر بیشتر شد، نشانه‌ها خفیف‌تر شدند.[^7] اما بیشتر گزارش‌های بهتر شدن کودکان، مشاهدهٔ موردی بدون گروهی برای مقایسه بودند، و اغلب در همان زمان بازی با پدر یا مادر هم بیشتر شده بود.[^2] مرور سال ۲۰۲۶ نتیجه گرفت که شواهد نشان نمی‌دهند کم کردن صفحه‌نمایش این نشانه‌ها را درمان می‌کند. |
 | «اگر اوتیسم مجازی است، پس اوتیسم واقعی نیست.» | هیچ‌کس نمی‌تواند از روی یک ویدیو بگوید. برخی کودکان با این نشانه‌ها، صفحه‌نمایش باشد یا نباشد، اوتیسم دارند. یک ارزیابی می‌تواند بگوید؛ این صفحه نمی‌تواند. |
@@ -74,26 +74,26 @@ draft: false
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: Detroja S, Bhatia G (2026). Early screen exposure and developmental abnormalities: understanding the trepidations of "virtual autism". *Indian Journal of Psychological Medicine*, 48(4), 446-448. https://doi.org/10.1177/02537176241263310
+[^1]: Detroja S, Bhatia G (۲۰۲۶). Early screen exposure and developmental abnormalities: understanding the trepidations of "virtual autism". *Indian Journal of Psychological Medicine*, 48(4), 446-448. https://doi.org/10.1177/02537176241263310
 
-[^2]: Ali M, Munawar K (2026). Electronic screen exposure and autism spectrum disorder: a systematic review. *Journal of Autism and Developmental Disorders*. https://doi.org/10.1007/s10803-026-07593-w
+[^2]: Ali M, Munawar K (۲۰۲۶). Electronic screen exposure and autism spectrum disorder: a systematic review. *Journal of Autism and Developmental Disorders*. https://doi.org/10.1007/s10803-026-07593-w
 
-[^3]: Krijnen LJ, Scheeren AM, Asselt AV, Begeer S, Plak RD (2026). Why the term "virtual autism" warrants caution. *Autism*, 30(6), 1632-1634. https://doi.org/10.1177/13623613261434478
+[^3]: Krijnen LJ, Scheeren AM, Asselt AV, Begeer S, Plak RD (۲۰۲۶). Why the term "virtual autism" warrants caution. *Autism*, 30(6), 1632-1634. https://doi.org/10.1177/13623613261434478
 
-[^4]: Ophir Y, Rosenberg H, Tikochinski R, Dalyot S, Lipshits-Braziler Y (2023). Screen time and autism spectrum disorder: a systematic review and meta-analysis. *JAMA Network Open*, 6(12), e2346775. https://doi.org/10.1001/jamanetworkopen.2023.46775
+[^4]: Ophir Y, Rosenberg H, Tikochinski R, Dalyot S, Lipshits-Braziler Y (۲۰۲۳). Screen time and autism spectrum disorder: a systematic review and meta-analysis. *JAMA Network Open*, 6(12), e2346775. https://doi.org/10.1001/jamanetworkopen.2023.46775
 
-[^5]: NHS (2026). What is autism? https://www.nhs.uk/conditions/autism/what-is-autism/
+[^5]: NHS (۲۰۲۶). What is autism? https://www.nhs.uk/conditions/autism/what-is-autism/
 
-[^6]: Saudi Ministry of Health. التوعية باضطراب طيف التوحد (Autism spectrum disorder awareness). https://www.moh.gov.sa/awarenessplateform/VariousTopics/Pages/Autism.aspx
+[^6]: Saudi Ministry of Health. التوعية باضطراب طيف التوحد (به عربی؛ آگاهی دربارهٔ اختلال طیف اوتیسم). https://www.moh.gov.sa/awarenessplateform/VariousTopics/Pages/Autism.aspx
 
-[^7]: Kamp-Becker I, Poustka L (2025). Media consumption by preschool children: the risk of autism and developmental disorders. *Deutsches Ärzteblatt International*, 122(16), 433-438. https://doi.org/10.3238/arztebl.m2025.0087
+[^7]: Kamp-Becker I, Poustka L (۲۰۲۵). Media consumption by preschool children: the risk of autism and developmental disorders. *Deutsches Ärzteblatt International*, 122(16), 433-438. https://doi.org/10.3238/arztebl.m2025.0087
 
-[^8]: Kushima M, Kojima R, Shinohara R, et al. (2022). Association between screen time exposure in children at 1 year of age and autism spectrum disorder at 3 years of age: the Japan Environment and Children's Study. *JAMA Pediatrics*, 176(4), 384-391. https://doi.org/10.1001/jamapediatrics.2021.5778
+[^8]: Kushima M, Kojima R, Shinohara R, et al. (۲۰۲۲). Association between screen time exposure in children at 1 year of age and autism spectrum disorder at 3 years of age: the Japan Environment and Children's Study. *JAMA Pediatrics*, 176(4), 384-391. https://doi.org/10.1001/jamapediatrics.2021.5778
 
-[^9]: NHS (2026). Signs of autism in children. https://www.nhs.uk/conditions/autism/signs/children/
+[^9]: NHS (۲۰۲۶). Signs of autism in children. https://www.nhs.uk/conditions/autism/signs/children/
 
-[^10]: World Health Organization (2019). To grow up healthy, children need to sit less and play more. https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
+[^10]: World Health Organization (۲۰۱۹). To grow up healthy, children need to sit less and play more. https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
 
-[^11]: Centers for Disease Control and Prevention (2026). CDC's developmental milestones. https://www.cdc.gov/act-early/milestones/index.html
+[^11]: Centers for Disease Control and Prevention (۲۰۲۶). CDC's developmental milestones. https://www.cdc.gov/act-early/milestones/index.html
 
-[^12]: Pouretemad HR, Sadeghi S, Badv RS, Brand S (2022). Differentiating post-digital nannying autism syndrome from autism spectrum disorders in young children: a comparative cross-sectional study. *Journal of Clinical Medicine*, 11(22), 6786. https://doi.org/10.3390/jcm11226786
+[^12]: Pouretemad HR, Sadeghi S, Badv RS, Brand S (۲۰۲۲). Differentiating post-digital nannying autism syndrome from autism spectrum disorders in young children: a comparative cross-sectional study. *Journal of Clinical Medicine*, 11(22), 6786. https://doi.org/10.3390/jcm11226786

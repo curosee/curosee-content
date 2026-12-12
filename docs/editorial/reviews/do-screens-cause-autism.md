@@ -114,6 +114,8 @@ Checked the diff (c984091): the new title « Les écrans causent-ils l'autisme ?
 
 - Optional note applied: "هم‌سطح چشم‌های فرزندتان". The diff touches nothing else. None.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: meta-analysis words (به‌اندازهٔ کافی پشتوانه ندارد) now reported speech, no quotation marks; Arabic title gloss in Persian; footnote years and dates in Persian.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
