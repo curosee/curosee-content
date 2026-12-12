@@ -49,11 +49,19 @@
 - Sources, round 2: KEEP: the French government line and its footnote are gone, and the footnotes are renumbered correctly (Australia is [^1], WHO is [^2], both still used). Only the offline step's name changed otherwise.
 - Safety/quality, round 2: the ministry line is cut (footnotes renumbered correctly) and the offline step is now "The plate planner"; same steps, no pins under 3. No hour figure added. No new problem. Pass.
 
+### Language ar (language-ar-4, round 1)
+
+None. Safety: no screen slots under 2, with WHO (2019) "لا توصي"; Australia (2019) kept as one country's figure, 2 hours a day, not counting schoolwork; no hours of ours from 5 ("الفترات هي التي تقرّر"); no pins or fasteners with a child under 3 around ("إطلاقًا"); in two homes the child never carries messages ("أبدًا"). Facts: ten minutes, up to six people, four weeks, 15 minutes, ages 4 to 8, the two footnotes and the three links all match. Every planner label is the app's own ar string (messages/ar.json, toolFamilyScheduler: "ابدأ من قالب", "أيام المدرسة", "بلا شاشات", "محدود", "الشاشات مسموحة", "العائلة كلها", "قواعدنا بالكلمات", "طباعة"), and the link text "مخطط وقت الشاشة للعائلة" is the tool's title. Title 45 characters, description 141; sourceHash 3dfec685aa5c6a84 is the source's; status machine. Arabic punctuation, Western digits, plural أنتم. Adaptations accepted: "Rain all holiday" → "مطر أو حرّ يمنع الخروج طوال العطلة" keeps the point (weather keeps the children in) for readers where heat does that more than rain; "Cousins" → "الأقارب" is the same situation (several children at once).
+
+Optional: "ويكفي اسم الدلع" → "ويكفي اسم مستعار" ("اسم الدلع" is colloquial; "يكفي اسم مستعار" is the planner's own wording in messages/ar.json).
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             | written |                  | writer-3e  | 2026-12-11 |
-| Sources            | pass    | 00ea594bf95e7faa | sources-ce | 2026-12-11 |
-| Quality and safety | pass    | 00ea594bf95e7faa | safety-ce  | 2026-12-11 |
-| Advisor            | pass    | 00ea594bf95e7faa | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written |                  | writer-3e       | 2026-12-11 |
+| Sources            | pass    | 00ea594bf95e7faa | sources-ce      | 2026-12-11 |
+| Quality and safety | pass    | 00ea594bf95e7faa | safety-ce       | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
+| Language ar        | pass    | 0e64d82b4d500696 | language-ar-4   | 2026-12-11 |
+| Advisor            | pass    | 00ea594bf95e7faa | advisor         | 2026-12-11 |

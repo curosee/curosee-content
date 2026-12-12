@@ -84,6 +84,10 @@ Quality and safety, round 2 (safety-df, 2026-12-11). Pass. Problems 1 to 4 are f
 - Translator fr, polish (2026-12-11): applied the language checker's four optional suggestions: "Regardez du côté des appareils avant de soupçonner votre enfant"; "Cet article vous aide quand les réglages sont activés mais que quelque chose ne marche pas."; "restez à côté de votre enfant quand il l'utilise"; guillemets removed from the one menu name in the table.
 - Language fr, polish re-check (language-fr-2, 2026-12-11): checked the four polish changes against the English: "Regardez du côté des appareils avant de soupçonner votre enfant", "Cet article vous aide...", "restez à côté de votre enfant quand il l'utilise", guillemets dropped from the one menu name (menu path still as Apple writes it); no fact or safety line touched; U+00A0 correct. Pass.
 
+### Language ar (language-ar-4, round 1)
+
+None. Safety: the nail is used by an adult; caps and salt away from children under 3; calls and messages "اتركوها مفعّلة" so the child can reach you; the 18-and-under protections kept with "في بعض البلدان". Facts: two hours / one hour, September 2026, version 27 (iOS, iPadOS, macOS), 90 days, version 26 or earlier, 11 December 2026, FaceTime, Maps, Phone and Messages, under 18, 30 minutes, ages 6 to 12; the 6-row table, 7 footnotes and links match. "الخطة الإعلامية العائلية" is the glossary term. Title 56 characters, description 145; sourceHash 00e1a6ab6a6d4fab is the source's; status machine. Menu labels: "مدة استخدام الجهاز" is Apple's Arabic name for Screen Time; the other labels carry the English in parentheses with the "قد تختلف قليلًا" note: accepted. Latin script about 7% of the prose with the parenthesised labels, 2% without (product names).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -93,4 +97,6 @@ Quality and safety, round 2 (safety-df, 2026-12-11). Pass. Problems 1 to 4 are f
 | Quality and safety | pass    | 59a83ec153bafcde | safety-df         | 2026-12-11 |
 | Translator fr      | written |                  | translator-polish | 2026-12-11 |
 | Language fr        | pass    | 1dc5f627fb2c230f | language-fr-2     | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-5   | 2026-12-11 |
+| Language ar        | pass    | 0807de2c0c88f858 | language-ar-4     | 2026-12-11 |
 | Advisor            | pass    | 59a83ec153bafcde | advisor           | 2026-12-11 |

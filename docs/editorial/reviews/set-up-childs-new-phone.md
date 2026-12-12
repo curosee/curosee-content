@@ -15,34 +15,34 @@
 
 ## Sources
 
-| Source | What was read | Supports |
-| --- | --- | --- |
-| [King's College London 2016, on Carter et al.](https://www.kcl.ac.uk/archive/news/ioppn/records/2016/october/bedtime-use-of-media-devices-doubles-risk-of-poor-sleep-in-children) | university news page (the paper's page refused us) | 20 studies, device in the bedroom, even unused, linked with poorer sleep |
-| [Apple, update family devices](https://support.apple.com/guide/child-safety/jrzvk3ml3unm) | page, 11 Dec 2026 | Version 27 on every device used in the last 90 days |
-| [Apple 125666, 26 Oct 2026](https://support.apple.com/125666) | page | Child account ages by country |
-| [Google 1350409](https://support.google.com/accounts/answer/1350409) | page | Same ages for Spain, Italy, France, Germany |
-| [CNIL, 1 Jun 2021](https://cnil.fr/fr/recommandation-5-promouvoir-des-outils-de-controle-parental-respectueux-de-la-vie-privee-et-de) | page | Tell the child clearly; warning about permanent location tracking |
-| [Apple 102617, 6 Nov 2026](https://support.apple.com/102617) | page | Family > Add Member > Create Child Account; enter the right birthday |
-| [Apple 105055, 14 Sep 2026](https://support.apple.com/105055) | page | Ask to Buy path |
-| [Apple, schedules and allowances](https://support.apple.com/guide/child-safety/set-screen-time-schedules-allowances-azgjjn208bw9/web) | page | Screen Time Schedule, Time Allowances |
-| [Apple 105107, 14 Sep 2026](https://support.apple.com/en-gw/105107) | page | Location Sharing path |
-| [Apple, allowed contacts](https://support.apple.com/en-bw/guide/child-safety/gkz40jx9zf5r/web) | page | Allowed Contacts path |
-| [Apple 111106](https://support.apple.com/en-us/111106) | page | Screen Unknown Callers path |
-| [Google 7103338](https://support.google.com/families/answer/7103338) | page | Create account > For my child |
-| [Google 7039872](https://support.google.com/families/answer/7039872) | page | Purchases & download approvals path |
-| [Google 15938652](https://support.google.com/families/answer/15938652) | page | Schedules > Downtime path |
-| [Google 7101025](https://support.google.com/families/answer/7101025) | page | Time limits > App limits path; Location path |
-| [Google 7103413](https://support.google.com/families/answer/7103413) | page | Location > Set up location |
-| [Google 15843584](https://support.google.com/families/answer/15843584) | page | Contacts, calls & text; Android 14 and up; not WhatsApp |
-| [Google 3459196](https://support.google.com/phoneapp/answer/3459196) | page | Caller ID and spam path |
-| [Google 9055704](https://support.google.com/families/answer/9055704) | page | A child must agree before an existing account is supervised |
-| [CuroSee's app, template of the blank agreement](https://www.curosee.com/en/print/family-agreement-blank) | source code | What the agreement says: charging outside bedrooms, nobody in trouble for telling, a review date |
-| [Carter 2016](https://pubmed.ncbi.nlm.nih.gov/27802500/) | abstract, through Europe PMC (replaces King's College) | 20 studies; a device within reach at night, even unused |
-| [Apple newsroom, 14 Sep 2026](https://www.apple.com/newsroom/2026/09/apples-new-child-safety-features-now-available/) | page | All devices in the family group on version 27 |
-| [Apple 149088, 3 Nov 2026](https://support.apple.com/149088) | page | Allowed Contacts > During Screen Time > Contacts Only; Messages, FaceTime and Phone only |
-| [Apple 105121, 26 Oct 2026](https://support.apple.com/105121) | page | Schedule, allowances, Filtering > Limit Adult Websites |
-| [Google 7087030](https://support.google.com/families/answer/7087030) | page | Controls > Google Chrome and Web > Try to block explicit sites; no filter is perfect |
-| [Google 7101025](https://support.google.com/families/answer/7101025) | page, read again | iPhones can't be supervised; parents can use an iPhone |
+| Source                                                                                                                                                                            | What was read                                          | Supports                                                                                         |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| [King's College London 2016, on Carter et al.](https://www.kcl.ac.uk/archive/news/ioppn/records/2016/october/bedtime-use-of-media-devices-doubles-risk-of-poor-sleep-in-children) | university news page (the paper's page refused us)     | 20 studies, device in the bedroom, even unused, linked with poorer sleep                         |
+| [Apple, update family devices](https://support.apple.com/guide/child-safety/jrzvk3ml3unm)                                                                                         | page, 11 Dec 2026                                      | Version 27 on every device used in the last 90 days                                              |
+| [Apple 125666, 26 Oct 2026](https://support.apple.com/125666)                                                                                                                     | page                                                   | Child account ages by country                                                                    |
+| [Google 1350409](https://support.google.com/accounts/answer/1350409)                                                                                                              | page                                                   | Same ages for Spain, Italy, France, Germany                                                      |
+| [CNIL, 1 Jun 2021](https://cnil.fr/fr/recommandation-5-promouvoir-des-outils-de-controle-parental-respectueux-de-la-vie-privee-et-de)                                             | page                                                   | Tell the child clearly; warning about permanent location tracking                                |
+| [Apple 102617, 6 Nov 2026](https://support.apple.com/102617)                                                                                                                      | page                                                   | Family > Add Member > Create Child Account; enter the right birthday                             |
+| [Apple 105055, 14 Sep 2026](https://support.apple.com/105055)                                                                                                                     | page                                                   | Ask to Buy path                                                                                  |
+| [Apple, schedules and allowances](https://support.apple.com/guide/child-safety/set-screen-time-schedules-allowances-azgjjn208bw9/web)                                             | page                                                   | Screen Time Schedule, Time Allowances                                                            |
+| [Apple 105107, 14 Sep 2026](https://support.apple.com/en-gw/105107)                                                                                                               | page                                                   | Location Sharing path                                                                            |
+| [Apple, allowed contacts](https://support.apple.com/en-bw/guide/child-safety/gkz40jx9zf5r/web)                                                                                    | page                                                   | Allowed Contacts path                                                                            |
+| [Apple 111106](https://support.apple.com/en-us/111106)                                                                                                                            | page                                                   | Screen Unknown Callers path                                                                      |
+| [Google 7103338](https://support.google.com/families/answer/7103338)                                                                                                              | page                                                   | Create account > For my child                                                                    |
+| [Google 7039872](https://support.google.com/families/answer/7039872)                                                                                                              | page                                                   | Purchases & download approvals path                                                              |
+| [Google 15938652](https://support.google.com/families/answer/15938652)                                                                                                            | page                                                   | Schedules > Downtime path                                                                        |
+| [Google 7101025](https://support.google.com/families/answer/7101025)                                                                                                              | page                                                   | Time limits > App limits path; Location path                                                     |
+| [Google 7103413](https://support.google.com/families/answer/7103413)                                                                                                              | page                                                   | Location > Set up location                                                                       |
+| [Google 15843584](https://support.google.com/families/answer/15843584)                                                                                                            | page                                                   | Contacts, calls & text; Android 14 and up; not WhatsApp                                          |
+| [Google 3459196](https://support.google.com/phoneapp/answer/3459196)                                                                                                              | page                                                   | Caller ID and spam path                                                                          |
+| [Google 9055704](https://support.google.com/families/answer/9055704)                                                                                                              | page                                                   | A child must agree before an existing account is supervised                                      |
+| [CuroSee's app, template of the blank agreement](https://www.curosee.com/en/print/family-agreement-blank)                                                                         | source code                                            | What the agreement says: charging outside bedrooms, nobody in trouble for telling, a review date |
+| [Carter 2016](https://pubmed.ncbi.nlm.nih.gov/27802500/)                                                                                                                          | abstract, through Europe PMC (replaces King's College) | 20 studies; a device within reach at night, even unused                                          |
+| [Apple newsroom, 14 Sep 2026](https://www.apple.com/newsroom/2026/09/apples-new-child-safety-features-now-available/)                                                             | page                                                   | All devices in the family group on version 27                                                    |
+| [Apple 149088, 3 Nov 2026](https://support.apple.com/149088)                                                                                                                      | page                                                   | Allowed Contacts > During Screen Time > Contacts Only; Messages, FaceTime and Phone only         |
+| [Apple 105121, 26 Oct 2026](https://support.apple.com/105121)                                                                                                                     | page                                                   | Schedule, allowances, Filtering > Limit Adult Websites                                           |
+| [Google 7087030](https://support.google.com/families/answer/7087030)                                                                                                              | page                                                   | Controls > Google Chrome and Web > Try to block explicit sites; no filter is perfect             |
+| [Google 7101025](https://support.google.com/families/answer/7101025)                                                                                                              | page, read again                                       | iPhones can't be supervised; parents can use an iPhone                                           |
 
 ## Problems
 
@@ -70,7 +70,7 @@
   - writer-2: Fixed: the night before a birthday.
 - Safety/quality, round 1: Quality, description: a list without a subject. "Set up your child's phone in two half-hours: a child account, approved downloads and a quiet night before you wrap it, then location and contacts together." (155). Keep: "Comes with one grown-up and half an hour", "Walk the phone to bed", the row "Kitchen | Kitchen", "Nobody else has these rules!". Title, format, length: fine.
   - writer-2: Fixed, your wording.
-- Sources, round 1: CUT, the worst: "**Tomorrow:** unknown callers | ... Phone app > More options > Settings > Caller ID and spam" (Android). The path is right but it does something else: it flags or filters suspected *spam* ([Google](https://support.google.com/phoneapp/answer/3459196)), and is on already. A stranger's call still rings. What stops unknown numbers is the contacts setting one row up. Android cell: "Controls > Contacts, calls & text > Allowed calls & texts > Only contacts I add (Android 14 and up)". Open.
+- Sources, round 1: CUT, the worst: "**Tomorrow:** unknown callers | ... Phone app > More options > Settings > Caller ID and spam" (Android). The path is right but it does something else: it flags or filters suspected _spam_ ([Google](https://support.google.com/phoneapp/answer/3459196)), and is on already. A stranger's call still rings. What stops unknown numbers is the contacts setting one row up. Android cell: "Controls > Contacts, calls & text > Allowed calls & texts > Only contacts I add (Android 14 and up)". Open.
   - writer-2: Fixed: the caller-ID path is gone; the cell is "Allowed calls & texts > Only contacts I add". The Android 14 note sits in the row above.
 - Sources, round 1: NARROW: "Allowed Contacts | ... (Android 14 and up; not WhatsApp)". Confirmed for Apple too: [its page](https://support.apple.com/149088) covers "Messages, FaceTime, and Phone", nothing else. The warning belongs to both columns. iPhone cell: "Allowed Contacts > During Screen Time > Contacts Only". Under the table, or in step 4: "On both, these limits cover ordinary calls and texts, not WhatsApp or other apps." Open.
   - writer-2: Fixed: Contacts Only on the iPhone; the WhatsApp sentence is in step 4 for both.
@@ -88,7 +88,7 @@
   - writer-2: Fixed: a credit card, not a bank card: Apple (125666) refuses debit cards. The 15 minutes is Google's own figure, opened.
 - Sources, round 1: NARROW: "16 in Germany.[^3]" The ages are right at Apple and Google. Missing for our readers: "up to 18 in Brazil and Texas" (Apple), and Egypt is 15 at Google. Write: "Below 13 in most countries, 14 in Spain and Italy, 15 in France, 16 in Germany, and higher in a few places: check yours." Open.
   - writer-2: Fixed, your wording.
-- Sources, round 1: KEEP the sentence, change the source: "A review of 20 studies linked..." The paper's abstract says it ([PubMed 27802500](https://pubmed.ncbi.nlm.nih.gov/27802500/), read through Europe PMC): 20 studies, ages 6 to 19, "access to (but did not use)" linked with short sleep, poor sleep and daytime sleepiness. Footnote 1: Carter B et al. (2016), *JAMA Pediatrics* 170(12), 1202-1208. Open.
+- Sources, round 1: KEEP the sentence, change the source: "A review of 20 studies linked..." The paper's abstract says it ([PubMed 27802500](https://pubmed.ncbi.nlm.nih.gov/27802500/), read through Europe PMC): 20 studies, ages 6 to 19, "access to (but did not use)" linked with short sleep, poor sleep and daytime sleepiness. Footnote 1: Carter B et al. (2016), _JAMA Pediatrics_ 170(12), 1202-1208. Open.
   - writer-2: Fixed: abstract read through Europe PMC; footnote 1 is the paper.
 - Sources, round 1: LEFT OUT, worth a sentence: Apple says to save important numbers, "your child's school" included, before silencing unknown callers. On Android, calls still work during Downtime. For the website row the other checker asks for, Apple only: "Apps & Websites > Restrictions > Filtering" (105121; blocking adult sites is on by default under 18). Google's path: not checked.
   - writer-2: The school is in step 4; Apple's Filtering path is in the table. Calls during Downtime left out, for length.
@@ -109,11 +109,19 @@
 - Sources, round 3: Both round 2 points are fixed. The changed sentences hold: what another parent in the group may do (footnotes 5 and 6), "sometimes higher" for the ages, and Find A Helpline, which does list domestic-abuse services by country ([topic page](https://findahelpline.com/topics/abuse-domestic-violence)). Pass.
 - Safety/quality, round 3: The warning now comes before the child joins the group, with where to turn; every other change is safe. Pass. Doesn't block, next time the text is touched: Tomorrow's step 3 ends on "may be able to turn it on" and gives nothing to do; add "so ask a domestic-abuse service first", for the parent who skipped Tonight.
 
+### Language ar (language-ar-4, round 1)
+
+None. Safety: the domestic-abuse stop opens Tonight's step 2, before the child joins the group ("توقّفوا هنا، واسألوا جهة مختصّة بالعنف الأسري قبل أن تكملوا"); Tomorrow's location step keeps "أبقوه مغلقًا ولا تشاركوا شيئًا" and "قد يستطيع تشغيله"; the promise with "أبدًا", the outside adult and the children's helpline, "لا يوجد فلتر يلتقط كل شيء"; consent ages 13 in most countries, 14 Spain and Italy, 15 France, 16 Germany, "وأحيانًا أكثر". Facts: 20 studies, version 27, 15 minutes, 11 December 2026, Android 14, 10 minutes, ages 8 and up; the 9-row table, 7 footnotes and every link match. Title 49 characters, description 135; sourceHash f91d74ccc5693535 is the source's; status machine. Menu labels: Arabic labels with the English Apple/Google label in parentheses, plus the note "لأن التسميات العربية في هاتفكم قد تختلف قليلًا". Accepted: the Apple labels I can recognise match iOS in Arabic ("الإعدادات > العائلة", "مدة استخدام الجهاز", "وقت التوقف"); the others I could not verify and do not fail on. Latin script: about 10% of the prose with the parenthesised labels, 5% without (product names: iPhone, Android, Family Link, Google Play), acceptable for a menu table.
+
+Optional: the note says the parentheses give "the last option", but the Android child-account cell has two (For my child, More options): "اسم الخيار الأخير بالإنجليزية" → "اسم الخيار بالإنجليزية", as in iphone-screen-time-for-kids.
+
 ## Verdicts
 
-| Check | Verdict | Text | By | Date |
-| --- | --- | --- | --- | --- |
-| Writer | | | writer-2 | 2026-12-11 |
-| Sources | pass | 14ce88690d46ab4a | sources-2 | 2026-12-11 |
-| Quality and safety | pass | 14ce88690d46ab4a | safety-2 | 2026-12-11 |
-| Advisor | pass | 14ce88690d46ab4a | advisor | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             |         |                  | writer-2        | 2026-12-11 |
+| Sources            | pass    | 14ce88690d46ab4a | sources-2       | 2026-12-11 |
+| Quality and safety | pass    | 14ce88690d46ab4a | safety-2        | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
+| Language ar        | pass    | f3930195b0119f9a | language-ar-4   | 2026-12-11 |
+| Advisor            | pass    | 14ce88690d46ab4a | advisor         | 2026-12-11 |

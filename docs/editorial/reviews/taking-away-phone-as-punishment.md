@@ -56,12 +56,22 @@
 - Sources, round 3: KEEP, the added sentences ("stay with them, tell them it isn't their fault ... Don't pay, reply or send anything"): safety wording with no new fact, and in line with the IWF advice for parents (don't blame your child, don't pay, stop all contact).
 - Safety/quality, round 2 (last fix): the added sentences ("If they say yes, stay with them, tell them it isn't their fault, and ask how they are coping. Don't pay, reply or send anything.") follow the checklist's blackmail row in its order: stay, not your fault, how are you coping, then the steps. The help-wording sentence and the direct question stay in `When to get help`, as in the published `family-digital-detox-plan`. No new problem. Pass.
 
+### Language ar (language-ar-4, round 1)
+
+None. Safety: never pulled from a hand ("فلا تنتزعوه من يده أبدًا"); never for telling, with the promise and "أبدًا"; ask privately first; stay with them, not their fault, how they are coping, don't pay, reply or send; look at the phone together, tonight; the full sexual-picture wording with "حتى لو كان شخصًا تعرفونه"; a helpline or the police today; aggression with "قد يكون أحدٌ يؤذيه: اسألوه". Both help-wording.md sentences are word for word, in order, followed by the direct question. Facts: third week, the UNICEF quote (a week / one hour), 57%, 2019, 1 a.m., a week, 10 minutes, ages 9 to 16; 3 footnotes and 6 links match. Link texts: "بطاقات حدود بهدوء" matches the app ("حدود بهدوء"); the course is "عائلات ذكية في استخدام الشاشات" as in course-names. Title 32 characters, description 145; sourceHash bab89545c860cabb is the source's; status machine.
+
+Ruling (house form of the direct question in ar): "Are you thinking about killing yourself?" is "هل تفكّر في قتل نفسك؟" (to a daughter: "هل تفكّرين في قتل نفسكِ؟"), introduced by "اسألوه بوضوح:" or "اسألوه مباشرة:", in the article's own quotation marks. It names the act in plain words, as the checklist asks, and is already the form in 8 of the 10 ar files that ask it (free-fire-and-pubg-for-kids, do-screens-cause-adhd, how-long-screen-detox-takes, is-roblox-safe, roblox-ban-arab-countries, screen-rules-child-with-adhd, teen-wont-get-off-phone, this article). Do not replace it with "الانتحار" (an abstract, clinical noun that many parents find harder to say) or with "إنهاء حياتك" (softer than the source). When the source says "Are you thinking about dying, or about killing yourself?", write "هل تفكّر في الموت أو في قتل نفسك؟". Two published files soften the second half to "إنهاء حياتك" (is-my-child-addicted-to-screens, screens-anxiety-and-low-mood): align them to the ruling at their next edit.
+
+Optional: description "ولكن أبدًا ليس لأنه أخبركم" → "ولا تأخذوه أبدًا لأنه أخبركم" (the word order reads translated).
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             | written |                  | writer-3e  | 2026-12-11 |
-| Sources            | pass    | 8d37e28b63b2c5f8 | sources-ce | 2026-12-11 |
-| Quality and safety | pass    | 8d37e28b63b2c5f8 | safety-ce  | 2026-12-11 |
-| Second safety      | pass    | 8d37e28b63b2c5f8 | safety2-a  | 2026-12-11 |
-| Advisor            | pass    | 8d37e28b63b2c5f8 | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written |                  | writer-3e       | 2026-12-11 |
+| Sources            | pass    | 8d37e28b63b2c5f8 | sources-ce      | 2026-12-11 |
+| Quality and safety | pass    | 8d37e28b63b2c5f8 | safety-ce       | 2026-12-11 |
+| Second safety      | pass    | 8d37e28b63b2c5f8 | safety2-a       | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
+| Language ar        | pass    | a9394e5dcd9fb01d | language-ar-4   | 2026-12-11 |
+| Advisor            | pass    | 8d37e28b63b2c5f8 | advisor         | 2026-12-11 |
