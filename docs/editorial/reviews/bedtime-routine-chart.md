@@ -93,6 +93,7 @@ Pass. New title "Tabla de rutina para dormir: imprímela y haz que funcione" (57
 ### Language fa (language-fa-4, round 2)
 
 - None. Only the two optional sentences changed («بگذارید از این به بعد جدول جواب چانه‌زدن‌ها را بدهد», «شبی که دیر شده و همه خسته‌اند»); meaning and order kept, nothing else touched, sourceHash a261e4e474fd8d72 unchanged.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: bedtime-chart-blank link text = site title.
 
 ## Verdicts
 
