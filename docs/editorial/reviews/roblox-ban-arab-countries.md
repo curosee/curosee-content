@@ -171,6 +171,8 @@ Compared with the source `index.ar.md` as on `origin/main` (sourceHash `8ce085d8
 
 - Language es, round 2 (language-es-8): pass. Diff 0edc0be~1..434f3c4 checked: step 2 now "no a los que solo conoce por el juego" (excludes people known only from the game); the five translated quotes are now reported speech; "ayúdale a encontrar" and "cosas del juego" applied; nothing else changed, no fact or safety sentence lost.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: source file (ar): offline step 2 «لا مَن يعرفه من اللعبة فقط» → «لا مَن لا يعرفه إلا من اللعبة» (people the child knows only from the game).
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
