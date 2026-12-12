@@ -52,7 +52,7 @@ draft: false
 2. آن را یک‌نفس انجام دهید، در حالی که گوشی‌ها در اتاق دیگری هستند.
 3. وقتی تمام شد، از فرزندتان بپرسید سخت‌ترین بخشش چه بود، و دفعهٔ بعد چه کار متفاوتی می‌کرد.
 
-[^1]: Nguyen L, et al. (2025). Feeds, feelings, and focus: a systematic review and meta-analysis examining the cognitive and mental health correlates of short-form video use. *Psychological Bulletin*, 151(9), 1125-1146. https://doi.org/10.1037/bul0000498
+[^1]: Nguyen L, et al. (۲۰۲۵). Feeds, feelings, and focus: a systematic review and meta-analysis examining the cognitive and mental health correlates of short-form video use. *Psychological Bulletin*, 151(9), 1125-1146. https://doi.org/10.1037/bul0000498
 [^2]: Dolan EW, PsyPost (۱۸ دسامبر ۲۰۲۵). Large meta-analysis links TikTok and Instagram Reels to poorer cognitive and mental health. https://www.psypost.org/large-meta-analysis-links-tiktok-and-instagram-reels-to-poorer-cognitive-and-mental-health/
 [^3]: YouTube Help. Parental controls and settings for supervised kid accounts on YouTube. خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://support.google.com/youtube/answer/13877231
 [^4]: YouTube Official Blog (۲۰ آوریل ۲۰۲۶). Helping families across Europe build healthy digital habits. https://blog.youtube/news-and-events/new-youtube-shorts-parental-controls-europe/
