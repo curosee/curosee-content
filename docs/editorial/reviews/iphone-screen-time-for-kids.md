@@ -88,6 +88,20 @@ Quality and safety, round 2 (safety-df, 2026-12-11). Pass. Problems 1 to 4 are f
 
 None. Safety: the nail is used by an adult; caps and salt away from children under 3; calls and messages "اتركوها مفعّلة" so the child can reach you; the 18-and-under protections kept with "في بعض البلدان". Facts: two hours / one hour, September 2026, version 27 (iOS, iPadOS, macOS), 90 days, version 26 or earlier, 11 December 2026, FaceTime, Maps, Phone and Messages, under 18, 30 minutes, ages 6 to 12; the 6-row table, 7 footnotes and links match. "الخطة الإعلامية العائلية" is the glossary term. Title 56 characters, description 145; sourceHash 00e1a6ab6a6d4fab is the source's; status machine. Menu labels: "مدة استخدام الجهاز" is Apple's Arabic name for Screen Time; the other labels carry the English in parentheses with the "قد تختلف قليلًا" note: accepted. Latin script about 7% of the prose with the parenthesised labels, 2% without (product names).
 
+### Language es (language-es-6, round 1)
+
+Pass. Safety: the bottle timer keeps "an adult makes the hole with the nail" and "keep caps and salt away from children under 3"; calls and messages stay on «para que tu hijo pueda localizarte», «Déjalos activados»; "you believe them" and the conversation about the rule that feels unfair are kept. No help section in the source, none in es: right. Facts: September 2026, version 27, 90 days, version 26, 11 December 2026, under 18, 30 minutes, ages 6 to 12, footnotes [^1]-[^7] in place, links unchanged. Menu names checked today against Apple's es-es child-safety pages: «Ver dispositivos de la familia», «Dispositivos antiguos», «Ajustes > General > Actualización de software», «código de Tiempo de uso», «Límites de tiempo», «Ajustar al horario de tiempo de uso», «Siempre permitidas», «Permitir uso ilimitado», «Mapas», «Teléfono», «Mensajes», «Designar como padre/madre/tutor/tutora»: all as Apple writes them. The glosses «Tiempo en pantalla» and «Configuración» for Latin American devices are a good addition. Title 57, description 153, sourceHash 00e1a6ab6a6d4fab matches, status machine.
+
+Optional, not blocking:
+
+- Title drops "for kids", which is in the main query. Could be: «Tiempo de uso del iPhone para niños: si los límites fallan» (58).
+- Description «un iPad o un móvil viejo sin actualizar se escapa» is firmer than "can slip through". Could be: «...sin actualizar puede escaparse».
+- «para que tu hijo pueda localizarte» can be read as location tracking. Could be: «para que tu hijo pueda contactarte».
+
+### Language es (language-es-6, round 2)
+
+Pass. Diff since round 1: the title is now «Tiempo de uso del iPhone para niños: si los límites fallan» (58 characters, keeps the main query), the description says «puede escaparse», and «contactarte» replaces «localizarte». FaceTime, Mapas, Teléfono and Mensajes stay «Déjalos activados». Menu names are unchanged.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -99,4 +113,6 @@ None. Safety: the nail is used by an adult; caps and salt away from children und
 | Language fr        | pass    | 1dc5f627fb2c230f | language-fr-2     | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-5   | 2026-12-11 |
 | Language ar        | pass    | 0807de2c0c88f858 | language-ar-4     | 2026-12-11 |
+| Translator es      | written |                  | translator-es-6   | 2026-12-11 |
+| Language es        | pass    | b8abd9410c57da94 | language-es-6     | 2026-12-11 |
 | Advisor            | pass    | 59a83ec153bafcde | advisor           | 2026-12-11 |

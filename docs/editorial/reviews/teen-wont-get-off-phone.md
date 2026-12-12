@@ -95,6 +95,27 @@ Second safety, round 2 (safety2-d, 2026-12-11). Pass. I re-read the whole articl
 - Language ar (language-ar-1), round 1, checked and fine. Safety, word for word: "Never pull the phone out of your teenager's hands" (لا تنتزعوا ... أبدًا); shove, grab or hit: step back and make everyone safe; a teenager who suddenly turns aggressive may be being hurt, ask when calm; "Take it and I'll kill myself" (خذه وسأقتل نفسي), take it seriously today, stay with them, ask directly "هل تفكّر في قتل نفسك؟", then get help today; threats: stay with them, not their fault, how they are coping, hurting themselves means help today and stay with them, never punish for telling, tonight go through the phone together, keep messages and account, delete nothing, don't pay, send or contact the person; sexual picture: don't open, screenshot, copy, forward or show it to anyone, the school included; names, dates and threats, police or a child protection service; if telling them feels unsafe, another trusted adult or a helpline; reading messages in secret; buttons away from under-3s (choking); `When to get help` (low or worried for more than two weeks, stops sleeping, avoids friends, aggressive in a new way), all kept. Both help-wording sentences are word for word the ar text of help-wording.md, in order. Facts: 15, 2023, 1,453, 13 to 17, 72%, 44%, 46%, 2022, almost 280,000, 11 to 15, 44 countries, 36%, six to seven, twenty minutes, two weeks, 30 minutes, 12 to 17, best of five, under 3: all kept. The 2 footnotes and 6 links match the source. Backgammon as "طاولة الزهر" is a good local choice. "ابنكم" as the generic teenager is normal Arabic. Title keeps the main_query (ابني المراهق والجوال); description 130 characters; Arabic punctuation, Western digits, no HTML.
 - Language ar (language-ar-1), round 2: all three corrections applied word for word ("انخفاض في المزاج" and the link text "الشاشات والقلق وانخفاض المزاج"; "الرغبة في الاسترخاء وإراحة الذهن"; "ما الذي يجري في جوالك الليلة؟"). The sentences around them, the safety paragraph included, are unchanged. Closed.
 
+### Language es (language-es-6, round 1)
+
+Pass. Safety: «Quítamelo y me mato» stays a threat in a teenager's own words, and the response to it is complete and as strong as the source: «tómalo en serio, hoy. Quédate con él. Pregúntale directamente: «¿Estás pensando en suicidarte?». Luego busca ayuda hoy». "Never pull the phone out of your teenager's hands", "step back and make everyone safe", "a teenager who suddenly turns aggressive may be being hurt... ask" are kept. The pressure paragraph has every step: stay, not their fault, how they cope, hurting themselves means help today, never punish, go through the phone together tonight, keep messages and account, delete nothing, don't pay/send/contact, sexual picture not opened, screenshotted, copied, forwarded or shown to anyone including the school, note names/dates/threats, police or child protection, another trusted adult or helpline if telling feels unsafe. Choking line for buttons under 3 kept. Both help sentences match help-wording.md word for word. Facts: 2023, 1453, 13 to 17, 72 %, 44 %, 46 %, 2022, 280 000, 11 to 15, 44 countries, 36 %, two weeks, 30 minutes, ages 12 to 17, best of five (rendered correctly as «tres de cinco partidas»); footnotes and links unchanged; course link text «Palabras que abren puertas» is the site title. Title 52, description 142, sourceHash 41709e97424451be matches, status machine.
+
+Optional, not blocking:
+
+- «sobre todo si tu móvil también se aparta» is a little stiff. Could be: «sobre todo si tú también apartas el móvil».
+- «puede estar sufriendo daño por parte de alguien» is heavy. Could be: «puede que alguien le esté haciendo daño».
+- «le da pánico ir al colegio» is stronger than "dread of school". Could be: «le angustia ir a clase».
+
+### Language es (language-es-6, round 2)
+
+Fail, on one sentence that is now ungrammatical. It is a safety sentence. Diff since round 1: «sobre todo si tú también apartas el móvil» and «le angustia ir a clase» are fine. But the change applied only half of my round 1 suggestion:
+
+- «Un adolescente que de pronto se vuelve agresivo puede que alguien le esté haciendo daño: cuando las cosas estén tranquilas, pregúntale.» The subject «Un adolescente...» has no verb, so the sentence breaks. The meaning and the "ask" still come through, but a parent reads it as a mistake. Write: «Si un adolescente se vuelve agresivo de pronto, puede que alguien le esté haciendo daño: cuando las cosas estén tranquilas, pregúntale.»
+  The rest is unchanged: «Quítamelo y me mato», «¿Estás pensando en suicidarte?», "today", "stay with them" and the help sentences are intact.
+
+### Language es (language-es-6, round 3)
+
+Pass. Diff since round 2: only the sentence I flagged changed. It now reads «Si un adolescente se vuelve agresivo de pronto, puede que alguien le esté haciendo daño: cuando las cosas estén tranquilas, pregúntale.», word for word as given. Nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -105,4 +126,6 @@ Second safety, round 2 (safety2-d, 2026-12-11). Pass. I re-read the whole articl
 | Second safety      | pass                                        | fae6356763164372 | safety2-d       | 2026-12-11 |
 | Translator ar      | translated (machine), round 1 fixes applied |                  | translator-ar-1 | 2026-12-11 |
 | Language ar        | pass                                        | 02ebac864a5749b7 | language-ar-1   | 2026-12-11 |
+| Translator es      | written                                     |                  | translator-es-6 | 2026-12-11 |
+| Language es        | pass                                        | e58220bfbcfe35c2 | language-es-6   | 2026-12-11 |
 | Advisor            | pass                                        | fae6356763164372 | advisor         | 2026-12-11 |

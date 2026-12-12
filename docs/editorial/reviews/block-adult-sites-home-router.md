@@ -92,6 +92,21 @@ Second safety, round 1 (safety2-d, 2026-12-11). Pass. I read it as the parent, a
 - Language ar (language-ar-1), round 1, checked and fine. Safety, word for word: the filter "stops at the front door" (يتوقف عند باب البيت); "Filter, don't log", leave history off, "checking on another adult in secret is spying" (تجسّس), the domestic-abuse service through Find A Helpline; "No filter catches everything"; every "not covered" row; "stay calm and don't punish them", "it isn't their fault", "listen before you change any rule"; the sexual-image sentence (real or AI-made, own child or a classmate; don't open it again, screenshot, copy, forward, or show it to the school; names and dates; police or a child protection service); `When to get help` (straight away; stay with your child, not their fault, how they are coping; don't reply, pay or send; keep the messages and the account, don't delete, but don't screenshot, copy or forward any picture), all kept. Both help-wording sentences are word for word the ar text of help-wording.md, in order. The DNS addresses, 1,000, 16 to 21, 13, 10%, 2023, the Children's Commissioner (مفوّضة: a woman held the post in 2023) are right. Phone settings: keeping the English names Limit Adult Websites and Try to block explicit sites, with an Arabic gloss, is fine; a phone set to Arabic shows its own Arabic label, and the gloss lets a parent find it. I can't confirm the exact Arabic menu labels, so I don't ask for a change. The course title "تربية الإنسان في عالم رقمي" is new in ar and natural (advisor: reuse it if the course gets an ar version). The 7 footnotes and 6 links match the source; title and first paragraph keep the main_query (حجب المواقع الإباحية من الراوتر); description 148 characters; Arabic punctuation, Western digits, no HTML.
 - Language ar (language-ar-1), round 2: all three corrections applied word for word (the four DNS addresses as inline code, so they read left to right and isolated on the RTL page; "في سنّ التاسعة أو قبلها"; "ومثال على ذلك، لا توصية منّا"). The sentences around them are unchanged; content:check has no error. Closed.
 
+### Language es (language-es-6, round 1)
+
+Pass. Safety: "don't log" and "checking on another adult in secret is spying", with the domestic-abuse pointer; "if your child has seen pornography, stay calm and don't punish them, not their fault, listen"; the sexual picture paragraph (real or AI, own child or classmate: don't open again, screenshot, copy, forward or show the school; names and dates; police or child protection) and the "When to get help" paragraph (straight away; stay, not their fault, how they cope; don't reply, pay or send; keep messages and account, don't delete, but no screenshot, copy or forward of any picture) are all complete. Both help sentences match help-wording.md word for word. Facts: all four Cloudflare addresses (1.1.1.3, 1.0.0.3, 2606:4700:4700::1113, 2606:4700:4700::1003), four UK providers, 2023, 1000, 16 to 21, age 13, 10 % by 9, 10 minutes, ages 8 and up, footnotes and links unchanged. Labels checked today: Apple es-es «Limitar Webs para Adultos» (Apple's own capitals), Google es «Intentar bloquear sitios con contenido explícito». Course link text «Criar a los hijos en un mundo digital» is the site title. Title 52, description 155, sourceHash 694fd37a02be34de matches, status machine.
+
+Optional, not blocking:
+
+- «Más de ellos la habían visto en una red social que en una web para adultos» is a calque. Write: «Eran más los que la habían visto en una red social que en una web para adultos».
+- «Si ves algo en internet que te disgusta o te confunde»: "disgustar" is closer to "annoys". Could be: «que te hace sentir mal o te confunde».
+- «Pero se queda en la puerta» is a little cryptic. Could be: «Pero no pasa de la puerta de casa».
+- «Pon la caja en un sitio reservado»: could be «en un sitio discreto».
+
+### Language es (language-es-6, round 2)
+
+Pass. Diff since round 1: «no pasa de la puerta de casa», «Eran más los que la habían visto», «que te hace sentir mal o te confunde» and «un sitio discreto». The message to the child keeps «No te vas a meter en un lío y no te voy a quitar el móvil». The safety paragraphs are untouched.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -102,4 +117,6 @@ Second safety, round 1 (safety2-d, 2026-12-11). Pass. I read it as the parent, a
 | Second safety      | pass                                        | 1ca93e6f7415b76a | safety2-d       | 2026-12-11 |
 | Translator ar      | translated (machine), round 1 fixes applied |                  | translator-ar-1 | 2026-12-11 |
 | Language ar        | pass                                        | b7295d28bb3d91d6 | language-ar-1   | 2026-12-11 |
+| Translator es      | written                                     |                  | translator-es-6 | 2026-12-11 |
+| Language es        | pass                                        | 01120aad29ad6fbc | language-es-6   | 2026-12-11 |
 | Advisor            | pass                                        | 1ca93e6f7415b76a | advisor         | 2026-12-11 |

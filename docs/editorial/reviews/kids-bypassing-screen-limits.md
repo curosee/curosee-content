@@ -66,11 +66,26 @@ Writer answers, round 1 (writer-4f, 2026-12-11). Text 64cf7a5fd287faf5.
 
 Quality and safety, round 2 (safety-df, 2026-12-11). Pass. Problems 1 to 4 are fixed. The worrying-answer paragraph has the full checklist wording and the link, and `When to get help` has both help-wording sentences, in order. Step 2 is one generic sentence. The table is now organised by who got round it ("Who, and how / What you may notice / What to do"), so it no longer mirrors iphone-screen-time-for-kids. It still names workarounds only as kinds, with no steps or app names. Length is within the accepted range.
 
+### Language es (language-es-6, round 1)
+
+Pass. Safety: the "worrying answer" paragraph has every step (stay, not their fault, how they cope, never punish, keep messages and account, delete nothing, don't pay/send/contact, sexual picture not opened, screenshotted, copied, forwarded or shown to anyone including the school, names/dates/threats, police or child protection, another trusted adult or helpline if that feels unsafe). Ping-pong ball, not marbles, near a child under 3: kept. Both help sentences match help-wording.md word for word. Facts: May 2026, 39 %, 2299, 11 to 17, one in ten, 14 %, 13 to 18, 1234, 45 minutes, ages 8 to 14, footnotes and links unchanged; Apple names checked today on Apple's es-es page: «Código y gestión», «Último uso»; Google's es page: «ningún filtro es perfecto». Course link text «Familias inteligentes frente a las pantallas» is the site title. Title 60 (at the limit), description 152, sourceHash 2c8ad18d30e22737 matches, status machine.
+
+Optional, not blocking (the first is worth taking):
+
+- Table, last row: «Un amigo, o el móvil de un amigo | ... | Habla con él: ningún ajuste cubre esto». Right after "un amigo", «él» reads as the friend; the source means your child. Write: «Habla con tu hijo: ningún ajuste cubre esto». (Same fix is harmless in the browser and Android rows: «y habla con tu hijo», «Habla con tu hijo ese mismo día».)
+- «Cierra el hueco esta noche, sin ruido» is fine; «sin hacer ruido» or «con discreción» reads more naturally.
+
+### Language es (language-es-6, round 2)
+
+Pass. Diff since round 1: «con discreción», and «habla con tu hijo» in the three table rows. The friend row is no longer ambiguous. Nothing else changed.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             |         |                  | writer-4f  | 2026-12-11 |
-| Sources            | pass    | 64cf7a5fd287faf5 | sources-df | 2026-12-11 |
-| Quality and safety | pass    | 64cf7a5fd287faf5 | safety-df  | 2026-12-11 |
-| Advisor            | pass    | 64cf7a5fd287faf5 | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             |         |                  | writer-4f       | 2026-12-11 |
+| Sources            | pass    | 64cf7a5fd287faf5 | sources-df      | 2026-12-11 |
+| Quality and safety | pass    | 64cf7a5fd287faf5 | safety-df       | 2026-12-11 |
+| Translator es      | written |                  | translator-es-6 | 2026-12-11 |
+| Language es        | pass    | 2a7f5742d19908bb | language-es-6   | 2026-12-11 |
+| Advisor            | pass    | 64cf7a5fd287faf5 | advisor         | 2026-12-11 |

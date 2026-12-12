@@ -17,7 +17,7 @@ articles:
     locales: [fa]
     reason: due 2026-12-25
   block-adult-sites-home-router:
-    locales: [fr, es, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   boredom-jar-ideas:
     locales: [fr, es, ar, fa]
@@ -62,7 +62,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   iphone-screen-time-for-kids:
-    locales: [es, fa]
+    locales: [fa]
     reason: due 2026-12-25
   is-character-ai-safe:
     locales: [fr, es, ar, fa]
@@ -71,13 +71,13 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   is-roblox-safe:
-    locales: [fr, es, ar, fa]
+    locales: [fr, ar, fa]
     reason: due 2026-12-25
   is-snapchat-safe:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   kids-bypassing-screen-limits:
-    locales: [fr, es, ar, fa]
+    locales: [fr, ar, fa]
     reason: due 2026-12-25
   my-parents-are-always-on-phones:
     locales: [fr, es, ar, fa]
@@ -128,13 +128,13 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   taking-away-phone-as-punishment:
-    locales: [fr, es, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   teen-stays-in-room:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   teen-wont-get-off-phone:
-    locales: [fr, es, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   ten-days-without-screens:
     locales: [fr, es, ar, fa]
