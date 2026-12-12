@@ -34,7 +34,7 @@ legacy:
 
 ## نکته‌های کلیدی
 
-- گزارش جهانی آموزش یونسکو (۲۰۲۳) «شواهد محکم اندکی دربارهٔ ارزش افزودهٔ فناوری دیجیتال در آموزش» یافت.[^1]
+- گزارش جهانی آموزش یونسکو (۲۰۲۳) شواهد محکم اندکی دربارهٔ ارزش افزودهٔ فناوری دیجیتال در آموزش یافت.[^1]
 - همین گزارش پژوهش‌های ۱۴ کشور را بررسی کرد: گوشی اثر منفی کوچکی بر یادگیری داشت و در دانشگاه اثرش بزرگ‌تر بود.[^1]
 - در پیمایش PISA 2022 سازمان همکاری و توسعهٔ اقتصادی (OECD)، دانش‌آموزانی که در کلاس ریاضی با دستگاه‌های هم‌کلاسی‌ها حواسشان پرت می‌شد نمرهٔ کمتری گرفتند. این یک پیوند است، نه اثبات علت.[^2]
 - قوانین سخت‌گیرانه، استفاده از گوشی را در مدرسه کم می‌کند. اینکه نمره‌ها یا بهزیستی را بهتر کند هنوز روشن نیست.[^3][^6]
@@ -44,7 +44,7 @@ legacy:
 
 هر دو، بسته به نحوهٔ استفاده. صفحه‌نمایش وقتی هدفی روشن دارد می‌تواند کمک کند: معلمی که برای توضیح یک ایده ویدیو نشان می‌دهد، تمرین با بازخورد فوری، یا ابزارهایی مثل تبدیل متن به گفتار که به برخی کودکانِ دارای دشواری خواندن کمک می‌کنند.
 
-صفحه‌نمایش وقتی حواس را پرت کند، مانع یادگیری می‌شود. گزارش ۲۰۲۳ یونسکو، *فناوری در آموزش: ابزاری با شرایط چه کسی؟*، نتیجه گرفت که «شواهد محکم اندکی دربارهٔ ارزش افزودهٔ فناوری دیجیتال در آموزش» وجود دارد. این گزارش افزود که ارزیابی‌های بزرگ بین‌المللی مانند PISA «از پیوندی منفی میان استفادهٔ بیش از حد از فناوری اطلاعات و ارتباطات و عملکرد دانش‌آموزان حکایت دارند». در پژوهش‌های ۱۴ کشور، گوشی اثر منفی کوچکی بر یادگیری داشت و در دانشگاه اثرش بزرگ‌تر بود.[^1]
+صفحه‌نمایش وقتی حواس را پرت کند، مانع یادگیری می‌شود. گزارش ۲۰۲۳ یونسکو، *فناوری در آموزش: ابزاری با شرایط چه کسی؟*، نتیجه گرفت که شواهد محکم اندکی دربارهٔ ارزش افزودهٔ فناوری دیجیتال در آموزش وجود دارد. این گزارش افزود که ارزیابی‌های بزرگ بین‌المللی مانند PISA از پیوندی منفی میان استفادهٔ بیش از حد از فناوری اطلاعات و ارتباطات و عملکرد دانش‌آموزان حکایت دارند. در پژوهش‌های ۱۴ کشور، گوشی اثر منفی کوچکی بر یادگیری داشت و در دانشگاه اثرش بزرگ‌تر بود.[^1]
 
 پیمایش PISA 2022 از نوجوانان ۱۵ ساله مستقیماً دربارهٔ حواس‌پرتی پرسید. در کشورهای عضو OECD، حدود دو نفر از هر سه دانش‌آموز گفتند دست‌کم در برخی کلاس‌های ریاضی با استفاده از دستگاه‌های دیجیتال حواسشان پرت شده است. دانش‌آموزانی که در برخی، بیشتر یا همهٔ کلاس‌ها با دستگاه‌های هم‌کلاسی‌ها حواسشان پرت می‌شد ۱۵ امتیاز کمتر از کسانی گرفتند که به‌ندرت حواسشان پرت می‌شد.[^2] این یک پیوند است و عوامل دیگر هم ممکن است نقش داشته باشند.
 
@@ -98,18 +98,18 @@ legacy:
 3. تایمر را روی ۲۰ دقیقه بگذارید و کار اول را شروع کنید.
 4. وقتی زنگ زد، پنج دقیقه استراحتِ حرکتی کنید و بعد با هم تصمیم بگیرید بازهٔ دیگری انجام دهید یا نه.
 
-[برنامه‌ریز خانوادهٔ ما](/tools/family-scheduler) می‌تواند در برنامه‌ریزی تکلیف، صفحه‌نمایش و وقت آزاد کمک کند.
+[برنامه‌ریز زمان صفحه برای خانواده](/tools/family-scheduler) ما می‌تواند در برنامه‌ریزی تکلیف، صفحه‌نمایش و وقت آزاد کمک کند.
 
-[^1]: UNESCO (2023). Global Education Monitoring Report 2023: Technology in education: A tool on whose terms? Paris: UNESCO. https://doi.org/10.54676/UZQV8501. پیام‌های کلیدی (به انگلیسی): https://gem-report-2023.unesco.org/
+[^1]: UNESCO (۲۰۲۳). Global Education Monitoring Report 2023: Technology in education: A tool on whose terms? Paris: UNESCO. https://doi.org/10.54676/UZQV8501. پیام‌های کلیدی (به انگلیسی): https://gem-report-2023.unesco.org/
 
-[^2]: OECD (2023). PISA 2022 Results (Volume II): Learning During, and From, Disruption. Paris: OECD Publishing. https://doi.org/10.1787/a97db61c-en
+[^2]: OECD (۲۰۲۳). PISA 2022 Results (Volume II): Learning During, and From, Disruption. Paris: OECD Publishing. https://doi.org/10.1787/a97db61c-en
 
-[^3]: Goodyear VA, Randhawa A, Adab P, et al. (2025). School phone policies and their association with mental wellbeing, phone use, and social media use (SMART Schools): a cross-sectional observational study. *The Lancet Regional Health - Europe*, 51, 101211. https://doi.org/10.1016/j.lanepe.2025.101211
+[^3]: Goodyear VA, Randhawa A, Adab P, et al. (۲۰۲۵). School phone policies and their association with mental wellbeing, phone use, and social media use (SMART Schools): a cross-sectional observational study. *The Lancet Regional Health - Europe*, 51, 101211. https://doi.org/10.1016/j.lanepe.2025.101211
 
-[^4]: Canadian Paediatric Society, Digital Health Task Force (2019). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-408. https://doi.org/10.1093/pch/pxz095
+[^4]: Canadian Paediatric Society, Digital Health Task Force (۲۰۱۹). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-408. https://doi.org/10.1093/pch/pxz095
 
-[^5]: Delgado P, Vargas C, Ackerman R, Salmerón L (2018). Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension. *Educational Research Review*, 25, 23-38. https://doi.org/10.1016/j.edurev.2018.09.003
+[^5]: Delgado P, Vargas C, Ackerman R, Salmerón L (۲۰۱۸). Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension. *Educational Research Review*, 25, 23-38. https://doi.org/10.1016/j.edurev.2018.09.003
 
-[^6]: Allcott H, Baron EJ, Dee T, Duckworth AL, Gentzkow M, Jacob B (2026). The Effects of School Phone Bans: National Evidence from Lockable Pouches. *The Quarterly Journal of Economics*. https://doi.org/10.1093/qje/qjag050
+[^6]: Allcott H, Baron EJ, Dee T, Duckworth AL, Gentzkow M, Jacob B (۲۰۲۶). The Effects of School Phone Bans: National Evidence from Lockable Pouches. *The Quarterly Journal of Economics*. https://doi.org/10.1093/qje/qjag050
 
-[^7]: Oregon Public Broadcasting (17 November 2026). Cell phone bans may improve student learning, study finds. https://www.opb.org/article/2026/11/17/cell-phone-bans-may-improve-student-learning-study-finds/
+[^7]: Oregon Public Broadcasting (۱۷ نوامبر ۲۰۲۶). Cell phone bans may improve student learning, study finds. https://www.opb.org/article/2026/11/17/cell-phone-bans-may-improve-student-learning-study-finds/
