@@ -120,6 +120,8 @@ Checked the diff (ea71fe2): the three optional fixes applied as written ("écran
 
 - Optional items taken: "بنابراین از ۵ سالگی به بعد" and "آکادمی اطفال آمریکا (AAP)" at the first mention. The diff touches nothing else. None.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: quoted words of WHO, AAP, the French commission, AEP, Sweden and the 2017 review (our translations) without quotation marks; screen-time tool link text «محاسبه‌گر زمان صفحه»; footnotes: years, page numbers and English notes (Free full text, Launched, What it leaves out, Public Health Agency of Sweden) in Persian.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
