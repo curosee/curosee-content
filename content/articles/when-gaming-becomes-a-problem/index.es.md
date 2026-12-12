@@ -90,7 +90,7 @@ Parar en mitad de una partida le parece injusto a un niño y puede dejar tirados
 - **Deja consolas y dispositivos fuera de los dormitorios por la noche** y apágalos una hora antes de dormir.
 - **Planifica el tiempo de juego** en el calendario, por ejemplo sesiones más largas el fin de semana.
 
-Añade estas normas a tu plan familiar con nuestra [herramienta de plan de medios](/tools/media-plan). Si el enfado al perder es frecuente, lee nuestro artículo sobre [pantallas y agresividad](/articles/violent-games-and-aggression).
+Añade estas normas a tu plan familiar con nuestra herramienta [Plan familiar de medios](/tools/media-plan). Si el enfado al perder es frecuente, lee nuestro artículo sobre [pantallas y agresividad](/articles/violent-games-and-aggression).
 
 ## Cuándo pedir ayuda
 
@@ -108,7 +108,7 @@ Si alguien está en peligro inmediato, llama ahora al número de emergencias de 
 
 Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy y quédate con él.
 
-Si acompañas a un hijo o a otro ser querido al que le cuestan las pantallas, nuestro curso [Alguien a quien quiero está perdido en las pantallas](/courses/someone-i-love-lost-in-screens) ofrece apoyo paso a paso.
+Si acompañas a un hijo o a otro ser querido al que le cuestan las pantallas, nuestro curso [Alguien a quien quiero está perdido entre las pantallas](/courses/someone-i-love-lost-in-screens) ofrece apoyo paso a paso.
 
 ## Prueba esto sin pantallas
 
@@ -135,6 +135,6 @@ Este artículo ofrece información general y no sustituye el consejo médico. Si
 
 [^5]: PEGI (2026). PEGI expands age rating criteria with interactive risk categories. https://pegi.info/news/pegi-expands-age-rating-criteria-interactive-risk-categories
 
-[^6]: Internet Watch Foundation. Sextortion (warning signs for parents). https://www.iwf.org.uk/resources/sextortion
+[^6]: Internet Watch Foundation. Sextortion (señales de alerta para padres). https://www.iwf.org.uk/resources/sextortion
 
 [^7]: American Academy of Pediatrics (HealthyChildren.org). Where we stand: spanking. https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Where-We-Stand-Spanking.aspx
