@@ -98,6 +98,8 @@ Optional: «hasta que el coche esté aparcado»: «estacionado» is understood e
 
 - The optional fix is in (c20d2cb): «به نوزاد شیر مادر بدهید». Nothing else changed.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: optional notes applied: « une façon de l'occuper »; body « préparez le sac dans l'ordre du voyage » (description kept: the change would pass 160 characters).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
