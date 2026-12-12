@@ -122,6 +122,8 @@ Compared with `index.en.md`, and Snapchat's names with its Spanish help pages an
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French; Snapchat's 'biased, incorrect, harmful, or misleading' now reported speech (rule 7).
 
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. My AI row: Snapchat's "biased, incorrect, harmful, or misleading" now reported speech after « selon Snapchat », same meaning; footnotes 1-6 in French, titles untouched.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -133,7 +135,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le',
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
 | Language ar        | pass    | a72f4bd108e0e729 | language-ar-5   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
-| Language fr        | pass    | 2d9144d7fa4259bf | language-fr-7   | 2026-12-11 |
+| Language fr        | pass    | 5d8c35a9d452a6f8 | language-fr-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |
 | Language es        | pass    | ec13c2a6912ed9f2 | language-es-8   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-7 | 2026-12-11 |

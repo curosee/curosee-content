@@ -98,6 +98,8 @@ Optional: none.
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: deck link text = « Cartes d'activités hors écran : tous ensemble ».
 
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link text « Cartes d'activités hors écran : tous ensemble » matches messages/fr.json.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -108,7 +110,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: deck link text = « Cartes d'ac
 | Translator fa      | written |                  | translator-fa-1  | 2026-12-11 |
 | Language fa        | pass    | aa50f6ab4ec37177 | language-fa-1    | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
-| Language fr        | pass    | f8fb5aafe64a9d07 | language-fr-10   | 2026-12-11 |
+| Language fr        | pass    | bdd04a369b9b3b7c | language-fr-fA   | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
 | Language ar        | pass    | d513565fa2b08a7e | language-ar-9    | 2026-12-11 |
 | Translator es      | written |                  | translator-es-11 | 2026-12-11 |

@@ -113,6 +113,8 @@ Optional:
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: deck link text = « Cartes d'activités hors écran : tous ensemble » / « : ados ».
 
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link texts « Cartes d'activités hors écran : tous ensemble » and « … : ados » match messages/fr.json; sentences intact.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -121,7 +123,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: deck link text = « Cartes d'ac
 | Sources            | pass    | 141366ac0280f570 | sources-l        | 2026-12-11 |
 | Quality and safety | pass    | 141366ac0280f570 | safety-l         | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
-| Language fr        | pass    | 52a82bd8cce611dc | language-fr-10   | 2026-12-11 |
+| Language fr        | pass    | bdd3d87f92a4b338 | language-fr-fA   | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
 | Language ar        | pass    | 1094b26766ebeedd | language-ar-9    | 2026-12-11 |
 | Translator es      | written |                  | translator-es-11 | 2026-12-11 |

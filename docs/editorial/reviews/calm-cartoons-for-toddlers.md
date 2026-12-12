@@ -101,6 +101,8 @@ Checked the diff (ab503c2): the three optional fixes applied as written (« Celu
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: tool link text = « Applis, jeux et programmes adaptés à son âge »; UK guidance 'slow-paced, predictable' now reported speech (rule 7).
 
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Tool link « Applis, jeux et programmes adaptés à son âge » matches; UK guidance "slow-paced, predictable" now reported speech, same meaning and attribution.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -113,7 +115,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: tool link text = « Applis, jeu
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
 | Language ar        | pass    | 421617fa162b5f6e | language-ar-2   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |
-| Language fr        | pass    | afc5b9b6e85b7c4f | language-fr-3   | 2026-12-11 |
+| Language fr        | pass    | 761bc068b4ce7a27 | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
 | Language fa        | pass    | 02a196e185d60c94 | language-fa-2   | 2026-12-11 |
 | Advisor            | pass    | 4228adb3d97fd1d9 | advisor         | 2026-12-11 |

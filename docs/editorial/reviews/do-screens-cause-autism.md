@@ -116,6 +116,8 @@ Checked the diff (c984091): the new title « Les écrans causent-ils l'autisme ?
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: translated quotes (rule 7): 'is not sufficiently supported' now reported speech; the two proposed labels given in English with a French gloss.
 
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. The two labels stay in English in quotation marks with a French gloss in parentheses (« post-digital nannying autism syndrome » (syndrome d'autisme post-nounou numérique); « screen-related developmental delay » (retard de développement lié aux écrans)): clear, and not a translated quote. "is not sufficiently supported" is now reported speech, same meaning and attribution (the review's authors).
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
@@ -129,7 +131,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: translated quotes (rule 7): 'is
 | Translator es      | written              |                  | translator-es-3 | 2026-12-11 |
 | Language es        | pass                 | 7edd60756bf66c76 | language-es-3   | 2026-12-11 |
 | Translator fr      | written              |                  | translator-fr-3 | 2026-12-11 |
-| Language fr        | pass                 | b19c664c2b413920 | language-fr-3   | 2026-12-11 |
+| Language fr        | pass                 | 66db243d867083f0 | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written              |                  | translator-fa-2 | 2026-12-11 |
 | Language fa        | pass                 | e801acf66376f237 | language-fa-2   | 2026-12-11 |
 | Advisor            | pass                 | d964b6c648494815 | advisor         | 2026-12-11 |

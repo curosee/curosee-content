@@ -139,6 +139,8 @@ None blocking. Optional:
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French ('Sur Kurian', UNICEF Amérique latine et Caraïbes as in explain-ai-to-a-child).
 
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnotes 1-6 dates, « sans date ; consulté le », « Sur » in French. Optional: footnote 1 « UNICEF Amérique latine et Caraïbes » is UNICEF's own French name and matches explain-ai-to-a-child; « UNICEF Latin America and the Caribbean » would also be fine under the publisher-name rule.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -150,7 +152,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le',
 | Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
 | Language ar        | pass    | 3a136101bc82ced7 | language-ar-6   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
-| Language fr        | pass    | 7a57ba9dfbf52b53 | language-fr-8   | 2026-12-11 |
+| Language fr        | pass    | fdc61958e1852804 | language-fr-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |
 | Language es        | pass    | 7772a9a73a01a883 | language-es-9   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |

@@ -87,6 +87,8 @@ Source unchanged on origin/main; sourceHash bc8af9fe2950fa61 matches.
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French.
 
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnotes 1-4: dates, « consulté le », « mis à jour le » and « et » in French; titles, publishers and URLs untouched.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -99,7 +101,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le',
 | Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
 | Language ar        | pass    | 742c7e0a50af0245 | language-ar-6   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
-| Language fr        | pass    | 97f4a9f75047a4af | language-fr-8   | 2026-12-11 |
+| Language fr        | pass    | d67f080c4bf962c8 | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
 | Language fa        | pass    | ea6d26eb86b4b916 | language-fa-8   | 2026-12-11 |
 | Advisor            | pass    | 72c0570d1c86bfdd | advisor         | 2026-12-11 |

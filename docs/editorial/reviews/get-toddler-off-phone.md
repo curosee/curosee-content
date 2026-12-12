@@ -109,6 +109,8 @@ Checked the diff (999a981): both optional fixes applied as written (« vous pous
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: UK panel's two quoted phrases now reported speech (rule 7); deck link = « Cartes d'activités hors écran : 0 à 2 ans ».
 
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link text « Cartes d'activités hors écran : 0 à 2 ans » matches; the UK panel's "strongly influences" and "very unlikely to be harmful" now reported speech, same meaning and attribution.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -122,7 +124,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: UK panel's two quoted phrases n
 | Translator es      | written                                     |                  | translator-es-3 | 2026-12-11 |
 | Language es        | pass                                        | 91e63f39f5e31e95 | language-es-3   | 2026-12-11 |
 | Translator fr      | written                                     |                  | translator-fr-3 | 2026-12-11 |
-| Language fr        | pass                                        | e73fbd806c754d5f | language-fr-3   | 2026-12-11 |
+| Language fr        | pass                                        | ecd71346cd330f65 | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written                                     |                  | translator-fa-2 | 2026-12-11 |
 | Language fa        | pass                                        | 1e50f58d73691080 | language-fa-2   | 2026-12-11 |
 | Advisor            | pass                                        | bb44f3eedf411b15 | advisor         | 2026-12-11 |

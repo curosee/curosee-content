@@ -142,6 +142,8 @@ Diff a6c825b checked: fix 1 applied word for word ("el fiscal general de Oregón
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French (footnote 8 description in French).
 
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnotes 1-10: dates, « mis à jour le », « sans date ; consulté le » and footnote 8's description in French; titles and URLs untouched.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -153,7 +155,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le',
 | Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
 | Language ar        | pass    | 00941ac3bcd63455 | language-ar-6   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
-| Language fr        | pass    | b85432e1d60e7f26 | language-fr-8   | 2026-12-11 |
+| Language fr        | pass    | c6d49af7f7157083 | language-fr-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |
 | Language es        | pass    | ad8ad069edd54221 | language-es-9   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |

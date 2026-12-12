@@ -140,6 +140,8 @@ Checked the diff (adfac02): description now « On menace de diffuser une photo 
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French; Arabic title gloss in French.
 
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnotes 1-7: « consulté le » and dates in French; footnote 2 gloss « (Qu'est-ce que la sextorsion ?, en arabe) » keeps the language note; titles and URLs untouched.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -153,7 +155,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le',
 | Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
 | Language ar        | pass    | 4ded55ee743c7a50 | language-ar-7   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
-| Language fr        | pass    | cd7ac69824eb1427 | language-fr-7   | 2026-12-11 |
+| Language fr        | pass    | d84f6ca03359f9d2 | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-7 | 2026-12-11 |
 | Language fa        | pass    | 8b2be556f4f49c79 | language-fa-7   | 2026-12-11 |
 | Advisor            | pass    | 877a77335b384505 | advisor         | 2026-12-11 |

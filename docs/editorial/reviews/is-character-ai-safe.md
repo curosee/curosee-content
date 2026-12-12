@@ -166,6 +166,8 @@ Diff 5ab4099 checked: fixes 1-3 applied word for word (opening "¿Puede un menor
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French (footnote 4 Stretto gloss, 'dossier n°').
 
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnotes 1-7 dates, « consulté le », footnote 4 gloss (mandataire, tribunal des faillites du Delaware, « dossier n° ») in French; titles and URLs untouched.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -177,7 +179,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le',
 | Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
 | Language ar        | pass    | e78310808ffa3465 | language-ar-6   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
-| Language fr        | pass    | 05b07e55bd188525 | language-fr-8   | 2026-12-11 |
+| Language fr        | pass    | de8af79cd4bd7d26 | language-fr-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |
 | Language es        | pass    | 122fe08dc88d94e4 | language-es-9   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |

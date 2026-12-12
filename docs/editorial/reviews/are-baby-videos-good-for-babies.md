@@ -124,6 +124,8 @@ Sources, follow-up (sources-f, 2026-12-11, Text c8e7b601a0417860): punctuation o
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: UK panel's 'fast-paced' now reported speech (no quotation marks, rule 7).
 
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. The UK panel's "fast-paced" is now reported speech (« qualifie de contenus au rythme rapide »), same meaning and attribution.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -133,7 +135,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: UK panel's 'fast-paced' now rep
 | Quality and safety | pass    | c8e7b601a0417860 | safety-f        | 2026-12-11 |
 | Second safety      | pass    | c8e7b601a0417860 | safety2-f       | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
-| Language fr        | pass    | 04e8cf1c3f617590 | language-fr-1   | 2026-12-11 |
+| Language fr        | pass    | f3badd6a835f4c87 | language-fr-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-3 | 2026-12-11 |
 | Language es        | pass    | cd1ece0a008d4482 | language-es-3   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |

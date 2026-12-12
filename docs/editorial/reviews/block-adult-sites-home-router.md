@@ -125,6 +125,8 @@ Optional:
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote 2 connector in French ('dans').
 
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnote 2: « dans » in French, titles untouched.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -138,7 +140,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote 2 connector in French 
 | Translator es      | written                                     |                  | translator-es-6 | 2026-12-11 |
 | Language es        | pass                                        | 01120aad29ad6fbc | language-es-6   | 2026-12-11 |
 | Translator fr      | written                                     |                  | translator-fr-6 | 2026-12-11 |
-| Language fr        | pass                                        | 71f548a0d3022250 | language-fr-6   | 2026-12-11 |
+| Language fr        | pass                                        | f739c727c7ebeede | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written                                     |                  | translator-fa-6 | 2026-12-11 |
 | Language fa        | pass                                        | 29067e3ea67bb783 | language-fa-6   | 2026-12-11 |
 | Advisor            | pass                                        | 1ca93e6f7415b76a | advisor         | 2026-12-11 |

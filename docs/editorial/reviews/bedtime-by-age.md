@@ -143,6 +143,8 @@ Pass. New title "¿A qué hora debe acostarse mi hijo? Horas de sueño y tabla" 
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: printable link text = « Tableau de routine du coucher (vierge) ».
 
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link text « Tableau de routine du coucher (vierge) » matches messages/fr.json.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -151,7 +153,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: printable link text = « Tablea
 | Sources            | pass    | 2453610759797052 | sources-3       | 2026-12-11 |
 | Quality and safety | pass    | 2453610759797052 | safety-6        | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-4 | 2026-12-11 |
-| Language fr        | pass    | 80a55faccb904cd7 | language-fr-4   | 2026-12-11 |
+| Language fr        | pass    | f6bbc6d8faaa27ef | language-fr-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
 | Language ar        | pass    | 9510b89365bcd22c | language-ar-3   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |

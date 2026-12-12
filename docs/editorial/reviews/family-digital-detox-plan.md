@@ -105,6 +105,8 @@ None.
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: detox tool link text = « Défi pause écrans en famille »; UI label quoted as « Moments sans écran (facultatif) »; deck link = « Cartes d'activités hors écran : 3 à 5 ans ».
 
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link texts « Défi pause écrans en famille » and « Cartes d'activités hors écran : 3 à 5 ans » match; UI label « Moments sans écran (facultatif) » matches messages/fr.json.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -115,7 +117,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: detox tool link text = « Défi
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
 | Language es        | pass    | d00774b91b92ff7d | language-es-10   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
-| Language fr        | pass    | 14a059f1e2f8c76c | language-fr-10   | 2026-12-11 |
+| Language fr        | pass    | 50ced35153e9ef98 | language-fr-fA   | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
 | Language ar        | pass    | f26d9b8dd60241b8 | language-ar-9    | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |

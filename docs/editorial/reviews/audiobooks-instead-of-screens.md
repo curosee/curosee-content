@@ -107,6 +107,8 @@ Optional:
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: optional polish applied (title « à la place des écrans ? », heading « L'histoire n'est pas le problème », « quelques données »); 'Questions and answers'/'Q&A portal' glosses in French.
 
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Optional notes applied (title « à la place des écrans ? », 59 characters; heading; « quelques données »); footnotes 1 and 3 page-type notes in French.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -115,7 +117,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: optional polish applied (title 
 | Sources            | pass    | d63624313a231fcb | sources-m        | 2026-12-11 |
 | Quality and safety | pass    | d63624313a231fcb | safety-m         | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
-| Language fr        | pass    | ee28ec58425266cb | language-fr-11   | 2026-12-11 |
+| Language fr        | pass    | 6dd51ffc3658836b | language-fr-fA   | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
 | Language ar        | pass    | 75abcb2a12bbdc03 | language-ar-10   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |
