@@ -69,7 +69,7 @@ Cada vibración roba atención, y volver a concentrarse lleva tiempo. Estos paso
 - Tu hijo mira los mensajes en descansos planificados, por ejemplo cada 30 minutos.
 - Si los deberes necesitan pantalla, cierra antes las demás apps y pestañas.
 
-Nuestro [organizador familiar](/tools/family-scheduler) puede ayudarte a planificar deberes, actividades y momentos sin pantallas para toda la semana.
+Nuestro [planificador familiar de pantallas](/tools/family-scheduler) puede ayudarte a planificar deberes, actividades y momentos sin pantallas para toda la semana.
 
 ## ¿Dónde debe dormir el móvil?
 
@@ -107,7 +107,7 @@ Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy y quéda
 3. Ayúdale con la parte práctica: un mensaje a los padres del amigo, una hora, quién lleva y trae.
 4. Después, pregúntale qué le gustó. Conviértanlo en costumbre.
 
-Imprimible: escribe las normas de los grupos en nuestro [acuerdo familiar en blanco](/print/family-agreement-blank). Una lista escrita a mano en la nevera sirve igual de bien.
+Imprimible: escribe las normas de los grupos en nuestro [acuerdo familiar sobre pantallas (en blanco)](/print/family-agreement-blank). Una lista escrita a mano en la nevera sirve igual de bien.
 
 Este artículo ofrece información general y no sustituye el consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
