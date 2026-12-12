@@ -132,6 +132,14 @@ Optional:
 
 Diff a6c825b checked: fix 1 applied word for word ("el fiscal general de Oregón"), and both optional changes taken ("Se activa automáticamente cuando…", "Hazlo a su lado"). Nothing else changed; sourceHash still bef34d94fc00fbf0. None.
 
+### Language fa (language-fa-8, round 1)
+
+- None. Compared with the source on origin/main (sourceHash bef34d94fc00fbf0 as required; stale warning expected); the three new links (ai-for-homework, child-has-an-ai-friend, explain-ai-to-a-child) are in.
+- Checked and fine, safety and facts: under 13 not on their own, together on your account tonight; from 13 fine with linked accounts if the child knows it can be wrong. OpenAI 13 or the country's age, under 18 with a parent's or guardian's permission; Google 13; Gemini for younger children only through Family Link, not in the EEA, Switzerland or the UK. Table cells all match (no route offered; teen mode by age given, verified age or age prediction; switches; what a parent can't see; alerts after trained reviewers, "not real-time monitoring" as reported speech, the parent told if the teen unlinks; Gemini email, "we found no other alert"). Linking in the open; "reduce sensitive content" on; quiet hours bedtime to breakfast; the rule out loud, with «اگر چیز جنسی بود، از آن اسکرین‌شات نگیر و برای کسی نفرست؛ فقط به من بگو. توی دردسر نمی‌افتی.» Three things: OpenAI's and Google's lines are given as reported speech without quotation marks (fine under the translated-quotes rule). Alerts: a last safety net; alert or self-harm talk: «همین امروز اقدام کنید», stay with them, «داری به خودکشی فکر می‌کنی؟», then help. Oregon: 17 November 2026, Multnomah County Circuit Court, the state "alleges", «این‌ها ادعا هستند، نه حکم دادگاه», OpenAI's answer; the attorney general is not gendered in the Persian (fine for Dan Rayfield). KIDS Act 17 September 2026, a proposal. Both help-wording sentences word for word; disclaimer "medical". «جمعه» for "Sunday" is a fair local adaptation (school the next day).
+- Ten footnotes: reader-visible parts in Persian ([^8]'s descriptive title translated), source titles in English. Links and markers identical. Title 53, description 158, status machine. ی/ک, ZWNJ, digits, punctuation correct.
+- Latin share: 5.2% of letters outside footnotes (10.4% with them). Accepted: it is product and feature names (OpenAI 13, Gemini 8, Google 8, ChatGPT 7, Family Link 3, Persona, ChatGPT for Teens, KIDS Act, Find A Helpline) plus one setting name in parentheses after its Persian translation, «(reduce sensitive content)», so a parent can find it on an English screen.
+- Optional: «بعضی چیزها هرگز واردش نمی‌شوند.» reads as a description; «بعضی چیزها هرگز نباید واردش شوند.» matches the key takeaways. Offline step 1: «که اگر نبود، آن را در یک چت‌بات تایپ می‌کرد» is a little opaque; «سؤالی که معمولاً در یک چت‌بات تایپ می‌کرد» is plainer.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -146,4 +154,6 @@ Diff a6c825b checked: fix 1 applied word for word ("el fiscal general de Oregón
 | Language fr        | pass    | b85432e1d60e7f26 | language-fr-8   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |
 | Language es        | pass    | ad8ad069edd54221 | language-es-9   | 2026-12-12 |
+| Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
+| Language fa        | pass    | 0f7184ec44a550f0 | language-fa-8   | 2026-12-11 |
 | Advisor            | pass    | ab7a3993a48895d0 | advisor         | 2026-12-11 |

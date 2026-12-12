@@ -79,6 +79,12 @@ Source unchanged on origin/main; sourceHash bc8af9fe2950fa61 matches.
 - Checked and fine. Safety and facts: the scan is « en général plus léger » than an ID upload; deletion « selon Roblox, qui ne donne aucun délai » and « c'est l'entreprise qui l'affirme »; 1,4 an on average for under-18s from Roblox's UK testing; about 70 000 Discord users' ID photos "ont peut-être été exposées" (the source's "may" kept); a 12-year-old can chat with players aged 15 and under; lending your face or ID files the child as an adult "et placé parmi des adultes"; real checks start from the app, « jamais d'un lien que quelqu'un a envoyé »; already used one: change the password and tell the app; the appeal path and the parent's once-only birthday fix for under-13s; the CNIL 2022 positions (intrusive, certified, on the device; ID uploads unreliable and poor for privacy) as reported speech, no quotation marks; the EU app proves a threshold without the exact age, identity or other details; April 2026, by the end of the year. Footnotes 1-4 unchanged; course title as on the site. Title 59 characters, description 158; French spacing throughout.
 - Optional: "The bigger risks" became « Les vrais risques » in the intro and « Le vrai risque » in the description, which hints that the scan carries no risk at all. Closer: « Les plus gros risques sont les faux liens ... » in the intro, and « Le plus risqué : les faux liens et le contournement. » in the description (same length).
 
+### Language fa (language-fa-8, round 1)
+
+- None. Source unchanged on origin/main; sourceHash bc8af9fe2950fa61 matches.
+- Checked and fine: the opening answer (a face scan inside the app is usually lighter than an ID upload; the bigger risks are fake «سنت را تأیید کن» links and getting round the check). Table: selfie used to guess an age, not identity; deletion "Roblox says", no timeline; 1٫4 years on average for under-18s, UK testing; about 70٬000 Discord users' ID photos "may have been" exposed; a wrong age if you give one. "The company's own word"; CNIL 2022 (intrusive, certified, ideally on the device; ID uploads unreliable and poor for privacy). The age decides who can talk to the child: 12-year-old with 15 and under; lending your face or ID files the child as an adult; tell your child plainly. Only inside the app: real checks never start from a link; already used one: change the password and tell the app. Appeal in Settings, Account Info, with an ID; under 13: a linked parent corrects the birthday once. EU app proves a threshold without revealing exact age or identity; April 2026, by the end of the year. Course link and "first module free"; offline step. Four footnotes, reader-visible parts in Persian, titles in their language (French title glossed). Links identical. Title 58, description 149, status machine. ی/ک, ZWNJ, digits, punctuation correct; Latin share 3.1% outside footnotes (Roblox, Persona, Discord, CNIL, DSA and Roblox's English menu names).
+- Optional: «ما برای کودک اسکن چهره را انتخاب می‌کردیم، و آن را با هم انجام می‌دادیم.» can read as "we used to". As in other fa records: «پیشنهاد ما این است که برای کودک اسکن چهره را انتخاب کنید و آن را با هم انجام دهید.» Also «از بخش Parental Controls» could carry the glossary word: «از بخش کنترل والدین (Parental Controls)».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -92,4 +98,6 @@ Source unchanged on origin/main; sourceHash bc8af9fe2950fa61 matches.
 | Language ar        | pass    | 742c7e0a50af0245 | language-ar-6   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
 | Language fr        | pass    | 97f4a9f75047a4af | language-fr-8   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
+| Language fa        | pass    | ea6d26eb86b4b916 | language-fa-8   | 2026-12-11 |
 | Advisor            | pass    | 72c0570d1c86bfdd | advisor         | 2026-12-11 |
