@@ -116,6 +116,18 @@ Checked against origin/main (sourceHash b1adb31c5276f582 is the main source hash
 - Optional: « Oui, partagez-la » comes before any photo is named in French (the intro lists a cartable, a sweat and a smile); « Oui, partagez cette photo » reads more easily.
 - Optional: « n'aiment pas être partagés sans qu'on leur demande » is softer than "resent"; « en veulent à leurs parents de les publier sans leur demander » is closer.
 
+### Language fa (language-fa-8, round 1)
+
+- Footnote (house rule: reader-visible parts in Persian; titles stay in their language). [^2] ends in English: «_F1000Research_, 14:448 (version 2).» Write: «_F1000Research_، ۱۴:۴۴۸ (نسخهٔ ۲).» (or keep «14:448» in Latin digits as a citation number, but «(نسخهٔ ۲)» must be Persian).
+- Checked and fine: the opening "yes, if" (family album, not a billboard; private, people you know, nothing that shows where the child is, a photo they'd be glad of at 15). CNIL "strongly advises against" as reported speech (no quotation marks, fine); the five risks; the 50٪ figure framed as a share of forum images, not a family's odds; the review "mostly in Western countries"; the Swedish children's "no". Table cells. Habits: send don't post, private account, no school names, uniforms or live location, location off for the camera, photo from behind, ask the child and respect a no, the other parent and relatives, class photos, yearly clear-out. France: law 2024-120 of 19 February 2024 in Latin digits is accepted (an official identifier; it also stays in order in RTL), involve the child by age and maturity, the family judge, "Other countries have their own rules". Misuse paragraph, safety: «هرگز» no screenshot, copy, send or showing the school, real or AI-made, even to report; write down where and when; the platform and the police or a child-protection service; don't confront whoever posted it, even someone you know; link to child-blackmailed-online as on origin/main. Both help-wording sentences word for word, then «بی‌پرده بپرسید: «داری به خودکشی فکر می‌کنی؟»». Disclaimer "legal".
+- Printable link text: this article says «توافق‌نامهٔ رسانه‌ای خانواده». Published fa articles on origin/main use «توافق‌نامهٔ خانوادگی خالی» (7 links); the printable's own page title in messages/fa.json is «توافق‌نامه‌ی رسانه‌ای خانواده (خالی)» (print.tools.agreement.blankTitle; «Family media agreement (blank)»). Recommendation for the whole fa wave: name the page the reader lands on, in the articles' ٔ spelling: «توافق‌نامهٔ رسانه‌ای خانواده (خالی)», and inside a sentence like this one («روی ... ما بنویسید») «توافق‌نامهٔ رسانه‌ای خانواده» is fine. So no change here; the 7 published «توافق‌نامهٔ خانوادگی خالی» links can follow in a later pass (advisor's call).
+- Facts: all numbers, dates, three footnotes and four links identical to the source. Frontmatter: sourceHash b1adb31c5276f582 as required (stale warning expected), status machine, title 43, description 151. ی/ک, ZWNJ, Persian digits in prose, Arabic punctuation correct; Latin share 1.4% outside footnotes (CNIL, the charity's name).
+- Optional: [^2] «Motevalli S, ... (2025)» could read «(۲۰۲۵)», like the other footnote dates.
+
+### Language fa (language-fa-8, round 2)
+
+- None. [^2] fixed as written: «_F1000Research_، 14:448 (نسخهٔ ۲).», and the optional «(۲۰۲۵)» applied (624c95b); URL and title unchanged, nothing else changed. Printable link text «توافق‌نامهٔ رسانه‌ای خانواده» in the sentence is fine under the coordinator ruling (blank printable: «توافق‌نامهٔ رسانه‌ای خانواده (خالی)»). sourceHash b1adb31c5276f582 unchanged.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -130,4 +142,6 @@ Checked against origin/main (sourceHash b1adb31c5276f582 is the main source hash
 | Language ar        | pass    | ab7d5405519983d3 | language-ar-6   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
 | Language fr        | pass    | 1a14bcaab8376930 | language-fr-8   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
+| Language fa        | pass    | 63456c8f28880664 | language-fa-8   | 2026-12-11 |
 | Advisor            | pass    | 5cac05f06a862b4e | advisor         | 2026-12-11 |

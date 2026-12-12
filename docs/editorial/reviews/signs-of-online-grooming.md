@@ -118,6 +118,13 @@ Checked against origin/main (sourceHash 9ad040934394fd15 is the main source hash
 
 - Checked 8d1243b: the table line now reads « Quelqu'un qui tient à toi n'a pas besoin que tu nous le caches. », as asked; nothing else changed. Pass.
 
+### Language fa (language-fa-8, round 1)
+
+- None. Compared with the source on origin/main (sourceHash 9ad040934394fd15 as required; the stale warning against this worktree's older English is expected).
+- Checked and fine, safety in source order: one sign proves nothing, the pattern is worth a calm question tonight; the "14-year-old" may not be 14; each sign can have an ordinary reason. How to ask: no trouble, phone not taken, never their fault; look together with the child holding the phone; «عکس‌ها را باز نکنید» and «هرگز» no screenshot, copy, send or showing the school, real or AI-made, even to report; write down names, usernames, dates; no spy apps («به نظر ما»). If someone asked for pictures, sexual messages or a meeting: police or child protection «همین امروز», never message, warn or confront, even a coach, teacher, relative or family friend; keep everything; stranger: block, don't delete; someone known: don't block until you have asked the police or child protection. Threats or pictures: «این تقصیر تو نیست», how they are coping, then «داری به خودکشی فکر می‌کنی؟», help today and stay with them, don't pay, send nothing more, link to child-blackmailed-online. Person in the family or home, or honour («پای آبرو»): not only relatives, police or school; a doctor, child protection or Find A Helpline. Angry child: stop tonight unless pictures or a meeting were asked for, then act anyway. Both help-wording sentences word for word; disclaimer "medical or legal". Offline: no questions tonight, never punish for using the word.
+- Facts: 512٬980, 27٪, at home and often in the child's bedroom, about 11٬000 children aged 12 to 17 in 11 countries, all but 2; INHOPE "a model, not a study"; the IWF line given as reported speech without quotation marks (fine). Four footnotes, reader-visible parts in Persian, titles in English. Course link «پرورش انسان‌ها در دنیای دیجیتال». Links and footnote markers identical to the source. Frontmatter: status machine, title 46, description 144. ی/ک, ZWNJ, Persian digits, Arabic punctuation correct; Latin share 0.9% outside footnotes.
+- Optional: table, «دستپاچگی» is milder than "panic"; «هول و ترس» or «وحشت‌زدگی» is closer. Heading: «یا می‌خواهد فرزندتان را ببیند» could be «یا می‌خواهد حضوری با فرزندتان دیدار کند» to make "meet" plainly in person.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -132,4 +139,6 @@ Checked against origin/main (sourceHash 9ad040934394fd15 is the main source hash
 | Language ar        | pass    | 65b42a9904a07b9b | language-ar-7   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
 | Language fr        | pass    | 1c407b38f5e5a1f5 | language-fr-8   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
+| Language fa        | pass    | cec677552cb32390 | language-fa-8   | 2026-12-11 |
 | Advisor            | pass    | 3063ef44568489a2 | advisor         | 2026-12-11 |

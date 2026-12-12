@@ -130,6 +130,13 @@ None blocking. Optional:
 - "la familia acordó cerrarla con un acuerdo" repeats itself. → "la familia aceptó llegar a un acuerdo".
 - "y pregunta a la policía" → "y pregunta a la policía qué hacer" (as in the other es articles).
 
+### Language fa (language-fa-8, round 1)
+
+- None. Compared with the source on origin/main (sourceHash b965dbc58d376168 as required; stale warning expected); the new links to is-character-ai-safe and explain-ai-to-a-child are in.
+- Checked and fine, safety and facts: a named chatbot is not the worry in itself; companion apps for adults; when to worry (replaces people, secret or sexual, hears what the child tells no one). Ying Xu and the Cambridge researcher as reported speech without quotation marks (fine); 72٪, about one in three twice; table cells. Ask like a new friend: no laughing, no «واقعی که نیست», no ban in the first talk; three agreements. Common Sense Media: no one under 18. Warning signs: UNICEF on dependence; «راز ما» as a warning sign; ask openly, not reading in secret. Sexual: the January 2026 settlement, Middle District of Florida; ask without making the child show you; «تقصیر تو نیست.»; don't open a sexual picture; «هرگز» no screenshot, copy, send or showing the school, real or AI-made, even to report; account name and dates, ask the police. Self-harm told to the AI or by it: «همین امروز اقدام کنید», stay with them, «داری به خودکشی فکر می‌کنی؟», then help. Both help-wording sentences word for word; the "are you OK?" link; disclaimer "medical". Printable link text «شروع گفت‌وگو» matches the pocket aid's fa title; course «کلماتی که درها را باز می‌کنند» matches.
+- Six footnotes, reader-visible parts in Persian. Links and markers identical. Title 48, description 159, status machine. ی/ک, ZWNJ, digits, punctuation correct; Latin share 1.5% outside footnotes.
+- Optional: opening «وقتی نگران شوید که جای آدم‌ها را بگیرد، ...» can read as "when you worry that it replaces people". Plainer: «جای نگرانی وقتی است که جای آدم‌ها را بگیرد، پنهانی یا جنسی شود، یا چیزهایی را بشنود که فرزندتان به هیچ‌کس دیگری نمی‌گوید.» «ما برای بزرگسالان نگه می‌داشتیم» can read as "we used to": «پیشنهاد ما این است که برنامهٔ همدم ... فقط برای بزرگسالان بماند.» [^2] «Kurian N. (2024)» could read «(۲۰۲۴)».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -144,4 +151,6 @@ None blocking. Optional:
 | Language fr        | pass    | 7a57ba9dfbf52b53 | language-fr-8   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |
 | Language es        | pass    | 7772a9a73a01a883 | language-es-9   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
+| Language fa        | pass    | e52e5fd5bb02b439 | language-fa-8   | 2026-12-11 |
 | Advisor            | pass    | e9b028372cf046db | advisor         | 2026-12-11 |

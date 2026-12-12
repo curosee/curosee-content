@@ -152,6 +152,18 @@ Optional:
 
 Diff 5ab4099 checked: fixes 1-3 applied word for word (opening "¿Puede un menor de 18 seguir usándolo? La respuesta es no", description with "va cerrando" at 160 characters, footnote 4 "caso n.º 26-11603 (BLS)"), and the optional ones taken ("pregunta a la policía qué hacer" in the body and table, "llegaron a un acuerdo para cerrar"). Safety sentences and help wording untouched; sourceHash still b236605d7781134c. None.
 
+### Language fa (language-fa-8, round 1)
+
+- FACT: opening, «از اواخر ۲۰۲۵، این برنامه گپ آزاد با شخصیت‌ها را برای نوجوانان کنار گذاشت، اول در آمریکا.» says it ended (done). The source says it "began ending", gradually, US first. Write: «از اواخر ۲۰۲۵، این برنامه کم‌کم گپ آزاد با شخصیت‌ها را برای نوجوانان کنار گذاشته است، اول در آمریکا.» The sentence before it, «برای زیر ۱۸ ساله‌ها جواب منفی است», answers whether the teen can still use it, not a safety verdict: keep it.
+- Footnote (house rule: reader-visible parts in Persian). [^4]: «Character Technologies, Inc., case no. 26-11603 (BLS).» Write: «Character Technologies, Inc.، پروندهٔ شمارهٔ 26-11603 (BLS).» (the case name stays; "case no." is ours).
+- Checked and fine, safety and facts: 24 November 2025, US first, other countries to follow, "the company's own account"; Italy, July 2026, €158٬000, 120 days, no public follow-up as of 11 December 2026. Table: under-18 accounts not transferred; adult accounts to the new owner if the court approves; whether to delete the account; if it turned sexual, police first, don't download or share the chats. Sale: Chapter 11, buyer named 2 December, app keeps running, under-18 data not passed on; Delaware court had not approved, hearing moved to the week of 14 December. Settlements January 2026, Middle District of Florida, families "alleged", no liability admitted. If your teen has been on it: calmly, a real loss, no mocking or taking the phone as punishment; the two questions; ask whether it happened without asking to read the chats; «این تقصیر تو نیست.»; don't open a sexual picture; «هرگز» no screenshot, copy, send or showing the school, real or AI-made, even to report; note account name and dates, ask the police; link to child-blackmailed-online. Hurting themselves or the character talked about dying: «همین امروز اقدام کنید», stay with them, «داری به خودکشی فکر می‌کنی؟», then help. No help back onto an adult account or a look-alike app; new link to is-chatgpt-safe-for-kids. Both help-wording sentences word for word; disclaimer "medical". Description: «از اواخر ۲۰۲۵ ... کنار می‌گذارد» keeps the ongoing "has been ending" (Persian present after «از»), fine.
+- Seven footnotes, otherwise Persian; links and markers identical to origin/main. sourceHash b236605d7781134c as required (stale warning expected), status machine, title 55, description 155. ی/ک, ZWNJ, digits, punctuation correct; Latin share 2.2% outside footnotes.
+- Optional: «ما به نوجوان کمک نمی‌کردیم به یک حساب بزرگسال برگردد، ...» can read as "we weren't helping". Write «پیشنهاد ما این است که به نوجوان کمک نکنید به یک حساب بزرگسال برگردد، یا سراغ برنامهٔ دیگری برود که برای همین کار ساخته شده». Table header «آنچه ما بررسی می‌کردیم» could be «آنچه پیشنهاد می‌کنیم بررسی کنید».
+
+### Language fa (language-fa-8, round 2)
+
+- None. FACT fixed as written: «این برنامه کم‌کم گپ آزاد با شخصیت‌ها را برای نوجوانان کنار گذاشته است، اول در آمریکا» (bd6dc38). [^4] now «Character Technologies, Inc.، پروندهٔ شمارهٔ 26-11603 (BLS)». Optional notes applied: «پیشنهاد ما این است که به نوجوان کمک نکنید ...» and header «آنچه پیشنهاد می‌کنیم بررسی کنید». Nothing else changed; links, markers and sourceHash b236605d7781134c unchanged.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -166,4 +178,6 @@ Diff 5ab4099 checked: fixes 1-3 applied word for word (opening "¿Puede un menor
 | Language fr        | pass    | 05b07e55bd188525 | language-fr-8   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |
 | Language es        | pass    | 122fe08dc88d94e4 | language-es-9   | 2026-12-12 |
+| Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
+| Language fa        | pass    | c702fb8d2d4dbb98 | language-fa-8   | 2026-12-11 |
 | Advisor            | pass    | 36642aa8723b4922 | advisor         | 2026-12-11 |

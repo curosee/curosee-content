@@ -1,9 +1,6 @@
 # Translations known to be missing. content:check fails when a locale file is missing and not listed here.
 # Format: <collection>: { <key>: { locales: [<locale>, ...], reason: <why> } }
 articles:
-  age-checks-and-face-scans:
-    locales: [fa]
-    reason: due 2026-12-25
   ai-for-homework:
     locales: [fa]
     reason: due 2026-12-25
@@ -14,9 +11,6 @@ articles:
     locales: [es, fa]
     reason: due 2026-12-25
   boredom-jar-ideas:
-    locales: [fa]
-    reason: due 2026-12-25
-  child-has-an-ai-friend:
     locales: [fa]
     reason: due 2026-12-25
   dinner-conversation-starters:
@@ -40,12 +34,6 @@ articles:
   games-to-play-with-nothing:
     locales: [fa]
     reason: due 2026-12-25
-  is-character-ai-safe:
-    locales: [fa]
-    reason: due 2026-12-25
-  is-chatgpt-safe-for-kids:
-    locales: [fa]
-    reason: due 2026-12-25
   my-parents-are-always-on-phones:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -55,9 +43,6 @@ articles:
   phone-away-for-exams:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
-  posting-photos-of-children:
-    locales: [fa]
-    reason: due 2026-12-25
   ramadan-with-fewer-screens:
     locales: [fa]
     reason: due 2027-01-01
@@ -66,9 +51,6 @@ articles:
     reason: due 2027-01-01
   screen-free-activities-for-teens:
     locales: [es, fa]
-    reason: due 2026-12-25
-  signs-of-online-grooming:
-    locales: [fa]
     reason: due 2026-12-25
   stop-scrolling-tired-parents:
     locales: [fr, es, fa]
