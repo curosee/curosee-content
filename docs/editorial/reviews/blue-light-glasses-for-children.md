@@ -98,6 +98,7 @@ Pass. "las lentes graduadas" and "frente a una pantalla" applied; nothing else c
 - Optional notes applied: «ابزار ما، [خواب و صفحه‌ها](/tools/sleep-risk-calculator)، ...» and «... تغییری نکرد و عملکردشان در صبح روز بعد هم.»; link target unchanged. The diff touches nothing else. None.
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: footnotes: dates, access notes and glosses in Arabic (UK, Belgium).
 - Language ar, follow-ups (2026-12-12), language-ar-fA: fail. [^1] keeps "Summary:" in English before the cochrane.org URL: write «ملخّص (بالإنجليزية):» there (as in offline-play-ideas-under-5); titles and URLs unchanged. Everything else in the follow-up diff is right.
+- Language ar, follow-ups round 2 (2026-12-12), language-ar-fA: pass. [^1] now reads «ملخّص (بالإنجليزية):»; title and URLs unchanged, nothing else changed.
 
 ## Verdicts
 
@@ -109,7 +110,7 @@ Pass. "las lentes graduadas" and "frente a una pantalla" applied; nothing else c
 | Translator fr      | written |                  | translator-polish | 2026-12-11 |
 | Language fr        | pass    | 9a0d1dd919353d05 | language-fr-2     | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-3   | 2026-12-11 |
-| Language ar        | fail    | 20395cdba76ef741 | language-ar-fA    | 2026-12-12 |
+| Language ar        | pass    | eb17dcd84d69cba9 | language-ar-fA    | 2026-12-12 |
 | Translator es      | written |                  | translator-es-4   | 2026-12-11 |
 | Language es        | pass    | cef5a8bb189b25fb | language-es-4     | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-3   | 2026-12-11 |
