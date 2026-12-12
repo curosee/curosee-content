@@ -120,6 +120,8 @@ Checked the diff (ea71fe2): the three optional fixes applied as written ("écran
 
 - Optional items taken: "بنابراین از ۵ سالگی به بعد" and "آکادمی اطفال آمریکا (AAP)" at the first mention. The diff touches nothing else. None.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: translated WHO, AAP, AEP, Swedish and review wording now reported speech, no quotation marks (rule 7).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
