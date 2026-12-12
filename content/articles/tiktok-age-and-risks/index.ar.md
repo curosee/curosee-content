@@ -66,9 +66,9 @@ draft: false
 
 هذا المقال معلومات عامة وليس نصيحة طبية. إن كنتم قلقين على طفلكم، تحدّثوا إلى طبيبكم أو إلى مختصّ مؤهّل.
 
-[^1]: TikTok Transparency Center. Protecting teens (© 2025; opened 11 December 2026). https://www.tiktok.com/transparency/en/protecting-teens/
-[^2]: Spain. Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales, article 7 (consolidated text of 27 December 2025). https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673
-[^3]: Mobile World Live (6 October 2026). Las elecciones españolas del 29-N dejan en el cajón las leyes de IA, menores y deepfakes. https://www.mobileworldlive.com/spanish/las-elecciones-espanolas-del-29-n-dejan-en-el-cajon-las-leyes-de-ia-menores-y-deepfakes/
-[^4]: European Commission (6 February 2026). Commission preliminarily finds TikTok's addictive design in breach of the Digital Services Act. https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act
+[^1]: TikTok Transparency Center. Protecting teens (© 2025؛ اطّلعنا عليها في 11 ديسمبر 2026). https://www.tiktok.com/transparency/en/protecting-teens/
+[^2]: إسبانيا. Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales، المادة 7 (النص الموحّد بتاريخ 27 ديسمبر 2025). https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673
+[^3]: Mobile World Live (6 أكتوبر 2026). Las elecciones españolas del 29-N dejan en el cajón las leyes de IA, menores y deepfakes. https://www.mobileworldlive.com/spanish/las-elecciones-espanolas-del-29-n-dejan-en-el-cajon-las-leyes-de-ia-menores-y-deepfakes/
+[^4]: European Commission (6 فبراير 2026). Commission preliminarily finds TikTok's addictive design in breach of the Digital Services Act. https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act
 [^5]: Duan Y, Sun Y, Wang J, et al. (2026). Short-form video use and adolescent suicidality, nonsuicidal self-injury, and mental health. *JAMA Pediatrics*. https://doi.org/10.1001/jamapediatrics.2026.5235
-[^6]: Science Media Centre Spain (23 November 2026). High consumption of short-form videos online is linked to poorer mental health in adolescents, according to a study. https://sciencemediacentre.es/en/node/8342
+[^6]: Science Media Centre Spain (23 نوفمبر 2026). High consumption of short-form videos online is linked to poorer mental health in adolescents, according to a study. https://sciencemediacentre.es/en/node/8342
