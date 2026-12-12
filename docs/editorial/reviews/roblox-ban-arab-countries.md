@@ -187,6 +187,8 @@ Editor es, round 2 (2026-12-12), editor-es-r2: offline step 2 already said the s
 
 Editor fa, round 2 (2026-12-12), editor-fa-r2: offline step 2 already says the safe thing («نه کسانی را که فقط از بازی می‌شناسد»: "فقط" sits inside the relative clause, so it reads "not people the child knows only from the game", not "not only"); wording unchanged, sourceHash refreshed only.
 
+Language fr, round 2 (2026-12-12), language-fr-r2: pass. Step 2 « pas ceux qu'il ne connaît que par le jeu en ligne » now excludes game-only contacts, as the ar « لا مَن لا يعرفه إلا من اللعبة » and the en "not people they only know from the game"; sourceHash right; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
@@ -198,7 +200,7 @@ Editor fa, round 2 (2026-12-12), editor-fa-r2: offline step 2 already says the s
 | Translator en      | translated (machine) |                  | translator-ar-1 | 2026-12-11 |
 | Language en        | pass                 | fbd903afb5c416e0 | language-en-r2  | 2026-12-12 |
 | Translator fr      | written              |                  | translator-fr-6 | 2026-12-11 |
-| Language fr        | pass                 | 28be310c43e850b0 | language-fr-6   | 2026-12-11 |
+| Language fr        | pass                 | 2bdda74fa4415357 | language-fr-r2  | 2026-12-12 |
 | Translator fa      | written              |                  | translator-fa-6 | 2026-12-11 |
 | Language fa        | pass                 | 6401cffb4f9e04a9 | language-fa-6   | 2026-12-11 |
 | Translator es      | written              |                  | translator-es-7 | 2026-12-11 |

@@ -142,6 +142,8 @@ Editor fa, round 2 (2026-12-12), editor-fa-r2: "said something similar" was alre
 
 Language ar, round 2 (2026-12-12), language-ar-r2: pass: "كلامًا مشابهًا" is reported speech for "said something similar"; marker [^2] and new footnote 2 (SPF PDF, "ص 34", title and URL unchanged) match the source; sourceHash right.
 
+Language fr, round 2 (2026-12-12), language-fr-r2: pass. « le disait à sa façon » matches "said something similar"; the quote « Parfois, je ne savais pas quoi faire. » is word for word in the SPF PDF (La Santé en action 474, p. 34: « Parfois, je ne savais pas quoi faire », explique un autre, âgé de 10 ans), so it is the source's own French words, not a translation; marker [^2] and new footnote 2 (PDF, p. 34) right; sourceHash right.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -152,7 +154,7 @@ Language ar, round 2 (2026-12-12), language-ar-r2: pass: "كلامًا مشاب�
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
 | Language es        | pass    | dc18c27ef7065d82 | language-es-10   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
-| Language fr        | pass    | e778230a62630eba | language-fr-10   | 2026-12-11 |
+| Language fr        | pass    | a0abdb788b7ade68 | language-fr-r2   | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
 | Language ar        | pass    | f900ea97e624f617 | language-ar-r2   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |

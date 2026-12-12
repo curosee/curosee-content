@@ -146,6 +146,8 @@ Editor fa, round 2 (2026-12-12), editor-fa-r2: "نتفلیکس هست؛ در You
 
 Language ar, round 2 (2026-12-12), language-ar-r2: pass: "Netflix؛" to "Netflix." matches the source split; nothing else changed; footnotes and sourceHash right.
 
+Language fr, round 2 (2026-12-12), language-fr-r2: pass. The fr text already had « Netflix. Sur YouTube », matching the source fix; only sourceHash changed, and it is right; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -155,7 +157,7 @@ Language ar, round 2 (2026-12-12), language-ar-r2: pass: "Netflix؛" to "Netflix
 | Quality and safety | pass    | c8e7b601a0417860 | safety-f        | 2026-12-11 |
 | Second safety      | pass    | c8e7b601a0417860 | safety2-f       | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
-| Language fr        | pass    | f3badd6a835f4c87 | language-fr-fA  | 2026-12-12 |
+| Language fr        | pass    | f3badd6a835f4c87 | language-fr-r2  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-3 | 2026-12-11 |
 | Language es        | pass    | 0fce7549111289d0 | language-es-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
