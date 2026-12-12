@@ -113,6 +113,7 @@ Checked the diff (c984091): the new title « Les écrans causent-ils l'autisme ?
 ### Language fa (language-fa-2, round 2)
 
 - Optional note applied: "هم‌سطح چشم‌های فرزندتان". The diff touches nothing else. None.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: SAFETY: راجعوا طبيبًا في أقرب وقت (was قريبًا); two translated quotes marked (ترجمتنا); English gloss of the Saudi MoH title removed.
 
 ## Verdicts
 
