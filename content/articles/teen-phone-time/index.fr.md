@@ -39,7 +39,7 @@ Montrez le rapport à votre ado et posez une seule question : « Est-ce le tem
 
 La commission d'experts sur l'exposition des jeunes aux écrans (2024), l'Organisation mondiale de la santé (OMS) et l'Académie américaine de pédiatrie (AAP) ne fixent aucune durée quotidienne à cet âge ; certains pays en fixent une, comme le montre notre [comparaison par pays](/articles/screen-time-advice-by-country).
 
-Pour regarder ensemble une journée type, essayez notre [calculateur de temps d'écran](/tools/screen-time). Il distingue vidéos, jeux, réseaux sociaux et travail scolaire. Le premier module, gratuit, de notre cours [Raising Humans in a Digital World](/courses/raising-humans-digital-world) montre comment les applis sont conçues pour que les ados continuent à faire défiler.
+Pour regarder ensemble une journée type, essayez notre [calculateur de temps d'écran](/tools/screen-time). Il distingue vidéos, jeux, réseaux sociaux et travail scolaire. Le premier module, gratuit, de notre cours [Élever des enfants dans un monde numérique](/courses/raising-humans-digital-world) montre comment les applis sont conçues pour que les ados continuent à faire défiler.
 
 ## Quand le total n'est plus la question
 

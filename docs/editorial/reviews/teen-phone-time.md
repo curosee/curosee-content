@@ -113,6 +113,8 @@ Pass. Diff 7a3047c checked: every round 1 note applied as written, nothing else 
 
 - Fixed: the course link now reads "[پرورش انسان‌ها در دنیای دیجیتال](/courses/raising-humans-digital-world)". The diff touches nothing else. None.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: course link text = « Élever des enfants dans un monde numérique » (was English).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
