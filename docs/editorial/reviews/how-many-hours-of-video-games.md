@@ -86,6 +86,18 @@ Optional, not blocking:
 
 None. Fixed (466c8c5): the description has «وقاعدة الصين لعام 2021 وحدها للألعاب» (159 characters, as given); the optional «وبعض البلدان فقط تحدّد رقمًا» applied. Nothing else changed in the diff.
 
+### Language fr (language-fr-6, round 1)
+
+Pass. None.
+
+Checked. The French commission row moved to the top and named in the first paragraph (« pas plus que la commission d'experts française (2024) ni l'American Academy of Pediatrics »): allowed by the content-translation skill (lead with the reader's country). No fact changes: the commission gives no daily number from age 5 (screen-time.yml rules and its p.94 quote « se garde ... d'émettre des recommandations en termes de temps d'écran »), its cell still says it prefers a weekly limit if a government sets one, and all eight rows stay with their names, years, ages, what they count and figures: WHO 2020 5-17; AAP 2026 0-18; Canada 2016 no more than 2 h; Australia 2019 2 h; Sweden 2024 1-2 h and 2-3 h; AEP 2025 under 1 h and under 2 h with school and homework; China 2021 one hour, 20 h-21 h, Fridays, Saturdays, Sundays, public holidays, a rule for companies. « limiter » for WHO's "limit" is the word of WHO's own French guidelines. Oxford 2014: ages 10 to 15, under 1 h slightly better, over 3 h slightly worse, 1 to 3 h no difference, under 1.6 %, "neither a cause nor a safe amount". "As that country's advice, not as a medical line"; games inside the figure, not on top. Small pieces away from children under 3. 9 footnotes, 2 internal links, 2 tool links (« Planning familial du temps d'écran », « Calculateur de temps d'écran », as in messages/fr.json). Title 60, description 155, status machine, sourceHash 8ec72dfc472baa2e = source. U+00A0 typography right.
+
+Optional: « Moins d'1 heure » (Spain row) reads better as « Moins d'une heure ».
+
+### Language fr (language-fr-6, round 2)
+
+Checked the diff (2b03b86): the optional « Moins d'une heure » applied. Nothing else changed; sourceHash, status, title 60, description 155 checked again. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -95,4 +107,6 @@ None. Fixed (466c8c5): the description has «وقاعدة الصين لعام 20
 | Quality and safety | pass    | 5930d0b1142ef793 | safety-g        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
 | Language ar        | pass    | 70eb04b8093275a3 | language-ar-5   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-6 | 2026-12-11 |
+| Language fr        | pass    | 86695b3e501e244f | language-fr-6   | 2026-12-11 |
 | Advisor            | pass    | 5930d0b1142ef793 | advisor         | 2026-12-11 |
