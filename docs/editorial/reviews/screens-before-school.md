@@ -101,6 +101,8 @@ Pass. The required fix is in: "necesita pronto un médico o un logopeda (terapeu
 
 - The round 1 failure is fixed: «ممکن است مضطرب باشد یا مورد آزار و قلدری قرار گرفته باشد», no place named, as in the source. The four optional changes are in; the under-3 sentence keeps all three parts («فقط مداد رنگی‌های کلفت، و شما جایی می‌مانید که دستتان به او برسد»). Nothing else changed; sourceHash 32a2a99e2c1d1545 unchanged.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Planning familial du temps d'écran »; printable link text = « Tableau d'autocollants : 14 jours ».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
