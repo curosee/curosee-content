@@ -120,6 +120,8 @@ Checked the diff (ea71fe2): the three optional fixes applied as written ("écran
 
 - Optional items taken: "بنابراین از ۵ سالگی به بعد" and "آکادمی اطفال آمریکا (AAP)" at the first mention. The diff touches nothing else. None.
 
+Editor es, follow-ups (2026-12-12), editor-es-B: translated quotes (AAP, French commission, Swedish agency, WHO, Rose review) turned into reported speech; AEP «no hay un tiempo seguro» kept (AEP's own Spanish, checked on plandigitalfamiliar.aeped.es); footnotes 4-5 "UK Government" → "Gobierno del Reino Unido".
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
