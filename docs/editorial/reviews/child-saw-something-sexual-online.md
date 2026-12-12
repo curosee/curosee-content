@@ -97,6 +97,20 @@ Optional: "على مواقع البث غير القانونية ومواقع ا�
 
 None. Fixed as given (cea28d9): the French site's line now carries «(ترجمتنا)»; the optional wordings «على مواقع البث والألعاب غير القانونية» and «الناس الذين يحبّ بعضهم بعضًا أحدُهم الآخر» applied. Nothing else changed.
 
+### Language fr (language-fr-7, round 1)
+
+Fail, on fr Text 3aaf1eee9c31a0a9. Sensitive: every safety sentence compared word by word with the English.
+
+1. Added sentence, first paragraph: « Votre fils a vu une photo inappropriée, ou une vidéo : votre première minute compte plus qu'une explication parfaite. » The source has only "Your first minute matters more than a perfect explanation." The first half is new, and it states what the child saw, which the scene leaves open ("I saw something rude"). Replace with: « Votre première minute compte plus qu'une explication parfaite. » Making the six-year-old a boy (« votre fils ») is allowed, since the English is neutral, once nothing else in the scene changes; « votre enfant de six ans » would match the rest of the page.
+
+Checked and fine. The two French government quotes are the site's own French, checked on jeprotegemonenfant.gouv.fr/pornographie/vos-questions/ on 2026-12-11: « il est primordial de ne pas culpabiliser ni sanctionner votre enfant » and « N'hésitez pas à lui dire : « Comme toi, je trouve ces images choquantes ». » The other quoted lines are the article's own words to say. Safety: « Ne touchez pas à l'historique : ne demandez pas à votre enfant de vous le remontrer, et n'allez pas le chercher »; if a person showed or sent it, police or child protection « aujourd'hui », keep the messages « sans ouvrir aucune image », « N'affrontez pas cette personne, même si c'est un proche, une baby-sitter ou un cousin plus âgé », a doctor or child-protection service « pas seulement à la famille ou à l'école »; the picture sentence word for word (never screenshot, copy, forward or show the school, real or AI-made, « même pour la signaler », illegal), tell the police, IWF anonymously in the UK; « Ne confisquez pas la tablette pour le punir »; the tablet kept as is for the police; same-day help if the child pushes another into sexual play. Both help-wording sentences word for word, then « Demandez-lui directement : « Est-ce que tu penses à te tuer ? » ». Printable link « Le lien d'abord » = the pocket aid's fr title. Facts: 4 to 6, 7 to 10, 10 minutes, footnotes 1-5 unchanged. sourceHash 57dab598f4baa6b4 = source, status machine, title 58, description 154, U+00A0 throughout.
+
+Optional: description drops "for their age" and "one thing": « dites quelques mots calmes adaptés à son âge » if it fits in 160. Activity step 2, « ça fait se sentir mal, alors on le dit à un grand » reads stiffly: « ça met mal à l'aise, alors on le dit à un adulte ».
+
+### Language fr (language-fr-7, round 2)
+
+Checked the diff (771347b): the added sentence is gone, the paragraph now reads « Votre première minute compte plus qu'une explication parfaite. » as in the source; « votre fils » kept, allowed (source neutral, nothing else in the scene changed). Optional points taken: description « dites des mots calmes adaptés à son âge, puis vérifiez » (156), « ça met mal à l'aise, alors on le dit à un adulte ». Nothing else changed; safety sentences untouched. The main query no longer appears in the first paragraph: an SEO point for the advisor, not a language problem. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -105,10 +119,10 @@ None. Fixed as given (cea28d9): the French site's line now carries «(ترجمت
 | Sources            | pass    | b063d062a15b3757 | sources-i       | 2026-12-11 |
 | Quality and safety | pass    | b063d062a15b3757 | safety-i        | 2026-12-11 |
 | Second safety      | pass    | b063d062a15b3757 | safety2-a       | 2026-12-11 |
-| Translator fr      |         |                  |                 |            |
-| Language fr        | pending |                  |                 |            |
 | Translator es      | written |                  | translator-es-8 | 2026-12-11 |
 | Language es        | pass    | cb8805f88259f572 | language-es-7   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
 | Language ar        | pass    | c02e54c27408e2c0 | language-ar-7   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
+| Language fr        | pass    | 8ce9150969d1e14e | language-fr-7   | 2026-12-11 |
 | Advisor            | pass    | b063d062a15b3757 | advisor         | 2026-12-11 |

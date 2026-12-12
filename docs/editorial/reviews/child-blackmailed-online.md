@@ -105,6 +105,21 @@ Optional: "صورة تُظهر فتيَين أو فتاتَين" narrows "a same
 
 None. Fixed as given (501b7bd): the NCMEC quote now carries «(ترجمتنا)», and the table reads «دون أن تنبّهوا ذلك الشخص». The same-sex wording stays the house form, as noted. Nothing else changed.
 
+### Language fr (language-fr-7, round 1)
+
+Fail, on fr Text 15f63ead28e22be9. Sensitive: every safety sentence compared word by word with the English.
+
+1. Description: the threat to share is gone. Source: "Someone threatens to share a picture of your child unless they pay or send more." Now: « Un maître chanteur exige de l'argent ou d'autres photos de votre enfant. » It reads as a demand only, and a parent whose child is threatened with exposure may not recognise the case. Replace the whole description with (158 characters): « On menace de diffuser une photo de votre enfant s'il ne paie pas ou n'en envoie pas d'autres. Restez avec lui, ne payez plus, gardez les preuves, pas l'image. »
+2. Translated quote, step 3: « Payer ou faire ce qu'il demande « arrête rarement le chantage », indique le National Center for Missing & Exploited Children (NCMEC) » puts our French translation of NCMEC's English ("rarely stops the blackmail") in quotation marks as if it were NCMEC's words. NCMEC has no French page. Drop the quotation marks and keep the attribution: « Payer ou faire ce qu'il demande arrête rarement le chantage, indique le National Center for Missing & Exploited Children (NCMEC), le centre américain pour les enfants disparus et exploités.[^1] »
+
+Checked and fine. Order: stay, « Rien de tout ça n'est ta faute », « Comment tu te sens, là, maintenant ? Est-ce que tu penses à te tuer ? », help today and stay with them, and only then « Arrêtez de payer, et n'envoyez plus rien » and « La NCA conseille de ne plus rien payer ». Step 5 keeps the phone with the child and « n'ouvrez aucune photo ». Step 6, the picture sentence: never screenshot, copy, forward or show the school, real or AI-made, « même pour la signaler », « La conserver ou l'envoyer est illégal », the Report Remove exception with « vous n'y touchez jamais » (« un service britannique » is a fair gloss of the UK-only service described below). Table: stranger vs someone known, « Bloquez, n'effacez pas », « Pas encore […] Demandez d'abord à la police ou à un service de protection de l'enfance », « N'affrontez pas cette personne ni sa famille », « sans la prévenir ». « Ne téléchargez jamais la photo, et ne demandez à personne de vous l'envoyer ». Unsafe-to-tell route names a doctor, a teacher, a child-protection service and Find A Helpline. Both help-wording sentences word for word, in order, under « Quand demander de l'aide »; anchor #quand-demander-de-laide matches the heading's slug. Course link text « Élever des enfants dans un monde numérique », sign-in kept. Facts: 15, 18, 30 minutes, 11 to 17, footnotes 1-7 in the same places with the same targets. sourceHash 53569c0897a402d2 = source, status machine, title 55, French spacing with U+00A0 throughout.
+
+Optional: title drops "now" (« que faire maintenant » would pass 60 characters; fine as is). « une photo avec une personne du même sexe » could be « une photo qui révèle une relation avec une personne du même sexe », closer to what the source means.
+
+### Language fr (language-fr-7, round 2)
+
+Checked the diff (adfac02): description now « On menace de diffuser une photo de votre enfant s'il ne paie pas ou n'en envoie pas d'autres. Restez avec lui, ne payez plus, gardez les preuves, pas l'image. » (158), the threat explicit; step 3 now « arrête rarement le chantage, indique le […] NCMEC », no quotation marks, attribution kept; optional « une photo qui révèle une relation avec une personne du même sexe » taken. Nothing else changed; sourceHash, status, title 55 checked again. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -117,4 +132,6 @@ None. Fixed as given (501b7bd): the NCMEC quote now carries «(ترجمتنا)»
 | Language es        | pass    | d0cdac5bef503e17 | language-es-7   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
 | Language ar        | pass    | 4ded55ee743c7a50 | language-ar-7   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
+| Language fr        | pass    | cd7ac69824eb1427 | language-fr-7   | 2026-12-11 |
 | Advisor            | pass    | 877a77335b384505 | advisor         | 2026-12-11 |

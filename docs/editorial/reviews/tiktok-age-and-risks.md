@@ -89,6 +89,20 @@ Checked and fine otherwise. Safety: a feed full of sad, frightening or extreme v
 
 None. Fixed as given (ac1a8a6): «فليأتِ طفلكم إليكم، ولا يخسر أحدٌ التطبيق بسبب ذلك»; «كما راجعناها في صفحته في 11 ديسمبر 2026»; the first paragraph and the description now read «لا نقلق كثيرًا من … بل مما …» (description 144 characters). Nothing else changed.
 
+### Language fr (language-fr-7, round 1)
+
+Fail, on fr Text e374b8522c897ae2. Sensitive: every safety sentence compared word by word with the English.
+
+1. Wrong subject in a safety sentence: « Si un inconnu envoie des messages à votre ado ou lui offre des cadeaux en LIVE, il vient vous voir, et personne ne perd l'appli pour autant. » In French « il » takes « un inconnu » as its subject: it reads as "the stranger comes to see you". The source means the teen comes to you. Write: « Si un inconnu envoie des messages à votre ado ou lui offre des cadeaux en LIVE, votre ado vient vous en parler, et personne ne perd l'appli pour autant. »
+
+Checked and fine. « c'est une raison d'en parler, avec douceur, aujourd'hui »; self-harm or suicide in the feed: « demandez d'abord à votre ado comment il va, avec des mots simples », then « Quand demander de l'aide », before any reset. Doctor line complete (weeks, friends, can't stop). « Si votre ado parle de mourir, agissez aujourd'hui. Restez avec lui et demandez-lui directement : « Est-ce que tu penses à te tuer ? » », then both help-wording sentences word for word, in order. Activity: « pas un défi ni une cascade ». Duan study: no method, both directions, and « même si l'inquiétude, la tristesse et les problèmes de comportement restaient plus fréquents ». TikTok's French names: Connexion Famille, Mode restreint, « Pour toi », « Pas intéressé(e) ». Course link « Élever des enfants dans un monde numérique ». Facts: 13, 13 to 15, 16 and 17, 60 minutes, 21 h and 22 h, 14, 2018, 16, October 2026, February 2026, 11 December 2026, 10 048, three years from 2022, southern China, 20 minutes, 11 and up, footnotes 1-6 unchanged; no quotation marks around translated EU or TikTok text. sourceHash 097c57274dbe3b87 = source, status machine, title 54, description 160, U+00A0 throughout.
+
+Optional: « ses limites de temps se contournent facilement » for "easy to dismiss": « sont faciles à ignorer » is closer.
+
+### Language fr (language-fr-7, round 2)
+
+Checked the diff (3ae9444): « Si un inconnu envoie des messages à votre ado ou lui offre des cadeaux en LIVE, votre ado vient vous en parler, et personne ne perd l'appli pour autant. » The subject is now the teen. Optional « sont faciles à ignorer » taken. Nothing else changed. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -101,4 +115,6 @@ None. Fixed as given (ac1a8a6): «فليأتِ طفلكم إليكم، ولا ي
 | Language es        | pass    | 3cf499ed62e2d648 | language-es-2     | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-7   | 2026-12-11 |
 | Language ar        | pass    | c38ba7c8934c2f7e | language-ar-7     | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-7   | 2026-12-11 |
+| Language fr        | pass    | 02f591db6627065a | language-fr-7     | 2026-12-11 |
 | Advisor            | pass    | 0d50878fa9c18331 | advisor           | 2026-12-11 |

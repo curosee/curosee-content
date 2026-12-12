@@ -71,6 +71,14 @@ None.
 
 Checked and fine. Not sensitive; the source has no help wording and no safety step beyond "Never in bed" («ولا في السرير أبدًا») and the phone in another room, both kept. Facts: Saturday 9 a.m., 8 years, forty minutes, the four table rows (20 minutes, twenty or more, under a minute), 2025, Griffith University, 71 studies, 98,299 young people and adults, attention and self-control (with the definition), both moderate and the same in young people and adults, mental health weaker with stress and anxiety strongest, no link with body image or self-esteem, one-off surveys mostly from Asia, direction unknown, stronger for hard-to-stop swiping than for minutes; under 13, Family Center under Time management, resets every morning, stops for the day, April 2026, Europe, zero; under 6; half an hour. Footnotes 1 to 4 and the 4 links unchanged. Course link text «هاتفك ليس من يتحكم بك» is the course's ar title. sourceHash 9b187b2b0eccf0ef is the source's; status machine; title 39 characters, description 156. Arabic punctuation, Western digits, plural أنتم, no HTML.
 
+### Language fr (language-fr-7, round 1)
+
+Pass, on fr Text 265d8dea3dbf8e77.
+
+Checked and fine. Research: 2025, Griffith University, 71 studies, 98 299 people, moderate links with attention and self-control, weaker with mental health, strongest with stress and anxiety, none with body image or self-esteem; one-off surveys mostly from Asia, direction unknown, hard-to-stop swiping over minutes. YouTube: under 13, supervised account, « Centre pour la famille », « Gestion du temps », daily reset each morning (Google FR, support.google.com/youtube/answer/13877231?hl=fr), April 2026, zero in Europe. « Jamais au lit. » Course link « Votre téléphone n'est pas votre patron ». Table: every cell matches. Facts: 8, 9 h, forty minutes, 20 minutes, under a minute, 6, half an hour, footnotes 1-4 unchanged. No quoted third-party text. sourceHash 9b187b2b0eccf0ef = source, status machine, title 59, description 160, U+00A0 throughout.
+
+Optional: description « Fixez-lui une fin. » is unclear (to whom?): « Prévoyez une fin. » « Plus d'usage des vidéos courtes était lié » reads translated: « Un usage plus important des vidéos courtes était associé ».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -82,4 +90,6 @@ Checked and fine. Not sensitive; the source has no help wording and no safety st
 | Language es        | pass    | f7281589b66aaa71 | language-es-7   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
 | Language ar        | pass    | e006b2e93ef0c80c | language-ar-7   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
+| Language fr        | pass    | 265d8dea3dbf8e77 | language-fr-7   | 2026-12-11 |
 | Advisor            | pass    | d1a1e15ce409b7d0 | advisor         | 2026-12-11 |
