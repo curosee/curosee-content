@@ -117,6 +117,7 @@ Optional: the description drops "depends on the study": « Le portable interdit 
 - Optional: "Grades moved little" → «نمره‌ها تغییر چندانی نکردند» (now «نمره‌ها کمی تغییر کردند»).
 - Optional: England limits "so no cause" → «پس علت را نشان نمی‌دهد» (now «پس نشانی از علت نیست»).
 - Optional: "Its first module is free." → «ماژول اول آن رایگان است», as the course page says («ماژول»), instead of «بخش اول».
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: footnotes: dates, access notes and glosses in Arabic.
 
 ## Verdicts
 
