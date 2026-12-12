@@ -119,6 +119,8 @@ Pass. "Nada de fuego, cocina encendida, horno ni cuchillos afilados" keeps every
 
 - Fixed: «پاپ‌کورن» in the choking list; the question is now the house form «داری به خودکشی فکر می‌کنی؟», still direct and naming suicide; optional notes applied (title «استراحت کودک از صفحه‌نمایش ...», 56 characters; «بازتنظیم مغز»). The diff touches nothing else. None.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: link text "reto familiar de descanso de pantallas" and "Nuestra semana sin pantallas".
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
