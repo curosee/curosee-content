@@ -122,6 +122,13 @@ Optional, not a fail:
 - "Si tu madre o tu padre pasa mucho tiempo muy triste, con miedo o sin parecer el de siempre": "el de siempre" is masculine after "tu madre o tu padre". Suggest: "... con miedo o sin parecer la misma persona de siempre".
 - "haz un plan con ellos en el plan familiar de medios" repeats "plan". Suggest: "hagan juntos un plan con el [plan familiar de medios](/tools/media-plan)", or keep.
 
+### Language fr (language-fr-12, round 1)
+
+- None.
+- Checked and fine. Written to the teen in tu throughout, as the source is; the danger sentence put in tu under the coordinator's ruling and otherwise word for word: « Si quelqu'un est en danger immédiat, appelle tout de suite le numéro d'urgence local. Cherche une ligne d'écoute gratuite sur [Find A Helpline](https://findahelpline.com). S'il n'y en a pas pour ton pays, adresse-toi à un médecin, à un hôpital ou à un adulte de confiance. » The self-harm sentence: « parles-en aujourd'hui à un adulte de confiance », then the house question « Est-ce que tu penses à te tuer ? », « tu peux y répondre honnêtement », « Si le premier adulte ne t'écoute pas, parles-en à un autre ». The neglect and fear list complete (nobody makes sure you eat, « sans adulte pendant longtemps », hurts or frightens, a grown-up who drinks or shouts), « aujourd'hui », and the five adults including « un conseiller ou une infirmière scolaire ». A parent very sad, scared or not themselves for a long time: tell one of those adults. Don't take, hide, count or read the parent's phone.
+- Facts: 1 453 teens aged 13 to 17, « près de la moitié », « au moins de temps en temps », parents too; Croatia, 10 to 15, two years, 284 at the start, a link not proof. Offline 10 and 20 minutes, 11 to 17. Tool « Plan médias familial » (its fr page title), course « Des mots qui ouvrent des portes », first module free. Footnotes: dates and the survey line in French, titles kept. Title 58, description 160. French spacing and « » throughout.
+- Optional: the heading « Tu n'imagines pas les choses » sounds translated; « Tu ne te fais pas des idées ».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -134,4 +141,6 @@ Optional, not a fail:
 | Language ar        | pass    | aa8c4b7ad92fd3c9 | language-ar-11   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-13 | 2026-12-11 |
 | Language es        | pass    | 9bb6b3893fca3d81 | language-es-13   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-12 | 2026-12-11 |
+| Language fr        | pass    | d71614fe0b2eb1ee | language-fr-12   | 2026-12-11 |
 | Advisor            | pass    | 52f31b2e80ca33a6 | advisor          | 2026-12-11 |

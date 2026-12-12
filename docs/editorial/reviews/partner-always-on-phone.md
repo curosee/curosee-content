@@ -121,6 +121,18 @@ Optional: «busca ayuda hoy y no la dejes sola» («la» follows the grammatical
 
 Both sentences are in word for word (44b9255): «o les ha hecho lo mismo a los niños; si lee tus mensajes…» and «usa otro que no pueda ver, como el de una amistad, para leer esto y llamar a una línea de ayuda.[^1]», footnote marker kept. Nothing else changed; sourceHash current. Pass.
 
+### Language fr (language-fr-12, round 1)
+
+- SAFETY, fail: « Si votre conjoint regarde votre téléphone, lisez cette page et appelez une ligne d'écoute depuis un téléphone auquel il ou elle n'a pas accès, par exemple celui d'un ami.[^1] » The source ("read this, and call a helpline, on one they can't see, such as a friend's") puts both the reading and the call on the safe phone: that was Second safety's round 1 SAFETY fix. In French « depuis un téléphone… » attaches only to « appelez », so a reader may read this page on the watched phone, the very trace the article warns about. Write: « Si votre conjoint regarde votre téléphone, utilisez-en un auquel il ou elle n'a pas accès, par exemple celui d'un ami, pour lire cette page et pour appeler une ligne d'écoute.[^1] En cas d'urgence, appelez depuis n'importe quel téléphone. »
+- Checked and fine, every other domestic-abuse passage complete and in source order: « s'en est déjà pris à vous ou aux enfants par des coups, des violences ou des menaces » keeps hit, hurt and threatened, and the children; then messages read, whereabouts tracked, phone hidden or forbidden, kept from loved ones; « par peur de sa réaction »; « Ce n'est pas votre faute. N'abordez pas le sujet avec votre conjoint »; a device « auquel votre conjoint n'a pas accès », « celui d'un ami ou d'une bibliothèque »; « peuvent laisser des traces ». The controlling reader (« fouillé », « caché », « fait peur », « c'est à vous d'y mettre fin », médecin or ligne d'écoute) and the frightened one who looked (sent to the help section). If they shout or threaten: stop, never again, « mettez-vous à l'abri avec les enfants, loin de votre conjoint », emergency number if in danger, help section later. Partner talks of dying: « demandez de l'aide aujourd'hui et restez auprès de lui ou d'elle » (= don't leave them alone); afraid of them: keep away, emergency number. Help section: both help-wording sentences word for word; the NHS list (hurts or threatens, messages, whereabouts, kept from family or friends, frightens) plus phone hidden or forbidden; « Ne l'affrontez pas, et ne lui dites pas que vous demandez de l'aide ou que vous pensez à partir. Préparez cela avec une ligne d'écoute »; the children; « Vous n'avez pas à attendre une urgence ».
+- Facts: 173 couples over two weeks, men and women alike, 52 studies (most asked once), Southampton 196 mostly women, boredom over revenge, 141 couples with a ten-month-old, the mother's good news. Course link « Des mots qui ouvrent des portes », first module free. Anchors #quand-demander-de-laide match the heading. Footnotes: Queensland « Australie » and NHS « le service de santé britannique » glossed in French, titles kept. Title 55, seo.title 55, description 160. French spacing and « » throughout; the partner is addressed in tu inside the quoted invitation, the reader in vous.
+- Optional: « **Comptez d'abord les vôtres.** » has no noun to refer to; « **Comptez d'abord vos propres gestes.** »
+- Optional: « cache ou vous interdit votre téléphone » joins two constructions; the help section's own wording reads better: « cache votre téléphone ou vous l'interdit ».
+
+### Language fr (language-fr-12, round 2)
+
+- None. The SAFETY fix is in word for word: « utilisez-en un auquel il ou elle n'a pas accès, par exemple celui d'un ami, pour lire cette page et pour appeler une ligne d'écoute.[^1] », with « En cas d'urgence, appelez depuis n'importe quel téléphone » kept. Both optionals taken (« vos propres gestes », « cache votre téléphone ou vous l'interdit »). The diff (2455282) touches nothing else. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -133,4 +145,6 @@ Both sentences are in word for word (44b9255): «o les ha hecho lo mismo a los n
 | Language ar        | pass    | 8c058ff919cc3b95 | language-ar-10   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |
 | Language es        | pass    | 2497e7c864b28f07 | language-es-12   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-12 | 2026-12-11 |
+| Language fr        | pass    | 9f7ad24ec84b91d7 | language-fr-12   | 2026-12-11 |
 | Advisor            | pass    | aee5a304c68198ab | advisor          | 2026-12-11 |

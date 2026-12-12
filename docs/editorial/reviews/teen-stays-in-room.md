@@ -145,6 +145,13 @@ Optional, not a fail:
 - "bajón" now appears twice in one sentence (the gloss and "un bajón en los estudios"). Suggest: "una caída en los estudios".
 - Link text "pantallas, ansiedad y bajo ánimo": "ánimo bajo" is the more usual order.
 
+### Language fr (language-fr-12, round 1)
+
+- None.
+- Checked and fine. « Consultez rapidement un médecin » keeps "See a doctor soon"; « s'il n'est pas sorti de la maison ou n'est pas allé à l'école depuis des semaines » keeps both; « Consultez plus tôt encore si c'est grave ou si cela s'aggrave ». The table's "Get help today" column complete (s'évanouit, refuse de manger ou de boire; a soudain peur de son téléphone; parle de se faire du mal ou de ne plus vouloir vivre), the two-weeks column complete, and « il est temps d'en parler avec votre ado et de consulter un médecin ». The scared-of-the-phone paragraph has every rule: not their fault, never punish, together tonight rather than taking it, no picture opened, never screenshot, copy, send on or show the school, real or AI-made, even to report it, keep the messages, don't contact the person even if you know them, police or child protection. Both help-wording sentences word for word, then « demandez-lui directement : « Est-ce que tu penses à te tuer ? » Poser la question ne lui met pas l'idée en tête. »
+- Facts: 13 h, 15 ans, HAS « déprime » (its own French word), 2 675 Chinese teens about 14 for a year, low to moderate vs high, one country and a link. Offline 5 minutes, a week, 12 to 18, two minutes. Pocket aid « Le lien d'abord », course « Des mots qui ouvrent des portes ». Footnotes: dates, « consulté le » and the gloss « gouvernement australien » in French, titles kept. Title 59, description 160. French spacing throughout.
+- Optional: « une porte fermée est parfois rare » is awkward for "may be rare": « une porte fermée peut être rare ».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -153,10 +160,10 @@ Optional, not a fail:
 | Sources            | pass    | 6151d1b0f7e396bb | sources-n        | 2026-12-11 |
 | Quality and safety | pass    | 6151d1b0f7e396bb | safety-n         | 2026-12-11 |
 | Second safety      | pass    | 6151d1b0f7e396bb | safety2-a        | 2026-12-11 |
-| Translator fr      |         |                  |                  |            |
-| Language fr        | pending |                  |                  |            |
 | Translator ar      | written |                  | translator-ar-12 | 2026-12-11 |
 | Language ar        | pass    | 570721b9b86e482a | language-ar-11   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-13 | 2026-12-11 |
 | Language es        | pass    | 553d98bc335cf09f | language-es-13   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-12 | 2026-12-11 |
+| Language fr        | pass    | 24ba420f72c36842 | language-fr-12   | 2026-12-11 |
 | Advisor            | pass    | 6151d1b0f7e396bb | advisor          | 2026-12-11 |
