@@ -79,6 +79,12 @@ Optional:
 - «y los padres y las parejas también pueden tener depresión»: «padres» can read as "parents". The source means fathers: «y también los padres, no solo las madres, y las parejas pueden tener depresión después de tener un bebé».
 - «matrona» is the Spain word; «tu matrona o partera» covers Latin America.
 
+### Language fr (language-fr-12, round 1)
+
+- None.
+- Checked and fine. Safety: the NHS signs of depression after a birth are given in indirect speech, without quotation marks (so no translated quote passes as the NHS's own words), and the list is complete: difficulty sleeping « même quand on a le temps de se reposer », « du mal à prendre plaisir à quoi que ce soit », « le sentiment d'être sans espoir ou de ne pas y arriver »; the timing (grossesse, peu après la naissance, jusqu'à un an plus tard); « les pères et les conjoints peuvent aussi faire une dépression ». « votre médecin, votre sage-femme ou la puéricultrice qui suit votre bébé »: promises no service and names no PMI inside an NHS sentence; « même si vous n'avez que certains d'entre eux ». « pensées suicidaires ou l'idée de vous faire du mal ou d'en faire à votre bébé, demandez de l'aide tout de suite ». Both help-wording sentences word for word, in order. Breaking point: « posez le bébé dans un endroit sûr, comme son lit, sortez de la pièce et appelez quelqu'un ».
+- Facts: 23 h 40, 21 h, 22 h 30, 23 h, 9 h du matin ou minuit; 177 adults (can't show which came first), 80 young Korean adults with insomnia, emotions ahead of reward; "revenge" bedtime procrastination given with the English term; « C'est donc notre avis, pas un résultat de recherche ». Links: pocket aid under its fr title « Surfer sur l'envie », course « Reprenez le contrôle de votre attention », first module free. Footnote 4 date in French, titles kept. Title 55, description 156. French spacing throughout. « scroller » / « le scroll » is everyday French for this reader and used consistently.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -90,4 +96,6 @@ Optional:
 | Language ar        | pass    | 3842a9387ad3e06a | language-ar-10   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |
 | Language es        | pass    | 72cb84e818cb2b1c | language-es-12   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-12 | 2026-12-11 |
+| Language fr        | pass    | 41af98875328d53a | language-fr-12   | 2026-12-11 |
 | Advisor            | pass    | f5169ffd5883db84 | advisor          | 2026-12-11 |

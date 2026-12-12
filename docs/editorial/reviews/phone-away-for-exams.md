@@ -98,6 +98,31 @@ Pass.
 
 Optional: footnote 4, «según el preprint de los autores de 2021»: «según la prepublicación (preprint) de los autores de 2021» is more Spanish.
 
+### Language fr (language-fr-12, round 1)
+
+- Register, fail (coordinator ruling 2): the source speaks to the student, and fr text addressed to a teen on origin/main uses tu (child-cyberbullied-what-to-do, « C'est toi, le jeune à qui cela arrive ? … parles-en aujourd'hui » ; middle-school-phone-rules, the contract « Si quelque chose te met mal à l'aise, parles-en à un adulte de confiance » ; my-parents-are-always-on-phones in this batch). This translation says vous to the student. Put every student-addressed sentence in tu; keep vous in « Si vous êtes le parent », the « Pour les parents » paragraph and the disclaimer. Exact corrections:
+  - description: « Inutile d'abandonner ton téléphone toute l'année. Décide sur papier quand tu le consultes, ce qui reste dessus et où il dort, puis protège ton sommeil. » (151 characters)
+  - opening: « … du bac ou de tes partiels. Le manuel de maths est ouvert, et le téléphone, « juste pour le groupe de la classe », t'a montré 40 minutes de vidéos. Inutile de l'abandonner pour l'année. Décide sur papier quand tu le consultes, ce qui reste dessus et où il dort. »
+  - table header « Le vôtre » → « Le tien ».
+  - step 1: « **Écris le plan toi-même.** Nous pensons qu'un plan que tu as fait tient mieux qu'un plan fait pour toi. »
+  - step 2: « **Donne une place au téléphone pendant les séances de révision.** » (rest unchanged).
+  - step 3: « **Mets les applis sociales de côté jusqu'à l'examen.** Déconnecte-toi, ou retire-les de l'écran d'accueil, pour qu'il faille quelques gestes de plus pour en ouvrir une. Contrairement à un compte supprimé, c'est facile à annuler en juillet. Un téléphone basique sans internet convient aussi, si c'est ton choix. »
+  - step 4: « **Préviens une personne.** À un ami : « … » À tes parents : « … » » (quotes unchanged).
+  - step 5: « **Protège ton sommeil pendant des semaines, pas une seule nuit.** » … « Pour garder le téléphone hors de ta chambre la nuit : [voici comment](/articles/phones-out-of-the-bedroom). »
+  - brain drain: « L'idée qu'un téléphone à proximité réduit ta capacité de réflexion, même éteint, … »
+  - « Quand le plan dérape »: « Tu auras des soirées comme celle du début. Compte-la comme une soirée, pas comme une saison ratée. Le lendemain matin, change la ligne qui ne convenait pas : … Notre [Défi pause écrans en famille](/tools/detox-challenge) te permet de cocher chaque jour où tu as tenu le plan. Pour des pauses de révision sans écran, essaie les [cartes Au lieu de faire défiler](/printables/micro-alternatives). »
+  - help, first paragraph: « Parles-en à un adulte de confiance, comme un parent, un enseignant, un conseiller ou une infirmière scolaire, ou un médecin, si tu dors mal depuis des semaines, si tu te sens abattu ou inquiet depuis plus de deux semaines, ou si tu te sens sans espoir. »
+  - help, the student's self-harm sentence: « Si tu penses à te faire du mal ou à ne plus vouloir vivre, parles-en aujourd'hui à un adulte de confiance. »
+  - The danger sentence may stay as is (word for word) or go into tu as in my-parents-are-always-on-phones (ruling 1): « Si quelqu'un est en danger immédiat, appelle tout de suite le numéro d'urgence local. Cherche une ligne d'écoute gratuite sur [Find A Helpline](https://findahelpline.com). S'il n'y en a pas pour ton pays, adresse-toi à un médecin, à un hôpital ou à un adulte de confiance. »
+  - The course title « Reprogrammez votre journée » stays (it is the site's title). « À essayer hors écran » can keep its plural vous (« Levez-vous… prenez le petit-déjeuner ensemble », « sortez ensemble »): it reads as the household.
+- Checked and fine, nothing lost in meaning: the Konkur gloss « le concours d'entrée à l'université en Iran » is accurate; 22 h 40, seven months, 40 minutes, 21 h, 22 h 30; 88 American students with sleep trackers, the month and week before, not the night before; Norway 7 798 students aged 16 to 19; « Ce sont deux liens, pas la preuve »; 2017, Switzerland 302, Canada 383, 2024 review of 56 studies and 7 093 people, working memory only; 15 to 19. Both help-wording sentences word for word; for parents « demandez de l'aide aujourd'hui et restez avec lui » and « Est-ce que tu penses à te tuer ? ». Tool and pocket-aid names as on the site, course « Reprogrammez votre journée ». Footnotes 3 and 4: the reader-visible parts in French, titles kept. Title 60. French spacing throughout.
+- Optional: « un conseiller ou une infirmière scolaire » adds the nurse to the source's "a school counsellor"; fine as a French equivalent (my-parents-are-always-on-phones has both), or « un conseiller scolaire ».
+- Optional: "finals" as « partiels » narrows to university mid-term exams; « examens de fin d'année » would cover both school and university, but the title is at 60 characters, so keep it if it doesn't fit.
+
+### Language fr (language-fr-12, round 2)
+
+- None. Every student-addressed sentence is now in tu, as listed in round 1 (description 151 characters, opening, « Le tien », steps 1-5, brain drain, « Quand le plan dérape », both student help sentences). The danger sentence is in tu under ruling 1 and otherwise word for word. Vous stays where it belongs: the parents' section, « Pour les parents », the disclaimer, the course title, the household offline activity, and « Vous pouvez me demander », which is said to the parents. The diff (56d7beb) changes only the person of address: no fact, link or footnote moved. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -111,4 +136,6 @@ Optional: footnote 4, «según el preprint de los autores de 2021»: «según la
 | Language ar        | pass    | de827201007f2ee2 | language-ar-11   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |
 | Language es        | pass    | c86322db2bdeeb9b | language-es-12   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-12 | 2026-12-11 |
+| Language fr        | pass    | d27285b4f9946e5e | language-fr-12   | 2026-12-11 |
 | Advisor            | pass    | 7ba5a1afde19acf4 | advisor          | 2026-12-11 |
