@@ -138,6 +138,8 @@ Editor ar, round 2 (2026-12-12), editor-ar-r2: "الشيء نفسه" to "كلا�
 
 Editor es, round 2 (2026-12-12), editor-es-r2: carried over 66082b19: "dijo lo mismo.[^1]" to "dijo algo parecido.[^2]" and the new footnote 2 (the Santé publique France PDF, p. 34); sourceHash refreshed.
 
+Editor fa, round 2 (2026-12-12), editor-fa-r2: "said something similar" was already matched («حرفی نزدیک به همین زد»: reported speech, no quotation marks); the marker on that line is now [^2] and footnote 2 (the SPF PDF, «صفحهٔ ۳۴», glosses in Persian) is added; sourceHash refreshed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
