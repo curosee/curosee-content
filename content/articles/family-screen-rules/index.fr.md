@@ -67,10 +67,10 @@ Gardez la première réunion courte et légère. Vous pourrez toujours compléte
 
 1. **Partez de ce qui marche déjà** (2 minutes). Citez une bonne habitude d'écran que votre famille a déjà.
 2. **Passez les cinq questions en revue** (10 minutes). Chacun propose une règle, adultes compris. Un parent peut choisir « pas de téléphone pendant l'histoire du soir ».
-3. **Écrivez-le** (5 minutes), sur une feuille ou sur notre [accord familial vierge](/print/family-agreement-blank). Utilisez les mots de votre enfant. Les plus jeunes peuvent dessiner à côté de chaque règle.
+3. **Écrivez-le** (5 minutes), sur une feuille ou sur notre [Accord familial sur les écrans (vierge)](/print/family-agreement-blank). Utilisez les mots de votre enfant. Les plus jeunes peuvent dessiner à côté de chaque règle.
 4. **Signez et fixez une date de bilan** (3 minutes). Affichez le plan bien en vue et choisissez une date dans environ trois mois.
 
-Si vous préférez le remplir sur écran, notre [outil de plan média](/tools/media-plan) reprend les mêmes étapes. Pour organiser la semaine, essayez le [planificateur familial](/tools/family-scheduler).
+Si vous préférez le remplir sur écran, notre outil [Plan médias familial](/tools/media-plan) reprend les mêmes étapes. Pour organiser la semaine, essayez le [Planning familial du temps d'écran](/tools/family-scheduler).
 
 ## Comment faciliter la fin des écrans ?
 
@@ -105,7 +105,7 @@ Organisez une réunion de famille de 20 minutes avec du papier et des stylos, sa
 
 **Durée :** 20 minutes. **Âges :** dès 4 ans (les plus jeunes peuvent dessiner). **Matériel :** du papier et des stylos.
 
-Imprimez notre [accord familial vierge](/print/family-agreement-blank) pour y écrire vos règles, ou remplissez-le avec l'[outil de plan média](/tools/media-plan).
+Imprimez notre [Accord familial sur les écrans (vierge)](/print/family-agreement-blank) pour y écrire vos règles, ou remplissez-le avec l'outil [Plan médias familial](/tools/media-plan).
 
 ## Sources
 
