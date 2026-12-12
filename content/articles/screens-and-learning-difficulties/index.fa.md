@@ -120,14 +120,14 @@ legacy:
 
 ## منابع
 
-[^1]: NHS. Dyslexia in children. Page last reviewed 11 March 2026. https://www.nhs.uk/conditions/dyslexia-in-children/
+[^1]: NHS. Dyslexia in children. آخرین بازبینی صفحه: ۱۱ مارس ۲۰۲۶. https://www.nhs.uk/conditions/dyslexia-in-children/
 
-[^2]: NHS. ADHD in children and young people. Page last reviewed 19 March 2025. https://www.nhs.uk/conditions/adhd-children-teenagers/
+[^2]: NHS. ADHD in children and young people. آخرین بازبینی صفحه: ۱۹ مارس ۲۰۲۵. https://www.nhs.uk/conditions/adhd-children-teenagers/
 
-[^3]: NHS. What is autism? Page last reviewed 6 May 2026. https://www.nhs.uk/conditions/autism/what-is-autism/
+[^3]: NHS. What is autism? آخرین بازبینی صفحه: ۶ مهٔ ۲۰۲۶. https://www.nhs.uk/conditions/autism/what-is-autism/
 
-[^4]: American Academy of Pediatrics (2026). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
+[^4]: American Academy of Pediatrics (۲۰۲۶). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 
-[^5]: Ra CK, Cho J, Stone MD, et al. (2018). Association of digital media use with subsequent symptoms of attention-deficit/hyperactivity disorder among adolescents. JAMA, 320(3). https://doi.org/10.1001/jama.2018.8931
+[^5]: Ra CK, Cho J, Stone MD, et al. (۲۰۱۸). Association of digital media use with subsequent symptoms of attention-deficit/hyperactivity disorder among adolescents. JAMA, 320(3). https://doi.org/10.1001/jama.2018.8931
 
-[^6]: Madigan S, McArthur BA, Anhorn C, Eirich R, Christakis DA (2020). Associations between screen use and child language skills: a systematic review and meta-analysis. JAMA Pediatrics, 174(7). https://doi.org/10.1001/jamapediatrics.2020.0327
+[^6]: Madigan S, McArthur BA, Anhorn C, Eirich R, Christakis DA (۲۰۲۰). Associations between screen use and child language skills: a systematic review and meta-analysis. JAMA Pediatrics, 174(7). https://doi.org/10.1001/jamapediatrics.2020.0327
