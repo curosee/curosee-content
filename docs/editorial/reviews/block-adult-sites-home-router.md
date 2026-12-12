@@ -123,6 +123,7 @@ Optional:
 
 - The DNS addresses are in backticks, the source has plain text. Harmless (keeps them left-to-right); keep.
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: course link text = تنشئة البشر في عالم رقمي; footnotes: dates, access notes and glosses in Arabic.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: fail. [^2] keeps the English connective ", in": write «[^2]: Cloudflare. 1.1.1.1 for Families، ضمن Set up 1.1.1.1. https://developers.cloudflare.com/1.1.1.1/setup/#1111-for-families» (titles and URL unchanged). Everything else in the follow-up diff is right, including the course name «تنشئة البشر في عالم رقمي».
 
 ## Verdicts
 
@@ -133,7 +134,7 @@ Optional:
 | Quality and safety | pass                                        | 1ca93e6f7415b76a | safety-df       | 2026-12-11 |
 | Second safety      | pass                                        | 1ca93e6f7415b76a | safety2-d       | 2026-12-11 |
 | Translator ar      | translated (machine), round 1 fixes applied |                  | translator-ar-1 | 2026-12-11 |
-| Language ar        | pass                                        | b7295d28bb3d91d6 | language-ar-1   | 2026-12-11 |
+| Language ar        | fail                                        | 84ef575c49ee24e5 | language-ar-fA  | 2026-12-12 |
 | Translator es      | written                                     |                  | translator-es-6 | 2026-12-11 |
 | Language es        | pass                                        | 01120aad29ad6fbc | language-es-6   | 2026-12-11 |
 | Translator fr      | written                                     |                  | translator-fr-6 | 2026-12-11 |

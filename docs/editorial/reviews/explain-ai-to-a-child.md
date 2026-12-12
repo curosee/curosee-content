@@ -122,6 +122,7 @@ Checked the diff (8803117): only the three footnote lines changed, and they are 
 - Optional: «اما مثل آدم‌ها فکر نمی‌کنند و احساس ندارند» → «اما مثل آدم‌ها فکر نمی‌کنند و احساس نمی‌کنند» (UNICEF: "don't think or feel the way people do"; «احساس ندارند» says a little more). «سیزده سال» → «۱۳ سال», as elsewhere.
 - Round 2: fixed in 5eab4f1. «یا دستیار صوتی گوشی» is gone, and «احساس نمی‌کنند» (the optional one) is applied too. Nothing else changed. Pass.
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: footnotes: dates, access notes and glosses in Arabic.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
 ## Verdicts
 
@@ -131,7 +132,7 @@ Checked the diff (8803117): only the three footnote lines changed, and they are 
 | Sources            | pass    | eb0198044cff4be9 | sources-f       | 2026-12-11 |
 | Quality and safety | pass    | eb0198044cff4be9 | safety-f        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-9 | 2026-12-11 |
-| Language ar        | pass    | 8e9f1475d79928ad | language-ar-8   | 2026-12-11 |
+| Language ar        | pass    | 394e1ff5ac5f618d | language-ar-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |
 | Language es        | pass    | 48114c3b3e793076 | language-es-9   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-9 | 2026-12-11 |

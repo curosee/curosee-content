@@ -107,6 +107,7 @@ Checked the diff (999a981): both optional fixes applied as written (« vous pous
 
 - Fixed: the "Cooking" row now reads "کاملاً دور از اجاق، قابلمه و ماهیتابهٔ داغ و نوشیدنی‌های داغ". Optional notes also applied (step 1 rewritten, "سراشیبی ملایم"). The diff touches nothing else. None.
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: two UK panel quotes marked (ترجمتنا); course link text = لماذا طفلي ملتصق بتلك الشاشة؟; footnotes: dates, access notes and glosses in Arabic (page).
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
 ## Verdicts
 
@@ -117,7 +118,7 @@ Checked the diff (999a981): both optional fixes applied as written (« vous pous
 | Quality and safety | pass                                        | bb44f3eedf411b15 | safety-3a       | 2026-12-11 |
 | Second safety      | pass                                        | bb44f3eedf411b15 | safety2-a       | 2026-12-11 |
 | Translator ar      | translated (machine), round 1 fixes applied |                  | translator-ar-1 | 2026-12-11 |
-| Language ar        | pass                                        | 96325db491f4480a | language-ar-1   | 2026-12-11 |
+| Language ar        | pass                                        | ec828d4d29c9a953 | language-ar-fA  | 2026-12-12 |
 | Translator es      | written                                     |                  | translator-es-3 | 2026-12-11 |
 | Language es        | pass                                        | 91e63f39f5e31e95 | language-es-3   | 2026-12-11 |
 | Translator fr      | written                                     |                  | translator-fr-3 | 2026-12-11 |

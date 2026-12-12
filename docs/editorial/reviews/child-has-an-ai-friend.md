@@ -137,6 +137,7 @@ None blocking. Optional:
 - Six footnotes, reader-visible parts in Persian. Links and markers identical. Title 48, description 159, status machine. ی/ک, ZWNJ, digits, punctuation correct; Latin share 1.5% outside footnotes.
 - Optional: opening «وقتی نگران شوید که جای آدم‌ها را بگیرد، ...» can read as "when you worry that it replaces people". Plainer: «جای نگرانی وقتی است که جای آدم‌ها را بگیرد، پنهانی یا جنسی شود، یا چیزهایی را بشنود که فرزندتان به هیچ‌کس دیگری نمی‌گوید.» «ما برای بزرگسالان نگه می‌داشتیم» can read as "we used to": «پیشنهاد ما این است که برنامهٔ همدم ... فقط برای بزرگسالان بماند.» [^2] «Kurian N. (2024)» could read «(۲۰۲۴)».
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: conversation-starters link text = site title; footnotes: dates, access notes and glosses in Arabic.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
 ## Verdicts
 
@@ -147,7 +148,7 @@ None blocking. Optional:
 | Quality and safety | pass    | e9b028372cf046db | safety-f        | 2026-12-11 |
 | Second safety      | pass    | e9b028372cf046db | safety2-f       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
-| Language ar        | pass    | 3a136101bc82ced7 | language-ar-6   | 2026-12-11 |
+| Language ar        | pass    | 00204646b87fb196 | language-ar-fA  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
 | Language fr        | pass    | 7a57ba9dfbf52b53 | language-fr-8   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |

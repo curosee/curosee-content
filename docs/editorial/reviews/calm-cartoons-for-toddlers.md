@@ -99,6 +99,7 @@ Checked the diff (ab503c2): the three optional fixes applied as written (« Celu
 
 - Optional note applied: «آرام‌ترین برنامهٔ دنیا» است. The diff touches nothing else. None.
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: UK guidance quote marked (ترجمتنا); content-recommender link text = site title; footnotes: dates, access notes and glosses in Arabic (pages).
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
 ## Verdicts
 
@@ -110,7 +111,7 @@ Checked the diff (ab503c2): the three optional fixes applied as written (« Celu
 | Translator es      | written |                  | translator-es-3 | 2026-12-11 |
 | Language es        | pass    | 221a3dd3f665d5ff | language-es-3   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
-| Language ar        | pass    | 421617fa162b5f6e | language-ar-2   | 2026-12-11 |
+| Language ar        | pass    | e63c650431fd9e39 | language-ar-fA  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |
 | Language fr        | pass    | afc5b9b6e85b7c4f | language-fr-3   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |

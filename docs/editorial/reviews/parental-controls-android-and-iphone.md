@@ -114,6 +114,7 @@ Optional: none.
 
 Checked the diff (08ad5c4): « peut être défini depuis l'appareil d'un parent ou directement sur celui de votre enfant. », without guillemets, as written. Nothing else changed; sourceHash, status, title 57, description 157 and typography checked again. None.
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: Apple quote marked (ترجمتنا); footnotes: dates, access notes and glosses in Arabic.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
 ## Verdicts
 
@@ -125,7 +126,7 @@ Checked the diff (08ad5c4): « peut être défini depuis l'appareil d'un parent 
 | Translator es      | written |                  | translator-polish | 2026-12-11 |
 | Language es        | pass    | c96fde23e7a9b0bf | language-es-2     | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-6   | 2026-12-11 |
-| Language ar        | pass    | 8227da75b5afd362 | language-ar-5     | 2026-12-11 |
+| Language ar        | pass    | cd9ae68cda117627 | language-ar-fA    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-5   | 2026-12-11 |
 | Language fa        | pass    | 9ed8553c79725b17 | language-fa-5     | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-6   | 2026-12-11 |

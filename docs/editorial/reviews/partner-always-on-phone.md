@@ -144,6 +144,7 @@ Both sentences are in word for word (44b9255): «o les ha hecho lo mismo a los n
 
 - Both fixes from round 1 are in, word for word (974cf71): the children now go with hit, hurt and threatened; «برای تماس با محل کار، خانواده یا یک دوست». Nothing else changed. The optional opening wording stays as it was, which is fine.
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: SAFETY: read this and call a helpline both on a phone the partner cannot see.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
 ## Verdicts
 
@@ -154,7 +155,7 @@ Both sentences are in word for word (44b9255): «o les ha hecho lo mismo a los n
 | Quality and safety | pass    | aee5a304c68198ab | safety-6         | 2026-12-11 |
 | Second safety      | pass    | aee5a304c68198ab | safety-7         | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
-| Language ar        | pass    | 8c058ff919cc3b95 | language-ar-10   | 2026-12-11 |
+| Language ar        | pass    | c6507d6c4c30212c | language-ar-fA   | 2026-12-12 |
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |
 | Language es        | pass    | 2497e7c864b28f07 | language-es-12   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-12 | 2026-12-11 |

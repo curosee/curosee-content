@@ -148,6 +148,7 @@ Both required fixes are in, word for word: the description keeps «ningún estud
 - Optional: footnote 3 "(2026)" → «(۲۰۲۶)».
 - Round 2: fixed in 1f88290. The description now says «از برنامه‌ها استفاده می‌کردند», with «هیچ» kept, which is closer to the source (159 characters). The year in footnote 3 is now Persian digits. Nothing else changed. Pass.
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: footnotes: dates, access notes and glosses in Arabic.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
 ## Verdicts
 
@@ -157,7 +158,7 @@ Both required fixes are in, word for word: the description keeps «ningún estud
 | Sources            | pass    | 19bac7a11177b4c2 | sources-f        | 2026-12-11 |
 | Quality and safety | pass    | 19bac7a11177b4c2 | safety-f         | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-9  | 2026-12-11 |
-| Language ar        | pass    | 1017e1df06f6b82f | language-ar-8    | 2026-12-11 |
+| Language ar        | pass    | 60063ced566c618c | language-ar-fA   | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-9  | 2026-12-11 |
 | Language fr        | pass    | 055ea55622aa76a0 | language-fr-9    | 2026-12-11 |
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |

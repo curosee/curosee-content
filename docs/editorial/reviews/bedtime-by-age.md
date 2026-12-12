@@ -141,6 +141,7 @@ Pass. New title "¿A qué hora debe acostarse mi hijo? Horas de sueño y tabla" 
 
 - Optional notes applied: heading «از زنگ ساعت شروع کنید» (no anchor links to it), «پیشنهاد ما این است که ...» in both places, and the comma in «با وجود خواب کافی، در طول روز». The diff touches nothing else. None.
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: bedtime-chart-blank link text = site title.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
 ## Verdicts
 
@@ -152,7 +153,7 @@ Pass. New title "¿A qué hora debe acostarse mi hijo? Horas de sueño y tabla" 
 | Translator fr      | written |                  | translator-fr-4 | 2026-12-11 |
 | Language fr        | pass    | 80a55faccb904cd7 | language-fr-4   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
-| Language ar        | pass    | 9510b89365bcd22c | language-ar-3   | 2026-12-11 |
+| Language ar        | pass    | 035e2d7f3c7874ae | language-ar-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |
 | Language es        | pass    | fc8a0f625d2d7256 | language-es-4   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-3 | 2026-12-11 |

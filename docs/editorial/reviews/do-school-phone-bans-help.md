@@ -118,6 +118,7 @@ Optional: the description drops "depends on the study": « Le portable interdit 
 - Optional: England limits "so no cause" → «پس علت را نشان نمی‌دهد» (now «پس نشانی از علت نیست»).
 - Optional: "Its first module is free." → «ماژول اول آن رایگان است», as the course page says («ماژول»), instead of «بخش اول».
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: footnotes: dates, access notes and glosses in Arabic.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
 ## Verdicts
 
@@ -127,7 +128,7 @@ Optional: the description drops "depends on the study": « Le portable interdit 
 | Sources            | pass    | f2e80061ce50d06a | sources-k        | 2026-12-11 |
 | Quality and safety | pass    | f2e80061ce50d06a | safety-k         | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-9  | 2026-12-11 |
-| Language ar        | pass    | 22aac8c0002e9688 | language-ar-8    | 2026-12-11 |
+| Language ar        | pass    | ecd9a97bcbf58f92 | language-ar-fA   | 2026-12-12 |
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
 | Language es        | pass    | 984c55e7a91edcb4 | language-es-10   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |

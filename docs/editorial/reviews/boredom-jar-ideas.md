@@ -111,6 +111,7 @@ Optional:
 - Optional: «قوطی جای بلند می‌رود» → «قوطی را جایی بلند بگذارید».
 - Optional: "played longer with each toy" → «با هر کدام مدت طولانی‌تری … بازی کردند» (now «بیشتر», which can read as "more often").
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: activity finder link text = site title.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
 ## Verdicts
 
@@ -122,7 +123,7 @@ Optional:
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
 | Language fr        | pass    | 52a82bd8cce611dc | language-fr-10   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
-| Language ar        | pass    | 1094b26766ebeedd | language-ar-9    | 2026-12-11 |
+| Language ar        | pass    | be375ebc17e93fa9 | language-ar-fA   | 2026-12-12 |
 | Translator es      | written |                  | translator-es-11 | 2026-12-11 |
 | Language es        | pass    | 700fbd6f4841019f | language-es-11   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |

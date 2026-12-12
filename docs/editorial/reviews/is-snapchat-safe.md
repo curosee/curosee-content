@@ -120,6 +120,7 @@ Compared with `index.en.md`, and Snapchat's names with its Spanish help pages an
 
 - None. Fixed as written: six footnotes now Persian («بدون تاریخ»، «خوانده‌شده در ۱۱ دسامبر ۲۰۲۶»، «۱۰ نوامبر ۲۰۲۶»), description 155 characters with «چه کسی می‌تواند اضافه‌اش کند», «اینکه کجا هستی، فقط به ما در خانه مربوط است.». Optional notes applied: «استریک‌ها», «اگر به من بگویی، برنامه را از تو نمی‌گیرم.» (still the no-loss promise). Latin share 4.5%. Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: Snapchat quote marked (ترجمتنا); footnotes: dates, access notes and glosses in Arabic.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
 ## Verdicts
 
@@ -130,7 +131,7 @@ Compared with `index.en.md`, and Snapchat's names with its Spanish help pages an
 | Quality and safety | pass    | cf412c81baf69a9c | safety-bh       | 2026-12-11 |
 | Second safety      | pass    | cf412c81baf69a9c | safety2-d       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
-| Language ar        | pass    | a72f4bd108e0e729 | language-ar-5   | 2026-12-11 |
+| Language ar        | pass    | bf615777ef914c10 | language-ar-fA  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
 | Language fr        | pass    | 2d9144d7fa4259bf | language-fr-7   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |

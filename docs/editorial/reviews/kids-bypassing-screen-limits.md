@@ -124,6 +124,7 @@ Problems: None blocking. Optional:
 
 Checked the diff (f94d9fa): "son grand frère ou sa grande sœur", then "Le téléphone de l'aîné, 12 ans" (agrees with either), and "changez le code « Temps d'écran »" (Apple's label, U+00A0 inside the guillemets). Nothing else changed; sourceHash, status, title and typography checked again. None.
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: Google quote marked (ترجمتنا); footnotes: dates, access notes and glosses in Arabic.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
 ## Verdicts
 
@@ -135,7 +136,7 @@ Checked the diff (f94d9fa): "son grand frère ou sa grande sœur", then "Le tél
 | Translator es      | written |                  | translator-es-6 | 2026-12-11 |
 | Language es        | pass    | 2a7f5742d19908bb | language-es-6   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
-| Language ar        | pass    | 5fe9a9532ec50962 | language-ar-5   | 2026-12-11 |
+| Language ar        | pass    | 2606dd2e5b578bb6 | language-ar-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
 | Language fa        | pass    | 765c5dc54487a470 | language-fa-5   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
