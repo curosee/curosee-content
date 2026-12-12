@@ -128,6 +128,8 @@ Checked against origin/main (sourceHash b1adb31c5276f582 is the main source hash
 
 - None. [^2] fixed as written: «_F1000Research_، 14:448 (نسخهٔ ۲).», and the optional «(۲۰۲۵)» applied (624c95b); URL and title unchanged, nothing else changed. Printable link text «توافق‌نامهٔ رسانه‌ای خانواده» in the sentence is fine under the coordinator ruling (blank printable: «توافق‌نامهٔ رسانه‌ای خانواده (خالی)»). sourceHash b1adb31c5276f582 unchanged.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: blank agreement link text matches its fa printable title.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
