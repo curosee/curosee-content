@@ -125,6 +125,8 @@ Editor fr, round 2 (2026-12-12), editor-fr-r2: heading « Le jour où ça ne mar
 
 Editor ar, round 2 (2026-12-12), editor-ar-r2: heading "اليوم الذي تتعثّر فيه الأمور" to "حين يُخرَق العقد" (source: "When the contract gets broken"); sourceHash refreshed.
 
+Editor es, round 2 (2026-12-12), editor-es-r2: heading "El día que todo se tuerce" to "Cuando no se cumple el contrato", as the source's "When the contract gets broken"; sourceHash refreshed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
