@@ -113,6 +113,7 @@ Optional: none.
 ### Language fr (language-fr-6, round 2)
 
 Checked the diff (08ad5c4): « peut être défini depuis l'appareil d'un parent ou directement sur celui de votre enfant. », without guillemets, as written. Nothing else changed; sourceHash, status, title 57, description 157 and typography checked again. None.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: Apple quote marked (ترجمتنا); footnotes: dates, access notes and glosses in Arabic.
 
 ## Verdicts
 
