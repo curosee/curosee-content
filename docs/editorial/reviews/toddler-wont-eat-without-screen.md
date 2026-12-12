@@ -161,6 +161,8 @@ Checked the diff (8568fa5): title "Mon enfant ne mange pas sans écran : un repa
 
 - Fixed: "بدون غذا در تخت نوزادش بگذارید", as the source; "یا جای امن دیگری" is gone. Optional "مغزهای درسته (مثل پسته و بادام)" taken; the ruling stands (examples, every whole nut still excluded). The diff touches nothing else. Optional "غذاهای جدید" not taken; it stays optional. None.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: footnotes: years, publisher gloss (Government of Victoria, Australia) and 'and' in Persian.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
