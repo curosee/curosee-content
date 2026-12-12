@@ -33,7 +33,7 @@ draft: false
 
 «اول این، بعد آن» از نظر ما اشکالی ندارد، چون آن کارتون یا سریال از قبل در برنامهٔ روز بوده و قرار نیست بیشتر شود. چیزی که از آن پرهیز می‌کنیم نرخ تبدیل است: ده دقیقه برای هر کار، و حسابی از دقیقه‌های به‌دست‌آمده برای خرج کردن بعدی. اینکه چرا جایزه ممکن است نتیجهٔ عکس بدهد، در مقالهٔ ما دربارهٔ [جدول‌های تشویقی](/articles/reward-charts-that-work) آمده است.
 
-برای اینکه وقت ثابت را مکتوب کنید، پودمان اول و رایگان دورهٔ ما، [خانواده‌های هوشمند در استفاده از صفحه‌نمایش](/courses/screen-smart-families)، شما را قدم‌به‌قدم در نوشتن یک توافق‌نامهٔ خانوادگی دربارهٔ صفحه‌نمایش همراهی می‌کند.
+برای اینکه وقت ثابت را مکتوب کنید، ماژول اول و رایگان دورهٔ ما، [خانواده‌های هوشمند در استفاده از صفحه‌نمایش](/courses/screen-smart-families)، شما را قدم‌به‌قدم در نوشتن یک توافق‌نامهٔ خانوادگی دربارهٔ صفحه‌نمایش همراهی می‌کند.
 
 ## تشکر کنید و وقت صفحه‌نمایش را نگه دارید
 
@@ -51,6 +51,6 @@ draft: false
 2. همه یک اتاق را مرتب می‌کنند تا آهنگ تمام شود.
 3. به هیچ‌کس مزد داده نمی‌شود. برای آخرین چیزی که در جعبه می‌رود، همه هورا می‌کشند.
 
-[^1]: Tang L, Darlington G, Ma DWL, Haines J (2018). Mothers' and fathers' media parenting practices associated with young children's screen-time: a cross-sectional study. *BMC Obesity*, 5, 37. https://doi.org/10.1186/s40608-018-0214-4
+[^1]: Tang L, Darlington G, Ma DWL, Haines J (۲۰۱۸). Mothers' and fathers' media parenting practices associated with young children's screen-time: a cross-sectional study. *BMC Obesity*, 5, 37. https://doi.org/10.1186/s40608-018-0214-4
 
-[^2]: Nagata JM, Paul A, Yen F, et al. (2025). Associations between media parenting practices and early adolescent screen use. *Pediatric Research*, 97(1), 403-410. https://doi.org/10.1038/s41390-024-03243-y
+[^2]: Nagata JM, Paul A, Yen F, et al. (۲۰۲۵). Associations between media parenting practices and early adolescent screen use. *Pediatric Research*, 97(1), 403-410. https://doi.org/10.1038/s41390-024-03243-y
