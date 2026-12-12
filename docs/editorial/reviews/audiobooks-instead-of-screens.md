@@ -79,6 +79,17 @@ Quality and safety, round 2 (safety-m, 2026-12-11, Text d63624313a231fcb): openi
 - Optional: « il existe un peu de données » → « il existe quelques données ».
 - Optional: title « mieux que les écrans ? » says "better than"; the source asks "a good swap". « Livres audio, podcasts, conteuses : à la place des écrans ? » (59 characters).
 
+### Language ar (language-ar-10, round 1)
+
+None.
+
+Checked: the choking line (figures or cards out of reach of children under 3), "no magnet or button battery can come loose" and "get emergency help at once" are complete; WHO advice (speakers, avoid headphones where possible, below 60%, parental loudness limit) complete; trial numbers 314, 8 to 10, eight weeks, twice a week, "neither audiobook group" kept; the two AAP quotes are marked «(ترجمتنا)»; footnotes keep source titles in English, with dates and "Questions and answers", "Q&A portal", "updated" in Arabic. Link text «بطاقات أنشطة بعيدًا عن الشاشات: الجميع معًا» as ruled. Title 58 characters, description 131, sourceHash dfd0877fd355eda9 = source Hash, status machine.
+
+Optional (wording, not a fail):
+
+1. "only when a trained student _also_ went through the books": add «أيضًا»: «فلم يستفيدوا إلا حين راجع معهم طالب مدرَّب الكتبَ أيضًا عبر الإنترنت، فردًا لفرد، مرتين في الأسبوع.» (without it, a reader may think the tutoring replaced the audiobooks).
+2. The two AAP quotes use straight quotes ("ليس بديلًا مثاليًا"، "لم تُدرَس") where the rest of the ar set uses « »: «ليس بديلًا مثاليًا» (ترجمتنا)، «لم تُدرَس» (ترجمتنا).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -88,4 +99,6 @@ Quality and safety, round 2 (safety-m, 2026-12-11, Text d63624313a231fcb): openi
 | Quality and safety | pass    | d63624313a231fcb | safety-m         | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
 | Language fr        | pass    | ee28ec58425266cb | language-fr-11   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
+| Language ar        | pass    | 75abcb2a12bbdc03 | language-ar-10   | 2026-12-11 |
 | Advisor            | pass    | d63624313a231fcb | advisor          | 2026-12-11 |

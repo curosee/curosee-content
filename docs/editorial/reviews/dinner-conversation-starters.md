@@ -75,6 +75,18 @@ Quality and safety, round 2 (safety-l, 2026-12-11, Text e5b1d918a7c8af87): the s
 - Facts: Swedish survey, 703 14-year-olds and their parents, telling not checking up, « un lien, pas une preuve »; 24 questions, 8 rows by 3 ages, none lost; printable link texts are their fr titles (« Le bol à questions du dîner », « Cartes d'activités hors écran : tous ensemble »); footnote unchanged. Title 52 characters, description 160. French spacing throughout; the questions sound like a French family at table.
 - None to fix.
 
+### Language ar (language-ar-10, round 1)
+
+None.
+
+Checked: both help-wording sentences word for word and in order, after the "don't confront" paragraph (police, a child protection service or a helpline, all kept); the bullet's direct question is the house wording «هل تفكّر في قتل نفسك؟», with "leave the table with them now" («فاتركوا المائدة معه الآن») and "the same day, away from brothers and sisters" kept; the anchor `#متى-تطلبون-المساعدة` matches the github-slugger id of «## متى تطلبون المساعدة»; 703, 14 («في الرابعة عشرة»), the 24 questions in three columns and 8 rows, all five links and footnote 1 match the source; link text «بطاقات أنشطة بعيدًا عن الشاشات: الجميع معًا» as ruled, «بطاقة وعاء الأسئلة على العشاء» fits the card's title «وعاء الأسئلة على العشاء». The teenager question «ما الذي يخطئ فيه الكبار في فهم من هم في عمرك؟» is natural and keeps the meaning. Title 51 characters, description 148, sourceHash 8ff378ee733307a0 = source Hash, status machine, Western digits, Arabic punctuation.
+
+Optional (wording, not a fail):
+
+1. «لكن العشاء وقت مناسب للحكي.» → «لكن العشاء وقت مناسب للبوح.» («الحكي» is colloquial).
+2. «هذه صلة لا دليل» → «هذا ارتباط لا دليل» (the usual word for a correlation).
+3. «ما الذي سيضحك منه الناس في زماننا بعد 50 سنة؟» can be read as "people of our time". Clearer: «بعد 50 سنة، ما الذي سيضحك منه الناس حين يتذكّرون زماننا؟»
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -84,4 +96,6 @@ Quality and safety, round 2 (safety-l, 2026-12-11, Text e5b1d918a7c8af87): the s
 | Quality and safety | pass    | e5b1d918a7c8af87 | safety-l         | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
 | Language fr        | pass    | 4e02dbb9472bdb67 | language-fr-11   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
+| Language ar        | pass    | 738d0c6bf489a2b1 | language-ar-10   | 2026-12-11 |
 | Advisor            | pass    | e5b1d918a7c8af87 | advisor          | 2026-12-11 |
