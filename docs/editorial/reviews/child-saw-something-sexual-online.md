@@ -111,6 +111,21 @@ Optional: description drops "for their age" and "one thing": « dites quelques 
 
 Checked the diff (771347b): the added sentence is gone, the paragraph now reads « Votre première minute compte plus qu'une explication parfaite. » as in the source; « votre fils » kept, allowed (source neutral, nothing else in the scene changed). Optional points taken: description « dites des mots calmes adaptés à son âge, puis vérifiez » (156), « ça met mal à l'aise, alors on le dit à un adulte ». Nothing else changed; safety sentences untouched. The main query no longer appears in the first paragraph: an SEO point for the advisor, not a language problem. None.
 
+### Language fa (language-fa-7, round 1)
+
+- Table, 4 to 6, next time: «اگر دوباره پیش آمد، تبلت را برگردان و بیا صدایم کن.» «برگردان» also means "give it back" or "go back". Write, matching the opening scene: «اگر دوباره پیش آمد، تبلت را رو به پایین بگذار و بیا صدایم کن.»
+- Footnotes (house rule: reader-visible parts in Persian; titles stay in their language). Replace with:
+  - `[^1]: CEOP Education (آژانس ملی جرائم بریتانیا). What to do if your child has seen something inappropriate online. خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://www.ceopeducation.co.uk/parents/articles/what-to-do-if-your-child-has-seen-something-inappropriate-online/`
+  - `[^2]: Je protège mon enfant (دولت فرانسه). Pornographie : vos questions (به فرانسوی؛ پورنوگرافی: پرسش‌های شما). خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://www.jeprotegemonenfant.gouv.fr/pornographie/vos-questions/`
+  - `[^3]: Je protège mon enfant (دولت فرانسه). Je protège mon enfant de la pornographie (به فرانسوی). خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://jeprotegemonenfant.gouv.fr/pornographie`
+  - `[^4]: Canadian Centre for Child Protection (2025). Helping your child after exposure to pornography. خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://content.c3p.ca/pdfs/C3P_HelpingYourChildAfterExposureToPornography_en.pdf`
+  - `[^5]: CEOP Education (آژانس ملی جرائم بریتانیا). What to do if you come across child sexual abuse material. خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://www.ceopeducation.co.uk/parents/articles/what-to-do-if-you-come-across-child-sexual-abuse-material/`
+- Checked and fine: thank, nobody in trouble, one question (popped up or a person); the French site's "Like you, I find those pictures shocking" turned into indirect speech without quotation marks (fine under the translated-quotes rule); history left alone, no asking to show again; illegal streaming and game sites, a classmate's phone. A person showed or sent it: abuse or grooming («گرومینگ»), police or a child-protection service today, keep messages and account without opening any picture, don't confront even a relative, babysitter or older cousin, someone close to the family: a doctor or child-protection service, not only relatives or the school. A child's picture: «هرگز» no screenshot, copy, send or showing the school, real or AI-made, even to report; illegal; where and when, police; website address to the site and, in the UK, the IWF anonymously. Days after: tablet not taken to punish, kept as it is for the police, used only together; bedtime check-in. Canadian charity signs, doctor or child-protection service, same day if the child pushes another into sexual play. Secret game ends with telling even if told not to. Both help-wording sentences word for word, then «صریح از او بپرسید: «داری به خودکشی فکر می‌کنی؟»»; disclaimer. Facts: 4 to 10, six-year-old, 4 to 6 and 7 to 10, 10 minutes; five footnotes and three links unchanged; «کارت‌های جیبی «اول با هم باشیم»» matches content/pocket-aids/connection-first; «مودم خانه» matches that article's fa title. Saturday → «جمعه»: the weekend day, no fact changed. Frontmatter: sourceHash 57dab598f4baa6b4 matches, status machine, title 41, description 151. ی/ک, ZWNJ, digits, punctuation correct; Latin share 0.9%.
+
+### Language fa (language-fa-7, round 2)
+
+- None. Fixed as written: «تبلت را رو به پایین بگذار و بیا صدایم کن.»; five footnotes now Persian («آژانس ملی جرائم بریتانیا»، «دولت فرانسه»، «به فرانسوی»). Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -125,4 +140,6 @@ Checked the diff (771347b): the added sentence is gone, the paragraph now reads 
 | Language ar        | pass    | c02e54c27408e2c0 | language-ar-7   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
 | Language fr        | pass    | 8ce9150969d1e14e | language-fr-7   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-7 | 2026-12-11 |
+| Language fa        | pass    | 370f4d2af35c5e17 | language-fa-7   | 2026-12-11 |
 | Advisor            | pass    | b063d062a15b3757 | advisor         | 2026-12-11 |

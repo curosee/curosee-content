@@ -102,6 +102,24 @@ Compared with `index.en.md`, and Snapchat's names with its Spanish help pages an
 
 - Language es, round 2 (language-es-8): pass. My AI quote now Snapchat's Spanish «contenido sesgado, incorrecto, perjudicial o engañoso»; "Centro de Familia" in all 3 places, none of "Centro Familiar" left; nothing else changed.
 
+### Language fa (language-fa-7, round 1)
+
+- Footnotes (house rule: reader-visible parts in Persian; titles stay in their language; day-month dates with Persian digits). Replace the six footnotes with:
+  - `[^1]: Snap Inc. Privacy and safety for teens (بدون تاریخ). خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://values.snap.com/privacy/teens?lang=en-GB`
+  - `[^2]: Snapchat Support. How do I change my privacy settings on Snapchat? و What happened to Quick Add? خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://help.snapchat.com/hc/en-us/articles/7012343074580-How-do-I-change-my-privacy-settings-on-Snapchat, https://help.snapchat.com/hc/en-us/articles/34691800487316-What-happened-to-Quick-Add`
+  - `[^3]: Snapchat Support. When does Snapchat delete Snaps and Chats? خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://help.snapchat.com/hc/en-us/articles/7012334940948-When-does-Snapchat-delete-Snaps-and-Chats`
+  - `[^4]: Snapchat Support. What are Snapstreaks? خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://help.snapchat.com/hc/en-us/articles/7012394193684-What-are-Snapstreaks`
+  - `[^5]: Snapchat Support. What is My AI on Snapchat, and how do I use it? خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://help.snapchat.com/hc/en-us/articles/13266788358932-What-is-My-AI-on-Snapchat-and-how-do-I-use-it`
+  - `[^6]: Khaleej Times (۱۰ نوامبر ۲۰۲۶). Snapchat switches off friend suggestions for UK children amid online grooming fears. https://www.khaleejtimes.com/snapchat-switches-off-friend-suggestions-for-uk-children-amid-online-grooming-fears`
+- Description: «نقشه، اینکه چه کسی اضافه‌اش کند و My AI» reads "who should add them". Write (155 characters): "Snapchat در ۱۳ سالگی می‌تواند مناسب باشد، اگر با تاریخ تولد واقعی شروع شود. روز اول سه چیز را با هم تنظیم کنید: نقشه، چه کسی می‌تواند اضافه‌اش کند و My AI."
+- Table, Snap Map: «اینکه کجا هستی را فقط ما در خانه می‌دانیم.» states a fact ("only we know where you are"), not the rule "Where you are is for us at home". Write: «اینکه کجا هستی، فقط به ما در خانه مربوط است.»
+- Checked and fine: the sexual-image paragraph in source order: stay with the child, «این تقصیر تو نیست.», how they are coping, help today and stay with them, then no screenshot, copy, forward or showing the school, keep the chat, usernames, dates, threats, don't pay or send anything, police or a child-protection service. The promise «به خاطر گفتن، برنامه را از دست نمی‌دهی.» The adult sentence with «خودتان به آن فرد جواب ندهید و با او روبه‌رو نشوید، حتی اگر می‌دانید کیست.» Family Center only with the teen beside you; the list without an adult the child must be kept from. Both help-wording sentences word for word; disclaimer matches. Facts: 13, 13 to 17, 18, 11 December 2026, 72 hours, November 2026 UK only, Ofcom, 20 minutes, 12 and up; 14 footnote markers, six footnotes, five links and Find A Helpline unchanged; My AI's words given as reported speech without quotation marks (fine). Tool and printable links «برنامهٔ رسانه‌ای خانواده» and «کارت‌های شروع گفت‌وگو» match messages/fa.json and content/pocket-aids/conversation-starters. Frontmatter: sourceHash 5e634c27573cb703 matches, status machine, title 58 characters, description 159 (155 after the fix). ی/ک, ZWNJ, Persian digits, punctuation correct. Latin share 4.7% of the body without footnotes and URLs: under 5%, acceptable.
+- Optional: to lower the Latin share, «Streaks (استریک)» → «استریک‌ها». «به خاطر گفتن، برنامه را از دست نمی‌دهی.» → «اگر به من بگویی، برنامه را از تو نمی‌گیرم.»
+
+### Language fa (language-fa-7, round 2)
+
+- None. Fixed as written: six footnotes now Persian («بدون تاریخ»، «خوانده‌شده در ۱۱ دسامبر ۲۰۲۶»، «۱۰ نوامبر ۲۰۲۶»), description 155 characters with «چه کسی می‌تواند اضافه‌اش کند», «اینکه کجا هستی، فقط به ما در خانه مربوط است.». Optional notes applied: «استریک‌ها», «اگر به من بگویی، برنامه را از تو نمی‌گیرم.» (still the no-loss promise). Latin share 4.5%. Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -116,4 +134,6 @@ Compared with `index.en.md`, and Snapchat's names with its Spanish help pages an
 | Language fr        | pass    | 2d9144d7fa4259bf | language-fr-7   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |
 | Language es        | pass    | ec13c2a6912ed9f2 | language-es-8   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-7 | 2026-12-11 |
+| Language fa        | pass    | 837574144eda39b5 | language-fa-7   | 2026-12-11 |
 | Advisor            | pass    | cf412c81baf69a9c | advisor         | 2026-12-11 |

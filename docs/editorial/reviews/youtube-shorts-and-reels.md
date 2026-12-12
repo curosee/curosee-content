@@ -79,6 +79,20 @@ Checked and fine. Research: 2025, Griffith University, 71 studies, 98 299 people
 
 Optional: description « Fixez-lui une fin. » is unclear (to whom?): « Prévoyez une fin. » « Plus d'usage des vidéos courtes était lié » reads translated: « Un usage plus important des vidéos courtes était associé ».
 
+### Language fa (language-fa-7, round 1)
+
+- Footnotes (house rule: reader-visible parts in Persian; titles stay in their language). `[^1]` stays. Replace the others with:
+  - `[^2]: Dolan EW, PsyPost (۱۸ دسامبر ۲۰۲۵). Large meta-analysis links TikTok and Instagram Reels to poorer cognitive and mental health. https://www.psypost.org/large-meta-analysis-links-tiktok-and-instagram-reels-to-poorer-cognitive-and-mental-health/`
+  - `[^3]: YouTube Help. Parental controls and settings for supervised kid accounts on YouTube. خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://support.google.com/youtube/answer/13877231`
+  - `[^4]: YouTube Official Blog (۲۰ آوریل ۲۰۲۶). Helping families across Europe build healthy digital habits. https://blog.youtube/news-and-events/new-youtube-shorts-parental-controls-europe/`
+- «ما فید Shorts را خاموش می‌کنیم و به جایش ویدیوهای کامل انتخاب می‌کنیم» reads as what we do, not advice ("we would"). Write: «پیشنهاد ما این است که فید Shorts را خاموش کنید و به جایش ویدیوهای کامل انتخاب کنید.»
+- Checked and fine: «هرگز در رختخواب.»; phone in another room during homework or a family film; under 13 supervised account, Family Center, Time management, daily Shorts limit resets each morning, Europe can set zero (April 2026); under 6 link. Facts: 8-year-old, 9 a.m., forty minutes, the four table rows (20 minutes, twenty or more, under a minute), 2025, Griffith University, 71 studies, 98,299, moderate, same in young people and adults, stress and anxiety strongest, no link with body image or self-esteem, one-off surveys mostly from Asia, hard-to-stop swiping stronger than minutes; course link «گوشی شما رئیس شما نیست» matches course-names.md; four footnotes and four links unchanged. Saturday → «جمعه»: the weekend day for an Iranian reader, no fact changed. Frontmatter: sourceHash 9b187b2b0eccf0ef matches, status machine, title 46, description 152. ی/ک, ZWNJ, digits, punctuation correct; Latin share 3.0%.
+- Optional: «ورق زدن» for swiping; tiktok-age-and-risks uses «اسکرول کردن», which more parents say. «عادتِ نتوانستن به دست کشیدن» → «عادتی که دیگر نمی‌شود از آن دست کشید». «دفعهٔ بعد چه کار می‌کند» → «دفعهٔ بعد چه کار متفاوتی می‌کرد».
+
+### Language fa (language-fa-7, round 2)
+
+- None. Fixed as written: footnotes 2-4 now Persian, 1 unchanged; «پیشنهاد ما این است که فید Shorts را خاموش کنید و به جایش ویدیوهای کامل انتخاب کنید.» Optional notes applied: «اسکرول کردن» throughout (description 156), «عادتی که دیگر نمی‌شود از آن دست کشید», «چه کار متفاوتی می‌کرد». Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -92,4 +106,6 @@ Optional: description « Fixez-lui une fin. » is unclear (to whom?): « Pré
 | Language ar        | pass    | e006b2e93ef0c80c | language-ar-7   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
 | Language fr        | pass    | 265d8dea3dbf8e77 | language-fr-7   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-7 | 2026-12-11 |
+| Language fa        | pass    | 96d3f45bb8ad4b90 | language-fa-7   | 2026-12-11 |
 | Advisor            | pass    | d1a1e15ce409b7d0 | advisor         | 2026-12-11 |

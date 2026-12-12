@@ -16,13 +16,7 @@ articles:
   boredom-jar-ideas:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
-  child-blackmailed-online:
-    locales: [fa]
-    reason: due 2026-12-25
   child-has-an-ai-friend:
-    locales: [fa]
-    reason: due 2026-12-25
-  child-saw-something-sexual-online:
     locales: [fa]
     reason: due 2026-12-25
   dinner-conversation-starters:
@@ -53,9 +47,6 @@ articles:
     locales: [fa]
     reason: due 2026-12-25
   is-chatgpt-safe-for-kids:
-    locales: [fa]
-    reason: due 2026-12-25
-  is-snapchat-safe:
     locales: [fa]
     reason: due 2026-12-25
   my-parents-are-always-on-phones:
@@ -91,18 +82,9 @@ articles:
   ten-days-without-screens:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
-  tiktok-age-and-risks:
-    locales: [fa]
-    reason: due 2026-12-25
   travel-without-screens:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   uk-under-16-social-media-ban:
     locales: [es, fa]
-    reason: due 2026-12-25
-  whatsapp-age-and-class-groups:
-    locales: [fa]
-    reason: due 2026-12-25
-  youtube-shorts-and-reels:
-    locales: [fa]
     reason: due 2026-12-25
