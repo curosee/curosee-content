@@ -85,6 +85,18 @@ Fail, on the footnotes only. Safety compared in order: thank them, «No te has m
 
 Pass. Diff f33818a checked: footnotes 1-5 fixed (Footnotes now in Spanish as asked (consultado el 11 de diciembre de 2026, Spanish dates and bodies); titles still in English, links unchanged.); «secreto» (te hace sentir mal...) taken. No safety sentence touched.
 
+### Language ar (language-ar-7, round 1)
+
+1. Translated quote: "يمكنكم أن تشاركوه ردّ فعلكم، كما يقترح ذلك الموقع: "مثلك، أجد هذه الصور صادمة."[^2]" The words are attributed to the French government site, which wrote them in French, so the quotation marks present our translation as its wording. Correction: 'يمكنكم أن تشاركوه ردّ فعلكم، كما يقترح ذلك الموقع: "مثلك، أجد هذه الصور صادمة" (ترجمتنا).[^2]'
+
+Checked and fine. Safety: thank them, nobody is in trouble («أنت لست في مشكلة»), no guilt or punishment; ask in words, don't ask the child to show it again, don't go looking; find out how it got there. If a person showed or sent it: a possible sign of abuse or grooming, police or a child-protection service «اليوم», keep the messages and the account «دون فتح أي صورة», «لا تواجهوا الشخص، حتى لو كان أحد الأقارب، أو جليسة أطفال، أو ابن عم أكبر سنًا», and if close to the family a doctor or child-protection service «لا الأقارب أو المدرسة وحدهم» (the unsafe-to-tell route). A picture of a child: the full sentence (never screenshot, copy, send on or show the school, real or AI-made, even to report it; illegal), write down where and when, tell the police, report the address to the site and in the UK to the IWF anonymously. Don't take the tablet away to punish; keep it as it is for the police. A child pushing another into sexual play → help the same day. Both help-wording sentences word for word, then «اسألوه مباشرة: "هل تفكّر في قتل نفسك؟"». Facts: six-year-old, 4 to 6 and 7 to 10 (all three table rows), CEOP, the French site, the Canadian charity's signs, 10 minutes, 4 to 10; footnotes 1 to 5 and the 4 links unchanged; «بطاقات القرب أولًا» matches the printable's ar title. Script lines with a footnote (for example «هل ما زلت تفكّر في تلك الصور؟»[^1]) are words for the parent, not quotes, so they are fine. sourceHash 57dab598f4baa6b4 is the source's; status machine; title 53 characters, description 137. Arabic punctuation, Western digits, plural أنتم, no HTML.
+
+Optional: "على مواقع البث غير القانونية ومواقع الألعاب" → "على مواقع البث والألعاب غير القانونية" (the source's "illegal" covers both). Optional: "وهي لا تُظهر كيف يعامل الناس من يهتمّون بهم" → "وهي لا تُظهر كيف يعامل الناس الذين يحبّ بعضهم بعضًا أحدُهم الآخر" (closer to "people who care about each other").
+
+### Language ar (language-ar-7, round 2)
+
+None. Fixed as given (cea28d9): the French site's line now carries «(ترجمتنا)»; the optional wordings «على مواقع البث والألعاب غير القانونية» and «الناس الذين يحبّ بعضهم بعضًا أحدُهم الآخر» applied. Nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -97,4 +109,6 @@ Pass. Diff f33818a checked: footnotes 1-5 fixed (Footnotes now in Spanish as ask
 | Language fr        | pending |                  |                 |            |
 | Translator es      | written |                  | translator-es-8 | 2026-12-11 |
 | Language es        | pass    | cb8805f88259f572 | language-es-7   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
+| Language ar        | pass    | c02e54c27408e2c0 | language-ar-7   | 2026-12-11 |
 | Advisor            | pass    | b063d062a15b3757 | advisor         | 2026-12-11 |

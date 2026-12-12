@@ -94,6 +94,18 @@ Otherwise right. Safety compared in order: one sign proves nothing; promise firs
 
 Pass. Diff d129db3 checked: the blackmail bullet now links «[cuando alguien amenaza con difundir imágenes de tu hijo](/articles/child-blackmailed-online)», matching origin/main's en (en in the branch now equals origin/main; internal links match in order); sourceHash 9ad040934394fd15 = origin/main's source hash; footnotes 1-4 fixed (Footnotes now in Spanish as asked (consultado el 11 de diciembre de 2026, Spanish dates and bodies); titles still in English, links unchanged.); «los grabó» taken. No safety sentence touched.
 
+### Language ar (language-ar-7, round 1)
+
+Compared with origin/main's index.en.md (bodyHash 9ad040934394fd15, the translation's sourceHash; this branch's en still has the older link, so content:hash prints 5f2b99801156e9cd and a stale warning here is expected).
+
+1. Translated quote: 'وتكتب IWF: "الأطفال ليسوا مسؤولين عن الاعتداء الجنسي الذي يقع عليهم."' The IWF wrote in English ("Children are not responsible for their own sexual abuse"), so the quotation marks present our translation as its wording. Correction: 'وتكتب IWF: "الأطفال ليسوا مسؤولين عن الاعتداء الجنسي الذي يقع عليهم" (ترجمتنا).' (or drop the quotation marks: "وتؤكد IWF أن الأطفال ليسوا مسؤولين عن الاعتداء الجنسي الذي يقع عليهم.")
+
+Checked and fine. Safety: one sign proves nothing, a calm question tonight; promise safety first (no trouble, won't lose the phone, never their fault); look together with the child holding the phone, «لا تفتحوا الصور», the full picture sentence (never screenshot, copy, send on or show the school, real or AI-made, even to report it), write down names, usernames, dates; no spy apps. If someone asked for pictures, sent sexual messages or wants to meet: police or a child-protection service «اليوم»; «لا تراسلوا الشخص أبدًا، ولا تنبّهوه، ولا تواجهوه»، even a coach, teacher, relative or family friend; keep everything; a stranger → block, don't delete; someone known → «لا تحظروه قبل أن تسألوا الشرطة أو جهة حماية الطفل». Threats or pictures: «هذا ليس ذنبك», how they are coping, then «هل تفكّر في قتل نفسك؟», hurting themselves → help today and stay with them, then don't pay or send anything more, link text «حين يهدّد أحدٌ بنشر صور طفلكم» to /articles/child-blackmailed-online as on origin/main. Unsafe-to-tell route (family, home, honour → not only relatives, police or school; a doctor, a child-protection service or Find A Helpline). Angry child: stop for tonight «إلا إذا كان أحد قد طلب صورًا أو لقاءً: عندها تصرّفوا على أي حال». Both help-wording sentences word for word, in order. Facts: 11, 14, INHOPE stages and "a model, not a study", all five table rows, 512,980, 2025, 27%, at home, often the bedroom, about 11,000, 12 to 17, 11 countries, all but 2, Module 2, 15 minutes, 7 to 16; footnotes 1 to 4 and the 6 links unchanged; course «تنشئة البشر في عالم رقمي», sign-in said. Status machine; title 48 characters, description 142. Arabic punctuation, Western digits, plural أنتم, no HTML.
+
+### Language ar (language-ar-7, round 2)
+
+None. Fixed as given (1e8738d): the IWF quote now carries «(ترجمتنا)». Nothing else changed; sourceHash still 9ad040934394fd15 (origin/main's en).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -104,4 +116,6 @@ Pass. Diff d129db3 checked: the blackmail bullet now links «[cuando alguien ame
 | Second safety      | pass    | 3063ef44568489a2 | safety2-f       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-8 | 2026-12-11 |
 | Language es        | pass    | 05c95425313eab17 | language-es-7   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
+| Language ar        | pass    | 65b42a9904a07b9b | language-ar-7   | 2026-12-11 |
 | Advisor            | pass    | 3063ef44568489a2 | advisor         | 2026-12-11 |

@@ -20,13 +20,13 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   child-blackmailed-online:
-    locales: [fr, ar, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   child-has-an-ai-friend:
     locales: [fr, es, fa]
     reason: due 2026-12-25
   child-saw-something-sexual-online:
-    locales: [fr, ar, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   dinner-conversation-starters:
     locales: [fr, es, ar, fa]
@@ -95,7 +95,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   signs-of-online-grooming:
-    locales: [fr, ar, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   stop-scrolling-tired-parents:
     locales: [fr, es, ar, fa]
@@ -107,7 +107,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   tiktok-age-and-risks:
-    locales: [fr, ar, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   travel-without-screens:
     locales: [fr, es, ar, fa]
@@ -116,11 +116,11 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   whatsapp-age-and-class-groups:
-    locales: [es, ar, fa]
+    locales: [es, fa]
     reason: due 2026-12-25
   youtube-kids-or-youtube:
     locales: [fr, es, fa]
     reason: due 2026-12-25
   youtube-shorts-and-reels:
-    locales: [fr, ar, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25

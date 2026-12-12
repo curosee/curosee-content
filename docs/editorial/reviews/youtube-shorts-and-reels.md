@@ -65,6 +65,12 @@ Fail, on the footnotes only. Safety and facts compared: «Nunca en la cama», th
 
 Pass. Diff a3146ab checked: only footnotes 2-4 changed. Footnotes now in Spanish as asked (consultado el 11 de diciembre de 2026, Spanish dates and bodies); titles still in English, links unchanged. Optional description point not taken; fine.
 
+### Language ar (language-ar-7, round 1)
+
+None.
+
+Checked and fine. Not sensitive; the source has no help wording and no safety step beyond "Never in bed" («ولا في السرير أبدًا») and the phone in another room, both kept. Facts: Saturday 9 a.m., 8 years, forty minutes, the four table rows (20 minutes, twenty or more, under a minute), 2025, Griffith University, 71 studies, 98,299 young people and adults, attention and self-control (with the definition), both moderate and the same in young people and adults, mental health weaker with stress and anxiety strongest, no link with body image or self-esteem, one-off surveys mostly from Asia, direction unknown, stronger for hard-to-stop swiping than for minutes; under 13, Family Center under Time management, resets every morning, stops for the day, April 2026, Europe, zero; under 6; half an hour. Footnotes 1 to 4 and the 4 links unchanged. Course link text «هاتفك ليس من يتحكم بك» is the course's ar title. sourceHash 9b187b2b0eccf0ef is the source's; status machine; title 39 characters, description 156. Arabic punctuation, Western digits, plural أنتم, no HTML.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -74,4 +80,6 @@ Pass. Diff a3146ab checked: only footnotes 2-4 changed. Footnotes now in Spanish
 | Quality and safety | pass    | d1a1e15ce409b7d0 | safety-bh       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-8 | 2026-12-11 |
 | Language es        | pass    | f7281589b66aaa71 | language-es-7   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
+| Language ar        | pass    | e006b2e93ef0c80c | language-ar-7   | 2026-12-11 |
 | Advisor            | pass    | d1a1e15ce409b7d0 | advisor         | 2026-12-11 |

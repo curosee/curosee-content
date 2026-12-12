@@ -77,6 +77,18 @@ Left out: the Nguyen 2025 meta-analysis (owned by youtube-shorts-and-reels); law
 - Translator es, polish (2026-12-11): applied the language checker's three optional suggestions: "tienen que consentir sus padres o tutores", "La relación puede ir en los dos sentidos", activity step 3 "Todos lo bailan o lo cantan una vez".
 - Language es, polish re-check (language-es-2, 2026-12-11): Pass, on es Text 3cf499ed62e2d648. Checked only the three polish edits against the English: the 14-year consent age, the two-way caveat and the activity step keep their meaning; "sus padres o tutores" matches the Spanish law better than "un padre o una madre". Spanish correct.
 
+### Language ar (language-ar-7, round 1)
+
+1. SAFETY, the worst: "وإن راسل غريبٌ طفلكم أو عرض عليه هدايا في البث المباشر، فإنه يأتي إليكم، ولا يخسر أحدٌ التطبيق بسبب ذلك." The nearest subject of «فإنه» is «غريبٌ», so the sentence can read "the stranger comes to you". The source means your teen comes to you. Correction: "وإن راسل غريبٌ طفلكم أو عرض عليه هدايا في البث المباشر، فليأتِ طفلكم إليكم، ولا يخسر أحدٌ التطبيق بسبب ذلك."
+2. Fact: "وهي ادعاءات TikTok نفسه، تحقّقنا منها في 11 ديسمبر 2026." «تحقّقنا منها» says we verified the claims, while the source says they are TikTok's own claims and only the date we checked the page. Correction: "وهي ادعاءات TikTok نفسه، كما راجعناها في صفحته في 11 ديسمبر 2026."
+3. Language (fix with the above): first paragraph "ما يقلقنا أقل هو عدد الدقائق، وأكثر هو ما تتعلّم الخلاصة أن تعرضه عليه، والتمرير الذي صار يصعب إيقافه ليلًا." reads translated. Correction: "لا نقلق كثيرًا من عدد الدقائق، بل مما تتعلّم الخلاصة أن تعرضه عليه، ومن التمرير الذي صار يصعب إيقافه ليلًا." Same in the description: "ما يقلقنا أقل هو الدقائق، وأكثر هو ما تتعلّم الخلاصة أن تعرضه على طفلكم المراهق." → "لا نقلق كثيرًا من الدقائق، بل مما تتعلّم الخلاصة أن تعرضه على طفلكم المراهق." (description stays within 120-160).
+
+Checked and fine otherwise. Safety: a feed full of sad, frightening or extreme videos is a reason to talk "بلطف، اليوم"; self-harm or suicide in the feed: ask how they are first, in plain words, then read When to get help; the phone sleeps outside the bedroom; "If your teen talks about dying, act today. Stay with them and ask directly: «هل تفكّر في قتل نفسك؟»" (house form); the doctor line (weeks, friends, can't stop); both help-wording sentences word for word, in order. Facts: 12, 13 "or older where local law says so", 11 December 2026 (three times), every table cell (private by default, DMs 13-15 not available, 60 minutes, 9 pm and 10 pm, LIVE watch not host, Family Pairing lists), Spain 2018 law, 14, bill to 16 lapsed October 2026, February 2026 preliminary finding (scroll, autoplay, notifications, personalised recommendations; nights; easy-to-dismiss limits; not final), JAMA Pediatrics, 10,048, southern China, three years from 2022, self-reports, those who moved out not clearly higher for suicidal thoughts or self-harm, both directions, "a sign to notice, not a proven cause", 20 minutes, 11 and up. Footnotes 1 to 6 and the 6 links unchanged; course «تنشئة البشر في عالم رقمي». "Sunday afternoon" → «بعد ظهر يوم عطلة» is a fair adaptation. App labels with glosses are fine. sourceHash 097c57274dbe3b87 is the source's; status machine; title 38 characters, description 148. Arabic punctuation, Western digits, no HTML.
+
+### Language ar (language-ar-7, round 2)
+
+None. Fixed as given (ac1a8a6): «فليأتِ طفلكم إليكم، ولا يخسر أحدٌ التطبيق بسبب ذلك»; «كما راجعناها في صفحته في 11 ديسمبر 2026»; the first paragraph and the description now read «لا نقلق كثيرًا من … بل مما …» (description 144 characters). Nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -87,4 +99,6 @@ Left out: the Nguyen 2025 meta-analysis (owned by youtube-shorts-and-reels); law
 | Second safety      | pass    | 0d50878fa9c18331 | safety2-d         | 2026-12-11 |
 | Translator es      | written |                  | translator-polish | 2026-12-11 |
 | Language es        | pass    | 3cf499ed62e2d648 | language-es-2     | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-7   | 2026-12-11 |
+| Language ar        | pass    | c38ba7c8934c2f7e | language-ar-7     | 2026-12-11 |
 | Advisor            | pass    | 0d50878fa9c18331 | advisor           | 2026-12-11 |

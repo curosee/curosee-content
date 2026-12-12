@@ -93,6 +93,18 @@ Fail, on the footnotes only. Safety compared sentence by sentence, in order: «N
 
 Pass. Diff 3760103 checked: «antes de que amanezca» fixed; step 1 now «Siéntate con tu hijo y díselo en voz alta»; footnotes 1-7: Footnotes now in Spanish as asked (consultado el 11 de diciembre de 2026, Spanish dates and bodies); titles still in English, links unchanged. Anchor `#cuándo-pedir-ayuda` still matches the heading. No safety sentence touched.
 
+### Language ar (language-ar-7, round 1)
+
+1. Translated quote: "الدفع أو تنفيذ ما يطلبه "نادرًا ما يوقف الابتزاز"، كما يقول المركز الوطني الأمريكي للأطفال المفقودين والمستغَلّين (NCMEC).[^1]" NCMEC wrote in English ("Cooperating or paying rarely stops the blackmail"), so the quotation marks present our translation as its wording. Correction: 'الدفع أو تنفيذ ما يطلبه "نادرًا ما يوقف الابتزاز" (ترجمتنا)، كما يقول المركز الوطني الأمريكي للأطفال المفقودين والمستغَلّين (NCMEC).[^1]' (or drop the quotation marks and keep the sentence as reported speech).
+
+Checked and fine. The added clause in the first paragraph, «هذا ابتزاز إلكتروني، وله مخرج», is allowed: the source says "There is a way out", and naming it blackmail repeats the title; no new claim. Safety, in order: stay tonight, not their fault, "None of this is your fault" («لا شيء من هذا ذنبك»), how they are coping, then «هل تفكّر في قتل نفسك؟», yes or unsure → help today and stay with them; only then stop paying, send nothing, don't reply, bargain or threaten back; already paid or sent → still not their fault, pay nothing more; look together with the child holding the phone, «ولا تفتحوا أي صورة», the phone stays with the child; keep the chat and account, write down usernames, profile links, dates, threats, payment details; the full picture sentence (never screenshot, copy, send on or show the school, real or AI-made, even to report it; illegal), then the Report Remove exception with «ولا تتعاملون معها أنتم أبدًا»; never download or ask anyone to send it. Table: stranger → block once written down, block don't delete; someone known → «ليس بعد», ask the police or child protection first, tell them today, «لا تواجهوا الشخص ولا عائلته», keep the child away without warning the person. Unsafe-to-tell route: honour, a same-sex picture, the person at home → a doctor, a teacher, a child-protection service, or Find A Helpline. Both help-wording sentences word for word, in order. The anchor `#متى-تطلبون-المساعدة` matches the github-slugger id of «## متى تطلبون المساعدة». Facts: past midnight, 15, by morning, UK NCA under 18 = child sexual abuse, Take It Down under-18s anywhere, fingerprint only, anonymous, not encrypted chats, may not remove what is up; Report Remove UK under-18s, IWF checks, Childline account, age check, counsellor; 30 minutes, 11 to 17; footnotes 1 to 7 and the 6 links unchanged; course «تنشئة البشر في عالم رقمي», sign-in said. sourceHash 53569c0897a402d2 is the source's; status machine; title 48 characters, description 128. Arabic punctuation, Western digits, plural أنتم, no HTML.
+
+Optional: "صورة تُظهر فتيَين أو فتاتَين" narrows "a same-sex picture" (a nude of one boy sent to another boy is also covered by the source). It is the house wording in child-cyberbullied-what-to-do, so not a fail here; if the glossary or advisor revisits it, "صورة تكشف علاقة مع شخص من الجنس نفسه" covers both. Optional: table "دون أن تنبّهوه" → "دون أن تنبّهوا ذلك الشخص" (the pronoun could point to the child).
+
+### Language ar (language-ar-7, round 2)
+
+None. Fixed as given (501b7bd): the NCMEC quote now carries «(ترجمتنا)», and the table reads «دون أن تنبّهوا ذلك الشخص». The same-sex wording stays the house form, as noted. Nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -101,8 +113,8 @@ Pass. Diff 3760103 checked: «antes de que amanezca» fixed; step 1 now «Siént
 | Sources            | pass    | 877a77335b384505 | sources-i       | 2026-12-11 |
 | Quality and safety | pass    | 877a77335b384505 | safety-i        | 2026-12-11 |
 | Second safety      | pass    | 877a77335b384505 | safety2-a       | 2026-12-11 |
-| Translator ar      |         |                  |                 |            |
-| Language ar        | pending |                  |                 |            |
 | Translator es      | written |                  | translator-es-8 | 2026-12-11 |
 | Language es        | pass    | d0cdac5bef503e17 | language-es-7   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
+| Language ar        | pass    | 4ded55ee743c7a50 | language-ar-7   | 2026-12-11 |
 | Advisor            | pass    | 877a77335b384505 | advisor         | 2026-12-11 |
