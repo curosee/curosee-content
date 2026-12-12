@@ -75,13 +75,31 @@ Quality and safety, round 2 (safety-l, 2026-12-11, Text a7124aac1eff0e3e): fixes
 
 Writer, follow-ups (2026-12-11), editor-f: checked the round 1 SOURCES narrowing of the challenge's rule. The published text already says "The challenge asks children to give up screens for fun ("écrans de loisirs"), such as games, videos and social media. Your school's logbook gives its exact rules. In our version, screens for school, homework and work stay." No change; Text still a7124aac1eff0e3e, 660 words.
 
+### Language es (language-es-10, round 1)
+
+Checked against the source (unchanged on origin/main; sourceHash 348bd767580e4b20). Figures (2018, 682 pupils, 8 años y medio, 72 %, 41 %, 61 %) and the footnote match. The panic bullet is complete: phone back tonight, stay with them, ask, not in trouble, then the help link. The anchor #cuándo-pedir-ayuda matches the github-slugger id of "## Cuándo pedir ayuda" in family-digital-detox-plan (checked with github-slugger). Button labels match messages/es.json (Empezar un reto, Nuestra propia regla, ¿Cuántos días?, Otro, Lo que acordamos). «écrans de loisirs» is the French organisers' term, glossed by "pantallas de ocio". "Siéntense", "Elijan", "lean" are ustedes for things done together. No vosotros forms.
+
+Required:
+
+- «Ellos, vale. Pero ¿nosotros?»: "vale" is Spain-only (house rule: neutral Spanish). → «Ellos, de acuerdo. Pero ¿y nosotros?»
+
+Optional:
+
+- "y nadie se comparó con niños que no participaron" can read as "nobody compared themselves". → "y no hubo comparación con niños que no participaron".
+
+### Language es (language-es-10, round 2)
+
+The required fix is in: «Ellos, de acuerdo. Pero ¿y nosotros?» The optional note was taken too («no hubo comparación con niños que no participaron»). Nothing else changed. Pass.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written |                  | writer-5l | 2026-12-11 |
-| Sources            | pass    | a7124aac1eff0e3e | sources-l | 2026-12-11 |
-| Quality and safety | pass    | a7124aac1eff0e3e | safety-l  | 2026-12-11 |
-| Translator fr      |         |                  |           |            |
-| Language fr        | pending |                  |           |            |
-| Advisor            | pass    | a7124aac1eff0e3e | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By               | Date       |
+| ------------------ | ------- | ---------------- | ---------------- | ---------- |
+| Writer             | written |                  | writer-5l        | 2026-12-11 |
+| Sources            | pass    | a7124aac1eff0e3e | sources-l        | 2026-12-11 |
+| Quality and safety | pass    | a7124aac1eff0e3e | safety-l         | 2026-12-11 |
+| Translator fr      |         |                  |                  |            |
+| Language fr        | pending |                  |                  |            |
+| Translator es      | written |                  | translator-es-10 | 2026-12-11 |
+| Language es        | pass    | dc18c27ef7065d82 | language-es-10   | 2026-12-11 |
+| Advisor            | pass    | a7124aac1eff0e3e | advisor          | 2026-12-11 |

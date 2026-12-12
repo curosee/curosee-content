@@ -23,22 +23,22 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   do-school-phone-bans-help:
-    locales: [fr, es, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   do-social-media-bans-work:
-    locales: [es, fa]
+    locales: [fa]
     reason: due 2026-12-25
   explain-ai-to-a-child:
     locales: [fa]
     reason: due 2026-12-25
   family-digital-detox-plan:
-    locales: [fr, es, ar, fa]
+    locales: [fr, ar, fa]
     reason: due 2027-01-01
   family-games-yalda-nowruz:
     locales: [fr, es, ar]
     reason: due 2027-01-01
   france-under-15-social-media-law:
-    locales: [es, fa]
+    locales: [fa]
     reason: due 2026-12-25
   games-to-play-with-nothing:
     locales: [fr, es, ar, fa]
@@ -80,11 +80,11 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   ten-days-without-screens:
-    locales: [fr, es, ar, fa]
+    locales: [fr, ar, fa]
     reason: due 2026-12-25
   travel-without-screens:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   uk-under-16-social-media-ban:
-    locales: [es, fa]
+    locales: [fa]
     reason: due 2026-12-25

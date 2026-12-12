@@ -123,15 +123,35 @@ Optional: « On compte des comptes, pas des enfants » → « Ce sont des com
 
 Checked the diff (97c8584): the five footnote lines are the round 1 lines; description « … Le bien-être ? Aucune étude trouvée. » (159), the hedge is back; « diffusion d'images intimes sans consentement »; optional « Ce sont des comptes, pas des enfants » taken. Nothing else changed. None.
 
+### Language es (language-es-10, round 1)
+
+Checked against the source on origin/main (sourceHash fcd814d8240df158, with the new links to the UK and France articles). Every figure matches (4.000 and 1.000 families; 52,4/42,1; 85,9/81,5; 40,5/52,3; 400 and 86 %; 138 and 136; 91/44/42/9; 5 millones; 23,3/33,3), as do dates and all five footnotes. The Stanford "too early" is indirect speech without quotation marks: fine. Course link text "Sé el cambio" matches the course page. No vosotros forms.
+
+Required:
+
+- Description: "...pero la mayoría seguía en las apps, y sin datos sobre bienestar." drops "no study we could find had measured wellbeing" and states there is no data at all (the JAMA Pediatrics letter does report a self-reported wellbeing benefit for 9 %). → `description: "A 11 de diciembre de 2026, el veto australiano a menores de 16 redujo las cuentas, pero la mayoría sigue en las apps y ningún estudio hallado mide el bienestar."` (160 characters).
+- "en las denuncias de ciberacoso o de abusos con imágenes" is not a usual Spanish term and can be read as child abuse images. → "en las denuncias de ciberacoso o de difusión de imágenes íntimas sin consentimiento".
+
+Optional:
+
+- "entre los padres de niñas y de niños de 10 a 12 años" can read as "girls and boys aged 10 to 12". → "sobre todo entre los padres de niñas y entre los de niños de 10 a 12 años".
+- "un grupo en línea que les estaba sosteniendo" → "un grupo en línea que los sostenía".
+
+### Language es (language-es-10, round 2)
+
+Both required fixes are in, word for word: the description keeps «ningún estudio hallado mide el bienestar» (160 characters), and the body now says «difusión de imágenes íntimas sin consentimiento». The optional notes were taken too («entre los de niños de 10 a 12 años», «que los sostenía»). Nothing else changed, and the sourceHash is still fcd814d8240df158. Pass.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By              | Date       |
-| ------------------ | ------- | ---------------- | --------------- | ---------- |
-| Writer             |         | 19bac7a11177b4c2 | writer-5k       | 2026-12-11 |
-| Sources            | pass    | 19bac7a11177b4c2 | sources-f       | 2026-12-11 |
-| Quality and safety | pass    | 19bac7a11177b4c2 | safety-f        | 2026-12-11 |
-| Translator ar      | written |                  | translator-ar-9 | 2026-12-11 |
-| Language ar        | pass    | 1017e1df06f6b82f | language-ar-8   | 2026-12-11 |
-| Translator fr      | written |                  | translator-fr-9 | 2026-12-11 |
-| Language fr        | pass    | 055ea55622aa76a0 | language-fr-9   | 2026-12-11 |
-| Advisor            | pass    | 19bac7a11177b4c2 | advisor         | 2026-12-11 |
+| Check              | Verdict | Text             | By               | Date       |
+| ------------------ | ------- | ---------------- | ---------------- | ---------- |
+| Writer             |         | 19bac7a11177b4c2 | writer-5k        | 2026-12-11 |
+| Sources            | pass    | 19bac7a11177b4c2 | sources-f        | 2026-12-11 |
+| Quality and safety | pass    | 19bac7a11177b4c2 | safety-f         | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-9  | 2026-12-11 |
+| Language ar        | pass    | 1017e1df06f6b82f | language-ar-8    | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-9  | 2026-12-11 |
+| Language fr        | pass    | 055ea55622aa76a0 | language-fr-9    | 2026-12-11 |
+| Translator es      | written |                  | translator-es-10 | 2026-12-11 |
+| Language es        | pass    | 3975e37f15ec57e3 | language-es-10   | 2026-12-11 |
+| Advisor            | pass    | 19bac7a11177b4c2 | advisor          | 2026-12-11 |

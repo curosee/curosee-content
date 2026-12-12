@@ -82,13 +82,33 @@ Checked and fine otherwise: sourceHash f5fa87a9d6f2554c is the current en Hash (
 
 None. Fixed (97cca6d): the US row now reads "الأثر في نتائج الاختبارات قريب من الصفر في المتوسط", word for word. Nothing else changed; sourceHash still f5fa87a9d6f2554c.
 
+### Language es (language-es-10, round 1)
+
+Checked against the source (unchanged on origin/main; sourceHash f5fa87a9d6f2554c). Figures (317 schools; 74,9/58,7/27,7 %; 1.227 pupils in 30 schools, 20 and 10; 40 and 30 minutes; five studies) and all five footnotes match. Course link "Sé el cambio" matches. "Don't ask your child to keep a phone hidden" is there. No vosotros forms.
+
+Required:
+
+- United States row, limits: "Resultados en los exámenes cercanos a cero de media." says the scores themselves were near zero; the source means the ban's effect on scores. → "Efecto sobre los resultados de los exámenes cercano a cero de media."
+
+Optional:
+
+- US row: "y el bienestar pareció mejorar" → "y el efecto sobre el bienestar pareció volverse positivo" (closer to "turn positive").
+- "y date más de unas semanas antes de juzgar" → "y dale más de unas semanas antes de juzgar".
+- «¿Con quién estuviste?» → «¿Con quién te sentaste?» (the source's own question).
+
+### Language es (language-es-10, round 2)
+
+The required fix is in, word for word: «Efecto sobre los resultados de los exámenes cercano a cero de media.» The optional notes were taken too («el efecto sobre el bienestar pareció volverse positivo», «dale más de unas semanas», «¿Con quién te sentaste?»). Nothing else changed. Pass.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By              | Date       |
-| ------------------ | ------- | ---------------- | --------------- | ---------- |
-| Writer             |         | f2e80061ce50d06a | writer-5k       | 2026-12-11 |
-| Sources            | pass    | f2e80061ce50d06a | sources-k       | 2026-12-11 |
-| Quality and safety | pass    | f2e80061ce50d06a | safety-k        | 2026-12-11 |
-| Translator ar      | written |                  | translator-ar-9 | 2026-12-11 |
-| Language ar        | pass    | 22aac8c0002e9688 | language-ar-8   | 2026-12-11 |
-| Advisor            | pass    | f2e80061ce50d06a | advisor         | 2026-12-11 |
+| Check              | Verdict | Text             | By               | Date       |
+| ------------------ | ------- | ---------------- | ---------------- | ---------- |
+| Writer             |         | f2e80061ce50d06a | writer-5k        | 2026-12-11 |
+| Sources            | pass    | f2e80061ce50d06a | sources-k        | 2026-12-11 |
+| Quality and safety | pass    | f2e80061ce50d06a | safety-k         | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-9  | 2026-12-11 |
+| Language ar        | pass    | 22aac8c0002e9688 | language-ar-8    | 2026-12-11 |
+| Translator es      | written |                  | translator-es-10 | 2026-12-11 |
+| Language es        | pass    | 984c55e7a91edcb4 | language-es-10   | 2026-12-11 |
+| Advisor            | pass    | f2e80061ce50d06a | advisor          | 2026-12-11 |

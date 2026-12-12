@@ -117,15 +117,35 @@ Optional: the title « Royaume-Uni : réseaux sociaux avant 16 ans, date et co
 
 Checked the diff (d76722c): the four footnote lines are the round 1 lines; description « … dès le 26 mai 2027. À elles d'agir. » (158); new title « Royaume-Uni : le projet d'interdire les réseaux avant 16 ans » (60) says it is a plan. Nothing else changed. None.
 
+### Language es (language-es-10, round 1)
+
+Checked against the source on origin/main (sourceHash 7cca5aa64ba2c9d1, with the new Australia/France paragraph, which is translated and linked). Dates (8 December 2026, March 2027, 26 May 2027, 29 April, 7 May), £18 million or 10 %, the four Ofcom checks, the app lists and all four footnotes (Spanish dates, "consultado el", "Nota de prensa de GOV.UK", "proyecto", "apartados") match. «has not yet been made» and «highly effective» are the verbatim English wording of legislation.gov.uk and of the draft rules, each glossed in Spanish: acceptable. The description ("es tarea de las apps") does not read as families being excluded. No vosotros forms.
+
+Required:
+
+- seo.title "Redes sociales prohibidas antes de los 16 en el Reino Unido" reads as a ban already in force; the source asks when it would start. → `title: "Veto a las redes antes de los 16 en el Reino Unido: ¿cuándo?"` (60 characters).
+- Table, "Sin decidir todavía": "tendrán que comunicárselo a Ofcom antes del 29 de abril de 2027, y Ofcom deberá publicar su lista antes del 7 de mayo de 2027". "By" includes the day itself; "antes del" excludes it, and "comunicárselo" has no clear object. → "tendrán que informar a Ofcom a más tardar el 29 de abril de 2027, y Ofcom deberá publicar su lista a más tardar el 7 de mayo de 2027."
+
+Optional:
+
+- Exempt row, "la música o el audio en streaming" adds music. → "el audio en streaming".
+- "un escaneo facial que calcula la edad" → "un escaneo facial que estima la edad".
+
+### Language es (language-es-10, round 2)
+
+Both required fixes are in, word for word: the seo.title is now «Veto a las redes antes de los 16 en el Reino Unido: ¿cuándo?» (60 characters), and the table says «informar a Ofcom a más tardar el 29 de abril de 2027» and «a más tardar el 7 de mayo de 2027». The optional notes were taken too («el audio en streaming», «estima la edad»). Nothing else changed, and the sourceHash is still 7cca5aa64ba2c9d1. Pass.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By              | Date       |
-| ------------------ | ------- | ---------------- | --------------- | ---------- |
-| Writer             |         | 5817eee9e3b20b73 | writer-5k       | 2026-12-11 |
-| Sources            | pass    | 5817eee9e3b20b73 | sources-f       | 2026-12-11 |
-| Quality and safety | pass    | 5817eee9e3b20b73 | safety-f        | 2026-12-11 |
-| Translator ar      | written |                  | translator-ar-9 | 2026-12-11 |
-| Language ar        | pass    | e320cfa78222e399 | language-ar-8   | 2026-12-11 |
-| Translator fr      | written |                  | translator-fr-9 | 2026-12-11 |
-| Language fr        | pass    | 27566aa954401df4 | language-fr-9   | 2026-12-11 |
-| Advisor            | pass    | 5817eee9e3b20b73 | advisor         | 2026-12-11 |
+| Check              | Verdict | Text             | By               | Date       |
+| ------------------ | ------- | ---------------- | ---------------- | ---------- |
+| Writer             |         | 5817eee9e3b20b73 | writer-5k        | 2026-12-11 |
+| Sources            | pass    | 5817eee9e3b20b73 | sources-f        | 2026-12-11 |
+| Quality and safety | pass    | 5817eee9e3b20b73 | safety-f         | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-9  | 2026-12-11 |
+| Language ar        | pass    | e320cfa78222e399 | language-ar-8    | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-9  | 2026-12-11 |
+| Language fr        | pass    | 27566aa954401df4 | language-fr-9    | 2026-12-11 |
+| Translator es      | written |                  | translator-es-10 | 2026-12-11 |
+| Language es        | pass    | f60abc8343896e2a | language-es-10   | 2026-12-11 |
+| Advisor            | pass    | 5817eee9e3b20b73 | advisor          | 2026-12-11 |
