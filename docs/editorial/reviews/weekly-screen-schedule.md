@@ -90,6 +90,8 @@ Problems: None blocking. Optional:
 
 Checked the diff (dcde641): "voyez" → "consultez", as suggested. Nothing else changed; sourceHash, status, title and U+00A0 typography checked again. None.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: footnote 2 date in Arabic.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
