@@ -126,6 +126,8 @@ Checked the diff (771347b): the added sentence is gone, the paragraph now reads 
 
 - None. Fixed as written: «تبلت را رو به پایین بگذار و بیا صدایم کن.»; five footnotes now Persian («آژانس ملی جرائم بریتانیا»، «دولت فرانسه»، «به فرانسوی»). Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: main query « mon fils a vu une photo inappropriée » back in the first paragraph (title 58, description 156 unchanged); footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French ('gouvernement français').
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
