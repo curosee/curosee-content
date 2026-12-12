@@ -84,7 +84,7 @@ Si la réponse est surtout oui, le nombre exact de minutes compte moins. Sinon, 
 
 Les règles fonctionnent mieux quand les enfants aident à les écrire et quand les adultes les suivent aussi.
 
-- **Construisez un plan familial ensemble.** Notre [outil de plan média](/tools/media-plan) vous guide : appareils, horaires et lieux.
+- **Construisez un plan familial ensemble.** Notre outil [Plan médias familial](/tools/media-plan) vous guide : appareils, horaires et lieux.
 - **Voyez où passe le temps.** Le [calculateur de temps d'écran](/tools/screen-time) montre une journée type d'un coup d'œil, pour en parler calmement.
 - **Commencez par des lieux et des moments sans écran.** Les chambres, les repas et l'heure avant le coucher sont un bon premier pas à tout âge.[^3]
 - **Préférez les appareils partagés pour les plus jeunes.** Une tablette familiale au salon facilite le visionnage ensemble.
@@ -100,7 +100,7 @@ Les règles fonctionnent mieux quand les enfants aident à les écrire et quand 
 3. Collez la liste sur le frigo.
 4. À la fin du prochain moment d'écran, votre enfant choisit une idée sur la liste.
 
-Fiche à imprimer : notre [accord familial vierge](/print/family-agreement-blank), à remplir ensemble et à garder sur le frigo.
+Fiche à imprimer : notre [Accord familial sur les écrans (vierge)](/print/family-agreement-blank), à remplir ensemble et à garder sur le frigo.
 
 Cet article est une information générale, pas un avis médical. Si vous êtes inquiet pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
@@ -112,5 +112,5 @@ Cet article est une information générale, pas un avis médical. Si vous êtes 
 [^6]: American Academy of Pediatrics (2026). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media (les « 5 C » : Child, Content, Calm, Crowding Out, Communication). https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/
 [^7]: Canadian Society for Exercise Physiology (2016). *Canadian 24-Hour Movement Guidelines for the Children and Youth (5-17 years)*. https://csepguidelines.ca/guidelines/children-youth/
 [^8]: Australian Government Department of Health (2019). *Australian 24-Hour Movement Guidelines for Children and Young People (5 to 17 years)*. https://extranet.who.int/ncdccs/Data/AUS_B13_brochure-24hr-guidelines-5-17yrs.pdf
-[^9]: Folkhälsomyndigheten (Public Health Agency of Sweden) (2024). *Hjälp ditt barn på nätet*. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/
+[^9]: Folkhälsomyndigheten, l'Agence de santé publique de Suède (2024). *Hjälp ditt barn på nätet*. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/
 [^10]: Centers for Disease Control and Prevention (CDC). Milestones by 2 Years. *Learn the Signs. Act Early.* https://www.cdc.gov/act-early/milestones/2-years.html
