@@ -96,6 +96,10 @@ Pass. Diff read: "así que prométele:" only; title kept at 58 characters (accep
 
 - The round 1 failure is fixed: «آیا می‌شود تنظیمش کرد که فقط از شماره‌های ذخیره‌شده تماس دریافت کند؟» now asks about incoming calls, matching «تماس کمتری از غریبه‌ها». Optional changes in: «مدرسهٔ تازه‌اش», «گوشی را فقط برای همین یک کار بخرید». Tool link «ابزار برنامهٔ رسانه‌ای خانواده» uses messages/fa.json mediaPlanBuilder «برنامهٔ رسانه‌ای خانواده» exactly. Printable link «توافق‌نامهٔ رسانه‌ای خانواده (خالی)» has the same words as blankTitle in messages/fa.json; only the ezafe is spelled ـهٔ where fa.json writes «توافق‌نامه‌ی». Same name, same pronunciation, and ـهٔ is the house prose spelling (glossary, «برنامهٔ رسانه‌ای خانواده» in fa.json itself). Not a fail. Optional: copy the label letter for letter, «توافق‌نامه‌ی رسانه‌ای خانواده (خالی)», as bedtime-routine-chart does for its printed label. sourceHash 14f88ada74208ef2 unchanged.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: /tools/media-plan link text «خطة الإعلام العائلية»; footnotes 1-3: dates and report note in Arabic.
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 Editor es, follow-ups (2026-12-12), editor-es-B: tool link text now names the tool "Plan familiar de medios".
 
 Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan familiar de medios" matches; nothing else changed.
@@ -110,7 +114,7 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan fami
 | Translator fr      | written |                  | translator-polish | 2026-12-11 |
 | Language fr        | pass    | a597e3db7bb64272 | language-fr-2     | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-5   | 2026-12-11 |
-| Language ar        | pass    | 1a09a3d8e0d78c49 | language-ar-4     | 2026-12-11 |
+| Language ar        | pass    | 41d564d910879e98 | language-ar-fB    | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5   | 2026-12-11 |
 | Language es        | pass    | 936f6df6548b2712 | language-es-fB    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4   | 2026-12-11 |

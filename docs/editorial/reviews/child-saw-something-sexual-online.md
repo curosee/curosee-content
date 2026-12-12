@@ -125,6 +125,8 @@ Checked the diff (771347b): the added sentence is gone, the paragraph now reads 
 ### Language fa (language-fa-7, round 2)
 
 - None. Fixed as written: «تبلت را رو به پایین بگذار و بیا صدایم کن.»; five footnotes now Persian («آژانس ملی جرائم بریتانیا»، «دولت فرانسه»، «به فرانسوی»). Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: connection-first link text = site title; footnotes: dates, access notes and glosses in Arabic.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
 Editor es, follow-ups (2026-12-12), editor-es-A: translated quote from Je protège mon enfant as reported speech.
 
@@ -141,7 +143,7 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass. The Je protège mon 
 | Translator es      | written |                  | translator-es-8 | 2026-12-11 |
 | Language es        | pass    | eecad65d780ced3f | language-es-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
-| Language ar        | pass    | c02e54c27408e2c0 | language-ar-7   | 2026-12-11 |
+| Language ar        | pass    | 9cdd82e7a64bfc52 | language-ar-fA  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
 | Language fr        | pass    | 8ce9150969d1e14e | language-fr-7   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-7 | 2026-12-11 |

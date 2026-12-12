@@ -96,6 +96,12 @@ Problems:
 
 Checked the diff: "**Votre enfant a écrit des messages blessants dans une conversation de groupe :** des excuses, et quelques jours à relire ses messages ensemble avant de les envoyer.", as written: the child is now clearly the one who was unkind. Nothing else changed; help wording, sourceHash, status, title and typography checked again. None.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: UNICEF quote marked «(ترجمتنا)»; footnotes 1-3: dates and joiner in Arabic.
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass (optional: «واقعية." (ترجمتنا)[^1]» → «واقعية" (ترجمتنا).[^1]», as elsewhere).
+
+Language ar, follow-ups round 2 (2026-12-12), language-ar-fB: pass: optional punctuation applied (5b6cc0b); nothing else changed.
+
 Editor es, follow-ups (2026-12-12), editor-es-B: UNICEF advice (translated) now reported speech; pocket aid link text "Límites con calma"; footnotes 1-3 dates and "with" in Spanish.
 
 Language es, follow-ups (2026-12-12), language-es-fB: pass. UNICEF advice now reported speech, both halves kept (a week is hard to keep, an hour is more realistic); link text "Límites con calma" matches the pocket aid; footnotes 1-3 dates and "con" in Spanish; no vosotros forms; nothing else changed.
@@ -109,7 +115,7 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. UNICEF advice now re
 | Quality and safety | pass    | 8d37e28b63b2c5f8 | safety-ce       | 2026-12-11 |
 | Second safety      | pass    | 8d37e28b63b2c5f8 | safety2-a       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
-| Language ar        | pass    | a9394e5dcd9fb01d | language-ar-4   | 2026-12-11 |
+| Language ar        | pass    | a7f818aca18ce909 | language-ar-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-6 | 2026-12-11 |
 | Language es        | pass    | 65b611d1bdcd5307 | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |

@@ -116,6 +116,10 @@ Checked the diff (cae8366): « votre enfant invente un parcours » and « se cha
 
 - Fixed: "کودکی که ناگهان پرخاشگر می‌شود، شاید کسی دارد به او آسیب می‌زند: وقتی اوضاع آرام شد، با ملایمت از او بپرسید." Optional notes also applied ("تا حدی خوب پیش رفته باشند", "استفاده‌ای که دست کشیدن از آن سخت است", "شب‌ها" twice), meaning unchanged against the source. The diff touches nothing else. None.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: /tools/media-plan link text «خطة الإعلام العائلية».
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 Editor es, follow-ups (2026-12-12), editor-es-B: scheduler labels quoted as in the UI («Con pantallas», not «Pantallas sí»); link text "planificador familiar de pantallas" (tool title).
 
 Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "planificador familiar de pantallas" and the slot names «Con pantallas», «Limitado», «Sin pantallas» match messages/es.json; no vosotros forms left; nothing else changed.
@@ -131,7 +135,7 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "planifica
 | Translator es      | written |                  | translator-es-3 | 2026-12-11 |
 | Language es        | pass    | d764ee333844eeb2 | language-es-fB  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
-| Language ar        | pass    | 7d41fe2240636d0d | language-ar-2   | 2026-12-11 |
+| Language ar        | pass    | aab07920be9b8f47 | language-ar-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |
 | Language fr        | pass    | e4db65e9ef6743ed | language-fr-3   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |

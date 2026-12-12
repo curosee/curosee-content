@@ -125,6 +125,10 @@ Pass. Diff since round 1 read in full: description "Pacta el cambio durante el d
 
 - None. Only the three optional phrases changed («من از ساعت ۱۰:۳۰ آفلاینم», «مدام صفحه را بالا و پایین می‌کند», «بی‌خبر از او»); ۱۰:۳۰ and the table kept, no safety sentence touched, sourceHash aac7eebecc7e03bc unchanged.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1, 2, 4, 5: notes, gloss and dates in Arabic.
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 Editor es, follow-ups (2026-12-12), editor-es-B: tool link text now "Sueño y pantallas" (title in messages/es.json).
 
 Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Sueño y pantallas" matches the tool title; nothing else changed.
@@ -140,7 +144,7 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Sueño y 
 | Translator fr      | written |                  | translator-fr-4 | 2026-12-11 |
 | Language fr        | pass    | bd3804eaddce1c5f | language-fr-4   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
-| Language ar        | pass    | 839eb79ac317174f | language-ar-3   | 2026-12-11 |
+| Language ar        | pass    | 90e38550ce9f892c | language-ar-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
 | Language es        | pass    | b60fb3bf2d96095a | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |

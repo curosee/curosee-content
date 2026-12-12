@@ -80,6 +80,10 @@ Pass. "pregúntale por el rato que pasa deslizando en el móvil" applied; nothin
 
 - Optional notes applied: «زوال ادعایی» in the definition and «به واژهٔ «ادعایی» دقت کنید» both changed together, and «حاکی از آن است». The diff touches nothing else. None.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: Oxford definition quote marked «(ترجمتنا)»; course link text «هاتفك ليس من يتحكم بك».
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 Editor es, follow-ups (2026-12-12), editor-es-B: Oxford definition (translated) now reported speech, no quotation marks.
 
 Language es, follow-ups (2026-12-12), language-es-fB: pass. Oxford definition now reported speech ("La define como el supuesto deterioro del estado mental o intelectual de una persona"), same meaning, still Oxford University Press; nothing else changed.
@@ -92,7 +96,7 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Oxford definition no
 | Sources            | pass                                        | a5449cb84a9cafaf | sources-ce      | 2026-12-11 |
 | Quality and safety | pass                                        | a5449cb84a9cafaf | safety-ce       | 2026-12-11 |
 | Translator ar      | translated (machine), round 1 fixes applied |                  | translator-ar-1 | 2026-12-11 |
-| Language ar        | pass                                        | 820338eea8c91ca5 | language-ar-1   | 2026-12-11 |
+| Language ar        | pass                                        | 5081ea61a885ee0a | language-ar-fB  | 2026-12-12 |
 | Translator fr      | written                                     |                  | translator-fr-4 | 2026-12-11 |
 | Language fr        | pass                                        | c1c2c5fd765392da | language-fr-4   | 2026-12-11 |
 | Translator es      | written                                     |                  | translator-es-4 | 2026-12-11 |

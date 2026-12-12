@@ -161,6 +161,10 @@ Checked the diff (8568fa5): title "Mon enfant ne mange pas sans écran : un repa
 
 - Fixed: "بدون غذا در تخت نوزادش بگذارید", as the source; "یا جای امن دیگری" is gone. Optional "مغزهای درسته (مثل پسته و بادام)" taken; the ruling stands (examples, every whole nut still excluded). The diff touches nothing else. Optional "غذاهای جدید" not taken; it stays optional. None.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: /tools/media-plan link text «خطة الإعلام العائلية»; footnotes 4 and 7 gloss and joiners in Arabic.
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 Editor es, follow-ups (2026-12-12), editor-es-B: footnotes 4 and 7: "Government of Victoria" and ", and" written in Spanish.
 
 Language es, follow-ups (2026-12-12), language-es-fB: pass. Footnotes 4 and 7: "Gobierno de Victoria" and "y" in Spanish; nothing else changed.
@@ -174,7 +178,7 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Footnotes 4 and 7: "
 | Quality and safety | pass    | 3700607a06c81309 | safety-6        | 2026-12-11 |
 | Second safety      | pass    | 3700607a06c81309 | safety-7        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-2 | 2026-12-11 |
-| Language ar        | pass    | 106643ac9fb9a6ed | language-ar-1   | 2026-12-11 |
+| Language ar        | pass    | 556b1b6d884e4311 | language-ar-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-2 | 2026-12-11 |
 | Language es        | pass    | 5246455668c80b1f | language-es-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |

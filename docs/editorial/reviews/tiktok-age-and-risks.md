@@ -120,6 +120,10 @@ Checked the diff (3ae9444): « Si un inconnu envoie des messages à votre ado o
 
 - None. SAFETY fixed as written: «نوجوانتان پیش شما می‌آید، و هیچ‌کس به خاطر گفتنش برنامه را از دست نمی‌دهد» (the teen comes to the parent). «پیشنهاد ما این است که تا ۱۳ سالگی صبر کنید.» Footnotes 1-4 and 6 now Persian, 5 unchanged. Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1-4, 6: dates, notes and gloss in Arabic.
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 Editor es, follow-ups (2026-12-12), editor-es-B: course link text matches course-names.md ("Criar a los hijos en un mundo digital"); stranger sentence checked, already clear (the stranger writes to the child, the child comes to you), unchanged.
 
 Language es, follow-ups (2026-12-12), language-es-fB: pass. Course link text "Criar a los hijos en un mundo digital" matches course-names.md; the stranger sentence is clear (the stranger writes to the child, the child comes to you); nothing else changed.
@@ -135,7 +139,7 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Course link text "Cr
 | Translator es      | written |                  | translator-polish | 2026-12-11 |
 | Language es        | pass    | 9bd39ea05b5fab31 | language-es-fB    | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-7   | 2026-12-11 |
-| Language ar        | pass    | c38ba7c8934c2f7e | language-ar-7     | 2026-12-11 |
+| Language ar        | pass    | ad2b70a894a91dfa | language-ar-fB    | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-7   | 2026-12-11 |
 | Language fr        | pass    | 02f591db6627065a | language-fr-7     | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-7   | 2026-12-11 |

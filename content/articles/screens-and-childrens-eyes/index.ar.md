@@ -65,7 +65,7 @@ legacy:
 
 ## ماذا يمكننا أن نفعل في البيت؟
 
-- **خصّصوا وقت الخروج أولًا،** ثم ضعوا الشاشات حوله. يمكن أن تساعدكم [أداة الخطة الإعلامية](/tools/media-plan).
+- **خصّصوا وقت الخروج أولًا،** ثم ضعوا الشاشات حوله. يمكن أن تساعدكم أداة [خطة الإعلام العائلية](/tools/media-plan).
 - **قطّعوا فترات النظر عن قرب،** مع الكتب والواجبات كما مع الشاشات.
 - **احجزوا فحصًا للنظر.** اسألوا كم مرة يُفحص الأطفال في بلدكم. الفحص المنتظم مهم حتى دون أعراض.
 - **إن كان لطفلكم نظارات فدعوه يلبسها.** النظارات لا تجعل النظر أسوأ.[^3]
@@ -94,21 +94,21 @@ legacy:
 3. أعطوا تلميحات حتى يجده الآخر: «لونه أحمر، وهو عالٍ جدًا».
 4. تبادلوا الأدوار. من يجد الشيء الأبعد؟
 
-ورقة للطباعة: تقدّم [أداة البحث عن نشاط](/printables/activities) أفكارًا أخرى، مع بطاقات يمكنكم طباعتها.
+ورقة للطباعة: تقدّم أداة [ابحث عن نشاط بعيدًا عن الشاشات](/printables/activities) أفكارًا أخرى، مع بطاقات يمكنكم طباعتها.
 
 هذا المقال معلومات عامة وليس نصيحة طبية. إن كنتم قلقين على عيني طفلكم، تحدّثوا مع طبيبكم أو مع أخصائي عيون.
 
-[^1]: National Health Service (UK). Short-sightedness (myopia). https://www.nhs.uk/conditions/short-sightedness/
+[^1]: National Health Service (المملكة المتحدة). Short-sightedness (myopia). https://www.nhs.uk/conditions/short-sightedness/
 [^2]: Ha A, Lee YJ, Lee M, Shim SR, Kim YK (2025). Digital Screen Time and Myopia: A Systematic Review and Dose-Response Meta-Analysis. *JAMA Network Open*, 8(2), e2460026. https://doi.org/10.1001/jamanetworkopen.2024.60026
 [^3]: World Health Organization. Science in 5, episode 108: How can you protect your child's vision? https://www.who.int/activities/raising-awareness-on-eye-care/science-in-5/episode--108---how-can-you-protect-your-child-s-vision
 [^4]: He M, Xiang F, Zeng Y, et al. (2015). Effect of Time Spent Outdoors at School on the Development of Myopia Among Children in China: A Randomized Clinical Trial. *JAMA*, 314(11), 1142-1148. https://doi.org/10.1001/jama.2015.10803
 [^5]: Kido A, Miyake M, Watanabe N (2024). Interventions to increase time spent outdoors for preventing incidence and progression of myopia in children. *Cochrane Database of Systematic Reviews*, CD013549. https://doi.org/10.1002/14651858.CD013549.pub2
-[^6]: Association of Optometrists (UK). Screen time for kids: facts for parents. https://www.aop.org.uk/advice-and-support/for-patients/childrens-eye-health/screen-time-for-kids-facts-for-parents
+[^6]: Association of Optometrists (المملكة المتحدة). Screen time for kids: facts for parents. https://www.aop.org.uk/advice-and-support/for-patients/childrens-eye-health/screen-time-for-kids-facts-for-parents
 [^7]: Johnson S, Rosenfield M (2023). 20-20-20 Rule: Are These Numbers Justified? *Optometry and Vision Science*, 100(1), 52-56. https://doi.org/10.1097/OPX.0000000000001971
 [^8]: Talens-Estarelles C, Cerviño A, García-Lázaro S, et al. (2023). The effects of breaks on digital eye strain, dry eye and binocular vision: Testing the 20-20-20 rule. *Contact Lens and Anterior Eye*, 46(2), 101744. https://doi.org/10.1016/j.clae.2022.101744
 [^9]: Singh S, Keller PR, Busija L, et al. (2023). Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults. *Cochrane Database of Systematic Reviews*, CD013244. https://doi.org/10.1002/14651858.CD013244.pub2
-[^10]: National Health Service (UK). Symptoms of retinoblastoma. https://www.nhs.uk/conditions/retinoblastoma/symptoms/
-[^11]: National Health Service (UK). Double vision. https://www.nhs.uk/conditions/double-vision/
-[^12]: National Health Service (UK). Eye tests in children. https://www.nhs.uk/tests-and-treatments/eye-tests-in-children/
-[^13]: National Health Service (UK). Vision loss. https://www.nhs.uk/conditions/vision-loss/
-[^14]: National Health Service (UK). Eye injuries. https://www.nhs.uk/conditions/eye-injuries/
+[^10]: National Health Service (المملكة المتحدة). Symptoms of retinoblastoma. https://www.nhs.uk/conditions/retinoblastoma/symptoms/
+[^11]: National Health Service (المملكة المتحدة). Double vision. https://www.nhs.uk/conditions/double-vision/
+[^12]: National Health Service (المملكة المتحدة). Eye tests in children. https://www.nhs.uk/tests-and-treatments/eye-tests-in-children/
+[^13]: National Health Service (المملكة المتحدة). Vision loss. https://www.nhs.uk/conditions/vision-loss/
+[^14]: National Health Service (المملكة المتحدة). Eye injuries. https://www.nhs.uk/conditions/eye-injuries/

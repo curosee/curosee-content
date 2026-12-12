@@ -129,6 +129,8 @@ Optional:
 ### Language fa (language-fa-6, round 2)
 
 Fixed: «نقل‌قول‌های PEGI و Roblox را خودمان از انگلیسی ترجمه کرده‌ایم» after the PEGI sentence, before all three quotes; Trusted Friends line now «به نظر ما بهتر است کسانی باشند که شما هم دیده‌اید»; nothing else changed. Pass.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: three translated quotes marked (ترجمتنا); footnotes: dates, access notes and glosses in Arabic.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
 Editor es, follow-ups (2026-12-12), editor-es-A: footnote dates and "page read on" in Spanish; translated PEGI and Roblox quotes as reported speech; tool link text "Apps, juegos y series según la edad".
 
@@ -145,7 +147,7 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass. PEGI and Roblox sent
 | Translator es      | written |                  | translator-es-6 | 2026-12-11 |
 | Language es        | pass    | a54c005ca9e36477 | language-es-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
-| Language ar        | pass    | 4ba656d7acee8326 | language-ar-5   | 2026-12-11 |
+| Language ar        | pass    | 795b66aad14ceea9 | language-ar-fA  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-6 | 2026-12-11 |
 | Language fr        | pass    | a7a2b519f3732ad4 | language-fr-6   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |

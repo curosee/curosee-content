@@ -121,6 +121,8 @@ Sources, follow-up (sources-f, 2026-12-11, Text c8e7b601a0417860): punctuation o
 ### Language fa (language-fa-2, round 2)
 
 - Optional notes applied: "فعلاً کنار می‌گذاریم ... به کار می‌بریم" in the lead and the description (now 158 characters), "دست نگه دارید" in the offline step. The diff touches nothing else. None.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: "fast-paced" quote marked (ترجمتنا); footnotes: dates, access notes and glosses in Arabic (pages, news release).
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
 Editor es, follow-ups (2026-12-12), editor-es-A: logopeda glossed at first use (terapeuta del habla y el lenguaje); translated quote «de ritmo rápido» as plain text.
 
@@ -139,7 +141,7 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass. Gloss matches screen
 | Translator es      | written |                  | translator-es-3 | 2026-12-11 |
 | Language es        | pass    | 0fce7549111289d0 | language-es-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
-| Language ar        | pass    | b4fc14710a6c8323 | language-ar-2   | 2026-12-11 |
+| Language ar        | pass    | ef3a6883b6a07f91 | language-ar-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
 | Language fa        | pass    | e98f1739dcc51a0e | language-fa-2   | 2026-12-11 |
 | Advisor            | pass    | c8e7b601a0417860 | advisor         | 2026-12-11 |

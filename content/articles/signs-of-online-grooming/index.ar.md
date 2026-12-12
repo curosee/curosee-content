@@ -75,7 +75,7 @@ draft: false
 2. تدرّبوا مرة في البيت: يقول طفلكم الكلمة أو يكتبها في رسالة، فتردّون بالردّ المتفق عليه.
 3. عِدوه بأنكم ستتحدّثون عن الأمر لاحقًا، بهدوء، وبأنكم لن تعاقبوه أبدًا لأنه استخدمها.
 
-[^1]: CEOP Education (UK National Crime Agency). Online grooming (opened 11 December 2026). https://www.ceopeducation.co.uk/parents/articles/online-grooming/
-[^2]: INHOPE (3 January 2023). The stages of grooming. https://inhope.org/articles/the-stages-of-grooming
-[^3]: Internet Watch Foundation. Annual Data and Insights Report 2025: "self-generated" imagery (opened 11 December 2026). https://www.iwf.org.uk/annual-data-insights-report-2025/hashing-insights/self-generated-imagery/
-[^4]: UNICEF Innocenti, ECPAT and INTERPOL (2022). Who perpetrates online child sexual exploitation and abuse? Disrupting Harm, Data Insight 8. https://www.unicef.org/innocenti/media/13961/file/UNICEF-Innocenti-Disrupting-Harm-data-insights-8-2022.pdf
+[^1]: CEOP Education (الوكالة الوطنية لمكافحة الجريمة في المملكة المتحدة). Online grooming (اطّلعنا عليها في 11 ديسمبر 2026). https://www.ceopeducation.co.uk/parents/articles/online-grooming/
+[^2]: INHOPE (3 يناير 2023). The stages of grooming. https://inhope.org/articles/the-stages-of-grooming
+[^3]: Internet Watch Foundation. Annual Data and Insights Report 2025: "self-generated" imagery (اطّلعنا عليها في 11 ديسمبر 2026). https://www.iwf.org.uk/annual-data-insights-report-2025/hashing-insights/self-generated-imagery/
+[^4]: UNICEF Innocenti وECPAT وINTERPOL (2022). Who perpetrates online child sexual exploitation and abuse? Disrupting Harm, Data Insight 8. https://www.unicef.org/innocenti/media/13961/file/UNICEF-Innocenti-Disrupting-Harm-data-insights-8-2022.pdf

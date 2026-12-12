@@ -102,6 +102,8 @@ Optional: none.
 ### Language fa (language-fa-11, round 2)
 
 - The optional fix is in (f31ecf4): «نه از سر زدن و وارسی». Nothing else changed.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: dinner-table-questions link text = site title.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
 Editor es, follow-ups (2026-12-12), editor-es-A: printable link text "Tarjetas de actividades sin pantallas: todos juntos".
 
@@ -117,7 +119,7 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass.
 | Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
 | Language fr        | pass    | 4e02dbb9472bdb67 | language-fr-11   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
-| Language ar        | pass    | 738d0c6bf489a2b1 | language-ar-10   | 2026-12-11 |
+| Language ar        | pass    | c137e79e5f31e219 | language-ar-fA   | 2026-12-12 |
 | Translator es      | written |                  | translator-es-11 | 2026-12-11 |
 | Language es        | pass    | d24941bdc7bbb6d5 | language-es-fA   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-11 | 2026-12-11 |

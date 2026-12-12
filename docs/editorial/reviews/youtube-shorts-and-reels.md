@@ -93,6 +93,10 @@ Optional: description « Fixez-lui une fin. » is unclear (to whom?): « Pré
 
 - None. Fixed as written: footnotes 2-4 now Persian, 1 unchanged; «پیشنهاد ما این است که فید Shorts را خاموش کنید و به جایش ویدیوهای کامل انتخاب کنید.» Optional notes applied: «اسکرول کردن» throughout (description 156), «عادتی که دیگر نمی‌شود از آن دست کشید», «چه کار متفاوتی می‌کرد». Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 2-4 dates in Arabic.
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -103,7 +107,7 @@ Optional: description « Fixez-lui une fin. » is unclear (to whom?): « Pré
 | Translator es      | written |                  | translator-es-8 | 2026-12-11 |
 | Language es        | pass    | f7281589b66aaa71 | language-es-7   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
-| Language ar        | pass    | e006b2e93ef0c80c | language-ar-7   | 2026-12-11 |
+| Language ar        | pass    | 3cd95e44f9d67a58 | language-ar-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
 | Language fr        | pass    | 265d8dea3dbf8e77 | language-fr-7   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-7 | 2026-12-11 |

@@ -128,6 +128,10 @@ Checked against origin/main (sourceHash b1adb31c5276f582 is the main source hash
 
 - None. [^2] fixed as written: «_F1000Research_، 14:448 (نسخهٔ ۲).», and the optional «(۲۰۲۵)» applied (624c95b); URL and title unchanged, nothing else changed. Printable link text «توافق‌نامهٔ رسانه‌ای خانواده» in the sentence is fine under the coordinator ruling (blank printable: «توافق‌نامهٔ رسانه‌ای خانواده (خالی)»). sourceHash b1adb31c5276f582 unchanged.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1-3: dates, version note and publisher gloss in Arabic.
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 Editor es, follow-ups (2026-12-12), editor-es-B: CNIL wording (translated from French) no longer in quotation marks; footnote 2 "(version 2)" → "(versión 2)".
 
 Language es, follow-ups (2026-12-12), language-es-fB: pass. CNIL now reported speech ("desaconseja encarecidamente publicar fotos de niños"), same meaning and attribution; footnote 2 "(versión 2)"; nothing else changed.
@@ -143,7 +147,7 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. CNIL now reported sp
 | Translator es      | written |                  | translator-es-8 | 2026-12-11 |
 | Language es        | pass    | 44b87164b619a0b8 | language-es-fB  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
-| Language ar        | pass    | ab7d5405519983d3 | language-ar-6   | 2026-12-11 |
+| Language ar        | pass    | 33a354142e693053 | language-ar-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
 | Language fr        | pass    | 1a14bcaab8376930 | language-fr-8   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |

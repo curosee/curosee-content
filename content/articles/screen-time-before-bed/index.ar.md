@@ -54,7 +54,7 @@ legacy:
 الاثنان معًا. نقترح البدء بعادتين: لا أجهزة في غرفة النوم ليلًا، وساعة أخيرة قبل النوم بلا شاشات.
 
 - **غرفة النوم.** وجدت مراجعة شملت 20 دراسة وأكثر من 125000 طفل بين 6 و19 عامًا أن استخدام الهاتف أو الجهاز اللوحي وقت النوم يرتبط بنوم غير كافٍ وأقل جودة وبالنعاس أثناء النهار. ومجرّد وجود الجهاز في الغرفة ليلًا أظهر ارتباطات مشابهة.[^3] تُظهر هذه الدراسات ارتباطات لا تُثبت السبب، لكن النمط كان ثابتًا.
-- **الساعة الأخيرة.** تقترح الأكاديمية الأمريكية لطب الأطفال (2026) البدء بمناطق خالية من الشاشات في غرف النوم وأوقات الوجبات، "وخاصة قبل النوم بساعة".[^2] وتعتمد إرشادات CuroSee القاعدة نفسها لكل الأعمار؛ ويشرح [دليلنا لوقت شاشة صحي](/articles/screen-time-by-age) بقية التفاصيل.
+- **الساعة الأخيرة.** تقترح الأكاديمية الأمريكية لطب الأطفال (2026) البدء بمناطق خالية من الشاشات في غرف النوم وأوقات الوجبات، "وخاصة قبل النوم بساعة" (ترجمتنا).[^2] وتعتمد إرشادات CuroSee القاعدة نفسها لكل الأعمار؛ ويشرح [دليلنا لوقت شاشة صحي](/articles/screen-time-by-age) بقية التفاصيل.
 
 مكان مشترك لشحن الأجهزة في المطبخ أو المدخل يساعد الجميع، بمن فيهم الوالدان. فالأطفال يقلّدون ما يرونه، كما نشرح في [مقالنا عن عادات الوالدين مع هواتفهم](/articles/parents-phone-habits).
 
@@ -104,7 +104,7 @@ legacy:
 3. اقرؤوا قصة معًا، أو دعوا الأطفال الأكبر يقرؤون وحدهم.
 4. اختموا بخمس دقائق من الحديث الهادئ: شيء جميل حدث اليوم، وشيء تنتظرونه غدًا.
 
-اطبعوا [جدول النوم الفارغ](/print/bedtime-chart-blank)، واكتبوا فيه خطواتكم، ودعوا طفلكم يضع علامة على كل خطوة. ولمراجعة أمسيتكم كلها، جرّبوا [حاسبة مخاطر النوم](/tools/sleep-risk-calculator).
+اطبعوا [جدول النوم الفارغ](/print/bedtime-chart-blank)، واكتبوا فيه خطواتكم، ودعوا طفلكم يضع علامة على كل خطوة. ولمراجعة أمسيتكم كلها، جرّبوا أداة [النوم والشاشات](/tools/sleep-risk-calculator).
 
 ## متى تطلبون المساعدة
 
@@ -132,4 +132,4 @@ legacy:
 
 [^5]: Bauducco S, Pillion M, Bartel K, et al. (2024). A bidirectional model of sleep and technology use: A theoretical review of how much, for whom, and which mechanisms. *Sleep Medicine Reviews*, 76, 101933. https://doi.org/10.1016/j.smrv.2024.101933
 
-[^6]: National Health Service (UK). When to get urgent medical help for babies and children under 5. https://www.nhs.uk/baby/health/is-your-baby-or-toddler-seriously-ill/ and Alder Hey Children's NHS Foundation Trust. Difficulty breathing or noisy breathing. https://www.alderhey.nhs.uk/conditions/symptoms-checker/difficulty-breathing/
+[^6]: National Health Service (المملكة المتحدة). When to get urgent medical help for babies and children under 5. https://www.nhs.uk/baby/health/is-your-baby-or-toddler-seriously-ill/ و Alder Hey Children's NHS Foundation Trust. Difficulty breathing or noisy breathing. https://www.alderhey.nhs.uk/conditions/symptoms-checker/difficulty-breathing/

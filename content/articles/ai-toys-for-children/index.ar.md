@@ -65,7 +65,7 @@ draft: false
 2. يأخذه الشخص التالي، ويفتح غلافه، ويقول ما هو. وكل ما يقوله صحيح.
 3. يقول شكرًا، ثم يقدّم هدية من عنده.
 
-ولتفتحوا هدية حقيقية، اطبعوا [بطاقات الأنشطة العائلية](/printables/activity-cards-together) وضعوها في ظرف هدية.
+ولتفتحوا هدية حقيقية، اطبعوا [بطاقات أنشطة بعيدًا عن الشاشات: الجميع معًا](/printables/activity-cards-together) وضعوها في ظرف هدية.
 
 ## متى تطلبون المساعدة
 
@@ -73,14 +73,14 @@ draft: false
 
 إن تحدّث طفلكم عن إيذاء نفسه أو عن عدم رغبته في الحياة، فاطلبوا المساعدة اليوم وابقوا معه.
 
-[^1]: Common Sense Media (24 November 2026). Common Sense Media finds popular AI toys fail safety checks. https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-finds-popular-ai-toys-fail-safety-checks
-[^2]: University of Cambridge (13 March 2026). Report calls for AI toy safety standards to protect young children. https://www.cam.ac.uk/stories/ai-toys-study-play
-[^3]: Common Sense Media (January 2026). AI Risk Assessment: AI Toys. https://www.commonsensemedia.org/sites/default/files/ai-ratings/csm-ai-risk-assessment-ai-toys-01142026.pdf. "Extreme caution" is from its news release: https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-warns-against-ai-toy-companions-after-research-reveals-safety-risks
-[^4]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). *Enfants et écrans : à la recherche du temps perdu*, page 95. https://www.vie-publique.fr/files/rapport/pdf/293978.pdf
-[^5]: California, Senate Bill 867 (2026): [Senator Padilla](https://sd18.senate.ca.gov/node/422), [Ballard Spahr, 11 September](https://www.ballardspahr.com/insights/alerts-and-articles/2026/09/california-ai-toy-bill-brings-software-behavior-into-product-safety).
-[^6]: New York State Senate (2026). Bill S9408A, signed 24 November, in force 90 days later. https://www.nysenate.gov/legislation/bills/2025/S9408/amendment/A
-[^7]: [eBay, product safety policy](https://www.ebay.co.uk/help/policies/prohibited-restricted-items/product-safety-policy?id=4300); [Bloomberg Government, 4 December 2026](https://news.bgov.com/esg/ebay-will-ban-sale-of-chatbot-toys-after-outcry-from-advocates); [LAist, 4 December 2026](https://laist.com/news/education/early-childhood-education-pre-k/amazon-unlists-most-ai-chatbot-toys-over-child-safety-concerns).
-[^8]: franceinfo (3 December 2026). La haute-commissaire à l'Enfance appelle à "suspendre" la commercialisation des jouets dotés d'IA. https://www.franceinfo.fr/internet/intelligence-artificielle/la-haute-commissaire-a-l-enfance-appelle-a-suspendre-la-commercialisation-des-jouets-dotes-d-ia-tant-que-leur-innocuite-n-est-pas-demontree_8312700.html
+[^1]: Common Sense Media (24 نوفمبر 2026). Common Sense Media finds popular AI toys fail safety checks. https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-finds-popular-ai-toys-fail-safety-checks
+[^2]: University of Cambridge (13 مارس 2026). Report calls for AI toy safety standards to protect young children. https://www.cam.ac.uk/stories/ai-toys-study-play
+[^3]: Common Sense Media (يناير 2026). AI Risk Assessment: AI Toys. https://www.commonsensemedia.org/sites/default/files/ai-ratings/csm-ai-risk-assessment-ai-toys-01142026.pdf. وعبارة "Extreme caution" (الحذر الشديد) مأخوذة من بيانها الصحفي: https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-warns-against-ai-toy-companions-after-research-reveals-safety-risks
+[^4]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). *Enfants et écrans : à la recherche du temps perdu*، ص 95. https://www.vie-publique.fr/files/rapport/pdf/293978.pdf
+[^5]: كاليفورنيا، Senate Bill 867 (2026): [Senator Padilla](https://sd18.senate.ca.gov/node/422)، [Ballard Spahr، 11 سبتمبر](https://www.ballardspahr.com/insights/alerts-and-articles/2026/09/california-ai-toy-bill-brings-software-behavior-into-product-safety).
+[^6]: New York State Senate (2026). Bill S9408A، وُقّع في 24 نوفمبر، ويسري بعد 90 يومًا. https://www.nysenate.gov/legislation/bills/2025/S9408/amendment/A
+[^7]: [eBay, product safety policy](https://www.ebay.co.uk/help/policies/prohibited-restricted-items/product-safety-policy?id=4300)؛ [Bloomberg Government، 4 ديسمبر 2026](https://news.bgov.com/esg/ebay-will-ban-sale-of-chatbot-toys-after-outcry-from-advocates)؛ [LAist، 4 ديسمبر 2026](https://laist.com/news/education/early-childhood-education-pre-k/amazon-unlists-most-ai-chatbot-toys-over-child-safety-concerns).
+[^8]: franceinfo (3 ديسمبر 2026). La haute-commissaire à l'Enfance appelle à "suspendre" la commercialisation des jouets dotés d'IA. https://www.franceinfo.fr/internet/intelligence-artificielle/la-haute-commissaire-a-l-enfance-appelle-a-suspendre-la-commercialisation-des-jouets-dotes-d-ia-tant-que-leur-innocuite-n-est-pas-demontree_8312700.html
 [^9]: European Union, Your Europe. Returns and the right of withdrawal. https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm
-[^10]: Malwarebytes (3 February 2026). An AI plush toy exposed thousands of private chats with children. https://www.malwarebytes.com/blog/news/2026/02/an-ai-plush-toy-exposed-thousands-of-private-chats-with-children
+[^10]: Malwarebytes (3 فبراير 2026). An AI plush toy exposed thousands of private chats with children. https://www.malwarebytes.com/blog/news/2026/02/an-ai-plush-toy-exposed-thousands-of-private-chats-with-children
 [^11]: UK Government (2019). Button batteries campaign: how to stay safe. https://www.gov.uk/government/news/button-batteries-campaign-how-to-stay-safe

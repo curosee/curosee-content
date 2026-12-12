@@ -19,7 +19,7 @@ draft: false
 
 | الجهة، والسنة | الأعمار | ما الذي تحسبه | الرقم |
 | --- | --- | --- | --- |
-| منظمة الصحة العالمية (2020) | من 5 إلى 17 | الشاشات الترفيهية | بلا رقم: "الحدّ منها"[^1] |
+| منظمة الصحة العالمية (2020) | من 5 إلى 17 | الشاشات الترفيهية | بلا رقم: "الحدّ منها" (ترجمتنا)[^1] |
 | الأكاديمية الأمريكية لطب الأطفال، الولايات المتحدة (2026) | من 0 إلى 18 | كل الوسائط | بلا رقم: الجودة والسياق والحوار[^2] |
 | لجنة الخبراء الفرنسية المعنية بالشاشات (2024) | من 0 إلى 18 | كل الشاشات | بلا رقم؛ وتفضّل حدًّا أسبوعيًا على حدّ يومي، إن حدّدت الحكومة حدًّا[^3] |
 | كندا (2016) | من 5 إلى 17 | الشاشات الترفيهية | ساعتان يوميًا كحدّ أقصى[^4] |
@@ -53,11 +53,11 @@ draft: false
 3. في عطلة نهاية الأسبوع، العبوا النهائي. ويختار الفائز لعبة الأسبوع التالي.
 
 [^1]: World Health Organization (2020). WHO guidelines on physical activity and sedentary behaviour. https://www.who.int/publications/i/item/9789240015128
-[^2]: Munzer T, et al.; American Academy of Pediatrics (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320; parent explainer: https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
-[^3]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). Enfants et écrans. À la recherche du temps perdu, pages 94-95. https://www.vie-publique.fr/files/rapport/pdf/293978.pdf
-[^4]: Government of Canada (2016). Canadian 24-Hour Movement Guidelines for Children and Youth, launched in June 2016. https://www.canada.ca/en/public-health/services/health-promotion/healthy-living/physical-activity/24-hour-movement-guidelines-children-youth.html; the 2-hour wording, quoted in: Public Health Agency of Canada (2025). Recreational screen time and mental health among Canadian children and youth. *Health Promotion and Chronic Disease Prevention in Canada*, 45(7/8). https://www.canada.ca/en/public-health/services/reports-publications/health-promotion-chronic-disease-prevention-canada-research-policy-practice/vol-45-no-7-8-2025/recreational-screen-time-mental-health-canadian-children-youth.html
+[^2]: Munzer T, et al.; American Academy of Pediatrics (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320; ملخّص للأهل (بالإنجليزية): https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
+[^3]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). Enfants et écrans. À la recherche du temps perdu، ص 94-95. https://www.vie-publique.fr/files/rapport/pdf/293978.pdf
+[^4]: Government of Canada (2016). Canadian 24-Hour Movement Guidelines for Children and Youth، صدرت في يونيو 2016. https://www.canada.ca/en/public-health/services/health-promotion/healthy-living/physical-activity/24-hour-movement-guidelines-children-youth.html; وصيغة الساعتين مقتبسة في: Public Health Agency of Canada (2025). Recreational screen time and mental health among Canadian children and youth. *Health Promotion and Chronic Disease Prevention in Canada*, 45(7/8). https://www.canada.ca/en/public-health/services/reports-publications/health-promotion-chronic-disease-prevention-canada-research-policy-practice/vol-45-no-7-8-2025/recreational-screen-time-mental-health-canadian-children-youth.html
 [^5]: Australian Government Department of Health (2019). Australian 24-Hour Movement Guidelines for Children and Young People (5 to 17 years). https://extranet.who.int/ncdccs/Data/AUS_B13_brochure-24hr-guidelines-5-17yrs.pdf
-[^6]: Folkhälsomyndigheten, Public Health Agency of Sweden (2024). Hjälp ditt barn på nätet. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/
+[^6]: Folkhälsomyndigheten، هيئة الصحة العامة في السويد (2024). Hjälp ditt barn på nätet. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/
 [^7]: Asociación Española de Pediatría (2025). Plan Digital Familiar. https://plandigitalfamiliar.aeped.es/
-[^8]: China Daily (2021). New curbs safeguard minors playing online games (18 September 2021), on the National Press and Publication Administration's notice of 30 August 2021. https://govt.chinadaily.com.cn/s/202109/18/WS61457a80498e6a12c1205db7/new-curbs-safeguard-minors-playing-online-games.html
+[^8]: China Daily (2021). New curbs safeguard minors playing online games (18 سبتمبر 2021)، عن إشعار National Press and Publication Administration الصادر في 30 أغسطس 2021. https://govt.chinadaily.com.cn/s/202109/18/WS61457a80498e6a12c1205db7/new-curbs-safeguard-minors-playing-online-games.html
 [^9]: Przybylski AK (2014). Electronic gaming and psychosocial adjustment. *Pediatrics*, 134(3), e716-e722. https://doi.org/10.1542/peds.2013-4021

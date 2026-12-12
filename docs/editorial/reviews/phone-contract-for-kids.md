@@ -103,6 +103,10 @@ Optional:
 
 Checked the diff: "la surveillance à son insu", as written, so secret monitoring of any kind is ruled out again; optional "Si la facture dépasse le forfait" applied. Nothing else changed; sourceHash, status, title and typography checked again. None.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: INCIBE quotes (translated from Spanish) marked «(ترجمتنا)»; /tools/media-plan link text «خطة الإعلام العائلية».
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 Editor es, follow-ups (2026-12-12), editor-es-B: tool link text now names the tool "Plan familiar de medios".
 
 Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan familiar de medios" matches messages/es.json; nothing else changed.
@@ -115,7 +119,7 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan fami
 | Sources            | pass    | 3a8a1339fdfa5930 | sources-f       | 2026-12-11 |
 | Quality and safety | pass    | 3a8a1339fdfa5930 | safety-f        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
-| Language ar        | pass    | 5ae896f07c23f097 | language-ar-4   | 2026-12-11 |
+| Language ar        | pass    | d113d318f8a3cdc0 | language-ar-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
 | Language es        | pass    | e4f391eaed935976 | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |

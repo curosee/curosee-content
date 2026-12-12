@@ -90,6 +90,10 @@ Problems: None blocking. Optional:
 
 Checked the diff (dcde641): "voyez" → "consultez", as suggested. Nothing else changed; sourceHash, status, title and U+00A0 typography checked again. None.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: footnote 2 date in Arabic.
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 Editor es, follow-ups (2026-12-12), editor-es-B: link text "planificador familiar de pantallas" (tool title).
 
 Language es, follow-ups (2026-12-12), language-es-fB: pass. Planner link text "planificador familiar de pantallas" matches the tool title; nothing else changed.
@@ -102,7 +106,7 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Planner link text "p
 | Sources            | pass    | 00ea594bf95e7faa | sources-ce      | 2026-12-11 |
 | Quality and safety | pass    | 00ea594bf95e7faa | safety-ce       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
-| Language ar        | pass    | 0e64d82b4d500696 | language-ar-4   | 2026-12-11 |
+| Language ar        | pass    | 89a250f1311f6519 | language-ar-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
 | Language es        | pass    | 95fd9bb52a889ecd | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |

@@ -37,7 +37,7 @@ draft: false
 
 أما التطبيق المصمَّم ليكون صديقًا أو شريكًا، أي تطبيق الرفيق، فنتركه للبالغين. وتنصح Common Sense Media، في الولايات المتحدة، بألا يستخدم هذه التطبيقات أحد دون 18 عامًا.[^3] وإن كان ابنكم المراهق قد استخدم Character.AI، فاقرؤوا [هل Character.AI آمن؟](/articles/is-character-ai-safe). وإن كان طفلكم دون العاشرة والذكاء الاصطناعي يسكن داخل لعبة، فاقرؤوا [ألعاب الذكاء الاصطناعي](/articles/ai-toys-for-children)؛ ولتجدوا الكلمات التي تشرحون بها ما الذكاء الاصطناعي، اقرؤوا [كيف تشرحون الذكاء الاصطناعي لطفل](/articles/explain-ai-to-a-child).
 
-ولتسألوا من جديد بعد شهر: [بطاقات بدء الحديث](/printables/conversation-starters) للمراهقين، والأسئلة أعلاه للأطفال الأصغر، ودورتنا [كلمات تفتح الأبواب](/courses/words-that-open-doors).
+ولتسألوا من جديد بعد شهر: بطاقات [بداية الحديث](/printables/conversation-starters) للمراهقين، والأسئلة أعلاه للأطفال الأصغر، ودورتنا [كلمات تفتح الأبواب](/courses/words-that-open-doors).
 
 ## متى يحين وقت القلق
 
@@ -64,9 +64,9 @@ draft: false
 
 هذا المقال معلومات عامة وليس نصيحة طبية. إن كنتم قلقين على طفلكم، تحدّثوا إلى طبيبكم أو إلى مختصّ مؤهّل.
 
-[^1]: UNICEF Latin America and the Caribbean. Artificial intelligence and childhood (no date; opened 11 December 2026). https://www.unicef.org/lac/en/crianza/seguridad-proteccion/artificial-intelligence-childhood
-[^2]: University of Cambridge (15 July 2024). AI chatbots have shown they have an 'empathy gap' that children are likely to miss. On Kurian N. (2024), *Learning, Media and Technology*. https://cam.ac.uk/research/news/ai-chatbots-have-shown-they-have-an-empathy-gap-that-children-are-likely-to-miss
-[^3]: Common Sense Media (16 July 2025). Nearly 3 in 4 teens have used AI companions, new national survey finds. https://about.commonsensemedia.org/press-room/press-releases/nearly-3-in-4-teens-have-used-ai-companions-new-national-survey-finds
-[^4]: Character.AI (2 December 2026). Character.AI announces successful completion of Section 363 sales auction. https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/
-[^5]: Fortune (8 January 2026). Google and Character.AI agree to settle lawsuits over teen suicides. https://fortune.com/2026/01/08/google-character-ai-settle-lawsuits-teenage-child-suicides-chatbots/
-[^6]: CBS News (7 January 2026). AI company, Google settle lawsuit over Florida teen's suicide linked to Character.AI chatbot. https://www.cbsnews.com/news/google-settle-lawsuit-florida-teens-suicide-character-ai-chatbot
+[^1]: UNICEF Latin America and the Caribbean. Artificial intelligence and childhood (بلا تاريخ؛ اطّلعنا عليه في 11 ديسمبر 2026). https://www.unicef.org/lac/en/crianza/seguridad-proteccion/artificial-intelligence-childhood
+[^2]: University of Cambridge (15 يوليو 2024). AI chatbots have shown they have an 'empathy gap' that children are likely to miss. عن Kurian N. (2024)، *Learning, Media and Technology*. https://cam.ac.uk/research/news/ai-chatbots-have-shown-they-have-an-empathy-gap-that-children-are-likely-to-miss
+[^3]: Common Sense Media (16 يوليو 2025). Nearly 3 in 4 teens have used AI companions, new national survey finds. https://about.commonsensemedia.org/press-room/press-releases/nearly-3-in-4-teens-have-used-ai-companions-new-national-survey-finds
+[^4]: Character.AI (2 ديسمبر 2026). Character.AI announces successful completion of Section 363 sales auction. https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/
+[^5]: Fortune (8 يناير 2026). Google and Character.AI agree to settle lawsuits over teen suicides. https://fortune.com/2026/01/08/google-character-ai-settle-lawsuits-teenage-child-suicides-chatbots/
+[^6]: CBS News (7 يناير 2026). AI company, Google settle lawsuit over Florida teen's suicide linked to Character.AI chatbot. https://www.cbsnews.com/news/google-settle-lawsuit-florida-teens-suicide-character-ai-chatbot
