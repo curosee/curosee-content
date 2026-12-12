@@ -110,6 +110,18 @@ Optional (wording, not a fail):
 1. Step 3: "before you look at your phone" became «قبل النظر إلى الهاتف» (whose phone is unclear). Closer: «حين أعود إلى البيت، هل يمكن أن نتحدّث قبل أن تنظر إلى هاتفك؟ وسأضع هاتفي جانبًا أنا أيضًا.»
 2. Offline step 4: "ask them to pick another time" became «فاطلب اختيار موعد آخر» (who picks is lost). Closer: «وإن لم يكن الوقت مناسبًا، فاطلب منهم أن يختاروا موعدًا آخر.»
 
+### Language es (language-es-13, round 1)
+
+On es Text 9bb6b3893fca3d81 against en Text 52f31b2e80ca33a6. None.
+
+Checked: speaks to the teen as tú throughout. Every help and safety passage is complete: "When nothing changes" (not your job, nothing taken, hidden, counted or read; ask again in a week; another adult, with all seven kinds named; a mum or dad very sad, scared or not themselves for a long time goes to one of those adults); "When to get help" (eating, left alone, hurt or frightened, drinking or shouting, "Díselo hoy a un adulto de confianza", the five adults); the danger sentence word for word as in help-wording.md; the young-reader self-harm sentence with "hoy", «¿Estás pensando en suicidarte?», and «Si el primer adulto no te escucha, cuéntaselo a otro.». Facts: 1453, 13 to 17, almost half twice, Croatia, 10 to 15, two years, 284, "a link, not proof", 10/20 minutes, ages 11 to 17, every link and footnote; reader-visible footnote parts in Spanish, source titles kept. Names: [plan familiar de medios](/tools/media-plan) as in messages/es.json; [Palabras que abren puertas](/courses/words-that-open-doors) as in course-names.md. The quoted lines are CuroSee's own suggested sentences, not source quotes. Title 56 characters, status machine, sourceHash 0749998c678ccf69 matches. No vosotros; móvil as established.
+
+Optional, not a fail:
+
+- Step 2: "Lo mejor es un rato tranquilo en el que estén a solas." can read as the parents being alone (Spain) rather than "alone together". Suggest: "Lo mejor es un rato tranquilo, a solas con tu madre o tu padre."
+- "Si tu madre o tu padre pasa mucho tiempo muy triste, con miedo o sin parecer el de siempre": "el de siempre" is masculine after "tu madre o tu padre". Suggest: "... con miedo o sin parecer la misma persona de siempre".
+- "haz un plan con ellos en el plan familiar de medios" repeats "plan". Suggest: "hagan juntos un plan con el [plan familiar de medios](/tools/media-plan)", or keep.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -120,4 +132,6 @@ Optional (wording, not a fail):
 | Second safety      | pass    | 52f31b2e80ca33a6 | safety2-a        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-12 | 2026-12-11 |
 | Language ar        | pass    | aa8c4b7ad92fd3c9 | language-ar-11   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-13 | 2026-12-11 |
+| Language es        | pass    | 9bb6b3893fca3d81 | language-es-13   | 2026-12-11 |
 | Advisor            | pass    | 52f31b2e80ca33a6 | advisor          | 2026-12-11 |

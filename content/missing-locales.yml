@@ -20,7 +20,7 @@ articles:
     locales: [fa]
     reason: due 2026-12-25
   my-parents-are-always-on-phones:
-    locales: [fr, es, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   partner-always-on-phone:
     locales: [fr, fa]
@@ -41,7 +41,7 @@ articles:
     locales: [fr, fa]
     reason: due 2026-12-25
   teen-stays-in-room:
-    locales: [fr, es, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   ten-days-without-screens:
     locales: [fa]
