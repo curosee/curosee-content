@@ -19,7 +19,7 @@ draft: false
 
 [توافق‌نامهٔ رسانه‌ای خانواده (خالی) ما را چاپ کنید](/print/family-agreement-blank). جاها و زمان‌های بدون صفحه‌نمایش از پیش در آن هست، و همین‌طور «پیش از نصب برنامه یا بازی تازه، اجازه می‌گیریم»، شارژ شدن گوشی‌ها بیرون از اتاق خواب، و «اگر چیزی در اینترنت حالمان را بد کرد، به یک بزرگ‌تر می‌گوییم. هیچ‌کس به خاطر گفتن تنبیه نمی‌شود.» بزرگ‌ترها هم قول می‌دهند، و جایی برای کوتاهی‌ها، تاریخی برای بازنگری و فضایی برای امضاها هست.
 
-بعد خط‌های مربوط به گوشی را اضافه کنید، حداکثر هشت خط، با فاعل «ما». مؤسسهٔ ملی امنیت سایبری اسپانیا پیمان خانوادگی‌اش را همین‌طور می‌نویسد: «فقط از این برنامه‌ها استفاده می‌کنیم»، «وقتی مطمئن نیستیم، در خانه می‌پرسیم».[^1]
+بعد خط‌های مربوط به گوشی را اضافه کنید، حداکثر هشت خط، با فاعل «ما». مؤسسهٔ ملی امنیت سایبری اسپانیا پیمان خانوادگی‌اش را همین‌طور می‌نویسد: فقط از این برنامه‌ها استفاده می‌کنیم، و وقتی مطمئن نیستیم، در خانه می‌پرسیم.[^1]
 
 | این را بنویسید | نه این را |
 | --- | --- |
@@ -53,6 +53,6 @@ draft: false
 2. نوشتهٔ همدیگر را بلند بخوانید.
 3. فقط سر کلمه‌ها بحث کنید، بعد خط‌هایی را که هر دو نگه می‌دارید روی توافق‌نامه بنویسید.
 
-[^1]: INCIBE, Instituto Nacional de Ciberseguridad (2024). Pactos de uso. https://incibe.es/sites/default/files/2024-09/pactos_de_uso.pdf
+[^1]: INCIBE, Instituto Nacional de Ciberseguridad (۲۰۲۴). Pactos de uso. https://incibe.es/sites/default/files/2024-09/pactos_de_uso.pdf
 
-[^2]: Bradt L, De Cock R, Zaman B, Grosemans E, Vansteenkiste M, Ponnet K, Geudens M, Soenens B (2026). Examining the reciprocal interplay between parental restrictive mediation, styles of mediation, and adolescent problematic gaming and gambling: A three-wave longitudinal study. *Journal of Research on Adolescence*, 36(4), e70336. https://doi.org/10.1111/jora.70336
+[^2]: Bradt L, De Cock R, Zaman B, Grosemans E, Vansteenkiste M, Ponnet K, Geudens M, Soenens B (۲۰۲۶). Examining the reciprocal interplay between parental restrictive mediation, styles of mediation, and adolescent problematic gaming and gambling: A three-wave longitudinal study. *Journal of Research on Adolescence*, 36(4), e70336. https://doi.org/10.1111/jora.70336

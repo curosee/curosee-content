@@ -103,6 +103,8 @@ Optional:
 
 Checked the diff: "la surveillance à son insu", as written, so secret monitoring of any kind is ruled out again; optional "Si la facture dépasse le forfait" applied. Nothing else changed; sourceHash, status, title and typography checked again. None.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: INCIBE example lines as reported speech (our translation, no quotation marks); footnote years in Persian digits.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
