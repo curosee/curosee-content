@@ -119,6 +119,8 @@ Checked the diff (199ab2a): « peut contacter l'enseignante » and « ce n'est p
 - Facts: no problem. هشت ساله، ۲۸ پژوهش، ۸٬۳۲۴ کودک، ۱۰ سالگی، چهار سال، ۸۹ خانواده، ۱۸۱ کودک، about half by lot، سه ساعت در هفته، دو هفته، ۷۴ کودک ۶ تا ۱۲ ساله، یک هفته، ۱۵ دقیقه، ۴ تا ۱۰ سالگی: all match. Glossary: "زمان تفریحی پای صفحه‌نمایش", "استفادهٔ مشکل‌ساز", "شبکه‌های اجتماعی". Footnotes 1-7 unchanged and in place, links unchanged; course link text as in course-names.md. Frontmatter: sourceHash 85b66b5d570a90e9 matches, status machine, title 53 characters, description 158.
 - Language: natural Persian; amber adapted to «زرد», "جلسهٔ اولیا و مربیان" is the local term. Script, digits, ZWNJ, punctuation right. Nothing optional.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote years and dates in Persian.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |

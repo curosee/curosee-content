@@ -69,16 +69,16 @@ ADHD (اختلال بیش‌فعالی و نقص توجه) وضعیتی است �
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: NHS (2025). Attention deficit hyperactivity disorder (ADHD): causes. https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/causes/
+[^1]: NHS (۲۰۲۵). Attention deficit hyperactivity disorder (ADHD): causes. https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/causes/
 
-[^2]: Thorell LB, Burén J, Ström Wiman J, Sandberg D, Nutley SB (2024). Longitudinal associations between digital media use and ADHD symptoms in children and adolescents: a systematic literature review. *European Child & Adolescent Psychiatry*, 33, 2503-2526. https://doi.org/10.1007/s00787-022-02130-3
+[^2]: Thorell LB, Burén J, Ström Wiman J, Sandberg D, Nutley SB (۲۰۲۴). Longitudinal associations between digital media use and ADHD symptoms in children and adolescents: a systematic literature review. *European Child & Adolescent Psychiatry*, 33, 2503-2526. https://doi.org/10.1007/s00787-022-02130-3
 
-[^3]: Nivins S, Mooney MA, Nigg J, Klingberg T (2026). Digital media, genetics, and risk for ADHD symptoms in children: a longitudinal study. *Pediatrics Open Science*, 2(1). https://doi.org/10.1542/pedsos.2025-000922
+[^3]: Nivins S, Mooney MA, Nigg J, Klingberg T (۲۰۲۶). Digital media, genetics, and risk for ADHD symptoms in children: a longitudinal study. *Pediatrics Open Science*, 2(1). https://doi.org/10.1542/pedsos.2025-000922
 
-[^4]: Schmidt-Persson J, Rasmussen MGB, Sørensen SO, et al. (2024). Screen media use and mental health of children and adolescents: a secondary analysis of a randomized clinical trial. *JAMA Network Open*, 7(7), e2419881. https://doi.org/10.1001/jamanetworkopen.2024.19881
+[^4]: Schmidt-Persson J, Rasmussen MGB, Sørensen SO, et al. (۲۰۲۴). Screen media use and mental health of children and adolescents: a secondary analysis of a randomized clinical trial. *JAMA Network Open*, 7(7), e2419881. https://doi.org/10.1001/jamanetworkopen.2024.19881
 
-[^5]: NHS (2025). Attention deficit hyperactivity disorder (ADHD): diagnosis. https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/diagnosis/
+[^5]: NHS (۲۰۲۵). Attention deficit hyperactivity disorder (ADHD): diagnosis. https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/diagnosis/
 
-[^6]: Fallone G, Acebo C, Seifer R, Carskadon MA (2005). Experimental restriction of sleep opportunity in children: effects on teacher ratings. *Sleep*, 28(12), 1561-1567. https://doi.org/10.1093/sleep/28.12.1561
+[^6]: Fallone G, Acebo C, Seifer R, Carskadon MA (۲۰۰۵). Experimental restriction of sleep opportunity in children: effects on teacher ratings. *Sleep*, 28(12), 1561-1567. https://doi.org/10.1093/sleep/28.12.1561
 
-[^7]: NHS (2025). Attention deficit hyperactivity disorder (ADHD). https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/
+[^7]: NHS (۲۰۲۵). Attention deficit hyperactivity disorder (ADHD). https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/
