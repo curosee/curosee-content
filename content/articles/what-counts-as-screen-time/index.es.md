@@ -19,7 +19,7 @@ Tú dices que la película de anoche cuenta como tiempo de pantalla. El otro pro
 
 Cuando un organismo da un número de horas, no cuenta todo lo que tiene pantalla.
 
-Para los menores de cinco años, la Organización Mundial de la Salud (OMS, 2019) da horas de tiempo de pantalla «sedentario», es decir, sentados y quietos. Sus ejemplos son la tele, los vídeos y los juegos de ordenador.[^1] A partir de los cinco, la OMS (2020) no da ninguna cifra y habla de pantallas «recreativas», es decir, de ocio: las que son por diversión.[^2] Algunos países sí dan una. Para los 6 a 12 años, Suecia (2026) cuenta las películas, los juegos y el resto del uso en el tiempo libre. Deja fuera las tareas escolares y cualquier aparato que un niño necesite por una discapacidad.[^3]
+Para los menores de cinco años, la Organización Mundial de la Salud (OMS, 2019) da horas de tiempo de pantalla «sedentario», es decir, sentados y quietos. Sus ejemplos son la tele, los vídeos y los juegos de computadora.[^1] A partir de los cinco, la OMS (2020) no da ninguna cifra y habla de pantallas «recreativas», es decir, de ocio: las que son por diversión.[^2] Algunos países sí dan una. Para los 6 a 12 años, Suecia (2026) cuenta las películas, los juegos y el resto del uso en el tiempo libre. Deja fuera las tareas escolares y cualquier aparato que un niño necesite por una discapacidad.[^3]
 
 Así que esta es nuestra regla: **mirar o jugar en una pantalla, por diversión, sentado.** Leer y hablar son otra cosa.
 
