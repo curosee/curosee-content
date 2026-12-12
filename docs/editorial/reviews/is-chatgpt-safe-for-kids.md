@@ -102,6 +102,21 @@ Checked and fine: under 13, not alone; the four key takeaways; 13, 13 to 17 with
 
 None. Fixed (9c992bf): sourceHash is now bef34d94fc00fbf0. The ai-for-homework, child-has-an-ai-friend and explain-ai-to-a-child links and sentences from origin/main are in, worded as asked. The five translated quotes (OpenAI twice in the text and once in the table, Google twice, Oregon) carry "(ترجمتنا)". "إنه يوم الأحد" was also taken. Nothing else changed. Links and footnotes match origin/main's en.
 
+### Language fr (language-fr-8, round 1)
+
+Checked against origin/main (sourceHash bef34d94fc00fbf0 is the main source hash; the stale warning on this branch is expected). The three new links (`ai-for-homework`, `child-has-an-ai-friend`, `explain-ai-to-a-child`) are in, with fitting text.
+
+- FACTS, the worst: the description drops a condition. Source: "From 13, it can be fine with linked accounts and the filters on." French: « Dès 13 ans, c'est possible avec des comptes reliés. » Write the whole description as (151 characters): "Avant 13 ans, pas de ChatGPT seul, et Gemini doit être activé par un parent. Dès 13 ans, c'est possible avec des comptes reliés et les filtres activés." Open.
+- LANGUAGE: heading « Dès 13 ans : reliez les comptes à découvert ». "À découvert" means exposed or overdrawn, not "in the open". Write: « Dès 13 ans : reliez les comptes en toute transparence ». Open.
+- LANGUAGE: the rule to say aloud, « Si ça dit quelque chose de bizarre ou qui te met mal, montre-le-moi à l'écran. » "Qui te met mal" is slang and reads unfinished. Write: « Si ça dit quelque chose de bizarre ou qui te met mal à l'aise, montre-le-moi à l'écran. » Open.
+- « (donc ni en France ni en Belgique) » in the first key takeaway: checked, supported. Google's footnote 3 page (support.google.com/gemini/answer/16109150, fetched 2026-12-11) says "Gemini Apps are not available for supervised accounts in the European Economic Area, Switzerland and the United Kingdom." France and Belgium are EU member states and so, by the EEA agreement, in the European Economic Area: the gloss restates the source for a French or Belgian reader and adds no claim. Not a problem; keep it (it is a localizing gloss, and the body and table name only the EEA, as the source does).
+- Translated quotes: every English quote ("might sound confident—even when it's wrong", "can hallucinate ...", "not a person and cannot think for itself or feel emotions", "not real-time monitoring", "easily bypassed", "reduce sensitive content") is given as reported speech without quotation marks. Fine under the rule.
+- Checked and fine. Safety: under 13 not alone, on your account; teen protections when OpenAI thinks the user is under 18; no setting lets you read the chats; alerts only in serious cases after human review, "ce n'est pas une surveillance en temps réel", may miss risks, a last safety net; the rule « Si c'est sexuel, ne fais pas de capture d'écran et ne l'envoie pas ; dis-le-moi, c'est tout. Tu n'auras pas d'ennuis. »; a chatbot talking about self-harm: « agissez aujourd'hui. Restez avec lui ... « Est-ce que tu penses à te tuer ? » »; both help-wording sentences word for word. Facts: ages 13 and 13-17, EEA, Switzerland and UK, the table cells, 17 November 2026 Multnomah County, allegations not findings, KIDS Act 17 September 2026 still a proposal; footnotes 1-10 unchanged; course title as on the site. Title 59 characters, description 156 now (151 after the fix); French spacing throughout.
+
+### Language fr (language-fr-8, round 2)
+
+- Checked fcbfd69: the description is the corrected one, with « et les filtres activés » (152 characters); the heading is « reliez les comptes en toute transparence »; the rule says « qui te met mal à l'aise »; French spacing kept; nothing else changed. The « (donc ni en France ni en Belgique) » gloss stays (coordinator ruling, consistent with my round 1 note). Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -112,4 +127,6 @@ None. Fixed (9c992bf): sourceHash is now bef34d94fc00fbf0. The ai-for-homework, 
 | Second safety      | pass    | ab7a3993a48895d0 | safety2-f       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
 | Language ar        | pass    | 00941ac3bcd63455 | language-ar-6   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
+| Language fr        | pass    | b85432e1d60e7f26 | language-fr-8   | 2026-12-11 |
 | Advisor            | pass    | ab7a3993a48895d0 | advisor         | 2026-12-11 |

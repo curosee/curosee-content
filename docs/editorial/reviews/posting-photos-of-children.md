@@ -106,6 +106,16 @@ Checked and fine: the misuse paragraph keeps all four actions (لا تلتقطو
 
 None. Fixed (38ccc8b): sourceHash is now b1adb31c5276f582, origin/main's source Hash. The misuse paragraph links to [حين يهدّد أحدٌ بنشر صور طفلكم](/articles/child-blackmailed-online), as on main. The CNIL sentence has no quotation marks now. The optional link text «الاتفاق العائلي» was also taken. Nothing else changed. Links and footnotes match origin/main's en.
 
+### Language fr (language-fr-8, round 1)
+
+Checked against origin/main (sourceHash b1adb31c5276f582 is the main source hash; the stale warning on this branch is expected).
+
+- The uniform and jumper adaptation keeps the privacy point: the intro still puts « le nom de l'école sur le sweat » in the photo (what identifies the school), the table keeps « tout ce qui porte le nom de l'école » and « Devant l'école », and step 2 still says « Pas de nom d'école, pas d'uniforme ». « ou avec un logo » in the table is the French equivalent of a school uniform (a school sweatshirt with its logo) and makes the same point. Fine.
+- CNIL quotes verified on cnil.fr (footnote 1 page, fetched 2026-12-11): « la CNIL déconseille fortement de partager des photos ou des vidéos de vos enfants » and « de dénuder les mineurs à partir de photographies publiées sur les réseaux sociaux ». Both quoted words are the CNIL's own French, and the page gives the Fondation pour l'Enfance 50 % figure on pedocriminal forums. The translated-quotes rule is met.
+- Checked and fine. Safety: the picture sentence whole (« ne faites jamais de capture d'écran ... même pour la signaler »); note where and when; report to the platform and to the police or a child-protection service; « N'affrontez pas la personne qui l'a publiée, même si vous la connaissez »; new main link `child-blackmailed-online` with its new text; both help-wording sentences word for word, then « Posez la question franchement : « Est-ce que tu penses à te tuer ? » ». Facts: law n° 2024-120 of 19 February 2024, the family judge, "Other countries have their own rules", the 2024 report, the share-not-chance caveat, the Swedish study, ages 3-12 and 30 minutes; footnotes 1-3 unchanged. Link text « accord familial vierge » as in the other fr articles. Title 60 characters (at the limit), description 155; French spacing throughout.
+- Optional: « Oui, partagez-la » comes before any photo is named in French (the intro lists a cartable, a sweat and a smile); « Oui, partagez cette photo » reads more easily.
+- Optional: « n'aiment pas être partagés sans qu'on leur demande » is softer than "resent"; « en veulent à leurs parents de les publier sans leur demander » is closer.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -118,4 +128,6 @@ None. Fixed (38ccc8b): sourceHash is now b1adb31c5276f582, origin/main's source 
 | Language es        | pass    | b85b19872001eea7 | language-es-7   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
 | Language ar        | pass    | ab7d5405519983d3 | language-ar-6   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
+| Language fr        | pass    | 1a14bcaab8376930 | language-fr-8   | 2026-12-11 |
 | Advisor            | pass    | 5cac05f06a862b4e | advisor         | 2026-12-11 |

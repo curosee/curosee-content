@@ -109,6 +109,14 @@ Checked and fine: "apps built to be a friend are for adults"; Common Sense: no o
 
 None. Fixed (43c77d2): sourceHash is now b965dbc58d376168. The Character.AI sentence and the explain-ai-to-a-child link are in, worded as asked. Both research quotes carry "(ترجمتنا)", and the Cambridge one now reads as Arabic. "ويُفضَّل أن تكونوا أنتم" was also taken. Nothing else changed. Links and footnotes match origin/main's en.
 
+### Language fr (language-fr-8, round 1)
+
+Checked against origin/main (sourceHash b965dbc58d376168 is the main source hash; the stale warning on this branch is expected). The two new links (`is-character-ai-safe`, `explain-ai-to-a-child`) are in, with fitting text.
+
+- Checked and fine. Safety: the four warning signs complete; "It turns sexual": ask without making the child show anything, « Ce n'est pas ta faute. », don't open a sexual picture, the picture sentence whole, note the account name and dates, ask the police; "It hears about hurting themselves": « agissez aujourd'hui. Restez avec lui et demandez : « Est-ce que tu penses à te tuer ? » »; companion apps kept for adults and Common Sense Media's under-18 advice; both help-wording sentences word for word. Facts: 72 %, about one in three twice, teens 13 to 17, the table rows, the January 2026 settlement in the Middle District of Florida; footnotes 1-6 unchanged. Translated quotes: Ying Xu's "always agreeable and encouraging" and the Cambridge "lifelike, quasi-human confidantes" are given as reported speech without quotation marks; the child's line and « notre secret » are not source quotes. Fine. Printable name « Ouvrir le dialogue » matches content/pocket-aids/conversation-starters/index.fr.yml; course title as on the site. Title 47 characters, description 157; French spacing throughout.
+- Optional: « Restez léger » is masculine for a "vous" reader; « Gardez un ton léger » fits every parent.
+- Optional: « qu'il veut se faire du mal ou ne plus vivre » could follow the help wording, « ou ne plus vouloir vivre ».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -119,4 +127,6 @@ None. Fixed (43c77d2): sourceHash is now b965dbc58d376168. The Character.AI sent
 | Second safety      | pass    | e9b028372cf046db | safety2-f       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
 | Language ar        | pass    | 3a136101bc82ced7 | language-ar-6   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
+| Language fr        | pass    | 7a57ba9dfbf52b53 | language-fr-8   | 2026-12-11 |
 | Advisor            | pass    | e9b028372cf046db | advisor         | 2026-12-11 |
