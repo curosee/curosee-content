@@ -116,6 +116,10 @@ Checked the diff (08ad5c4): « peut être défini depuis l'appareil d'un parent 
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: Apple quote marked (ترجمتنا); footnotes: dates, access notes and glosses in Arabic.
 - Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: translated Apple quote as reported speech.
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass. Apple sentence in reported speech keeps meaning and attribution. "Aprobar en" verified on Apple's es-es page (the button reads “Aprobar en [dispositivo]”).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -124,7 +128,7 @@ Checked the diff (08ad5c4): « peut être défini depuis l'appareil d'un parent 
 | Sources            | pass    | 534bdd0001edacbf | sources-df        | 2026-12-11 |
 | Quality and safety | pass    | 534bdd0001edacbf | safety-df         | 2026-12-11 |
 | Translator es      | written |                  | translator-polish | 2026-12-11 |
-| Language es        | pass    | c96fde23e7a9b0bf | language-es-2     | 2026-12-11 |
+| Language es        | pass    | 90dee410443b48d7 | language-es-fA    | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-6   | 2026-12-11 |
 | Language ar        | pass    | cd9ae68cda117627 | language-ar-fA    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-5   | 2026-12-11 |

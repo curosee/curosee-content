@@ -153,6 +153,10 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: safety: «راجعوا طبيب
 
 Language ar, follow-ups (2026-12-12), language-ar-fB: pass
 
+Editor es, follow-ups (2026-12-12), editor-es-B: pocket aid link text "Cuando sube el tono" (its title); footnotes 1-2 dates and survey notes written in Spanish.
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. Pocket card link text "Cuando sube el tono" matches; footnotes 1-2 dates and survey notes in Spanish, numbers unchanged (1453, 13 a 17, 2023, 44 países); nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -164,7 +168,7 @@ Language ar, follow-ups (2026-12-12), language-ar-fB: pass
 | Translator ar      | translated (machine), round 1 fixes applied |                  | translator-ar-1 | 2026-12-11 |
 | Language ar        | pass                                        | 8a05ef65593b7120 | language-ar-fB  | 2026-12-12 |
 | Translator es      | written                                     |                  | translator-es-6 | 2026-12-11 |
-| Language es        | pass                                        | e58220bfbcfe35c2 | language-es-6   | 2026-12-11 |
+| Language es        | pass                                        | fa90319029a2e886 | language-es-fB  | 2026-12-12 |
 | Translator fa      | written                                     |                  | translator-fa-5 | 2026-12-11 |
 | Language fa        | pass                                        | 2c6c343a448c55b1 | language-fa-5   | 2026-12-11 |
 | Translator fr      | written                                     |                  | translator-fr-5 | 2026-12-11 |

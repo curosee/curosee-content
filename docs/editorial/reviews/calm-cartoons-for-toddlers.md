@@ -101,6 +101,10 @@ Checked the diff (ab503c2): the three optional fixes applied as written (« Celu
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: UK guidance quote marked (ترجمتنا); content-recommender link text = site title; footnotes: dates, access notes and glosses in Arabic (pages).
 - Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: translated UK guidance quote as reported speech; tool link text "Apps, juegos y series según la edad".
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass. UK guidance sentence keeps its meaning and attribution in reported speech.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -109,7 +113,7 @@ Checked the diff (ab503c2): the three optional fixes applied as written (« Celu
 | Sources            | pass    | 4228adb3d97fd1d9 | sources-3a      | 2026-12-11 |
 | Quality and safety | pass    | 4228adb3d97fd1d9 | safety-3a       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-3 | 2026-12-11 |
-| Language es        | pass    | 221a3dd3f665d5ff | language-es-3   | 2026-12-11 |
+| Language es        | pass    | 0461e852f8a2afd6 | language-es-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
 | Language ar        | pass    | e63c650431fd9e39 | language-ar-fA  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |

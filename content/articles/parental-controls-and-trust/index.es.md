@@ -75,7 +75,7 @@ La edad orienta, pero la madurez importa más. Niños de la misma edad pueden es
 | **Compartir** | Domina lo básico y te avisa cuando algo va mal | Algunos controles relajados, límites acordados, conoces las apps y los amigos, momentos abiertos de «enséñame» |
 | **Dar un paso atrás** | Demuestra buen juicio con el tiempo | Tu hijo gestiona sus propios ajustes, mantienes las normas de sueño y sigues disponible para hablar |
 
-Pasen juntos al siguiente paso y acuerden una fecha de revisión. Retrocedan un tiempo si algo va mal y vuelvan a intentarlo. Para el primer teléfono, nuestro [artículo sobre la edad del móvil](/articles/right-age-first-phone) compara las etapas francesas con otros consejos. Anoten los pasos en un plan familiar con la [herramienta de plan de medios](/tools/media-plan).
+Pasen juntos al siguiente paso y acuerden una fecha de revisión. Retrocedan un tiempo si algo va mal y vuelvan a intentarlo. Para el primer teléfono, nuestro [artículo sobre la edad del móvil](/articles/right-age-first-phone) compara las etapas francesas con otros consejos. Anoten los pasos en un plan familiar con la herramienta [Plan familiar de medios](/tools/media-plan).
 
 ## ¿Debería vigilar a mi hijo en secreto?
 
@@ -119,7 +119,7 @@ Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy y quéda
 3. Juntos, escriban al lado una responsabilidad que la acompañe, como dejar el móvil fuera del dormitorio por la noche.
 4. Acuerden una fecha de revisión dentro de dos a cuatro semanas y escríbanla en el papel.
 
-Imprimible: escribe lo acordado en nuestro [acuerdo familiar en blanco](/print/family-agreement-blank), fírmenlo juntos y ponlo en la nevera con la escalera.
+Imprimible: escribe lo acordado en nuestro [acuerdo familiar sobre pantallas (en blanco)](/print/family-agreement-blank), fírmenlo juntos y ponlo en la nevera con la escalera.
 
 Este artículo es información general, no consejo médico ni legal. Si te preocupa la seguridad de tu hijo, habla con un profesional cualificado.
 

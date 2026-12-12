@@ -100,6 +100,10 @@ Pass. "las lentes graduadas" and "frente a una pantalla" applied; nothing else c
 - Language ar, follow-ups (2026-12-12), language-ar-fA: fail. [^1] keeps "Summary:" in English before the cochrane.org URL: write «ملخّص (بالإنجليزية):» there (as in offline-play-ideas-under-5); titles and URLs unchanged. Everything else in the follow-up diff is right.
 - Language ar, follow-ups round 2 (2026-12-12), language-ar-fA: pass. [^1] now reads «ملخّص (بالإنجليزية):»; title and URLs unchanged, nothing else changed.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: tool link text "Sueño y pantallas".
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -112,7 +116,7 @@ Pass. "las lentes graduadas" and "frente a una pantalla" applied; nothing else c
 | Translator ar      | written |                  | translator-ar-3   | 2026-12-11 |
 | Language ar        | pass    | eb17dcd84d69cba9 | language-ar-fA    | 2026-12-12 |
 | Translator es      | written |                  | translator-es-4   | 2026-12-11 |
-| Language es        | pass    | cef5a8bb189b25fb | language-es-4     | 2026-12-11 |
+| Language es        | pass    | 7450b8f83fa1ea93 | language-es-fA    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-3   | 2026-12-11 |
 | Language fa        | pass    | 9a0fd23e247cb23f | language-fa-3     | 2026-12-11 |
 | Advisor            | pass    | 333a94ad390a1d81 | advisor           | 2026-12-11 |

@@ -120,6 +120,10 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: /tools/media-plan link text «�
 
 Language ar, follow-ups (2026-12-12), language-ar-fB: pass
 
+Editor es, follow-ups (2026-12-12), editor-es-B: scheduler labels quoted as in the UI («Con pantallas», not «Pantallas sí»); link text "planificador familiar de pantallas" (tool title).
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "planificador familiar de pantallas" and the slot names «Con pantallas», «Limitado», «Sin pantallas» match messages/es.json; no vosotros forms left; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -129,7 +133,7 @@ Language ar, follow-ups (2026-12-12), language-ar-fB: pass
 | Quality and safety | pass    | c17fbb305c49d96a | safety-bh       | 2026-12-11 |
 | Second safety      | pass    | c17fbb305c49d96a | safety2-a       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-3 | 2026-12-11 |
-| Language es        | pass    | b85df921ab7c911c | language-es-3   | 2026-12-11 |
+| Language es        | pass    | d764ee333844eeb2 | language-es-fB  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
 | Language ar        | pass    | aab07920be9b8f47 | language-ar-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |

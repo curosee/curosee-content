@@ -43,7 +43,7 @@ Los videojuegos pueden alimentar las amistades y también quitarles sitio. Mucho
 
 Para muchos niños, sí. Los amigos se encuentran en un juego después del colegio como las generaciones anteriores se encontraban en el parque. Los juegos también les dan algo de qué hablar en el colegio.
 
-Una revisión muy citada de Granic y sus colegas (2014) sostuvo que la investigación se había centrado sobre todo en los daños y que hacía falta una mirada más equilibrada. Los autores señalaron que los juegos se han vuelto "cada vez más complejos, diversos, realistas y sociales", y resumieron los primeros indicios de beneficios, también sociales.[^1] También dijeron que hacía falta más investigación.
+Una revisión muy citada de Granic y sus colegas (2014) sostuvo que la investigación se había centrado sobre todo en los daños y que hacía falta una mirada más equilibrada. Los autores señalaron que los juegos se han vuelto cada vez más complejos, diversos, realistas y sociales, y resumieron los primeros indicios de beneficios, también sociales.[^1] También dijeron que hacía falta más investigación.
 
 La investigación más reciente preocupa más. Una revisión de 2025 reunió estudios a largo plazo con casi 300 000 niños. Los que jugaban más tendían a tener después más problemas emocionales y de conducta, y los que ya tenían esos problemas tendían a jugar más después. Los dos vínculos eran más fuertes con los videojuegos que con otros usos de las pantallas.[^2] La revisión no trataba de la amistad en particular, y estudios así no pueden aclarar del todo qué causa qué.
 
@@ -83,7 +83,7 @@ Muestra interés antes de poner normas. Prueba estas cinco preguntas.
 - **Proteger algunos momentos.** Mantén las comidas y la hora antes de dormir sin juegos.
 - **Traer a los amigos a casa.** Invita a un amigo que tu hijo ya conozca en persona, como un compañero de clase, a jugar juntos y luego hacer otra cosa.
 
-¿Buscas buenos juegos para probar juntos? Nuestro [recomendador de contenidos](/tools/content-recommender) puede sugerir ideas según la edad y los intereses.
+¿Buscas buenos juegos para probar juntos? Nuestra herramienta [Apps, juegos y series según la edad](/tools/content-recommender) puede sugerir ideas según la edad y los intereses.
 
 ## Cuándo pedir ayuda
 
@@ -119,6 +119,6 @@ Habla también con un médico si tu hijo parece muy triste o solo, o si el juego
 
 [^2]: Vasconcellos RP, Sanders T, Lonsdale C, Parker P, et al. (2025). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
 
-[^3]: CEOP Education (UK National Crime Agency). Online grooming. https://www.ceopeducation.co.uk/parents/articles/online-grooming/ and Kids Helpline (Australia). Understanding online grooming. https://kidshelpline.com.au/parents/issues/understanding-online-grooming
+[^3]: CEOP Education (Agencia Nacional contra el Crimen del Reino Unido). Online grooming. https://www.ceopeducation.co.uk/parents/articles/online-grooming/ y Kids Helpline (Australia). Understanding online grooming. https://kidshelpline.com.au/parents/issues/understanding-online-grooming
 
-[^4]: The Cyber Helpline. Dealing with online grooming (why not to block or delete straight away). https://thecyberhelpline.com/guides/online-grooming-usa
+[^4]: The Cyber Helpline. Dealing with online grooming (por qué no bloquear ni borrar enseguida). https://thecyberhelpline.com/guides/online-grooming-usa

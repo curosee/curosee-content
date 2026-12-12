@@ -38,7 +38,7 @@ Empieza las actualizaciones durante la cena, que tardan. Dónde tocar está en l
 4. **Llamadas y mensajes.** Añade a la familia, a los amigos, al colegio, a un adulto de confianza que no viva en casa y una línea de ayuda gratuita para niños ([Find A Helpline](https://findahelpline.com) las recoge por países). Si no, estos ajustes pueden bloquear esa llamada. No llegan a WhatsApp, Snapchat ni a los juegos. Ahí, lo que más ayuda es la promesa del paso 1.
 5. **Llamadas desconocidas.** Pueden ir al buzón de voz, y lo escuchas con tu hijo.
 6. **Límites de apps.** Elígelos con tu hijo.
-7. **El acuerdo.** Nuestro [acuerdo familiar en blanco](/print/family-agreement-blank) ya dice que los móviles se cargan fuera de los dormitorios y que nadie se mete en líos por contarlo. Los adultos también firman. Para más normas, prueba la [herramienta de plan de medios](/tools/media-plan).
+7. **El acuerdo.** Nuestro [acuerdo familiar en blanco](/print/family-agreement-blank) ya dice que los móviles se cargan fuera de los dormitorios y que nadie se mete en líos por contarlo. Los adultos también firman. Para más normas, prueba la herramienta [Plan familiar de medios](/tools/media-plan).
 8. **La carga.** Acompaña a tu hijo a dejar el móvil en la cocina para pasar la noche.
 
 ## Dónde tocar

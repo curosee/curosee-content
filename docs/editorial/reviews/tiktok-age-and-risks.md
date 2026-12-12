@@ -124,6 +124,10 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1-4, 6: dates, notes 
 
 Language ar, follow-ups (2026-12-12), language-ar-fB: pass
 
+Editor es, follow-ups (2026-12-12), editor-es-B: course link text matches course-names.md ("Criar a los hijos en un mundo digital"); stranger sentence checked, already clear (the stranger writes to the child, the child comes to you), unchanged.
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. Course link text "Criar a los hijos en un mundo digital" matches course-names.md; the stranger sentence is clear (the stranger writes to the child, the child comes to you); nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -133,7 +137,7 @@ Language ar, follow-ups (2026-12-12), language-ar-fB: pass
 | Quality and safety | pass    | 0d50878fa9c18331 | safety-bh         | 2026-12-11 |
 | Second safety      | pass    | 0d50878fa9c18331 | safety2-d         | 2026-12-11 |
 | Translator es      | written |                  | translator-polish | 2026-12-11 |
-| Language es        | pass    | 3cf499ed62e2d648 | language-es-2     | 2026-12-11 |
+| Language es        | pass    | 9bd39ea05b5fab31 | language-es-fB    | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-7   | 2026-12-11 |
 | Language ar        | pass    | ad2b70a894a91dfa | language-ar-fB    | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-7   | 2026-12-11 |

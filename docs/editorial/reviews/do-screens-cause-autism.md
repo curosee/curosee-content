@@ -116,6 +116,10 @@ Checked the diff (c984091): the new title « Les écrans causent-ils l'autisme ?
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: SAFETY: راجعوا طبيبًا في أقرب وقت (was قريبًا); two translated quotes marked (ترجمتنا); English gloss of the Saudi MoH title removed.
 - Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: two translated labels now quote the English original with the translation in brackets; translated quote «no está suficientemente respaldada» as reported speech.
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass. English labels in quotes with a Spanish gloss in brackets are clear; the review's "not sufficiently supported" in reported speech keeps its meaning.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
@@ -127,7 +131,7 @@ Checked the diff (c984091): the new title « Les écrans causent-ils l'autisme ?
 | Translator ar      | translated (machine) |                  | translator-ar-1 | 2026-12-11 |
 | Language ar        | pass                 | 027f89cec11c5205 | language-ar-fA  | 2026-12-12 |
 | Translator es      | written              |                  | translator-es-3 | 2026-12-11 |
-| Language es        | pass                 | 7edd60756bf66c76 | language-es-3   | 2026-12-11 |
+| Language es        | pass                 | d63c3957e9753a64 | language-es-fA  | 2026-12-12 |
 | Translator fr      | written              |                  | translator-fr-3 | 2026-12-11 |
 | Language fr        | pass                 | b19c664c2b413920 | language-fr-3   | 2026-12-11 |
 | Translator fa      | written              |                  | translator-fa-2 | 2026-12-11 |

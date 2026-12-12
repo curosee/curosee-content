@@ -35,7 +35,7 @@ Un estudio neerlandés registró durante tres semanas el móvil de 155 adolescen
    La última tarea es frecuente. En una encuesta a 684 adolescentes de Australia Meridional, unos seis de cada diez usaban la tecnología al acostarse para distraerse de pensamientos negativos, al menos a veces. Los que respondieron simplemente que sí tenían más probabilidades de contar algún problema de sueño.[^4] Un adolescente que desliza la pantalla para acallar sus preocupaciones necesita otro sitio donde dejarlas.
 3. **Elige un solo lugar de carga** fuera de los dormitorios, para todos los móviles de la casa. Acuerda con todos a qué hora van allí. La Sociedad Canadiense de Pediatría propone apagar las pantallas al menos una hora antes de dormir.[^5] Escríbelo en nuestro [plan familiar de medios](/tools/media-plan) e imprímelo.
 4. **Empieza la misma noche, con todos.** Si el móvil de un padre o una madre sigue durmiendo arriba, la norma no parecerá justa. El lugar de carga es una norma de la casa, no un castigo, así que no se quita ni se devuelve según el comportamiento.
-5. **Revisa las noches con tu hijo** al cabo de la primera semana con nuestra [prueba de sueño y pantallas](/tools/sleep-risk-calculator).
+5. **Revisa las noches con tu hijo** al cabo de la primera semana con nuestra prueba [Sueño y pantallas](/tools/sleep-risk-calculator).
 
 ## Cuando el móvil desaparece del cargador
 

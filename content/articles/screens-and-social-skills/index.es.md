@@ -7,7 +7,7 @@ updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants/children-classroom-craft-table.webp
-imageAlt: Unos niños, sentados uno al lado del otro en una mesa larga de manualidades en un aula, dibujan y cogen rotuladores de cajas compartidas.
+imageAlt: Unos niños, sentados uno al lado del otro en una mesa larga de manualidades en un aula, dibujan y toman marcadores de cajas compartidas.
 imageCredit: Cdc / Unsplash
 faq:
   - q: ¿Pueden las pantallas hacer que un niño sea autista?
@@ -87,7 +87,7 @@ La timidez es un temperamento, no un problema que arreglar. Algunos niños tími
 4. **Ver juntos y hablar** de cómo se sentían los personajes y qué podrían haber hecho.
 5. **Hacer sitio a los amigos:** quedadas, actividades, deporte o tiempo con los primos.
 
-Anota los momentos sin pantallas, como las comidas y las quedadas, en un plan familiar con nuestra [herramienta de plan de medios](/tools/media-plan).
+Anota los momentos sin pantallas, como las comidas y las quedadas, en un plan familiar con nuestra herramienta [Plan familiar de medios](/tools/media-plan).
 
 ## Cuándo pedir ayuda
 
@@ -114,7 +114,7 @@ Estas señales no significan que la causa sean las pantallas, pero merecen una m
 3. Todos adivinan. Luego pregunta: «¿Cuándo te sentiste así por última vez? ¿Qué te ayudó?»
 4. Con los mayores, añade emociones más difíciles como celoso, avergonzado o aliviado.
 
-Imprimible: nuestras [ideas para iniciar una conversación](/printables/conversation-starters) te dan más preguntas para la cena.
+Imprimible: nuestras tarjetas [Abrir la conversación](/printables/conversation-starters) te dan más preguntas para la cena.
 
 Este artículo es información general, no consejo médico. Si te preocupa el desarrollo de tu hijo, habla con tu pediatra o con un profesional cualificado.
 

@@ -17,7 +17,7 @@ Sábado, las 10 de la mañana. Tu hijo de nueve años ha vaciado el lavavajillas
 
 ## Qué encontraron dos estudios
 
-Dos encuestas preguntaron a padres y madres cómo gestionan las pantallas. En Canadá, entre 62 niños de un año y medio a cinco años, los hijos de las madres que usaban las pantallas para manejar su comportamiento pasaban más tiempo ante las pantallas entre semana.[^1] En Estados Unidos, entre 10 048 niños de 12 y 13 años, los hijos de los padres que usaban las pantallas «como premio o castigo» pasaban más tiempo ante las pantallas y tenían más problemas con los videojuegos.[^2] En los dos estudios, poner límites y estar pendiente del uso iba unido a menos tiempo.
+Dos encuestas preguntaron a padres y madres cómo gestionan las pantallas. En Canadá, entre 62 niños de un año y medio a cinco años, los hijos de las madres que usaban las pantallas para manejar su comportamiento pasaban más tiempo ante las pantallas entre semana.[^1] En Estados Unidos, entre 10 048 niños de 12 y 13 años, los hijos de los padres que usaban las pantallas como premio o castigo pasaban más tiempo ante las pantallas y tenían más problemas con los videojuegos.[^2] En los dos estudios, poner límites y estar pendiente del uso iba unido a menos tiempo.
 
 Los dos estudios son una foto fija: no pueden decir qué vino primero. Puede que los padres de un niño al que ya le encantan las pantallas las usen más a menudo como palanca. Encaja con nuestra opinión, sin demostrarla: en cuanto los minutos se convierten en sueldo, la pantalla pasa a ser lo más valioso de la casa.
 

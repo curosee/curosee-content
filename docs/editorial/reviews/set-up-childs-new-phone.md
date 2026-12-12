@@ -168,6 +168,10 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: /tools/media-plan link text Â«Ø
 
 Language ar, follow-ups (2026-12-12), language-ar-fB: pass
 
+Editor es, follow-ups (2026-12-12), editor-es-B: tool link text now names the tool "Plan familiar de medios".
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan familiar de medios" matches; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -178,7 +182,7 @@ Language ar, follow-ups (2026-12-12), language-ar-fB: pass
 | Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
 | Language ar        | pass    | 363a8d4e05d13f25 | language-ar-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
-| Language es        | pass    | 80879ebf2c551067 | language-es-5   | 2026-12-11 |
+| Language es        | pass    | 15e8d01769845d85 | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
 | Language fa        | pass    | b10a6fd4deeba56a | language-fa-5   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |

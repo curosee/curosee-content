@@ -7,7 +7,7 @@ updated: "2026-12-11"
 author: curosee-team
 category: parental-education
 image: /media/articles/la-france-veut-reguler-le-temps-decran-des-enfants/cover.webp
-imageAlt: Estudiantes de secundaria trabajan con ordenadores en un aula mientras habla un profesor
+imageAlt: Estudiantes de secundaria trabajan con computadoras en un aula mientras habla un profesor
 imageCredit: Catgirlmutant / Unsplash
 faq:
   - q: ¿Los 10 años son demasiado pronto para un móvil?
@@ -79,7 +79,7 @@ Si la mayoría de estos puntos aún no están ahí, no pasa nada. Solo significa
 
 Un primer móvil no tiene por qué ser un smartphone. Los pasos pequeños permiten practicar.
 
-1. **Acuerda las normas primero.** Escribe dónde duerme el móvil por la noche, cuándo se apaga y a quién puede contactar tu hijo. Prométele que nunca perderá el móvil por contarte que algo ha ido mal. Nuestra [herramienta de plan de medios](/tools/media-plan) puede ayudarte.
+1. **Acuerda las normas primero.** Escribe dónde duerme el móvil por la noche, cuándo se apaga y a quién puede contactar tu hijo. Prométele que nunca perderá el móvil por contarte que algo ha ido mal. Nuestra herramienta [Plan familiar de medios](/tools/media-plan) puede ayudarte.
 2. **Empieza por lo básico.** Un móvil o un reloj que solo llame y envíe mensajes basta para comunicarse.
 3. **Usa una tableta familiar compartida** para juegos y vídeos antes que un dispositivo personal.
 4. **Deja los móviles fuera de los dormitorios por la noche.** Elige un único lugar de carga para toda la familia.

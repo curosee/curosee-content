@@ -87,7 +87,7 @@ Elige un momento relajado, uno al lado del otro en vez de cara a cara. Usa un to
 >
 > **Adolescente:** Bien.
 >
-> **Madre o padre:** Vale. No quiero quitarte el móvil. Solo quiero saber cómo estás. ¿Te ronda algo por la cabeza?
+> **Madre o padre:** De acuerdo. No quiero quitarte el móvil. Solo quiero saber cómo estás. ¿Te ronda algo por la cabeza?
 >
 > **Adolescente:** Cosas con amigos.
 >
@@ -99,7 +99,7 @@ Pero si tu hijo parece sin esperanza, se despide como si fuera para siempre o se
 
 Si te cuenta que alguien le hace daño o lo amenaza, dile que no es culpa suya. Mantén a tu hijo lejos de esa persona, pero no te enfrentes a ella, aunque la conozcas, y no borres nada.[^8] Busca ayuda ese mismo día en un servicio de protección de la infancia, un médico, una línea de ayuda o la policía, empezando por lo más seguro para tu hijo.
 
-Si alguien de tu familia tiene dificultades con las pantallas y no sabes cómo ayudar, nuestro curso [Alguien a quien quiero está perdido en las pantallas](/courses/someone-i-love-lost-in-screens) ofrece apoyo paso a paso.
+Si alguien de tu familia tiene dificultades con las pantallas y no sabes cómo ayudar, nuestro curso [Alguien a quien quiero está perdido entre las pantallas](/courses/someone-i-love-lost-in-screens) ofrece apoyo paso a paso.
 
 ## Cuándo pedir ayuda
 
@@ -127,7 +127,7 @@ Habla con tu médico o con un profesional de salud mental si:
 3. Busca con él tres cosas a su alrededor: un sonido, un color, algo que los haga sonreír.
 4. Al final, pregunta: «¿Lo repetimos esta semana?».
 
-Imprimible: nuestras [ideas para iniciar una conversación](/printables/conversation-starters) pueden ayudarte a hablar por el camino.
+Imprimible: nuestras tarjetas [Abrir la conversación](/printables/conversation-starters) pueden ayudarte a hablar por el camino.
 
 Este artículo es información general, no consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
@@ -136,7 +136,7 @@ Este artículo es información general, no consejo médico. Si te preocupa tu hi
 [^3]: Orben A, Przybylski AK (2019). The association between adolescent well-being and digital technology use. *Nature Human Behaviour*, 3(2), 173-182. https://doi.org/10.1038/s41562-018-0506-1
 [^4]: National Academies of Sciences, Engineering, and Medicine (2024). *Social Media and Adolescent Health*. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396
 [^5]: Dazzi T, Gribble R, Wessely S, Fear NT (2014). Does asking about suicide and related behaviours induce suicidal ideation? What is the evidence? *Psychological Medicine*, 44(16), 3361-3363. https://doi.org/10.1017/S0033291714001299
-[^6]: National Institute of Mental Health (US). Warning Signs of Suicide. https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide
-[^7]: MyHealth.Alberta.ca (Government of Alberta, Canada). Talking About Suicide to Someone You're Worried About. https://myhealth.alberta.ca/Health/pages/conditions.aspx?hwid=acl8543&lang=en
+[^6]: National Institute of Mental Health (Estados Unidos). Warning Signs of Suicide. https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide
+[^7]: MyHealth.Alberta.ca (Gobierno de Alberta, Canadá). Talking About Suicide to Someone You're Worried About. https://myhealth.alberta.ca/Health/pages/conditions.aspx?hwid=acl8543&lang=en
 [^8]: Kids Helpline (Australia). Responding to disclosures of child abuse. https://kidshelpline.com.au/parents/issues/responding-disclosures-child-abuse
-[^9]: National Health Service (UK). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ and Poisoning. https://www.nhs.uk/conditions/poisoning/
+[^9]: National Health Service (Reino Unido). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ y Poisoning. https://www.nhs.uk/conditions/poisoning/

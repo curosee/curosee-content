@@ -32,7 +32,7 @@ Google describe estos niveles en sus páginas de ayuda, que consultamos el 11 de
 Un ajuste que tu hijo puede cambiar con dos toques no es un ajuste, así que el bloqueo va primero.
 
 1. **Cambia la multiplicación por una contraseña.** En YouTube Kids, toca el icono de Configuración en una esquina y resuelve la multiplicación. Toca «Crear contraseña» y elige cuatro números que tu hijo nunca te haya visto escribir.[^4]
-2. **Elige lo que puede ver.** En Configuración, toca el perfil de tu hijo, escribe tu contraseña de Google y toca «Editar configuración». Elige «Aprobar contenido tú mismo/a»: tu hijo solo podrá «ver los vídeos, los canales y las colecciones que hayas seleccionado manualmente» y no podrá buscar.[^1] Nuestro [recomendador de contenidos](/tools/content-recommender) puede ayudarte a llenar esa lista.
+2. **Elige lo que puede ver.** En Configuración, toca el perfil de tu hijo, escribe tu contraseña de Google y toca «Editar configuración». Elige «Aprobar contenido tú mismo/a»: tu hijo solo podrá «ver los vídeos, los canales y las colecciones que hayas seleccionado manualmente» y no podrá buscar.[^1] Nuestra herramienta [Apps, juegos y series según la edad](/tools/content-recommender) puede ayudarte a llenar esa lista.
 3. **O un nivel, con la búsqueda desactivada.** Si aprobarlo todo es demasiado, elige «Niños pequeños» y desactiva la búsqueda. Así tu hijo solo ve canales que YouTube Kids ha «verificado previamente».[^1]
 
 Dilo en una frase: «A los 7 años, YouTube Kids. Miraremos juntos el YouTube de verdad cuando tengas 9».

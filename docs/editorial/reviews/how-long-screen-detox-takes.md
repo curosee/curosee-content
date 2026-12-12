@@ -121,6 +121,10 @@ Pass. "Nada de fuego, cocina encendida, horno ni cuchillos afilados" keeps every
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: detox-challenge link text = site title; footnotes: dates, access notes and glosses in Arabic.
 - Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: link text "reto familiar de descanso de pantallas" and "Nuestra semana sin pantallas".
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -134,7 +138,7 @@ Pass. "Nada de fuego, cocina encendida, horno ni cuchillos afilados" keeps every
 | Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
 | Language ar        | pass    | fbec72d2a67c9285 | language-ar-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |
-| Language es        | pass    | 33c9876e500bdcec | language-es-4   | 2026-12-11 |
+| Language es        | pass    | 6cd0f67cf8fbddaa | language-es-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-3 | 2026-12-11 |
 | Language fa        | pass    | d18cfc899c0c839f | language-fa-3   | 2026-12-11 |
 | Advisor            | pass    | 7a10234df2e44620 | advisor         | 2026-12-11 |

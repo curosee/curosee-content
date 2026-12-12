@@ -118,6 +118,10 @@ Applied in 2a3aa93: «دو ساعت است فرزندتان ...» and «او م�
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: media-plan link text = خطة الإعلام العائلية; footnotes: dates, access notes and glosses in Arabic.
 - Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: footnotes 1, 2, 7: dates and "no date on page, read" in Spanish.
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -130,7 +134,7 @@ Applied in 2a3aa93: «دو ساعت است فرزندتان ...» and «او م�
 | Translator ar      | written |                  | translator-ar-5   | 2026-12-11 |
 | Language ar        | pass    | 1874bfe8ec94138c | language-ar-fA    | 2026-12-12 |
 | Translator es      | written |                  | translator-es-6   | 2026-12-11 |
-| Language es        | pass    | b8abd9410c57da94 | language-es-6     | 2026-12-11 |
+| Language es        | pass    | af1ef18825cc2bb5 | language-es-fA    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-5   | 2026-12-11 |
 | Language fa        | pass    | eb8f79c4fc298f5d | language-fa-5     | 2026-12-11 |
 | Advisor            | pass    | 59a83ec153bafcde | advisor           | 2026-12-11 |

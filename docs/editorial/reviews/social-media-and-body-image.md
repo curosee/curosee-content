@@ -8,10 +8,12 @@ Two safety checkers read it before the corrections, after each of two rounds of 
 
 Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 2, 4-6: note, country glosses and joiners in Arabic.
 
+Editor es, follow-ups (2026-12-12), editor-es-B: footnotes 2, 4, 5, 6: "Summary", "and", (UK), (US) written in Spanish.
+
 ## Verdicts
 
-| Check | Verdict | Text | By | Date |
-| --- | --- | --- | --- | --- |
-| Quality and safety | pass | 1192f9718616d196 | safety-3 | 2026-12-11 |
-| Second safety | pass | 1192f9718616d196 | safety-4 | 2026-12-11 |
-| Advisor | pass | 1192f9718616d196 | advisor | 2026-12-11 |
+| Check              | Verdict | Text             | By       | Date       |
+| ------------------ | ------- | ---------------- | -------- | ---------- |
+| Quality and safety | pass    | 1192f9718616d196 | safety-3 | 2026-12-11 |
+| Second safety      | pass    | 1192f9718616d196 | safety-4 | 2026-12-11 |
+| Advisor            | pass    | 1192f9718616d196 | advisor  | 2026-12-11 |

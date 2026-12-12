@@ -132,6 +132,10 @@ Fixed: «نقل‌قول‌های PEGI و Roblox را خودمان از انگل
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: three translated quotes marked (ترجمتنا); footnotes: dates, access notes and glosses in Arabic.
 - Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: footnote dates and "page read on" in Spanish; translated PEGI and Roblox quotes as reported speech; tool link text "Apps, juegos y series según la edad".
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass. PEGI and Roblox sentences in reported speech keep meaning and attribution.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -141,7 +145,7 @@ Fixed: «نقل‌قول‌های PEGI و Roblox را خودمان از انگل
 | Quality and safety | pass    | 250f3b4828627e5e | safety-g        | 2026-12-11 |
 | Second safety      | pass    | 250f3b4828627e5e | safety2-a       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-6 | 2026-12-11 |
-| Language es        | pass    | 89d99a3bcf5c2a25 | language-es-6   | 2026-12-11 |
+| Language es        | pass    | a54c005ca9e36477 | language-es-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
 | Language ar        | pass    | 795b66aad14ceea9 | language-ar-fA  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-6 | 2026-12-11 |

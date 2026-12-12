@@ -25,7 +25,7 @@ Ese DVD no era Ms Rachel, y no encontramos ningún estudio publicado sobre su pr
 
 ## Vídeos sensoriales: mucho color y mucho movimiento
 
-Los vídeos sensoriales muestran formas de colores vivos que se mueven al ritmo de la música. Los colores vivos y el movimiento constante forman parte de lo que el grupo de expertos británico llama contenido «de ritmo rápido», que aconseja evitar. Propone contenidos lentos, con caras, poco movimiento y fondos sencillos.[^3] Además, señala el grupo, los recién nacidos todavía no pueden fijar la vista en una pantalla.[^3]
+Los vídeos sensoriales muestran formas de colores vivos que se mueven al ritmo de la música. Los colores vivos y el movimiento constante forman parte de lo que el grupo de expertos británico llama contenido de ritmo rápido, que aconseja evitar. Propone contenidos lentos, con caras, poco movimiento y fondos sencillos.[^3] Además, señala el grupo, los recién nacidos todavía no pueden fijar la vista en una pantalla.[^3]
 
 ## Si usas uno, entre los 18 meses y los 2 años
 
@@ -57,7 +57,7 @@ Para ponerte de acuerdo en casa sobre cuándo se ponen vídeos, prueba el primer
 
 ## Cuándo pedir ayuda
 
-Un vídeo nunca es la respuesta a «mi hijo todavía no habla». Si te preocupa, consulta con tu pediatra o con la enfermera de pediatría; en el Reino Unido, el NHS dice que también puedes contactar tú directamente con un logopeda.[^8]
+Un vídeo nunca es la respuesta a «mi hijo todavía no habla». Si te preocupa, consulta con tu pediatra o con la enfermera de pediatría; en el Reino Unido, el NHS dice que también puedes contactar tú directamente con un logopeda (terapeuta del habla y el lenguaje).[^8]
 
 Los CDC (Centros para el Control y la Prevención de Enfermedades de EE. UU.) aconsejan no esperar.[^9] Consulta pronto si tu hijo:
 

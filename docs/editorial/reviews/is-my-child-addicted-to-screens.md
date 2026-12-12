@@ -7,6 +7,8 @@ An article from before the program, corrected in December 2026. It is sensitive,
 Two safety checkers read it before the corrections, after each of two rounds of corrections, and then signed below. Part of the safety text is in a checker's own words; the other checker read it.
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: SAFETY: suicide question now "هل تفكّر في الموت، أو في قتل نفسك؟"; course and detox-challenge link texts = site titles; footnotes: dates, access notes and glosses in Arabic.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: course link texts in Spanish (Alguien a quien quiero..., Palabras que abren puertas); tool link text "reto familiar de descanso de pantallas"; footnotes 1, 7, 8 glosses and "and" in Spanish.
+
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |

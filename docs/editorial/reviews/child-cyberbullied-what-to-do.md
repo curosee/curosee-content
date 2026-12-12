@@ -23,6 +23,8 @@ Writer, fix of safety2-f's follow-up SAFETY problem (2026-12-11), editor-f, on t
 Second safety (safety2-f), follow-up round 2: both my sentences are in word for word; the step 6 addition sends a parent whose child is threatened with sexual pictures by someone they know to that section, where the rule is don't block or report yet; nothing else in the text changed (diff 5a98e0f..7daf3dd). Pass.
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: footnotes: dates, access notes and glosses in Arabic (dates, "and", glosses UK/US/Australia).
 
+Editor es, follow-ups (2026-12-12), editor-es-A: footnotes 2, 7, 8, 11, 12: dates, conjunctions, publisher glosses (UK, US) and the Cyber Helpline gloss in Spanish.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |

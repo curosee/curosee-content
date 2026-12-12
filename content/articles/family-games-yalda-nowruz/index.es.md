@@ -38,7 +38,7 @@ Los juegos son parte de esta noche: la descripción de Yalda, o Chella, de la UN
 | **Nombre y familia, en voz alta** (esm-famil) | 8+, 3 o más, 10 minutos | Elige una letra. Cada persona tiene cinco segundos para decir un nombre, una ciudad, una fruta |
 | **Cadena de poemas** (mosha'ereh) | 9+, 2 o más, 15 minutos | Empieza tu verso con la última letra del anterior.[^3] Los niños pueden responder con una canción |
 
-Si quieres más, recorta nuestras [tarjetas de actividades en familia](/printables/activity-cards-together).
+Si quieres más, recorta nuestras [Tarjetas de actividades sin pantallas: todos juntos](/printables/activity-cards-together).
 
 Si en tu familia se lee a Hafez, deja que el más pequeño abra el libro y que lea el mayor. Luego pregunta a todos: «¿Con qué verso te quedarías?».
 

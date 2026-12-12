@@ -118,6 +118,10 @@ None.
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: WHO table quote marked (ترجمتنا); footnotes: dates, access notes and glosses in Arabic.
 - Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: translated WHO quote «limitarlas» as plain text; tool link text "planificador familiar de pantallas".
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -132,5 +136,5 @@ None.
 | Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |
 | Language fa        | pass    | 74956d1fbcb89998 | language-fa-6   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |
-| Language es        | pass    | 9a292ee27bf088c2 | language-es-8   | 2026-12-11 |
+| Language es        | pass    | 7e30854938b9a84d | language-es-fA  | 2026-12-12 |
 | Advisor            | pass    | 5930d0b1142ef793 | advisor         | 2026-12-11 |

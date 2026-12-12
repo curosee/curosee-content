@@ -32,7 +32,7 @@ Para las conversaciones más difíciles, lee [hablar de pantallas sin discutir](
 
 ## Cuando la tarde acaba en discusión
 
-Haz la petición una vez, con calma, y sal de la habitación. Nuestra tarjeta de bolsillo para [calmar un conflicto](/printables/conflict-de-escalation) está hecha para este momento.
+Haz la petición una vez, con calma, y sal de la habitación. Nuestra tarjeta de bolsillo [Cuando sube el tono](/printables/conflict-de-escalation) está hecha para este momento.
 
 Nunca le arranques el móvil de las manos a tu adolescente. Si alguien empuja, agarra o golpea, da un paso atrás y pon a todos a salvo. Si un adolescente se vuelve agresivo de pronto, puede que alguien le esté haciendo daño: cuando las cosas estén tranquilas, pregúntale.
 
@@ -64,6 +64,6 @@ Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy y quéda
 
 Este artículo es información general, no consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
-[^1]: Anderson M, Faverio M, Park E (2024). How Teens and Parents Approach Screen Time. Pew Research Center, 11 March 2024. Survey of 1,453 US teens aged 13 to 17 and their parents, September to October 2023. https://www.pewresearch.org/internet/2024/03/11/how-teens-and-parents-approach-screen-time/
+[^1]: Anderson M, Faverio M, Park E (2024). How Teens and Parents Approach Screen Time. Pew Research Center, 11 de marzo de 2024. Encuesta a 1453 adolescentes estadounidenses de 13 a 17 años y a sus padres, de septiembre a octubre de 2023. https://www.pewresearch.org/internet/2024/03/11/how-teens-and-parents-approach-screen-time/
 
-[^2]: WHO Regional Office for Europe (25 September 2024). Teens, screens and mental health. Health Behaviour in School-aged Children (HBSC) survey, 2022, 44 countries and regions in Europe, central Asia and Canada. https://www.who.int/europe/news/item/25-09-2024-teens--screens-and-mental-health
+[^2]: WHO Regional Office for Europe (25 de septiembre de 2024). Teens, screens and mental health. Encuesta Health Behaviour in School-aged Children (HBSC), 2022, en 44 países y regiones de Europa, Asia central y Canadá. https://www.who.int/europe/news/item/25-09-2024-teens--screens-and-mental-health

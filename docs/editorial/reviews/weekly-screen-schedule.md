@@ -94,6 +94,10 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: footnote 2 date in Arabic.
 
 Language ar, follow-ups (2026-12-12), language-ar-fB: pass
 
+Editor es, follow-ups (2026-12-12), editor-es-B: link text "planificador familiar de pantallas" (tool title).
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. Planner link text "planificador familiar de pantallas" matches the tool title; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -104,7 +108,7 @@ Language ar, follow-ups (2026-12-12), language-ar-fB: pass
 | Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
 | Language ar        | pass    | 89a250f1311f6519 | language-ar-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
-| Language es        | pass    | 8977acc5f2f566de | language-es-5   | 2026-12-11 |
+| Language es        | pass    | 95fd9bb52a889ecd | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
 | Language fa        | pass    | 748931f97476835d | language-fa-4   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |

@@ -17,7 +17,7 @@ El colegio vuelve a escribir: faltan los deberes, por tercera semana seguida, y 
 
 ## Horas, no semanas
 
-Los consejos de crianza de UNICEF, escritos con Parenting for Lifelong Health, piden a los padres que elijan una consecuencia que puedan cumplir: «quitarle el teléfono a un adolescente durante una semana es difícil de mantener. Quitárselo durante una hora es más realista».[^1] Un castigo que abandonas al tercer día enseña menos que uno corto que cumples.
+Los consejos de crianza de UNICEF, escritos con Parenting for Lifelong Health, piden a los padres que elijan una consecuencia que puedan cumplir: quitarle el teléfono a un adolescente durante una semana es difícil de mantener, y quitárselo durante una hora es más realista.[^1] Un castigo que abandonas al tercer día enseña menos que uno corto que cumples.
 
 Así que di cuánto dura: una hora, una tarde, una noche. Explica el motivo una vez, con calma, y devuélvele el móvil a la hora que dijiste, sin sermón. Si tu hijo no quiere dártelo, nunca se lo arranques de la mano: da un paso atrás y vuelve al tema cuando los dos estén tranquilos.
 
@@ -34,7 +34,7 @@ En una encuesta estadounidense de 2019, el 57 % de los padres de adolescentes di
 
 Salvo el paso acordado de antemano, ninguna de estas medidas le quita el móvil: sigue siendo de tu hijo, con un cambio a su alrededor.
 
-Dos de nuestras [tarjetas de límites con calma](/printables/calm-limit-setter) te dan las palabras: «No es un castigo» («Cuidar tu sueño y tu tiempo libre es parte de mi trabajo») y «Sigo aquí», para después. Si la confianza se ha roto, [control parental y confianza](/articles/parental-controls-and-trust) tiene un plan para repararla.
+Dos de nuestras tarjetas [Límites con calma](/printables/calm-limit-setter) te dan las palabras: «No es un castigo» («Cuidar tu sueño y tu tiempo libre es parte de mi trabajo») y «Sigo aquí», para después. Si la confianza se ha roto, [control parental y confianza](/articles/parental-controls-and-trust) tiene un plan para repararla.
 
 ## Nunca por contártelo
 
@@ -62,8 +62,8 @@ Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy y quéda
 
 Este artículo es información general, no consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
-[^1]: UNICEF Indonesia, with Parenting for Lifelong Health (1 April 2020). 6 tips for parenting during the coronavirus (COVID-19) outbreak. https://www.unicef.org/indonesia/coronavirus/COVID-19-parenting-tips
+[^1]: UNICEF Indonesia, con Parenting for Lifelong Health (1 de abril de 2020). 6 tips for parenting during the coronavirus (COVID-19) outbreak. https://www.unicef.org/indonesia/coronavirus/COVID-19-parenting-tips
 
-[^2]: Anderson M, Pew Research Center (22 March 2019). How parents feel about – and manage – their teens' online behavior and screen time. https://www.pewresearch.org/short-reads/2019/03/22/how-parents-feel-about-and-manage-their-teens-online-behavior-and-screen-time/
+[^2]: Anderson M, Pew Research Center (22 de marzo de 2019). How parents feel about – and manage – their teens' online behavior and screen time. https://www.pewresearch.org/short-reads/2019/03/22/how-parents-feel-about-and-manage-their-teens-online-behavior-and-screen-time/
 
-[^3]: Children's Commissioner for England (18 December 2025). Press notice: Children say parents in the dark about online experiences as Children's Commissioner launches new guide on online safety. https://www.childrenscommissioner.gov.uk/news-and-blogs/press-notice-children-say-parents-in-the-dark-about-online-experiences-as-childrens-commissioner-launches-new-guide-on-online-safety/
+[^3]: Children's Commissioner for England (18 de diciembre de 2025). Press notice: Children say parents in the dark about online experiences as Children's Commissioner launches new guide on online safety. https://www.childrenscommissioner.gov.uk/news-and-blogs/press-notice-children-say-parents-in-the-dark-about-online-experiences-as-childrens-commissioner-launches-new-guide-on-online-safety/
