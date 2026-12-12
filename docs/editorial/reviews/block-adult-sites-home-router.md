@@ -122,6 +122,7 @@ Checked: "by 9" → «۱۰٪ در ۹ سالگی یا پیش از آن، آن ر�
 Optional:
 
 - The DNS addresses are in backticks, the source has plain text. Harmless (keeps them left-to-right); keep.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: course link text = تنشئة البشر في عالم رقمي; footnotes: dates, access notes and glosses in Arabic.
 
 ## Verdicts
 

@@ -40,7 +40,7 @@ draft: false
 
 ## أخبروا الجميع، وقولوا هذا قبل أن يحدث أي شيء
 
-أخبروا كل من في البيت بوجود الفلتر وبسببه. ثم قولوا لطفلكم: "إن رأيت شيئًا على الإنترنت يزعجك أو يربكك، فأخبرني. لن تقع في مشكلة، ولن آخذ منك هاتفك." وتساعدكم دورتنا [تربية الإنسان في عالم رقمي](/courses/raising-humans-digital-world) في الأحاديث التي تلي ذلك.
+أخبروا كل من في البيت بوجود الفلتر وبسببه. ثم قولوا لطفلكم: "إن رأيت شيئًا على الإنترنت يزعجك أو يربكك، فأخبرني. لن تقع في مشكلة، ولن آخذ منك هاتفك." وتساعدكم دورتنا [تنشئة البشر في عالم رقمي](/courses/raising-humans-digital-world) في الأحاديث التي تلي ذلك.
 
 إن كان طفلكم قد رأى محتوى إباحيًا، فابقوا هادئين ولا تعاقبوه. قولوا له إن الذنب ليس ذنبه، واستمعوا إليه قبل أن تغيّروا أي قاعدة.
 
@@ -66,12 +66,12 @@ draft: false
 
 [^2]: Cloudflare. 1.1.1.1 for Families, in Set up 1.1.1.1. https://developers.cloudflare.com/1.1.1.1/setup/#1111-for-families
 
-[^3]: For example, ASUS (21 May 2026). How to enable the Website History feature in ASUS Router? https://www.asus.com/uk/support/faq/1010937/
+[^3]: مثلًا، ASUS (21 مايو 2026). How to enable the Website History feature in ASUS Router? https://www.asus.com/uk/support/faq/1010937/
 
-[^4]: EE (March 2026). Parental controls on your WiFi: how to keep your kids safe online. https://ee.co.uk/broadband/wifi-parental-controls-guide. BT. All about BT Parental Controls. https://www.bt.com/help/mybtapp/all-about-bt-parental-controls
+[^4]: EE (مارس 2026). Parental controls on your WiFi: how to keep your kids safe online. https://ee.co.uk/broadband/wifi-parental-controls-guide. BT. All about BT Parental Controls. https://www.bt.com/help/mybtapp/all-about-bt-parental-controls
 
-[^5]: Google. Control airplane mode, private DNS & other network settings. Pixel Phone Help. https://support.google.com/pixelphone/answer/2819583?hl=en. CleanBrowsing (18 March 2026). How to prevent DNS filter bypass. https://cleanbrowsing.org/learn/how-to-prevent-filter-bypass
+[^5]: Google. Control airplane mode, private DNS & other network settings. Pixel Phone Help. https://support.google.com/pixelphone/answer/2819583?hl=en. CleanBrowsing (18 مارس 2026). How to prevent DNS filter bypass. https://cleanbrowsing.org/learn/how-to-prevent-filter-bypass
 
-[^6]: UK Safer Internet Centre (10 March 2022). VPNs: what you need to know. https://saferinternet.org.uk/blog/vpns-what-you-need-to-know
+[^6]: UK Safer Internet Centre (10 مارس 2022). VPNs: what you need to know. https://saferinternet.org.uk/blog/vpns-what-you-need-to-know
 
-[^7]: Children's Commissioner for England (31 January 2023). 'A lot of it is actually just abuse': young people and pornography. https://www.childrenscommissioner.gov.uk/resource/a-lot-of-it-is-actually-just-abuse-young-people-and-pornography/
+[^7]: Children's Commissioner for England (31 يناير 2023). 'A lot of it is actually just abuse': young people and pornography. https://www.childrenscommissioner.gov.uk/resource/a-lot-of-it-is-actually-just-abuse-young-people-and-pornography/
