@@ -79,7 +79,7 @@ legacy:
 
 نخستین گوشی لازم نیست هوشمند باشد. قدم‌های کوچک فرصت تمرین می‌دهند.
 
-1. **اول قانون‌ها را توافق کنید.** بنویسید گوشی شب کجا می‌خوابد، کی خاموش است و فرزندتان با چه کسانی می‌تواند تماس بگیرد. به او قول دهید که هرگز به خاطر اینکه به شما گفته مشکلی پیش آمده، گوشی‌اش را از دست نمی‌دهد. [ابزار برنامهٔ رسانه‌ای](/tools/media-plan) می‌تواند کمک کند.
+1. **اول قانون‌ها را توافق کنید.** بنویسید گوشی شب کجا می‌خوابد، کی خاموش است و فرزندتان با چه کسانی می‌تواند تماس بگیرد. به او قول دهید که هرگز به خاطر اینکه به شما گفته مشکلی پیش آمده، گوشی‌اش را از دست نمی‌دهد. [ابزار برنامهٔ رسانه‌ای خانواده](/tools/media-plan) می‌تواند کمک کند.
 2. **ساده شروع کنید.** گوشی یا ساعتی که فقط تماس و پیامک دارد برای در تماس بودن کافی است.
 3. **از یک تبلت مشترک خانوادگی استفاده کنید** برای بازی و ویدیو، پیش از هر دستگاه شخصی.
 4. **شب‌ها گوشی‌ها را بیرون از اتاق خواب نگه دارید.** برای همهٔ خانواده یک جای شارژ انتخاب کنید.
@@ -109,28 +109,28 @@ legacy:
 
 **زمان:** ۱۵ دقیقه. **سن:** ۹ تا ۱۴ سال. **وسایل لازم:** یک برگه کاغذ و یک خودکار.
 
-قانون‌هایتان را روی [توافق‌نامهٔ خانوادگی خالی](/print/family-agreement-blank) ما بنویسید و با هم امضا کنید.
+قانون‌هایتان را روی [توافق‌نامهٔ رسانه‌ای خانواده (خالی)](/print/family-agreement-blank) ما بنویسید و با هم امضا کنید.
 
 این مقاله اطلاعات عمومی است، نه مشاورهٔ حقوقی.
 
 ## منابع
 
-[^1]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (30 April 2024). Enfants et écrans. À la recherche du temps perdu. Report to the President of the French Republic, Proposition 13, p. 101. https://www.vie-publique.fr/rapport/293978-exposition-des-enfants-aux-ecrans-rapport-au-president-de-la-republique
+[^1]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (۳۰ آوریل ۲۰۲۴). Enfants et écrans. À la recherche du temps perdu. گزارش به رئیس‌جمهور فرانسه، پیشنهاد ۱۳، صفحهٔ ۱۰۱. https://www.vie-publique.fr/rapport/293978-exposition-des-enfants-aux-ecrans-rapport-au-president-de-la-republique
 
-[^2]: American Academy of Pediatrics (2026). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx. Policy: Munzer T, et al. (2026). Digital Ecosystems, Children, and Adolescents. Pediatrics. https://doi.org/10.1542/peds.2025-075320
+[^2]: American Academy of Pediatrics (۲۰۲۶). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx. بیانیهٔ سیاستی: Munzer T, et al. (۲۰۲۶). Digital Ecosystems, Children, and Adolescents. Pediatrics. https://doi.org/10.1542/peds.2025-075320
 
-[^3]: World Health Organization (2020). WHO guidelines on physical activity and sedentary behaviour. https://www.who.int/publications/i/item/9789240015128
+[^3]: World Health Organization (۲۰۲۰). WHO guidelines on physical activity and sedentary behaviour. https://www.who.int/publications/i/item/9789240015128
 
-[^4]: Conseil constitutionnel (14 August 2026). Décision n° 2026-911 DC. https://www.conseil-constitutionnel.fr/decision/2026/2026911DC.htm
+[^4]: Conseil constitutionnel (۱۴ اوت ۲۰۲۶). Décision n° 2026-911 DC. https://www.conseil-constitutionnel.fr/decision/2026/2026911DC.htm
 
-[^5]: Regulation (EU) 2016/679 (General Data Protection Regulation), Article 8. https://eur-lex.europa.eu/eli/reg/2016/679/oj
+[^5]: Regulation (EU) 2016/679 (General Data Protection Regulation)، مادهٔ ۸. https://eur-lex.europa.eu/eli/reg/2016/679/oj
 
-[^6]: European Commission (17 September 2026). EU KIDS Act to restrict social media platforms' access to children in the EU. Press release IP/26/1890. https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1890
+[^6]: European Commission (۱۷ سپتامبر ۲۰۲۶). EU KIDS Act to restrict social media platforms' access to children in the EU. اطلاعیهٔ مطبوعاتی IP/26/1890. https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1890
 
-[^7]: eSafety Commissioner, Australia. Social media age restrictions. https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions. Law: Online Safety Amendment (Social Media Minimum Age) Act 2024. https://www.legislation.gov.au/C2024A00127/latest/text
+[^7]: eSafety Commissioner، استرالیا. Social media age restrictions. https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions. قانون: Online Safety Amendment (Social Media Minimum Age) Act 2024. https://www.legislation.gov.au/C2024A00127/latest/text
 
-[^8]: Sénat, France (2026). Report of the European Affairs Committee on the proposed EU KIDS Act, by C. Morin-Desailly and P. Ouzoulias (provisional version). https://www.senat.fr/fileadmin/cru-1796113076/Presse/Documents_pdf/rapport_information_EU_Kids_Act_version_provisoire.pdf
+[^8]: Sénat، فرانسه (۲۰۲۶). گزارش کمیسیون امور اروپایی دربارهٔ پیش‌نویس EU KIDS Act، به قلم C. Morin-Desailly و P. Ouzoulias (نسخهٔ موقت). https://www.senat.fr/fileadmin/cru-1796113076/Presse/Documents_pdf/rapport_information_EU_Kids_Act_version_provisoire.pdf
 
-[^9]: UK Government (December 2026). Explanatory memorandum to the draft Online Safety (Restriction on Access to Services by Children Under 16) Regulations 2027. https://assets.publishing.service.gov.uk/media/6b182a5b5eec5a27d8a8f9b1/_SI_2027-XX__Explanatory_memorandum_ukdsiem_9780348289893_en_001.pdf
+[^9]: UK Government (دسامبر ۲۰۲۶). Explanatory memorandum to the draft Online Safety (Restriction on Access to Services by Children Under 16) Regulations 2027. https://assets.publishing.service.gov.uk/media/6b182a5b5eec5a27d8a8f9b1/_SI_2027-XX__Explanatory_memorandum_ukdsiem_9780348289893_en_001.pdf
 
-[^10]: Agência Senado, Brazil (17 March 2026). ECA Digital, para proteção on-line de crianças e adolescentes, entra em vigor. https://www12.senado.leg.br/noticias/materias/2026/03/17/eca-digital-para-protecao-on-line-de-criancas-e-adolescentes-entra-em-vigor
+[^10]: Agência Senado، برزیل (۱۷ مارس ۲۰۲۶). ECA Digital, para proteção on-line de crianças e adolescentes, entra em vigor. https://www12.senado.leg.br/noticias/materias/2026/03/17/eca-digital-para-protecao-on-line-de-criancas-e-adolescentes-entra-em-vigor
