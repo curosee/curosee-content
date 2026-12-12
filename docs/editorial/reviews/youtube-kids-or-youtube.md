@@ -106,6 +106,8 @@ Compared with `index.en.md`, and each Google quote with Google's Spanish help pa
 
 - Language es, round 2 (language-es-8): pass. All five quote corrections applied word for word (Niños mayores, edad estipulada, no revisamos manualmente, Australia as reported speech, «ver los vídeos...»); nothing else changed.
 
+Editor es, follow-ups (2026-12-12), editor-es-B: tool link text "Apps, juegos y series según la edad".
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
