@@ -127,6 +127,8 @@ Editor ar, round 2 (2026-12-12), editor-ar-r2: heading "اليوم الذي تت
 
 Editor es, round 2 (2026-12-12), editor-es-r2: heading "El día que todo se tuerce" to "Cuando no se cumple el contrato", as the source's "When the contract gets broken"; sourceHash refreshed.
 
+Editor fa, round 2 (2026-12-12), editor-fa-r2: heading «روزی که جواب نمی‌دهد» to «وقتی قرارداد شکسته می‌شود» to match the source ("When the contract gets broken"); sourceHash refreshed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
