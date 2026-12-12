@@ -19,7 +19,7 @@ faq:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 360a7311a6fd2b20
+  sourceHash: 311e39a63693271c
 draft: false
 aliases:
   - /articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation
@@ -35,7 +35,7 @@ Les écrans peuvent aider à apprendre quand un enseignant les utilise dans un b
 - Le rapport mondial de l'UNESCO sur l'éducation (2023) a trouvé peu de preuves solides de la valeur ajoutée des technologies numériques dans l'éducation.[^1]
 - Le même rapport a examiné des études de 14 pays : les téléphones avaient un petit effet négatif sur l'apprentissage, plus grand à l'université.[^1]
 - Dans l'enquête PISA 2022 de l'OCDE, les élèves distraits par les appareils d'autres élèves en cours de maths obtenaient de moins bons scores. C'est un lien, pas une preuve de cause.[^2]
-- Des règles strictes réduisent l'usage du téléphone à l'école. On ne sait pas encore si elles améliorent les notes ou le bien-être.[^3][^6]
+- Des règles strictes réduisent l'usage du téléphone à l'école. On ne sait pas encore si elles améliorent les notes ou le bien-être.[^3][^4]
 - À la maison, quatre règles simples peuvent aider : téléphone dans une autre pièce, une tâche à la fois, un plan sur papier et des pauses régulières.
 
 ## Les écrans aident-ils ou nuisent-ils à l'apprentissage ?
@@ -46,17 +46,11 @@ Les écrans gênent quand ils distraient. Le rapport 2023 de l'UNESCO, *Les tech
 
 L'enquête PISA 2022 de l'OCDE auprès des jeunes de 15 ans a posé directement la question de la distraction. Dans les pays de l'OCDE, environ deux élèves sur trois ont dit être distraits par l'usage d'appareils numériques dans au moins certains cours de maths. Les élèves distraits par les appareils d'autres élèves dans certains cours, la plupart ou tous obtenaient 15 points de moins en maths que ceux qui l'étaient rarement.[^2] C'est un lien, et d'autres facteurs peuvent jouer.
 
-La Société canadienne de pédiatrie (2019) propose quatre principes aux familles : une gestion saine, un usage des écrans qui a du sens, l'exemple des adultes, et un suivi équilibré du temps d'écran et du comportement.[^4]
+La Société canadienne de pédiatrie (2019) propose quatre principes aux familles : une gestion saine, un usage des écrans qui a du sens, l'exemple des adultes, et un suivi équilibré du temps d'écran et du comportement.[^5]
 
 ## Les interdictions de téléphone à l'école fonctionnent-elles ?
 
-Les interdictions réduisent l'usage du téléphone pendant la journée d'école. On ne sait pas encore si elles améliorent les notes ou le bien-être.
-
-De nombreux pays et établissements ont restreint les téléphones, et les premières études rigoureuses arrivent.
-
-Une grande étude américaine (2026) a porté sur des établissements qui enferment les téléphones dans des pochettes verrouillées.[^6] Les élèves utilisaient beaucoup moins leur téléphone. La première année, les problèmes de discipline ont augmenté et le bien-être a semblé baisser ; ensuite, les deux ont semblé se rétablir. En moyenne, les résultats aux tests n'ont presque pas changé, et rien ne montre clairement plus d'attention en classe ni moins de harcèlement en ligne. Une autre étude américaine, sur plus de 3 millions d'élèves, a trouvé de petits progrès : environ une à deux semaines d'apprentissage par an. Elle est parue en novembre 2026 et n'a pas encore été relue par d'autres chercheurs.[^7]
-
-En Angleterre, des chercheurs ont comparé 1 227 élèves de 12 à 15 ans dans 30 établissements secondaires. Les élèves des établissements aux règles strictes utilisaient moins leur téléphone et les réseaux sociaux pendant le temps scolaire. Mais ils ne les utilisaient pas moins au total, et leur bien-être mental n'était pas différent de celui des élèves d'établissements aux règles plus souples.[^3] Cette étude porte sur un seul moment : elle ne peut pas prouver une cause. Les auteurs estiment que les politiques scolaires doivent encore évoluer.
+Les interdictions réduisent l'usage du téléphone pendant la journée d'école.[^3][^4] On ne sait pas encore si elles améliorent les notes ou le bien-être. Notre article [interdire le portable à l'école : est-ce que ça aide ?](/articles/do-school-phone-bans-help) fait le point sur ce qu'ont montré les premières études.
 
 Une interdiction à l'école peut donc réduire les téléphones en classe, mais ce qui se passe le soir à la maison compte toujours.
 
@@ -69,7 +63,7 @@ Quatre règles couvrent la plupart des situations.
 3. **D'abord un plan sur papier.** Notez les tâches et leur ordre avant d'allumer l'appareil. Cochez-les au fur et à mesure.
 4. **De courtes pauses.** Après 20 à 30 minutes de travail, prenez quelques minutes pour bouger, boire de l'eau ou regarder par la fenêtre. Notre article sur [les écrans et les yeux des enfants](/articles/screens-and-childrens-eyes) en dit plus.
 
-Pour les lectures longues, le papier a souvent un léger avantage : une revue de 54 études a montré une compréhension un peu meilleure des textes documentaires sur papier que sur écran.[^5]
+Pour les lectures longues, le papier a souvent un léger avantage : une revue de 54 études a montré une compréhension un peu meilleure des textes documentaires sur papier que sur écran.[^6]
 
 ## Que puis-je demander à l'école de mon enfant ?
 
@@ -104,10 +98,8 @@ Notre [Planning familial du temps d'écran](/tools/family-scheduler) peut vous a
 
 [^3]: Goodyear VA, Randhawa A, Adab P, et al. (2025). School phone policies and their association with mental wellbeing, phone use, and social media use (SMART Schools): a cross-sectional observational study. *The Lancet Regional Health - Europe*, 51, 101211. https://doi.org/10.1016/j.lanepe.2025.101211
 
-[^4]: Canadian Paediatric Society, Digital Health Task Force (2019). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-408. https://doi.org/10.1093/pch/pxz095
+[^4]: Allcott H, Baron EJ, Dee T, Duckworth AL, Gentzkow M, Jacob B (2026). The Effects of School Phone Bans: National Evidence from Lockable Pouches. *The Quarterly Journal of Economics*. https://doi.org/10.1093/qje/qjag050
 
-[^5]: Delgado P, Vargas C, Ackerman R, Salmerón L (2018). Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension. *Educational Research Review*, 25, 23-38. https://doi.org/10.1016/j.edurev.2018.09.003
+[^5]: Canadian Paediatric Society, Digital Health Task Force (2019). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-408. https://doi.org/10.1093/pch/pxz095
 
-[^6]: Allcott H, Baron EJ, Dee T, Duckworth AL, Gentzkow M, Jacob B (2026). The Effects of School Phone Bans: National Evidence from Lockable Pouches. *The Quarterly Journal of Economics*. https://doi.org/10.1093/qje/qjag050
-
-[^7]: Oregon Public Broadcasting (17 novembre 2026). Cell phone bans may improve student learning, study finds. https://www.opb.org/article/2026/11/17/cell-phone-bans-may-improve-student-learning-study-finds/
+[^6]: Delgado P, Vargas C, Ackerman R, Salmerón L (2018). Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension. *Educational Research Review*, 25, 23-38. https://doi.org/10.1016/j.edurev.2018.09.003
