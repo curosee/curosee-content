@@ -35,7 +35,7 @@ draft: false
 | نهاية الأسبوع الأول | طلبات أقل، ولعبة جديدة أو اثنتان | بدأ الفراغ يمتلئ | غضب يتحوّل إلى إيذاء أحد |
 | الأسبوع الثاني | لعب، وأصدقاء، وموعد نوم أبكر، أو لا شيء بعد | احكموا على الاستراحة من خلال هذا الأسبوع | حزن أو ضيق، أو قلّة في الأكل، أو نوم سيئ، لا يزول |
 
-في اليوم الأول، أخبروا طفلكم أن هذا ليس عقابًا، وعلّقوا تاريخ النهاية على الثلاجة. يتيح لكم [تحدّي استراحة الشاشات](/tools/detox-challenge) اختيار 14 يومًا وشطب كل يوم منها. وإن فضّلتم الورق، فاطبعوا جدول [أسبوعنا بلا شاشات](/printables/screen-free-week) مرتين. ولملء الساعة الفارغة، اقرؤوا مقالنا عن [الأطفال الذين يشعرون بالملل](/articles/bored-kids-without-screens).
+في اليوم الأول، أخبروا طفلكم أن هذا ليس عقابًا، وعلّقوا تاريخ النهاية على الثلاجة. يتيح لكم [تحدي استراحة الشاشات للعائلة](/tools/detox-challenge) اختيار 14 يومًا وشطب كل يوم منها. وإن فضّلتم الورق، فاطبعوا جدول [أسبوعنا بلا شاشات](/printables/screen-free-week) مرتين. ولملء الساعة الفارغة، اقرؤوا مقالنا عن [الأطفال الذين يشعرون بالملل](/articles/bored-kids-without-screens).
 
 قد يكون هاتف المراهق صلته بأصدقائه أو بمن يدعمه، لذا اتفقوا على الاستراحة معًا.
 
@@ -68,8 +68,8 @@ draft: false
 
 هذا المقال معلومات عامة وليس نصيحة طبية. إن كنتم قلقين على طفلكم، تحدّثوا إلى طبيبكم أو إلى مختصّ مؤهّل.
 
-[^1]: New World Library. Reset Your Child's Brain: A Four-Week Plan, by Victoria L. Dunckley. https://newworldlibrary.com/product/reset-your-childs-brain
+[^1]: New World Library. Reset Your Child's Brain: A Four-Week Plan، تأليف Victoria L. Dunckley. https://newworldlibrary.com/product/reset-your-childs-brain
 [^2]: Eide TA, Aarestad SH, Andreassen CS, Bilder RM, Pallesen S (2018). Smartphone restriction and its effect on subjective withdrawal related scores. *Frontiers in Psychology*, 9, 1444. https://doi.org/10.3389/fpsyg.2018.01444
 [^3]: Wilcockson TDW, Osborne AM, Ellis DA (2019). Digital detox: the effect of smartphone abstinence on mood, anxiety, and craving. *Addictive Behaviors*, 99, 106013. https://doi.org/10.1016/j.addbeh.2019.06.002
 [^4]: Schmidt-Persson J, Rasmussen MGB, Sørensen SO, et al. (2024). Screen media use and mental health of children and adolescents: a secondary analysis of a randomized clinical trial. *JAMA Network Open*, 7(7), e2419881. https://doi.org/10.1001/jamanetworkopen.2024.19881
-[^5]: Internet Watch Foundation, United Kingdom. Advice for parents of children who are being "sextorted" online. https://www.iwf.org.uk/resources/sextortion/parents-and-carers/
+[^5]: Internet Watch Foundation، المملكة المتحدة. Advice for parents of children who are being "sextorted" online. https://www.iwf.org.uk/resources/sextortion/parents-and-carers/

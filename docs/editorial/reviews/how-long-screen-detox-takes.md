@@ -118,6 +118,7 @@ Pass. "Nada de fuego, cocina encendida, horno ni cuchillos afilados" keeps every
 ### Language fa (language-fa-3, round 2)
 
 - Fixed: «پاپ‌کورن» in the choking list; the question is now the house form «داری به خودکشی فکر می‌کنی؟», still direct and naming suicide; optional notes applied (title «استراحت کودک از صفحه‌نمایش ...», 56 characters; «بازتنظیم مغز»). The diff touches nothing else. None.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: detox-challenge link text = site title; footnotes: dates, access notes and glosses in Arabic.
 
 ## Verdicts
 
