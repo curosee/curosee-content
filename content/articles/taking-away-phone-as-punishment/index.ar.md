@@ -17,7 +17,7 @@ draft: false
 
 ## ساعات، لا أسابيع
 
-تطلب نصائح اليونيسف للتربية، التي كُتبت مع برنامج Parenting for Lifelong Health، من الآباء أن يختاروا عاقبة يستطيعون الالتزام بها: "أخذ هاتف المراهق لمدة أسبوع يصعب تطبيقه. أما أخذه لساعة واحدة فأكثر واقعية."[^1] العقاب الذي تتراجعون عنه في اليوم الثالث يعلّم أقل من عقاب قصير تلتزمون به.
+تطلب نصائح اليونيسف للتربية، التي كُتبت مع برنامج Parenting for Lifelong Health، من الآباء أن يختاروا عاقبة يستطيعون الالتزام بها: "أخذ هاتف المراهق لمدة أسبوع يصعب تطبيقه. أما أخذه لساعة واحدة فأكثر واقعية." (ترجمتنا)[^1] العقاب الذي تتراجعون عنه في اليوم الثالث يعلّم أقل من عقاب قصير تلتزمون به.
 
 لذا حدّدوا المدة: ساعة، أو أمسية، أو ليلة. اشرحوا السبب مرة واحدة، بهدوء، وأعيدوا الهاتف في الوقت الذي قلتموه، من دون خطبة. وإن رفض طفلكم تسليمه، فلا تنتزعوه من يده أبدًا: تراجعوا خطوة، وعودوا إلى الأمر حين تهدؤون أنتم ويهدأ هو.
 
@@ -62,8 +62,8 @@ draft: false
 
 هذا المقال معلومات عامة وليس نصيحة طبية. إن كنتم قلقين على طفلكم، تحدّثوا إلى طبيبكم أو إلى مختصّ مؤهّل.
 
-[^1]: UNICEF Indonesia, with Parenting for Lifelong Health (1 April 2020). 6 tips for parenting during the coronavirus (COVID-19) outbreak. https://www.unicef.org/indonesia/coronavirus/COVID-19-parenting-tips
+[^1]: UNICEF Indonesia، بالتعاون مع Parenting for Lifelong Health (1 أبريل 2020). 6 tips for parenting during the coronavirus (COVID-19) outbreak. https://www.unicef.org/indonesia/coronavirus/COVID-19-parenting-tips
 
-[^2]: Anderson M, Pew Research Center (22 March 2019). How parents feel about – and manage – their teens' online behavior and screen time. https://www.pewresearch.org/short-reads/2019/03/22/how-parents-feel-about-and-manage-their-teens-online-behavior-and-screen-time/
+[^2]: Anderson M, Pew Research Center (22 مارس 2019). How parents feel about – and manage – their teens' online behavior and screen time. https://www.pewresearch.org/short-reads/2019/03/22/how-parents-feel-about-and-manage-their-teens-online-behavior-and-screen-time/
 
-[^3]: Children's Commissioner for England (18 December 2025). Press notice: Children say parents in the dark about online experiences as Children's Commissioner launches new guide on online safety. https://www.childrenscommissioner.gov.uk/news-and-blogs/press-notice-children-say-parents-in-the-dark-about-online-experiences-as-childrens-commissioner-launches-new-guide-on-online-safety/
+[^3]: Children's Commissioner for England (18 ديسمبر 2025). Press notice: Children say parents in the dark about online experiences as Children's Commissioner launches new guide on online safety. https://www.childrenscommissioner.gov.uk/news-and-blogs/press-notice-children-say-parents-in-the-dark-about-online-experiences-as-childrens-commissioner-launches-new-guide-on-online-safety/

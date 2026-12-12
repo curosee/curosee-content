@@ -96,6 +96,8 @@ Problems:
 
 Checked the diff: "**Votre enfant a écrit des messages blessants dans une conversation de groupe :** des excuses, et quelques jours à relire ses messages ensemble avant de les envoyer.", as written: the child is now clearly the one who was unkind. Nothing else changed; help wording, sourceHash, status, title and typography checked again. None.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: UNICEF quote marked «(ترجمتنا)»; footnotes 1-3: dates and joiner in Arabic.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
