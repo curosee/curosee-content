@@ -103,6 +103,8 @@ None.
 
 - None. The help section matches docs/editorial/help-wording.md word for word (both sentences), and the sextortion paragraph keeps every "don't": reply, pay, send, confront, delete, open, screenshot, copy, forward, show the school; names, dates and threats; helpline or police today. The panic item, the doctor sentence and "let them keep the phone" are there. Denmark: 89 families, about nine, two weeks, three hours a week, the caveats. UI labels («زمان بدون گوشی»، «زمان‌های بدون صفحه»، «بازی یا ساختن چیزی بدون صفحه‌نمایش») and the seven activity titles match messages/fa.json and content/activities. The heading «## چه زمانی کمک بگیریم» gives the id `چه-زمانی-کمک-بگیریم`, which this article and ten-days-without-screens link to. sourceHash 2921825be00aac49, status machine, title 50 characters.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: link text "Aprender un juego de cartas", "Nuestra semana sin pantallas", "Reto familiar de descanso de pantallas".
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
