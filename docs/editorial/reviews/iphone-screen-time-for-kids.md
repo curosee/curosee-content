@@ -116,6 +116,8 @@ Optional:
 
 Applied in 2a3aa93: «دو ساعت است فرزندتان ...» and «او می‌گوید ...». Nothing else changed. Pass.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: footnotes 1, 2, 7: dates and "no date on page, read" in Spanish.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
