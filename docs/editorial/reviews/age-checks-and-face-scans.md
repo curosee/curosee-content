@@ -64,6 +64,14 @@ Fail, on the footnotes only. Safety and facts compared: face scan inside the app
 
 Pass. Diff d8cf1f3 checked: footnotes 1-4 fixed (Footnotes now in Spanish as asked (consultado el 11 de diciembre de 2026, Spanish dates and bodies); titles still in English, links unchanged.); title now «¿Es seguro que mi hijo verifique su edad con la cara?» (53 characters), description still 160; «en lugar de imponerlas a la fuerza» taken. No safety sentence touched.
 
+### Language ar (language-ar-6, round 1)
+
+None. The source didn't change on origin/main, and sourceHash bc8af9fe2950fa61 matches its Hash.
+
+Checked: safety sentences "Real checks start from the app itself, never from a link someone sent" (ولا تبدأ أبدًا من رابط), change the password and tell the app, "If you lend your face or your ID, your child is filed as an adult", "the check decides who can message them", and "We'd choose the face scan for a child, and do it together". Facts: 11, Persona, 1.4 years for under-18s from UK testing, about 70,000 Discord users in 2025, CNIL 2022 (past tense kept), 12 with 15 and under, Settings > Account info with ID, under 13 and a linked parent correcting the birthday once, the DSA, April 2026, end of the year, 15 minutes, 7 and up. Every table cell, footnotes 1-4 and both links match. Title 50 characters, description 135. "تحقّق من عمرك" is the pattern of a fake link, not a quotation. Arabic punctuation, Western digits.
+
+Optional: the description has «تحقّق من عمرك» and the body "تحقّق من عمرك". One style for both would be tidier.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -73,4 +81,6 @@ Pass. Diff d8cf1f3 checked: footnotes 1-4 fixed (Footnotes now in Spanish as ask
 | Quality and safety | pass    | 72c0570d1c86bfdd | safety-bh       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-8 | 2026-12-11 |
 | Language es        | pass    | 0ccf75e6529a2bc3 | language-es-7   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
+| Language ar        | pass    | 742c7e0a50af0245 | language-ar-6   | 2026-12-11 |
 | Advisor            | pass    | 72c0570d1c86bfdd | advisor         | 2026-12-11 |

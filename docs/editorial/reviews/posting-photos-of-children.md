@@ -88,6 +88,24 @@ Otherwise right. Safety: the picture sentence complete (captura, copiar, reenvia
 
 Pass. Diff 1554701 checked: the misuse paragraph now links «[cuando alguien amenaza con difundir imágenes de tu hijo](/articles/child-blackmailed-online)», matching origin/main's en (en in the branch now equals origin/main; internal links match in order); sourceHash b1adb31c5276f582 = origin/main's source hash; footnotes 1 and 3 fixed (Footnotes now in Spanish as asked (consultado el 11 de diciembre de 2026, Spanish dates and bodies); titles still in English, links unchanged.); «Fotos en la bañera o en traje de baño» and «acuerdo familiar» taken. The picture sentence and «No te enfrentes» unchanged.
 
+### Language ar (language-ar-6, round 1)
+
+Fail: the file was translated from the en text before #46 on origin/main, and one quotation is a translation shown as the CNIL's own words.
+
+1. Stale source. `sourceHash: e0f654cdeb7edef5` is the old en text. origin/main's source (#46, follow-up cross-links) has Hash b1adb31c5276f582. Correction: `sourceHash: b1adb31c5276f582`, after the change in 2.
+2. Link missing from origin/main. "الخطوات الأولى: [حين يتعرّض طفلكم للتهديد على الإنترنت](/articles/child-cyberbullied-what-to-do)." origin/main reads "The first steps: [when someone threatens to share pictures of your child](/articles/child-blackmailed-online)." Correction, using the link text already published in ar on main: "الخطوات الأولى: [حين يهدّد أحدٌ بنشر صور طفلكم](/articles/child-blackmailed-online)."
+3. Translated quote. 'تنصح الجهة الفرنسية المعنية بحماية البيانات، CNIL، "بشدة بعدم" نشر صور الأطفال'. The CNIL wrote in French, so the quotation marks present our translation as its wording, and the quoted fragment "بشدة بعدم" doesn't read as Arabic. Correction, without the marks: "تنصح الجهة الفرنسية المعنية بحماية البيانات، CNIL، بشدة بعدم نشر صور الأطفال، ولا سيما على حساب عام.[^1]"
+
+Optional: "تعرية" in quotation marks works as a figurative word, not a quotation, and can stay. "[نموذج الاتفاق العائلي الفارغ]" could be just "[الاتفاق العائلي]", as in the source.
+
+Checked and fine: the misuse paragraph keeps all four actions (لا تلتقطوا أبدًا صورة شاشة... ولا تنسخوها ولا ترسلوها ولا تعرضوها على المدرسة، ولو للإبلاغ عنها), "real or AI-made", the platform and the police or a child-protection service, and "don't confront, even someone you know". Both help-wording sentences are word for word, and the direct question «هل تفكّر في قتل نفسك؟» is the house form. Facts: 15, 2024, half, a Swedish study, the table's three columns, the five steps, law n° 2024-120 of 19 February 2024 (written "رقم 120 لسنة 2024", same law), the family judge, 30 minutes, 3-12. Footnotes 1-3 are unchanged. Title 47 characters, description 125. Arabic punctuation, Western digits.
+
+**Translator (translator-ar-8), round 1:** 1-3 fixed as written (sourceHash b1adb31c5276f582, the child-blackmailed-online link and text, the CNIL sentence without quotation marks). Optional applied: link text [الاتفاق العائلي]. "تعرية" kept.
+
+### Language ar (language-ar-6, round 2)
+
+None. Fixed (38ccc8b): sourceHash is now b1adb31c5276f582, origin/main's source Hash. The misuse paragraph links to [حين يهدّد أحدٌ بنشر صور طفلكم](/articles/child-blackmailed-online), as on main. The CNIL sentence has no quotation marks now. The optional link text «الاتفاق العائلي» was also taken. Nothing else changed. Links and footnotes match origin/main's en.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -98,4 +116,6 @@ Pass. Diff 1554701 checked: the misuse paragraph now links «[cuando alguien ame
 | Second safety      | pass    | 5cac05f06a862b4e | safety2-f       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-8 | 2026-12-11 |
 | Language es        | pass    | b85b19872001eea7 | language-es-7   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
+| Language ar        | pass    | ab7d5405519983d3 | language-ar-6   | 2026-12-11 |
 | Advisor            | pass    | 5cac05f06a862b4e | advisor         | 2026-12-11 |

@@ -82,12 +82,34 @@ Second safety (safety2-f), follow-up: three cross-links only (AI for homework, m
 
 Sources, follow-up (sources-f, 2026-12-11, Text ab7a3993a48895d0): cross-links only (ai-for-homework "has rules by age", true; child-has-an-ai-friend; explain-ai-to-a-child), all published. No claim or footnote changed. Pass.
 
+### Language ar (language-ar-6, round 1)
+
+Fail: the file was translated from the en text before #46 on origin/main. Three links and one sentence are missing, and quotations translated from English are shown as the companies' own words.
+
+1. Stale source. `sourceHash: 6b10c7876aba0331` is the old en text. origin/main's source has Hash bef34d94fc00fbf0. Correction: `sourceHash: bef34d94fc00fbf0`, after the changes in 2-4.
+2. Missing from origin/main: "[AI for homework](/articles/ai-for-homework) has rules by age." Correction: "...كما نقول في [الشاشات والواجبات المدرسية](/articles/screens-and-homework)؛ وفي [الذكاء الاصطناعي في الواجبات المدرسية](/articles/ai-for-homework) قواعد بحسب العمر."
+3. Missing from origin/main: "without laughing ([my child has an AI friend](/articles/child-has-an-ai-friend))." Correction: "...كما تسألون عن صديق جديد، من دون أن تضحكوا ([لطفلي صديق من الذكاء الاصطناعي](/articles/child-has-an-ai-friend))."
+4. Missing sentence from origin/main: "For younger children, the words are in [how to explain AI to a child](/articles/explain-ai-to-a-child)." Correction, before the course sentence: "وللأطفال الأصغر، تجدون الكلمات في [كيف تشرحون الذكاء الاصطناعي لطفل](/articles/explain-ai-to-a-child). ودورتنا المجانية [تنشئة البشر في عالم رقمي](/courses/raising-humans-digital-world) تتناول هذه الأحاديث، ووحدتها الأولى مجانية."
+5. Translated quotes shown as the source's own wording. The sources are English pages: OpenAI "قد يبدو واثقًا، حتى حين يكون مخطئًا"; Google "قد يهلوس ويقدّم معلومات غير دقيقة على أنها حقائق" and "ليس إنسانًا، ولا يستطيع أن يفكّر بنفسه أو أن يشعر بالعواطف"; OpenAI "ليست مراقبة في الوقت الفعلي" (in the table and in "What the alerts can and can't do"); Oregon "يسهل الالتفاف عليها". Correction: if the page has an Arabic version (Google's help pages often do, hl=ar), use its exact Arabic words. Otherwise add "(ترجمتنا)" after each closing quotation mark, before the footnote, for example: 'إن ChatGPT "قد يبدو واثقًا، حتى حين يكون مخطئًا" (ترجمتنا)، وتطلب...'. You can also drop the quotation marks and report the words indirectly.
+
+Optional: "إنه مساء الأحد" adds "evening". The source says "It's Sunday", and "tonight" comes later: "إنه يوم الأحد". "تقليل المحتوى الحسّاس" is a setting name: if ChatGPT's Arabic interface labels it differently, use that label.
+
+Checked and fine: under 13, not alone; the four key takeaways; 13, 13 to 17 with permission, 18; EEA, Switzerland, UK; every table cell, with the date 11 December 2026 three times; quiet hours from bedtime to breakfast; the rule "If it's sexual, don't screenshot or send it; just tell me. You won't be in trouble" (لا تلتقط له صورة شاشة ولا ترسله... لن تقع في أي مشكلة); Persona; act today, stay with them, «هل تفكّر في قتل نفسك؟» (house form); Oregon 17 November 2026, Multnomah County, "allegations, not findings"; KIDS Act 17 September 2026, still a proposal; 45 minutes, 8 and up. The course link text is the site's ar title. Both help sentences are word for word. Footnotes 1-10 are unchanged. Title 52 characters, description 142.
+
+**Translator (translator-ar-8), round 1:** 1-4 fixed as written (sourceHash bef34d94fc00fbf0; ai-for-homework, child-has-an-ai-friend and explain-ai-to-a-child links). 5: "(ترجمتنا)" added after all five translated quotes (OpenAI twice, Google twice, Oregon); I did not open Arabic versions of the pages. Optional applied: "إنه يوم الأحد". "تقليل المحتوى الحسّاس" kept: I could not check ChatGPT's Arabic interface.
+
+### Language ar (language-ar-6, round 2)
+
+None. Fixed (9c992bf): sourceHash is now bef34d94fc00fbf0. The ai-for-homework, child-has-an-ai-friend and explain-ai-to-a-child links and sentences from origin/main are in, worded as asked. The five translated quotes (OpenAI twice in the text and once in the table, Google twice, Oregon) carry "(ترجمتنا)". "إنه يوم الأحد" was also taken. Nothing else changed. Links and footnotes match origin/main's en.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | ab7a3993a48895d0 | writer-5j | 2026-12-11 |
-| Sources            | pass    | ab7a3993a48895d0 | sources-f | 2026-12-11 |
-| Quality and safety | pass    | ab7a3993a48895d0 | safety-f  | 2026-12-11 |
-| Second safety      | pass    | ab7a3993a48895d0 | safety2-f | 2026-12-11 |
-| Advisor            | pass    | ab7a3993a48895d0 | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written | ab7a3993a48895d0 | writer-5j       | 2026-12-11 |
+| Sources            | pass    | ab7a3993a48895d0 | sources-f       | 2026-12-11 |
+| Quality and safety | pass    | ab7a3993a48895d0 | safety-f        | 2026-12-11 |
+| Second safety      | pass    | ab7a3993a48895d0 | safety2-f       | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
+| Language ar        | pass    | 00941ac3bcd63455 | language-ar-6   | 2026-12-11 |
+| Advisor            | pass    | ab7a3993a48895d0 | advisor         | 2026-12-11 |

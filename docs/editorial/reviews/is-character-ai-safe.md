@@ -109,12 +109,33 @@ Second safety (safety2-f), follow-up round 2: only the link sentence changed ("I
 
 Sources, follow-up 2 (sources-f, 2026-12-11, Text 36642aa8723b4922): link intro now "If there is a picture or a threat, the next steps are in [...]" (/articles/child-blackmailed-online, published): true of that article, no claim or footnote changed. Pass.
 
+### Language ar (language-ar-6, round 1)
+
+Fail: the file was translated from the en text before #46 on origin/main. Two sentences and three links are missing or out of date.
+
+1. Stale source. `sourceHash: 5e4c7df4867f8568` is the old en text. origin/main's source has Hash b236605d7781134c. Correction: `sourceHash: b236605d7781134c`, after the changes in 2-4.
+2. Missing sentence from origin/main: "More on why an AI friend can matter so much: [my child has an AI friend](/articles/child-has-an-ai-friend)." Correction, after "...يعلّمان المراهق أن يكفّ عن إخباركم.": "ولمعرفة لماذا قد يعني صديق من الذكاء الاصطناعي الكثير: [لطفلي صديق من الذكاء الاصطناعي](/articles/child-has-an-ai-friend)."
+3. Out-of-date sentence and link: "الخطوات الأولى: [حين يتعرّض طفلكم للتنمّر أو التهديد على الإنترنت](/articles/child-cyberbullied-what-to-do)." origin/main reads "If there is a picture or a threat, the next steps are in [when someone threatens to share pictures of your child](/articles/child-blackmailed-online)." Correction: "وإن كانت هناك صورة أو تهديد، فالخطوات التالية في [حين يهدّد أحدٌ بنشر صور طفلكم](/articles/child-blackmailed-online)."
+4. Missing sentence from origin/main: "If they turn to a general chatbot instead, [is ChatGPT safe for kids?](/articles/is-chatgpt-safe-for-kids) covers teen settings." Correction, after "...([لماذا لا يُتحايَل على فحص العمر](/articles/age-checks-and-face-scans)).": "وإن لجأ بدلًا من ذلك إلى روبوت محادثة عام، فإعدادات المراهقين في [هل ChatGPT آمن للأطفال؟](/articles/is-chatgpt-safe-for-kids)."
+
+Optional: "نحن لا نساعد مراهقًا" reads as a statement of fact. The source gives our view ("We wouldn't help"): "لن نساعد مراهقًا".
+
+Checked and fine: "Under 18, the answer is no"; the account's birthday tonight; the two questions; "without asking to read the chats"; "هذا ليس ذنبك."; don't open a sexual picture; never screenshot, copy, send on or show the school, even to report it (all four kept); account name, dates and the police; act today, stay with them, «هل تفكّر في قتل نفسك؟». In the table: police first, don't download or share the chats. Facts: 14, late 2025, 24 November 2025, July 2026, €158,000, 120 days, 11 December 2026, Chapter 11, 2 December, Delaware, the week of 14 December, January 2026, the Middle District of Florida, no liability admitted, 30 minutes, 11 and up, six turns. Footnotes 1-7 are unchanged. Both help sentences are word for word. The course link text is the site's ar title. Title 54 characters, description 158. No translated quotation.
+
+**Translator (translator-ar-8), round 1:** 1-4 fixed as written (sourceHash b236605d7781134c; child-has-an-ai-friend sentence, child-blackmailed-online sentence and link, is-chatgpt-safe-for-kids sentence). Optional applied: "لن نساعد مراهقًا".
+
+### Language ar (language-ar-6, round 2)
+
+None. Fixed (0675e46): sourceHash is now b236605d7781134c. The AI-friend sentence, the picture-or-threat sentence linking to child-blackmailed-online, and the general-chatbot sentence linking to is-chatgpt-safe-for-kids are in, worded as asked. "لن نساعد" was also taken. The safety sentences are untouched. Links and footnotes match origin/main's en.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | 36642aa8723b4922 | writer-5j | 2026-12-11 |
-| Sources            | pass    | 36642aa8723b4922 | sources-f | 2026-12-11 |
-| Quality and safety | pass    | 36642aa8723b4922 | safety-f  | 2026-12-11 |
-| Second safety      | pass    | 36642aa8723b4922 | safety2-f | 2026-12-11 |
-| Advisor            | pass    | 36642aa8723b4922 | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written | 36642aa8723b4922 | writer-5j       | 2026-12-11 |
+| Sources            | pass    | 36642aa8723b4922 | sources-f       | 2026-12-11 |
+| Quality and safety | pass    | 36642aa8723b4922 | safety-f        | 2026-12-11 |
+| Second safety      | pass    | 36642aa8723b4922 | safety2-f       | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
+| Language ar        | pass    | e78310808ffa3465 | language-ar-6   | 2026-12-11 |
+| Advisor            | pass    | 36642aa8723b4922 | advisor         | 2026-12-11 |
