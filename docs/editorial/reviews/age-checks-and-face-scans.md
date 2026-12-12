@@ -48,11 +48,29 @@ Left out: the UK rules (Ofcom refused the advisor; no UK regulator page opened, 
 - Sources, round 2 (sources-bh): Roblox appeal "asks for an ID", parent correction once only if the scan said under 13 (Roblox page); CNIL in the past tense with 2022; the phishing attribution gone. New first paragraph, "usually lighter for a child than uploading an ID", is our view, backed by the CNIL's verdict on ID uploads. Course line: no claim. Pass.
 - Safety/quality, round 2 (safety-bh): re-read whole. Opening is 58 words and says "lighter for a child than uploading an ID"; CNIL dated 2022; course line is its own. Still no way round a check named. All round 1 points fixed. Pass.
 
+### Language es (language-es-7, round 1)
+
+Fail, on the footnotes only. Safety and facts compared: face scan inside the app usually lighter than an ID upload; real checks start from the app, «nunca desde un enlace que alguien te envió»; already used one → change the password and tell the app; lending your face or ID files your child as an adult «y lo colocan entre adultos»; getting round it lands in the same place; Persona; deletion is the company's own word, no timeline; 1,4 años for under-18s from UK testing; unos 70.000 Discord users, 2025; CNIL 2022 (intrusive, certified, on the device; ID uploads unreliable, anyone can use another's document); 12-year-old chats with 15 and under; appeal in Configuración > Información de la cuenta with an ID; under 13 → a linked parent corrects the birthday once from Controles parentales; EU app, April 2026, by the end of the year. Table three columns, three rows match. Links (`right-age-first-phone`, course «Criar a los hijos en un mundo digital», first module free) right. Frontmatter: sourceHash bc8af9fe2950fa61 = source, also on origin/main; status machine; title 56, description 160. Language natural; decimal comma and «selfi» right.
+
+- Footnotes: reader-visible parts left in English (titles stay as they are):
+  - [^1]: "(© 2026; opened 11 December 2026)" → "(© 2026; consultado el 11 de diciembre de 2026)".
+  - [^2]: "CNIL (26 July 2022)." → "CNIL (26 de julio de 2022)."
+  - [^3]: "Discord (3 October 2025, updated 9 October 2025)." → "Discord (3 de octubre de 2025, actualizado el 9 de octubre de 2025)."
+  - [^4]: "European Commission (29 April 2026). Commission urges Member States to roll out EU age verification app, and The EU approach to age verification (opened 11 December 2026)." → "Comisión Europea (29 de abril de 2026). Commission urges Member States to roll out EU age verification app, y The EU approach to age verification (consultados el 11 de diciembre de 2026)."
+- Optional: the title drops "my child" (the parent's query). "¿Es seguro que mi hijo verifique su edad con la cara?" (52) if you want it back.
+- Optional: "en lugar de vigilarlas" for "instead of policing them" → "en lugar de imponerlas a la fuerza".
+
+### Language es (language-es-7, round 2)
+
+Pass. Diff d8cf1f3 checked: footnotes 1-4 fixed (Footnotes now in Spanish as asked (consultado el 11 de diciembre de 2026, Spanish dates and bodies); titles still in English, links unchanged.); title now «¿Es seguro que mi hijo verifique su edad con la cara?» (53 characters), description still 160; «en lugar de imponerlas a la fuerza» taken. No safety sentence touched.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             |         |                  | writer-4h  | 2026-12-11 |
-| Sources            | pass    | 72c0570d1c86bfdd | sources-bh | 2026-12-11 |
-| Quality and safety | pass    | 72c0570d1c86bfdd | safety-bh  | 2026-12-11 |
-| Advisor            | pass    | 72c0570d1c86bfdd | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             |         |                  | writer-4h       | 2026-12-11 |
+| Sources            | pass    | 72c0570d1c86bfdd | sources-bh      | 2026-12-11 |
+| Quality and safety | pass    | 72c0570d1c86bfdd | safety-bh       | 2026-12-11 |
+| Translator es      | written |                  | translator-es-8 | 2026-12-11 |
+| Language es        | pass    | 0ccf75e6529a2bc3 | language-es-7   | 2026-12-11 |
+| Advisor            | pass    | 72c0570d1c86bfdd | advisor         | 2026-12-11 |

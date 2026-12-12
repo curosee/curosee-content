@@ -71,14 +71,30 @@ Writer's notes for the checkers: the link to `block-adult-sites-home-router` sho
 - Quality and safety, round 3 (safety-i, 2026-12-11): pass. Checked the second-safety change (99194e7..d7127c5): "Don't take the tablet away to punish: telling you should never cost them anything. If a person showed or sent it, keep the tablet as it is for the police, and use it only together until then." Safe: no punishment, the proof is kept, and the earlier "without opening any picture" still applies. Nothing else changed. 900 words, under the 920 line.
 - Sources, round 3 (sources-i, 2026-12-11): only the tablet sentence changed (d7127c5: don't take it away to punish; if a person showed or sent it, keep it as it is for the police and use it only together). Safety advice, no source claim. Footnotes 1-5 all used and defined. 900 words. Pass.
 
+### Language es (language-es-7, round 1)
+
+Fail, on the footnotes only. Safety compared in order: thank them, «No te has metido en ningún lío», no guilt or punishment; «No toques el historial: no le pidas a tu hijo que te lo vuelva a enseñar y no lo busques»; «¿Apareció solo o alguien te lo enseñó o te lo envió?»; if a person showed or sent it: «Acude hoy a la policía o a un servicio de protección de la infancia», keep messages and account «sin abrir ninguna imagen», «No te enfrentes a esa persona, aunque sea un familiar, una niñera o un primo mayor», someone close to the family → a doctor or child-protection service, «no solo a familiares o al colegio»; the picture sentence complete (captura, copiar, reenviar, enseñar al colegio, real o hecha con IA, ni siquiera para denunciarla; guardarla o enviarla es ilegal), then write down where and when and tell the police, IWF anonymously in the UK; don't take the tablet away to punish, keep it as it is for the police; distress signs list complete, «Si tu hijo presiona a otro niño para hacer juegos sexuales, pide esa ayuda el mismo día»; offline step ends «cuéntamelo, aunque te haya dicho que no lo hagas». Help wording word for word, plus «Pregúntale directamente: «¿Estás pensando en suicidarte?»». Facts: ages 4-6 / 7-10, all table cells, every link (`connection-first`, `block-adult-sites-home-router`, `choose-good-videos-for-kids`) and footnotes 1-5 in place. Frontmatter: sourceHash 57dab598f4baa6b4 = source, also on origin/main; status machine; title 56, description 157. Language: reads as Spanish written for a parent; ¿ « » right; «grooming (captación de menores)» glossed.
+
+- Footnotes: reader-visible parts left in English (titles stay English):
+  - [^1], [^5]: "CEOP Education (UK National Crime Agency). ... (opened 11 December 2026)." → "CEOP Education (Agencia Nacional contra el Crimen del Reino Unido). ... (consultado el 11 de diciembre de 2026)."
+  - [^2], [^3]: "Je protège mon enfant (French government). ... (opened 11 December 2026)." → "Je protège mon enfant (Gobierno de Francia). ... (consultado el 11 de diciembre de 2026)."
+  - [^4]: "(opened 11 December 2026)" → "(consultado el 11 de diciembre de 2026)".
+- Optional: "«secreto» (se siente mal, así que se le cuenta a un adulto)" → "«secreto» (te hace sentir mal, así que se le cuenta a un adulto)": a secret doesn't feel bad, it makes you feel bad.
+
+### Language es (language-es-7, round 2)
+
+Pass. Diff f33818a checked: footnotes 1-5 fixed (Footnotes now in Spanish as asked (consultado el 11 de diciembre de 2026, Spanish dates and bodies); titles still in English, links unchanged.); «secreto» (te hace sentir mal...) taken. No safety sentence touched.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             |         | b063d062a15b3757 | writer-5i | 2026-12-11 |
-| Sources            | pass    | b063d062a15b3757 | sources-i | 2026-12-11 |
-| Quality and safety | pass    | b063d062a15b3757 | safety-i  | 2026-12-11 |
-| Second safety      | pass    | b063d062a15b3757 | safety2-a | 2026-12-11 |
-| Translator fr      |         |                  |           |            |
-| Language fr        | pending |                  |           |            |
-| Advisor            | pass    | b063d062a15b3757 | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             |         | b063d062a15b3757 | writer-5i       | 2026-12-11 |
+| Sources            | pass    | b063d062a15b3757 | sources-i       | 2026-12-11 |
+| Quality and safety | pass    | b063d062a15b3757 | safety-i        | 2026-12-11 |
+| Second safety      | pass    | b063d062a15b3757 | safety2-a       | 2026-12-11 |
+| Translator fr      |         |                  |                 |            |
+| Language fr        | pending |                  |                 |            |
+| Translator es      | written |                  | translator-es-8 | 2026-12-11 |
+| Language es        | pass    | cb8805f88259f572 | language-es-7   | 2026-12-11 |
+| Advisor            | pass    | b063d062a15b3757 | advisor         | 2026-12-11 |

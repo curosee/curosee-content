@@ -51,11 +51,27 @@ Left out: Instagram's settings for Reels (help.instagram.com rendered nothing fo
 - Sources, round 2 (sources-bh): all four fixed as worded: "young people and adults", "the same in young people and adults" (abstract: "consistent across youth and adult samples"), stress and anxiety as the strongest mental-health links, "supervised kid account, for a child under 13", zero limit "in April 2026 ... parents in Europe". Pass.
 - Safety/quality, round 2 (safety-bh): re-read whole. Opening is 58 words; "was linked with"; the zero limit now says Europe and April 2026. All round 1 points fixed. Pass.
 
+### Language es (language-es-7, round 1)
+
+Fail, on the footnotes only. Safety and facts compared: «Nunca en la cama», the phone in another room during homework or a family film; under 13 supervised account, daily Shorts limit in «Centro para familias (Family Center)», «Gestión del tiempo», resets each morning, April 2026 Europe can set it to zero; under 6 link; 2025, Griffith University, 71 studies, 98.299, moderate links the same in young people and adults, weaker mental-health links (strongest stress and anxiety), none with body image or self-esteem; one-off surveys mostly from Asia, can't show which comes first; hard-to-stop swiping stronger than minutes. Table four rows match. Links (`choose-good-videos-for-kids`, `screen-time-tantrums`, `is-my-child-addicted-to-screens`) and course «Tu teléfono no es tu jefe» (as on the site) right; «El primer módulo es gratuito». Frontmatter: sourceHash 9b187b2b0eccf0ef = source, also on origin/main; status machine; title 57, description 154. Language natural; "feed" kept as the word Spanish-speaking users see; ¿ « » right.
+
+- Footnotes: reader-visible parts left in English (titles stay English):
+  - [^2]: "Dolan EW, PsyPost (18 December 2025)." → "Dolan EW, PsyPost (18 de diciembre de 2025)."
+  - [^3]: "(opened 11 December 2026)" → "(consultado el 11 de diciembre de 2026)".
+  - [^4]: "YouTube Official Blog (20 April 2026)." → "YouTube Official Blog (20 de abril de 2026)."
+- Optional: description "Deslizar sin poder parar se asocia con peor atención" drops "heavy"; "Deslizar mucho y sin poder parar se asocia con peor atención" if it still fits 160.
+
+### Language es (language-es-7, round 2)
+
+Pass. Diff a3146ab checked: only footnotes 2-4 changed. Footnotes now in Spanish as asked (consultado el 11 de diciembre de 2026, Spanish dates and bodies); titles still in English, links unchanged. Optional description point not taken; fine.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             |         |                  | writer-4h  | 2026-12-11 |
-| Sources            | pass    | d1a1e15ce409b7d0 | sources-bh | 2026-12-11 |
-| Quality and safety | pass    | d1a1e15ce409b7d0 | safety-bh  | 2026-12-11 |
-| Advisor            | pass    | d1a1e15ce409b7d0 | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             |         |                  | writer-4h       | 2026-12-11 |
+| Sources            | pass    | d1a1e15ce409b7d0 | sources-bh      | 2026-12-11 |
+| Quality and safety | pass    | d1a1e15ce409b7d0 | safety-bh       | 2026-12-11 |
+| Translator es      | written |                  | translator-es-8 | 2026-12-11 |
+| Language es        | pass    | f7281589b66aaa71 | language-es-7   | 2026-12-11 |
+| Advisor            | pass    | d1a1e15ce409b7d0 | advisor         | 2026-12-11 |

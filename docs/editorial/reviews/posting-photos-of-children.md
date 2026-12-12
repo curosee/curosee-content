@@ -69,12 +69,33 @@ Second safety (safety2-f), follow-up: only the first-steps link changed; /articl
 
 Sources, follow-up (sources-f, 2026-12-11, Text 5cac05f06a862b4e): only change: the "first steps" link now goes to /articles/child-blackmailed-online (published). No claim or footnote changed. Pass.
 
+### Language es (language-es-7, round 1)
+
+Fail. The English source changed on origin/main (4c7b789): the misuse paragraph's link now reads "[when someone threatens to share pictures of your child](/articles/child-blackmailed-online)". This translation follows the old source.
+
+- Link (must fix): "Los primeros pasos: [cuando amenazan a tu hijo en internet](/articles/child-cyberbullied-what-to-do)." → "Los primeros pasos: [cuando alguien amenaza con difundir imágenes de tu hijo](/articles/child-blackmailed-online)."
+- sourceHash (must fix): e0f654cdeb7edef5 is the old source. origin/main's source hash is b1adb31c5276f582. Update the en source from origin/main in the worktree first, so `npm run content:hash` prints it.
+- Footnotes: reader-visible parts left in English (titles stay as they are):
+  - [^1]: "CNIL (28 November 2025). ... (opened 11 December 2026)." → "CNIL (28 de noviembre de 2025). ... (consultado el 11 de diciembre de 2026)."
+  - [^3]: "Service-Public.fr (French government). ... (verified 27 April 2026; opened 11 December 2026)." → "Service-Public.fr (Gobierno de Francia). ... (verificado el 27 de abril de 2026; consultado el 11 de diciembre de 2026)."
+
+Otherwise right. Safety: the picture sentence complete (captura, copiar, reenviar, enseñar al colegio, real o hecha con IA, ni siquiera para denunciarla), write down where and when, report to the platform and to the police or a child-protection service, «No te enfrentes a quien la publicó, aunque sea alguien que conoces». Help wording word for word, plus «¿Estás pensando en suicidarte?». Facts: CNIL «desaconseja encarecidamente», the five risks, Fondation pour l'Enfance 2024 «la mitad» with the share-not-chance caveat, Swedish study, three table columns, ley n.º 2024-120 del 19 de febrero de 2024, juez de familia, 15 años, 3-12 años, both internal links (`family-agreement-blank`, `whatsapp-age-and-class-groups`). Title 52, description 159, status machine. Language natural; «suéter» and «progenitor» neutral.
+
+- Optional: "La bañera y el traje de baño" → "Fotos en la bañera o en traje de baño" (first cell reads as the objects, not the photos).
+- Optional: link text "acuerdo familiar en blanco": "en blanco" is not in the source; "acuerdo familiar" is enough.
+
+### Language es (language-es-7, round 2)
+
+Pass. Diff 1554701 checked: the misuse paragraph now links «[cuando alguien amenaza con difundir imágenes de tu hijo](/articles/child-blackmailed-online)», matching origin/main's en (en in the branch now equals origin/main; internal links match in order); sourceHash b1adb31c5276f582 = origin/main's source hash; footnotes 1 and 3 fixed (Footnotes now in Spanish as asked (consultado el 11 de diciembre de 2026, Spanish dates and bodies); titles still in English, links unchanged.); «Fotos en la bañera o en traje de baño» and «acuerdo familiar» taken. The picture sentence and «No te enfrentes» unchanged.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             |         | 5cac05f06a862b4e | writer-5i | 2026-12-11 |
-| Sources            | pass    | 5cac05f06a862b4e | sources-f | 2026-12-11 |
-| Quality and safety | pass    | 5cac05f06a862b4e | safety-f  | 2026-12-11 |
-| Second safety      | pass    | 5cac05f06a862b4e | safety2-f | 2026-12-11 |
-| Advisor            | pass    | 5cac05f06a862b4e | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             |         | 5cac05f06a862b4e | writer-5i       | 2026-12-11 |
+| Sources            | pass    | 5cac05f06a862b4e | sources-f       | 2026-12-11 |
+| Quality and safety | pass    | 5cac05f06a862b4e | safety-f        | 2026-12-11 |
+| Second safety      | pass    | 5cac05f06a862b4e | safety2-f       | 2026-12-11 |
+| Translator es      | written |                  | translator-es-8 | 2026-12-11 |
+| Language es        | pass    | b85b19872001eea7 | language-es-7   | 2026-12-11 |
+| Advisor            | pass    | 5cac05f06a862b4e | advisor         | 2026-12-11 |
