@@ -79,7 +79,7 @@ Si la plupart de ces points ne sont pas encore là, ce n'est pas grave. Cela veu
 
 Un premier téléphone n'a pas besoin d'être un smartphone. Avancer par petites étapes permet à l'enfant de s'entraîner.
 
-1. **Fixez les règles d'abord.** Écrivez où dort le téléphone la nuit, quand il est éteint et qui votre enfant peut contacter. Promettez-lui qu'il ne perdra jamais son téléphone pour vous avoir dit que quelque chose s'est mal passé. Notre [outil de plan média](/tools/media-plan) peut vous aider.
+1. **Fixez les règles d'abord.** Écrivez où dort le téléphone la nuit, quand il est éteint et qui votre enfant peut contacter. Promettez-lui qu'il ne perdra jamais son téléphone pour vous avoir dit que quelque chose s'est mal passé. Notre outil [Plan médias familial](/tools/media-plan) peut vous aider.
 2. **Commencez simple.** Un téléphone ou une montre qui permet seulement d'appeler et d'envoyer des SMS suffit pour se joindre.
 3. **Utilisez une tablette familiale partagée** pour les jeux et les vidéos avant un appareil personnel.
 4. **Gardez les téléphones hors des chambres la nuit.** Choisissez un seul coin de recharge pour toute la famille.
@@ -109,7 +109,7 @@ Menez un « entretien de préparation au téléphone » avec votre enfant, sur
 
 **Durée :** 15 minutes. **Âges :** de 9 à 14 ans. **Matériel :** une feuille et un stylo.
 
-Écrivez vos règles sur notre [accord familial vierge](/print/family-agreement-blank) et signez-le ensemble.
+Écrivez vos règles sur notre [Accord familial sur les écrans (vierge)](/print/family-agreement-blank) et signez-le ensemble.
 
 Cet article donne des informations générales, pas un avis juridique.
 
