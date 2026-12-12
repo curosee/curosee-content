@@ -13,7 +13,7 @@ translation:
 draft: false
 ---
 
-Samedi matin, votre fils de six ans entre dans la cuisine, la tablette retournée contre lui : « J'ai vu un truc pas bien. » Le rouge vous monte au visage. Votre première minute compte plus qu'une explication parfaite. Remerciez votre enfant, dites quelques mots calmes, montrez clairement que personne n'est puni. Puis cherchez à savoir une seule chose : est-ce que c'est apparu tout seul, ou est-ce qu'une personne le lui a montré ?
+Samedi matin, votre fils de six ans entre dans la cuisine, la tablette retournée contre lui : « J'ai vu un truc pas bien. » Mon fils a vu une photo inappropriée : la phrase vous traverse l'esprit, et le rouge vous monte au visage. Votre première minute compte plus qu'une explication parfaite. Remerciez votre enfant, dites quelques mots calmes, montrez clairement que personne n'est puni. Puis cherchez à savoir une seule chose : est-ce que c'est apparu tout seul, ou est-ce qu'une personne le lui a montré ?
 
 ## La première minute
 
@@ -64,8 +64,8 @@ Si votre enfant parle de se faire du mal ou de ne plus vouloir vivre, demandez d
 
 Cet article donne des informations générales et ne remplace pas un avis médical. Si vous vous inquiétez pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
-[^1]: CEOP Education (UK National Crime Agency). What to do if your child has seen something inappropriate online (opened 11 December 2026). https://www.ceopeducation.co.uk/parents/articles/what-to-do-if-your-child-has-seen-something-inappropriate-online/
-[^2]: Je protège mon enfant (French government). Pornographie : vos questions (opened 11 December 2026). https://www.jeprotegemonenfant.gouv.fr/pornographie/vos-questions/
-[^3]: Je protège mon enfant (French government). Je protège mon enfant de la pornographie (opened 11 December 2026). https://jeprotegemonenfant.gouv.fr/pornographie
-[^4]: Canadian Centre for Child Protection (2025). Helping your child after exposure to pornography (opened 11 December 2026). https://content.c3p.ca/pdfs/C3P_HelpingYourChildAfterExposureToPornography_en.pdf
-[^5]: CEOP Education (UK National Crime Agency). What to do if you come across child sexual abuse material (opened 11 December 2026). https://www.ceopeducation.co.uk/parents/articles/what-to-do-if-you-come-across-child-sexual-abuse-material/
+[^1]: CEOP Education (UK National Crime Agency). What to do if your child has seen something inappropriate online (consulté le 11 décembre 2026). https://www.ceopeducation.co.uk/parents/articles/what-to-do-if-your-child-has-seen-something-inappropriate-online/
+[^2]: Je protège mon enfant (gouvernement français). Pornographie : vos questions (consulté le 11 décembre 2026). https://www.jeprotegemonenfant.gouv.fr/pornographie/vos-questions/
+[^3]: Je protège mon enfant (gouvernement français). Je protège mon enfant de la pornographie (consulté le 11 décembre 2026). https://jeprotegemonenfant.gouv.fr/pornographie
+[^4]: Canadian Centre for Child Protection (2025). Helping your child after exposure to pornography (consulté le 11 décembre 2026). https://content.c3p.ca/pdfs/C3P_HelpingYourChildAfterExposureToPornography_en.pdf
+[^5]: CEOP Education (UK National Crime Agency). What to do if you come across child sexual abuse material (consulté le 11 décembre 2026). https://www.ceopeducation.co.uk/parents/articles/what-to-do-if-you-come-across-child-sexual-abuse-material/

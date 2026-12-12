@@ -114,17 +114,17 @@ Partagez ce soir 10 minutes de lecture à tour de rôle.
 
 **Durée :** 10 minutes. **Âges :** de 4 à 10 ans. **Matériel :** n'importe quel livre.
 
-Gardez la trace des livres partagés sur notre [tableau à gommettes](/print/sticker-chart-14).
+Gardez la trace des livres partagés sur notre [Tableau d'autocollants : 14 jours](/print/sticker-chart-14).
 
 Cet article donne des informations générales et ne remplace pas un avis médical. Si vous êtes inquiet pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
 ## Sources
 
-[^1]: NHS. Dyslexia in children. Page last reviewed 11 March 2026. https://www.nhs.uk/conditions/dyslexia-in-children/
+[^1]: NHS. Dyslexia in children. Page révisée le 11 mars 2026. https://www.nhs.uk/conditions/dyslexia-in-children/
 
-[^2]: NHS. ADHD in children and young people. Page last reviewed 19 March 2025. https://www.nhs.uk/conditions/adhd-children-teenagers/
+[^2]: NHS. ADHD in children and young people. Page révisée le 19 mars 2025. https://www.nhs.uk/conditions/adhd-children-teenagers/
 
-[^3]: NHS. What is autism? Page last reviewed 6 May 2026. https://www.nhs.uk/conditions/autism/what-is-autism/
+[^3]: NHS. What is autism? Page révisée le 6 mai 2026. https://www.nhs.uk/conditions/autism/what-is-autism/
 
 [^4]: American Academy of Pediatrics (2026). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 

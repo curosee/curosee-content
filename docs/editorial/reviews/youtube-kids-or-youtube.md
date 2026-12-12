@@ -106,6 +106,10 @@ Compared with `index.en.md`, and each Google quote with Google's Spanish help pa
 
 - Language es, round 2 (language-es-8): pass. All five quote corrections applied word for word (Niños mayores, edad estipulada, no revisamos manualmente, Australia as reported speech, «ver los vídeos...»); nothing else changed.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: Google quotes checked against the French help pages (kept); the supervised-account age line, which differed, is now reported speech (rule 7); footnote dates, 'consulté le' and glosses in French.
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 Editor ar, follow-ups (2026-12-12), editor-ar-B: quotes from Google help pages marked «(ترجمتنا)»; footnotes 1-9: "page read on" dates in Arabic.
 
 Language ar, follow-ups (2026-12-12), language-ar-fB: pass
@@ -124,7 +128,7 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Apps, jue
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
 | Language ar        | pass    | 810390b18e2239a2 | language-ar-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
-| Language fr        | pass    | cc5c0290798c6935 | language-fr-7   | 2026-12-11 |
+| Language fr        | pass    | 8896e78109d293a5 | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |
 | Language fa        | pass    | f61bb805f4def6c9 | language-fa-6   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |

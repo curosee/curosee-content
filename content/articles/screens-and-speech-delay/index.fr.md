@@ -33,7 +33,7 @@ L'autisme fait partie de ces raisons possibles, et seule une évaluation peut di
 
 ## L'audition d'abord, puis un bilan orthophonique
 
-Une revue américaine destinée aux médecins de famille indique que tout enfant pour qui la parole ou le langage pose question devrait être orienté vers un orthophoniste et vers un test d'audition. Elle précise aussi qu'« attendre en surveillant n'est pas recommandé pour les enfants qui parlent tard ».[^4] Un enfant qui entend mal a moins de mots à imiter : dans l'étude saoudienne, la perte auditive faisait partie des liens les plus forts avec le retard.[^3]
+Une revue américaine destinée aux médecins de famille indique que tout enfant pour qui la parole ou le langage pose question devrait être orienté vers un orthophoniste et vers un test d'audition. Elle précise aussi qu'attendre en surveillant n'est pas recommandé pour les enfants qui parlent tard.[^4] Un enfant qui entend mal a moins de mots à imiter : dans l'étude saoudienne, la perte auditive faisait partie des liens les plus forts avec le retard.[^3]
 
 Au Royaume-Uni, le NHS (le service de santé britannique) indique que vous pouvez en parler à votre médecin généraliste (GP) ou à votre health visitor (un professionnel infirmier qui suit les familles de jeunes enfants), ou contacter vous-même un orthophoniste.[^5] Où que vous viviez, demandez les deux à votre médecin : un test d'audition et un bilan orthophonique.
 

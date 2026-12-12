@@ -64,9 +64,9 @@ Comment demander « ça va ? » : [les écrans, l'anxiété et la déprime](
 
 Cet article donne des informations générales et ne remplace pas un avis médical. Si vous vous inquiétez pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
-[^1]: UNICEF Latin America and the Caribbean. Artificial intelligence and childhood (no date; opened 11 December 2026). https://www.unicef.org/lac/en/crianza/seguridad-proteccion/artificial-intelligence-childhood
-[^2]: University of Cambridge (15 July 2024). AI chatbots have shown they have an 'empathy gap' that children are likely to miss. On Kurian N. (2024), *Learning, Media and Technology*. https://cam.ac.uk/research/news/ai-chatbots-have-shown-they-have-an-empathy-gap-that-children-are-likely-to-miss
-[^3]: Common Sense Media (16 July 2025). Nearly 3 in 4 teens have used AI companions, new national survey finds. https://about.commonsensemedia.org/press-room/press-releases/nearly-3-in-4-teens-have-used-ai-companions-new-national-survey-finds
-[^4]: Character.AI (2 December 2026). Character.AI announces successful completion of Section 363 sales auction. https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/
-[^5]: Fortune (8 January 2026). Google and Character.AI agree to settle lawsuits over teen suicides. https://fortune.com/2026/01/08/google-character-ai-settle-lawsuits-teenage-child-suicides-chatbots/
-[^6]: CBS News (7 January 2026). AI company, Google settle lawsuit over Florida teen's suicide linked to Character.AI chatbot. https://www.cbsnews.com/news/google-settle-lawsuit-florida-teens-suicide-character-ai-chatbot
+[^1]: UNICEF Amérique latine et Caraïbes. Artificial intelligence and childhood (sans date ; consulté le 11 décembre 2026). https://www.unicef.org/lac/en/crianza/seguridad-proteccion/artificial-intelligence-childhood
+[^2]: University of Cambridge (15 juillet 2024). AI chatbots have shown they have an 'empathy gap' that children are likely to miss. Sur Kurian N. (2024), *Learning, Media and Technology*. https://cam.ac.uk/research/news/ai-chatbots-have-shown-they-have-an-empathy-gap-that-children-are-likely-to-miss
+[^3]: Common Sense Media (16 juillet 2025). Nearly 3 in 4 teens have used AI companions, new national survey finds. https://about.commonsensemedia.org/press-room/press-releases/nearly-3-in-4-teens-have-used-ai-companions-new-national-survey-finds
+[^4]: Character.AI (2 décembre 2026). Character.AI announces successful completion of Section 363 sales auction. https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/
+[^5]: Fortune (8 janvier 2026). Google and Character.AI agree to settle lawsuits over teen suicides. https://fortune.com/2026/01/08/google-character-ai-settle-lawsuits-teenage-child-suicides-chatbots/
+[^6]: CBS News (7 janvier 2026). AI company, Google settle lawsuit over Florida teen's suicide linked to Character.AI chatbot. https://www.cbsnews.com/news/google-settle-lawsuit-florida-teens-suicide-character-ai-chatbot

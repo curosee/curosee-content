@@ -56,7 +56,7 @@ Les écrans peuvent agir sur le sommeil de quatre façons.[^5]
 Les deux. Nous commencerions par deux habitudes : pas d'appareils dans la chambre la nuit, et une dernière heure sans écran avant le coucher.
 
 - **La chambre.** Une revue de 20 études portant sur plus de 125 000 enfants de 6 à 19 ans a montré qu'utiliser un téléphone ou une tablette au coucher est associé à un sommeil trop court, de moins bonne qualité, et à de la somnolence dans la journée. Le simple fait d'avoir l'appareil dans la chambre la nuit montrait des liens semblables.[^3] Ces études montrent des liens, pas une preuve de cause, mais la tendance était constante.
-- **La dernière heure.** L'AAP (2026) conseille de commencer par des zones sans écran dans la chambre et pendant les repas, « surtout une heure avant le coucher ».[^2] Les conseils de CuroSee appliquent la même règle à tous les âges ; notre [guide pour un temps d'écran sain](/articles/screen-time-by-age) explique le reste.
+- **La dernière heure.** L'AAP (2026) conseille de commencer par des zones sans écran dans la chambre et pendant les repas, surtout une heure avant le coucher.[^2] Les conseils de CuroSee appliquent la même règle à tous les âges ; notre [guide pour un temps d'écran sain](/articles/screen-time-by-age) explique le reste.
 
 Un coin de recharge commun, dans la cuisine ou l'entrée, aide tout le monde, parents compris. Les enfants imitent ce qu'ils voient, comme nous l'expliquons dans [notre article sur les habitudes numériques des parents](/articles/parents-phone-habits).
 
@@ -106,7 +106,7 @@ Beaucoup d'enfants ont l'habitude d'un programme avant de dormir, et changer peu
 3. Lisez une histoire ensemble, ou laissez les plus grands lire seuls.
 4. Terminez par cinq minutes de discussion calme : une bonne chose de la journée, une chose qui fait envie pour demain.
 
-Imprimez notre [tableau du coucher vierge](/print/bedtime-chart-blank), écrivez-y vos étapes et laissez votre enfant les cocher. Pour faire le point sur toute votre soirée, essayez notre [calculateur de risque pour le sommeil](/tools/sleep-risk-calculator).
+Imprimez notre [Tableau de routine du coucher (vierge)](/print/bedtime-chart-blank), écrivez-y vos étapes et laissez votre enfant les cocher. Pour faire le point sur toute votre soirée, essayez notre outil [Sommeil et écrans](/tools/sleep-risk-calculator).
 
 ## Quand demander de l'aide
 
@@ -134,4 +134,4 @@ Parlez à votre médecin ou à un spécialiste du sommeil si votre enfant :
 
 [^5]: Bauducco S, Pillion M, Bartel K, et al. (2024). A bidirectional model of sleep and technology use: A theoretical review of how much, for whom, and which mechanisms. *Sleep Medicine Reviews*, 76, 101933. https://doi.org/10.1016/j.smrv.2024.101933
 
-[^6]: National Health Service (UK). When to get urgent medical help for babies and children under 5. https://www.nhs.uk/baby/health/is-your-baby-or-toddler-seriously-ill/ and Alder Hey Children's NHS Foundation Trust. Difficulty breathing or noisy breathing. https://www.alderhey.nhs.uk/conditions/symptoms-checker/difficulty-breathing/
+[^6]: National Health Service (Royaume-Uni). When to get urgent medical help for babies and children under 5. https://www.nhs.uk/baby/health/is-your-baby-or-toddler-seriously-ill/ et Alder Hey Children's NHS Foundation Trust. Difficulty breathing or noisy breathing. https://www.alderhey.nhs.uk/conditions/symptoms-checker/difficulty-breathing/

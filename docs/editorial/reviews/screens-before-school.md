@@ -101,6 +101,10 @@ Pass. The required fix is in: "necesita pronto un médico o un logopeda (terapeu
 
 - The round 1 failure is fixed: «ممکن است مضطرب باشد یا مورد آزار و قلدری قرار گرفته باشد», no place named, as in the source. The four optional changes are in; the under-3 sentence keeps all three parts («فقط مداد رنگی‌های کلفت، و شما جایی می‌مانید که دستتان به او برسد»). Nothing else changed; sourceHash 32a2a99e2c1d1545 unchanged.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Planning familial du temps d'écran »; printable link text = « Tableau d'autocollants : 14 jours ».
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 Editor ar, follow-ups (2026-12-12), editor-ar-B: French government quote marked «(ترجمتنا)»; footnotes 1-2: gloss, dates and note in Arabic.
 
 Language ar, follow-ups (2026-12-12), language-ar-fB: pass
@@ -117,7 +121,7 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. French government ad
 | Sources            | pass    | f91074c5312a558f | sources-ce        | 2026-12-11 |
 | Quality and safety | pass    | f91074c5312a558f | safety-ce         | 2026-12-11 |
 | Translator fr      | written |                  | translator-polish | 2026-12-11 |
-| Language fr        | pass    | 597b910108aecf1f | language-fr-2     | 2026-12-11 |
+| Language fr        | pass    | 45bf795acbe9b0c6 | language-fr-fB    | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-4   | 2026-12-11 |
 | Language ar        | pass    | 404028bf2999b1fb | language-ar-fB    | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5   | 2026-12-11 |

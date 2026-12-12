@@ -132,6 +132,10 @@ Editor es, follow-ups (2026-12-12), editor-es-A: translated quote from Je protè
 
 Language es, follow-ups (2026-12-12), language-es-fA: pass. The Je protège mon enfant suggestion in reported speech keeps its meaning (like the child, the parent finds the pictures shocking) and attribution (esa web = the French government's parent site).
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: main query « mon fils a vu une photo inappropriée » back in the first paragraph (title 58, description 156 unchanged); footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French ('gouvernement français').
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. First paragraph: « Mon fils a vu une photo inappropriée : la phrase vous traverse l'esprit, et le rouge vous monte au visage. » carries the main query naturally as the parent's thought, so it no longer states what the child saw (the round 1 objection); the rest of the paragraph is unchanged. Footnotes 1-5: « consulté le », dates and « (gouvernement français) » in French, titles untouched.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -145,7 +149,7 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass. The Je protège mon 
 | Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
 | Language ar        | pass    | 9cdd82e7a64bfc52 | language-ar-fA  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
-| Language fr        | pass    | 8ce9150969d1e14e | language-fr-7   | 2026-12-11 |
+| Language fr        | pass    | f2615e56b81d2383 | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-7 | 2026-12-11 |
 | Language fa        | pass    | 370f4d2af35c5e17 | language-fa-7   | 2026-12-11 |
 | Advisor            | pass    | b063d062a15b3757 | advisor         | 2026-12-11 |

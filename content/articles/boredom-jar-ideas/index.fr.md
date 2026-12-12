@@ -17,13 +17,13 @@ Samedi, 15 h, un mois après la fabrication du bocal à ennui. Votre enfant tir
 
 ## Imprimez les cartes, puis retirez-en quelques-unes
 
-1. **Imprimez le jeu de votre enfant**, huit cartes : [3 à 5 ans](/printables/activity-cards-ages-3-5), [6 à 9 ans](/printables/activity-cards-ages-6-9) ou [10 à 12 ans](/printables/activity-cards-ages-10-12). Ajoutez les [cartes d'activités tous ensemble](/printables/activity-cards-together). Pour aller plus loin, l'outil [Trouver une activité hors écran](/printables/activities) classe les idées par durée, lieu et énergie.
+1. **Imprimez le jeu de votre enfant**, huit cartes : [3 à 5 ans](/printables/activity-cards-ages-3-5), [6 à 9 ans](/printables/activity-cards-ages-6-9) ou [10 à 12 ans](/printables/activity-cards-ages-10-12). Ajoutez les [Cartes d'activités hors écran : tous ensemble](/printables/activity-cards-together). Pour aller plus loin, l'outil [Trouver une activité hors écran](/printables/activities) classe les idées par durée, lieu et énergie.
 2. **Lisez la ligne « Il vous faut » de chaque carte**, et sa consigne de sécurité quand il y en a une. Une carte qui demande la cuisinière, un couteau, des ciseaux pour un jeune enfant, de la ficelle, de l'eau, de la nourriture ou de sortir va dans un deuxième jeu, « avec un adulte ». Cache-cache aussi : un enfant qui se cache pendant que vous êtes dans une autre pièce peut se retrouver enfermé quelque part. [Cuisiner une recette de famille](/printables/activities/cook-a-family-recipe), la pâte à sel, les flocons de neige en papier et les bulles de savon maison y ont tous leur place.
 3. **Gardez le reste dans le bocal :** [animaux en papier plié](/printables/activities/paper-folding-animals), un spectacle de marionnettes en chaussettes, une lettre à quelqu'un. Chaque carte de notre série suppose un adulte à proximité : « seul » veut dire que vous êtes dans la pièce d'à côté.
 4. **Gardez une douzaine de cartes dans le bocal**, et rangez le reste dans une enveloppe. Toutes les deux semaines environ, échangez-en quelques-unes.
 5. **Un tirage, un échange**, puis on joue.
 
-Le jeu « avec un adulte » va sur le frigo, pour quand vous êtes disponible. Un bocal peut paraître enfantin à un adolescent : son [propre jeu de cartes](/printables/activity-cards-teens) peut rester sur une étagère.
+Le jeu « avec un adulte » va sur le frigo, pour quand vous êtes disponible. Un bocal peut paraître enfantin à un adolescent : son propre jeu, les [Cartes d'activités hors écran : ados](/printables/activity-cards-teens), peut rester sur une étagère.
 
 Si un enfant de moins de 3 ans vit à la maison, le bocal se range en hauteur. Les papiers et les petites cartes peuvent l'étouffer : selon le Royal Children's Hospital de Melbourne, n'importe quel petit objet peut étouffer un enfant de moins de trois ans.[^1] Un bocal en plastique ou une boîte est plus sûr que le verre.
 

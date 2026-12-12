@@ -1,7 +1,7 @@
 ---
 translationKey: travel-without-screens
 title: "Activités de voyage pour tout-petits, sans écran"
-description: "Préparez le sac comme une frise : une chose douce et nouvelle pour chaque étape du voyage, donnée l'une après l'autre. Si l'écran sort, ce sera en dernier."
+description: "Préparez le sac dans l'ordre du voyage : une chose douce et nouvelle pour chaque étape, donnée l'une après l'autre. Si l'écran sort, ce sera en dernier."
 date: "2026-12-11"
 updated: "2026-12-11"
 author: curosee-team
@@ -13,7 +13,7 @@ translation:
 draft: false
 ---
 
-Le taxi pour l'aéroport passe demain à 6 h, et vous avez le chargeur de la tablette à la main. Pour faire tenir un enfant de deux ans pendant quatre heures, un avion et un restaurant, préparez le sac comme une frise : une chose douce pour chaque étape, donnée quand la précédente ne marche plus. Si l'écran sort, ce sera en dernier.
+Le taxi pour l'aéroport passe demain à 6 h, et vous avez le chargeur de la tablette à la main. Pour faire tenir un enfant de deux ans pendant quatre heures, un avion et un restaurant, préparez le sac dans l'ordre du voyage : une chose douce pour chaque étape, donnée quand la précédente ne marche plus. Si l'écran sort, ce sera en dernier.
 
 ## Ce soir : préparez par étape, pas par heure
 
@@ -38,7 +38,7 @@ Le taxi pour l'aéroport passe demain à 6 h, et vous avez le chargeur de la ta
 ## Au restaurant : commander vite, partir à temps
 
 1. **Commandez en vous asseyant,** et demandez l'addition quand le plat principal arrive.
-2. **Donnez le dernier sac.** Si on vous offre un ballon de baudruche, refusez poliment pour les moins de 8 ans : un ballon éclaté peut les étouffer. Avant 5 ans, la nourriture n'est pas une façon d'occuper : pas de bonbons durs, de sucettes, de fruits à coque, de pop-corn ni de raisins entiers, et votre enfant mange assis, sous votre surveillance.
+2. **Donnez le dernier sac.** Si on vous offre un ballon de baudruche, refusez poliment pour les moins de 8 ans : un ballon éclaté peut les étouffer. Avant 5 ans, la nourriture n'est pas une façon de l'occuper : pas de bonbons durs, de sucettes, de fruits à coque, de pop-corn ni de raisins entiers, et votre enfant mange assis, sous votre surveillance.
 3. **Sortez à tour de rôle.** Un adulte fait le tour du pâté de maisons avec votre enfant entre deux plats.
 
 ## Mal des transports, crises et départs anticipés

@@ -125,6 +125,10 @@ Editor es, follow-ups (2026-12-12), editor-es-A: link text "reto familiar de des
 
 Language es, follow-ups (2026-12-12), language-es-fA: pass.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: link text = « Défi pause écrans en famille » and « Notre semaine sans écrans ».
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link texts « Défi pause écrans en famille » and « Notre semaine sans écrans » match messages/fr.json.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -134,7 +138,7 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass.
 | Quality and safety | pass    | 7a10234df2e44620 | safety-ce       | 2026-12-11 |
 | Second safety      | pass    | 7a10234df2e44620 | safety2-a       | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-4 | 2026-12-11 |
-| Language fr        | pass    | 9343e451d379ec0d | language-fr-4   | 2026-12-11 |
+| Language fr        | pass    | e18dd0f7aec05d97 | language-fr-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
 | Language ar        | pass    | fbec72d2a67c9285 | language-ar-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |

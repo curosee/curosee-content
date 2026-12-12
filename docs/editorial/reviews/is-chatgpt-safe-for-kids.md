@@ -143,6 +143,10 @@ Diff a6c825b checked: fix 1 applied word for word ("el fiscal general de Oregón
 - Language ar, follow-ups (2026-12-12), language-ar-fA: pass. Optional: the setting name "تقليل المحتوى الحسّاس" (twice) could follow the house pattern for UI names: Reduce sensitive content (تقليل المحتوى الحسّاس).
 - Language ar, follow-ups round 2 (2026-12-12), language-ar-fA: pass. Optional applied: Reduce sensitive content (تقليل المحتوى الحسّاس) in the table and the settings paragraph; nothing else changed.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French (footnote 8 description in French).
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnotes 1-10: dates, « mis à jour le », « sans date ; consulté le » and footnote 8's description in French; titles and URLs untouched.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -154,7 +158,7 @@ Diff a6c825b checked: fix 1 applied word for word ("el fiscal general de Oregón
 | Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
 | Language ar        | pass    | 941199ca13b54219 | language-ar-fA  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
-| Language fr        | pass    | b85432e1d60e7f26 | language-fr-8   | 2026-12-11 |
+| Language fr        | pass    | c6d49af7f7157083 | language-fr-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |
 | Language es        | pass    | ad8ad069edd54221 | language-es-9   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |

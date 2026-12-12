@@ -25,7 +25,7 @@ Ce DVD n'était pas Ms Rachel, et nous n'avons trouvé aucune étude publiée su
 
 ## Les vidéos sensorielles : vives et agitées
 
-Les vidéos sensorielles montrent des formes et des couleurs vives qui bougent en musique. Les couleurs vives et le mouvement constant font partie de ce que le groupe britannique appelle les contenus « au rythme rapide », qu'il conseille d'éviter. Il suggère des contenus lents, avec des visages, peu de mouvement et des fonds unis.[^3] Et les nouveau-nés ne peuvent pas encore fixer leur regard sur un écran, note le groupe.[^3]
+Les vidéos sensorielles montrent des formes et des couleurs vives qui bougent en musique. Les couleurs vives et le mouvement constant font partie de ce que le groupe britannique qualifie de contenus au rythme rapide, qu'il conseille d'éviter. Il suggère des contenus lents, avec des visages, peu de mouvement et des fonds unis.[^3] Et les nouveau-nés ne peuvent pas encore fixer leur regard sur un écran, note le groupe.[^3]
 
 ## Si vous en utilisez une, entre 18 mois et 2 ans
 

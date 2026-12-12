@@ -130,6 +130,10 @@ Editor es, follow-ups (2026-12-12), editor-es-A: footnote 1 date and survey note
 
 Language es, follow-ups (2026-12-12), language-es-fA: pass. Google's "no filter is perfect" in reported speech keeps meaning and attribution. «Último uso» verified on Apple's es-es support page (Código y gestión > Código de tiempo de uso > Último uso).
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: Google's 'no filter is perfect' now reported speech (rule 7).
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Google's "no filter is perfect" now reported speech (« qu'aucun filtre n'est parfait »), same meaning and attribution.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -144,5 +148,5 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass. Google's "no filter 
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
 | Language fa        | pass    | 765c5dc54487a470 | language-fa-5   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
-| Language fr        | pass    | 16efea40ffbe3cc3 | language-fr-5   | 2026-12-11 |
+| Language fr        | pass    | f18b6605b0e20871 | language-fr-fA  | 2026-12-12 |
 | Advisor            | pass    | 64cf7a5fd287faf5 | advisor         | 2026-12-11 |

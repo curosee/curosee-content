@@ -105,6 +105,10 @@ Optional:
 
 - None. sourceHash dfd0877fd355eda9, status machine, title 59 characters. The table (3 rows × 4 columns), the three tests, WHO 2026 (speakers, avoid headphones where possible, below ۶۰٪, parental loudness limit), the trial (314 children aged 8 to 10, eight weeks, twice a week, no gain on general vocabulary), AAP 2026, under 2, the UK review, 15 minutes, ages 3 to 8 and the four footnotes match. Choking: under 3, small parts, magnet or button battery, «فوراً کمک اورژانسی بگیرید»: complete. The two AAP quotes are given as reported speech, without quotation marks: fine under the translated-quotes rule.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: optional polish applied (title « à la place des écrans ? », heading « L'histoire n'est pas le problème », « quelques données »); 'Questions and answers'/'Q&A portal' glosses in French.
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Optional notes applied (title « à la place des écrans ? », 59 characters; heading; « quelques données »); footnotes 1 and 3 page-type notes in French.
+
 Editor es, follow-ups (2026-12-12), editor-es-A: footnote 3 gloss "Q&A portal" in Spanish.
 
 Language es, follow-ups (2026-12-12), language-es-fA: pass.
@@ -117,7 +121,7 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass.
 | Sources            | pass    | d63624313a231fcb | sources-m        | 2026-12-11 |
 | Quality and safety | pass    | d63624313a231fcb | safety-m         | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
-| Language fr        | pass    | ee28ec58425266cb | language-fr-11   | 2026-12-11 |
+| Language fr        | pass    | 6dd51ffc3658836b | language-fr-fA   | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
 | Language ar        | pass    | 75abcb2a12bbdc03 | language-ar-10   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |

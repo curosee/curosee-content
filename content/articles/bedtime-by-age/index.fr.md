@@ -56,7 +56,7 @@ Une petite fille a son compte au bout de dix heures, son frère a besoin de douz
 
 À partir de la puberté, l'horloge interne peut se décaler jusqu'à deux heures plus tard,[^5] alors nous laisserions un ado choisir par quel bout commencer.
 
-Notez le résultat sur notre [tableau du coucher vierge](/print/bedtime-chart-blank). Si une tablette s'en mêle, voyez [les écrans avant le coucher](/articles/screen-time-before-bed), ou laissez notre outil [Sommeil et écrans](/tools/sleep-risk-calculator) examiner vos soirées.
+Notez le résultat sur notre [Tableau de routine du coucher (vierge)](/print/bedtime-chart-blank). Si une tablette s'en mêle, voyez [les écrans avant le coucher](/articles/screen-time-before-bed), ou laissez notre outil [Sommeil et écrans](/tools/sleep-risk-calculator) examiner vos soirées.
 
 ## Si chez vous, on dîne à 21 h
 

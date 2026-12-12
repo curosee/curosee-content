@@ -87,7 +87,7 @@ La timidité est un tempérament, pas un problème à corriger. Certains enfants
 4. **Regarder ensemble et en parler :** ce que les personnages ont ressenti et ce qu'ils auraient pu faire.
 5. **Faire de la place aux amis :** invitations, clubs, sport ou temps avec les cousins.
 
-Inscrivez vos moments sans écran, comme les repas et les invitations, dans un plan familial avec notre [outil de plan média](/tools/media-plan).
+Inscrivez vos moments sans écran, comme les repas et les invitations, dans un plan familial avec notre outil [Plan médias familial](/tools/media-plan).
 
 ## Quand demander de l'aide
 
@@ -114,7 +114,7 @@ Ces signes ne veulent pas dire que les écrans en sont la cause, mais ils mérit
 3. Tout le monde devine. Puis parlez-en : « Quand t'es-tu senti comme ça la dernière fois ? Qu'est-ce qui t'a aidé ? »
 4. Pour les plus grands, ajoutez des émotions plus difficiles comme jaloux, gêné ou soulagé.
 
-Fiche à imprimer : nos [idées pour lancer la conversation](/printables/conversation-starters) donnent d'autres questions pour le dîner.
+Fiche à imprimer : nos cartes [Ouvrir le dialogue](/printables/conversation-starters) donnent d'autres questions pour le dîner.
 
 Cet article est une information générale, pas un avis médical. Si vous êtes inquiet pour le développement de votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 

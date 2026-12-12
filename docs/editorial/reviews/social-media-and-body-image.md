@@ -6,6 +6,8 @@ An article from before the program, corrected in December 2026. It is sensitive,
 
 Two safety checkers read it before the corrections, after each of two rounds of corrections, and then signed below. Part of the safety text is in a checker's own words; the other checker read it.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: footnote dates, 'consulté le' and glosses in French.
+
 Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 2, 4-6: note, country glosses and joiners in Arabic.
 
 Editor es, follow-ups (2026-12-12), editor-es-B: footnotes 2, 4, 5, 6: "Summary", "and", (UK), (US) written in Spanish.

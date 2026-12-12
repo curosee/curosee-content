@@ -6,6 +6,8 @@ An article from before the program, corrected in December 2026. It is sensitive,
 
 Two safety checkers read it before the corrections, after each of two rounds of corrections, and then signed below. Part of the safety text is in a checker's own words; the other checker read it.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: pocket-aid link text = « Ouvrir le dialogue »; footnote dates, 'consulté le' and glosses in French.
+
 Editor ar, follow-ups (2026-12-12), editor-ar-B: safety: suicide question → «هل تفكّر في الموت، أو في قتل نفسك؟» (house wording, keeps "dying" as in the source); course link text «شخص أحبه غارق في الشاشات»; pocket-card link text «بطاقات بداية الحديث»; footnote glosses 6-9 in Arabic.
 
 Editor es, follow-ups (2026-12-12), editor-es-B: course link text matches course-names.md ("…perdido entre las pantallas"); pocket aid link text "Abrir la conversación"; footnotes 6, 7, 9: (US)/(UK)/Government of Alberta/"and" written in Spanish.

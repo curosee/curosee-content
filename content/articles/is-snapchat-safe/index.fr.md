@@ -29,7 +29,7 @@ Voici la description que Snapchat donne de sa propre appli, vérifiée le 11 dé
 | Trouver des amis (autrefois Ajout rapide) | Suggère des personnes à ajouter | Dans les réglages, « Qui peut me voir dans Trouver des amis » : désactivez-le (cela peut prendre 72 heures)[^2] | « Ajoute des gens que tu as rencontrés dans la vraie vie. » |
 | Messages éphémères | Les Snaps disparaissent une fois vus | Aucun : n'importe qui peut faire une capture d'écran, ou filmer l'écran avec un autre téléphone[^3] | « Une fois que tu as envoyé une photo, elle ne t'appartient plus. » |
 | Snapflammes | Comptent les jours d'affilée où vous vous envoyez tous les deux un Snap photo ou vidéo[^4] | Aucun | « Une Snapflamme qui s'éteint, ce n'est pas une amitié qui s'arrête. » |
-| My AI | Un chatbot dont les réponses, selon Snapchat, peuvent comprendre un contenu « biaisé, incorrect, nuisible ou trompeur »[^5] | Un parent peut le désactiver dans le Centre parental[^1] | « On dirait un ami. Ce n'est pas une personne. » |
+| My AI | Un chatbot dont les réponses, selon Snapchat, peuvent comprendre un contenu biaisé, incorrect, nuisible ou trompeur[^5] | Un parent peut le désactiver dans le Centre parental[^1] | « On dirait un ami. Ce n'est pas une personne. » |
 
 Depuis novembre 2026, les suggestions d'amis sont désactivées par défaut pour les moins de 18 ans au Royaume-Uni seulement, sous la pression de l'Ofcom, le régulateur britannique.[^6] Ailleurs, vous changez le réglage vous-même. Si votre enfant confie à My AI qu'il ne va pas bien, c'est le moment qu'une vraie personne prenne le relais. Pour les Snapflammes et la pression de les entretenir : [les ados et la peur de manquer quelque chose](/articles/help-teens-with-fomo).
 
@@ -63,9 +63,9 @@ Si un adulte demande des photos à votre enfant, lui demande de garder un secret
 
 Cet article donne des informations générales et ne remplace pas un avis médical. Si vous vous inquiétez pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
-[^1]: Snap Inc. Privacy and safety for teens (no date; opened 11 December 2026). https://values.snap.com/privacy/teens?lang=en-GB
-[^2]: Snapchat Support. How do I change my privacy settings on Snapchat? and What happened to Quick Add? (opened 11 December 2026). https://help.snapchat.com/hc/en-us/articles/7012343074580-How-do-I-change-my-privacy-settings-on-Snapchat, https://help.snapchat.com/hc/en-us/articles/34691800487316-What-happened-to-Quick-Add
-[^3]: Snapchat Support. When does Snapchat delete Snaps and Chats? (opened 11 December 2026). https://help.snapchat.com/hc/en-us/articles/7012334940948-When-does-Snapchat-delete-Snaps-and-Chats
-[^4]: Snapchat Support. What are Snapstreaks? (opened 11 December 2026). https://help.snapchat.com/hc/en-us/articles/7012394193684-What-are-Snapstreaks
-[^5]: Snapchat Support. What is My AI on Snapchat, and how do I use it? (opened 11 December 2026). https://help.snapchat.com/hc/en-us/articles/13266788358932-What-is-My-AI-on-Snapchat-and-how-do-I-use-it
-[^6]: Khaleej Times (10 November 2026). Snapchat switches off friend suggestions for UK children amid online grooming fears. https://www.khaleejtimes.com/snapchat-switches-off-friend-suggestions-for-uk-children-amid-online-grooming-fears
+[^1]: Snap Inc. Privacy and safety for teens (sans date ; consulté le 11 décembre 2026). https://values.snap.com/privacy/teens?lang=en-GB
+[^2]: Snapchat Support. How do I change my privacy settings on Snapchat? et What happened to Quick Add? (consulté le 11 décembre 2026). https://help.snapchat.com/hc/en-us/articles/7012343074580-How-do-I-change-my-privacy-settings-on-Snapchat, https://help.snapchat.com/hc/en-us/articles/34691800487316-What-happened-to-Quick-Add
+[^3]: Snapchat Support. When does Snapchat delete Snaps and Chats? (consulté le 11 décembre 2026). https://help.snapchat.com/hc/en-us/articles/7012334940948-When-does-Snapchat-delete-Snaps-and-Chats
+[^4]: Snapchat Support. What are Snapstreaks? (consulté le 11 décembre 2026). https://help.snapchat.com/hc/en-us/articles/7012394193684-What-are-Snapstreaks
+[^5]: Snapchat Support. What is My AI on Snapchat, and how do I use it? (consulté le 11 décembre 2026). https://help.snapchat.com/hc/en-us/articles/13266788358932-What-is-My-AI-on-Snapchat-and-how-do-I-use-it
+[^6]: Khaleej Times (10 novembre 2026). Snapchat switches off friend suggestions for UK children amid online grooming fears. https://www.khaleejtimes.com/snapchat-switches-off-friend-suggestions-for-uk-children-amid-online-grooming-fears

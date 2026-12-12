@@ -17,7 +17,7 @@ Samedi, 10 h. Votre enfant de neuf ans a vidé le lave-vaisselle sans qu'on le 
 
 ## Ce qu'ont trouvé deux études
 
-Deux enquêtes ont demandé aux parents comment ils gèrent les écrans. Au Canada, sur 62 enfants d'un an et demi à cinq ans, les mères qui se servaient des écrans pour gérer le comportement avaient des enfants qui passaient plus de temps devant les écrans en semaine.[^1] Aux États-Unis, sur 10 048 enfants de 12 et 13 ans, les parents qui utilisaient les écrans « comme récompense ou comme punition » avaient des enfants qui passaient plus de temps devant les écrans et avaient plus de problèmes avec les jeux vidéo.[^2] Dans les deux cas, fixer des limites et garder un œil sur l'usage allait de pair avec moins d'écrans.
+Deux enquêtes ont demandé aux parents comment ils gèrent les écrans. Au Canada, sur 62 enfants d'un an et demi à cinq ans, les mères qui se servaient des écrans pour gérer le comportement avaient des enfants qui passaient plus de temps devant les écrans en semaine.[^1] Aux États-Unis, sur 10 048 enfants de 12 et 13 ans, les parents qui utilisaient les écrans comme récompense ou comme punition avaient des enfants qui passaient plus de temps devant les écrans et avaient plus de problèmes avec les jeux vidéo.[^2] Dans les deux cas, fixer des limites et garder un œil sur l'usage allait de pair avec moins d'écrans.
 
 Ces deux études sont des photographies à un instant donné : elles ne peuvent pas dire ce qui est venu en premier. Les parents d'un enfant qui adore déjà les écrans s'en servent peut-être plus souvent comme levier. Cela va dans le sens de notre avis, sans le prouver : dès que les minutes deviennent un salaire, l'écran devient la chose la plus précieuse de la maison.
 
@@ -39,7 +39,7 @@ Pour mettre le créneau fixe par écrit, le premier module gratuit de notre cour
 
 Dites ce que vous avez vu : « Tu as vidé tout le lave-vaisselle. Ça m'a fait gagner dix minutes. » Les couteaux tranchants, c'est un adulte qui les range. Le créneau d'écran reste où il était.
 
-Si votre enfant apprend une nouvelle tâche, comme mettre la table ou nourrir le chat, imprimez notre [tableau à gommettes de 14 jours](/print/sticker-chart-14), pour les enfants dès 3 ans. Une gommette pour chaque jour où il essaie, c'est tout le suivi, et le temps d'écran n'est jamais la récompense. Son titre imprimé parle d'un défi sans écran : écrivez plutôt la tâche en haut de la feuille.
+Si votre enfant apprend une nouvelle tâche, comme mettre la table ou nourrir le chat, imprimez notre [Tableau d'autocollants : 14 jours](/print/sticker-chart-14), pour les enfants dès 3 ans. Une gommette pour chaque jour où il essaie, c'est tout le suivi, et le temps d'écran n'est jamais la récompense. Son titre imprimé parle d'un défi sans écran : écrivez plutôt la tâche en haut de la feuille.
 
 Certaines choses ne sont jamais un salaire, dans un sens comme dans l'autre : les repas, le sommeil, les câlins et l'histoire du soir.
 

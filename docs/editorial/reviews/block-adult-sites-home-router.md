@@ -130,6 +130,10 @@ Editor es, follow-ups (2026-12-12), editor-es-A: footnotes 2-7: dates, "For exam
 
 Language es, follow-ups (2026-12-12), language-es-fA: pass.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote 2 connector in French ('dans').
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnote 2: « dans » in French, titles untouched.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -143,7 +147,7 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass.
 | Translator es      | written                                     |                  | translator-es-6 | 2026-12-11 |
 | Language es        | pass                                        | 98db4b10db7af033 | language-es-fA  | 2026-12-12 |
 | Translator fr      | written                                     |                  | translator-fr-6 | 2026-12-11 |
-| Language fr        | pass                                        | 71f548a0d3022250 | language-fr-6   | 2026-12-11 |
+| Language fr        | pass                                        | f739c727c7ebeede | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written                                     |                  | translator-fa-6 | 2026-12-11 |
 | Language fa        | pass                                        | 29067e3ea67bb783 | language-fa-6   | 2026-12-11 |
 | Advisor            | pass                                        | 1ca93e6f7415b76a | advisor         | 2026-12-11 |

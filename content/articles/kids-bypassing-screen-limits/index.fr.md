@@ -31,7 +31,7 @@ Dans une enquête menée pour le gouvernement britannique en mai 2026, 39 % de 
 | --- | --- | --- |
 | Votre enfant, avec votre code, vu par-dessus votre épaule ou deviné | Des réglages que vous n'avez pas touchés ont changé | Changez-le là où personne ne peut voir l'écran |
 | Votre enfant, sur un autre appareil ou un autre compte : la tablette d'un frère ou d'une sœur, un vieux téléphone, une console | Le rapport indique moins de temps que ce que vous avez vu | Demandez lequel. Gardez-le dans une pièce commune, ou ajoutez-le aux réglages de la famille |
-| Votre enfant, dans un navigateur que votre filtre ne couvre pas | Des sites bloqués s'ouvrent sur un iPhone, un iPad ou un ordinateur. Google indique que son filtre Chrome ne s'applique pas aux autres navigateurs sur ces appareils, et qu'« aucun filtre n'est parfait »[^4] | Utilisez les contrôles de l'appareil lui-même, et parlez-en |
+| Votre enfant, dans un navigateur que votre filtre ne couvre pas | Des sites bloqués s'ouvrent sur un iPhone, un iPad ou un ordinateur. Google indique que son filtre Chrome ne s'applique pas aux autres navigateurs sur ces appareils, et qu'aucun filtre n'est parfait[^4] | Utilisez les contrôles de l'appareil lui-même, et parlez-en |
 | Votre ado, sur Android | Une notification indiquant que la supervision s'est arrêtée[^3] | Parlez-en le jour même |
 | Un ami, ou le téléphone d'un ami | Rien n'apparaît, mais l'histoire ne tient pas debout | Parlez-en : aucun réglage ne couvre ce cas |
 

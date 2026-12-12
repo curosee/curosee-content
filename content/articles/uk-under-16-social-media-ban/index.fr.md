@@ -47,7 +47,7 @@ Exemptée ne veut pas dire sûre : dans les messageries et les jeux, il y a tou
 
 Notre conseil : profitez du temps qui reste avant mai, et n'aidez pas votre enfant à contourner le contrôle. Un enfant qui le contourne est enregistré comme plus âgé qu'il ne l'est, et traité comme tel. [Notre guide des vérifications d'âge](/articles/age-checks-and-face-scans) explique pourquoi c'est important.
 
-La question utile n'est pas tant « quand » que « qu'est-ce qui remplacera ces comptes ». Avec votre enfant, repérez les amitiés et les groupes qui n'existent que sur les applis normalement concernées. Déplacez ceux qui comptent vers un groupe de messagerie, un club ou un rendez-vous chaque semaine. Puis notez-le dans votre [plan médias familial](/tools/media-plan). Ce que ces amitiés apportent et coûtent est expliqué dans [réseaux sociaux et amitiés des ados](/articles/social-media-and-teen-friendships).
+La question utile n'est pas tant « quand » que « qu'est-ce qui remplacera ces comptes ». Avec votre enfant, repérez les amitiés et les groupes qui n'existent que sur les applis normalement concernées. Déplacez ceux qui comptent vers un groupe de messagerie, un club ou un rendez-vous chaque semaine. Puis notez-le dans votre [Plan médias familial](/tools/media-plan). Ce que ces amitiés apportent et coûtent est expliqué dans [réseaux sociaux et amitiés des ados](/articles/social-media-and-teen-friendships).
 
 Certains enfants s'appuient sur un groupe en ligne pour se sentir soutenus : un ado isolé, un jeune aidant, un ado LGBTQ+. Vérifiez que le plan garde un moyen de joindre ces personnes. En plus de vous, nommez un autre adulte de confiance, ou un service vers lequel il peut se tourner.
 

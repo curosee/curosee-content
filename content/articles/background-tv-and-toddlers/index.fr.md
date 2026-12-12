@@ -91,7 +91,7 @@ Pour en savoir plus sur la façon dont les jeunes enfants apprennent en parlant 
 3. Comptez les échanges : vous dites quelque chose, votre enfant répond, vous répondez à votre tour. Des bâtons sur une feuille suffisent.
 4. À la fin, remarquez ce que vous avez ressenti. Recommencez la même heure demain.
 
-Fiches à imprimer : des idées pour remplir cette heure, dans nos cartes d'activités [0-2 ans](/printables/activity-cards-ages-0-2) et [3-5 ans](/printables/activity-cards-ages-3-5).
+Fiches à imprimer : des idées pour remplir cette heure, dans nos cartes d'activités [0 à 2 ans](/printables/activity-cards-ages-0-2) et [3 à 5 ans](/printables/activity-cards-ages-3-5).
 
 Cet article donne des informations générales et ne remplace pas un avis médical. Si le langage ou la parole de votre enfant vous inquiète, parlez-en à votre médecin ou à un professionnel qualifié. S'il perd des mots qu'il disait déjà, consultez un médecin sans tarder.[^6]
 

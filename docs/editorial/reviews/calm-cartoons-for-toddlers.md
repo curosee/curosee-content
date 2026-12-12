@@ -105,6 +105,10 @@ Editor es, follow-ups (2026-12-12), editor-es-A: translated UK guidance quote as
 
 Language es, follow-ups (2026-12-12), language-es-fA: pass. UK guidance sentence keeps its meaning and attribution in reported speech.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: tool link text = « Applis, jeux et programmes adaptés à son âge »; UK guidance 'slow-paced, predictable' now reported speech (rule 7).
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Tool link « Applis, jeux et programmes adaptés à son âge » matches; UK guidance "slow-paced, predictable" now reported speech, same meaning and attribution.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -117,7 +121,7 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass. UK guidance sentence
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
 | Language ar        | pass    | e63c650431fd9e39 | language-ar-fA  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |
-| Language fr        | pass    | afc5b9b6e85b7c4f | language-fr-3   | 2026-12-11 |
+| Language fr        | pass    | 761bc068b4ce7a27 | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
 | Language fa        | pass    | 02a196e185d60c94 | language-fa-2   | 2026-12-11 |
 | Advisor            | pass    | 4228adb3d97fd1d9 | advisor         | 2026-12-11 |

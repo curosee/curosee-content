@@ -75,7 +75,7 @@ L'âge est un repère, mais la maturité compte davantage. Deux enfants du même
 | **Partager** | Maîtrise les bases, vous prévient quand quelque chose ne va pas | Certains contrôles assouplis, limites convenues, vous connaissez les applis et les amis, moments ouverts « montre-moi » |
 | **Prendre du recul** | Fait preuve de bon jugement dans la durée | Votre ado gère ses propres réglages, vous gardez les règles de sommeil et restez disponible pour parler |
 
-Passez à l'étape suivante ensemble et fixez une date de bilan. Revenez en arrière un temps si les choses se passent mal, puis réessayez. Pour un premier téléphone, notre [article sur l'âge du téléphone](/articles/right-age-first-phone) compare les repères français aux autres conseils. Inscrivez vos étapes dans un plan familial avec l'[outil de plan média](/tools/media-plan).
+Passez à l'étape suivante ensemble et fixez une date de bilan. Revenez en arrière un temps si les choses se passent mal, puis réessayez. Pour un premier téléphone, notre [article sur l'âge du téléphone](/articles/right-age-first-phone) compare les repères français aux autres conseils. Inscrivez vos étapes dans un plan familial avec l'outil [Plan médias familial](/tools/media-plan).
 
 ## Faut-il surveiller son enfant en secret ?
 
@@ -119,7 +119,7 @@ Si votre enfant parle de se faire du mal ou de ne plus vouloir vivre, demandez d
 3. Ensemble, notez à côté une responsabilité qui va avec, comme laisser le téléphone hors de la chambre la nuit.
 4. Fixez une date de bilan dans deux à quatre semaines et écrivez-la sur la feuille.
 
-Fiche à imprimer : écrivez ce que vous avez convenu sur notre [accord familial vierge](/print/family-agreement-blank), signez-le ensemble et affichez-le sur le frigo avec votre échelle.
+Fiche à imprimer : écrivez ce que vous avez convenu sur notre [Accord familial sur les écrans (vierge)](/print/family-agreement-blank), signez-le ensemble et affichez-le sur le frigo avec votre échelle.
 
 Cet article est une information générale, pas un avis médical ou juridique. Si vous êtes inquiet pour la sécurité de votre enfant, parlez-en à un professionnel qualifié.
 

@@ -164,6 +164,10 @@ Problems: None blocking. Optional:
 
 Checked the diff (86fe1fd): "ce soir de votre côté", as suggested. Nothing else changed; table labels, sourceHash, status, title and typography checked again. None. The "Temps accordés" alignment note for iphone-screen-time-for-kids stands for the advisor.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Accord familial sur les écrans (vierge) »; tool link text = « Plan médias familial ».
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 Editor ar, follow-ups (2026-12-12), editor-ar-B: /tools/media-plan link text «خطة الإعلام العائلية»; footnotes 2-3 dates in Arabic.
 
 Language ar, follow-ups (2026-12-12), language-ar-fB: pass
@@ -186,5 +190,5 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan fami
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
 | Language fa        | pass    | b10a6fd4deeba56a | language-fa-5   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
-| Language fr        | pass    | 358da2b6b0db51c3 | language-fr-5   | 2026-12-11 |
+| Language fr        | pass    | 58cbe288a3237d88 | language-fr-fB  | 2026-12-12 |
 | Advisor            | pass    | 14ce88690d46ab4a | advisor         | 2026-12-11 |

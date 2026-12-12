@@ -96,6 +96,10 @@ Problems:
 
 Checked the diff: "**Votre enfant a écrit des messages blessants dans une conversation de groupe :** des excuses, et quelques jours à relire ses messages ensemble avant de les envoyer.", as written: the child is now clearly the one who was unkind. Nothing else changed; help wording, sourceHash, status, title and typography checked again. None.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: UNICEF advice now reported speech (rule 7).
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 Editor ar, follow-ups (2026-12-12), editor-ar-B: UNICEF quote marked «(ترجمتنا)»; footnotes 1-3: dates and joiner in Arabic.
 
 Language ar, follow-ups (2026-12-12), language-ar-fB: pass (optional: «واقعية." (ترجمتنا)[^1]» → «واقعية" (ترجمتنا).[^1]», as elsewhere).
@@ -121,5 +125,5 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. UNICEF advice now re
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
 | Language fa        | pass    | 42caea79fa378b6d | language-fa-5   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
-| Language fr        | pass    | 1b5d2551e30ecfbd | language-fr-5   | 2026-12-11 |
+| Language fr        | pass    | 239cb04b22283e03 | language-fr-fB  | 2026-12-12 |
 | Advisor            | pass    | 8d37e28b63b2c5f8 | advisor         | 2026-12-11 |

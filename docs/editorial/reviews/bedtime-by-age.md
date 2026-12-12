@@ -147,6 +147,10 @@ Editor es, follow-ups (2026-12-12), editor-es-A: printable link text "tabla de r
 
 Language es, follow-ups (2026-12-12), language-es-fA: pass. Link texts match es.json (Tabla de rutina para dormir (en blanco), Sueño y pantallas).
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: printable link text = « Tableau de routine du coucher (vierge) ».
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link text « Tableau de routine du coucher (vierge) » matches messages/fr.json.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -155,7 +159,7 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass. Link texts match es.
 | Sources            | pass    | 2453610759797052 | sources-3       | 2026-12-11 |
 | Quality and safety | pass    | 2453610759797052 | safety-6        | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-4 | 2026-12-11 |
-| Language fr        | pass    | 80a55faccb904cd7 | language-fr-4   | 2026-12-11 |
+| Language fr        | pass    | f6bbc6d8faaa27ef | language-fr-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
 | Language ar        | pass    | 035e2d7f3c7874ae | language-ar-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |

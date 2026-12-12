@@ -88,6 +88,12 @@ Optional:
 
 - None. sourceHash f755b84d4ec6d479, status machine, title 43 characters. Every number (7, 14, 30 days; ages 3 to 5, 4 to 9, 10 to 12, under 3, 4 and up; 1999, 128 studies; six dry months), all links, the table and the six footnotes match. Under 3 and small children's stickers: kept. Bed-wetting: «شب‌ادراری تقصیر کودک نیست و تنبیه ممکن است بدترش کند» and «به چیزی جایزه بدهید که در اختیار کودک است» match the NHS sentence. Same-day doctor («باید همین امروز پزشک ببیندش»)، emergency now («همین حالا با شمارهٔ اورژانس محلی تماس بگیرید») with all four signs (sick, sleepy, confused, breathing fast) and the six-month «همین هفته» sentence: complete. Printable names match messages/fa.json (برگهٔ برچسب، توافق‌نامهٔ رسانه‌ای خانواده). ی/ک, ZWNJ, Persian digits and punctuation correct.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Tableau d'autocollants : 7 jours »; optional note applied (« récompense » for « prix », twice). Description note not applied: it would pass 160 characters.
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass (optional: the link « [un accord](/print/family-agreement-blank) » could name the printable: « [Accord familial sur les écrans (vierge)](/print/family-agreement-blank) »).
+
+Language fr, follow-ups (2026-12-12), language-fr-fB, round 2: pass. 6b0b3ff: link text « Accord familial sur les écrans (vierge) » matches messages/fr.json. Nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -96,7 +102,7 @@ Optional:
 | Sources            | pass    | 2df893bfbc961bb3 | sources-1        | 2026-12-11 |
 | Quality and safety | pass    | 2df893bfbc961bb3 | safety-1         | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
-| Language fr        | pass    | 84b420d73b51ff70 | language-fr-11   | 2026-12-11 |
+| Language fr        | pass    | 7aada1c43430c17d | language-fr-fB   | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
 | Language ar        | pass    | 17407f5e90aef72d | language-ar-9    | 2026-12-11 |
 | Translator es      | written |                  | translator-es-11 | 2026-12-11 |

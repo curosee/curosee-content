@@ -126,6 +126,10 @@ Editor es, follow-ups (2026-12-12), editor-es-A: translated Snapchat quote as pl
 
 Language es, follow-ups (2026-12-12), language-es-fA: pass. Snapchat's My AI description in reported speech keeps meaning and attribution.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French; Snapchat's 'biased, incorrect, harmful, or misleading' now reported speech (rule 7).
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. My AI row: Snapchat's "biased, incorrect, harmful, or misleading" now reported speech after « selon Snapchat », same meaning; footnotes 1-6 in French, titles untouched.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -137,7 +141,7 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass. Snapchat's My AI des
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
 | Language ar        | pass    | bf615777ef914c10 | language-ar-fA  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
-| Language fr        | pass    | 2d9144d7fa4259bf | language-fr-7   | 2026-12-11 |
+| Language fr        | pass    | 5d8c35a9d452a6f8 | language-fr-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |
 | Language es        | pass    | 48ceac7bfe1b8471 | language-es-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-7 | 2026-12-11 |

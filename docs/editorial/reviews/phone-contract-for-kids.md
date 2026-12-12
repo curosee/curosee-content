@@ -103,6 +103,10 @@ Optional:
 
 Checked the diff: "la surveillance à son insu", as written, so secret monitoring of any kind is ruled out again; optional "Si la facture dépasse le forfait" applied. Nothing else changed; sourceHash, status, title and typography checked again. None.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Accord familial sur les écrans (vierge) »; tool link text = « Plan médias familial »; INCIBE pact lines marked « (notre traduction) » (rule 7).
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 Editor ar, follow-ups (2026-12-12), editor-ar-B: INCIBE quotes (translated from Spanish) marked «(ترجمتنا)»; /tools/media-plan link text «خطة الإعلام العائلية».
 
 Language ar, follow-ups (2026-12-12), language-ar-fB: pass
@@ -125,5 +129,5 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan fami
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
 | Language fa        | pass    | 8cdc8a97d01841e5 | language-fa-4   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
-| Language fr        | pass    | babb8b933b380775 | language-fr-5   | 2026-12-11 |
+| Language fr        | pass    | 3a84b8eff6ff8ace | language-fr-fB  | 2026-12-12 |
 | Advisor            | pass    | 3a8a1339fdfa5930 | advisor         | 2026-12-11 |

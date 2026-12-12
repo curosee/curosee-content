@@ -6,6 +6,8 @@ An article from before the program, corrected in December 2026. It is sensitive,
 
 Two safety checkers read it before the corrections, after each of two rounds of corrections, and then signed below. Part of the safety text is in a checker's own words; the other checker read it.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Plan médias familial »; footnote dates, 'consulté le' and glosses in French.
+
 Editor ar, follow-ups (2026-12-12), editor-ar-B: link text: «خطة الإعلام العائلية», course «شخص أحبه غارق في الشاشات»; footnotes 1 and 6 glosses in Arabic.
 
 Editor es, follow-ups (2026-12-12), editor-es-B: course link text matches course-names.md ("…perdido entre las pantallas"); tool link text "Plan familiar de medios"; footnote 6 gloss in Spanish. No vosotros forms found (the hits were "acordadas"/"nosotros").

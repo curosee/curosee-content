@@ -59,10 +59,10 @@ Si votre enfant parle de se faire du mal ou de ne plus vouloir vivre, demandez d
 
 Cet article donne des informations générales et ne remplace pas un avis médical. Si vous vous inquiétez pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
-[^1]: Character.AI (21 November 2025). An update on changes to our under-18 experience. https://blog.character.ai/an-update-on-changes-to-our-under-18-experience/
-[^2]: Garante per la protezione dei dati personali (9 July 2026). Artificial intelligence: the Italian Data Protection Authority imposes a fine on Character.AI. https://www.garanteprivacy.it/home/docweb/-/docweb-display/print/10269594
-[^3]: Character.AI (2 December 2026). Character.AI announces successful completion of Section 363 sales auction. https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/
-[^4]: Stretto, claims agent for the US Bankruptcy Court for the District of Delaware. Character Technologies, Inc., case no. 26-11603 (BLS) (opened 11 December 2026). https://cases.stretto.com/chartech
-[^5]: Fortune (8 January 2026). Google and Character.AI agree to settle lawsuits over teen suicides. https://fortune.com/2026/01/08/google-character-ai-settle-lawsuits-teenage-child-suicides-chatbots/
-[^6]: Malwarebytes (3 December 2026). Character.AI has a buyer, and your private chats could go with it. https://malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it
-[^7]: CBS News (7 January 2026). AI company, Google settle lawsuit over Florida teen's suicide linked to Character.AI chatbot. https://www.cbsnews.com/news/google-settle-lawsuit-florida-teens-suicide-character-ai-chatbot
+[^1]: Character.AI (21 novembre 2025). An update on changes to our under-18 experience. https://blog.character.ai/an-update-on-changes-to-our-under-18-experience/
+[^2]: Garante per la protezione dei dati personali (9 juillet 2026). Artificial intelligence: the Italian Data Protection Authority imposes a fine on Character.AI. https://www.garanteprivacy.it/home/docweb/-/docweb-display/print/10269594
+[^3]: Character.AI (2 décembre 2026). Character.AI announces successful completion of Section 363 sales auction. https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/
+[^4]: Stretto, mandataire chargé des créances auprès du tribunal fédéral des faillites du district du Delaware (États-Unis). Character Technologies, Inc., dossier n° 26-11603 (BLS) (consulté le 11 décembre 2026). https://cases.stretto.com/chartech
+[^5]: Fortune (8 janvier 2026). Google and Character.AI agree to settle lawsuits over teen suicides. https://fortune.com/2026/01/08/google-character-ai-settle-lawsuits-teenage-child-suicides-chatbots/
+[^6]: Malwarebytes (3 décembre 2026). Character.AI has a buyer, and your private chats could go with it. https://malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it
+[^7]: CBS News (7 janvier 2026). AI company, Google settle lawsuit over Florida teen's suicide linked to Character.AI chatbot. https://www.cbsnews.com/news/google-settle-lawsuit-florida-teens-suicide-character-ai-chatbot

@@ -120,6 +120,10 @@ Checked the diff (3ae9444): « Si un inconnu envoie des messages à votre ado o
 
 - None. SAFETY fixed as written: «نوجوانتان پیش شما می‌آید، و هیچ‌کس به خاطر گفتنش برنامه را از دست نمی‌دهد» (the teen comes to the parent). «پیشنهاد ما این است که تا ۱۳ سالگی صبر کنید.» Footnotes 1-4 and 6 now Persian, 5 unchanged. Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: footnote dates, 'consulté le' and glosses in French.
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1-4, 6: dates, notes and gloss in Arabic.
 
 Language ar, follow-ups (2026-12-12), language-ar-fB: pass
@@ -141,7 +145,7 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Course link text "Cr
 | Translator ar      | written |                  | translator-ar-7   | 2026-12-11 |
 | Language ar        | pass    | ad2b70a894a91dfa | language-ar-fB    | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-7   | 2026-12-11 |
-| Language fr        | pass    | 02f591db6627065a | language-fr-7     | 2026-12-11 |
+| Language fr        | pass    | 10983d55a6266184 | language-fr-fB    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-7   | 2026-12-11 |
 | Language fa        | pass    | 5f054ce32c91f138 | language-fa-7     | 2026-12-11 |
 | Advisor            | pass    | 0d50878fa9c18331 | advisor           | 2026-12-11 |

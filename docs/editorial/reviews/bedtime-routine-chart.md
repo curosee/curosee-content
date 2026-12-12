@@ -100,6 +100,10 @@ Editor es, follow-ups (2026-12-12), editor-es-A: printable link text "tabla de r
 
 Language es, follow-ups (2026-12-12), language-es-fA: pass.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: printable link text = « Tableau de routine du coucher (vierge) »; chart line quoted as on the printable (« Notre histoire du soir préférée cette semaine »).
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link text « Tableau de routine du coucher (vierge) » and the chart line « Notre histoire du soir préférée cette semaine » match messages/fr.json.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -108,7 +112,7 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass.
 | Sources            | pass    | a407a6c82d5532a0 | sources-df      | 2026-12-11 |
 | Quality and safety | pass    | a407a6c82d5532a0 | safety-df       | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-4 | 2026-12-11 |
-| Language fr        | pass    | db4a99579673b88c | language-fr-4   | 2026-12-11 |
+| Language fr        | pass    | aa5713bda2c4bcd3 | language-fr-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
 | Language ar        | pass    | 10f35cf73531946c | language-ar-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |

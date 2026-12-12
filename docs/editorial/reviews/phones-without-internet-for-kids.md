@@ -96,6 +96,10 @@ Pass. Diff read: "así que prométele:" only; title kept at 58 characters (accep
 
 - The round 1 failure is fixed: «آیا می‌شود تنظیمش کرد که فقط از شماره‌های ذخیره‌شده تماس دریافت کند؟» now asks about incoming calls, matching «تماس کمتری از غریبه‌ها». Optional changes in: «مدرسهٔ تازه‌اش», «گوشی را فقط برای همین یک کار بخرید». Tool link «ابزار برنامهٔ رسانه‌ای خانواده» uses messages/fa.json mediaPlanBuilder «برنامهٔ رسانه‌ای خانواده» exactly. Printable link «توافق‌نامهٔ رسانه‌ای خانواده (خالی)» has the same words as blankTitle in messages/fa.json; only the ezafe is spelled ـهٔ where fa.json writes «توافق‌نامه‌ی». Same name, same pronunciation, and ـهٔ is the house prose spelling (glossary, «برنامهٔ رسانه‌ای خانواده» in fa.json itself). Not a fail. Optional: copy the label letter for letter, «توافق‌نامه‌ی رسانه‌ای خانواده (خالی)», as bedtime-routine-chart does for its printed label. sourceHash 14f88ada74208ef2 unchanged.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Accord familial sur les écrans (vierge) »; tool link text = « Plan médias familial »; German notice terms marked « (notre traduction) » (rule 7).
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 Editor ar, follow-ups (2026-12-12), editor-ar-B: /tools/media-plan link text «خطة الإعلام العائلية»; footnotes 1-3: dates and report note in Arabic.
 
 Language ar, follow-ups (2026-12-12), language-ar-fB: pass
@@ -112,7 +116,7 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan fami
 | Sources            | pass    | 91c6319e947a9249 | sources-ce        | 2026-12-11 |
 | Quality and safety | pass    | 91c6319e947a9249 | safety-ce         | 2026-12-11 |
 | Translator fr      | written |                  | translator-polish | 2026-12-11 |
-| Language fr        | pass    | a597e3db7bb64272 | language-fr-2     | 2026-12-11 |
+| Language fr        | pass    | bd16d7a6552a1274 | language-fr-fB    | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-5   | 2026-12-11 |
 | Language ar        | pass    | 41d564d910879e98 | language-ar-fB    | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5   | 2026-12-11 |

@@ -34,7 +34,7 @@ C'est encore plus important pour cet enfant. Une revue suédoise a montré que l
 
 Ensuite, félicitez les fins qui se passent bien, même en partie. Le NHS suggère les compliments ou un tableau de récompenses, et le Royal College conseille de fêter les petites réussites.[^3][^4] Si les compliments deviennent un tableau, notre [guide des tableaux de récompenses](/articles/reward-charts-that-work) montre comment rester léger.
 
-Pour les règles autour des créneaux, comme l'endroit où les appareils dorment la nuit, utilisez notre [plan média familial](/tools/media-plan) ; pour toute la famille, voyez [les règles d'écran en famille](/articles/family-screen-rules).
+Pour les règles autour des créneaux, comme l'endroit où les appareils dorment la nuit, utilisez notre [Plan médias familial](/tools/media-plan) ; pour toute la famille, voyez [les règles d'écran en famille](/articles/family-screen-rules).
 
 ## Quand le plan ne tient pas
 

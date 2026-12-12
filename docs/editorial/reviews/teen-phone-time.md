@@ -113,6 +113,10 @@ Pass. Diff 7a3047c checked: every round 1 note applied as written, nothing else 
 
 - Fixed: the course link now reads "[پرورش انسان‌ها در دنیای دیجیتال](/courses/raising-humans-digital-world)". The diff touches nothing else. None.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: course link text = « Élever des enfants dans un monde numérique » (was English).
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 Editor ar, follow-ups (2026-12-12), editor-ar-B: footnote 1 page note in Arabic.
 
 Language ar, follow-ups (2026-12-12), language-ar-fB: pass
@@ -126,7 +130,7 @@ Language ar, follow-ups (2026-12-12), language-ar-fB: pass
 | Quality and safety | pass    | 82921d37a14a85b4 | safety-df         | 2026-12-11 |
 | Second safety      | pass    | 82921d37a14a85b4 | safety2-d         | 2026-12-11 |
 | Translator fr      | written |                  | translator-polish | 2026-12-11 |
-| Language fr        | pass    | dbceabd77654957e | language-fr-2     | 2026-12-11 |
+| Language fr        | pass    | 0e8d0703b3350be9 | language-fr-fB    | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-2   | 2026-12-11 |
 | Language ar        | pass    | 231538551b1243f0 | language-ar-fB    | 2026-12-12 |
 | Translator es      | written |                  | translator-es-2   | 2026-12-11 |

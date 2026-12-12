@@ -13,17 +13,17 @@ translation:
 draft: false
 ---
 
-Tout le monde a déjà dit « moins de téléphone », au Nouvel An, à Norouz ou hier soir au dîner, chacun avec le sien à la main. Une année, c'est beaucoup à promettre. Nous tenterions plutôt une détox numérique en famille de sept heures : une par jour pendant une semaine, parents d'abord. [Notre défi gratuit](/tools/detox-challenge) vous permet de cocher chaque jour.
+Tout le monde a déjà dit « moins de téléphone », au Nouvel An, à Norouz ou hier soir au dîner, chacun avec le sien à la main. Une année, c'est beaucoup à promettre. Nous tenterions plutôt une détox numérique en famille de sept heures : une par jour pendant une semaine, parents d'abord. Notre [Défi pause écrans en famille](/tools/detox-challenge), gratuit, vous permet de cocher chaque jour.
 
 ## Le mettre en place en cinq minutes
 
-Dans [le défi](/tools/detox-challenge), appuyez sur « Lancer un défi ». Choisissez « Notre propre règle », puis « Temps sans téléphone » et 7 jours. Deux écrans plus loin, sous « Moments sans écran », effacez les deux heures proposées, car votre heure va changer de place. Si vous préférez le papier, prenez notre tableau [Notre semaine sans écrans](/printables/screen-free-week), et cochez « Jouer ou créer hors ligne » pour chaque heure.
+Dans [le défi](/tools/detox-challenge), appuyez sur « Lancer un défi ». Choisissez « Notre propre règle », puis « Temps sans téléphone » et 7 jours. Deux écrans plus loin, sous « Moments sans écran (facultatif) », effacez les deux heures proposées, car votre heure va changer de place. Si vous préférez le papier, prenez notre tableau [Notre semaine sans écrans](/printables/screen-free-week), et cochez « Jouer ou créer hors ligne » pour chaque heure.
 
 Les écrans de l'école et du travail restent. Les adolescents écrivent leur propre règle, et elle compte même si elle est plus petite que la vôtre. Pour un adolescent malheureux, le téléphone peut être le lien avec un ami qui l'aide : demandez-lui avant d'y toucher.
 
 ## Sept heures, sept jours
 
-Pour les familles avec un enfant de 6 ans ou plus. Avec les petits, prenez plutôt nos [cartes d'activités pour les 3 à 5 ans](/printables/activity-cards-ages-3-5).
+Pour les familles avec un enfant de 6 ans ou plus. Avec les petits, prenez plutôt nos [Cartes d'activités hors écran : 3 à 5 ans](/printables/activity-cards-ages-3-5).
 
 | Jour | L'heure | À faire à la place |
 | --- | --- | --- |

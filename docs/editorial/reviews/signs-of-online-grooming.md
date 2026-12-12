@@ -125,6 +125,10 @@ Checked against origin/main (sourceHash 9ad040934394fd15 is the main source hash
 - Facts: 512٬980, 27٪, at home and often in the child's bedroom, about 11٬000 children aged 12 to 17 in 11 countries, all but 2; INHOPE "a model, not a study"; the IWF line given as reported speech without quotation marks (fine). Four footnotes, reader-visible parts in Persian, titles in English. Course link «پرورش انسان‌ها در دنیای دیجیتال». Links and footnote markers identical to the source. Frontmatter: status machine, title 46, description 144. ی/ک, ZWNJ, Persian digits, Arabic punctuation correct; Latin share 0.9% outside footnotes.
 - Optional: table, «دستپاچگی» is milder than "panic"; «هول و ترس» or «وحشت‌زدگی» is closer. Heading: «یا می‌خواهد فرزندتان را ببیند» could be «یا می‌خواهد حضوری با فرزندتان دیدار کند» to make "meet" plainly in person.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: footnote dates, 'consulté le' and glosses in French.
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1-4: dates, publisher gloss and joiners in Arabic.
 
 Language ar, follow-ups (2026-12-12), language-ar-fB: pass
@@ -146,7 +150,7 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. "La IWF recuerda que
 | Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
 | Language ar        | pass    | f6db14e166f27bc7 | language-ar-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
-| Language fr        | pass    | 1c407b38f5e5a1f5 | language-fr-8   | 2026-12-11 |
+| Language fr        | pass    | e0dbab98c0278338 | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
 | Language fa        | pass    | cec677552cb32390 | language-fa-8   | 2026-12-11 |
 | Advisor            | pass    | 3063ef44568489a2 | advisor         | 2026-12-11 |

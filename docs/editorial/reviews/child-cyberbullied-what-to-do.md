@@ -25,6 +25,8 @@ Second safety (safety2-f), follow-up round 2: both my sentences are in word for 
 
 Editor es, follow-ups (2026-12-12), editor-es-A: footnotes 2, 7, 8, 11, 12: dates, conjunctions, publisher glosses (UK, US) and the Cyber Helpline gloss in Spanish.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French (dates, 'à propos de', 'et', Australie, États-Unis, footnote 11 gloss).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |

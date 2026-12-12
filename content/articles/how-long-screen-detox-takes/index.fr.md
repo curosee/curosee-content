@@ -35,7 +35,7 @@ C'est notre avis, pas un calendrier tiré de la recherche.
 | Fin de la première semaine | Moins de demandes, un ou deux nouveaux jeux | Le vide commence à se remplir | Une colère qui va jusqu'à faire mal à quelqu'un |
 | Deuxième semaine | Du jeu, des copains, un coucher plus tôt, ou toujours rien | C'est sur cette semaine qu'on juge la pause | Une humeur basse, un appétit ou un sommeil perturbés qui ne s'améliorent pas |
 
-Le premier jour, dites à votre enfant que ce n'est pas une punition, et affichez la date de fin sur le frigo. Notre [défi pause écrans](/tools/detox-challenge) vous permet de choisir 14 jours et de les cocher un par un. Sur papier, imprimez deux fois notre [tableau de la semaine sans écran](/printables/screen-free-week). Pour l'heure qui reste vide, voyez [les enfants qui s'ennuient](/articles/bored-kids-without-screens).
+Le premier jour, dites à votre enfant que ce n'est pas une punition, et affichez la date de fin sur le frigo. Notre [Défi pause écrans en famille](/tools/detox-challenge) vous permet de choisir 14 jours et de les cocher un par un. Sur papier, imprimez deux fois notre tableau [Notre semaine sans écrans](/printables/screen-free-week). Pour l'heure qui reste vide, voyez [les enfants qui s'ennuient](/articles/bored-kids-without-screens).
 
 Le téléphone d'un ado peut être son lien avec ses amis ou avec une aide : décidez la pause ensemble.
 

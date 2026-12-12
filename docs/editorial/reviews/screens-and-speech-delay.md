@@ -126,6 +126,10 @@ Pass. Blocking fix done: "Dale el que intente agarrar, mire o intente decir." Op
 
 - Fixed: «پاپ‌کورن» in the snack step, the link now reads «اول با هم باشیم», and the optional rewording «ممکن است به کودکی ... داده شود.» The diff touches nothing else. None.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: AFP review wording now reported speech (rule 7).
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 Editor ar, follow-ups (2026-12-12), editor-ar-B: quote from the American Family Physician review marked «(ترجمتنا)».
 
 Language ar, follow-ups (2026-12-12), language-ar-fB: pass
@@ -145,7 +149,7 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. The family-doctor re
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
 | Language ar        | pass    | e82419a7e1e6939a | language-ar-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |
-| Language fr        | pass    | a652028dc8a07975 | language-fr-3   | 2026-12-11 |
+| Language fr        | pass    | 2b6031b5cf3fbbef | language-fr-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |
 | Language es        | pass    | 5b74350284d34701 | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-3 | 2026-12-11 |

@@ -122,6 +122,10 @@ Editor es, follow-ups (2026-12-12), editor-es-A: translated WHO quote «limitarl
 
 Language es, follow-ups (2026-12-12), language-es-fA: pass.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote 8 date in French.
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnote 8 date in French.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -132,7 +136,7 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass.
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
 | Language ar        | pass    | 2c069c432abe3728 | language-ar-fA  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-6 | 2026-12-11 |
-| Language fr        | pass    | 86695b3e501e244f | language-fr-6   | 2026-12-11 |
+| Language fr        | pass    | 60a748b427e45b67 | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |
 | Language fa        | pass    | 74956d1fbcb89998 | language-fa-6   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |

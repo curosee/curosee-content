@@ -113,6 +113,10 @@ Editor es, follow-ups (2026-12-12), editor-es-A: translated UK panel quotes as r
 
 Language es, follow-ups (2026-12-12), language-es-fA: pass. UK panel sentence in reported speech keeps both claims and the attribution. Optional: age-deck link text could follow the deck title (Tarjetas de actividades sin pantallas: de 0 a 2 años).
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: UK panel's two quoted phrases now reported speech (rule 7); deck link = « Cartes d'activités hors écran : 0 à 2 ans ».
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link text « Cartes d'activités hors écran : 0 à 2 ans » matches; the UK panel's "strongly influences" and "very unlikely to be harmful" now reported speech, same meaning and attribution.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -126,7 +130,7 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass. UK panel sentence in
 | Translator es      | written                                     |                  | translator-es-3 | 2026-12-11 |
 | Language es        | pass                                        | 9c5051ce7820dd63 | language-es-fA  | 2026-12-12 |
 | Translator fr      | written                                     |                  | translator-fr-3 | 2026-12-11 |
-| Language fr        | pass                                        | e73fbd806c754d5f | language-fr-3   | 2026-12-11 |
+| Language fr        | pass                                        | ecd71346cd330f65 | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written                                     |                  | translator-fa-2 | 2026-12-11 |
 | Language fa        | pass                                        | 1e50f58d73691080 | language-fa-2   | 2026-12-11 |
 | Advisor            | pass                                        | bb44f3eedf411b15 | advisor         | 2026-12-11 |
