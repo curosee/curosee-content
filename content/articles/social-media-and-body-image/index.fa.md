@@ -122,14 +122,14 @@ legacy:
 
 *این مقاله اطلاعات عمومی است و توصیهٔ پزشکی نیست. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.*
 
-[^1]: American Psychological Association (2023). Health advisory on social media use in adolescence. https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use
+[^1]: American Psychological Association (۲۰۲۳). Health advisory on social media use in adolescence. https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use
 
-[^2]: National Academies of Sciences, Engineering, and Medicine (2024). Social Media and Adolescent Health. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396. Summary: https://www.nationalacademies.org/news/to-minimize-harms-and-maximize-benefits-of-social-media-to-adolescent-health-new-report-recommends-setting-industrywide-standards-new-protections-against-harassment
+[^2]: National Academies of Sciences, Engineering, and Medicine (۲۰۲۴). Social Media and Adolescent Health. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396. خلاصه: https://www.nationalacademies.org/news/to-minimize-harms-and-maximize-benefits-of-social-media-to-adolescent-health-new-report-recommends-setting-industrywide-standards-new-protections-against-harassment
 
-[^3]: Thai H, Davis CG, Mahboob W, Perry S, Adams A, Goldfield GS (2024). Reducing social media use improves appearance and weight esteem in youth with emotional distress. *Psychology of Popular Media*, 13(1), 162-169. https://doi.org/10.1037/ppm0000460. این کارآزمایی ۲۲۰ دانشجوی ۱۷ تا ۲۵ ساله را، که بیشترشان زن بودند، به مدت سه هفته بررسی کرد و پژوهشگران آن را مطالعه‌ای برای اثبات مفهوم می‌دانند.
+[^3]: Thai H, Davis CG, Mahboob W, Perry S, Adams A, Goldfield GS (۲۰۲۴). Reducing social media use improves appearance and weight esteem in youth with emotional distress. *Psychology of Popular Media*, 13(1), 162-169. https://doi.org/10.1037/ppm0000460. این کارآزمایی ۲۲۰ دانشجوی ۱۷ تا ۲۵ ساله را، که بیشترشان زن بودند، به مدت سه هفته بررسی کرد و پژوهشگران آن را مطالعه‌ای برای اثبات مفهوم می‌دانند.
 
-[^4]: CHOC (Children's Health of Orange County). Eating disorders guide. https://health.choc.org/guide/eating-disorders/ and National Eating Disorders Collaboration (Australia). Understanding the warning signs. https://nedc.com.au/eating-disorders/early-intervention/understanding-the-warning-signs and Derbyshire Healthcare NHS Foundation Trust (UK). CAMHS eating disorders: parents and carers. https://www.derbyshirehealthcareft.nhs.uk/services/childrens-mental-health-services-camhs-derby-and-southern-derbyshire/eating-disorders/camhs-eating-disorders-self-referral-form-parents-and-carers
+[^4]: CHOC (Children's Health of Orange County). Eating disorders guide. https://health.choc.org/guide/eating-disorders/ و National Eating Disorders Collaboration (استرالیا). Understanding the warning signs. https://nedc.com.au/eating-disorders/early-intervention/understanding-the-warning-signs و Derbyshire Healthcare NHS Foundation Trust (بریتانیا). CAMHS eating disorders: parents and carers. https://www.derbyshirehealthcareft.nhs.uk/services/childrens-mental-health-services-camhs-derby-and-southern-derbyshire/eating-disorders/camhs-eating-disorders-self-referral-form-parents-and-carers
 
-[^5]: National Institute of Mental Health (US). Eating Disorders: What You Need to Know. https://www.nimh.nih.gov/health/publications/eating-disorders
+[^5]: National Institute of Mental Health (آمریکا). Eating Disorders: What You Need to Know. https://www.nimh.nih.gov/health/publications/eating-disorders
 
-[^6]: Oxford Health NHS Foundation Trust (UK). Advice for parents and carers of young people with eating disorders. https://oxfordhealth.nhs.uk/camhs/carers/ed/
+[^6]: Oxford Health NHS Foundation Trust (بریتانیا). Advice for parents and carers of young people with eating disorders. https://oxfordhealth.nhs.uk/camhs/carers/ed/

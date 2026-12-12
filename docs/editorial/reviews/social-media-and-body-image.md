@@ -6,6 +6,8 @@ An article from before the program, corrected in December 2026. It is sensitive,
 
 Two safety checkers read it before the corrections, after each of two rounds of corrections, and then signed below. Part of the safety text is in a checker's own words; the other checker read it.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: footnotes: years in Persian digits, English notes and country glosses (Summary, and, UK/US/Australia) in Persian.
+
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
