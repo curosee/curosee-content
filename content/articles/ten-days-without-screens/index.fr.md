@@ -9,7 +9,7 @@ category: screen-time-alternatives
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 348bd767580e4b20
+  sourceHash: 3e8112b8af743388
 draft: false
 ---
 
@@ -38,7 +38,7 @@ Ce sont les chiffres des organisateurs eux-mêmes. Les écoles choisissaient de 
 ## Quand une journée se passe mal
 
 - **Un écart.** Il coûte cette journée, pas le défi. Laissez la case vide et recommencez le lendemain matin. Sept jours sur dix, ça compte quand même.
-- **« Il n'y a rien à faire. »** Un enfant de 10 ans qui participait au défi le disait à sa façon : « Parfois, je ne savais pas quoi faire. »[^1] Montrez la liste sur le frigo. Pour les protestations, lisez [combien de temps dure une détox d'écrans](/articles/how-long-screen-detox-takes).
+- **« Il n'y a rien à faire. »** Un enfant de 10 ans qui participait au défi le disait à sa façon : « Parfois, je ne savais pas quoi faire. »[^2] Montrez la liste sur le frigo. Pour les protestations, lisez [combien de temps dure une détox d'écrans](/articles/how-long-screen-detox-takes).
 - **Vous avez craqué.** Dites-le aux enfants au dîner et laissez votre propre case vide, comme ils le feraient.
 - **Un enfant panique sans son téléphone.** Râler fait partie du défi, la panique non. Rendez-lui le téléphone ce soir et restez avec lui. Demandez-lui ce qui se passe : quelqu'un attend peut-être une réponse, ou lui fait peur. S'il vous en parle, il ne se fera pas gronder. Lisez ensuite [Quand demander de l'aide](/articles/family-digital-detox-plan#quand-demander-de-laide).
 - **Dix jours, c'est trop pour cette fois.** Commencez plus petit, avec [une heure sans téléphone par jour pendant une semaine](/articles/family-digital-detox-plan).
@@ -54,3 +54,4 @@ Le dixième jour, chacun nomme une chose du défi qu'il veut garder. Choisissez-
 3. Le dixième jour, lisez toutes les lignes à voix haute, et chacun entoure celle qu'il aimerait refaire.
 
 [^1]: Jorajuria E (2026). Un défi pour déconnecter les enfants. *La Santé en action*, 474, 34. Santé publique France. https://www.santepubliquefrance.fr/docs/article/un-defi-pour-deconnecter-les-enfants
+[^2]: Jorajuria E (2026). Un défi pour déconnecter les enfants. *La Santé en action*, 474, p. 34. Santé publique France. https://www.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006829.pdf

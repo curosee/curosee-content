@@ -132,6 +132,8 @@ None.
 - Optional: «او، باشد. ولی ما؟» → «برای او، باشد. ولی ما؟», a little clearer.
 - Optional: «هیچ کاری نیست بکنم.» → «هیچ کاری ندارم بکنم.», more natural.
 
+Editor fr, round 2 (2026-12-12), editor-fr-r2: the child's words (« Parfois, je ne savais pas quoi faire. », verbatim from the SPF PDF, p. 34) and « le disait à sa façon » already match "said something similar", so the wording is unchanged; the marker on that line is now [^2] and footnote 2 (the PDF, p. 34) is added as in en; footnote 1 unchanged; sourceHash refreshed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
