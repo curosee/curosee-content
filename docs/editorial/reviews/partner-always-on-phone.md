@@ -143,6 +143,7 @@ Both sentences are in word for word (44b9255): «o les ha hecho lo mismo a los n
 ### Language fa (language-fa-11, round 2)
 
 - Both fixes from round 1 are in, word for word (974cf71): the children now go with hit, hurt and threatened; «برای تماس با محل کار، خانواده یا یک دوست». Nothing else changed. The optional opening wording stays as it was, which is fine.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: SAFETY: read this and call a helpline both on a phone the partner cannot see.
 
 ## Verdicts
 
