@@ -135,6 +135,13 @@ Optional:
 
 Both required fixes are in, word for word: the seo.title is now «Veto a las redes antes de los 16 en el Reino Unido: ¿cuándo?» (60 characters), and the table says «informar a Ofcom a más tardar el 29 de abril de 2027» and «a más tardar el 7 de mayo de 2027». The optional notes were taken too («el audio en streaming», «estima la edad»). Nothing else changed, and the sourceHash is still 7cca5aa64ba2c9d1. Pass.
 
+### Language fa (language-fa-9, round 1)
+
+- Title (fail): «ممنوعیت شبکه‌های اجتماعی زیر ۱۶ در بریتانیا: کی و چه کنیم» drops "planned" and «سال». Read alone, as in search results, it states a ban that exists; the source's title says it is planned, and on 11 December 2026 it is not law. Correction (59 characters): «طرح ممنوعیت شبکه‌های اجتماعی زیر ۱۶ سال در بریتانیا: از کی؟»
+- Everything else matches: 8 December 2026, March 2027, 26 May 2027, 29 April and 7 May 2027; £18 million or 10%; the eleven apps; the exemptions and Lego Play; the origin/main paragraph on Australia and France (sourceHash 7cca5aa64ba2c9d1). «پیشنهاد ما این است که…» for "Our advice". «نوجوانی دگرباش» for "an LGBTQ+ teen" is the usual neutral Persian word: fine.
+- Optional: description «شبکه‌های بزرگ باید» → «برنامه‌های بزرگِ فیددار باید» ("big feed apps"); «هنوز آن را پیش‌نویسی معرفی می‌کرد که هنوز وضع نشده است» → «همچنان آن را پیش‌نویسی معرفی می‌کرد که هنوز وضع نشده است»; «پیش از اجرا لغو شد» → «پیش از اجرا ابطال شد» (struck down by a court).
+- Round 2: fixed in 3d47e69. The title is now «طرح ممنوعیت شبکه‌های اجتماعی زیر ۱۶ سال در بریتانیا: از کی؟» (59 characters), with «همچنان» and «ابطال شد» from the optional points. Nothing else changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -148,4 +155,6 @@ Both required fixes are in, word for word: the seo.title is now «Veto a las red
 | Language fr        | pass    | 27566aa954401df4 | language-fr-9    | 2026-12-11 |
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
 | Language es        | pass    | f60abc8343896e2a | language-es-10   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-9  | 2026-12-11 |
+| Language fa        | pass    | 5b2245555c3e43ab | language-fa-9    | 2026-12-11 |
 | Advisor            | pass    | 5817eee9e3b20b73 | advisor          | 2026-12-11 |

@@ -121,6 +121,11 @@ None blocking. Optional:
 - Description drops "and what it means at home", and "lycée" is unglossed there. → "...Lo que cambió es el móvil en el lycée (bachillerato) y qué supone en casa." if it fits 160.
 - "la propuesta KIDS Act" → "la propuesta de reglamento KIDS Act".
 
+### Language fa (language-fa-9, round 1)
+
+- None blocking. Legal facts exact: decision n° 2026-911 DC of 14 August 2026 struck down article 1 «همین ماده و فقط همین ماده»; the rest became loi n° 2026-813 of 24 August 2026; 21 July 2026, 1 September 2026, 14 September 2026, the 2023 law, the lycée rule from 2026-2027 and the medical exception; footnotes match. The origin/main sentence on Australia and the UK is in (sourceHash b8aab7dd69b16ba7).
+- Optional: «کودکان ۱۳ تا ۱۵ ساله همچنان می‌توانند با اجازهٔ صریح والدین عضو شوند.» → «طبق این پیش‌نویس، کودکان ۱۳ تا ۱۵ ساله همچنان می‌توانستند با اجازهٔ صریح والدین عضو شوند.» (source: "could", it is the draft). For a court's ruling «لغو کرد/لغو شد» → «ابطال کرد/ابطال شد» (body and description). The title drops "now"; «امروز» would make it 61 characters, so leave it.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -134,4 +139,6 @@ None blocking. Optional:
 | Language fr        | pass    | faa4ffbaea6c72ff | language-fr-9    | 2026-12-11 |
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
 | Language es        | pass    | 98da83309d46e672 | language-es-10   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-9  | 2026-12-11 |
+| Language fa        | pass    | 5b065355d81b76b0 | language-fa-9    | 2026-12-11 |
 | Advisor            | pass    | f41dc5f4ed3ed98e | advisor          | 2026-12-11 |

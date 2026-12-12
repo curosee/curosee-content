@@ -115,6 +115,13 @@ Optional: none.
 
 Checked the diff (8803117): only the three footnote lines changed, and they are the round 1 lines. None.
 
+### Language fa (language-fa-9, round 1)
+
+- Added content (fail): «به بلندگو یا دستیار صوتی گوشی اشاره کنید، یا به برنامهٔ ویدیویی که ویدیوی بعدی را انتخاب می‌کند.» The source says only "Point to the speaker, or the video app that picks the next video." The phone's voice assistant is not in the source; it is an addition, not a swap (the speaker is still there). Correction: «به بلندگو اشاره کنید، یا به برنامهٔ ویدیویی که ویدیوی بعدی را انتخاب می‌کند.»
+- Everything else matches: the three origin/main links are in (sourceHash 09bb4d707fc7559f); the sexual-content line «از آن اسکرین‌شات نگیرید و برای کسی نفرستید: ببندیدش، و به فرزندتان بگویید تقصیر او نیست» is exact; ages 6-8/9-12, 11, 13 and footnotes match. «یکی بود، یکی …» for "Once upon a…" is a good local swap.
+- Optional: «اما مثل آدم‌ها فکر نمی‌کنند و احساس ندارند» → «اما مثل آدم‌ها فکر نمی‌کنند و احساس نمی‌کنند» (UNICEF: "don't think or feel the way people do"; «احساس ندارند» says a little more). «سیزده سال» → «۱۳ سال», as elsewhere.
+- Round 2: fixed in 5eab4f1. «یا دستیار صوتی گوشی» is gone, and «احساس نمی‌کنند» (the optional one) is applied too. Nothing else changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -128,4 +135,6 @@ Checked the diff (8803117): only the three footnote lines changed, and they are 
 | Language es        | pass    | 48114c3b3e793076 | language-es-9   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-9 | 2026-12-11 |
 | Language fr        | pass    | 6b64da70a54345ba | language-fr-9   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-9 | 2026-12-11 |
+| Language fa        | pass    | 15463eb3f8b8e750 | language-fa-9   | 2026-12-11 |
 | Advisor            | pass    | eb0198044cff4be9 | advisor         | 2026-12-11 |

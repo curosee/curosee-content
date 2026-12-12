@@ -113,6 +113,12 @@ Optional: "From about 13" is rendered « Vers 13 ans » in the description and
 
 Checked the diff (f2d3ad1): footnotes 2-6 are the round 1 lines; « sont assimilés à une fraude scolaire.[^3] »; optional « Dès 13 ans environ » taken in the description and the first paragraph. To stay within 160, the description now ends « À 11 et 12 ans, avec un adulte. » (156): it keeps the point that they are not alone, and the table says « avec un adulte à côté de lui ». Optional: « À 11 et 12 ans, un adulte à côté. » (158) is closer to "sits beside them". Tool name stays as in messages/fr.json (owner's decision). None.
 
+### Language fa (language-fa-9, round 1)
+
+- None blocking. The origin/main link sentence is translated and sourceHash is ee7e2dc1946aa3ba. All figures (1,000, 48%, 17%, 127%), ages, the table, France 2025, UNESCO 2023, OpenAI 13/18 and footnotes match. The ChatGPT quote is paraphrased without quotation marks, with the English wording kept in footnote 6: fine.
+- Cultural swaps, accepted: "the history essay" → «تحقیق درس تاریخ», and the section to match («تحقیق امشب»، «حرف اصلی تحقیقش»). Same written assignment, same subject, no fact changes. "(4e)" → «(کلاس 4e در فرانسه)»: a gloss, the ministry is already France's; no new claim.
+- Optional: footnote 1 "(2025)" → «(۲۰۲۵)» as in the other footnotes; «به خوبیِ» → «به‌خوبیِ»، «به جای دادن» → «به‌جای دادن».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -126,4 +132,6 @@ Checked the diff (f2d3ad1): footnotes 2-6 are the round 1 lines; « sont assimi
 | Language es        | pass    | 48c3941f8ef5cff1 | language-es-9   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-9 | 2026-12-11 |
 | Language fr        | pass    | b119ae7f6e7a14b4 | language-fr-9   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-9 | 2026-12-11 |
+| Language fa        | pass    | ea83e5dcd05f206f | language-fa-9   | 2026-12-11 |
 | Advisor            | pass    | 96efadb8239bca22 | advisor         | 2026-12-11 |

@@ -1,12 +1,6 @@
 # Translations known to be missing. content:check fails when a locale file is missing and not listed here.
 # Format: <collection>: { <key>: { locales: [<locale>, ...], reason: <why> } }
 articles:
-  ai-for-homework:
-    locales: [fa]
-    reason: due 2026-12-25
-  ai-toys-for-children:
-    locales: [fa]
-    reason: due 2027-01-01
   audiobooks-instead-of-screens:
     locales: [es, fa]
     reason: due 2026-12-25
@@ -19,18 +13,9 @@ articles:
   do-school-phone-bans-help:
     locales: [fa]
     reason: due 2026-12-25
-  do-social-media-bans-work:
-    locales: [fa]
-    reason: due 2026-12-25
-  explain-ai-to-a-child:
-    locales: [fa]
-    reason: due 2026-12-25
   family-digital-detox-plan:
     locales: [fa]
     reason: due 2027-01-01
-  france-under-15-social-media-law:
-    locales: [fa]
-    reason: due 2026-12-25
   games-to-play-with-nothing:
     locales: [fa]
     reason: due 2026-12-25
@@ -63,7 +48,4 @@ articles:
     reason: due 2026-12-25
   travel-without-screens:
     locales: [es, fa]
-    reason: due 2026-12-25
-  uk-under-16-social-media-ban:
-    locales: [fa]
     reason: due 2026-12-25

@@ -143,6 +143,12 @@ Optional: « Testez le compartiment à piles » → « Essayez d'ouvrir la tr
 
 Checked the diff (51a49db): the 11 footnote lines are the round 1 lines, character for character; checklist now « Un seul « oui », ou pas de réponse claire, suffit pour le reposer. »; optional « Essayez d'ouvrir la trappe à piles » taken, battery sentence unchanged. Nothing else changed. None.
 
+### Language fa (language-fa-9, round 1)
+
+- None blocking. Safety sentences compared word by word and exact: under six it always goes back; ten «این چراغ سبز نیست»; the interview «امشب، وقتی خوابید»; «اگر بدون پیچ‌گوشتی باز می‌شود، اسباب‌بازی باید برگردد. اگر ممکن است کودکی باتری سکه‌ای قورت داده باشد، فوراً به بیمارستان بروید، حتی اگر حالش خوب به نظر برسد.»; the harmful-content paragraph (switch off, no blame, keep the chat until shown and reported); both help-wording sentences word for word. Every number, date, name, link and footnote matches. sourceHash 61119d7e2ac75253 matches the source (unchanged on origin/main).
+- Cultural swap, accepted: "It's the week before Christmas" → «روزهای پیش از یلدا و کریسمس است». Christmas is kept and no fact depends on the date of the scene.
+- Optional: footnote 3, «از خبرنامهٔ آن است» → «از اطلاعیهٔ خبری آن است» ("news release", not a newsletter).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -156,4 +162,6 @@ Checked the diff (51a49db): the 11 footnote lines are the round 1 lines, charact
 | Language es        | pass    | b103fc1e72524eb2 | language-es-9   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-9 | 2026-12-11 |
 | Language fr        | pass    | 9a376bc5041111fc | language-fr-9   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-9 | 2026-12-11 |
+| Language fa        | pass    | 341a04ff3c689757 | language-fa-9   | 2026-12-11 |
 | Advisor            | pass    | eb23c778a4edb088 | advisor         | 2026-12-11 |
