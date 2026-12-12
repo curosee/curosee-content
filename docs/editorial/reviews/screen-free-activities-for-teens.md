@@ -75,6 +75,18 @@ Optional (wording, not a fail):
 
 1. «أو يبدو حزينًا ومهمومًا» adds "worried" to "seems low": «أو يبدو حزينًا» (or «أو يبدو مزاجه منخفضًا», matching the link «انخفاض المزاج»).
 
+### Language es (language-es-12, round 1)
+
+Checked: the Canadian study (10 149 children, «desde cuarto hasta séptimo curso, más o menos de los 9 a los 13 años», about one in ten, the link through belonging, «Era una asociación, no un ensayo»); WHO 86 % of 11-17-year-olds, any amount better than none; the risk section (lifeguard, helmet and lights, time back, how they get home, secret tracking costs trust); the low-mood line («no es pereza») and its link; card titles «Noche de chef adolescente», «Enséñame algo», «Paseo de dibujo» and the activity-cards title are the live ones; course «Sube de nivel en la vida real». Ages 13 to 17 and 15 minutes in the activity. Footnotes: date in Spanish, titles in English. Title 58, description 160; sourceHash current; tú, ustedes only for things done together.
+
+Pass.
+
+Optional:
+
+- The opening list is «50 actividades sin pantallas para adolescentes»; the source's is "50 screen-free activities". Drop «para adolescentes» so the list stays generic, as in the source: «50 actividades sin pantallas».
+- «séptimo curso» does not exist in Spain (primaria ends at sixth) and Latin America says «grado». The ages make it clear, but «desde 4.º hasta 7.º grado (en Canadá), más o menos de los 9 a los 13 años» is exact for the Canadian source.
+- Title «Actividades sin pantallas para adolescentes que les gustan» can parse as "for teenagers who like them". Closer to the source: «Actividades sin pantallas que a los adolescentes no les aburren» (59).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -82,10 +94,10 @@ Optional (wording, not a fail):
 | Writer             | written | a226fe0277e5e85d | writer-5m        | 2026-12-11 |
 | Sources            | pass    | a226fe0277e5e85d | sources-m        | 2026-12-11 |
 | Quality and safety | pass    | a226fe0277e5e85d | safety-m         | 2026-12-11 |
-| Translator es      |         |                  |                  |            |
-| Language es        | pending |                  |                  |            |
 | Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
 | Language fr        | pass    | 80f2fee45dce0490 | language-fr-11   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
 | Language ar        | pass    | 93ef65a66615cafd | language-ar-10   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-12 | 2026-12-11 |
+| Language es        | pass    | 2670c226f88aafee | language-es-12   | 2026-12-11 |
 | Advisor            | pass    | a226fe0277e5e85d | advisor          | 2026-12-11 |

@@ -106,6 +106,21 @@ Optional (wording, not a fail):
 
 1. «وإن كانت معظمها قد سألت الناس مرة واحدة فقط» → «وإن كان معظمها قد سأل الناس مرة واحدة فقط» («معظم» takes a masculine verb).
 
+### Language es (language-es-12, round 1)
+
+Checked: every warning sign in "Before you say anything" is there and in order (pegado, hecho daño, amenazado, the children, lee tus mensajes, vigila dónde estás, te esconde o te prohíbe el móvil, te aleja de las personas que quieres, has cambiado lo que haces por miedo); «No es culpa tuya»; «No saques el tema con tu pareja»; a device they can't see, and «Las páginas que visitas pueden rastrearse». "What if it's me?" keeps control, «te toca a ti pararlo», doctor or helpline, and the link back for someone who looked out of fear. "When it doesn't go well": stop, don't raise it again, get yourself and the children away, emergency number if in danger; dying or not wanting to be alive: help today, don't leave them alone; afraid of them: keep away and call the emergency number. "When to get help": both help-wording.md sentences word for word; every abuse sign of the NHS paragraph, hides or forbids the phone, don't confront, don't tell them, plan with a helpline, say if the children are frightened or hurt, no need to wait for an emergency. No quotation marks around source wording. Numbers (173, two weeks, 52, 196, Southampton, 141, ten months, 10 minutes), course title «Palabras que abren puertas», links and footnotes unchanged; #cuándo-pedir-ayuda matches the heading's github-slugger id. Title 55, seo title 51, description 156; sourceHash current; tú throughout, ustedes only in the shared activity; no vosotros.
+
+Fail, on the two safety sentences below.
+
+1. The children condition is unclear. «Si tu pareja alguna vez te ha pegado, te ha hecho daño o te ha amenazado, o lo ha hecho con los niños, si lee tus mensajes…» «lo ha hecho con los niños» can read as "has done it together with the children", and «lo» could point only to the last verb. Source: "has ever hit, hurt or threatened you or the children". Write: «Si tu pareja alguna vez te ha pegado, te ha hecho daño o te ha amenazado, o les ha hecho lo mismo a los niños; si lee tus mensajes, vigila dónde estás, te esconde o te prohíbe el móvil, o te aleja de las personas que quieres, esto no es un problema del móvil.»
+2. In "When to get help", «Si tu pareja mira tu móvil, lee esto y llama a una línea de ayuda desde uno que tu pareja no pueda ver, como el de una amistad.» ties the safe phone to the call only. Source: "read this, and call a helpline, on one they can't see": reading too. Write: «Si tu pareja mira tu móvil, usa otro que no pueda ver, como el de una amistad, para leer esto y llamar a una línea de ayuda.»
+
+Optional: «busca ayuda hoy y no la dejes sola» («la» follows the grammatical gender of «pareja» and may read oddly for a male partner). Clearer: «busca ayuda hoy y no dejes sola a tu pareja».
+
+### Language es (language-es-12, round 2)
+
+Both sentences are in word for word (44b9255): «o les ha hecho lo mismo a los niños; si lee tus mensajes…» and «usa otro que no pueda ver, como el de una amistad, para leer esto y llamar a una línea de ayuda.[^1]», footnote marker kept. Nothing else changed; sourceHash current. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -116,4 +131,6 @@ Optional (wording, not a fail):
 | Second safety      | pass    | aee5a304c68198ab | safety-7         | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
 | Language ar        | pass    | 8c058ff919cc3b95 | language-ar-10   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-12 | 2026-12-11 |
+| Language es        | pass    | 2497e7c864b28f07 | language-es-12   | 2026-12-11 |
 | Advisor            | pass    | aee5a304c68198ab | advisor          | 2026-12-11 |
