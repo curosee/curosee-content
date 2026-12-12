@@ -64,6 +64,6 @@ draft: false
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: Anderson M, Faverio M, Park E (2024). How Teens and Parents Approach Screen Time. Pew Research Center, 11 March 2024. Survey of 1,453 US teens aged 13 to 17 and their parents, September to October 2023. https://www.pewresearch.org/internet/2024/03/11/how-teens-and-parents-approach-screen-time/
+[^1]: Anderson M, Faverio M, Park E (۲۰۲۴). How Teens and Parents Approach Screen Time. Pew Research Center، ۱۱ مارس ۲۰۲۴. پیمایش ۱٬۴۵۳ نوجوان ۱۳ تا ۱۷ سالهٔ آمریکایی و والدینشان، سپتامبر تا اکتبر ۲۰۲۳. https://www.pewresearch.org/internet/2024/03/11/how-teens-and-parents-approach-screen-time/
 
-[^2]: WHO Regional Office for Europe (25 September 2024). Teens, screens and mental health. Health Behaviour in School-aged Children (HBSC) survey, 2022, 44 countries and regions in Europe, central Asia and Canada. https://www.who.int/europe/news/item/25-09-2024-teens--screens-and-mental-health
+[^2]: WHO Regional Office for Europe (۲۵ سپتامبر ۲۰۲۴). Teens, screens and mental health. پیمایش Health Behaviour in School-aged Children (HBSC)، ۲۰۲۲، ۴۴ کشور و منطقه در اروپا، آسیای مرکزی و کانادا. https://www.who.int/europe/news/item/25-09-2024-teens--screens-and-mental-health
