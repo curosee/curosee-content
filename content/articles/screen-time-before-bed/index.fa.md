@@ -56,7 +56,7 @@ legacy:
 هر دو. پیشنهاد می‌کنیم با دو عادت شروع کنید: هیچ دستگاهی در اتاق خواب در شب، و یک ساعت آخرِ بدون صفحه‌نمایش پیش از خواب.
 
 - **اتاق خواب.** مروری بر ۲۰ پژوهش با بیش از ۱۲۵٬۰۰۰ کودک ۶ تا ۱۹ ساله نشان داد که استفاده از گوشی یا تبلت هنگام خواب با خواب ناکافی، خواب بی‌کیفیت و خواب‌آلودگی در طول روز همراه است. حتی صرفِ بودن دستگاه در اتاق در شب پیوندهای مشابهی نشان داد.[^3] این پژوهش‌ها پیوند را نشان می‌دهند نه علت را، اما الگو ثابت بود.
-- **ساعت آخر.** آکادمی اطفال آمریکا (۲۰۲۶) پیشنهاد می‌کند محدوده‌های بدون صفحه‌نمایش را از اتاق خواب و وعده‌های غذایی شروع کنید، «به‌ویژه یک ساعت پیش از خواب».[^2] راهنمایی‌های CuroSee همین قاعده را برای همهٔ سنین به کار می‌برد؛ [راهنمای ما برای زمان صفحه‌نمایش سالم](/articles/screen-time-by-age) بقیه را توضیح می‌دهد.
+- **ساعت آخر.** آکادمی اطفال آمریکا (۲۰۲۶) پیشنهاد می‌کند محدوده‌های بدون صفحه‌نمایش را از اتاق خواب و وعده‌های غذایی شروع کنید، به‌ویژه یک ساعت پیش از خواب.[^2] راهنمایی‌های CuroSee همین قاعده را برای همهٔ سنین به کار می‌برد؛ [راهنمای ما برای زمان صفحه‌نمایش سالم](/articles/screen-time-by-age) بقیه را توضیح می‌دهد.
 
 یک جای مشترک برای شارژ دستگاه‌ها در آشپزخانه یا راهرو به همه کمک می‌کند، از جمله پدر و مادر. کودکان از آنچه می‌بینند تقلید می‌کنند، همان‌طور که در [مقالهٔ ما دربارهٔ عادت‌های گوشیِ والدین](/articles/parents-phone-habits) توضیح داده‌ایم.
 
@@ -106,7 +106,7 @@ legacy:
 3. با هم قصه بخوانید یا بگذارید بچه‌های بزرگ‌تر خودشان بخوانند.
 4. با پنج دقیقه گفت‌وگوی آرام تمام کنید: یک چیز خوبِ امروز و یک چیز که برای فردا منتظرش هستید.
 
-[جدول خالی وقت خواب](/print/bedtime-chart-blank) را چاپ کنید، قدم‌هایتان را در آن بنویسید و بگذارید فرزندتان هر قدم را علامت بزند. برای بررسی کل روال شبتان، [محاسبه‌گر خطر خواب](/tools/sleep-risk-calculator) ما را امتحان کنید.
+[جدول روال خواب (خالی)](/print/bedtime-chart-blank) را چاپ کنید، قدم‌هایتان را در آن بنویسید و بگذارید فرزندتان هر قدم را علامت بزند. برای بررسی کل روال شبتان، [خواب و صفحه‌ها](/tools/sleep-risk-calculator) ما را امتحان کنید.
 
 ## چه زمانی کمک بگیریم
 
@@ -124,14 +124,14 @@ legacy:
 
 *این مقاله اطلاعات عمومی است و توصیهٔ پزشکی نیست. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.*
 
-[^1]: Hartstein LE, Mathew GM, Reichenberger DA, et al. (2024). The impact of screen use on sleep health across the lifespan: A National Sleep Foundation consensus statement. *Sleep Health*, 10(4), 373-384. https://doi.org/10.1016/j.sleh.2024.05.001
+[^1]: Hartstein LE, Mathew GM, Reichenberger DA, et al. (۲۰۲۴). The impact of screen use on sleep health across the lifespan: A National Sleep Foundation consensus statement. *Sleep Health*, 10(4), 373-384. https://doi.org/10.1016/j.sleh.2024.05.001
 
-[^2]: Munzer T, et al.; American Academy of Pediatrics (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. خلاصه برای والدین (به انگلیسی): Helping Kids Thrive in a Digital World: AAP Policy Explained. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
+[^2]: Munzer T, et al.; American Academy of Pediatrics (۲۰۲۶). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. خلاصه برای والدین (به انگلیسی): Helping Kids Thrive in a Digital World: AAP Policy Explained. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 
-[^3]: Carter B, Rees P, Hale L, Bhattacharjee D, Paradkar MS (2016). Association between portable screen-based media device access or use and sleep outcomes: a systematic review and meta-analysis. *JAMA Pediatrics*, 170(12), 1202-1208. https://doi.org/10.1001/jamapediatrics.2016.2341
+[^3]: Carter B, Rees P, Hale L, Bhattacharjee D, Paradkar MS (۲۰۱۶). Association between portable screen-based media device access or use and sleep outcomes: a systematic review and meta-analysis. *JAMA Pediatrics*, 170(12), 1202-1208. https://doi.org/10.1001/jamapediatrics.2016.2341
 
-[^4]: Pickard H, Chu P, Essex C, et al. (2024). Toddler screen use before bed and its effect on sleep and attention: a randomized clinical trial. *JAMA Pediatrics*, 178(12), 1270-1279. https://doi.org/10.1001/jamapediatrics.2024.3997
+[^4]: Pickard H, Chu P, Essex C, et al. (۲۰۲۴). Toddler screen use before bed and its effect on sleep and attention: a randomized clinical trial. *JAMA Pediatrics*, 178(12), 1270-1279. https://doi.org/10.1001/jamapediatrics.2024.3997
 
-[^5]: Bauducco S, Pillion M, Bartel K, et al. (2024). A bidirectional model of sleep and technology use: A theoretical review of how much, for whom, and which mechanisms. *Sleep Medicine Reviews*, 76, 101933. https://doi.org/10.1016/j.smrv.2024.101933
+[^5]: Bauducco S, Pillion M, Bartel K, et al. (۲۰۲۴). A bidirectional model of sleep and technology use: A theoretical review of how much, for whom, and which mechanisms. *Sleep Medicine Reviews*, 76, 101933. https://doi.org/10.1016/j.smrv.2024.101933
 
-[^6]: National Health Service (UK). When to get urgent medical help for babies and children under 5. https://www.nhs.uk/baby/health/is-your-baby-or-toddler-seriously-ill/ and Alder Hey Children's NHS Foundation Trust. Difficulty breathing or noisy breathing. https://www.alderhey.nhs.uk/conditions/symptoms-checker/difficulty-breathing/
+[^6]: National Health Service (بریتانیا). When to get urgent medical help for babies and children under 5. https://www.nhs.uk/baby/health/is-your-baby-or-toddler-seriously-ill/ و Alder Hey Children's NHS Foundation Trust. Difficulty breathing or noisy breathing. https://www.alderhey.nhs.uk/conditions/symptoms-checker/difficulty-breathing/
