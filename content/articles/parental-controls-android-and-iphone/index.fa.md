@@ -32,7 +32,7 @@ draft: false
 
 1. **ببینید چه کسانی در گروه خانواده هستند.** هر پدر، مادر یا سرپرستی که در گروه خانوادهٔ اپل باشد می‌تواند کنترل‌های کودک را مدیریت کند.[^3] اگر گوشی از خانهٔ دیگر آمده، با والد دیگر توافق کنید چه کسی چه چیزی را تنظیم می‌کند. از کسی در گروه می‌ترسید؟ دست نگه دارید و اول از یک نهاد حمایت در برابر خشونت خانگی کمک بخواهید ([Find A Helpline](https://findahelpline.com) این نهادها را به تفکیک کشور فهرست کرده است).
 2. **بزرگسالی را پیدا کنید که دستگاه اپل دارد.** مدیر گروه خانواده باید بزرگسال باشد و گروه را از دستگاه خودش راه می‌اندازد. او می‌تواند هر بزرگسال دیگری در گروه را والد یا سرپرست کند: Settings > Family، بعد نام آن بزرگسال و بعد Set as Parent/Guardian.[^3] شاید همان پدربزرگ یا مادربزرگی که آیفون را انتخاب کرده همین فرد باشد.
-3. **قفلش کنید.** اپل می‌گوید رمز Screen Time را می‌شود از دستگاه یکی از والدین «یا مستقیماً روی دستگاه فرزندتان» تنظیم کرد. مراحلش: Settings > Family، بعد نام فرزندتان و بعد Passcode & Management > Lock Screen Time Settings. فرزندتان همچنان تنظیمات را می‌بیند، اما بدون رمز نمی‌تواند تغییرشان دهد.[^4] وقتی فرزندتان وقت بیشتری بخواهد، می‌تواند Approve on Device را بزند و شما رمز را وارد کنید.[^6]
+3. **قفلش کنید.** اپل می‌گوید رمز Screen Time را می‌شود از دستگاه یکی از والدین یا مستقیماً روی دستگاه فرزندتان تنظیم کرد. مراحلش: Settings > Family، بعد نام فرزندتان و بعد Passcode & Management > Lock Screen Time Settings. فرزندتان همچنان تنظیمات را می‌بیند، اما بدون رمز نمی‌تواند تغییرشان دهد.[^4] وقتی فرزندتان وقت بیشتری بخواهد، می‌تواند Approve on Device را بزند و شما رمز را وارد کنید.[^6]
 4. **هیچ بزرگسالی دستگاه اپل ندارد؟** صفحه‌های راهنمای اپل راه‌اندازی گروه خانواده را از آیفون، آیپد یا مک یک بزرگسال شرح می‌دهند. ما هیچ صفحه‌ای از اپل پیدا نکردیم که راه انجامش بدون این دستگاه‌ها را توضیح دهد، پس حدس نمی‌زنیم. پیش از خرید دستگاه یا برنامه، از پشتیبانی اپل بپرسید.
 
 حساب گوگل روی آیفون فرزندتان به معنای نظارت نیست. گوگل می‌گوید روی آیفون، فرزندتان می‌تواند از Chrome خارج شود یا از مرورگر دیگری استفاده کند و آن‌وقت فیلتر گوگل دیگر اعمال نمی‌شود.[^7] فیلتری روی روتر خانه همهٔ دستگاه‌های متصل به وای‌فای را، از هر برندی، پوشش می‌دهد، اما فقط در خانه.[^8]
@@ -61,18 +61,18 @@ draft: false
 
 [^2]: Google. Set up parental controls on an Android device. https://support.google.com/android/answer/16766047
 
-[^3]: Apple Support (9 November 2026). How to set up Family Sharing on your iPhone or iPad. https://support.apple.com/108380
+[^3]: Apple Support (۹ نوامبر ۲۰۲۶). How to set up Family Sharing on your iPhone or iPad. https://support.apple.com/108380
 
 [^4]: Apple Support. Set, change, and manage a Screen Time passcode. https://support.apple.com/guide/child-safety/set-change-and-manage-a-screen-time-passcode-ty3v2rlzjie5/web
 
-[^5]: Apple Support (26 October 2026). Set up parental controls to manage your child's iPhone or iPad. https://support.apple.com/105121
+[^5]: Apple Support (۲۶ اکتبر ۲۰۲۶). Set up parental controls to manage your child's iPhone or iPad. https://support.apple.com/105121
 
 [^6]: Apple Support. Approve your child's purchases, downloads, and requests. https://support.apple.com/guide/child-safety/approve-childs-purchases-downloads-requests-dq4vly6fq1je/web
 
 [^7]: Google. Chrome & your child's Google Account. https://support.google.com/families/answer/7087030
 
-[^8]: EE (March 2026). Parental controls on your WiFi: how to keep your kids safe online. https://ee.co.uk/broadband/wifi-parental-controls-guide
+[^8]: EE (مارس ۲۰۲۶). Parental controls on your WiFi: how to keep your kids safe online. https://ee.co.uk/broadband/wifi-parental-controls-guide
 
-[^9]: CNIL (1 June 2021). Recommandation 5 : promouvoir des outils de contrôle parental respectueux de la vie privée et de l'intérêt de l'enfant. https://cnil.fr/fr/recommandation-5-promouvoir-des-outils-de-controle-parental-respectueux-de-la-vie-privee-et-de
+[^9]: CNIL (۱ ژوئن ۲۰۲۱). Recommandation 5 : promouvoir des outils de contrôle parental respectueux de la vie privée et de l'intérêt de l'enfant. https://cnil.fr/fr/recommandation-5-promouvoir-des-outils-de-controle-parental-respectueux-de-la-vie-privee-et-de
 
 [^10]: Apple Support. Update your family devices to iOS 27, iPadOS 27, macOS 27, watchOS 27, and visionOS 27. https://support.apple.com/guide/child-safety/jrzvk3ml3unm

@@ -114,6 +114,8 @@ Optional: none.
 
 Checked the diff (08ad5c4): « peut être défini depuis l'appareil d'un parent ou directement sur celui de votre enfant. », without guillemets, as written. Nothing else changed; sourceHash, status, title 57, description 157 and typography checked again. None.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: Apple's words (یا مستقیماً روی دستگاه فرزندتان) now reported speech; footnote dates in Persian.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
