@@ -108,6 +108,14 @@ Checked and fine: no invented hour limit; WHO, AAP and the French commission giv
 
 Fixed: WHO row «بدون عدد: محدودش کنید[^1]», without quotation marks; nothing else changed. Pass.
 
+### Language es (language-es-8, round 1)
+
+Compared with `index.en.md`. All eight table rows (bodies, years, ages, what is counted, figures), the China hours (20:00 a 21:00, Fridays, weekends, holidays), the Oxford study (2014, 10 to 15, under 1 hour, over 3, under 1,6 %), "neither a cause nor a safe amount", the 9 footnotes and 5 links match. Glossary names for WHO, AAP and the French commission are used. «limitarlas» is WHO's own Spanish verb ("Limitar el tiempo de actividades sedentarias, sobre todo el uso de pantallas"). The small-pieces warning for under-3s is kept. Title 52, description 155.
+
+None.
+
+- Optional: offline step 1 mixes "Elijan ... escriban" with "Mantén": "Elijan un juego al que pueda jugar toda la familia y escriban los nombres de los jugadores en una hoja. Mantengan las piezas pequeñas lejos de los menores de 3 años." "juega casi todas las tardes, a menudo más" → "juega casi todas las tardes, a menudo más de una hora".
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -121,4 +129,6 @@ Fixed: WHO row «بدون عدد: محدودش کنید[^1]», without quotation
 | Language fr        | pass    | 86695b3e501e244f | language-fr-6   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |
 | Language fa        | pass    | 74956d1fbcb89998 | language-fa-6   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-7 | 2026-12-11 |
+| Language es        | pass    | 9a292ee27bf088c2 | language-es-8   | 2026-12-11 |
 | Advisor            | pass    | 5930d0b1142ef793 | advisor         | 2026-12-11 |

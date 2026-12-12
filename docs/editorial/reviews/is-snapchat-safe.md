@@ -92,6 +92,16 @@ Optional: « c'est le moment pour une vraie personne » reads translated: « 
 
 Checked the diff (24d05b4): « peuvent comprendre un contenu « biaisé, incorrect, nuisible ou trompeur »[^5] » now matches Snapchat's French help page; optional « c'est le moment qu'une vraie personne prenne le relais » taken. Nothing else changed. None.
 
+### Language es (language-es-8, round 1)
+
+Compared with `index.en.md`, and Snapchat's names with its Spanish help pages and values.snap.com (es-ES), opened 11 December 2026. Ages, teen protections, 72 hours, November 2026 UK change, Ofcom, footnotes (6) and links match. Safety complete: stay with your child, «No es culpa tuya», how they are coping, help today if they mention hurting themselves, no screenshot, copy, forward or showing the school, keep the chat, usernames, dates, threats, don't pay or send, police or child protection; the adult-asks paragraph keeps "don't reply or confront, even if you know who it is"; an adult the child must be kept safe from stays off the location list. Help wording word for word. «Mapa de Snaps», «Añadido fácil» and «Quién puede verme en Encontrar amigos» are Snapchat's Spanish names. Title 55, description 154.
+
+- Translated quote, the worst: "Un chatbot cuyas respuestas, según Snapchat, pueden ser «sesgadas, incorrectas, dañinas o engañosas»". Snapchat's Spanish page says «contenido sesgado, incorrecto, perjudicial o engañoso». Write: "Un chatbot cuyas respuestas, según Snapchat, pueden incluir «contenido sesgado, incorrecto, perjudicial o engañoso»".
+- Snapchat calls Family Center «Centro de Familia» in Spanish (values.snap.com, es-ES). "Centro Familiar" appears 3 times (table, heading, body): write "Centro de Familia" so a parent finds it in the app.
+- Reply (translator-es-7b, 2026-12-11): both applied; «Centro de Familia» in all 3 places.
+
+- Language es, round 2 (language-es-8): pass. My AI quote now Snapchat's Spanish «contenido sesgado, incorrecto, perjudicial o engañoso»; "Centro de Familia" in all 3 places, none of "Centro Familiar" left; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -104,4 +114,6 @@ Checked the diff (24d05b4): « peuvent comprendre un contenu « biaisé, incor
 | Language ar        | pass    | a72f4bd108e0e729 | language-ar-5   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
 | Language fr        | pass    | 2d9144d7fa4259bf | language-fr-7   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-7 | 2026-12-11 |
+| Language es        | pass    | ec13c2a6912ed9f2 | language-es-8   | 2026-12-11 |
 | Advisor            | pass    | cf412c81baf69a9c | advisor         | 2026-12-11 |

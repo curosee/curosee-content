@@ -46,14 +46,8 @@ articles:
   france-under-15-social-media-law:
     locales: [fr, es, fa]
     reason: due 2026-12-25
-  free-fire-and-pubg-for-kids:
-    locales: [es]
-    reason: due 2026-12-25
   games-to-play-with-nothing:
     locales: [fr, es, ar, fa]
-    reason: due 2026-12-25
-  how-many-hours-of-video-games:
-    locales: [es]
     reason: due 2026-12-25
   is-character-ai-safe:
     locales: [fr, es, fa]
@@ -62,7 +56,7 @@ articles:
     locales: [fr, es, fa]
     reason: due 2026-12-25
   is-snapchat-safe:
-    locales: [es, fa]
+    locales: [fa]
     reason: due 2026-12-25
   my-parents-are-always-on-phones:
     locales: [fr, es, ar, fa]
@@ -82,9 +76,6 @@ articles:
   reward-charts-that-work:
     locales: [fr, es, ar, fa]
     reason: due 2027-01-01
-  roblox-ban-arab-countries:
-    locales: [es]
-    reason: due 2026-12-25
   screen-free-activities-for-teens:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -110,10 +101,7 @@ articles:
     locales: [fr, es, fa]
     reason: due 2026-12-25
   whatsapp-age-and-class-groups:
-    locales: [es, fa]
-    reason: due 2026-12-25
-  youtube-kids-or-youtube:
-    locales: [es]
+    locales: [fa]
     reason: due 2026-12-25
   youtube-shorts-and-reels:
     locales: [fa]

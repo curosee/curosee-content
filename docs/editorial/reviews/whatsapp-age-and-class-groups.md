@@ -72,6 +72,14 @@ Optional: "في ليلة دراسية" → "في مساء يوم دراسي" (a 
 
 None. Only the two optional wordings changed, as given (a58b090): «في مساء يوم دراسي» and «والمخصّصة للأطفال قبل سن المراهقة». Time, numbers and safety lines unchanged.
 
+### Language es (language-es-8, round 1)
+
+Compared with `index.en.md`. Minimum age 13 (or higher by country), parent-managed accounts only where offered, every table cell, March and September 2026, three days, the 2023 French survey (1200, 8 to 18, 15 % and 25 %), footnotes (6) and links match. «preadolescentes» is WhatsApp's own Spanish word (blog, `lang=es`). Safety complete: never screenshot or forward a sexual picture; if shown one, no screenshot, copy, forward or showing the school; note group, sender and time; police or child protection; "No vas a perder el móvil por contármelo". Help wording word for word. «6.º B oficial» is a good local adaptation. Title 55, description 149.
+
+None.
+
+- Optional: «Quién puede añadirme a grupos» could not be matched to WhatsApp's Spanish help (guides give «Quién puede añadirme a los grupos»; the official path is Ajustes > Privacidad > Grupos, option «Mis contactos»). Safer: "cualquier otra persona necesita su sí, con Ajustes > Privacidad > Grupos en «Mis contactos»". "no le hagas captura de pantalla" → "no hagas captura de pantalla".
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -83,4 +91,6 @@ None. Only the two optional wordings changed, as given (a58b090): «في مسا�
 | Language fr        | pass    | 1892a9ed2058240c | language-fr-2     | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-7   | 2026-12-11 |
 | Language ar        | pass    | 5affc194ff38b494 | language-ar-7     | 2026-12-11 |
+| Translator es      | written |                  | translator-es-7   | 2026-12-11 |
+| Language es        | pass    | 18226056c2b7714e | language-es-8     | 2026-12-11 |
 | Advisor            | pass    | 64526b3c49483a07 | advisor           | 2026-12-11 |
