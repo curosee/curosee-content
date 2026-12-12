@@ -55,7 +55,7 @@ draft: false
 | «مغز گیمرها فرق دارد» | تصویری از یک لحظه از ۱۵۴ نوجوان. علت نامعلوم، و شاید سازگاری[^5] | خواب، مدرسه و دوستان را زیر نظر بگیرید، نه تصویر مغز را |
 | «برنامه‌ها بر پایهٔ پاداش ساخته شده‌اند» | در میمون‌ها، فعالیت سلول‌های دوپامینی وقتی پاداش پنجاه‌پنجاه بود از همه بیشتر بالا رفت[^6] | اعلان‌ها و پخش خودکار را خاموش کنید |
 
-پس پیشنهاد ما این است که «سیل» و «سم‌زدایی» را کنار بگذاریم و به جایش به نشانه‌ها نگاه کنیم: لرزش گوشی، پخش خودکار، «شاید»ِ ویدیوی بعدی. فکر می‌کنیم نشانه‌های کمتر، و چیزهای بیشتری بیرون از صفحه‌نمایش که ارزش خواستن دارند، بیشتر از یک دورهٔ پرهیز اثر دارند. پودمان اول دورهٔ ما، [چرا فرزندم به آن صفحه‌نمایش چسبیده است؟](/courses/why-is-my-kid-glued)، این کشش را توضیح می‌دهد و رایگان است.
+پس پیشنهاد ما این است که «سیل» و «سم‌زدایی» را کنار بگذاریم و به جایش به نشانه‌ها نگاه کنیم: لرزش گوشی، پخش خودکار، «شاید»ِ ویدیوی بعدی. فکر می‌کنیم نشانه‌های کمتر، و چیزهای بیشتری بیرون از صفحه‌نمایش که ارزش خواستن دارند، بیشتر از یک دورهٔ پرهیز اثر دارند. ماژول اول دورهٔ ما، [چرا فرزندم به آن صفحه‌نمایش چسبیده است؟](/courses/why-is-my-kid-glued)، این کشش را توضیح می‌دهد و رایگان است.
 
 ## این را آفلاین امتحان کنید
 
@@ -66,9 +66,9 @@ draft: false
 3. سر شام با هم روزشماری کنید: «دو روز تا مسابقه مانده.»
 4. بعد از آن، هر نفر می‌گوید آیا به همان خوبی بود که امید داشت، و بعد چیز بعدی‌اش را می‌نویسد.
 
-[^1]: Schultz W, Dayan P, Montague PR (1997). A neural substrate of prediction and reward. *Science*, 275(5306), 1593-1599. https://doi.org/10.1126/science.275.5306.1593
-[^2]: Thomasy H (2024, updated 2025). Debunking the dopamine detox trend. *The Scientist*. https://www.the-scientist.com/debunking-the-dopamine-detox-trend-72036
-[^3]: Koepp MJ, Gunn RN, Lawrence AD, et al. (1998). Evidence for striatal dopamine release during a video game. *Nature*, 393, 266-268. https://doi.org/10.1038/30498
-[^4]: Small DM, Jones-Gotman M, Dagher A (2003). Feeding-induced dopamine release in dorsal striatum correlates with meal pleasantness ratings in healthy human volunteers. *NeuroImage*, 19(4), 1709-1715. https://doi.org/10.1016/s1053-8119(03)00253-2
-[^5]: Kühn S, Romanowski A, Schilling C, et al. (2011). The neural basis of video gaming. *Translational Psychiatry*, 1, e53. https://doi.org/10.1038/tp.2011.53
-[^6]: Fiorillo CD, Tobler PN, Schultz W (2003). Discrete coding of reward probability and uncertainty by dopamine neurons. *Science*, 299(5614), 1898-1902. https://doi.org/10.1126/science.1077349
+[^1]: Schultz W, Dayan P, Montague PR (۱۹۹۷). A neural substrate of prediction and reward. *Science*, 275(5306), 1593-1599. https://doi.org/10.1126/science.275.5306.1593
+[^2]: Thomasy H (۲۰۲۴، به‌روزشده در ۲۰۲۵). Debunking the dopamine detox trend. *The Scientist*. https://www.the-scientist.com/debunking-the-dopamine-detox-trend-72036
+[^3]: Koepp MJ, Gunn RN, Lawrence AD, et al. (۱۹۹۸). Evidence for striatal dopamine release during a video game. *Nature*, 393, 266-268. https://doi.org/10.1038/30498
+[^4]: Small DM, Jones-Gotman M, Dagher A (۲۰۰۳). Feeding-induced dopamine release in dorsal striatum correlates with meal pleasantness ratings in healthy human volunteers. *NeuroImage*, 19(4), 1709-1715. https://doi.org/10.1016/s1053-8119(03)00253-2
+[^5]: Kühn S, Romanowski A, Schilling C, et al. (۲۰۱۱). The neural basis of video gaming. *Translational Psychiatry*, 1, e53. https://doi.org/10.1038/tp.2011.53
+[^6]: Fiorillo CD, Tobler PN, Schultz W (۲۰۰۳). Discrete coding of reward probability and uncertainty by dopamine neurons. *Science*, 299(5614), 1898-1902. https://doi.org/10.1126/science.1077349

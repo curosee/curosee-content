@@ -110,6 +110,8 @@ None. Fixed as given (909f0fd): "كل ما يحدث أن العادة لا تت�
 
 - Optional notes applied: «پرهیز افراطی از دوپامین», «دورهٔ پرهیز», «پیشنهاد ما این است که ... کنار بگذاریم و ... نگاه کنیم». The diff touches nothing else. None.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژول»; footnote years and dates in Persian ("updated" note in Persian).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
