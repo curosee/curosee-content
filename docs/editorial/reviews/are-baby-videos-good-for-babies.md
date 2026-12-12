@@ -122,6 +122,10 @@ Sources, follow-up (sources-f, 2026-12-11, Text c8e7b601a0417860): punctuation o
 
 - Optional notes applied: "فعلاً کنار می‌گذاریم ... به کار می‌بریم" in the lead and the description (now 158 characters), "دست نگه دارید" in the offline step. The diff touches nothing else. None.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: logopeda glossed at first use (terapeuta del habla y el lenguaje); translated quote «de ritmo rápido» as plain text.
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass. Gloss matches screens-and-speech-delay; «de ritmo rápido» as plain text keeps the UK panel's attribution.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -133,7 +137,7 @@ Sources, follow-up (sources-f, 2026-12-11, Text c8e7b601a0417860): punctuation o
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
 | Language fr        | pass    | 04e8cf1c3f617590 | language-fr-1   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-3 | 2026-12-11 |
-| Language es        | pass    | cd1ece0a008d4482 | language-es-3   | 2026-12-11 |
+| Language es        | pass    | 0fce7549111289d0 | language-es-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
 | Language ar        | pass    | b4fc14710a6c8323 | language-ar-2   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |

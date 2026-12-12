@@ -106,6 +106,10 @@ Compared with `index.en.md`, and each Google quote with Google's Spanish help pa
 
 - Language es, round 2 (language-es-8): pass. All five quote corrections applied word for word (Niños mayores, edad estipulada, no revisamos manualmente, Australia as reported speech, «ver los vídeos...»); nothing else changed.
 
+Editor es, follow-ups (2026-12-12), editor-es-B: tool link text "Apps, juegos y series según la edad".
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Apps, juegos y series según la edad" matches. The three remaining Google quotes are Google's own Spanish, word for word (support.google.com hl=es, read 2026-12-12): «Sabemos que nuestros sistemas automatizados no son perfectos y cometen errores» and «por lo general, se ajustan a las clasificaciones de contenido para niños a partir de los 9 años» (answer 10315823), «no revisamos manualmente todos los vídeos» (answer 10938174); also «ver los vídeos, los canales y las colecciones que hayas seleccionado manualmente» and «(o la edad estipulada en tu país o territorio)». Kept.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -120,5 +124,5 @@ Compared with `index.en.md`, and each Google quote with Google's Spanish help pa
 | Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |
 | Language fa        | pass    | f61bb805f4def6c9 | language-fa-6   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |
-| Language es        | pass    | 26658f0f94b03235 | language-es-8   | 2026-12-11 |
+| Language es        | pass    | d0c6cd3988a0fa8c | language-es-fB  | 2026-12-12 |
 | Advisor            | pass    | 41bd7397d976c6cb | advisor         | 2026-12-11 |

@@ -37,7 +37,7 @@ Dejamos fuera compartir contraseñas, leer todos los mensajes y el rastreo en se
 
 1. **Lee el imprimible en voz alta con tu hijo** y tacha lo que no encaje en tu familia.
 2. **Añade tus líneas del móvil** de la tabla, con tus palabras. Tu hijo también añade una.
-3. **Firma el acuerdo con tu hijo**, y escribe una fecha dentro de un mes para revisarlo. Nuestra [herramienta de plan de medios](/tools/media-plan) puede guardar el resto de las normas de la familia.
+3. **Firma el acuerdo con tu hijo**, y escribe una fecha dentro de un mes para revisarlo. Nuestra herramienta [Plan familiar de medios](/tools/media-plan) puede guardar el resto de las normas de la familia.
 
 Sé sincero contigo mismo sobre lo que puede hacer un papel. Un estudio de dos universidades belgas encuestó tres veces, con un año de distancia, a 1.217 adolescentes de 13 años y medio de media. Los límites de los padres a los videojuegos, y el tono con que los ponían, no marcaron una diferencia clara en el uso problemático de videojuegos ni en las apuestas con el tiempo.[^2] Ese estudio trataba de videojuegos, no de móviles. Un contrato ayuda a ponerse de acuerdo y a recordarlo; la conversación hace el resto.
 

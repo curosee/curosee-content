@@ -92,7 +92,7 @@ Una reparación corta y cariñosa le enseña a tu hijo que las personas van ante
 3. Dedica ese tiempo a merendar, charlar o ver lo que tu hijo quiera enseñarte.
 4. Si funciona, amplíalo a 30 minutos o añade un segundo momento de cesta en la cena.
 
-Imprime nuestro [acuerdo familiar en blanco](/print/family-agreement-blank) y anota también los compromisos de los padres. Nuestra [guía de normas familiares sobre pantallas](/articles/family-screen-rules) puede ayudarte a acordar el resto.
+Imprime nuestro [acuerdo familiar sobre pantallas (en blanco)](/print/family-agreement-blank) y anota también los compromisos de los padres. Nuestra [guía de normas familiares sobre pantallas](/articles/family-screen-rules) puede ayudarte a acordar el resto.
 
 *Este artículo es información general, no consejo médico. Si te preocupa tu hijo, o si te sientes sin ánimo o sin fuerzas, habla con tu médico o con un profesional cualificado.*
 

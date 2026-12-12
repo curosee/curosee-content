@@ -35,7 +35,7 @@ Elige el momento más fácil, quizá el coche. Ten preparado su sustituto. Cuand
 
 ## 3. Pon tu móvil donde tu hijo no lo vea
 
-Bocabajo, en silencio, en un bolso que lleves contigo o en un armario cerrado: fuera de su vista, no en una estantería alta a la que tu hijo intentará trepar. El grupo de expertos del Reino Unido dice que el uso del móvil que hacen los padres delante de los niños pequeños «influye mucho» en el de ellos, aunque un uso propio, breve y ocasional, «es muy poco probable que sea perjudicial».[^1] Más en [nuestro artículo sobre el móvil de los padres](/articles/parents-phone-habits).
+Bocabajo, en silencio, en un bolso que lleves contigo o en un armario cerrado: fuera de su vista, no en una estantería alta a la que tu hijo intentará trepar. El grupo de expertos del Reino Unido dice que el uso del móvil que hacen los padres delante de los niños pequeños influye mucho en el de ellos, aunque es muy poco probable que un uso propio, breve y ocasional, sea perjudicial.[^1] Más en [nuestro artículo sobre el móvil de los padres](/articles/parents-phone-habits).
 
 ## 4. Cuando llegan los gritos
 

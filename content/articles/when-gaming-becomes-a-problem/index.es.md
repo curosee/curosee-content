@@ -90,7 +90,7 @@ Parar en mitad de una partida le parece injusto a un niño y puede dejar tirados
 - **Deja consolas y dispositivos fuera de los dormitorios por la noche** y apágalos una hora antes de dormir.
 - **Planifica el tiempo de juego** en el calendario, por ejemplo sesiones más largas el fin de semana.
 
-Añade estas normas a tu plan familiar con nuestra [herramienta de plan de medios](/tools/media-plan). Si el enfado al perder es frecuente, lee nuestro artículo sobre [pantallas y agresividad](/articles/violent-games-and-aggression).
+Añade estas normas a tu plan familiar con nuestra herramienta [Plan familiar de medios](/tools/media-plan). Si el enfado al perder es frecuente, lee nuestro artículo sobre [pantallas y agresividad](/articles/violent-games-and-aggression).
 
 ## Cuándo pedir ayuda
 
@@ -108,7 +108,7 @@ Si alguien está en peligro inmediato, llama ahora al número de emergencias de 
 
 Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy y quédate con él.
 
-Si acompañas a un hijo o a otro ser querido al que le cuestan las pantallas, nuestro curso [Alguien a quien quiero está perdido en las pantallas](/courses/someone-i-love-lost-in-screens) ofrece apoyo paso a paso.
+Si acompañas a un hijo o a otro ser querido al que le cuestan las pantallas, nuestro curso [Alguien a quien quiero está perdido entre las pantallas](/courses/someone-i-love-lost-in-screens) ofrece apoyo paso a paso.
 
 ## Prueba esto sin pantallas
 
@@ -119,7 +119,7 @@ Diseñen juntos su propio juego de mesa, inspirado en el videojuego favorito de 
 3. Hagan tarjetas con retos o preguntas y usen monedas o botones como fichas.
 4. Jueguen una primera partida y luego deja que tu hijo cambie las reglas para mejorarlo.
 
-**Tiempo:** de 30 a 40 minutos. **Edades:** a partir de 6 años. **Necesitas:** papel, rotuladores, un dado o una ruleta de papel, monedas o botones. Mantén las piezas pequeñas lejos de los niños menores de 3 años.
+**Tiempo:** de 30 a 40 minutos. **Edades:** a partir de 6 años. **Necesitas:** papel, marcadores, un dado o una ruleta de papel, monedas o botones. Mantén las piezas pequeñas lejos de los niños menores de 3 años.
 
 Este artículo ofrece información general y no sustituye el consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
@@ -135,6 +135,6 @@ Este artículo ofrece información general y no sustituye el consejo médico. Si
 
 [^5]: PEGI (2026). PEGI expands age rating criteria with interactive risk categories. https://pegi.info/news/pegi-expands-age-rating-criteria-interactive-risk-categories
 
-[^6]: Internet Watch Foundation. Sextortion (warning signs for parents). https://www.iwf.org.uk/resources/sextortion
+[^6]: Internet Watch Foundation. Sextortion (señales de alerta para padres). https://www.iwf.org.uk/resources/sextortion
 
 [^7]: American Academy of Pediatrics (HealthyChildren.org). Where we stand: spanking. https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Where-We-Stand-Spanking.aspx

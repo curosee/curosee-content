@@ -138,6 +138,10 @@ Checked the diff (adfac02): description now « On menace de diffuser une photo 
 
 - None. SAFETY fixed as written: «بی‌آنکه آن فرد را خبردار کنید». Unsafe-to-tell route: «عکسی که پای فردی هم‌جنس در میان است», other trusted people and Find A Helpline unchanged. Seven footnotes now Persian (ي only in the Arabic title). Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: translated NCMEC quote («rara vez detiene el chantaje») as reported speech.
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass. NCMEC sentence in reported speech keeps meaning and attribution.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -147,7 +151,7 @@ Checked the diff (adfac02): description now « On menace de diffuser une photo 
 | Quality and safety | pass    | 877a77335b384505 | safety-i        | 2026-12-11 |
 | Second safety      | pass    | 877a77335b384505 | safety2-a       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-8 | 2026-12-11 |
-| Language es        | pass    | d0cdac5bef503e17 | language-es-7   | 2026-12-11 |
+| Language es        | pass    | d3b5607fd411cb7c | language-es-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
 | Language ar        | pass    | 4ded55ee743c7a50 | language-ar-7   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |

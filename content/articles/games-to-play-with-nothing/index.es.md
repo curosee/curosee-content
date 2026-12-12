@@ -36,7 +36,7 @@ Un cuadernillo de juegos caseros de la Asociación Científica de Trabajo Social
 | Tranquilo | **Leones dormidos** | 3+ | Todos se tumban quietos en el suelo. Una persona da vueltas contando chistes, sin tocar a nadie. Gana el último león que se mueva |
 | Tranquilo | **El juego de escuchar** | 3+ | Todos se tumban quietos con los ojos cerrados y cuentan los sonidos que oyen durante un minuto. Luego cada uno dice uno, en voz baja |
 
-Con un niño pequeño, canta mejor [canciones con las manos](/printables/activities/finger-rhymes), y mira nuestras [ideas de juego para menores de 5 años](/articles/offline-play-ideas-under-5). Para una casa llena de primos, prueba nuestros [juegos para reuniones familiares](/articles/family-games-yalda-nowruz). Hay más ideas para todas las edades en las [tarjetas de actividades en familia](/printables/activity-cards-together).
+Con un niño pequeño, canta mejor [canciones con las manos](/printables/activities/finger-rhymes), y mira nuestras [ideas de juego para menores de 5 años](/articles/offline-play-ideas-under-5). Para una casa llena de primos, prueba nuestros [juegos para reuniones familiares](/articles/family-games-yalda-nowruz). Hay más ideas para todas las edades en las [Tarjetas de actividades sin pantallas: todos juntos](/printables/activity-cards-together).
 
 ## El escondite, sin riesgos
 

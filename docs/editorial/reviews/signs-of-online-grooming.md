@@ -125,6 +125,10 @@ Checked against origin/main (sourceHash 9ad040934394fd15 is the main source hash
 - Facts: 512٬980, 27٪, at home and often in the child's bedroom, about 11٬000 children aged 12 to 17 in 11 countries, all but 2; INHOPE "a model, not a study"; the IWF line given as reported speech without quotation marks (fine). Four footnotes, reader-visible parts in Persian, titles in English. Course link «پرورش انسان‌ها در دنیای دیجیتال». Links and footnote markers identical to the source. Frontmatter: status machine, title 46, description 144. ی/ک, ZWNJ, Persian digits, Arabic punctuation correct; Latin share 0.9% outside footnotes.
 - Optional: table, «دستپاچگی» is milder than "panic"; «هول و ترس» or «وحشت‌زدگی» is closer. Heading: «یا می‌خواهد فرزندتان را ببیند» could be «یا می‌خواهد حضوری با فرزندتان دیدار کند» to make "meet" plainly in person.
 
+Editor es, follow-ups (2026-12-12), editor-es-B: IWF sentence (translated) now reported speech: "La IWF recuerda que los niños no son responsables de su propio abuso sexual."
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. "La IWF recuerda que los niños no son responsables de su propio abuso sexual." keeps the meaning and the IWF attribution; no vosotros forms; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -134,7 +138,7 @@ Checked against origin/main (sourceHash 9ad040934394fd15 is the main source hash
 | Quality and safety | pass    | 3063ef44568489a2 | safety-f        | 2026-12-11 |
 | Second safety      | pass    | 3063ef44568489a2 | safety2-f       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-8 | 2026-12-11 |
-| Language es        | pass    | 05c95425313eab17 | language-es-7   | 2026-12-11 |
+| Language es        | pass    | 273592d4c7ce5860 | language-es-fB  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
 | Language ar        | pass    | 65b42a9904a07b9b | language-ar-7   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |

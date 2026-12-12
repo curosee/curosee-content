@@ -96,6 +96,10 @@ Pass. Diff read: "así que prométele:" only; title kept at 58 characters (accep
 
 - The round 1 failure is fixed: «آیا می‌شود تنظیمش کرد که فقط از شماره‌های ذخیره‌شده تماس دریافت کند؟» now asks about incoming calls, matching «تماس کمتری از غریبه‌ها». Optional changes in: «مدرسهٔ تازه‌اش», «گوشی را فقط برای همین یک کار بخرید». Tool link «ابزار برنامهٔ رسانه‌ای خانواده» uses messages/fa.json mediaPlanBuilder «برنامهٔ رسانه‌ای خانواده» exactly. Printable link «توافق‌نامهٔ رسانه‌ای خانواده (خالی)» has the same words as blankTitle in messages/fa.json; only the ezafe is spelled ـهٔ where fa.json writes «توافق‌نامه‌ی». Same name, same pronunciation, and ـهٔ is the house prose spelling (glossary, «برنامهٔ رسانه‌ای خانواده» in fa.json itself). Not a fail. Optional: copy the label letter for letter, «توافق‌نامه‌ی رسانه‌ای خانواده (خالی)», as bedtime-routine-chart does for its printed label. sourceHash 14f88ada74208ef2 unchanged.
 
+Editor es, follow-ups (2026-12-12), editor-es-B: tool link text now names the tool "Plan familiar de medios".
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan familiar de medios" matches; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -108,7 +112,7 @@ Pass. Diff read: "así que prométele:" only; title kept at 58 characters (accep
 | Translator ar      | written |                  | translator-ar-5   | 2026-12-11 |
 | Language ar        | pass    | 1a09a3d8e0d78c49 | language-ar-4     | 2026-12-11 |
 | Translator es      | written |                  | translator-es-5   | 2026-12-11 |
-| Language es        | pass    | 5bc65dd07ad3ddf2 | language-es-5     | 2026-12-11 |
+| Language es        | pass    | 936f6df6548b2712 | language-es-fB    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4   | 2026-12-11 |
 | Language fa        | pass    | 98f3119615371699 | language-fa-4     | 2026-12-11 |
 | Advisor            | pass    | 91c6319e947a9249 | advisor           | 2026-12-11 |

@@ -28,13 +28,13 @@ Nuestra tabla de lo que dice cada organismo, en sus propios términos. Para lo q
 | Quién (año) | Qué tipo de organismo | Edades | La cifra | Qué cuenta |
 | --- | --- | --- | --- | --- |
 | Organización Mundial de la Salud, OMS (2019, 2020)[^1][^2] | Agencia de salud de la ONU | De 0 a 17 | No recomendado antes de los 2 años. De 2 a 4, no más de 1 hora, y cuanto menos, mejor. Desde los 5, «limitar», sin cifra | Tiempo de pantalla sentado y quieto; desde los 5, pantallas «recreativas» |
-| Estados Unidos: Academia Estadounidense de Pediatría, AAP (2026)[^3] | Asociación de pediatras. No hay cifra del Gobierno de EE. UU. | De 0 a 18 | Ninguna cifra: pide a las familias ir más allá de los «simples límites de tiempo de pantalla» | No aplica |
+| Estados Unidos: Academia Estadounidense de Pediatría, AAP (2026)[^3] | Asociación de pediatras. No hay cifra del Gobierno de EE. UU. | De 0 a 18 | Ninguna cifra: pide a las familias ir más allá de los simples límites de tiempo de pantalla | No aplica |
 | Reino Unido (2026)[^4][^5] | Gobierno | Menores de 5 | Antes de los 2 años, solo actividades compartidas. De 2 a 5, no más de 1 hora, y nada en las comidas ni en la hora antes de dormir. Las pautas para 5 a 16 años se anunciaron en junio de 2026 y aún no se habían publicado cuando lo comprobamos | Los límites de tiempo no se aplican igual a la tecnología de apoyo |
-| Francia: comisión de expertos (2024)[^6] | Expertos que informan al presidente de la República | De 0 a 18 | Nada de pantallas antes de los 3; ninguna, o muy pocas, hasta los 6; uso «moderado y controlado» después de los 6. Sin horas | No aplica. Si algún día se fijan horas, prefiere un límite semanal a uno diario |
+| Francia: comisión de expertos (2024)[^6] | Expertos que informan al presidente de la República | De 0 a 18 | Nada de pantallas antes de los 3; ninguna, o muy pocas, hasta los 6; uso moderado y controlado después de los 6. Sin horas | No aplica. Si algún día se fijan horas, prefiere un límite semanal a uno diario |
 | España: AEP (2025)[^7] | Asociación de pediatras, no el Gobierno | De 0 a 16 | Nada hasta los 6, salvo videollamadas cortas con la familia: «no hay un tiempo seguro». De 7 a 12, menos de 1 hora. De 13 a 16, menos de 2 horas | **Todo, incluidos el tiempo escolar y los deberes** |
 | Canadá (2016)[^8] | Pautas nacionales de la sociedad canadiense de fisiología del ejercicio (CSEP) | De 5 a 17 | No más de 2 horas | Solo las pantallas de ocio; el uso educativo no cuenta |
 | Australia (2019)[^9] | Gobierno | De 5 a 17 | No más de 2 horas | Pantallas de ocio, sentado; el uso educativo no cuenta |
-| Suecia (2024)[^10] | Agencia de salud pública | De 0 a 18 | Mejor ninguna antes de los 2. De 2 a 5, como máximo 1 hora; de 6 a 12, de 1 a 2 horas; de 13 a 18, de 2 a 3 horas. Una «regla orientativa» | Películas, juegos, apps y otros usos en el tiempo libre; no las tareas escolares ni las ayudas por discapacidad |
+| Suecia (2024)[^10] | Agencia de salud pública | De 0 a 18 | Mejor ninguna antes de los 2. De 2 a 5, como máximo 1 hora; de 6 a 12, de 1 a 2 horas; de 13 a 18, de 2 a 3 horas. Es una regla orientativa | Películas, juegos, apps y otros usos en el tiempo libre; no las tareas escolares ni las ayudas por discapacidad |
 
 Comprobamos cada fila el 11 de diciembre de 2026.
 
@@ -46,15 +46,15 @@ Así que las «dos horas como máximo» del grupo del colegio se parecen a Canad
 
 ## En qué se basan las cifras
 
-Cuando la OMS redactó sus recomendaciones para los 5 a 17 años en 2020, vio que más tiempo sentado y más pantallas de ocio iban unidos a peor forma física, peor salud cardiovascular y peor conducta, más grasa corporal y menos horas de sueño. Pero las pruebas eran «insuficientes» para fijar un umbral preciso. La OMS hizo una recomendación firme y calificó de baja la certeza de las pruebas.[^2]
+Cuando la OMS redactó sus recomendaciones para los 5 a 17 años en 2020, vio que más tiempo sentado y más pantallas de ocio iban unidos a peor forma física, peor salud cardiovascular y peor conducta, más grasa corporal y menos horas de sueño. Pero las pruebas eran insuficientes para fijar un umbral preciso. La OMS hizo una recomendación firme y calificó de baja la certeza de las pruebas.[^2]
 
-Para los menores de cinco años, Sarah Rose, profesora titular de psicología y desarrollo infantil en la Universidad de Staffordshire, describió la revisión de 2017 en la que se apoyan las recomendaciones de la OMS de 2019. De sus 54 estudios sobre pantallas y peso, los autores de la revisión calificaron todos menos uno como «pruebas de muy baja calidad».[^12] Casi todos eran observacionales, y 25 no encontraron ninguna relación.[^11] Observacional quiere decir que los investigadores observaron a las familias tal como eran, sin probar ningún cambio.
+Para los menores de cinco años, Sarah Rose, profesora titular de psicología y desarrollo infantil en la Universidad de Staffordshire, describió la revisión de 2017 en la que se apoyan las recomendaciones de la OMS de 2019. De sus 54 estudios sobre pantallas y peso, los autores de la revisión calificaron todos menos uno como pruebas de muy baja calidad.[^12] Casi todos eran observacionales, y 25 no encontraron ninguna relación.[^11] Observacional quiere decir que los investigadores observaron a las familias tal como eran, sin probar ningún cambio.
 
-Así que, a partir de los 5 años, la OMS no encontró una línea a partir de la cual empiece el daño. Estudios como estos tampoco pueden separar la pantalla en sí de lo que desplazó: el sueño, el juego, el tiempo al aire libre. La comisión francesa tampoco dio horas, y llamó al tiempo de pantalla «una variable muy imperfecta».[^6]
+Así que, a partir de los 5 años, la OMS no encontró una línea a partir de la cual empiece el daño. Estudios como estos tampoco pueden separar la pantalla en sí de lo que desplazó: el sueño, el juego, el tiempo al aire libre. La comisión francesa tampoco dio horas, y consideró el tiempo de pantalla una variable muy imperfecta.[^6]
 
 ## En qué coinciden casi todos
 
-Más allá de las horas, buena parte de los consejos coincide. La AAP dice que el dormitorio y las comidas «son un gran punto de partida», sobre todo una hora antes de dormir.[^3] El Reino Unido dice nada de pantallas en las comidas ni en la hora antes de dormir de los 2 a los 5 años.[^4] España dice nada de aparatos en el dormitorio ni en las comidas, y ninguno de una a dos horas antes de dormir.[^7] Australia dice pantallas fuera del dormitorio y apagadas una hora antes de acostarse,[^9] y Suecia, pantallas guardadas al menos media hora antes de dormir y fuera del dormitorio.[^10]
+Más allá de las horas, buena parte de los consejos coincide. La AAP dice que el dormitorio y las comidas son un gran punto de partida, sobre todo una hora antes de dormir.[^3] El Reino Unido dice nada de pantallas en las comidas ni en la hora antes de dormir de los 2 a los 5 años.[^4] España dice nada de aparatos en el dormitorio ni en las comidas, y ninguno de una a dos horas antes de dormir.[^7] Australia dice pantallas fuera del dormitorio y apagadas una hora antes de acostarse,[^9] y Suecia, pantallas guardadas al menos media hora antes de dormir y fuera del dormitorio.[^10]
 
 ## Elige un país y cuenta lo que ese país cuenta
 
@@ -76,9 +76,9 @@ Después, empieza por lo que comparten casi todos: el dormitorio, las comidas y 
 
 [^3]: American Academy of Pediatrics (2026). Helping kids thrive in a digital world: AAP policy explained. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 
-[^4]: UK Government, Department for Education (2026). New screen time guidance for parents of under-5s. https://www.gov.uk/government/news/new-screen-time-guidance-for-parents-of-under-5s
+[^4]: Gobierno del Reino Unido, Department for Education (2026). New screen time guidance for parents of under-5s. https://www.gov.uk/government/news/new-screen-time-guidance-for-parents-of-under-5s
 
-[^5]: UK Government, Department for Education (2026). New guidance on screen use for children aged 5–16. https://www.gov.uk/government/news/newguidance-on-screen-use-for-children-aged-5-16
+[^5]: Gobierno del Reino Unido, Department for Education (2026). New guidance on screen use for children aged 5–16. https://www.gov.uk/government/news/newguidance-on-screen-use-for-children-aged-5-16
 
 [^6]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). *Enfants et écrans : à la recherche du temps perdu*, páginas 94-95. https://www.vie-publique.fr/files/rapport/pdf/293978.pdf
 

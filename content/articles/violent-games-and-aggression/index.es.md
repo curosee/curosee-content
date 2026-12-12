@@ -9,11 +9,11 @@ updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/ecran-et-agressivite-chez-les-jeunes-enfants/hands-holding-game-controller.webp
-imageAlt: Dos manos sostienen un mando de videojuegos frente a la pantalla de un ordenador que muestra un juego.
+imageAlt: Dos manos sostienen un mando de videojuegos frente a la pantalla de una computadora que muestra un juego.
 imageCredit: Glenn Carstens Peters / Unsplash
 faq:
   - q: ¿Fortnite es adecuado para un niño de 9 años?
-    a: "La calificación aconseja esperar. En Europa, el modo principal Fortnite Battle Royale tiene calificación PEGI 12 por violencia, y el contenido creado por jugadores lleva la etiqueta \"se recomienda supervisión parental\". También puede arrastrar a los niños a compras dentro del juego y a chatear con desconocidos. Si aun así dices que sí, jueguen primero juntos, desactiva o limita el chat de voz y pon límites de gasto."
+    a: "La calificación aconseja esperar. En Europa, el modo principal Fortnite Battle Royale tiene calificación PEGI 12 por violencia, y el contenido creado por jugadores lleva la etiqueta \"Supervisión parental recomendada\". También puede arrastrar a los niños a compras dentro del juego y a chatear con desconocidos. Si aun así dices que sí, jueguen primero juntos, desactiva o limita el chat de voz y pon límites de gasto."
   - q: ¿Debo prohibir los juegos de disparos?
     a: No es necesario. Una prohibición puede llevar el juego a casa de amigos, donde tú no decides. Usa la calificación por edad como guía, juega tú al juego y observa cómo se comporta tu hijo después. Si parece alterado, asustado o brusco, prueba otro juego o partidas más cortas, y hablen de lo que vio. Los mayores pueden ayudar a decidir las normas.
   - q: ¿Cuenta la violencia de los dibujos animados?
@@ -45,7 +45,7 @@ Los investigadores llevan décadas discutiéndolo. Estas son las dos posturas.
 
 - **Una relación pequeña.** Una revisión de 2018 combinó 24 estudios a largo plazo con más de 17 000 niños y adolescentes, con edades medias de 9 a 19 años. Jugar a juegos violentos se relacionó con un pequeño aumento de la agresividad física con el tiempo, incluso teniendo en cuenta la conducta previa.[^1]
 - **Ninguna relación.** Un estudio de 2019 con 1004 adolescentes británicos de 14 y 15 años, con el plan de análisis registrado de antemano, no encontró relación entre jugar a juegos violentos y la conducta agresiva descrita por sus padres o cuidadores.[^2]
-- **La opinión profesional.** La Asociación Estadounidense de Psicología (APA, 2020) considera fiable la relación entre juegos violentos y conducta agresiva, y ve en esos juegos un factor de riesgo entre muchos otros. También advierte que culpar a los videojuegos de la violencia, como los tiroteos masivos, "no es científicamente sólido".[^3]
+- **La opinión profesional.** La Asociación Estadounidense de Psicología (APA, 2020) considera fiable la relación entre juegos violentos y conducta agresiva, y ve en esos juegos un factor de riesgo entre muchos otros. También advierte que culpar a los videojuegos de la violencia, como los tiroteos masivos, no es científicamente sólido.[^3]
 
 ## ¿Qué diferencia hay entre agresividad y violencia?
 
@@ -55,7 +55,7 @@ Los psicólogos llaman "agresividad" a la conducta que busca herir o molestar a 
 
 La APA señala que muy pocas de estas investigaciones incluyeron a niños menores de 10 años.[^3] Pero sabemos que los niños pequeños aprenden imitando, y que les cuesta más distinguir lo inventado de lo real.
 
-- **Elige contenidos pensados para su edad.** Nuestro artículo sobre [cómo elegir buenos vídeos y apps](/articles/choose-good-videos-for-kids) tiene consejos prácticos, y nuestro [recomendador de contenidos](/tools/content-recommender) puede sugerir ideas.
+- **Elige contenidos pensados para su edad.** Nuestro artículo sobre [cómo elegir buenos vídeos y apps](/articles/choose-good-videos-for-kids) tiene consejos prácticos, y nuestra herramienta [Apps, juegos y series según la edad](/tools/content-recommender) puede sugerir ideas.
 - **Miren y jueguen juntos** cuando puedan, sobre todo con juegos o programas nuevos.
 - **Pon nombre a lo que ven.** "Está muy enfadado. ¿Qué otra cosa podría hacer en vez de pegar?"
 - **Desactiva la reproducción automática**, para que un vídeo no lleve a algo más fuerte.
@@ -121,10 +121,10 @@ Este artículo ofrece información general y no sustituye el consejo médico. Si
 
 [^1]: Prescott AT, Sargent JD, Hull JG (2018). Metaanalysis of the relationship between violent video game play and physical aggression over time. *Proceedings of the National Academy of Sciences*, 115(40), 9882-9888. https://doi.org/10.1073/pnas.1611617114
 [^2]: Przybylski AK, Weinstein N (2019). Violent video game engagement is not associated with adolescents' aggressive behaviour: evidence from a registered report. *Royal Society Open Science*, 6(2), 171474. https://doi.org/10.1098/rsos.171474
-[^3]: American Psychological Association (2020). APA Resolution on Violent Video Games (February 2020 revision to the 2015 resolution). https://www.apa.org/about/policy/resolution-violent-video-games.pdf
+[^3]: American Psychological Association (2020). APA Resolution on Violent Video Games (revisión de febrero de 2020 de la resolución de 2015). https://www.apa.org/about/policy/resolution-violent-video-games.pdf
 [^5]: PEGI. What do the labels mean? https://pegi.info/what-do-the-labels-mean
 [^6]: ESRB. Ratings guide. https://www.esrb.org/ratings-guide/
 
 [^8]: American Academy of Pediatrics (HealthyChildren.org). Where we stand: spanking. https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Where-We-Stand-Spanking.aspx
 
-[^9]: Cleveland Clinic. How to talk to your kids about tragedy (on being honest). https://health.clevelandclinic.org/how-to-talk-to-your-kids-about-tragedy/
+[^9]: Cleveland Clinic. How to talk to your kids about tragedy (sobre decir la verdad). https://health.clevelandclinic.org/how-to-talk-to-your-kids-about-tragedy/

@@ -120,6 +120,10 @@ Checked the diff (ea71fe2): the three optional fixes applied as written ("écran
 
 - Optional items taken: "بنابراین از ۵ سالگی به بعد" and "آکادمی اطفال آمریکا (AAP)" at the first mention. The diff touches nothing else. None.
 
+Editor es, follow-ups (2026-12-12), editor-es-B: translated quotes (AAP, French commission, Swedish agency, WHO, Rose review) turned into reported speech; AEP «no hay un tiempo seguro» kept (AEP's own Spanish, checked on plandigitalfamiliar.aeped.es); footnotes 4-5 "UK Government" → "Gobierno del Reino Unido".
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. All seven former quotes now reported speech with the same meaning and source: AAP "simples límites de tiempo de pantalla" and "son un gran punto de partida", France "moderado y controlado" and "una variable muy imperfecta", Sweden "regla orientativa", WHO "insuficientes", Rose "pruebas de muy baja calidad"; footnotes 4-5 "Gobierno del Reino Unido". Optional: footnote 8 still says "Government of Canada"; "Gobierno de Canadá" would match footnotes 4-5.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -130,7 +134,7 @@ Checked the diff (ea71fe2): the three optional fixes applied as written ("écran
 | Translator ar      | written |                  | translator-ar-2 | 2026-12-11 |
 | Language ar        | pass    | 3fef15091e2e4cfe | language-ar-1   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-2 | 2026-12-11 |
-| Language es        | pass    | 57b8e1df5d1a0909 | language-es-1   | 2026-12-11 |
+| Language es        | pass    | 444b34d247cd1343 | language-es-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
 | Language fr        | pass    | b1ed74032e140472 | language-fr-1   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |

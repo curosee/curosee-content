@@ -6,6 +6,8 @@ An article from before the program, corrected in December 2026. It is sensitive,
 
 Two safety checkers read it before the corrections, after each of two rounds of corrections, and then signed below. Part of the safety text is in a checker's own words; the other checker read it.
 
+Editor es, follow-ups (2026-12-12), editor-es-B: footnotes 2, 4, 5, 6: "Summary", "and", (UK), (US) written in Spanish.
+
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |

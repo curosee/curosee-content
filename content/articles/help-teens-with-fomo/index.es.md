@@ -73,7 +73,7 @@ Prueben estos cinco ajustes. La mayoría se cambian en pocos minutos:
 
 ¿Ayuda reducir? Un pequeño estudio con 143 universitarios encontró que limitar las redes sociales a unos 10 minutos por app al día durante tres semanas redujo la soledad y el bajo ánimo frente a un grupo que las usó como siempre.[^2] Tómalo como una pista y no como una prueba. Curiosamente, ambos grupos sintieron menos ansiedad y menos FOMO, quizá solo por prestar atención a su uso.
 
-Si tu hijo quiere un reto, nuestra [herramienta de reto detox](/tools/detox-challenge) ayuda a planificar un descanso corto juntos.
+Si tu hijo quiere un reto, nuestro [Reto familiar de descanso de pantallas](/tools/detox-challenge) ayuda a planificar un descanso corto juntos.
 
 ## ¿Cómo pueden los amigos acordar horarios de respuesta?
 
@@ -121,7 +121,7 @@ Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy y quéda
 3. Después, compartan una cosa que disfrutaron y otra que creían que echarían de menos y no fue así.
 4. Decidan juntos si lo convierten en un hábito semanal.
 
-Imprime nuestra [tarjeta de bolsillo para dejar pasar las ganas de mirar el móvil](/printables/urge-surfing). Déjala junto al cargador.
+Imprime nuestra tarjeta de bolsillo [Surfear las ganas](/printables/urge-surfing). Déjala junto al cargador.
 
 Este artículo es información general, no consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 

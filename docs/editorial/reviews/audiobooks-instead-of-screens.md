@@ -105,6 +105,10 @@ Optional:
 
 - None. sourceHash dfd0877fd355eda9, status machine, title 59 characters. The table (3 rows × 4 columns), the three tests, WHO 2026 (speakers, avoid headphones where possible, below ۶۰٪, parental loudness limit), the trial (314 children aged 8 to 10, eight weeks, twice a week, no gain on general vocabulary), AAP 2026, under 2, the UK review, 15 minutes, ages 3 to 8 and the four footnotes match. Choking: under 3, small parts, magnet or button battery, «فوراً کمک اورژانسی بگیرید»: complete. The two AAP quotes are given as reported speech, without quotation marks: fine under the translated-quotes rule.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: footnote 3 gloss "Q&A portal" in Spanish.
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -117,7 +121,7 @@ Optional:
 | Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
 | Language ar        | pass    | 75abcb2a12bbdc03 | language-ar-10   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |
-| Language es        | pass    | 53faf945a45875bb | language-es-12   | 2026-12-11 |
+| Language es        | pass    | 218de8c4afe2e3e8 | language-es-fA   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-11 | 2026-12-11 |
 | Language fa        | pass    | cbe2ec0b378a6d81 | language-fa-11   | 2026-12-11 |
 | Advisor            | pass    | d63624313a231fcb | advisor          | 2026-12-11 |

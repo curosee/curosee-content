@@ -128,6 +128,10 @@ Compared with `index.en.md`. Every number, rating, price, date, footnote (8) and
 
 - Language es, round 2b (language-es-8): pass. b5fdc4d changes only that sentence, now "Si un niño se vuelve agresivo de repente, puede que alguien le esté haciendo daño:", grammatical and as strong as the source.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: tool link text "Apps, juegos y series según la edad" (no vosotros forms found).
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
@@ -143,5 +147,5 @@ Compared with `index.en.md`. Every number, rating, price, date, footnote (8) and
 | Translator fa      | written              |                  | translator-fa-6 | 2026-12-11 |
 | Language fa        | pass                 | 3c0f392e130193d3 | language-fa-6   | 2026-12-11 |
 | Translator es      | written              |                  | translator-es-7 | 2026-12-11 |
-| Language es        | pass                 | 930e27f5026a3213 | language-es-8   | 2026-12-11 |
+| Language es        | pass                 | 8535374ccd7e9783 | language-es-fA  | 2026-12-12 |
 | Advisor            | pass                 | b0d504529d1c9d49 | advisor         | 2026-12-11 |

@@ -120,6 +120,10 @@ Compared with `index.en.md`, and Snapchat's names with its Spanish help pages an
 
 - None. Fixed as written: six footnotes now Persian («بدون تاریخ»، «خوانده‌شده در ۱۱ دسامبر ۲۰۲۶»، «۱۰ نوامبر ۲۰۲۶»), description 155 characters with «چه کسی می‌تواند اضافه‌اش کند», «اینکه کجا هستی، فقط به ما در خانه مربوط است.». Optional notes applied: «استریک‌ها», «اگر به من بگویی، برنامه را از تو نمی‌گیرم.» (still the no-loss promise). Latin share 4.5%. Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: translated Snapchat quote as plain text; pocket aid link text "Abrir la conversación".
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass. Snapchat's My AI description in reported speech keeps meaning and attribution.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -133,7 +137,7 @@ Compared with `index.en.md`, and Snapchat's names with its Spanish help pages an
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
 | Language fr        | pass    | 2d9144d7fa4259bf | language-fr-7   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |
-| Language es        | pass    | ec13c2a6912ed9f2 | language-es-8   | 2026-12-11 |
+| Language es        | pass    | 48ceac7bfe1b8471 | language-es-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-7 | 2026-12-11 |
 | Language fa        | pass    | 837574144eda39b5 | language-fa-7   | 2026-12-11 |
 | Advisor            | pass    | cf412c81baf69a9c | advisor         | 2026-12-11 |

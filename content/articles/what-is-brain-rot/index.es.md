@@ -17,7 +17,7 @@ Tu hijo de 12 años se ríe con un clip sin sentido: «Esto es puro brain rot».
 
 ## Una palabra del año, no un diagnóstico
 
-Oxford University Press eligió «brain rot» como su palabra del año 2024. Su definición: «el supuesto deterioro del estado mental o intelectual de una persona», atribuido al exceso de contenido trivial en internet. El uso de la palabra aumentó un 230 % entre 2023 y 2024. No es nueva: Henry David Thoreau escribió «brain-rot» en 1854, en *Walden*. Su vida reciente empezó en TikTok, entre la generación Z y la generación Alfa, los jóvenes adultos, adolescentes y niños de hoy, a menudo como broma sobre sí mismos.[^1]
+Oxford University Press eligió «brain rot» como su palabra del año 2024. La define como el supuesto deterioro del estado mental o intelectual de una persona, atribuido al exceso de contenido trivial en internet. El uso de la palabra aumentó un 230 % entre 2023 y 2024. No es nueva: Henry David Thoreau escribió «brain-rot» en 1854, en *Walden*. Su vida reciente empezó en TikTok, entre la generación Z y la generación Alfa, los jóvenes adultos, adolescentes y niños de hoy, a menudo como broma sobre sí mismos.[^1]
 
 Fíjate en la palabra «supuesto». Brain rot nombra una preocupación, no una afección, así que detrás de una lista de síntomas o de una cura en internet no hay ninguna enfermedad. Por eso, cuando tu hijo diga que un clip es brain rot, tómalo primero como la broma que suele ser.
 

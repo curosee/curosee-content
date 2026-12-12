@@ -56,7 +56,7 @@ Una niña tiene bastante con diez horas, y su hermano necesita doce. Observa el 
 
 A partir de la pubertad, el reloj interno puede retrasarse hasta dos horas,[^5] así que dejaríamos que un adolescente eligiera qué extremo mover primero.
 
-Escribe el resultado en nuestra [tabla de la hora de dormir en blanco](/print/bedtime-chart-blank). Si una tableta se interpone, lee [pantallas antes de dormir](/articles/screen-time-before-bed), o deja que nuestra [prueba de sueño y pantallas](/tools/sleep-risk-calculator) revise las noches en tu casa.
+Escribe el resultado en nuestra [tabla de rutina para dormir (en blanco)](/print/bedtime-chart-blank). Si una tableta se interpone, lee [pantallas antes de dormir](/articles/screen-time-before-bed), o deja que nuestra prueba [Sueño y pantallas](/tools/sleep-risk-calculator) revise las noches en tu casa.
 
 ## Si en tu casa se cena a las nueve
 
