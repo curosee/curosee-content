@@ -120,6 +120,8 @@ Checked the diff (ea71fe2): the three optional fixes applied as written ("écran
 
 - Optional items taken: "بنابراین از ۵ سالگی به بعد" and "آکادمی اطفال آمریکا (AAP)" at the first mention. The diff touches nothing else. None.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: quoted guidance terms marked as our translation (line under the table, «(ترجمتنا)» for the AAP quote); footnote 6 page note in Arabic.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
