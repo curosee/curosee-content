@@ -124,6 +124,8 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: quoted guidance terms marked as
 
 Language ar, follow-ups (2026-12-12), language-ar-fB: add " (ترجمتنا)" after the closing quote of "غير كافية" (WHO, line 49), "أدلة منخفضة الجودة جدًا" (review authors, line 51) and "متغيّر غير دقيق إلى حدّ بعيد" (French commission, line 53): translated quotes outside the table, which the new note under the table does not cover.
 
+Language ar, follow-ups round 2 (2026-12-12), language-ar-fB: pass: the three markers added as asked (5110c1a); nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -132,7 +134,7 @@ Language ar, follow-ups (2026-12-12), language-ar-fB: add " (ترجمتنا)" af
 | Sources            | pass    | 15ca7c4d485b6e63 | sources-df      | 2026-12-11 |
 | Quality and safety | pass    | 15ca7c4d485b6e63 | safety-df       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-2 | 2026-12-11 |
-| Language ar        | fail    | 1689bca307ca9e83 | language-ar-fB  | 2026-12-12 |
+| Language ar        | pass    | c67d39cdd30604a7 | language-ar-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-2 | 2026-12-11 |
 | Language es        | pass    | 57b8e1df5d1a0909 | language-es-1   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |

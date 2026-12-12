@@ -100,6 +100,8 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: UNICEF quote marked «(ترجم
 
 Language ar, follow-ups (2026-12-12), language-ar-fB: pass (optional: «واقعية." (ترجمتنا)[^1]» → «واقعية" (ترجمتنا).[^1]», as elsewhere).
 
+Language ar, follow-ups round 2 (2026-12-12), language-ar-fB: pass: optional punctuation applied (5b6cc0b); nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -109,7 +111,7 @@ Language ar, follow-ups (2026-12-12), language-ar-fB: pass (optional: «واقع
 | Quality and safety | pass    | 8d37e28b63b2c5f8 | safety-ce       | 2026-12-11 |
 | Second safety      | pass    | 8d37e28b63b2c5f8 | safety2-a       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
-| Language ar        | pass    | 98351983bd867bf1 | language-ar-fB  | 2026-12-12 |
+| Language ar        | pass    | a7f818aca18ce909 | language-ar-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-6 | 2026-12-11 |
 | Language es        | pass    | 5f4185df516c1020 | language-es-6   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
