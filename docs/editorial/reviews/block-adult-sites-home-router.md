@@ -123,6 +123,8 @@ Optional:
 
 - The DNS addresses are in backticks, the source has plain text. Harmless (keeps them left-to-right); keep.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote dates and "For example" in Persian.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
