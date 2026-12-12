@@ -13,7 +13,7 @@ imageAlt: Dos manos sostienen un mando de videojuegos frente a la pantalla de un
 imageCredit: Glenn Carstens Peters / Unsplash
 faq:
   - q: ¿Fortnite es adecuado para un niño de 9 años?
-    a: "La calificación aconseja esperar. En Europa, el modo principal Fortnite Battle Royale tiene calificación PEGI 12 por violencia, y el contenido creado por jugadores lleva la etiqueta \"se recomienda supervisión parental\". También puede arrastrar a los niños a compras dentro del juego y a chatear con desconocidos. Si aun así dices que sí, jueguen primero juntos, desactiva o limita el chat de voz y pon límites de gasto."
+    a: "La calificación aconseja esperar. En Europa, el modo principal Fortnite Battle Royale tiene calificación PEGI 12 por violencia, y el contenido creado por jugadores lleva la etiqueta \"Supervisión parental recomendada\". También puede arrastrar a los niños a compras dentro del juego y a chatear con desconocidos. Si aun así dices que sí, jueguen primero juntos, desactiva o limita el chat de voz y pon límites de gasto."
   - q: ¿Debo prohibir los juegos de disparos?
     a: No es necesario. Una prohibición puede llevar el juego a casa de amigos, donde tú no decides. Usa la calificación por edad como guía, juega tú al juego y observa cómo se comporta tu hijo después. Si parece alterado, asustado o brusco, prueba otro juego o partidas más cortas, y hablen de lo que vio. Los mayores pueden ayudar a decidir las normas.
   - q: ¿Cuenta la violencia de los dibujos animados?
