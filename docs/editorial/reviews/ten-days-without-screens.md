@@ -134,6 +134,8 @@ None.
 
 Editor fr, round 2 (2026-12-12), editor-fr-r2: the child's words (« Parfois, je ne savais pas quoi faire. », verbatim from the SPF PDF, p. 34) and « le disait à sa façon » already match "said something similar", so the wording is unchanged; the marker on that line is now [^2] and footnote 2 (the PDF, p. 34) is added as in en; footnote 1 unchanged; sourceHash refreshed.
 
+Editor ar, round 2 (2026-12-12), editor-ar-r2: "الشيء نفسه" to "كلامًا مشابهًا" (source: "something similar"), marker [^1] to [^2]; new footnote 2 (SPF PDF, "ص 34"); sourceHash refreshed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
