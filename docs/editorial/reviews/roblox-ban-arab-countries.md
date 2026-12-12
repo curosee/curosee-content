@@ -185,6 +185,8 @@ Editor fr, round 2 (2026-12-12), editor-fr-r2: offline step 2 « pas seulement c
 
 Editor es, round 2 (2026-12-12), editor-es-r2: offline step 2 already said the safe thing ("no a los que solo conoce por el juego", not people the child knows only from the game), so no text change; sourceHash refreshed to the 9237d7fd ar source.
 
+Editor fa, round 2 (2026-12-12), editor-fa-r2: offline step 2 already says the safe thing («نه کسانی را که فقط از بازی می‌شناسد»: "فقط" sits inside the relative clause, so it reads "not people the child knows only from the game", not "not only"); wording unchanged, sourceHash refreshed only.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
