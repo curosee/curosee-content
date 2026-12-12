@@ -94,6 +94,8 @@ Pass. New title "Tabla de rutina para dormir: imprímela y haz que funcione" (57
 
 - None. Only the two optional sentences changed («بگذارید از این به بعد جدول جواب چانه‌زدن‌ها را بدهد», «شبی که دیر شده و همه خسته‌اند»); meaning and order kept, nothing else touched, sourceHash a261e4e474fd8d72 unchanged.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = title «جدول روال خواب (خالی)»; chart line quoted as in the UI, «قصه‌ی شب محبوب ما در این هفته»; footnote years and dates in Persian.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |

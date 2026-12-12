@@ -13,7 +13,7 @@ translation:
 draft: false
 ---
 
-ساعت ۷:۵۰ شب است و سومین «فقط یک لیوان آب دیگر» از راه می‌رسد. [جدول خالی روال خواب](/print/bedtime-chart-blank) ما را چاپ کنید و بگذارید از این به بعد جدول جواب چانه‌زدن‌ها را بدهد. شش مرحلهٔ تصویری، هر شب به همان ترتیب، و برای هر کدام یک خانه برای تیک زدن. فرزندتان روی جدول جلو می‌رود و شما فقط با انگشت نشان می‌دهید.
+ساعت ۷:۵۰ شب است و سومین «فقط یک لیوان آب دیگر» از راه می‌رسد. [جدول روال خواب (خالی)](/print/bedtime-chart-blank) را چاپ کنید و بگذارید از این به بعد جدول جواب چانه‌زدن‌ها را بدهد. شش مرحلهٔ تصویری، هر شب به همان ترتیب، و برای هر کدام یک خانه برای تیک زدن. فرزندتان روی جدول جلو می‌رود و شما فقط با انگشت نشان می‌دهید.
 
 ## روی صفحه چه هست
 
@@ -44,7 +44,7 @@ draft: false
 
 1. فرزندتان برای هر شب هفته یک کتاب انتخاب می‌کند و در سبد می‌گذارد.
 2. هر شب، «وقت قصه» یعنی کتاب بعدی.
-3. جمعهٔ بعد، فرزندتان قصهٔ محبوبش را روی خط «قصهٔ محبوب» جدول می‌نویسد یا نقاشی می‌کند.
+3. جمعهٔ بعد، فرزندتان قصهٔ محبوبش را روی خط «قصه‌ی شب محبوب ما در این هفته» جدول می‌نویسد یا نقاشی می‌کند.
 
 ## چه زمانی کمک بگیریم
 
@@ -52,14 +52,14 @@ draft: false
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: NHS (2023). Sleep and young children. https://www.nhs.uk/baby/health/sleep-and-young-children/
+[^1]: NHS (۲۰۲۳). Sleep and young children. https://www.nhs.uk/baby/health/sleep-and-young-children/
 
-[^2]: Mindell JA, Li AM, Sadeh A, Kwon R, Goh DY (2015). Bedtime routines for young children: a dose-dependent association with sleep outcomes. *Sleep*, 38(5), 717-722. https://doi.org/10.5665/sleep.4662
+[^2]: Mindell JA, Li AM, Sadeh A, Kwon R, Goh DY (۲۰۱۵). Bedtime routines for young children: a dose-dependent association with sleep outcomes. *Sleep*, 38(5), 717-722. https://doi.org/10.5665/sleep.4662
 
-[^3]: American Academy of Sleep Medicine (2015). Study shows that children sleep better when they have a nightly bedtime routine. https://aasm.org/study-shows-that-children-sleep-better-when-they-have-a-nightly-bedtime-routine/
+[^3]: American Academy of Sleep Medicine (۲۰۱۵). Study shows that children sleep better when they have a nightly bedtime routine. https://aasm.org/study-shows-that-children-sleep-better-when-they-have-a-nightly-bedtime-routine/
 
-[^4]: Caisse d'allocations familiales (2025). Comment instaurer une routine du soir pour un coucher serein ? https://caf.fr/allocataires/vies-de-famille/articles/comment-instaurer-une-routine-du-soir-pour-un-coucher-serein
+[^4]: Caisse d'allocations familiales (۲۰۲۵). Comment instaurer une routine du soir pour un coucher serein ? https://caf.fr/allocataires/vies-de-famille/articles/comment-instaurer-une-routine-du-soir-pour-un-coucher-serein
 
 [^5]: The Royal Children's Hospital Melbourne. Obstructive sleep apnoea (OSA). https://www.rch.org.au/kidsinfo/fact_sheets/childhood_obstructive_sleep_apnoea_osa/
 
-[^6]: NHS (2025). Night terrors and nightmares. https://www.nhs.uk/conditions/night-terrors/
+[^6]: NHS (۲۰۲۵). Night terrors and nightmares. https://www.nhs.uk/conditions/night-terrors/
