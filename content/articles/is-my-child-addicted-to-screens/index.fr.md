@@ -86,13 +86,13 @@ Parlez-en ouvertement. Un enfant peut être soulagé d'apprendre que l'attractio
 
 ## Que puis-je faire cette semaine ?
 
-1. **Parlez-en à un moment calme.** Demandez ce qu'il aime dans ce jeu ou cette appli et ce que cela lui apporte. Écoutez avant de proposer des changements. Ne dites pas à votre enfant qu'il est accro : parlez plutôt du sommeil, de l'école ou des amis. Notre cours [Words That Open Doors](/courses/words-that-open-doors) donne des pistes pour en parler sans dispute.
+1. **Parlez-en à un moment calme.** Demandez ce qu'il aime dans ce jeu ou cette appli et ce que cela lui apporte. Écoutez avant de proposer des changements. Ne dites pas à votre enfant qu'il est accro : parlez plutôt du sommeil, de l'école ou des amis. Notre cours [Des mots qui ouvrent des portes](/courses/words-that-open-doors) donne des pistes pour en parler sans dispute.
 2. **Fixez ensemble quelques limites claires.** Commencez par les nuits et les repas : les appareils se rechargent hors de la chambre, et les repas se passent sans écran.[^4]
 3. **Ajoutez, ne faites pas que retirer.** Prévoyez du temps hors écran que votre enfant aime vraiment, avec vous ou avec des amis.
-4. **Essayez un petit défi.** Notre [défi pause écrans](/tools/detox-challenge) transforme quelques jours de changement en jeu pour toute la famille.
+4. **Essayez un petit défi.** Notre [Défi pause écrans en famille](/tools/detox-challenge) transforme quelques jours de changement en jeu pour toute la famille.
 5. **Regardez vos propres habitudes.** Les enfants imitent ce que nous faisons plus que ce que nous disons.
 
-Si le jeu vidéo est le principal sujet, notre [guide sur le jeu vidéo et l'équilibre avec les écrans](/articles/when-gaming-becomes-a-problem) va plus loin. Pour les parents d'adolescents qui semblent perdus dans les écrans, le cours [Someone I Love Is Lost in Screens](/courses/someone-i-love-lost-in-screens) propose un accompagnement pas à pas.
+Si le jeu vidéo est le principal sujet, notre [guide sur le jeu vidéo et l'équilibre avec les écrans](/articles/when-gaming-becomes-a-problem) va plus loin. Pour les parents d'adolescents qui semblent perdus dans les écrans, le cours [Quelqu'un que j'aime est perdu dans les écrans](/courses/someone-i-love-lost-in-screens) propose un accompagnement pas à pas.
 
 ## Quand demander de l'aide
 
@@ -123,18 +123,18 @@ Parlez-en à votre médecin traitant, au pédiatre de votre enfant ou à un psyc
 3. Ensuite, demandez : « Qu'est-ce qui t'a plu le plus ? » Sans sermon.
 4. Si ça s'est bien passé, prévoyez la suivante ensemble.
 
-Fiche à imprimer : avec notre [tableau à gommettes de 7 jours](/print/sticker-chart-7), votre enfant peut cocher chaque heure sans écran. Une feuille avec des cases dessinées à la main fait très bien l'affaire dès ce soir.
+Fiche à imprimer : avec notre [Tableau d'autocollants : 7 jours](/print/sticker-chart-7), votre enfant peut cocher chaque heure sans écran. Une feuille avec des cases dessinées à la main fait très bien l'affaire dès ce soir.
 
 Cet article donne des informations générales et ne remplace pas un avis médical. Si vous vous inquiétez pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
-[^1]: World Health Organization (2020). Addictive behaviours: Gaming disorder (questions and answers). https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder
+[^1]: World Health Organization (2020). Addictive behaviours: Gaming disorder (questions-réponses). https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder
 [^2]: Stevens MW, Dorstyn D, Delfabbro PH, King DL (2021). Global prevalence of gaming disorder: A systematic review and meta-analysis. *Australian & New Zealand Journal of Psychiatry*, 55(6), 553-568. https://doi.org/10.1177/0004867420962851
 [^3]: Vasconcellos RP, et al. (2025). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
 [^4]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
 [^5]: Cleveland Clinic. Child Abuse. https://my.clevelandclinic.org/health/articles/4018-child-abuse
 [^6]: UNICEF Parenting. What is sextortion? https://www.unicef.org/parenting/child-care/digital-parenting/what-is-sextortion
-[^7]: National Institute of Mental Health (US). 5 Action Steps to Help Someone Having Thoughts of Suicide. https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide
-[^8]: National Health Service (UK). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ and Poisoning. https://www.nhs.uk/conditions/poisoning/
-[^9]: Kids Helpline (Australia). Responding to disclosures of child abuse. https://kidshelpline.com.au/parents/issues/responding-disclosures-child-abuse
+[^7]: National Institute of Mental Health (États-Unis). 5 Action Steps to Help Someone Having Thoughts of Suicide. https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide
+[^8]: National Health Service (Royaume-Uni). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ et Poisoning. https://www.nhs.uk/conditions/poisoning/
+[^9]: Kids Helpline (Australie). Responding to disclosures of child abuse. https://kidshelpline.com.au/parents/issues/responding-disclosures-child-abuse
 [^10]: National Center for Missing & Exploited Children (NCMEC). Sextortion. https://www.missingkids.org/theissues/sextortion
 [^11]: UK Government. Sharing nudes and semi-nudes: how to respond to an incident. https://www.gov.uk/government/publications/sharing-nudes-and-semi-nudes-advice-for-education-settings-working-with-children-and-young-people/sharing-nudes-and-semi-nudes-how-to-respond-to-an-incident-overview
