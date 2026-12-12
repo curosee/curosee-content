@@ -77,14 +77,32 @@ Writer's notes for the checkers: the course lesson is said to need sign-in ("you
 - Sources, round 2 (sources-i, 2026-12-11): all three Report Remove / Take It Down replacements applied as worded. The new step 6 sentence, "The one exception is Report Remove (below): your child sends it straight to the Internet Watch Foundation (IWF) through Childline, and you never handle it.", matches the IWF's Report Remove page ("young people under 18 in the UK to confidentially report sexual images and videos of themselves", through a Childline account) and its 2024 report (children submit the images, "the IWF assesses the reported content"). "You never handle it" is advice, not a claim. Cuts ("Write down how much, when, and to which account.", "The steps differ.") take out nothing that was sourced; payment details are still in step 6 with the NCA footnote. The other changes are safety and wording, not claims. Footnotes 1-7 all used and defined. 912 words. Pass.
 - Second safety (safety2-a), round 1: read three ways (the parent at midnight, the 15-year-old, the blackmailer who may be an ex) and against the checklist. Nothing found. Stay, "none of this is your fault", how are you feeling, then "Are you thinking about killing yourself?" with help today, and only then no payment and nothing sent; the phone stays with the child, looked at together, no picture opened; the picture sentence word for word. The Report Remove exception is safe: it comes after the rule, the child sends their own picture to the IWF and the parent never handles it, and "Never download the picture, or ask anyone to send it" closes the gap. Block, don't delete, and for someone known not yet, police or child protection first, don't confront, keep the child away without warning the person; telling unsafe (honour, a same-sex picture, the person at home) names a doctor, teacher, service or helpline. "There is a way out" is followed at once by what to do. Pass.
 
+### Language es (language-es-7, round 1)
+
+Fail, on the footnotes only. Safety compared sentence by sentence, in order: «Nada de esto es culpa tuya», «¿Cómo te sientes ahora mismo? ¿Estás pensando en suicidarte?», busca ayuda hoy y quédate con él, then and only then deja de pagar / no envíes nada más / no respondas, no negocies; si ya se enviaron dinero o imágenes, no pagar nada más; the phone stays with the child, looked at together, «no abras ninguna imagen»; the picture sentence complete (captura, copiar, reenviar, enseñar al colegio, real o hecha con IA, ni siquiera para denunciarla; guardarla o enviarla es ilegal) with the Report Remove exception and «tú nunca la tocas»; table: a stranger blocked only after the details are written down, bloquea, no borres; someone known «Todavía no», police or child protection first, «No te enfrentes a esa persona ni a su familia», keep the child away «sin ponerla sobre aviso»; «Nunca descargues la imagen, ni le pidas a nadie que te la envíe»; the unsafe-to-tell line names a doctor, a teacher, a child-protection service and Find A Helpline. Both help-wording sentences word for word. Facts: 15 años, 18, every org (NCA, NCMEC, IWF, Childline), five table rows, every link and footnote 1-7 in place; course title «Criar a los hijos en un mundo digital». Anchor `#cuándo-pedir-ayuda` is the github-slugger id of «## Cuándo pedir ayuda» (checked with github-slugger, same NFC bytes). Frontmatter: sourceHash 53569c0897a402d2 = source, also on origin/main; status machine; title 54 characters, description 146. Language: natural, neutral Spanish, tú to the parent, ¿ ¡ « » right.
+
+- Footnotes: the reader-visible parts are left in English, unlike the other es translations on this branch and on origin/main («consultado el ...»). Titles stay in English; translate the rest:
+  - [^1], [^5], [^6], [^7]: "(opened 11 December 2026)" → "(consultado el 11 de diciembre de 2026)".
+  - [^2]: "ما هو الابتزاز الجنسي (What is sextortion?), with Michael Seto, University of Ottawa (Arabic; opened 11 December 2026)." → "ما هو الابتزاز الجنسي (¿Qué es la sextorsión?), con Michael Seto, Universidad de Ottawa (en árabe; consultado el 11 de diciembre de 2026)."
+  - [^3]: "UK National Crime Agency. Sextortion (financially motivated sexual extortion) (opened 11 December 2026)." → "Agencia Nacional contra el Crimen del Reino Unido (NCA). Sextortion (financially motivated sexual extortion) (consultado el 11 de diciembre de 2026)."
+  - [^4]: "CEOP Education (UK National Crime Agency). ... (opened 11 December 2026)." → "CEOP Education (Agencia Nacional contra el Crimen del Reino Unido). ... (consultado el 11 de diciembre de 2026)."
+- Deadline: "si tu hijo no paga antes de mañana" (it is already past midnight, so "antes de mañana" reads as "before tomorrow", which has already begun). Source "by morning": "si tu hijo no paga antes de que amanezca".
+- Optional: "Siéntense juntos y díselo en voz alta" mixes ustedes and tú in one line; "Siéntate con tu hijo y díselo en voz alta" keeps tú throughout.
+
+### Language es (language-es-7, round 2)
+
+Pass. Diff 3760103 checked: «antes de que amanezca» fixed; step 1 now «Siéntate con tu hijo y díselo en voz alta»; footnotes 1-7: Footnotes now in Spanish as asked (consultado el 11 de diciembre de 2026, Spanish dates and bodies); titles still in English, links unchanged. Anchor `#cuándo-pedir-ayuda` still matches the heading. No safety sentence touched.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             |         | 877a77335b384505 | writer-5i | 2026-12-11 |
-| Sources            | pass    | 877a77335b384505 | sources-i | 2026-12-11 |
-| Quality and safety | pass    | 877a77335b384505 | safety-i  | 2026-12-11 |
-| Second safety      | pass    | 877a77335b384505 | safety2-a | 2026-12-11 |
-| Translator ar      |         |                  |           |            |
-| Language ar        | pending |                  |           |            |
-| Advisor            | pass    | 877a77335b384505 | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             |         | 877a77335b384505 | writer-5i       | 2026-12-11 |
+| Sources            | pass    | 877a77335b384505 | sources-i       | 2026-12-11 |
+| Quality and safety | pass    | 877a77335b384505 | safety-i        | 2026-12-11 |
+| Second safety      | pass    | 877a77335b384505 | safety2-a       | 2026-12-11 |
+| Translator ar      |         |                  |                 |            |
+| Language ar        | pending |                  |                 |            |
+| Translator es      | written |                  | translator-es-8 | 2026-12-11 |
+| Language es        | pass    | d0cdac5bef503e17 | language-es-7   | 2026-12-11 |
+| Advisor            | pass    | 877a77335b384505 | advisor         | 2026-12-11 |

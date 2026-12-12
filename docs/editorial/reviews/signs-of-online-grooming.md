@@ -74,12 +74,34 @@ Second safety (safety2-f), follow-up: only the next-steps link changed; /article
 
 Sources, follow-up (sources-f, 2026-12-11, Text 3063ef44568489a2): only change: the "next steps" link now goes to /articles/child-blackmailed-online (published), which covers threats and pictures step by step. No claim or footnote changed. Pass.
 
+### Language es (language-es-7, round 1)
+
+Fail. The English source changed on origin/main (4c7b789): the blackmail bullet's link now reads "[when someone threatens to share pictures of your child](/articles/child-blackmailed-online)". This translation follows the old source.
+
+- Link (must fix): "Los siguientes pasos: [cuando amenazan a tu hijo en internet](/articles/child-cyberbullied-what-to-do)." → "Los siguientes pasos: [cuando alguien amenaza con difundir imágenes de tu hijo](/articles/child-blackmailed-online)."
+- sourceHash (must fix): 5f2b99801156e9cd is the old source. origin/main's source hash is 9ad040934394fd15 (its en Text is 3063ef44568489a2). Update the en source from origin/main in the worktree first, so `npm run content:hash` prints it.
+- Footnotes: reader-visible parts left in English (titles stay English):
+  - [^1]: "CEOP Education (UK National Crime Agency). Online grooming (opened 11 December 2026)." → "CEOP Education (Agencia Nacional contra el Crimen del Reino Unido). Online grooming (consultado el 11 de diciembre de 2026)."
+  - [^2]: "INHOPE (3 January 2023)." → "INHOPE (3 de enero de 2023)."
+  - [^3]: "(opened 11 December 2026)" → "(consultado el 11 de diciembre de 2026)".
+  - [^4]: "UNICEF Innocenti, ECPAT and INTERPOL (2022)." → "UNICEF Innocenti, ECPAT e INTERPOL (2022)."
+
+Otherwise right. Safety compared in order: one sign proves nothing; promise first that they won't be in trouble or lose the phone, never their fault; look together, child holding the phone, «No abras imágenes», the picture sentence complete (captura, copiar, reenviar, enseñar al colegio, real o hecha con IA, ni siquiera para denunciarla), write down names, usernames and dates instead; no spy apps; «Acude hoy a la policía o a un servicio de protección de la infancia», «Nunca le escribas a esa persona, ni la avises, ni te enfrentes a ella», even a coach, teacher, relative or family friend; a stranger blocked, nothing deleted; someone known not blocked until the police or child protection are asked; «Esto no es culpa tuya», how are you coping, «¿Estás pensando en suicidarte?», busca ayuda hoy y quédate con él, then no paying or sending; family/home or honour → a doctor, a child-protection service or Find A Helpline, «no confíes solo en los familiares, la policía o el colegio»; an angry child: stop for tonight unless someone asked for pictures or a meeting, then act anyway; never punish for using the code word. Help wording word for word. Facts: 11 and 14 años, 512.980, 2025, 27 %, unos 11.000, 12 a 17, 11 países, menos 2, módulo 2, course title «Criar a los hijos en un mundo digital», five table rows. Title 55, description 152, status machine. Language natural; ¿ « » right.
+
+- Optional: "el 27 % los hizo un niño captado" → "el 27 % los grabó un niño captado" (matches "se grabaron" in the next sentence).
+
+### Language es (language-es-7, round 2)
+
+Pass. Diff d129db3 checked: the blackmail bullet now links «[cuando alguien amenaza con difundir imágenes de tu hijo](/articles/child-blackmailed-online)», matching origin/main's en (en in the branch now equals origin/main; internal links match in order); sourceHash 9ad040934394fd15 = origin/main's source hash; footnotes 1-4 fixed (Footnotes now in Spanish as asked (consultado el 11 de diciembre de 2026, Spanish dates and bodies); titles still in English, links unchanged.); «los grabó» taken. No safety sentence touched.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             |         | 3063ef44568489a2 | writer-5i | 2026-12-11 |
-| Sources            | pass    | 3063ef44568489a2 | sources-f | 2026-12-11 |
-| Quality and safety | pass    | 3063ef44568489a2 | safety-f  | 2026-12-11 |
-| Second safety      | pass    | 3063ef44568489a2 | safety2-f | 2026-12-11 |
-| Advisor            | pass    | 3063ef44568489a2 | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             |         | 3063ef44568489a2 | writer-5i       | 2026-12-11 |
+| Sources            | pass    | 3063ef44568489a2 | sources-f       | 2026-12-11 |
+| Quality and safety | pass    | 3063ef44568489a2 | safety-f        | 2026-12-11 |
+| Second safety      | pass    | 3063ef44568489a2 | safety2-f       | 2026-12-11 |
+| Translator es      | written |                  | translator-es-8 | 2026-12-11 |
+| Language es        | pass    | 05c95425313eab17 | language-es-7   | 2026-12-11 |
+| Advisor            | pass    | 3063ef44568489a2 | advisor         | 2026-12-11 |
