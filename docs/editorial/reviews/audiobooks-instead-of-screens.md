@@ -109,6 +109,10 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: optional polish applied (title 
 
 Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Optional notes applied (title « à la place des écrans ? », 59 characters; heading; « quelques données »); footnotes 1 and 3 page-type notes in French.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: footnote 3 gloss "Q&A portal" in Spanish.
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -121,7 +125,7 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Optional notes appli
 | Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
 | Language ar        | pass    | 75abcb2a12bbdc03 | language-ar-10   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |
-| Language es        | pass    | 53faf945a45875bb | language-es-12   | 2026-12-11 |
+| Language es        | pass    | 218de8c4afe2e3e8 | language-es-fA   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-11 | 2026-12-11 |
 | Language fa        | pass    | cbe2ec0b378a6d81 | language-fa-11   | 2026-12-11 |
 | Advisor            | pass    | d63624313a231fcb | advisor          | 2026-12-11 |

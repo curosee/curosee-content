@@ -61,6 +61,6 @@ Cuando termine el cuento, las [Tarjetas de actividades sin pantallas: todos junt
 
 [^2]: Olson HA, Ozernov-Palchik O, Arechiga XM, Gabrieli JDE (2026). Remote text-supplemented audiobook intervention supports children's explicit and incidental vocabulary learning. _Developmental Science_, 29(3), e70159. https://doi.org/10.1111/desc.70159
 
-[^3]: American Academy of Pediatrics, Center of Excellence on Social Media and Youth Mental Health (actualizado el 21 de abril de 2026). Audiobooks, audio players and child development. Q&A portal. https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/audiobooks-audio-players-and-child-development/
+[^3]: American Academy of Pediatrics, Center of Excellence on Social Media and Youth Mental Health (actualizado el 21 de abril de 2026). Audiobooks, audio players and child development. Portal de preguntas y respuestas. https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/audiobooks-audio-players-and-child-development/
 
 [^4]: National Literacy Trust (2020, actualizado en 2021). Audiobooks and literacy: a rapid review of the literature. https://literacytrust.org.uk/research-services/research-reports/audiobooks-and-literacy-rapid-review-literature

@@ -98,6 +98,10 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Tablea
 
 Language fr, follow-ups (2026-12-12), language-fr-fB: pass
 
+Editor es, follow-ups (2026-12-12), editor-es-B: study wording «como premio o castigo» (translated) no longer in quotation marks.
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. "como premio o castigo" now without quotation marks, same meaning; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -108,7 +112,7 @@ Language fr, follow-ups (2026-12-12), language-fr-fB: pass
 | Translator ar      | written |                  | translator-ar-2 | 2026-12-11 |
 | Language ar        | pass    | 596b2ccb12ba05b0 | language-ar-1   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-2 | 2026-12-11 |
-| Language es        | pass    | b3f0271f96006a29 | language-es-1   | 2026-12-11 |
+| Language es        | pass    | 037d234ebe3297c3 | language-es-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
 | Language fr        | pass    | a0d93024905c937a | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |

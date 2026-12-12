@@ -29,7 +29,7 @@ Esta es la descripción que hace Snapchat de su propia app, revisada el 11 de di
 | Encontrar amigos (antes Añadido fácil) | Sugiere personas para añadir | Configuración, «Quién puede verme en Encontrar amigos»: desactívalo (puede tardar 72 horas)[^2] | «Añade a gente que conoces en persona». |
 | Mensajes que desaparecen | Los Snaps desaparecen una vez vistos | Ninguno: cualquiera puede hacer una captura de pantalla o grabar la pantalla con otro móvil[^3] | «Cuando envías una foto, ya no depende de ti». |
 | Rachas | Cuentan los días seguidos en que los dos se envían un Snap con foto o vídeo[^4] | Ninguno | «Que se acabe una racha no acaba con una amistad». |
-| My AI | Un chatbot cuyas respuestas, según Snapchat, pueden incluir «contenido sesgado, incorrecto, perjudicial o engañoso»[^5] | Un padre o una madre puede desactivarlo en el Centro de Familia[^1] | «Parece un amigo. No es una persona». |
+| My AI | Un chatbot cuyas respuestas, según Snapchat, pueden incluir contenido sesgado, incorrecto, perjudicial o engañoso[^5] | Un padre o una madre puede desactivarlo en el Centro de Familia[^1] | «Parece un amigo. No es una persona». |
 
 Desde noviembre de 2026, las sugerencias de amistad están desactivadas por defecto para los menores de 18 años solo en el Reino Unido, tras la presión del regulador Ofcom.[^6] En los demás países, tienes que cambiar el ajuste a mano. Si tu hijo le dice a My AI que está decaído, ese es un momento para una persona. Sobre las rachas y la presión por mantenerlas: [el FOMO y la presión de estar siempre conectado](/articles/help-teens-with-fomo).
 
@@ -51,7 +51,7 @@ Si alguna vez encuentras en el móvil una imagen sexual de un niño, primero qu�
 2. Juntos, marquen adónde puede ir solo y adónde solo acompañado.
 3. Añadan los adultos a cuya puerta podría llamar si algo saliera mal: un vecino, un tendero, el padre o la madre de un amigo.
 
-Después, escriban el acuerdo sobre Snapchat en su [plan familiar de medios](/tools/media-plan). Para preguntar por la app dentro de un mes sin que parezca un control, usa nuestras [tarjetas con ideas para iniciar una conversación](/printables/conversation-starters).
+Después, escriban el acuerdo sobre Snapchat en su [plan familiar de medios](/tools/media-plan). Para preguntar por la app dentro de un mes sin que parezca un control, usa nuestras tarjetas [Abrir la conversación](/printables/conversation-starters).
 
 ## Cuándo pedir ayuda
 

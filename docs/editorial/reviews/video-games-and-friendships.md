@@ -8,10 +8,14 @@ Two safety checkers read it before the corrections, after each of two rounds of 
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: Granic et al. wording now reported speech (rule 7); tool link text = « Applis, jeux et programmes adaptés à son âge »; footnote dates, 'consulté le' and glosses in French.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: /tools/content-recommender link text = tool title «تطبيقات وألعاب وبرامج مناسبة للعمر»; footnotes 3-4 glosses and joiner in Arabic.
+
+Editor es, follow-ups (2026-12-12), editor-es-B: Granic quote (translated) no longer in quotation marks; tool link text "Apps, juegos y series según la edad"; footnotes 3-4: CEOP gloss, "and" and the English gloss written in Spanish.
+
 ## Verdicts
 
-| Check | Verdict | Text | By | Date |
-| --- | --- | --- | --- | --- |
-| Quality and safety | pass | 13bef2b0da6dd736 | safety-3 | 2026-12-11 |
-| Second safety | pass | 13bef2b0da6dd736 | safety-4 | 2026-12-11 |
-| Advisor | pass | 13bef2b0da6dd736 | advisor | 2026-12-11 |
+| Check              | Verdict | Text             | By       | Date       |
+| ------------------ | ------- | ---------------- | -------- | ---------- |
+| Quality and safety | pass    | 13bef2b0da6dd736 | safety-3 | 2026-12-11 |
+| Second safety      | pass    | 13bef2b0da6dd736 | safety-4 | 2026-12-11 |
+| Advisor            | pass    | 13bef2b0da6dd736 | advisor  | 2026-12-11 |

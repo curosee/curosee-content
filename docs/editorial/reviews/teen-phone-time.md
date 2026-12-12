@@ -117,6 +117,10 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: course link text = « Élever d
 
 Language fr, follow-ups (2026-12-12), language-fr-fB: pass
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: footnote 1 page note in Arabic.
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -128,7 +132,7 @@ Language fr, follow-ups (2026-12-12), language-fr-fB: pass
 | Translator fr      | written |                  | translator-polish | 2026-12-11 |
 | Language fr        | pass    | 0e8d0703b3350be9 | language-fr-fB    | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-2   | 2026-12-11 |
-| Language ar        | pass    | 742e1345d2dd1177 | language-ar-1     | 2026-12-11 |
+| Language ar        | pass    | 231538551b1243f0 | language-ar-fB    | 2026-12-12 |
 | Translator es      | written |                  | translator-es-2   | 2026-12-11 |
 | Language es        | pass    | 222562d0a98af48d | language-es-1     | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-1   | 2026-12-11 |

@@ -13,7 +13,7 @@ translation:
 draft: false
 ---
 
-Son las 19:50 y llega el tercer «solo un vaso de agua más». Imprime nuestra [tabla de la hora de dormir en blanco](/print/bedtime-chart-blank) y deja que ella se encargue de las discusiones. Seis pasos con dibujos, el mismo orden cada noche y una casilla que marcar en cada uno. Tu hijo va avanzando por ella, y tú solo señalas.
+Son las 19:50 y llega el tercer «solo un vaso de agua más». Imprime nuestra [tabla de rutina para dormir (en blanco)](/print/bedtime-chart-blank) y deja que ella se encargue de las discusiones. Seis pasos con dibujos, el mismo orden cada noche y una casilla que marcar en cada uno. Tu hijo va avanzando por ella, y tú solo señalas.
 
 ## Qué hay en la hoja
 

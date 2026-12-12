@@ -19,7 +19,7 @@ Sábado por la mañana, y tu hijo de seis años entra en la cocina con la tablet
 
 1. **Cierra la pantalla, respira y arrodíllate a su altura.** El equipo de protección de la infancia de la Agencia Nacional contra el Crimen del Reino Unido aconseja tomarte primero un momento para tus propios sentimientos.[^1]
 2. **Dale las gracias y quítale la culpa.** «Gracias por contármelo. No te has metido en ningún lío». La web del Gobierno francés para padres dice que es esencial no hacer que el niño se sienta culpable ni castigarlo.[^2]
-3. **Dile unas pocas palabras verdaderas** (mira la tabla). Puedes compartir tu reacción, como sugiere esa web: «A mí también me impactan esas imágenes, igual que a ti».[^2]
+3. **Dile unas pocas palabras verdaderas** (mira la tabla). Puedes compartir tu reacción, como sugiere esa web: decirle que a ti también te impactan esas imágenes, igual que a él.[^2]
 4. **Pregunta con palabras, no con la pantalla.** «¿Me cuentas qué viste? No tienes que decir más de lo que quieras». No toques el historial: no le pidas a tu hijo que te lo vuelva a enseñar y no lo busques.
 5. **Averigua cómo llegó ahí.** «¿Apareció solo o alguien te lo enseñó o te lo envió?»[^1] En las webs ilegales de streaming y de juegos pueden aparecer anuncios sexuales en banners y ventanas emergentes, incluso al lado de dibujos animados.[^3] También puede pasar en el teléfono de un compañero de clase.[^3]
 

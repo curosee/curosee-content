@@ -123,6 +123,12 @@ Problems: None blocking. Optional:
 ### Language fr (language-fr-5, round 2)
 
 Checked the diff (f94d9fa): "son grand frère ou sa grande sœur", then "Le téléphone de l'aîné, 12 ans" (agrees with either), and "changez le code « Temps d'écran »" (Apple's label, U+00A0 inside the guillemets). Nothing else changed; sourceHash, status, title and typography checked again. None.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: Google quote marked (ترجمتنا); footnotes: dates, access notes and glosses in Arabic.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
+
+Editor es, follow-ups (2026-12-12), editor-es-A: footnote 1 date and survey note in Spanish; translated Google quote as plain text; "ordenador" -> "computadora".
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass. Google's "no filter is perfect" in reported speech keeps meaning and attribution. «Último uso» verified on Apple's es-es support page (Código y gestión > Código de tiempo de uso > Último uso).
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: Google's 'no filter is perfect' now reported speech (rule 7).
 
@@ -136,9 +142,9 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Google's "no filter 
 | Sources            | pass    | 64cf7a5fd287faf5 | sources-df      | 2026-12-11 |
 | Quality and safety | pass    | 64cf7a5fd287faf5 | safety-df       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-6 | 2026-12-11 |
-| Language es        | pass    | 2a7f5742d19908bb | language-es-6   | 2026-12-11 |
+| Language es        | pass    | cdf07ce8c1a58dad | language-es-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
-| Language ar        | pass    | 5fe9a9532ec50962 | language-ar-5   | 2026-12-11 |
+| Language ar        | pass    | 2606dd2e5b578bb6 | language-ar-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
 | Language fa        | pass    | 765c5dc54487a470 | language-fa-5   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |

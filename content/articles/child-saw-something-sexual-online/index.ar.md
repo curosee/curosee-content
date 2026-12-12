@@ -39,7 +39,7 @@ draft: false
 
 ## الأيام التالية
 
-لا تأخذوا الجهاز اللوحي عقابًا: إخباركم يجب ألا يكلّفه شيئًا أبدًا. وإن كان شخص قد أراه ذلك أو أرسله إليه، فاتركوا الجهاز اللوحي على حاله من أجل الشرطة، ولا تستخدموه إلا معًا حتى ذلك الحين. اطمئنوا عليه وقت النوم، ومرة أخرى بعد بضعة أيام: "هل ما زلت تفكّر في تلك الصور؟"[^1] تمنحكم [بطاقات القرب أولًا](/printables/connection-first) لحظات صغيرة هادئة معًا، فيبقى طفلكم يعود إليكم.
+لا تأخذوا الجهاز اللوحي عقابًا: إخباركم يجب ألا يكلّفه شيئًا أبدًا. وإن كان شخص قد أراه ذلك أو أرسله إليه، فاتركوا الجهاز اللوحي على حاله من أجل الشرطة، ولا تستخدموه إلا معًا حتى ذلك الحين. اطمئنوا عليه وقت النوم، ومرة أخرى بعد بضعة أيام: "هل ما زلت تفكّر في تلك الصور؟"[^1] تمنحكم بطاقات [القرب أولًا](/printables/connection-first) لحظات صغيرة هادئة معًا، فيبقى طفلكم يعود إليكم.
 
 فلتر للبيت كله: [احجبوا المواقع الإباحية من الراوتر في البيت](/articles/block-adult-sites-home-router). وللرسوم المتحركة، استخدموا تطبيق قناة الأطفال نفسها بدلًا من موقع بث مجاني ([اختيار فيديوهات جيدة](/articles/choose-good-videos-for-kids)).
 
@@ -64,8 +64,8 @@ draft: false
 
 هذا المقال معلومات عامة وليس نصيحة طبية. إن كنتم قلقين على طفلكم، تحدّثوا إلى طبيبكم أو إلى مختصّ مؤهّل.
 
-[^1]: CEOP Education (UK National Crime Agency). What to do if your child has seen something inappropriate online (opened 11 December 2026). https://www.ceopeducation.co.uk/parents/articles/what-to-do-if-your-child-has-seen-something-inappropriate-online/
-[^2]: Je protège mon enfant (French government). Pornographie : vos questions (opened 11 December 2026). https://www.jeprotegemonenfant.gouv.fr/pornographie/vos-questions/
-[^3]: Je protège mon enfant (French government). Je protège mon enfant de la pornographie (opened 11 December 2026). https://jeprotegemonenfant.gouv.fr/pornographie
-[^4]: Canadian Centre for Child Protection (2025). Helping your child after exposure to pornography (opened 11 December 2026). https://content.c3p.ca/pdfs/C3P_HelpingYourChildAfterExposureToPornography_en.pdf
-[^5]: CEOP Education (UK National Crime Agency). What to do if you come across child sexual abuse material (opened 11 December 2026). https://www.ceopeducation.co.uk/parents/articles/what-to-do-if-you-come-across-child-sexual-abuse-material/
+[^1]: CEOP Education (الوكالة الوطنية لمكافحة الجريمة في المملكة المتحدة). What to do if your child has seen something inappropriate online (اطّلعنا عليه في 11 ديسمبر 2026). https://www.ceopeducation.co.uk/parents/articles/what-to-do-if-your-child-has-seen-something-inappropriate-online/
+[^2]: Je protège mon enfant (الحكومة الفرنسية). Pornographie : vos questions (اطّلعنا عليه في 11 ديسمبر 2026). https://www.jeprotegemonenfant.gouv.fr/pornographie/vos-questions/
+[^3]: Je protège mon enfant (الحكومة الفرنسية). Je protège mon enfant de la pornographie (اطّلعنا عليه في 11 ديسمبر 2026). https://jeprotegemonenfant.gouv.fr/pornographie
+[^4]: Canadian Centre for Child Protection (2025). Helping your child after exposure to pornography (اطّلعنا عليه في 11 ديسمبر 2026). https://content.c3p.ca/pdfs/C3P_HelpingYourChildAfterExposureToPornography_en.pdf
+[^5]: CEOP Education (الوكالة الوطنية لمكافحة الجريمة في المملكة المتحدة). What to do if you come across child sexual abuse material (اطّلعنا عليه في 11 ديسمبر 2026). https://www.ceopeducation.co.uk/parents/articles/what-to-do-if-you-come-across-child-sexual-abuse-material/

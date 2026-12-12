@@ -148,6 +148,9 @@ Checked the diff (51a49db): the 11 footnote lines are the round 1 lines, charact
 - None blocking. Safety sentences compared word by word and exact: under six it always goes back; ten «این چراغ سبز نیست»; the interview «امشب، وقتی خوابید»; «اگر بدون پیچ‌گوشتی باز می‌شود، اسباب‌بازی باید برگردد. اگر ممکن است کودکی باتری سکه‌ای قورت داده باشد، فوراً به بیمارستان بروید، حتی اگر حالش خوب به نظر برسد.»; the harmful-content paragraph (switch off, no blame, keep the chat until shown and reported); both help-wording sentences word for word. Every number, date, name, link and footnote matches. sourceHash 61119d7e2ac75253 matches the source (unchanged on origin/main).
 - Cultural swap, accepted: "It's the week before Christmas" → «روزهای پیش از یلدا و کریسمس است». Christmas is kept and no fact depends on the date of the scene.
 - Optional: footnote 3, «از خبرنامهٔ آن است» → «از اطلاعیهٔ خبری آن است» ("news release", not a newsletter).
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: activity-cards-together link text = site title; footnotes: dates, access notes and glosses in Arabic ("Extreme caution" note, page, bill notes).
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass. Optional: the Latin ";" between sources in [^7] could be «؛».
+- Language ar, follow-ups round 2 (2026-12-12), language-ar-fA: pass. Optional applied: «؛» between the three sources in [^7]; links unchanged, nothing else changed.
 
 ## Verdicts
 
@@ -157,7 +160,7 @@ Checked the diff (51a49db): the 11 footnote lines are the round 1 lines, charact
 | Sources            | pass    | eb23c778a4edb088 | sources-2       | 2026-12-11 |
 | Quality and safety | pass    | eb23c778a4edb088 | safety-2        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
-| Language ar        | pass    | 66cc70b01db25943 | language-ar-6   | 2026-12-11 |
+| Language ar        | pass    | e4f4d6763942a4c2 | language-ar-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |
 | Language es        | pass    | b103fc1e72524eb2 | language-es-9   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-9 | 2026-12-11 |

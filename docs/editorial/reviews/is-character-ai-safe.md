@@ -163,6 +163,8 @@ Diff 5ab4099 checked: fixes 1-3 applied word for word (opening "¿Puede un menor
 ### Language fa (language-fa-8, round 2)
 
 - None. FACT fixed as written: «این برنامه کم‌کم گپ آزاد با شخصیت‌ها را برای نوجوانان کنار گذاشته است، اول در آمریکا» (bd6dc38). [^4] now «Character Technologies, Inc.، پروندهٔ شمارهٔ 26-11603 (BLS)». Optional notes applied: «پیشنهاد ما این است که به نوجوان کمک نکنید ...» and header «آنچه پیشنهاد می‌کنیم بررسی کنید». Nothing else changed; links, markers and sourceHash b236605d7781134c unchanged.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: footnotes: dates, access notes and glosses in Arabic.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French (footnote 4 Stretto gloss, 'dossier n°').
 
@@ -177,7 +179,7 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnotes 1-7 dates,
 | Quality and safety | pass    | 36642aa8723b4922 | safety-f        | 2026-12-11 |
 | Second safety      | pass    | 36642aa8723b4922 | safety2-f       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
-| Language ar        | pass    | e78310808ffa3465 | language-ar-6   | 2026-12-11 |
+| Language ar        | pass    | c20ff3fc7cadf334 | language-ar-fA  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
 | Language fr        | pass    | de8af79cd4bd7d26 | language-fr-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |

@@ -118,6 +118,14 @@ Checked the diff (806a3f2): the three optional fixes applied as written ("À 22 
 
 - Fixed: "فیلمی بود که راضی هستید فرزندتان ببیند" restores the safety meaning. The diff touches nothing else. Optional items (the title, "نفسش را بند می‌آورد") were not taken; they stay optional. None.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: footnote 7 page note in Arabic.
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
+Editor es, follow-ups (2026-12-12), editor-es-B: "juegos de ordenador" → "juegos de computadora" (neutral Spanish).
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. "juegos de computadora" reads naturally; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -126,9 +134,9 @@ Checked the diff (806a3f2): the three optional fixes applied as written ("À 22 
 | Sources            | pass    | 3bf5e1717704abcb | sources-2       | 2026-12-11 |
 | Quality and safety | pass    | 3bf5e1717704abcb | safety-2        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-2 | 2026-12-11 |
-| Language ar        | pass    | 410c591dc571b068 | language-ar-1   | 2026-12-11 |
+| Language ar        | pass    | ac57192960dc04b3 | language-ar-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-2 | 2026-12-11 |
-| Language es        | pass    | 68519390a66f815b | language-es-1   | 2026-12-11 |
+| Language es        | pass    | e3992af927603dc4 | language-es-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
 | Language fr        | pass    | 7e33618565bd5ae1 | language-fr-1   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |

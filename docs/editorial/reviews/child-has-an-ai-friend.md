@@ -136,6 +136,8 @@ None blocking. Optional:
 - Checked and fine, safety and facts: a named chatbot is not the worry in itself; companion apps for adults; when to worry (replaces people, secret or sexual, hears what the child tells no one). Ying Xu and the Cambridge researcher as reported speech without quotation marks (fine); 72٪, about one in three twice; table cells. Ask like a new friend: no laughing, no «واقعی که نیست», no ban in the first talk; three agreements. Common Sense Media: no one under 18. Warning signs: UNICEF on dependence; «راز ما» as a warning sign; ask openly, not reading in secret. Sexual: the January 2026 settlement, Middle District of Florida; ask without making the child show you; «تقصیر تو نیست.»; don't open a sexual picture; «هرگز» no screenshot, copy, send or showing the school, real or AI-made, even to report; account name and dates, ask the police. Self-harm told to the AI or by it: «همین امروز اقدام کنید», stay with them, «داری به خودکشی فکر می‌کنی؟», then help. Both help-wording sentences word for word; the "are you OK?" link; disclaimer "medical". Printable link text «شروع گفت‌وگو» matches the pocket aid's fa title; course «کلماتی که درها را باز می‌کنند» matches.
 - Six footnotes, reader-visible parts in Persian. Links and markers identical. Title 48, description 159, status machine. ی/ک, ZWNJ, digits, punctuation correct; Latin share 1.5% outside footnotes.
 - Optional: opening «وقتی نگران شوید که جای آدم‌ها را بگیرد، ...» can read as "when you worry that it replaces people". Plainer: «جای نگرانی وقتی است که جای آدم‌ها را بگیرد، پنهانی یا جنسی شود، یا چیزهایی را بشنود که فرزندتان به هیچ‌کس دیگری نمی‌گوید.» «ما برای بزرگسالان نگه می‌داشتیم» can read as "we used to": «پیشنهاد ما این است که برنامهٔ همدم ... فقط برای بزرگسالان بماند.» [^2] «Kurian N. (2024)» could read «(۲۰۲۴)».
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: conversation-starters link text = site title; footnotes: dates, access notes and glosses in Arabic.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French ('Sur Kurian', UNICEF Amérique latine et Caraïbes as in explain-ai-to-a-child).
 
@@ -150,7 +152,7 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnotes 1-6 dates,
 | Quality and safety | pass    | e9b028372cf046db | safety-f        | 2026-12-11 |
 | Second safety      | pass    | e9b028372cf046db | safety2-f       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
-| Language ar        | pass    | 3a136101bc82ced7 | language-ar-6   | 2026-12-11 |
+| Language ar        | pass    | 00204646b87fb196 | language-ar-fA  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
 | Language fr        | pass    | fdc61958e1852804 | language-fr-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |

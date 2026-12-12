@@ -56,7 +56,7 @@ draft: false
 
 ## متى تطلبون المساعدة
 
-راجعوا طبيبًا قريبًا إن بدا ابنكم حزينًا أو قلقًا لأكثر من أسبوعين، أو لم يعد ينام، أو تجنّب أصدقاءه، أو صار عدوانيًا على نحو جديد.
+راجعوا طبيبًا في أقرب وقت إن بدا ابنكم حزينًا أو قلقًا لأكثر من أسبوعين، أو لم يعد ينام، أو تجنّب أصدقاءه، أو صار عدوانيًا على نحو جديد.
 
 إذا كان أحدٌ في خطر مباشر، اتصلوا فورًا برقم الطوارئ المحلي. ابحثوا عن خط مساعدة مجاني عبر [Find A Helpline](https://findahelpline.com). وإن لم تجدوا خطًّا في بلدكم، فتوجّهوا إلى طبيب أو مستشفى أو شخص بالغ تثقون به.
 
@@ -64,6 +64,6 @@ draft: false
 
 هذا المقال معلومات عامة وليس نصيحة طبية. إن كنتم قلقين على طفلكم، تحدّثوا إلى طبيبكم أو إلى مختصّ مؤهّل.
 
-[^1]: Anderson M, Faverio M, Park E (2024). How Teens and Parents Approach Screen Time. Pew Research Center, 11 March 2024. Survey of 1,453 US teens aged 13 to 17 and their parents, September to October 2023. https://www.pewresearch.org/internet/2024/03/11/how-teens-and-parents-approach-screen-time/
+[^1]: Anderson M, Faverio M, Park E (2024). How Teens and Parents Approach Screen Time. Pew Research Center، 11 مارس 2024. استطلاع شمل 1453 مراهقًا أمريكيًا بين 13 و17 سنة وأهلهم، من سبتمبر إلى أكتوبر 2023. https://www.pewresearch.org/internet/2024/03/11/how-teens-and-parents-approach-screen-time/
 
-[^2]: WHO Regional Office for Europe (25 September 2024). Teens, screens and mental health. Health Behaviour in School-aged Children (HBSC) survey, 2022, 44 countries and regions in Europe, central Asia and Canada. https://www.who.int/europe/news/item/25-09-2024-teens--screens-and-mental-health
+[^2]: WHO Regional Office for Europe (25 سبتمبر 2024). Teens, screens and mental health. مسح Health Behaviour in School-aged Children (HBSC)، 2022، في 44 بلدًا ومنطقة في أوروبا وآسيا الوسطى وكندا. https://www.who.int/europe/news/item/25-09-2024-teens--screens-and-mental-health

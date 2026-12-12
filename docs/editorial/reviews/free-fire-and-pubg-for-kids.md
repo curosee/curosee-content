@@ -127,6 +127,12 @@ Compared with `index.en.md`. Every number, rating, price, date, footnote (8) and
 - Language es, round 2 (language-es-8): pass. WHO quote now reported speech; optional fixes applied (que tu hijo no envíe, ni ... ni ... ni, Si es un desconocido, Robar la bandera); nothing lost. Fix before publishing, grammar only: "Un niño que de repente se vuelve agresivo puede que alguien le esté haciendo daño:" is broken; write "Si un niño se vuelve agresivo de repente, puede que alguien le esté haciendo daño:".
 
 - Language es, round 2b (language-es-8): pass. b5fdc4d changes only that sentence, now "Si un niño se vuelve agresivo de repente, puede que alguien le esté haciendo daño:", grammatical and as strong as the source.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: WHO quote marked (ترجمتنا); content-recommender link text = site title; footnotes: dates, access notes and glosses in Arabic.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
+
+Editor es, follow-ups (2026-12-12), editor-es-A: tool link text "Apps, juegos y series según la edad" (no vosotros forms found).
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass.
 
 ## Verdicts
 
@@ -137,11 +143,11 @@ Compared with `index.en.md`. Every number, rating, price, date, footnote (8) and
 | Quality and safety | pass                 | b0d504529d1c9d49 | safety-g        | 2026-12-11 |
 | Second safety      | pass                 | b0d504529d1c9d49 | safety2-a       | 2026-12-11 |
 | Translator ar      | translated (machine) |                  | translator-ar-1 | 2026-12-11 |
-| Language ar        | pass                 | a31a16e98f103448 | language-ar-1   | 2026-12-11 |
+| Language ar        | pass                 | da3605aebb8120f4 | language-ar-fA  | 2026-12-12 |
 | Translator fr      | written              |                  | translator-fr-6 | 2026-12-11 |
 | Language fr        | pass                 | b77c2cbc9f7452ce | language-fr-6   | 2026-12-11 |
 | Translator fa      | written              |                  | translator-fa-6 | 2026-12-11 |
 | Language fa        | pass                 | 3c0f392e130193d3 | language-fa-6   | 2026-12-11 |
 | Translator es      | written              |                  | translator-es-7 | 2026-12-11 |
-| Language es        | pass                 | 930e27f5026a3213 | language-es-8   | 2026-12-11 |
+| Language es        | pass                 | 8535374ccd7e9783 | language-es-fA  | 2026-12-12 |
 | Advisor            | pass                 | b0d504529d1c9d49 | advisor         | 2026-12-11 |

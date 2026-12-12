@@ -26,7 +26,7 @@ draft: false
    - *الهاتف الذكي مع إيقاف الإنترنت* لا يفصله عن كل شيء سوى إعداد واحد. إن اخترتموه، فإن [قائمتنا لليوم الأول](/articles/set-up-childs-new-phone) تشرح كيف تُعدّونه.
 3. **في المتجر، اطرحوا خمسة أسئلة.** تجدون قائمتنا في الجدول أدناه.
 4. **في البيت، أعدّوه معًا.** أضيفوا العائلة والأصدقاء والمدرسة وشخصًا بالغًا موثوقًا لا يعيش معكم. اتفقوا على ما يُفعل مع الأرقام المجهولة: "لا تردّ. أخبرني، وسنستمع إلى البريد الصوتي معًا." إن كان الهاتف يشارك الموقع، فقولوا ذلك، وأروا طفلكم من يستطيع رؤيته. وتحقّقوا أيضًا ممّن يستطيع رؤيته غيركم في حساب عائلتكم، مثل الوالد الآخر. يمكن للهاتف البسيط أيضًا أن يستقبل رسائل وصورًا من غرباء، لذلك عِدوه: "لن تخسر هذا الهاتف أبدًا لأنك أخبرتنا بأن شيئًا ما لم يكن على ما يرام."
-5. **اكتبوا ثلاثة أو أربعة أسطر.** بمن يتصل الهاتف، وأين يُشحن ليلًا، وما يحدث مع الأرقام المجهولة، والوعد. [نموذج الاتفاق العائلي الفارغ](/print/family-agreement-blank) يطبع سطرين منها جاهزين؛ اكتبوا السطرين الآخرين على ظهر الورقة ووقّعوها معًا. ولمجموعة أكمل من القواعد، انظروا [عقد الهاتف للأطفال](/articles/phone-contract-for-kids) أو [أداة الخطة الإعلامية](/tools/media-plan).
+5. **اكتبوا ثلاثة أو أربعة أسطر.** بمن يتصل الهاتف، وأين يُشحن ليلًا، وما يحدث مع الأرقام المجهولة، والوعد. [نموذج الاتفاق العائلي الفارغ](/print/family-agreement-blank) يطبع سطرين منها جاهزين؛ اكتبوا السطرين الآخرين على ظهر الورقة ووقّعوها معًا. ولمجموعة أكمل من القواعد، انظروا [عقد الهاتف للأطفال](/articles/phone-contract-for-kids) أو أداة [خطة الإعلام العائلية](/tools/media-plan).
 
 ## الأسئلة الخمسة التي تطرحونها في المتجر
 
@@ -55,8 +55,8 @@ draft: false
 2. عند الموقف، يتصل طفلكم بالبيت. ثم تعاودون أنتم الاتصال به.
 3. في طريق العودة، يقود طفلكم الطريق، ويُريكم أين سيذهب لو نفدت بطارية الهاتف.
 
-[^1]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (30 April 2024). Enfants et écrans. À la recherche du temps perdu. Report to the President of the French Republic, pp. 99-101 (Proposition 13). https://www.vie-publique.fr/rapport/293978-exposition-des-enfants-aux-ecrans-rapport-au-president-de-la-republique
+[^1]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (30 أبريل 2024). Enfants et écrans. À la recherche du temps perdu. تقرير إلى رئيس الجمهورية الفرنسية، ص 99-101 (الاقتراح 13). https://www.vie-publique.fr/rapport/293978-exposition-des-enfants-aux-ecrans-rapport-au-president-de-la-republique
 
-[^2]: Bundesnetzagentur (July 2024). Verbraucherinformation zu Kinderuhren mit Abhörfunktion. https://www.bundesnetzagentur.de/SharedDocs/Downloads/DE/Sachgebiete/Telekommunikation/Unternehmen_Institutionen/Anbieterpflichten/Datenschutz/VerbraucherInformation.pdf?__blob=publicationFile&v=3
+[^2]: Bundesnetzagentur (يوليو 2024). Verbraucherinformation zu Kinderuhren mit Abhörfunktion. https://www.bundesnetzagentur.de/SharedDocs/Downloads/DE/Sachgebiete/Telekommunikation/Unternehmen_Institutionen/Anbieterpflichten/Datenschutz/VerbraucherInformation.pdf?__blob=publicationFile&v=3
 
-[^3]: Arcep (updated 27 November 2026). Extinction des réseaux mobiles 2G et 3G. https://www.arcep.fr/mes-demarches-et-services/consommateurs/fiches-pratiques/extinction-reseaux-mobiles-2g-3g.html
+[^3]: Arcep (حُدّثت في 27 نوفمبر 2026). Extinction des réseaux mobiles 2G et 3G. https://www.arcep.fr/mes-demarches-et-services/consommateurs/fiches-pratiques/extinction-reseaux-mobiles-2g-3g.html

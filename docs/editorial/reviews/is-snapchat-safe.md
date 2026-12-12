@@ -119,6 +119,12 @@ Compared with `index.en.md`, and Snapchat's names with its Spanish help pages an
 ### Language fa (language-fa-7, round 2)
 
 - None. Fixed as written: six footnotes now Persian («بدون تاریخ»، «خوانده‌شده در ۱۱ دسامبر ۲۰۲۶»، «۱۰ نوامبر ۲۰۲۶»), description 155 characters with «چه کسی می‌تواند اضافه‌اش کند», «اینکه کجا هستی، فقط به ما در خانه مربوط است.». Optional notes applied: «استریک‌ها», «اگر به من بگویی، برنامه را از تو نمی‌گیرم.» (still the no-loss promise). Latin share 4.5%. Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: Snapchat quote marked (ترجمتنا); footnotes: dates, access notes and glosses in Arabic.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
+
+Editor es, follow-ups (2026-12-12), editor-es-A: translated Snapchat quote as plain text; pocket aid link text "Abrir la conversación".
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass. Snapchat's My AI description in reported speech keeps meaning and attribution.
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French; Snapchat's 'biased, incorrect, harmful, or misleading' now reported speech (rule 7).
 
@@ -133,11 +139,11 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. My AI row: Snapchat'
 | Quality and safety | pass    | cf412c81baf69a9c | safety-bh       | 2026-12-11 |
 | Second safety      | pass    | cf412c81baf69a9c | safety2-d       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
-| Language ar        | pass    | a72f4bd108e0e729 | language-ar-5   | 2026-12-11 |
+| Language ar        | pass    | bf615777ef914c10 | language-ar-fA  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
 | Language fr        | pass    | 5d8c35a9d452a6f8 | language-fr-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |
-| Language es        | pass    | ec13c2a6912ed9f2 | language-es-8   | 2026-12-11 |
+| Language es        | pass    | 48ceac7bfe1b8471 | language-es-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-7 | 2026-12-11 |
 | Language fa        | pass    | 837574144eda39b5 | language-fa-7   | 2026-12-11 |
 | Advisor            | pass    | cf412c81baf69a9c | advisor         | 2026-12-11 |

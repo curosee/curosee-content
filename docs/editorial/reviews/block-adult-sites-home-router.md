@@ -122,6 +122,13 @@ Checked: "by 9" → «۱۰٪ در ۹ سالگی یا پیش از آن، آن ر�
 Optional:
 
 - The DNS addresses are in backticks, the source has plain text. Harmless (keeps them left-to-right); keep.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: course link text = تنشئة البشر في عالم رقمي; footnotes: dates, access notes and glosses in Arabic.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: fail. [^2] keeps the English connective ", in": write «[^2]: Cloudflare. 1.1.1.1 for Families، ضمن Set up 1.1.1.1. https://developers.cloudflare.com/1.1.1.1/setup/#1111-for-families» (titles and URL unchanged). Everything else in the follow-up diff is right, including the course name «تنشئة البشر في عالم رقمي».
+- Language ar, follow-ups round 2 (2026-12-12), language-ar-fA: pass. [^2] now reads «1.1.1.1 for Families، ضمن Set up 1.1.1.1.»; URL unchanged, nothing else changed.
+
+Editor es, follow-ups (2026-12-12), editor-es-A: footnotes 2-7: dates, "For example" and "in" in Spanish.
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass.
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote 2 connector in French ('dans').
 
@@ -136,9 +143,9 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnote 2: « dans 
 | Quality and safety | pass                                        | 1ca93e6f7415b76a | safety-df       | 2026-12-11 |
 | Second safety      | pass                                        | 1ca93e6f7415b76a | safety2-d       | 2026-12-11 |
 | Translator ar      | translated (machine), round 1 fixes applied |                  | translator-ar-1 | 2026-12-11 |
-| Language ar        | pass                                        | b7295d28bb3d91d6 | language-ar-1   | 2026-12-11 |
+| Language ar        | pass                                        | 759abec4eb3eec56 | language-ar-fA  | 2026-12-12 |
 | Translator es      | written                                     |                  | translator-es-6 | 2026-12-11 |
-| Language es        | pass                                        | 01120aad29ad6fbc | language-es-6   | 2026-12-11 |
+| Language es        | pass                                        | 98db4b10db7af033 | language-es-fA  | 2026-12-12 |
 | Translator fr      | written                                     |                  | translator-fr-6 | 2026-12-11 |
 | Language fr        | pass                                        | f739c727c7ebeede | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written                                     |                  | translator-fa-6 | 2026-12-11 |

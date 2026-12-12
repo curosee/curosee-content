@@ -137,6 +137,12 @@ Checked the diff (adfac02): description now « On menace de diffuser une photo 
 ### Language fa (language-fa-7, round 2)
 
 - None. SAFETY fixed as written: «بی‌آنکه آن فرد را خبردار کنید». Unsafe-to-tell route: «عکسی که پای فردی هم‌جنس در میان است», other trusted people and Find A Helpline unchanged. Seven footnotes now Persian (ي only in the Arabic title). Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: SAFETY: "a same-sex picture" now صورة تُظهر شخصين من الجنس نفسه (was two boys or two girls); footnotes: dates, access notes and glosses in Arabic; English gloss of the Arabic UNICEF title removed.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
+
+Editor es, follow-ups (2026-12-12), editor-es-A: translated NCMEC quote («rara vez detiene el chantaje») as reported speech.
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass. NCMEC sentence in reported speech keeps meaning and attribution.
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French; Arabic title gloss in French.
 
@@ -151,9 +157,9 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnotes 1-7: « co
 | Quality and safety | pass    | 877a77335b384505 | safety-i        | 2026-12-11 |
 | Second safety      | pass    | 877a77335b384505 | safety2-a       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-8 | 2026-12-11 |
-| Language es        | pass    | d0cdac5bef503e17 | language-es-7   | 2026-12-11 |
+| Language es        | pass    | d3b5607fd411cb7c | language-es-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
-| Language ar        | pass    | 4ded55ee743c7a50 | language-ar-7   | 2026-12-11 |
+| Language ar        | pass    | 3d13bc3fac6355bd | language-ar-fA  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
 | Language fr        | pass    | d84f6ca03359f9d2 | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-7 | 2026-12-11 |

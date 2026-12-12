@@ -130,6 +130,14 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: AFP review wording now reported
 
 Language fr, follow-ups (2026-12-12), language-fr-fB: pass
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: quote from the American Family Physician review marked «(ترجمتنا)».
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
+Editor es, follow-ups (2026-12-12), editor-es-B: AAFP sentence (translated from English) no longer in quotation marks.
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. The family-doctor review now in reported speech ("no se recomienda la espera vigilante en los niños que hablan tarde"), same meaning and attribution; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -139,11 +147,11 @@ Language fr, follow-ups (2026-12-12), language-fr-fB: pass
 | Quality and safety | pass    | c3edc63ec21f6955 | safety-bh       | 2026-12-11 |
 | Second safety      | pass    | c3edc63ec21f6955 | safety2-a       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
-| Language ar        | pass    | 1ba49bcd84732552 | language-ar-2   | 2026-12-11 |
+| Language ar        | pass    | e82419a7e1e6939a | language-ar-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |
 | Language fr        | pass    | 2b6031b5cf3fbbef | language-fr-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |
-| Language es        | pass    | fc7acc29b98f1e35 | language-es-4   | 2026-12-11 |
+| Language es        | pass    | 5b74350284d34701 | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-3 | 2026-12-11 |
 | Language fa        | pass    | 84722fa96cc5eafb | language-fa-3   | 2026-12-11 |
 | Advisor            | pass    | c3edc63ec21f6955 | advisor         | 2026-12-11 |

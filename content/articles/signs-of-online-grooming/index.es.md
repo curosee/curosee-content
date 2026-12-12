@@ -33,7 +33,7 @@ Cada una puede tener una razón normal. Lo que importa es que haya varias a la v
 
 ## Por qué pasa contigo en casa
 
-De las 512.980 imágenes y vídeos de abuso sexual infantil que la Internet Watch Foundation (IWF) evaluó para su informe de 2025, el 27 % los grabó un niño captado, engañado o extorsionado por alguien que no estaba en la habitación. La mayoría se grabaron en casa, a menudo en el dormitorio del niño.[^3] «Los niños no son responsables de su propio abuso sexual», escribe la IWF.
+De las 512.980 imágenes y vídeos de abuso sexual infantil que la Internet Watch Foundation (IWF) evaluó para su informe de 2025, el 27 % los grabó un niño captado, engañado o extorsionado por alguien que no estaba en la habitación. La mayoría se grabaron en casa, a menudo en el dormitorio del niño.[^3] La IWF recuerda que los niños no son responsables de su propio abuso sexual.
 
 No siempre es un desconocido. En una encuesta a unos 11.000 niños de 12 a 17 años en 11 países de África y Asia, en todos los países menos 2, lo más habitual era que quienes habían sufrido abusos en internet ya conocieran a esa persona (un amigo, un conocido, un familiar o una pareja).[^4]
 

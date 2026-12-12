@@ -129,6 +129,14 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: footnote dates, 'consulté le' 
 
 Language fr, follow-ups (2026-12-12), language-fr-fB: pass
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1-4: dates, publisher gloss and joiners in Arabic.
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
+Editor es, follow-ups (2026-12-12), editor-es-B: IWF sentence (translated) now reported speech: "La IWF recuerda que los niños no son responsables de su propio abuso sexual."
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. "La IWF recuerda que los niños no son responsables de su propio abuso sexual." keeps the meaning and the IWF attribution; no vosotros forms; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -138,9 +146,9 @@ Language fr, follow-ups (2026-12-12), language-fr-fB: pass
 | Quality and safety | pass    | 3063ef44568489a2 | safety-f        | 2026-12-11 |
 | Second safety      | pass    | 3063ef44568489a2 | safety2-f       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-8 | 2026-12-11 |
-| Language es        | pass    | 05c95425313eab17 | language-es-7   | 2026-12-11 |
+| Language es        | pass    | 273592d4c7ce5860 | language-es-fB  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
-| Language ar        | pass    | 65b42a9904a07b9b | language-ar-7   | 2026-12-11 |
+| Language ar        | pass    | f6db14e166f27bc7 | language-ar-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
 | Language fr        | pass    | e0dbab98c0278338 | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |

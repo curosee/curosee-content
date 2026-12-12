@@ -22,7 +22,7 @@ En una encuesta para el Gobierno británico de mayo de 2026, el 39 % de 2299 ni�
 ## Esta noche: dos minutos, sin sermón
 
 1. **Un código nuevo que tu hijo no haya visto.** En un iPhone, cambia el código de Tiempo de uso (Tiempo en pantalla en algunos países). Elige uno que no sea un cumpleaños, un número de teléfono ni 1234, y que sea distinto del código que desbloquea el teléfono. Ya que estás, en Código y gestión puedes ver cuándo fue el «Último uso».[^2]
-2. **Todo actualizado.** Actualiza todos los móviles, tabletas y ordenadores que usa tu hijo.
+2. **Todo actualizado.** Actualiza todos los móviles, tabletas y computadoras que usa tu hijo.
 3. **En Android, guárdate el código para ti.** Entre los 13 y los 18 años, un hijo necesita tu contraseña de Google o tu código de acceso parental para detener la supervisión, y a los dos les llega un aviso si se detiene.[^3]
 
 ## Quién se lo saltó y cómo saberlo
@@ -31,7 +31,7 @@ En una encuesta para el Gobierno británico de mayo de 2026, el 39 % de 2299 ni�
 | --- | --- | --- |
 | Tu hijo, con tu código, visto por encima del hombro o adivinado | Han cambiado ajustes que tú no tocaste | Cámbialo donde nadie pueda ver la pantalla |
 | Tu hijo, en otro dispositivo o cuenta: la tableta de un hermano, un móvil viejo, una consola | El informe muestra menos tiempo del que viste | Pregunta cuál. Déjalo en una habitación común o añádelo a los ajustes de la familia |
-| Tu hijo, en un navegador que tu filtro no cubre | Se abren sitios bloqueados en un iPhone, un iPad o un ordenador. Google dice que su filtro de Chrome no llega a otros navegadores en esos dispositivos y que «ningún filtro es perfecto»[^4] | Usa los controles propios del dispositivo, y habla con tu hijo |
+| Tu hijo, en un navegador que tu filtro no cubre | Se abren sitios bloqueados en un iPhone, un iPad o una computadora. Google dice que su filtro de Chrome no llega a otros navegadores en esos dispositivos y que ningún filtro es perfecto[^4] | Usa los controles propios del dispositivo, y habla con tu hijo |
 | Tu adolescente, en Android | Un aviso de que la supervisión se ha detenido[^3] | Habla con tu hijo ese mismo día |
 | Un amigo, o el móvil de un amigo | No se ve nada, pero la historia no cuadra | Habla con tu hijo: ningún ajuste cubre esto |
 
@@ -59,7 +59,7 @@ Si alguien está en peligro inmediato, llama ahora al número de emergencias de 
 
 Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy y quédate con él.
 
-[^1]: Department for Science, Innovation and Technology (14 July 2026). Children's circumvention behaviours online. Survey by BMG Research of 2,299 UK children aged 11 to 17, 18 to 29 May 2026. https://www.gov.uk/government/publications/childrens-circumvention-behaviours-online/childrens-circumvention-behaviours-online
+[^1]: Department for Science, Innovation and Technology (14 de julio de 2026). Children's circumvention behaviours online. Encuesta de BMG Research a 2299 niños y adolescentes del Reino Unido de 11 a 17 años, del 18 al 29 de mayo de 2026. https://www.gov.uk/government/publications/childrens-circumvention-behaviours-online/childrens-circumvention-behaviours-online
 
 [^2]: Apple Support. Set, change, and manage a Screen Time passcode. https://support.apple.com/guide/child-safety/set-change-and-manage-a-screen-time-passcode-ty3v2rlzjie5/web
 

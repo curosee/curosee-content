@@ -59,9 +59,9 @@ draft: false
 
 إن تحدّث طفلكم عن إيذاء نفسه أو عن عدم رغبته في الحياة، فاطلبوا المساعدة اليوم وابقوا معه.
 
-[^1]: WhatsApp. Terms of Service, European Region (in force 17 August 2026) and Terms of Service (outside Europe) (opened 11 December 2026). https://www.whatsapp.com/legal/terms-of-service-eea, https://www.whatsapp.com/legal/terms-of-service
-[^2]: WhatsApp (11 March 2026). Introducing parent-managed accounts on WhatsApp. https://blog.whatsapp.com/introducing-parent-managed-accounts-on-whatsapp?lang=en
-[^3]: WhatsApp. Security features, safety tools and tips (opened 11 December 2026). https://www.whatsapp.com/security
-[^4]: Santé.fr (12 June 2025). Cyberharcèlement, from an e-Enfance survey of June 2023. https://www.sante.fr/node/1239885
-[^5]: Meta (3 April 2019). New privacy settings for groups. https://about.fb.com/news/2019/04/new-privacy-settings-for-groups/
-[^6]: WhatsApp (30 September 2026). New controls to help parents guide their teens on WhatsApp, and Parent-managed accounts (opened 11 December 2026). https://blog.whatsapp.com/new-controls-to-help-parents-guide-their-teens-on-whatsapp, https://www.whatsapp.com/security/parent-managed-accounts
+[^1]: WhatsApp. Terms of Service, European Region (سارية منذ 17 أغسطس 2026) وTerms of Service (خارج أوروبا) (اطّلعنا عليهما في 11 ديسمبر 2026). https://www.whatsapp.com/legal/terms-of-service-eea, https://www.whatsapp.com/legal/terms-of-service
+[^2]: WhatsApp (11 مارس 2026). Introducing parent-managed accounts on WhatsApp. https://blog.whatsapp.com/introducing-parent-managed-accounts-on-whatsapp?lang=en
+[^3]: WhatsApp. Security features, safety tools and tips (اطّلعنا عليها في 11 ديسمبر 2026). https://www.whatsapp.com/security
+[^4]: Santé.fr (12 يونيو 2025). Cyberharcèlement، استنادًا إلى استطلاع أجرته e-Enfance في يونيو 2023. https://www.sante.fr/node/1239885
+[^5]: Meta (3 أبريل 2019). New privacy settings for groups. https://about.fb.com/news/2019/04/new-privacy-settings-for-groups/
+[^6]: WhatsApp (30 سبتمبر 2026). New controls to help parents guide their teens on WhatsApp، وParent-managed accounts (اطّلعنا عليهما في 11 ديسمبر 2026). https://blog.whatsapp.com/new-controls-to-help-parents-guide-their-teens-on-whatsapp, https://www.whatsapp.com/security/parent-managed-accounts

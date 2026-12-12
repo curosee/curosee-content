@@ -19,7 +19,7 @@ Las 8:10, abrigos puestos, y tu hijo de seis años no se levanta del sofá: "¡Y
 
 ## Lo que hacen los dibujos de la mañana, hasta donde se sabe
 
-Los consejos del gobierno francés a las familias incluyen "evitar las pantallas al despertar" entre sus buenos hábitos del día a día.[^1] Detrás de esa preocupación hay dos estudios.
+Los consejos del gobierno francés a las familias incluyen evitar las pantallas al despertar entre sus buenos hábitos del día a día.[^1] Detrás de esa preocupación hay dos estudios.
 
 En Francia, unos investigadores compararon a 167 niños de 3 años y medio a 6 años y medio con un trastorno del lenguaje con 109 que no lo tenían. Las pantallas por la mañana antes de la escuela infantil o el colegio eran el doble de frecuentes en el primer grupo: un 44 % frente a un 22 %.[^2] Eso es una relación, no una prueba. El estudio no puede decir qué vino primero ni qué otras cosas eran distintas en esas casas.
 
@@ -33,7 +33,7 @@ Ninguno de los dos estudios demuestra que los dibujos del desayuno perjudiquen a
 2. **Manda a dormir el control remoto y la tableta.** En un cajón o en una estantería alta, donde no se vean. Di: "Los días de colegio, la tableta duerme en el cajón. Sale después del colegio".
 3. **Dale a tu hijo la tarea que ocupaban los dibujos.** De 3 a 5 años, vestirse solo, con la ropa preparada en orden. De 6 a 10, los dientes, el plato al fregadero y luego la fila de los zapatos (la explicamos más abajo). Di: "Tú te encargas de vestirte. Llámame cuando acabes".
 4. **Guarda también tu móvil.** En el cargador o en el bolso hasta que se cierre la puerta. Di: "Mi móvil también está dormido hasta que salgamos". Lee el chat del colegio una vez, si no queda más remedio, y vuelve a guardar el móvil.
-5. **Planifica la semana una sola vez.** Marca las mañanas de colegio como "Sin pantallas" en nuestro [planificador familiar de tiempo de pantalla](/tools/family-scheduler) e imprime la semana; nuestro horario semanal de pantallas explica cómo.
+5. **Planifica la semana una sola vez.** Marca las mañanas de colegio como "Sin pantallas" en nuestro [planificador familiar de pantallas](/tools/family-scheduler) e imprime la semana; nuestro horario semanal de pantallas explica cómo.
 6. **Cuenta las noches, no las mañanas.** En una [tabla de pegatinas de 14 días](/print/sticker-chart-14), tu hijo gana una pegatina cada noche que la fila de los zapatos quedó lista. Dobla hacia atrás el título: aquí la tabla cuenta filas de zapatos. Nunca una pegatina por "no pantalla", y nunca tiempo de pantalla como premio. [Nuestra guía de tablas de recompensas](/articles/reward-charts-that-work) explica cómo.
 
 ## El pequeño de las 5:30, la tele de la abuela y tres mañanas de mal humor

@@ -110,10 +110,10 @@ Este artículo es información general, no consejo médico. Si te preocupa tu hi
 
 [^3]: NHS (2023). Fussy eaters. https://www.nhs.uk/baby/weaning-and-feeding/fussy-eaters/
 
-[^4]: Better Health Channel, Government of Victoria, Australia (2024). Toddlers and fussy eating. https://www.betterhealth.vic.gov.au/health/HealthyLiving/toddlers-and-fussy-eating
+[^4]: Better Health Channel, Gobierno de Victoria, Australia (2024). Toddlers and fussy eating. https://www.betterhealth.vic.gov.au/health/HealthyLiving/toddlers-and-fussy-eating
 
 [^5]: The Royal Children's Hospital Melbourne. Button batteries. https://www.rch.org.au/kidsinfo/fact_sheets/Button_batteries/
 
 [^6]: Alder Hey Children's Hospital. Swallowed something. https://www.alderhey.nhs.uk/conditions/symptoms-checker/swallowed-something/
 
-[^7]: NHS. When to get urgent medical help for babies and children under 5 (https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/), Dehydration (https://www.nhs.uk/conditions/dehydration/), and Swallowing problems (https://www.nhs.uk/symptoms/swallowing-problems-dysphagia/).
+[^7]: NHS. When to get urgent medical help for babies and children under 5 (https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/), Dehydration (https://www.nhs.uk/conditions/dehydration/) y Swallowing problems (https://www.nhs.uk/symptoms/swallowing-problems-dysphagia/).

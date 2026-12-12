@@ -33,7 +33,7 @@ draft: false
 
 ## قبل 13 سنة: ليس بعد. ومن 13 سنة: نعم، بثلاث قواعد
 
-قبل 13 سنة، قولوا لطفلكم السبب الحقيقي: اللعبة مصنّفة للمراهقين، ويستطيع الغرباء التحدث إلى اللاعبين. ثم ابحثوا لفريق أبناء العمّ عن لعبة أخرى عبر [أداة اقتراح المحتوى](/tools/content-recommender).
+قبل 13 سنة، قولوا لطفلكم السبب الحقيقي: اللعبة مصنّفة للمراهقين، ويستطيع الغرباء التحدث إلى اللاعبين. ثم ابحثوا لفريق أبناء العمّ عن لعبة أخرى عبر أداة [تطبيقات وألعاب وبرامج مناسبة للعمر](/tools/content-recommender).
 
 ومن 13 سنة، نرى أن الجواب نعم، بعد الاتفاق على ثلاثة أمور:
 
@@ -45,7 +45,7 @@ draft: false
 
 ## "ابني مدمن على ببجي"
 
-اضطراب الألعاب (ICD-11) تشخيص يضعه الطبيب، وتقول منظمة الصحة العالمية إنه يصيب "نسبة صغيرة فقط" من اللاعبين.[^7] وإن صار اللعب يزاحم النوم أو المدرسة أو الأصدقاء، فاقرؤوا مقالنا عن [متى يصبح اللعب مشكلة](/articles/when-gaming-becomes-a-problem).
+اضطراب الألعاب (ICD-11) تشخيص يضعه الطبيب، وتقول منظمة الصحة العالمية إنه يصيب "نسبة صغيرة فقط" (ترجمتنا) من اللاعبين.[^7] وإن صار اللعب يزاحم النوم أو المدرسة أو الأصدقاء، فاقرؤوا مقالنا عن [متى يصبح اللعب مشكلة](/articles/when-gaming-becomes-a-problem).
 
 ## إن طلب لاعب صورًا أو مالًا
 
@@ -69,11 +69,11 @@ draft: false
 
 هذا المقال معلومات عامة وليس نصيحة طبية. إن كنتم قلقين على طفلكم، تحدّثوا إلى طبيبكم أو إلى مختصّ مؤهّل.
 
-[^1]: Apple App Store (Hong Kong). Free Fire, Garena International I Private Limited (page read on 11 December 2026). https://apps.apple.com/hk/app/free-fire/id1300146617?l=en
-[^2]: Apple App Store (United States). PUBG MOBILE, Tencent Mobile International Limited (page read on 11 December 2026). https://apps.apple.com/app/pubg-mobile/id1330123889
-[^3]: Google Play (United Kingdom). Free Fire (page read on 11 December 2026). https://play.google.com/store/apps/details?id=com.dts.freefireth&hl=en_GB&gl=GB
-[^4]: Google Play (United Kingdom). PUBG MOBILE (page read on 11 December 2026). https://play.google.com/store/apps/details?id=com.tencent.ig&hl=en_GB&gl=GB
-[^5]: PEGI. What do the labels mean? (page read on 11 December 2026). https://www.pegi.info/what-do-the-labels-mean
-[^6]: Apple. iPhone User Guide: Control access to hardware features on iPhone (page read on 11 December 2026). https://support.apple.com/guide/iphone/control-access-to-hardware-features-iph168c4bbd5/ios
-[^7]: World Health Organization (2020). Addictive behaviours: Gaming disorder (22 October 2020). https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder
-[^8]: Osborne Clarke (2026). Games with loot boxes get 16-plus age rating in Europe under PEGI overhaul (8 May 2026). https://www.osborneclarke.com/insights/games-loot-boxes-get-16-plus-age-rating-europe-under-pegi-overhaul
+[^1]: Apple App Store (هونغ كونغ). Free Fire, Garena International I Private Limited (اطّلعنا عليه في 11 ديسمبر 2026). https://apps.apple.com/hk/app/free-fire/id1300146617?l=en
+[^2]: Apple App Store (الولايات المتحدة). PUBG MOBILE, Tencent Mobile International Limited (اطّلعنا عليه في 11 ديسمبر 2026). https://apps.apple.com/app/pubg-mobile/id1330123889
+[^3]: Google Play (المملكة المتحدة). Free Fire (اطّلعنا عليه في 11 ديسمبر 2026). https://play.google.com/store/apps/details?id=com.dts.freefireth&hl=en_GB&gl=GB
+[^4]: Google Play (المملكة المتحدة). PUBG MOBILE (اطّلعنا عليه في 11 ديسمبر 2026). https://play.google.com/store/apps/details?id=com.tencent.ig&hl=en_GB&gl=GB
+[^5]: PEGI. What do the labels mean? (اطّلعنا عليه في 11 ديسمبر 2026). https://www.pegi.info/what-do-the-labels-mean
+[^6]: Apple. iPhone User Guide: Control access to hardware features on iPhone (اطّلعنا عليه في 11 ديسمبر 2026). https://support.apple.com/guide/iphone/control-access-to-hardware-features-iph168c4bbd5/ios
+[^7]: World Health Organization (2020). Addictive behaviours: Gaming disorder (22 أكتوبر 2020). https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder
+[^8]: Osborne Clarke (2026). Games with loot boxes get 16-plus age rating in Europe under PEGI overhaul (8 مايو 2026). https://www.osborneclarke.com/insights/games-loot-boxes-get-16-plus-age-rating-europe-under-pegi-overhaul

@@ -105,6 +105,14 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Planning fa
 
 Language fr, follow-ups (2026-12-12), language-fr-fB: pass
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: French government quote marked «(ترجمتنا)»; footnotes 1-2: gloss, dates and note in Arabic.
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
+Editor es, follow-ups (2026-12-12), editor-es-B: French government wording (translated) no longer in quotation marks; link text "planificador familiar de pantallas" (tool title).
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. French government advice now reported speech ("incluyen evitar las pantallas al despertar"), same meaning and attribution; planner link text matches the tool title; "logopeda" already glossed; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -115,9 +123,9 @@ Language fr, follow-ups (2026-12-12), language-fr-fB: pass
 | Translator fr      | written |                  | translator-polish | 2026-12-11 |
 | Language fr        | pass    | 45bf795acbe9b0c6 | language-fr-fB    | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-4   | 2026-12-11 |
-| Language ar        | pass    | 414c5e123956e00a | language-ar-3     | 2026-12-11 |
+| Language ar        | pass    | 404028bf2999b1fb | language-ar-fB    | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5   | 2026-12-11 |
-| Language es        | pass    | c66af10654be1108 | language-es-5     | 2026-12-11 |
+| Language es        | pass    | 335f7184776834a9 | language-es-fB    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4   | 2026-12-11 |
 | Language fa        | pass    | 2693cb62f8cbb2c9 | language-fa-4     | 2026-12-11 |
 | Advisor            | pass    | f91074c5312a558f | advisor           | 2026-12-11 |

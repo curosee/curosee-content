@@ -31,7 +31,7 @@ draft: false
 | --- | --- | --- |
 | طفلكم، برمزكم السري، رآه من فوق كتفكم أو خمّنه | إعدادات لم تغيّروها قد تغيّرت | غيّروه حيث لا يرى أحد الشاشة |
 | طفلكم، على جهاز أو حساب آخر: جهاز لوحي لأخيه، أو هاتف قديم، أو جهاز ألعاب | يُظهر التقرير وقتًا أقل ممّا رأيتم | اسألوه أي جهاز. ضعوه في غرفة مشتركة، أو أضيفوه إلى إعدادات العائلة |
-| طفلكم، في متصفح لا يشمله فلتركم | مواقع محظورة تُفتح على iPhone أو iPad أو حاسوب. تقول Google إن فلتر Chrome لديها لا يصل إلى المتصفحات الأخرى على هذه الأجهزة، وإنه "لا يوجد فلتر مثالي"[^4] | استخدموا أدوات الرقابة في الجهاز نفسه، وتحدّثوا معه |
+| طفلكم، في متصفح لا يشمله فلتركم | مواقع محظورة تُفتح على iPhone أو iPad أو حاسوب. تقول Google إن فلتر Chrome لديها لا يصل إلى المتصفحات الأخرى على هذه الأجهزة، وإنه "لا يوجد فلتر مثالي" (ترجمتنا)[^4] | استخدموا أدوات الرقابة في الجهاز نفسه، وتحدّثوا معه |
 | ابنكم المراهق، على Android | إشعار بأن الإشراف قد توقّف[^3] | تحدّثوا معه في اليوم نفسه |
 | صديق، أو هاتف صديق | لا يظهر شيء، لكن القصة لا تستقيم | تحدّثوا معه: لا يوجد إعداد يغطّي هذا |
 
@@ -59,7 +59,7 @@ draft: false
 
 إن تحدّث طفلكم عن إيذاء نفسه أو عن عدم رغبته في الحياة، فاطلبوا المساعدة اليوم وابقوا معه.
 
-[^1]: Department for Science, Innovation and Technology (14 July 2026). Children's circumvention behaviours online. Survey by BMG Research of 2,299 UK children aged 11 to 17, 18 to 29 May 2026. https://www.gov.uk/government/publications/childrens-circumvention-behaviours-online/childrens-circumvention-behaviours-online
+[^1]: Department for Science, Innovation and Technology (14 يوليو 2026). Children's circumvention behaviours online. استطلاع أجرته BMG Research شمل 2299 طفلًا في المملكة المتحدة تتراوح أعمارهم بين 11 و17 سنة، من 18 إلى 29 مايو 2026. https://www.gov.uk/government/publications/childrens-circumvention-behaviours-online/childrens-circumvention-behaviours-online
 
 [^2]: Apple Support. Set, change, and manage a Screen Time passcode. https://support.apple.com/guide/child-safety/set-change-and-manage-a-screen-time-passcode-ty3v2rlzjie5/web
 

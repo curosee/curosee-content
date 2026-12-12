@@ -71,7 +71,7 @@ Sí. Lo que importa es si tu hijo está creando algo o solo mirando.
 | Dibujos animados en reproducción automática | Dibujar, pintar o hacer un cómic en una app |
 | Seguir tendencias | Componer música o aprender a programar |
 
-Las apps de creación siguen contando como tiempo de pantalla, así que vigila el equilibrio y el sueño. Nuestro [recomendador de contenidos](/tools/content-recommender) puede sugerir apps y programas creativos para la edad de tu hijo.
+Las apps de creación siguen contando como tiempo de pantalla, así que vigila el equilibrio y el sueño. Nuestra herramienta [Apps, juegos y series según la edad](/tools/content-recommender) puede sugerir apps y programas creativos para la edad de tu hijo.
 
 ## ¿Cómo preparo un rincón del "sí"?
 
@@ -88,7 +88,7 @@ Cambia algunos objetos cada par de semanas para que parezca nuevo. Cuenta con al
 
 ## ¿Qué es la regla de los 10 minutos?
 
-Cuando tu hijo diga "me aburro", acuerden esperar 10 minutos antes de cualquier pantalla. Señala el rincón del "sí" o el bote de ideas y luego da un paso atrás. Si no encuentra nada, tampoco pasa nada: con la práctica puede ser más fácil. Para más ideas según la edad y el tiempo, prueba nuestro [buscador de actividades](/printables/activities).
+Cuando tu hijo diga "me aburro", acuerden esperar 10 minutos antes de cualquier pantalla. Señala el rincón del "sí" o el bote de ideas y luego da un paso atrás. Si no encuentra nada, tampoco pasa nada: con la práctica puede ser más fácil. Para más ideas según la edad y el tiempo, prueba nuestro [buscador de actividades sin pantallas](/printables/activities).
 
 ## ¿Qué ideas puedo poner en el bote?
 
@@ -110,7 +110,7 @@ Funcionan mejor las ideas cortas, con cosas que ya tienes en casa. Aquí tienes 
 3. Doblen los papeles y métanlos en el bote.
 4. La próxima vez que alguien se aburra, saca un papel. Puede cambiarlo una vez.
 
-Imprimible: nuestro [buscador de actividades](/printables/activities) sugiere ideas según la edad y el tiempo, con tarjetas que puedes imprimir y meter en el bote. Los papeles escritos a mano sirven igual de bien.
+Imprimible: nuestro [buscador de actividades sin pantallas](/printables/activities) sugiere ideas según la edad y el tiempo, con tarjetas que puedes imprimir y meter en el bote. Los papeles escritos a mano sirven igual de bien.
 
 [^1]: Mann S, Cadman R (2014). Does Being Bored Make Us More Creative? *Creativity Research Journal*, 26(2), 165-173. https://doi.org/10.1080/10400419.2014.901073
 [^2]: Yogman M, Garner A, Hutchinson J, Hirsh-Pasek K, Golinkoff RM; AAP Committee on Psychosocial Aspects of Child and Family Health; Council on Communications and Media (2018). The Power of Play: A Pediatric Role in Enhancing Development in Young Children. *Pediatrics*, 142(3), e20182058. https://doi.org/10.1542/peds.2018-2058

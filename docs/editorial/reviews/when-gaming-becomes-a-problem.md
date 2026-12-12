@@ -8,10 +8,14 @@ Two safety checkers read it before the corrections, after each of two rounds of 
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Plan médias familial »; footnote dates, 'consulté le' and glosses in French.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: link text: «خطة الإعلام العائلية», course «شخص أحبه غارق في الشاشات»; footnotes 1 and 6 glosses in Arabic.
+
+Editor es, follow-ups (2026-12-12), editor-es-B: course link text matches course-names.md ("…perdido entre las pantallas"); tool link text "Plan familiar de medios"; footnote 6 gloss in Spanish. No vosotros forms found (the hits were "acordadas"/"nosotros").
+
 ## Verdicts
 
-| Check | Verdict | Text | By | Date |
-| --- | --- | --- | --- | --- |
-| Quality and safety | pass | 93dca4215f8b2f97 | safety-3 | 2026-12-11 |
-| Second safety | pass | 93dca4215f8b2f97 | safety-4 | 2026-12-11 |
-| Advisor | pass | 93dca4215f8b2f97 | advisor | 2026-12-11 |
+| Check              | Verdict | Text             | By       | Date       |
+| ------------------ | ------- | ---------------- | -------- | ---------- |
+| Quality and safety | pass    | 93dca4215f8b2f97 | safety-3 | 2026-12-11 |
+| Second safety      | pass    | 93dca4215f8b2f97 | safety-4 | 2026-12-11 |
+| Advisor            | pass    | 93dca4215f8b2f97 | advisor  | 2026-12-11 |

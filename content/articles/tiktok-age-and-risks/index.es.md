@@ -44,7 +44,7 @@ Una vez por semana, siéntate con tu hijo y recorre con él su feed Para ti dura
 
 Por la noche, el teléfono duerme fuera del dormitorio. Por qué importa la hora de dormir: [las pantallas antes de dormir](/articles/screen-time-before-bed). Si un desconocido le escribe a tu hijo o le ofrece regalos en un LIVE, tu hijo acude a ti, y nadie se queda sin la app por eso. Qué hacer después: [desconocidos y amenazas en internet](/articles/child-cyberbullied-what-to-do).
 
-Para pasar de revisar el feed a conversaciones que duren, empieza el primer módulo gratuito de nuestro curso [Criar personas en un mundo digital](/courses/raising-humans-digital-world).
+Para pasar de revisar el feed a conversaciones que duren, empieza el primer módulo gratuito de nuestro curso [Criar a los hijos en un mundo digital](/courses/raising-humans-digital-world).
 
 ## Prueba esto sin pantallas
 

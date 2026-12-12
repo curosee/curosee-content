@@ -63,7 +63,7 @@ draft: false
 
 هذا المقال معلومات عامة وليس نصيحة طبية. إن كنتم قلقين على طفلكم، تحدّثوا إلى طبيبكم أو إلى مختصّ مؤهّل.
 
-[^1]: Spilka S, Godeau E (2026). L'utilisation des réseaux sociaux se développe au collège. *La Santé en action*, 474, page 10. Santé publique France. https://www.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006811.pdf
+[^1]: Spilka S, Godeau E (2026). L'utilisation des réseaux sociaux se développe au collège. *La Santé en action*, 474، ص 10. Santé publique France. https://www.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006811.pdf
 
 [^2]: WHO Regional Office for Europe (2024). Teens, screens and mental health. https://www.who.int/europe/news-room/25-09-2024-teens--screens-and-mental-health
 

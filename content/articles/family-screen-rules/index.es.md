@@ -69,10 +69,10 @@ Que la primera reunión sea corta y ligera. Siempre se pueden añadir cosas desp
 
 1. **Empezar por lo que ya funciona** (2 minutos). Nombra un buen hábito con las pantallas que ya tenga tu familia.
 2. **Repasar las cinco preguntas** (10 minutos). Cada persona propone una norma, también los adultos. Un padre puede elegir «nada de móvil durante el cuento de la noche».
-3. **Ponerlo por escrito** (5 minutos), en una hoja o en nuestro [acuerdo familiar en blanco](/print/family-agreement-blank). Usa las palabras de tu hijo. Los más pequeños pueden hacer un dibujo junto a cada norma.
+3. **Ponerlo por escrito** (5 minutos), en una hoja o en nuestro [acuerdo familiar sobre pantallas (en blanco)](/print/family-agreement-blank). Usa las palabras de tu hijo. Los más pequeños pueden hacer un dibujo junto a cada norma.
 4. **Firmar y poner fecha de revisión** (3 minutos). Colócalo donde todos lo vean y elige una fecha dentro de unos tres meses.
 
-Si prefieres rellenarlo en pantalla, nuestra [herramienta de plan de medios](/tools/media-plan) sigue los mismos pasos. Para organizar la semana, prueba el [planificador familiar](/tools/family-scheduler).
+Si prefieres rellenarlo en pantalla, nuestra herramienta [Plan familiar de medios](/tools/media-plan) sigue los mismos pasos. Para organizar la semana, prueba el [planificador familiar de pantallas](/tools/family-scheduler).
 
 ## ¿Cómo hacer más fácil apagar la pantalla?
 
@@ -107,7 +107,7 @@ Organiza una reunión familiar de 20 minutos con papel y bolígrafos, sin pantal
 
 **Tiempo:** 20 minutos. **Edades:** a partir de 4 años (los más pequeños pueden dibujar). **Necesitas:** papel y bolígrafos.
 
-Imprime nuestro [acuerdo familiar en blanco](/print/family-agreement-blank) para escribir las normas, o rellénalo con la [herramienta de plan de medios](/tools/media-plan).
+Imprime nuestro [acuerdo familiar sobre pantallas (en blanco)](/print/family-agreement-blank) para escribir las normas, o rellénalo con la herramienta [Plan familiar de medios](/tools/media-plan).
 
 ## Fuentes
 

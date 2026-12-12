@@ -35,7 +35,7 @@ Esta es nuestra opinión, no un calendario sacado de la investigación.
 | Final de la primera semana | Menos peticiones, uno o dos juegos nuevos | El hueco empieza a llenarse | Enfado que acaba en hacer daño a alguien |
 | Segunda semana | Juego, amigos, acostarse antes, o todavía nada | Juzga el descanso por esta semana | Ánimo bajo, comer mal o dormir mal sin que mejore |
 
-El primer día, dile a tu hijo que no es un castigo y pon la fecha de fin en la nevera. Nuestro [reto de descanso de pantallas](/tools/detox-challenge) te deja elegir 14 días e ir marcándolos. En papel, imprime dos veces nuestra [tabla de la semana sin pantallas](/printables/screen-free-week). Para la hora vacía, lee [niños aburridos](/articles/bored-kids-without-screens).
+El primer día, dile a tu hijo que no es un castigo y pon la fecha de fin en la nevera. Nuestro [reto familiar de descanso de pantallas](/tools/detox-challenge) te deja elegir 14 días e ir marcándolos. En papel, imprime dos veces nuestra tabla [Nuestra semana sin pantallas](/printables/screen-free-week). Para la hora vacía, lee [niños aburridos](/articles/bored-kids-without-screens).
 
 El móvil de un adolescente puede ser su vínculo con los amigos o con quien le apoya, así que acuerda el descanso con él.
 

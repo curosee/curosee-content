@@ -25,7 +25,7 @@ draft: false
 
 ## الفيديوهات الحسية: ألوان زاهية وحركة كثيرة
 
-تعرض الفيديوهات الحسية أشكالًا وألوانًا زاهية تتحرّك على أنغام الموسيقى. والألوان الزاهية والحركة المستمرّة جزء مما تسمّيه اللجنة البريطانية المحتوى "السريع الإيقاع"، وتنصح بتجنّبه. وتقترح بدلًا منه محتوى هادئًا فيه وجوه وحركة قليلة وخلفيات بسيطة.[^3] وتلاحظ اللجنة أيضًا أن المولودين حديثًا لا يستطيعون بعد تثبيت نظرهم على شاشة.[^3]
+تعرض الفيديوهات الحسية أشكالًا وألوانًا زاهية تتحرّك على أنغام الموسيقى. والألوان الزاهية والحركة المستمرّة جزء مما تسمّيه اللجنة البريطانية المحتوى "السريع الإيقاع" (ترجمتنا)، وتنصح بتجنّبه. وتقترح بدلًا منه محتوى هادئًا فيه وجوه وحركة قليلة وخلفيات بسيطة.[^3] وتلاحظ اللجنة أيضًا أن المولودين حديثًا لا يستطيعون بعد تثبيت نظرهم على شاشة.[^3]
 
 ## إن استخدمتم فيديو، فمن 18 شهرًا إلى سنتين
 
@@ -74,9 +74,9 @@ draft: false
 
 [^2]: Strouse GA, Samson JE (2021). Learning from video: a meta-analysis of the video deficit in children ages 0 to 6 years. *Child Development*, 92(1), e20-e38. https://doi.org/10.1111/cdev.13429
 
-[^3]: Early Years Screen Time Advisory Group (2026). Screen use by children aged under 5: independent report. Department for Education and Department of Health and Social Care, pp. 4, 9 and 22. https://www.gov.uk/government/publications/screen-use-by-children-aged-under-5
+[^3]: Early Years Screen Time Advisory Group (2026). Screen use by children aged under 5: independent report. Department for Education and Department of Health and Social Care، ص 4 و9 و22. https://www.gov.uk/government/publications/screen-use-by-children-aged-under-5
 
-[^4]: World Health Organization (2019). To grow up healthy, children need to sit less and play more (news release, 24 April 2019). https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
+[^4]: World Health Organization (2019). To grow up healthy, children need to sit less and play more (بيان صحفي، 24 أبريل 2019). https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
 
 [^5]: Best Start in Life, UK Government (2026). Screen time for under 5s. https://beststartinlife.gov.uk/screen-time-under-5s
 

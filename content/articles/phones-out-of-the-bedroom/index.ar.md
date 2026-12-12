@@ -63,12 +63,12 @@ draft: false
 
 هذا المقال معلومات عامة وليس نصيحة طبية. إن كنتم قلقين على طفلكم، تحدّثوا إلى طبيبكم أو إلى مختصّ مؤهّل.
 
-[^1]: Siebers T, Beyens I, Baumgartner SE, Valkenburg PM (2026). Adolescents' digital nightlife: the comparative effects of day- and nighttime smartphone use on sleep quality. *Communication Research*, 53(5), 632-658. https://doi.org/10.1177/00936502241276793. Free full text: https://pure.uva.nl/ws/files/335600142/Adolescents_digital_nightlife.pdf
+[^1]: Siebers T, Beyens I, Baumgartner SE, Valkenburg PM (2026). Adolescents' digital nightlife: the comparative effects of day- and nighttime smartphone use on sleep quality. *Communication Research*, 53(5), 632-658. https://doi.org/10.1177/00936502241276793. النص الكامل مجانًا: https://pure.uva.nl/ws/files/335600142/Adolescents_digital_nightlife.pdf
 
-[^2]: Folkhälsomyndigheten, the Public Health Agency of Sweden (2024). Hjälp ditt barn på nätet. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/
+[^2]: Folkhälsomyndigheten، وكالة الصحة العامة السويدية (2024). Hjälp ditt barn på nätet. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/
 
 [^3]: Asociación Española de Pediatría (2025). Plan Digital Familiar. https://plandigitalfamiliar.aeped.es/
 
-[^4]: Daniels A, Pillion M, Rullo B, et al. (2023). Technology use as a sleep-onset aid: are adolescents using apps to distract themselves from negative thoughts? *Sleep Advances*, 4(1), zpac047. https://doi.org/10.1093/sleepadvances/zpac047. Where the teenagers lived: Flinders University news, https://news.flinders.edu.au/blog/2023/03/16/plus-side-of-app-use-before-bed/
+[^4]: Daniels A, Pillion M, Rullo B, et al. (2023). Technology use as a sleep-onset aid: are adolescents using apps to distract themselves from negative thoughts? *Sleep Advances*, 4(1), zpac047. https://doi.org/10.1093/sleepadvances/zpac047. مكان إقامة المراهقين: خبر من Flinders University، https://news.flinders.edu.au/blog/2023/03/16/plus-side-of-app-use-before-bed/
 
-[^5]: Canadian Paediatric Society (2019, reaffirmed 2025). Digital media: promoting healthy screen use in school-aged children and adolescents. https://cps.ca/en/documents/position/digital-media
+[^5]: Canadian Paediatric Society (2019، أُعيد تأكيده في 2025). Digital media: promoting healthy screen use in school-aged children and adolescents. https://cps.ca/en/documents/position/digital-media

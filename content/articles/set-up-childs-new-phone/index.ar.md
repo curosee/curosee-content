@@ -38,7 +38,7 @@ draft: false
 4. **المكالمات والرسائل.** أضيفوا العائلة والأصدقاء والمدرسة وشخصًا بالغًا موثوقًا لا يعيش معكم، وخط مساعدة مجانيًا للأطفال (يعرض موقع [Find A Helpline](https://findahelpline.com) هذه الخطوط حسب البلد). وإلا فقد تحجب هذه الإعدادات تلك المكالمة. ولا تصل هذه الإعدادات إلى WhatsApp ولا Snapchat ولا الألعاب. هناك، أكثر ما يساعد هو الوعد في الخطوة 1.
 5. **المتصلون المجهولون.** يمكن تحويلهم إلى البريد الصوتي، وتتفقّدونه معًا.
 6. **حدود التطبيقات.** اختاروها مع طفلكم.
-7. **الاتفاق.** يقول [نموذج الاتفاق العائلي الفارغ](/print/family-agreement-blank) من الأصل إن الهواتف تُشحن خارج غرف النوم، وإن أحدًا لا يُعاقَب لأنه أخبر. ويوقّع الكبار أيضًا. ولمزيد من القواعد، جرّبوا [أداة الخطة الإعلامية](/tools/media-plan).
+7. **الاتفاق.** يقول [نموذج الاتفاق العائلي الفارغ](/print/family-agreement-blank) من الأصل إن الهواتف تُشحن خارج غرف النوم، وإن أحدًا لا يُعاقَب لأنه أخبر. ويوقّع الكبار أيضًا. ولمزيد من القواعد، جرّبوا أداة [خطة الإعلام العائلية](/tools/media-plan).
 8. **الشحن.** امشوا معًا لتضعوا الهاتف في مكان نومه.
 
 ## أين تضغطون
@@ -78,8 +78,8 @@ draft: false
 3. أخفوا الورقة. واختبروا بعضكم بعضًا على الفطور، والكبار أيضًا. نظن أن الأطفال سيفوزون.
 
 [^1]: Carter B, Rees P, Hale L, Bhattacharjee D, Paradkar MS (2016). Association between portable screen-based media device access or use and sleep outcomes. *JAMA Pediatrics*, 170(12), 1202-1208. https://pubmed.ncbi.nlm.nih.gov/27802500/
-[^2]: Apple (14 September 2026). Apple's new child safety features now available. https://www.apple.com/newsroom/2026/09/apples-new-child-safety-features-now-available/
-[^3]: Apple (26 October 2026). Region-specific rules for managing an Apple Account. https://support.apple.com/125666. Google، الأعمار والدقائق الخمس عشرة: https://support.google.com/accounts/answer/1350409 و https://support.google.com/families/answer/7103338
+[^2]: Apple (14 سبتمبر 2026). Apple's new child safety features now available. https://www.apple.com/newsroom/2026/09/apples-new-child-safety-features-now-available/
+[^3]: Apple (26 أكتوبر 2026). Region-specific rules for managing an Apple Account. https://support.apple.com/125666. Google، الأعمار والدقائق الخمس عشرة: https://support.google.com/accounts/answer/1350409 و https://support.google.com/families/answer/7103338
 [^4]: CNIL (2021). Recommandation 5 : promouvoir des outils de contrôle parental respectueux de la vie privée et de l'intérêt de l'enfant. https://cnil.fr/fr/recommandation-5-promouvoir-des-outils-de-controle-parental-respectueux-de-la-vie-privee-et-de
 [^5]: دعم Apple: [إنشاء حساب طفل](https://support.apple.com/102617)، [طلب الشراء](https://support.apple.com/105055)، [الجدول والوقت المسموح والمواقع](https://support.apple.com/105121)، [الموقع](https://support.apple.com/en-gw/105107)، [جهات الاتصال المسموح بها](https://support.apple.com/149088)، [المتصلون المجهولون](https://support.apple.com/en-us/111106).
 [^6]: مساعدة Google: [الأجهزة وحدود التطبيقات](https://support.google.com/families/answer/7101025)، [إنشاء حساب طفل](https://support.google.com/families/answer/7103338)، [الموافقات](https://support.google.com/families/answer/7039872)، [وقت التوقف](https://support.google.com/families/answer/15938652)، [المواقع](https://support.google.com/families/answer/7087030)، [الموقع](https://support.google.com/families/answer/7103413)، [جهات الاتصال](https://support.google.com/families/answer/15843584).
