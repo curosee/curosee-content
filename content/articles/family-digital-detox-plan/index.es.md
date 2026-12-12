@@ -23,7 +23,7 @@ Las pantallas del colegio y del trabajo se quedan. Los adolescentes escriben su 
 
 ## Siete horas, siete días
 
-Para familias con un niño de 6 años o más. Con los más pequeños, usa en su lugar nuestras [tarjetas de actividades de 3 a 5 años](/printables/activity-cards-ages-3-5).
+Para familias con un niño de 6 años o más. Con los más pequeños, usa en su lugar nuestras [Tarjetas de actividades sin pantallas: de 3 a 5 años](/printables/activity-cards-ages-3-5).
 
 | Día | La hora | Haz esto en su lugar |
 | --- | --- | --- |

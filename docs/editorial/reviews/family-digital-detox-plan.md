@@ -115,6 +115,8 @@ Editor es, follow-ups (2026-12-12), editor-es-A: link text "Aprender un juego de
 
 Language es, follow-ups (2026-12-12), language-es-fA: pass. Optional: the age-deck link text (tarjetas de actividades de 3 a 5 años) could follow the deck title (Tarjetas de actividades sin pantallas: de 3 a 5 años).
 
+Editor es, round 2 (2026-12-12), editor-es-r2: deck link text is now the printable's title in the app, «Tarjetas de actividades sin pantallas: de 3 a 5 años».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
