@@ -91,6 +91,16 @@ Fail, one fix (the locale's logopeda ruling). Safety compared word by word: unde
 
 Pass. The required fix is in: "necesita pronto un médico o un logopeda (terapeuta del habla y el lenguaje)". Also applied: "el control remoto", "la fila de los zapatos (la explicamos más abajo)", "ceras o crayones", and the under-3 line "solo ceras o crayones gruesos, y tú siempre a su lado, al alcance de la mano" (as strong as the source). Nothing else changed. sourceHash 32a2a99e2c1d1545 matches, status machine.
 
+### Language fa (language-fa-4, round 1)
+
+- FAIL (safety, a warning sign narrowed): «...ممکن است مضطرب باشد یا در مدرسه آزار و قلدری ببیند.» The source says "may be anxious or being bullied" and does not say where. A child can be bullied on the way, online or by a sibling, and still dread school mornings; «در مدرسه» tells the parent to look in one place only. Write: «...ممکن است مضطرب باشد یا مورد آزار و قلدری قرار گرفته باشد.»
+- Everything else matches. Safety: under 3 «هیچ چیزی که آن‌قدر کوچک باشد که قورت داده شود، فقط مداد رنگی‌های کلفت، و شما در فاصلهٔ یک دست از او می‌مانید»; speech «به‌زودی به پزشک یا گفتاردرمانگر نیاز دارد. صبحِ بدون صفحه‌نمایش جای آن را نمی‌گیرد»; «این یک ارتباط است، نه اثبات»; «هیچ‌کدام از این دو پژوهش نشان نمی‌دهد...»; never a sticker for no screen, never screen time as the prize; talk to the teacher and your doctor. Facts: ۸:۱۰, شش‌ساله, ۱۶۷ and ۱۰۹ children ۳ و نیم تا ۶ و نیم, ۴۴٪ against ۲۲٪, ۶۰ four-year-olds, ۹ دقیقه, ۷:۳۰ and ۸, ۳ تا ۵ and ۶ تا ۱۰, ۱۴ روزه, ۵:۳۰, ۵ دقیقه and ۳ تا ۱۰; three footnotes and six links unchanged. «بدون صفحه» and «برنامه‌ریز زمان صفحه برای خانواده» match messages/fa.json (toolFamilyScheduler); «جدول برچسب» is the glossary term. Frontmatter: sourceHash 32a2a99e2c1d1545 matches, status machine, title 56, seo.title and description 149.
+- Optional: «حالا دارد شما را دیر می‌کند» is a calque; write «حالا باعث می‌شود دیرتان شود». «اگر خستگی است که صبح‌ها را می‌گرداند» → «اگر ریشهٔ صبح‌های سخت خستگی است». «بعد صف کفش که پایین‌تر آمده» can read as a line that has been lowered; write «بعد صف کفش (پایین‌تر توضیح داده‌ایم)». «در فاصلهٔ یک دست از او می‌مانید» → «جایی می‌مانید که دستتان به او برسد».
+
+### Language fa (language-fa-4, round 2)
+
+- The round 1 failure is fixed: «ممکن است مضطرب باشد یا مورد آزار و قلدری قرار گرفته باشد», no place named, as in the source. The four optional changes are in; the under-3 sentence keeps all three parts («فقط مداد رنگی‌های کلفت، و شما جایی می‌مانید که دستتان به او برسد»). Nothing else changed; sourceHash 32a2a99e2c1d1545 unchanged.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -104,4 +114,6 @@ Pass. The required fix is in: "necesita pronto un médico o un logopeda (terapeu
 | Language ar        | pass    | 414c5e123956e00a | language-ar-3     | 2026-12-11 |
 | Translator es      | written |                  | translator-es-5   | 2026-12-11 |
 | Language es        | pass    | c66af10654be1108 | language-es-5     | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-4   | 2026-12-11 |
+| Language fa        | pass    | 2693cb62f8cbb2c9 | language-fa-4     | 2026-12-11 |
 | Advisor            | pass    | f91074c5312a558f | advisor           | 2026-12-11 |

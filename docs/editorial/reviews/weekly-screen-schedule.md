@@ -68,6 +68,15 @@ Pass. Safety compared word by word: under 2 no screen slots, OMS (2019) does not
 
 Pass. Diff read: title "Horario semanal de pantallas familiar, con plantilla gratis" (59 characters, meaning kept); the under-3 line now "no uses alfileres, chinchetas ni broches de ningún tipo" (still "none at all"), "no sujetas con un broche", "rotuladores o marcadores". Nothing else changed. sourceHash 3dfec685aa5c6a84 matches, status machine.
 
+### Language fa (language-fa-4, round 1)
+
+- None. Safety and ages: «برای کودک زیر ۲ سال، اصلاً زمانی برای صفحه‌نمایش برنامه‌ریزی نکنید: سازمان جهانی بهداشت (۲۰۱۹) در این سن زمان صفحه‌نمایش را توصیه نمی‌کند»; Australia (۲۰۱۹) as one country's figure, ۲ hours, schoolwork not counted; from ۵ no number of hours; the plate planner's «اگر کودک زیر ۳ سال دور و برتان است، اصلاً از سنجاق یا گیره استفاده نکنید»; the child never carries messages between two homes; ADHD/autism with the people who support the child. Facts: ten minutes, up to six people, four weeks, ۱۵ دقیقه and ۴ تا ۸ سال; two footnotes and four links unchanged. Every planner label matches messages/fa.json (toolFamilyScheduler): «شروع با یک الگو», «روزهای مدرسه», «بدون صفحه», «محدود», «صفحه آزاد», «همهٔ خانواده», «قانون‌های ما به زبان ساده», «چاپ». Glossary: «زمان تفریحی پای صفحه‌نمایش», «سازمان جهانی بهداشت». Frontmatter: sourceHash 3dfec685aa5c6a84 matches, status machine, title 54 characters, description 157.
+- Optional: «تا هیچ‌کس روزی پنجاه بار سر _اینکه آیا_ بحث نکند» is stiff; write «تا هیچ‌کس روزی پنجاه بار سر _اینکه بشود یا نه_ بحث نکند». Heading «سه حرکت» → «سه قدم».
+
+### Language fa (language-fa-4, round 2)
+
+- None. Only «اینکه بشود یا نه» and the heading «سه قدم» changed; sourceHash 3dfec685aa5c6a84 unchanged.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -79,4 +88,6 @@ Pass. Diff read: title "Horario semanal de pantallas familiar, con plantilla gra
 | Language ar        | pass    | 0e64d82b4d500696 | language-ar-4   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
 | Language es        | pass    | 8977acc5f2f566de | language-es-5   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
+| Language fa        | pass    | 748931f97476835d | language-fa-4   | 2026-12-11 |
 | Advisor            | pass    | 00ea594bf95e7faa | advisor         | 2026-12-11 |

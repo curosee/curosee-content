@@ -13,9 +13,6 @@ articles:
   audiobooks-instead-of-screens:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
-  bedtime-routine-chart:
-    locales: [fa]
-    reason: due 2026-12-25
   block-adult-sites-home-router:
     locales: [fr, fa]
     reason: due 2026-12-25
@@ -92,13 +89,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   phone-contract-for-kids:
-    locales: [fr, fa]
-    reason: due 2026-12-25
-  phones-out-of-the-bedroom:
-    locales: [fa]
-    reason: due 2026-12-25
-  phones-without-internet-for-kids:
-    locales: [fa]
+    locales: [fr]
     reason: due 2026-12-25
   posting-photos-of-children:
     locales: [fr, es, ar, fa]
@@ -114,9 +105,6 @@ articles:
     reason: due 2026-12-25
   screen-free-activities-for-teens:
     locales: [fr, es, ar, fa]
-    reason: due 2026-12-25
-  screens-before-school:
-    locales: [fa]
     reason: due 2026-12-25
   set-up-childs-new-phone:
     locales: [fr, fa]
@@ -149,7 +137,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   weekly-screen-schedule:
-    locales: [fr, fa]
+    locales: [fr]
     reason: due 2026-12-25
   whatsapp-age-and-class-groups:
     locales: [es, ar, fa]
