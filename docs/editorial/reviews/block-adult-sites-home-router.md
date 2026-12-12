@@ -123,6 +123,8 @@ Optional:
 
 - The DNS addresses are in backticks, the source has plain text. Harmless (keeps them left-to-right); keep.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: footnotes 2-7: dates, "For example" and "in" in Spanish.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
