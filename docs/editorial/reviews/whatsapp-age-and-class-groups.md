@@ -60,6 +60,18 @@ Left out, because not confirmed this week: the menu path for group privacy (faq.
 - Translator fr, polish (2026-12-11): applied the language checker's two optional suggestions: "si le réglage Confidentialité > Groupes est sur « Mes contacts »"; "Si cela a déjà commencé".
 - Language fr, polish re-check (language-fr-2, 2026-12-11): checked the two polish changes against the English: "si le réglage Confidentialité > Groupes est sur « Mes contacts »" keeps who can add the child and the footnotes [^3][^5]; "Si cela a déjà commencé" with the link unchanged; U+00A0 correct. Pass.
 
+### Language ar (language-ar-7, round 1)
+
+None.
+
+Checked and fine. Safety: the sexual-picture lines keep both halves as in the source: what the child is told («لا تلتقط أبدًا صورة شاشة لصورة جنسية لأي شخص، ولا تُعِد إرسالها») and what the parent does («فلا تلتقطوا لها صورة شاشة ولا تنسخوها ولا تعيدوا إرسالها، ولا تعرضوها على المدرسة»), then write down the group, who sent it and when, and «واسألوا الشرطة أو جهة لحماية الطفل». The telling promise «لن تخسر هاتفك لأنك أخبرتني» and "doesn't have to answer back or prove anything" are kept. Both help-wording sentences are word for word, in order. Facts: 8.15 («الثامنة والربع»), 11, ninety, thirty, 13 (terms in and outside Europe, "or higher if your country requires it"), "where WhatsApp offers it", every table cell (PIN, messages stay encrypted, teen controls since September 2026, both must agree, secret reading breaks the deal), March 2026 country by country, countries not named, 2023, 1,200, 8 to 18, 15% and 25%, three days, one week; footnotes 1 to 6 and the 4 links unchanged. Link text for the printable («نموذج الاتفاق العائلي الفارغ») matches the other ar articles. English menu labels with Arabic glosses are fine. sourceHash 42132c0ecf974b15 is the source's; status machine; title 47 characters, description 148. Arabic punctuation, Western digits, plural أنتم, no HTML.
+
+Optional: "في ليلة دراسية" → "في مساء يوم دراسي" (a calque of "school night"). Optional: «والمخصّصة لـ"ما قبل المراهقة"» → «والمخصّصة للأطفال قبل سن المراهقة» (the quotation marks present our translation as WhatsApp's word; without them nothing is lost).
+
+### Language ar (language-ar-7, round 2)
+
+None. Only the two optional wordings changed, as given (a58b090): «في مساء يوم دراسي» and «والمخصّصة للأطفال قبل سن المراهقة». Time, numbers and safety lines unchanged.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -69,4 +81,6 @@ Left out, because not confirmed this week: the menu path for group privacy (faq.
 | Quality and safety | pass    | 64526b3c49483a07 | safety-bh         | 2026-12-11 |
 | Translator fr      | written |                  | translator-polish | 2026-12-11 |
 | Language fr        | pass    | 1892a9ed2058240c | language-fr-2     | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-7   | 2026-12-11 |
+| Language ar        | pass    | 5affc194ff38b494 | language-ar-7     | 2026-12-11 |
 | Advisor            | pass    | 64526b3c49483a07 | advisor           | 2026-12-11 |
