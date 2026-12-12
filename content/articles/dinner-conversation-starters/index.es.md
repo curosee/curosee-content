@@ -17,7 +17,7 @@ draft: false
 
 ## El bol de preguntas
 
-Imprime nuestra tarjeta [El bol de preguntas de la cena](/printables/activities/dinner-table-questions), sola o con las [tarjetas de actividades en familia](/printables/activity-cards-together). Cada persona escribe tres preguntas en papelitos, de la tabla de abajo o propias, y los mete doblados en un bol. Por turnos, cada uno saca uno. Dos o tres por comida son suficientes, y el más pequeño saca primero. Escucha sin corregir y sin convertir la respuesta en una lección.
+Imprime nuestra tarjeta [El bol de preguntas de la cena](/printables/activities/dinner-table-questions), sola o con las [Tarjetas de actividades sin pantallas: todos juntos](/printables/activity-cards-together). Cada persona escribe tres preguntas en papelitos, de la tabla de abajo o propias, y los mete doblados en un bol. Por turnos, cada uno saca uno. Dos o tres por comida son suficientes, y el más pequeño saca primero. Escucha sin corregir y sin convertir la respuesta en una lección.
 
 Deja las tareas del colegio, las notas y el comportamiento para otro momento. En una encuesta sueca a 703 chicos y chicas de 14 años y a sus padres, lo que los padres sabían venía sobre todo de lo que los adolescentes decidían contar, no de vigilarlos.[^1] Es una relación, no una prueba, pero la cena es un buen momento para contar cosas.
 

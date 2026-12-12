@@ -103,6 +103,8 @@ Optional: none.
 
 - The optional fix is in (f31ecf4): «نه از سر زدن و وارسی». Nothing else changed.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: printable link text "Tarjetas de actividades sin pantallas: todos juntos".
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
