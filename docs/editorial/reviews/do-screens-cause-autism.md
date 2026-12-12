@@ -114,6 +114,8 @@ Checked the diff (c984091): the new title « Les écrans causent-ils l'autisme ?
 
 - Optional note applied: "هم‌سطح چشم‌های فرزندتان". The diff touches nothing else. None.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: two translated labels now quote the English original with the translation in brackets; translated quote «no está suficientemente respaldada» as reported speech.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
