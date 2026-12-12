@@ -120,6 +120,8 @@ Checked the diff (3ae9444): « Si un inconnu envoie des messages à votre ado o
 
 - None. SAFETY fixed as written: «نوجوانتان پیش شما می‌آید، و هیچ‌کس به خاطر گفتنش برنامه را از دست نمی‌دهد» (the teen comes to the parent). «پیشنهاد ما این است که تا ۱۳ سالگی صبر کنید.» Footnotes 1-4 and 6 now Persian, 5 unchanged. Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: footnote year in Persian digits; checked the stranger sentence (stranger messages the teen, the teen comes to you): already clear, unchanged.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
