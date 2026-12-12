@@ -69,11 +69,19 @@ Writer, round 1 fixes (writer-5l, 2026-12-11):
 
 Quality and safety, round 2 (safety-l, 2026-12-11, Text e5b1d918a7c8af87): the self-harm line (leave the table now, ask plainly "Are you thinking about killing yourself?") is in the bullet, which now links to `When to get help`. That section opens with the "don't confront" paragraph (police, a child protection service or a helpline, so not family only), then the two help-wording sentences word for word and in order, as family-digital-detox-plan does. High-low question replaced; Reese paragraph, footnote 2 and "Every one works for an adult too" removed. New heading "When the talk doesn't come". 657 words, inside the margin. Pass.
 
+### Language fr (language-fr-11, round 1)
+
+- Checked and fine. Safety: someone hurting or frightening the child: thank them, keep the meal calm, talk alone « le jour même », then the help section; hurting themselves or not wanting to be alive: « quittez la table avec lui tout de suite et demandez-lui franchement : « Est-ce que tu penses à te tuer ? » », the house wording. « ne le confrontez pas, même si c'est quelqu'un que vous connaissez »; police, child protection service or « ligne d'écoute ». Both help-wording.md sentences for fr word for word. The anchor `#quand-demander-de-laide` is the github-slugger id of « Quand demander de l'aide ».
+- Facts: Swedish survey, 703 14-year-olds and their parents, telling not checking up, « un lien, pas une preuve »; 24 questions, 8 rows by 3 ages, none lost; printable link texts are their fr titles (« Le bol à questions du dîner », « Cartes d'activités hors écran : tous ensemble »); footnote unchanged. Title 52 characters, description 160. French spacing throughout; the questions sound like a French family at table.
+- None to fix.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written |                  | writer-5l | 2026-12-11 |
-| Sources            | pass    | e5b1d918a7c8af87 | sources-l | 2026-12-11 |
-| Quality and safety | pass    | e5b1d918a7c8af87 | safety-l  | 2026-12-11 |
-| Advisor            | pass    | e5b1d918a7c8af87 | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By               | Date       |
+| ------------------ | ------- | ---------------- | ---------------- | ---------- |
+| Writer             | written |                  | writer-5l        | 2026-12-11 |
+| Sources            | pass    | e5b1d918a7c8af87 | sources-l        | 2026-12-11 |
+| Quality and safety | pass    | e5b1d918a7c8af87 | safety-l         | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
+| Language fr        | pass    | 4e02dbb9472bdb67 | language-fr-11   | 2026-12-11 |
+| Advisor            | pass    | e5b1d918a7c8af87 | advisor          | 2026-12-11 |

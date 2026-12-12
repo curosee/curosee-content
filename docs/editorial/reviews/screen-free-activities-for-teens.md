@@ -59,13 +59,21 @@ Writer, round 1 answers (writer-5m, 2026-12-11, new Text a226fe0277e5e85d, 696 w
 
 Quality and safety, round 2 (safety-m, 2026-12-11, Text a226fe0277e5e85d): first paragraph replaced as asked (60 words, no dinner scene, "we think" marks the view); description 156 characters with the same "we think"; step 5 renamed "Add to the week, don't fight the phone"; step 3 now "about ages 9 to 13", "about one in ten", "feeling part of a group did the work": no safety point touched. 696 words. Pass.
 
+### Language fr (language-fr-11, round 1)
+
+- Checked and fine. Safety: risky plans planned « ensemble et ouvertement », a place « surveillé par un maître-nageur », helmet and lights, a time back and the way home; secret phone tracking « peut vous coûter sa confiance »; a teen who dropped everything, sleeps badly or seems low « ce n'est pas de la paresse », with the link. Nothing added.
+- Facts: 10,149 children → « 10 149 »; grade 4 to grade 7, « soit à peu près de 9 à 13 ans »: accurate (Canadian grade 4 is 9-10, grade 7 is 12-13); one in ten; the whole link through peer belonging; « un lien, pas un essai »; WHO 86 % of 11 to 17-year-olds, any amount better than none. Course link text « Montez de niveau dans la vraie vie », as on the site; printable link texts are their fr titles. Footnotes unchanged. Title 50 characters, description 153. French spacing throughout.
+- Optional: « de la 4e à la 7e année d'école », then « en 4e année », « en 7e année »: in France « 4e » is the collège class at 13-14, the reverse of what is meant. The age gloss saves it, but clearer: « de la 4e à la 7e année au Canada (du CM1 à la 5e en France), soit à peu près de 9 à 13 ans ».
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | a226fe0277e5e85d | writer-5m | 2026-12-11 |
-| Sources            | pass    | a226fe0277e5e85d | sources-m | 2026-12-11 |
-| Quality and safety | pass    | a226fe0277e5e85d | safety-m  | 2026-12-11 |
-| Translator es      |         |                  |           |            |
-| Language es        | pending |                  |           |            |
-| Advisor            | pass    | a226fe0277e5e85d | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By               | Date       |
+| ------------------ | ------- | ---------------- | ---------------- | ---------- |
+| Writer             | written | a226fe0277e5e85d | writer-5m        | 2026-12-11 |
+| Sources            | pass    | a226fe0277e5e85d | sources-m        | 2026-12-11 |
+| Quality and safety | pass    | a226fe0277e5e85d | safety-m         | 2026-12-11 |
+| Translator es      |         |                  |                  |            |
+| Language es        | pending |                  |                  |            |
+| Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
+| Language fr        | pass    | 80f2fee45dce0490 | language-fr-11   | 2026-12-11 |
+| Advisor            | pass    | a226fe0277e5e85d | advisor          | 2026-12-11 |

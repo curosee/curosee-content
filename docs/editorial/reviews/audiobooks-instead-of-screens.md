@@ -71,11 +71,21 @@ Writer, round 1 answers (writer-5m, 2026-12-11, new Text d63624313a231fcb, 735 w
 
 Quality and safety, round 2 (safety-m, 2026-12-11, Text d63624313a231fcb): opening now "It's after lunch" (58 words, no Saturday scene shared with boredom-jar-ideas); "In our view, your phone on a shelf your child can't climb to does the same job as a box" (view marked, and the climbing note taken); title 59 characters; heading "One book on your lap, one on the speaker". The sources fixes (US trial on a screen with highlighted words, a trained student online; "for young children"; "more research is needed") change no safety point and are honest about the trial being on a screen. 735 words, over 700 but inside the 15% margin. Pass.
 
+### Language fr (language-fr-11, round 1)
+
+- Checked and fine. Safety: figures or cards out of reach of under-3s, « qui peuvent s'étouffer avec les petites pièces »; « aucun aimant ni aucune pile bouton ne peut se détacher. Si un enfant en avale, appelez les secours immédiatement. » WHO: speakers, avoid headphones where possible, volume « sous 60 % du maximum », a parental limit on headphones. Under 2, words come from people.
+- Facts: US trial, 314 children aged 8 to 10, eight weeks, words highlighted, struggling readers gained only with the trained student online, one to one, twice a week; neither group better on general vocabulary. The AAP's two quoted phrases ("is not a perfect substitute", "haven't been studied") are reported speech in French, no quotation marks, so no invented quote. Table: 3 rows, every cell. Links and footnotes 1-4 unchanged, dates translated. Title 58 characters, description 158. « conteuse » and « médiathèque » are good local choices. French spacing throughout.
+- Optional: « L'histoire va bien. Vérifiez ce qui la lit » (heading): « va bien » is said of a person. « L'histoire n'est pas le problème. Vérifiez ce qui la lit »
+- Optional: « il existe un peu de données » → « il existe quelques données ».
+- Optional: title « mieux que les écrans ? » says "better than"; the source asks "a good swap". « Livres audio, podcasts, conteuses : à la place des écrans ? » (59 characters).
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | d63624313a231fcb | writer-5m | 2026-12-11 |
-| Sources            | pass    | d63624313a231fcb | sources-m | 2026-12-11 |
-| Quality and safety | pass    | d63624313a231fcb | safety-m  | 2026-12-11 |
-| Advisor            | pass    | d63624313a231fcb | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By               | Date       |
+| ------------------ | ------- | ---------------- | ---------------- | ---------- |
+| Writer             | written | d63624313a231fcb | writer-5m        | 2026-12-11 |
+| Sources            | pass    | d63624313a231fcb | sources-m        | 2026-12-11 |
+| Quality and safety | pass    | d63624313a231fcb | safety-m         | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
+| Language fr        | pass    | ee28ec58425266cb | language-fr-11   | 2026-12-11 |
+| Advisor            | pass    | d63624313a231fcb | advisor          | 2026-12-11 |
