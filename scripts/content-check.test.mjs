@@ -245,6 +245,13 @@ const BROKEN_BARE_URLS = [
   ['https://example.org/n.متن', 'https://example.org/n.متن', 'م'],
   ['https://example.org/o"متن', 'https://example.org/o"متن', 'م'],
   ['«https://www.youm7.com/story/حجب-«روبلوكس»/7545223» x', 'https://www.youm7.com/story/حجب-«روبلوكس»/7545223»', '»'],
+  ['See https://example.org/p—or call us', 'https://example.org/p—or', '—'],
+  ['Visit www.commonsensemedia.org’s guide', 'www.commonsensemedia.org’s', '’'], // transform
+  ['Read https://example.org/guide’s intro', 'https://example.org/guide’s', '’'],
+  ['Voir «https://example.org/r»,texte', 'https://example.org/r»,texte', '»'],
+  ['https://example.org/s…and more', 'https://example.org/s…and', '…'],
+  ['https://example.org/t،2024 x', 'https://example.org/t،2024', '،'],
+  ['«<www.example.org/u>» texte', 'www.example.org/u>»', '»'], // transform
 ];
 
 const reEscape = (s) => s.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&');
@@ -259,6 +266,7 @@ test('non-ASCII punctuation or letters glued to the end of a bare URL fail, even
   assert.equal(published.out.match(/bare URL/g)?.length, BROKEN_BARE_URLS.length, published.out);
   assert.match(published.out, /swallows "»" \(U\+00BB\) into the link: write <url>/);
   assert.match(published.out, /swallows "؛" \(U\+061B\) into the link: add a space before it, or write <url>/);
+  assert.match(published.out, /bare URL www\.example\.org\/u>» \(body line \d+\) swallows "»" \(U\+00BB\) into the link: add https:\/\/ and write <https:\/\/…>/);
 
   const draft = run(fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', { draft: 'true', draftReason: 'wip' }, 'Voir https://example.org/a؛ ici'))));
   assert.equal(draft.code, 1, draft.out);
@@ -276,6 +284,9 @@ const FINE_BARE_URLS = [
   'https://example.com/a·b text',
   'https://www.youm7.com/story/حجب-«روبلوكس»/7545223 x',
   'https://fr.wikipedia.org/wiki/Télévision et https://www.example.com/روبلوكس-تعود/ ok',
+  'https://ar.wikipedia.org/wiki/تصنيف:ألعاب x',
+  'https://fa.wikipedia.org/wiki/ویکی‌پدیا:قهوه‌خانه x',
+  'https://example.org/1۲۳ x',
 ];
 
 test('bare URLs that GFM links correctly pass, and FAQ text (plain text in the app) is not checked', () => {

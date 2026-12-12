@@ -7,8 +7,8 @@ const BROKEN = [
   ['https://example.org/a؛', '؛', 'space'],
   ['https://example.org/a)،', '،', 'space'],
   ['https://example.org/a»', '»', 'angle'],
-  ['www.example.org/a »', ' ', 'angle'],
-  ['www.example.org/a”،', '”', 'angle'],
+  ['www.example.org/a »', ' ', 'https'],
+  ['www.example.org/a”،', '”', 'https'],
   ['https://example.org/a‌', '‌', 'space'],
   ['https://example.org/a…', '…', 'space'],
   ['https://example.org/aمتن', 'م', 'space'],
@@ -17,6 +17,14 @@ const BROKEN = [
   ['https://example.org/a"متن', 'م', 'space'],
   ['https://example.org/a؛متن', '؛', 'space'],
   ['https://www.youm7.com/story/حجب-«روبلوكس»/7545223»', '»', 'angle'],
+  ['https://example.org/a—or', '—', 'space'],
+  ['www.commonsensemedia.org’s', '’', 'https'],
+  ['https://example.org/guide’s', '’', 'angle'],
+  ['https://example.org/a»,texte', '»', 'angle'],
+  ['https://example.org/a…and', '…', 'space'],
+  ['https://example.org/a،2024', '،', 'space'],
+  ['www.example.org/g>»', '»', 'https'],
+  ['www.example.org/a؛', '؛', 'space'],
 ];
 for (const [url, char, fix] of BROKEN) {
   test(`autolinkSwallowedChar flags ${JSON.stringify(url)}`, () => assert.deepEqual(autolinkSwallowedChar(url), { char, fix }));
@@ -35,6 +43,10 @@ const FINE = [
   'https://www.youm7.com/story/حجب-«روبلوكس»/7545223',
   'https://www.ennaharonline.com/روبلوكس-تعود-إلى-الجزائر-وهذه-أبرز-ال/',
   'https://ar.wikipedia.org/wiki/COVID-19_جائحة',
+  'https://ar.wikipedia.org/wiki/تصنيف:ألعاب',
+  'https://fa.wikipedia.org/wiki/ویکی‌پدیا:قهوه‌خانه',
+  'https://example.org/1۲۳',
+  'https://example.com/search?q=«x»&p=1',
 ];
 for (const url of FINE) {
   test(`autolinkSwallowedChar passes ${JSON.stringify(url)}`, () => assert.equal(autolinkSwallowedChar(url), null));

@@ -484,7 +484,11 @@ function checkBareUrl(file, text, node, where) {
   if (found === null) return;
   const code = `U+${found.char.codePointAt(0)?.toString(16).toUpperCase().padStart(4, '0')}`;
   const shown = source.length > 80 ? `${source.slice(0, 40)}…${source.slice(-40)}` : source;
-  const fix = found.fix === 'angle' ? 'write <url>, e.g. «<https://…>»' : 'add a space before it, or write <url>';
+  const fix = {
+    angle: 'write <url>, e.g. «<https://…>»',
+    https: 'add https:// and write <https://…> (<www…> is not a link)',
+    space: 'add a space before it, or write <url>',
+  }[found.fix];
   error(file, `bare URL ${shown}${where} swallows "${found.char}" (${code}) into the link: ${fix}`);
 }
 
