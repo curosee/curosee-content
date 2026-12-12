@@ -130,6 +130,8 @@ Optional:
 
 Fixed: «نقل‌قول‌های PEGI و Roblox را خودمان از انگلیسی ترجمه کرده‌ایم» after the PEGI sentence, before all three quotes; Trusted Friends line now «به نظر ما بهتر است کسانی باشند که شما هم دیده‌اید»; nothing else changed. Pass.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: footnote dates and "page read on" in Spanish; translated PEGI and Roblox quotes as reported speech; tool link text "Apps, juegos y series según la edad".
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
