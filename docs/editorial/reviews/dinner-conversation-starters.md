@@ -102,6 +102,7 @@ Optional: none.
 ### Language fa (language-fa-11, round 2)
 
 - The optional fix is in (f31ecf4): «نه از سر زدن و وارسی». Nothing else changed.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: dinner-table-questions link text = site title.
 
 ## Verdicts
 
