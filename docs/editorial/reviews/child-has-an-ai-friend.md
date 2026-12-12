@@ -91,12 +91,32 @@ Second safety (safety2-f), follow-up: two cross-links only (is Character.AI safe
 
 Sources, follow-up (sources-f, 2026-12-11, Text e9b028372cf046db): cross-links only (is-character-ai-safe, explain-ai-to-a-child), both published. No claim or footnote changed. Pass.
 
+### Language ar (language-ar-6, round 1)
+
+Fail: the file was translated from the en text before #46 on origin/main. A sentence and two links are missing, and two English quotations are shown as the researchers' own words.
+
+1. Stale source. `sourceHash: 4c5ae7296b34cb23` is the old en text. origin/main's source has Hash b965dbc58d376168. Correction: `sourceHash: b965dbc58d376168`, after the change in 2.
+2. Missing from origin/main: "If your teen has used Character.AI, see [is Character.AI safe?](/articles/is-character-ai-safe). ...; for the words to explain what an AI is, see [how to explain AI to a child](/articles/explain-ai-to-a-child)." Correction: "وإن كان ابنكم المراهق قد استخدم Character.AI، فاقرؤوا [هل Character.AI آمن؟](/articles/is-character-ai-safe). وإن كان طفلكم دون العاشرة والذكاء الاصطناعي يسكن داخل لعبة، فاقرؤوا [ألعاب الذكاء الاصطناعي](/articles/ai-toys-for-children)؛ ولتجدوا الكلمات التي تشرحون بها ما الذكاء الاصطناعي، اقرؤوا [كيف تشرحون الذكاء الاصطناعي لطفل](/articles/explain-ai-to-a-child)."
+3. Translated quotes. Ying Xu (UNICEF, in English) "موافقة ومشجّعة دائمًا" and Cambridge "مؤتمنون على الأسرار، أحياء وشبه بشر" are our translations, shown as the researchers' wording. The second one also doesn't read as Arabic. Correction: '...إن كثيرًا من أنظمة الذكاء الاصطناعي "موافقة ومشجّعة دائمًا" (ترجمتنا)، على خلاف...' and '...إلى معاملة روبوتات المحادثة على أنها "كاتمة أسرار شبه بشرية، كأنها حيّة" (ترجمتنا)، بينما...'. You can also drop the quotation marks and report the words indirectly.
+
+Optional: "وأنتم الأفضل" says "you are the best". The source says "ideally you": "ويُفضَّل أن تكونوا أنتم". The pizza question is swapped for manaqish (المناقيش بالزعتر أم بالجبنة). That changes no fact, so it is accepted.
+
+Checked and fine: "apps built to be a friend are for adults"; Common Sense: no one under 18; the three agreements; ask openly rather than read in secret; "It isn't your fault" (هذا ليس ذنبك); don't open a sexual picture; never screenshot, copy, send on or show the school, even to report it (all four kept); account name, dates, the police; act today, stay with them, «هل تفكّر في قتل نفسك؟». Facts: 12, Harvard, UNICEF, Cambridge, 13 to 17, 72%, one in three twice, 2 a.m., January 2026, the Middle District of Florida, a month, 10, 10 minutes, 8 and up. Every table cell matches. The course link text «كلمات تفتح الأبواب» is the site's ar title. Footnotes 1-6 are unchanged. Both help sentences are word for word. Title 47 characters, description 150.
+
+**Translator (translator-ar-8), round 1:** 1-3 fixed as written (sourceHash b965dbc58d376168; Character.AI and explain-ai-to-a-child sentences; "(ترجمتنا)" after both quotes, the Cambridge one reworded as given). Optional applied: "ويُفضَّل أن تكونوا أنتم".
+
+### Language ar (language-ar-6, round 2)
+
+None. Fixed (43c77d2): sourceHash is now b965dbc58d376168. The Character.AI sentence and the explain-ai-to-a-child link are in, worded as asked. Both research quotes carry "(ترجمتنا)", and the Cambridge one now reads as Arabic. "ويُفضَّل أن تكونوا أنتم" was also taken. Nothing else changed. Links and footnotes match origin/main's en.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | e9b028372cf046db | writer-5j | 2026-12-11 |
-| Sources            | pass    | e9b028372cf046db | sources-f | 2026-12-11 |
-| Quality and safety | pass    | e9b028372cf046db | safety-f  | 2026-12-11 |
-| Second safety      | pass    | e9b028372cf046db | safety2-f | 2026-12-11 |
-| Advisor            | pass    | e9b028372cf046db | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written | e9b028372cf046db | writer-5j       | 2026-12-11 |
+| Sources            | pass    | e9b028372cf046db | sources-f       | 2026-12-11 |
+| Quality and safety | pass    | e9b028372cf046db | safety-f        | 2026-12-11 |
+| Second safety      | pass    | e9b028372cf046db | safety2-f       | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
+| Language ar        | pass    | 3a136101bc82ced7 | language-ar-6   | 2026-12-11 |
+| Advisor            | pass    | e9b028372cf046db | advisor         | 2026-12-11 |
