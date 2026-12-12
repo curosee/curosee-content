@@ -120,7 +120,7 @@ Then open `https://editor.curosee.com`, click **Sign In with GitHub**, authorise
 
 ### 3.7 Protect `main` (recommended, free for public repositories)
 
-Branch protection is not available for private repositories on the free plan, but `curosee-content` is public, so rulesets are free. Settings → **Rules** → **Rulesets** → **New branch ruleset**: target `main`; enable **Restrict deletions**, **Block force pushes**, **Require a pull request before merging** (1 approval if you have a second reviewer, otherwise 0), **Require status checks to pass** (`content:check`, and `editor config, build and smoke test` once it has run once). Add yourself to the bypass list for emergencies. Without this, editors with Write access can push to `main` with git directly, outside the CMS.
+Branch protection is not available for private repositories on the free plan, but `curosee-content` is public, so rulesets are free. Settings → **Rules** → **Rulesets** → **New branch ruleset**: target `main`; enable **Restrict deletions**, **Block force pushes**, **Require a pull request before merging** (1 approval if you have a second reviewer, otherwise 0), **Require status checks to pass** (`content:check` only: the editor check runs only on pull requests that touch `editor/`, `content/`, `schema/` or `scripts/lib/`, so requiring it would block every other pull request; it still has to pass where it runs). The app repo's `docs/INFRA_RUNBOOK.md` §4.7 has the same ruleset as an API call. Add yourself to the bypass list for emergencies. Without this, editors with Write access can push to `main` with git directly, outside the CMS.
 
 ### 3.8 Invite editors
 
