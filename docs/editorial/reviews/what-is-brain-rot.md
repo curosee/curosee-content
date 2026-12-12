@@ -82,6 +82,8 @@ Pass. "pregúntale por el rato que pasa deslizando en el móvil" applied; nothin
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: Oxford definition marked « (notre traduction) » (rule 7).
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -92,7 +94,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: Oxford definition marked « (no
 | Translator ar      | translated (machine), round 1 fixes applied |                  | translator-ar-1 | 2026-12-11 |
 | Language ar        | pass                                        | 820338eea8c91ca5 | language-ar-1   | 2026-12-11 |
 | Translator fr      | written                                     |                  | translator-fr-4 | 2026-12-11 |
-| Language fr        | pass                                        | c1c2c5fd765392da | language-fr-4   | 2026-12-11 |
+| Language fr        | pass                                        | 2c5693536ea9a5d7 | language-fr-fB  | 2026-12-12 |
 | Translator es      | written                                     |                  | translator-es-4 | 2026-12-11 |
 | Language es        | pass                                        | 11d02fcbeb263eac | language-es-4   | 2026-12-11 |
 | Translator fa      | written                                     |                  | translator-fa-3 | 2026-12-11 |

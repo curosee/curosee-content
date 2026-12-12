@@ -100,6 +100,8 @@ Optional: «hasta que el coche esté aparcado»: «estacionado» is understood e
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: optional notes applied: « une façon de l'occuper »; body « préparez le sac dans l'ordre du voyage » (description kept: the change would pass 160 characters).
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: the body now says « préparez le sac dans l'ordre du voyage » but the description still says « comme une frise ». Replace the description with: "Préparez le sac dans l'ordre du voyage : une chose douce et nouvelle pour chaque étape, donnée l'une après l'autre. Si l'écran sort, ce sera en dernier." (152 characters, non-breaking space before « : »).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -108,7 +110,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: optional notes applied: « une 
 | Sources            | pass    | 67dc63fd567b5d42 | sources-m        | 2026-12-11 |
 | Quality and safety | pass    | 67dc63fd567b5d42 | safety-m         | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
-| Language fr        | pass    | b83c61631c2d19af | language-fr-11   | 2026-12-11 |
+| Language fr        | fail    | f25071cb7b316c7c | language-fr-fB   | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
 | Language ar        | pass    | 732b05eec1c86d25 | language-ar-10   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |

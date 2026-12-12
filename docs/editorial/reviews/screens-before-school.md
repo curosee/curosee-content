@@ -103,6 +103,8 @@ Pass. The required fix is in: "necesita pronto un médico o un logopeda (terapeu
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Planning familial du temps d'écran »; printable link text = « Tableau d'autocollants : 14 jours ».
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -111,7 +113,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Planning fa
 | Sources            | pass    | f91074c5312a558f | sources-ce        | 2026-12-11 |
 | Quality and safety | pass    | f91074c5312a558f | safety-ce         | 2026-12-11 |
 | Translator fr      | written |                  | translator-polish | 2026-12-11 |
-| Language fr        | pass    | 597b910108aecf1f | language-fr-2     | 2026-12-11 |
+| Language fr        | pass    | 45bf795acbe9b0c6 | language-fr-fB    | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-4   | 2026-12-11 |
 | Language ar        | pass    | 414c5e123956e00a | language-ar-3     | 2026-12-11 |
 | Translator es      | written |                  | translator-es-5   | 2026-12-11 |

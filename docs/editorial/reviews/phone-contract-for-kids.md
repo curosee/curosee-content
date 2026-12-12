@@ -105,6 +105,8 @@ Checked the diff: "la surveillance à son insu", as written, so secret monitorin
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Accord familial sur les écrans (vierge) »; tool link text = « Plan médias familial »; INCIBE pact lines marked « (notre traduction) » (rule 7).
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -119,5 +121,5 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Accord
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
 | Language fa        | pass    | 8cdc8a97d01841e5 | language-fa-4   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
-| Language fr        | pass    | babb8b933b380775 | language-fr-5   | 2026-12-11 |
+| Language fr        | pass    | 3a84b8eff6ff8ace | language-fr-fB  | 2026-12-12 |
 | Advisor            | pass    | 3a8a1339fdfa5930 | advisor         | 2026-12-11 |

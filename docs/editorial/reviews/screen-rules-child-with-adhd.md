@@ -118,6 +118,8 @@ Checked the diff (cae8366): « votre enfant invente un parcours » and « se cha
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Plan médias familial ».
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -131,7 +133,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Plan média
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
 | Language ar        | pass    | 7d41fe2240636d0d | language-ar-2   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |
-| Language fr        | pass    | e4db65e9ef6743ed | language-fr-3   | 2026-12-11 |
+| Language fr        | pass    | 964e3ae32e1c8747 | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
 | Language fa        | pass    | 6d1a952a3f406625 | language-fa-2   | 2026-12-11 |
 | Advisor            | pass    | c17fbb305c49d96a | advisor         | 2026-12-11 |

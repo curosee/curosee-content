@@ -98,6 +98,8 @@ Pass. Diff read: "así que prométele:" only; title kept at 58 characters (accep
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Accord familial sur les écrans (vierge) »; tool link text = « Plan médias familial »; German notice terms marked « (notre traduction) » (rule 7).
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -106,7 +108,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Accord
 | Sources            | pass    | 91c6319e947a9249 | sources-ce        | 2026-12-11 |
 | Quality and safety | pass    | 91c6319e947a9249 | safety-ce         | 2026-12-11 |
 | Translator fr      | written |                  | translator-polish | 2026-12-11 |
-| Language fr        | pass    | a597e3db7bb64272 | language-fr-2     | 2026-12-11 |
+| Language fr        | pass    | bd16d7a6552a1274 | language-fr-fB    | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-5   | 2026-12-11 |
 | Language ar        | pass    | 1a09a3d8e0d78c49 | language-ar-4     | 2026-12-11 |
 | Translator es      | written |                  | translator-es-5   | 2026-12-11 |

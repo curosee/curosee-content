@@ -128,6 +128,8 @@ Pass. Blocking fix done: "Dale el que intente agarrar, mire o intente decir." Op
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: AFP review wording now reported speech (rule 7).
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -139,7 +141,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: AFP review wording now reported
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
 | Language ar        | pass    | 1ba49bcd84732552 | language-ar-2   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |
-| Language fr        | pass    | a652028dc8a07975 | language-fr-3   | 2026-12-11 |
+| Language fr        | pass    | 2b6031b5cf3fbbef | language-fr-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |
 | Language es        | pass    | fc7acc29b98f1e35 | language-es-4   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-3 | 2026-12-11 |

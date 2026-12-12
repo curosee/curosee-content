@@ -103,6 +103,8 @@ Optional:
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: printable named « Tableau d'autocollants : 30 jours » (link text and description); optional note applied (« en la nommant »).
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -113,7 +115,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: printable named « Tableau d'au
 | Translator ar      | written |                  | translator-ar-1  | 2026-12-11 |
 | Language ar        | pass    | 8ce1f5bcbe3b672e | language-ar-1    | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
-| Language fr        | pass    | 1829afab68826289 | language-fr-11   | 2026-12-11 |
+| Language fr        | pass    | 1ab8d9dc76291c17 | language-fr-fB   | 2026-12-12 |
 | Translator es      | written |                  | translator-es-11 | 2026-12-11 |
 | Language es        | pass    | 48c04ff5b1ed09fd | language-es-11   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |

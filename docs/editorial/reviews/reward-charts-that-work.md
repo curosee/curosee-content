@@ -90,6 +90,8 @@ Optional:
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Tableau d'autocollants : 7 jours »; optional note applied (« récompense » for « prix », twice). Description note not applied: it would pass 160 characters.
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass (optional: the link « [un accord](/print/family-agreement-blank) » could name the printable: « [Accord familial sur les écrans (vierge)](/print/family-agreement-blank) »).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -98,7 +100,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Tablea
 | Sources            | pass    | 2df893bfbc961bb3 | sources-1        | 2026-12-11 |
 | Quality and safety | pass    | 2df893bfbc961bb3 | safety-1         | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
-| Language fr        | pass    | 84b420d73b51ff70 | language-fr-11   | 2026-12-11 |
+| Language fr        | pass    | b7c63b4aec25d138 | language-fr-fB   | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
 | Language ar        | pass    | 17407f5e90aef72d | language-ar-9    | 2026-12-11 |
 | Translator es      | written |                  | translator-es-11 | 2026-12-11 |

@@ -163,6 +163,8 @@ Checked the diff (8568fa5): title "Mon enfant ne mange pas sans écran : un repa
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Plan médias familial »; printable link text = « Cartes d'activités hors écran : 0 à 2 ans ».
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -176,7 +178,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Plan média
 | Translator es      | written |                  | translator-es-2 | 2026-12-11 |
 | Language es        | pass    | 462139d0cffde6b3 | language-es-1   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
-| Language fr        | pass    | 8d3bf085491c0d28 | language-fr-1   | 2026-12-11 |
+| Language fr        | pass    | 4dfecd7a9ff7cafc | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
 | Language fa        | pass    | f897eaa763c73d36 | language-fa-1   | 2026-12-11 |
 | Advisor            | pass    | 3700607a06c81309 | advisor         | 2026-12-11 |

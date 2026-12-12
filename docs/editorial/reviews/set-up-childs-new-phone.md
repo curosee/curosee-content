@@ -166,6 +166,8 @@ Checked the diff (86fe1fd): "ce soir de votre côté", as suggested. Nothing els
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Accord familial sur les écrans (vierge) »; tool link text = « Plan médias familial ».
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -180,5 +182,5 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Accord
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
 | Language fa        | pass    | b10a6fd4deeba56a | language-fa-5   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
-| Language fr        | pass    | 358da2b6b0db51c3 | language-fr-5   | 2026-12-11 |
+| Language fr        | pass    | 58cbe288a3237d88 | language-fr-fB  | 2026-12-12 |
 | Advisor            | pass    | 14ce88690d46ab4a | advisor         | 2026-12-11 |

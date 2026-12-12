@@ -96,6 +96,8 @@ Checked the diff (94a047f): title "Faut-il payer les tâches ménagères en temp
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Tableau d'autocollants : 14 jours »; study wording now reported speech (rule 7).
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -108,7 +110,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Tablea
 | Translator es      | written |                  | translator-es-2 | 2026-12-11 |
 | Language es        | pass    | b3f0271f96006a29 | language-es-1   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
-| Language fr        | pass    | 61e7c0d8db414390 | language-fr-1   | 2026-12-11 |
+| Language fr        | pass    | a0d93024905c937a | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
 | Language fa        | pass    | e731e98b19a04291 | language-fa-1   | 2026-12-11 |
 | Advisor            | pass    | eec619d802525301 | advisor         | 2026-12-11 |

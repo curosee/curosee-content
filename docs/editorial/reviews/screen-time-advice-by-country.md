@@ -122,6 +122,8 @@ Checked the diff (ea71fe2): the three optional fixes applied as written ("écran
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: translated WHO, AAP, AEP, Swedish and review wording now reported speech, no quotation marks (rule 7).
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass (optional: in the WHO row, « dès 5 ans, les écrans « de loisir » » could drop the quotation marks like « limiter » in the same row: « dès 5 ans, les écrans de loisir »).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -134,7 +136,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: translated WHO, AAP, AEP, Swedi
 | Translator es      | written |                  | translator-es-2 | 2026-12-11 |
 | Language es        | pass    | 57b8e1df5d1a0909 | language-es-1   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
-| Language fr        | pass    | b1ed74032e140472 | language-fr-1   | 2026-12-11 |
+| Language fr        | pass    | 4d09e929f305c2a3 | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
 | Language fa        | pass    | c1b558f32444c312 | language-fa-1   | 2026-12-11 |
 | Advisor            | pass    | 15ca7c4d485b6e63 | advisor         | 2026-12-11 |

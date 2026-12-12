@@ -108,6 +108,8 @@ Compared with `index.en.md`, and each Google quote with Google's Spanish help pa
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: Google quotes checked against the French help pages (kept); the supervised-account age line, which differed, is now reported speech (rule 7); footnote dates, 'consulté le' and glosses in French.
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -118,7 +120,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: Google quotes checked against t
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
 | Language ar        | pass    | dca9c59d26453d56 | language-ar-5   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
-| Language fr        | pass    | cc5c0290798c6935 | language-fr-7   | 2026-12-11 |
+| Language fr        | pass    | 8896e78109d293a5 | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |
 | Language fa        | pass    | f61bb805f4def6c9 | language-fa-6   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |

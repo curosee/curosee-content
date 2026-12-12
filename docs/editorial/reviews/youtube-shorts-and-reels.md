@@ -95,6 +95,8 @@ Optional: description « Fixez-lui une fin. » is unclear (to whom?): « Pré
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: footnote dates, 'consulté le' and glosses in French.
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -107,7 +109,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: footnote dates, 'consulté le' 
 | Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
 | Language ar        | pass    | e006b2e93ef0c80c | language-ar-7   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
-| Language fr        | pass    | 265d8dea3dbf8e77 | language-fr-7   | 2026-12-11 |
+| Language fr        | pass    | 6a64be030da8b542 | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-7 | 2026-12-11 |
 | Language fa        | pass    | 96d3f45bb8ad4b90 | language-fa-7   | 2026-12-11 |
 | Advisor            | pass    | d1a1e15ce409b7d0 | advisor         | 2026-12-11 |

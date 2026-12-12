@@ -122,6 +122,8 @@ Checked the diff (3ae9444): « Si un inconnu envoie des messages à votre ado o
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: footnote dates, 'consulté le' and glosses in French.
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -135,7 +137,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: footnote dates, 'consulté le' 
 | Translator ar      | written |                  | translator-ar-7   | 2026-12-11 |
 | Language ar        | pass    | c38ba7c8934c2f7e | language-ar-7     | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-7   | 2026-12-11 |
-| Language fr        | pass    | 02f591db6627065a | language-fr-7     | 2026-12-11 |
+| Language fr        | pass    | 10983d55a6266184 | language-fr-fB    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-7   | 2026-12-11 |
 | Language fa        | pass    | 5f054ce32c91f138 | language-fa-7     | 2026-12-11 |
 | Advisor            | pass    | 0d50878fa9c18331 | advisor           | 2026-12-11 |

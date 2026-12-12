@@ -127,6 +127,8 @@ Pass. Diff since round 1 read in full: description "Pacta el cambio durante el d
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Plan médias familial ».
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -136,7 +138,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Plan média
 | Quality and safety | pass    | deb0deb133e3adbe | safety-df       | 2026-12-11 |
 | Second safety      | pass    | deb0deb133e3adbe | safety2-d       | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-4 | 2026-12-11 |
-| Language fr        | pass    | bd3804eaddce1c5f | language-fr-4   | 2026-12-11 |
+| Language fr        | pass    | 88a30061ae99cb3c | language-fr-fB  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
 | Language ar        | pass    | 839eb79ac317174f | language-ar-3   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |

@@ -130,6 +130,8 @@ Checked against origin/main (sourceHash b1adb31c5276f582 is the main source hash
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Accord familial sur les écrans (vierge) »; footnote dates, 'consulté le' and glosses in French.
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -143,7 +145,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Accord
 | Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
 | Language ar        | pass    | ab7d5405519983d3 | language-ar-6   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
-| Language fr        | pass    | 1a14bcaab8376930 | language-fr-8   | 2026-12-11 |
+| Language fr        | pass    | e86605caf898b16a | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
 | Language fa        | pass    | 63456c8f28880664 | language-fa-8   | 2026-12-11 |
 | Advisor            | pass    | 5cac05f06a862b4e | advisor         | 2026-12-11 |

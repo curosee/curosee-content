@@ -98,6 +98,8 @@ Checked the diff: "**Votre enfant a écrit des messages blessants dans une conve
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: UNICEF advice now reported speech (rule 7).
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -113,5 +115,5 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: UNICEF advice now reported spee
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
 | Language fa        | pass    | 42caea79fa378b6d | language-fa-5   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
-| Language fr        | pass    | 1b5d2551e30ecfbd | language-fr-5   | 2026-12-11 |
+| Language fr        | pass    | 239cb04b22283e03 | language-fr-fB  | 2026-12-12 |
 | Advisor            | pass    | 8d37e28b63b2c5f8 | advisor         | 2026-12-11 |

@@ -127,6 +127,8 @@ Checked against origin/main (sourceHash 9ad040934394fd15 is the main source hash
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: footnote dates, 'consulté le' and glosses in French.
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -140,7 +142,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: footnote dates, 'consulté le' 
 | Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
 | Language ar        | pass    | 65b42a9904a07b9b | language-ar-7   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
-| Language fr        | pass    | 1c407b38f5e5a1f5 | language-fr-8   | 2026-12-11 |
+| Language fr        | pass    | e0dbab98c0278338 | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
 | Language fa        | pass    | cec677552cb32390 | language-fa-8   | 2026-12-11 |
 | Advisor            | pass    | 3063ef44568489a2 | advisor         | 2026-12-11 |

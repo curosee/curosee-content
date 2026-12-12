@@ -144,6 +144,8 @@ Both required fixes are in, word for word: the seo.title is now «Veto a las red
 
 Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Plan médias familial ».
 
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -154,7 +156,7 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Plan média
 | Translator ar      | written |                  | translator-ar-9  | 2026-12-11 |
 | Language ar        | pass    | e320cfa78222e399 | language-ar-8    | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-9  | 2026-12-11 |
-| Language fr        | pass    | 27566aa954401df4 | language-fr-9    | 2026-12-11 |
+| Language fr        | pass    | 4a10e2e3ef400cd3 | language-fr-fB   | 2026-12-12 |
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
 | Language es        | pass    | f60abc8343896e2a | language-es-10   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-9  | 2026-12-11 |
