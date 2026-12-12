@@ -127,6 +127,8 @@ Checked against origin/main (sourceHash 9ad040934394fd15 is the main source hash
 
 Editor es, follow-ups (2026-12-12), editor-es-B: IWF sentence (translated) now reported speech: "La IWF recuerda que los niños no son responsables de su propio abuso sexual."
 
+Language es, follow-ups (2026-12-12), language-es-fB: pass. "La IWF recuerda que los niños no son responsables de su propio abuso sexual." keeps the meaning and the IWF attribution; no vosotros forms; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -136,7 +138,7 @@ Editor es, follow-ups (2026-12-12), editor-es-B: IWF sentence (translated) now r
 | Quality and safety | pass    | 3063ef44568489a2 | safety-f        | 2026-12-11 |
 | Second safety      | pass    | 3063ef44568489a2 | safety2-f       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-8 | 2026-12-11 |
-| Language es        | pass    | 05c95425313eab17 | language-es-7   | 2026-12-11 |
+| Language es        | pass    | 273592d4c7ce5860 | language-es-fB  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
 | Language ar        | pass    | 65b42a9904a07b9b | language-ar-7   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |

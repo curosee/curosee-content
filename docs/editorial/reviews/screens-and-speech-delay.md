@@ -128,6 +128,8 @@ Pass. Blocking fix done: "Dale el que intente agarrar, mire o intente decir." Op
 
 Editor es, follow-ups (2026-12-12), editor-es-B: AAFP sentence (translated from English) no longer in quotation marks.
 
+Language es, follow-ups (2026-12-12), language-es-fB: pass. The family-doctor review now in reported speech ("no se recomienda la espera vigilante en los niños que hablan tarde"), same meaning and attribution; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -141,7 +143,7 @@ Editor es, follow-ups (2026-12-12), editor-es-B: AAFP sentence (translated from 
 | Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |
 | Language fr        | pass    | a652028dc8a07975 | language-fr-3   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |
-| Language es        | pass    | fc7acc29b98f1e35 | language-es-4   | 2026-12-11 |
+| Language es        | pass    | 5b74350284d34701 | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-3 | 2026-12-11 |
 | Language fa        | pass    | 84722fa96cc5eafb | language-fa-3   | 2026-12-11 |
 | Advisor            | pass    | c3edc63ec21f6955 | advisor         | 2026-12-11 |

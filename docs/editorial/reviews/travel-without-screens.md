@@ -100,6 +100,8 @@ Optional: «hasta que el coche esté aparcado»: «estacionado» is understood e
 
 Editor es, follow-ups (2026-12-12), editor-es-B: footnote 2 "rule 98" → "norma 98".
 
+Language es, follow-ups (2026-12-12), language-es-fB: pass. Footnote 2 "norma 98"; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -112,7 +114,7 @@ Editor es, follow-ups (2026-12-12), editor-es-B: footnote 2 "rule 98" → "norma
 | Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
 | Language ar        | pass    | 732b05eec1c86d25 | language-ar-10   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |
-| Language es        | pass    | 0e3190381c18591b | language-es-12   | 2026-12-11 |
+| Language es        | pass    | 1a1c9ac26acfcc55 | language-es-fB   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-11 | 2026-12-11 |
 | Language fa        | pass    | 87d80d6d1663d8f4 | language-fa-11   | 2026-12-11 |
 | Advisor            | pass    | 67dc63fd567b5d42 | advisor          | 2026-12-11 |

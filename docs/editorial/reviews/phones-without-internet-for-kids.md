@@ -98,6 +98,8 @@ Pass. Diff read: "así que prométele:" only; title kept at 58 characters (accep
 
 Editor es, follow-ups (2026-12-12), editor-es-B: tool link text now names the tool "Plan familiar de medios".
 
+Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan familiar de medios" matches; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -110,7 +112,7 @@ Editor es, follow-ups (2026-12-12), editor-es-B: tool link text now names the to
 | Translator ar      | written |                  | translator-ar-5   | 2026-12-11 |
 | Language ar        | pass    | 1a09a3d8e0d78c49 | language-ar-4     | 2026-12-11 |
 | Translator es      | written |                  | translator-es-5   | 2026-12-11 |
-| Language es        | pass    | 5bc65dd07ad3ddf2 | language-es-5     | 2026-12-11 |
+| Language es        | pass    | 936f6df6548b2712 | language-es-fB    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4   | 2026-12-11 |
 | Language fa        | pass    | 98f3119615371699 | language-fa-4     | 2026-12-11 |
 | Advisor            | pass    | 91c6319e947a9249 | advisor           | 2026-12-11 |

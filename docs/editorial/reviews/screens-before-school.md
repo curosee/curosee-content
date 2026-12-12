@@ -103,6 +103,8 @@ Pass. The required fix is in: "necesita pronto un médico o un logopeda (terapeu
 
 Editor es, follow-ups (2026-12-12), editor-es-B: French government wording (translated) no longer in quotation marks; link text "planificador familiar de pantallas" (tool title).
 
+Language es, follow-ups (2026-12-12), language-es-fB: pass. French government advice now reported speech ("incluyen evitar las pantallas al despertar"), same meaning and attribution; planner link text matches the tool title; "logopeda" already glossed; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -115,7 +117,7 @@ Editor es, follow-ups (2026-12-12), editor-es-B: French government wording (tran
 | Translator ar      | written |                  | translator-ar-4   | 2026-12-11 |
 | Language ar        | pass    | 414c5e123956e00a | language-ar-3     | 2026-12-11 |
 | Translator es      | written |                  | translator-es-5   | 2026-12-11 |
-| Language es        | pass    | c66af10654be1108 | language-es-5     | 2026-12-11 |
+| Language es        | pass    | 335f7184776834a9 | language-es-fB    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4   | 2026-12-11 |
 | Language fa        | pass    | 2693cb62f8cbb2c9 | language-fa-4     | 2026-12-11 |
 | Advisor            | pass    | f91074c5312a558f | advisor           | 2026-12-11 |

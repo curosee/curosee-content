@@ -105,6 +105,8 @@ Checked the diff: "la surveillance à son insu", as written, so secret monitorin
 
 Editor es, follow-ups (2026-12-12), editor-es-B: tool link text now names the tool "Plan familiar de medios".
 
+Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan familiar de medios" matches messages/es.json; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -115,7 +117,7 @@ Editor es, follow-ups (2026-12-12), editor-es-B: tool link text now names the to
 | Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
 | Language ar        | pass    | 5ae896f07c23f097 | language-ar-4   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
-| Language es        | pass    | 640df72d847ea511 | language-es-5   | 2026-12-11 |
+| Language es        | pass    | e4f391eaed935976 | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
 | Language fa        | pass    | 8cdc8a97d01841e5 | language-fa-4   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |

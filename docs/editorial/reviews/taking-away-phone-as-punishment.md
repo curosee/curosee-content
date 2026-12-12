@@ -98,6 +98,8 @@ Checked the diff: "**Votre enfant a écrit des messages blessants dans une conve
 
 Editor es, follow-ups (2026-12-12), editor-es-B: UNICEF advice (translated) now reported speech; pocket aid link text "Límites con calma"; footnotes 1-3 dates and "with" in Spanish.
 
+Language es, follow-ups (2026-12-12), language-es-fB: pass. UNICEF advice now reported speech, both halves kept (a week is hard to keep, an hour is more realistic); link text "Límites con calma" matches the pocket aid; footnotes 1-3 dates and "con" in Spanish; no vosotros forms; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -109,7 +111,7 @@ Editor es, follow-ups (2026-12-12), editor-es-B: UNICEF advice (translated) now 
 | Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
 | Language ar        | pass    | a9394e5dcd9fb01d | language-ar-4   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-6 | 2026-12-11 |
-| Language es        | pass    | 5f4185df516c1020 | language-es-6   | 2026-12-11 |
+| Language es        | pass    | 65b611d1bdcd5307 | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
 | Language fa        | pass    | 42caea79fa378b6d | language-fa-5   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
