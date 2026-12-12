@@ -114,6 +114,8 @@ Checked the diff (c984091): the new title « Les écrans causent-ils l'autisme ?
 
 - Optional note applied: "هم‌سطح چشم‌های فرزندتان". The diff touches nothing else. None.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: translated quotes (rule 7): 'is not sufficiently supported' now reported speech; the two proposed labels given in English with a French gloss.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
