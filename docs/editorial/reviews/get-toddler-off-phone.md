@@ -121,6 +121,8 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژو
 
 Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 
+Editor es, round 2 (2026-12-12), editor-es-r2: deck link text is now the printable's title in the app, «Tarjetas de actividades sin pantallas: de 0 a 2 años»; "ocho juegos sin pantallas para imprimir" shortened to "ocho juegos para imprimir" so "sin pantallas" is not said twice.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
