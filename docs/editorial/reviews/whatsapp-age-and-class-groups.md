@@ -98,6 +98,8 @@ None.
 
 - None. Fixed as written: six footnotes now Persian; table labels marked with (Who can add me to groups) and (My contacts); printable link «توافق‌نامهٔ رسانه‌ای خانواده (خالی)». Optional notes applied: «شبی که فردایش مدرسه دارد», «تصمیمی که با شما می‌گیرد». Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1-6: dates, notes and joiners in Arabic.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
