@@ -125,6 +125,8 @@ Pass. Diff since round 1 read in full: description "Pacta el cambio durante el d
 
 - None. Only the three optional phrases changed («من از ساعت ۱۰:۳۰ آفلاینم», «مدام صفحه را بالا و پایین می‌کند», «بی‌خبر از او»); ۱۰:۳۰ and the table kept, no safety sentence touched, sourceHash aac7eebecc7e03bc unchanged.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: sleep tool link text matches its fa title «خواب و صفحه‌ها»; footnotes: years and dates in Persian digits, English notes and publisher gloss (Free full text, Where the teenagers lived, reaffirmed, Public Health Agency of Sweden) in Persian.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
