@@ -123,6 +123,7 @@ Problems: None blocking. Optional:
 ### Language fr (language-fr-5, round 2)
 
 Checked the diff (f94d9fa): "son grand frère ou sa grande sœur", then "Le téléphone de l'aîné, 12 ans" (agrees with either), and "changez le code « Temps d'écran »" (Apple's label, U+00A0 inside the guillemets). Nothing else changed; sourceHash, status, title and typography checked again. None.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: Google quote marked (ترجمتنا); footnotes: dates, access notes and glosses in Arabic.
 
 ## Verdicts
 
