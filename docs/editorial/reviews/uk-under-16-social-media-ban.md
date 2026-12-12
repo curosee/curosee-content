@@ -142,6 +142,8 @@ Both required fixes are in, word for word: the seo.title is now «Veto a las red
 - Optional: description «شبکه‌های بزرگ باید» → «برنامه‌های بزرگِ فیددار باید» ("big feed apps"); «هنوز آن را پیش‌نویسی معرفی می‌کرد که هنوز وضع نشده است» → «همچنان آن را پیش‌نویسی معرفی می‌کرد که هنوز وضع نشده است»; «پیش از اجرا لغو شد» → «پیش از اجرا ابطال شد» (struck down by a court).
 - Round 2: fixed in 3d47e69. The title is now «طرح ممنوعیت شبکه‌های اجتماعی زیر ۱۶ سال در بریتانیا: از کی؟» (59 characters), with «همچنان» and «ابطال شد» from the optional points. Nothing else changed. Pass.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Plan médias familial ».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
