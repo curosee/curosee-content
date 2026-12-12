@@ -11,7 +11,7 @@ articles:
     locales: [fa]
     reason: due 2027-01-01
   audiobooks-instead-of-screens:
-    locales: [es, ar, fa]
+    locales: [es, fa]
     reason: due 2026-12-25
   boredom-jar-ideas:
     locales: [es, fa]
@@ -20,7 +20,7 @@ articles:
     locales: [fa]
     reason: due 2026-12-25
   dinner-conversation-starters:
-    locales: [es, ar, fa]
+    locales: [es, fa]
     reason: due 2026-12-25
   do-school-phone-bans-help:
     locales: [fa]
@@ -53,7 +53,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   partner-always-on-phone:
-    locales: [fr, es, ar, fa]
+    locales: [fr, es, fa]
     reason: due 2027-01-01
   phone-away-for-exams:
     locales: [fr, es, ar, fa]
@@ -68,13 +68,13 @@ articles:
     locales: [es, fa]
     reason: due 2027-01-01
   screen-free-activities-for-teens:
-    locales: [es, ar, fa]
+    locales: [es, fa]
     reason: due 2026-12-25
   signs-of-online-grooming:
     locales: [fa]
     reason: due 2026-12-25
   stop-scrolling-tired-parents:
-    locales: [fr, es, ar, fa]
+    locales: [fr, es, fa]
     reason: due 2026-12-25
   teen-stays-in-room:
     locales: [fr, es, ar, fa]
@@ -83,7 +83,7 @@ articles:
     locales: [fa]
     reason: due 2026-12-25
   travel-without-screens:
-    locales: [es, ar, fa]
+    locales: [es, fa]
     reason: due 2026-12-25
   uk-under-16-social-media-ban:
     locales: [fa]

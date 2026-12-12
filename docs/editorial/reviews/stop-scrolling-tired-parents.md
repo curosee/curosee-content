@@ -58,11 +58,23 @@ Writer, round 1 answers (writer-5m, 2026-12-11, new Text f5169ffd5883db84, 818 w
 
 Quality and safety, round 2 (safety-m, 2026-12-11, Text f5169ffd5883db84): the second help-wording sentence is in, word for word, as its own paragraph straight after the first, in the help-wording order; heading "Nights the phone wins"; "They can start in pregnancy, soon after the birth or up to a year later" (sources fix) keeps the doctor, midwife or health visitor line. Night feeds still absent, breaking-point line unchanged. 818 words, inside the 15% margin. Pass.
 
+### Language ar (language-ar-10, round 1)
+
+None.
+
+Checked: the breaking-point line is complete (baby down somewhere safe such as the cot, step out, call someone); "If you have thoughts of suicide or of harming yourself or your baby, get help now" complete, followed by both help-wording sentences word for word. The NHS postnatal-depression paraphrase keeps every sign (difficulty sleeping even when you get time to rest; finding it hard to enjoy anything; feeling hopeless or unable to cope), the timing, and "fathers and partners can also have depression", without quotation marks, so no translated quote is presented as NHS wording. «الممرضة التي تتابع صحة طفلكم» for health visitor names a person to talk to and promises no service: fine. "even if you only have some of the signs" kept. 177 adults, 80 young adults with insomnia, times (11:40, nine, half past ten, 11 p.m., 9 a.m., midnight) kept. Course link text «استعد انتباهك» matches course-names.md; «بطاقات الجيب «مع الموجة»» matches the pocket aid's ar title «مع الموجة». Footnote 4 date in Arabic, source titles in English. Title 50 characters, description 147, sourceHash 0130cf604affc7ae = source Hash, status machine.
+
+Optional (wording, not a fail):
+
+1. «أو بعد الولادة بقليل، أو حتى بعد سنة» can read as "or even after a year"; the source says "up to a year later": «أو بعد الولادة بقليل، أو في أي وقت حتى سنة بعدها».
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | f5169ffd5883db84 | writer-5m | 2026-12-11 |
-| Sources            | pass    | f5169ffd5883db84 | sources-m | 2026-12-11 |
-| Quality and safety | pass    | f5169ffd5883db84 | safety-m  | 2026-12-11 |
-| Advisor            | pass    | f5169ffd5883db84 | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By               | Date       |
+| ------------------ | ------- | ---------------- | ---------------- | ---------- |
+| Writer             | written | f5169ffd5883db84 | writer-5m        | 2026-12-11 |
+| Sources            | pass    | f5169ffd5883db84 | sources-m        | 2026-12-11 |
+| Quality and safety | pass    | f5169ffd5883db84 | safety-m         | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
+| Language ar        | pass    | 3842a9387ad3e06a | language-ar-10   | 2026-12-11 |
+| Advisor            | pass    | f5169ffd5883db84 | advisor          | 2026-12-11 |

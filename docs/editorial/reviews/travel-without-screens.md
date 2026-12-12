@@ -75,6 +75,12 @@ Quality and safety, round 2 (safety-m, 2026-12-11, Text 67dc63fd567b5d42): car s
 - Optional: « la nourriture n'est pas une façon d'occuper » lacks its object: « une façon de l'occuper ».
 - Optional: « préparez le sac comme une frise » reads oddly; « comme une frise chronologique » or « dans l'ordre du voyage ».
 
+### Language ar (language-ar-10, round 1)
+
+None.
+
+Checked: choking lines complete, as in the source: under 3, nothing with small parts, no stickers, nothing they could chew a piece off; balloons refused for children under 8 ("a burst balloon can choke them"); under 5, no hard sweets, lollipops, nuts, popcorn or whole grapes, eating sitting down with an adult watching. "30,000 feet" → «9,000 متر» is right (30,000 ft = 9,144 m). Car safety (hard or heavy things out of reach, Highway Code "secured safely", own country's car seat rules, harness snug) complete; the Highway Code and NHS quotes are paraphrased without quotation marks, every item kept (fixed point, window, talking, music or songs; no reading, films or devices; pharmacist for remedies; breaks for fresh air, water and a walk). Activity link texts match the cards' ar titles; «بطاقات أنشطة بعيدًا عن الشاشات: الجميع معًا» as ruled. Footnotes: dates, "rule 98" and "opened" in Arabic, source titles in English. Title 39 characters, description 131, sourceHash 3ea1b7c92d1bd4f7 = source Hash, status machine.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -84,4 +90,6 @@ Quality and safety, round 2 (safety-m, 2026-12-11, Text 67dc63fd567b5d42): car s
 | Quality and safety | pass    | 67dc63fd567b5d42 | safety-m         | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
 | Language fr        | pass    | b83c61631c2d19af | language-fr-11   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
+| Language ar        | pass    | 732b05eec1c86d25 | language-ar-10   | 2026-12-11 |
 | Advisor            | pass    | 67dc63fd567b5d42 | advisor          | 2026-12-11 |

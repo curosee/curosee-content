@@ -65,6 +65,16 @@ Quality and safety, round 2 (safety-m, 2026-12-11, Text a226fe0277e5e85d): first
 - Facts: 10,149 children → « 10 149 »; grade 4 to grade 7, « soit à peu près de 9 à 13 ans »: accurate (Canadian grade 4 is 9-10, grade 7 is 12-13); one in ten; the whole link through peer belonging; « un lien, pas un essai »; WHO 86 % of 11 to 17-year-olds, any amount better than none. Course link text « Montez de niveau dans la vraie vie », as on the site; printable link texts are their fr titles. Footnotes unchanged. Title 50 characters, description 153. French spacing throughout.
 - Optional: « de la 4e à la 7e année d'école », then « en 4e année », « en 7e année »: in France « 4e » is the collège class at 13-14, the reverse of what is meant. The age gloss saves it, but clearer: « de la 4e à la 7e année au Canada (du CM1 à la 5e en France), soit à peu près de 9 à 13 ans ».
 
+### Language ar (language-ar-10, round 1)
+
+None.
+
+Checked: 10,149 children, grade 4 to grade 7 (about 9 to 13), "about one in ten", "a link, not a trial", WHO 86% of adolescents aged 11 to 17 and "any amount is better than none" all kept; the risk section keeps lifeguard, helmet and lights, time back and the way home, and "tracking a phone in secret can cost you their trust"; the low-mood paragraph and its link are kept. Course link text «ارتقِ في الحياة الواقعية» matches course-names.md; activity link texts match the cards' ar titles; «بطاقات أنشطة بعيدًا عن الشاشات: الجميع معًا» as ruled. Footnote 2 «صحيفة وقائع» and date in Arabic, source titles in English. Title 35 characters, description 131, sourceHash bb08a3821c275e7f = source Hash, status machine.
+
+Optional (wording, not a fail):
+
+1. «أو يبدو حزينًا ومهمومًا» adds "worried" to "seems low": «أو يبدو حزينًا» (or «أو يبدو مزاجه منخفضًا», matching the link «انخفاض المزاج»).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -76,4 +86,6 @@ Quality and safety, round 2 (safety-m, 2026-12-11, Text a226fe0277e5e85d): first
 | Language es        | pending |                  |                  |            |
 | Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
 | Language fr        | pass    | 80f2fee45dce0490 | language-fr-11   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
+| Language ar        | pass    | 93ef65a66615cafd | language-ar-10   | 2026-12-11 |
 | Advisor            | pass    | a226fe0277e5e85d | advisor          | 2026-12-11 |
