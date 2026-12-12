@@ -148,6 +148,8 @@ Language ar, round 2 (2026-12-12), language-ar-r2: pass: "Netflix؛" to "Netflix
 
 Language fr, round 2 (2026-12-12), language-fr-r2: pass. The fr text already had « Netflix. Sur YouTube », matching the source fix; only sourceHash changed, and it is right; nothing else changed.
 
+Language fa, round 2 (2026-12-12), language-fa-r2: pass. «نتفلیکس هست. در YouTube» splits the sentence as the source now does ("Netflix. On YouTube"); [^6] kept; sourceHash 1e3a52b034d6c973 right; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -163,5 +165,5 @@ Language fr, round 2 (2026-12-12), language-fr-r2: pass. The fr text already had
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
 | Language ar        | pass    | 8506464c829ecfc4 | language-ar-r2  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
-| Language fa        | pass    | 5c12a2591d4f62b0 | language-fa-fA  | 2026-12-12 |
+| Language fa        | pass    | f7112f8e47103573 | language-fa-r2  | 2026-12-12 |
 | Advisor            | pass    | c8e7b601a0417860 | advisor         | 2026-12-11 |

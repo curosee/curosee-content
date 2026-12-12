@@ -133,6 +133,8 @@ Language ar, round 2 (2026-12-12), language-ar-r2: pass: heading "حين يُخ�
 
 Language fr, round 2 (2026-12-12), language-fr-r2: pass. Heading « Quand le contrat n'est pas respecté » matches "When the contract gets broken" and reads naturally; no link used the old anchor; sourceHash right; nothing else changed.
 
+Language fa, round 2 (2026-12-12), language-fa-r2: pass. Heading «وقتی قرارداد شکسته می‌شود» matches "When the contract gets broken"; sourceHash 3a5b8563604e77b8 right; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -145,7 +147,7 @@ Language fr, round 2 (2026-12-12), language-fr-r2: pass. Heading « Quand le con
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
 | Language es        | pass    | e4f391eaed935976 | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
-| Language fa        | pass    | c6946886fb7ee005 | language-fa-fB  | 2026-12-12 |
+| Language fa        | pass    | bd88ae72731c08c3 | language-fa-r2  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
 | Language fr        | pass    | 2593b592561501b4 | language-fr-r2  | 2026-12-12 |
 | Advisor            | pass    | 3a8a1339fdfa5930 | advisor         | 2026-12-11 |

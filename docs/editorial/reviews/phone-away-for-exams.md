@@ -150,6 +150,8 @@ Editor fa, round 2 (2026-12-12), editor-fa-r2: the danger sentence in When to ge
 
 Language ar, round 2 (2026-12-12), language-ar-r2: pass: danger sentence is the ar teen-voiced form of help-wording.md word for word; the **للأهل.** paragraph and the disclaimer stay plural; heading kept by ruling; nothing else changed.
 
+Language fa, round 2 (2026-12-12), language-fa-r2: pass. The danger sentence is the teen-voiced fa form of help-wording.md word for word; the **برای والدین.** line keeps شما (کمک بگیرید، کنارش بمانید); sourceHash right; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -164,5 +166,5 @@ Language ar, round 2 (2026-12-12), language-ar-r2: pass: danger sentence is the 
 | Translator fr      | written |                  | translator-fr-12 | 2026-12-11 |
 | Language fr        | pass    | d27285b4f9946e5e | language-fr-12   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-12 | 2026-12-11 |
-| Language fa        | pass    | 0380fe50e39c4ffd | language-fa-10   | 2026-12-11 |
+| Language fa        | pass    | b9d793af1e6f329f | language-fa-r2   | 2026-12-12 |
 | Advisor            | pass    | 7ba5a1afde19acf4 | advisor          | 2026-12-11 |

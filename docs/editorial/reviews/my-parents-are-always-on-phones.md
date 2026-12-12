@@ -146,6 +146,8 @@ Editor fa, round 2 (2026-12-12), editor-fa-r2: the danger sentence in When to ge
 
 Language ar, round 2 (2026-12-12), language-ar-r2: pass: danger sentence is the ar teen-voiced form of help-wording.md word for word; heading "متى تطلبون المساعدة" kept by ruling; nothing else changed.
 
+Language fa, round 2 (2026-12-12), language-fa-r2: pass. The danger sentence is the teen-voiced fa form of help-wording.md word for word (تماس بگیر، بگرد، کشورت، اعتماد داری، مراجعه کن); the self-harm line and «داری به خودکشی فکر می‌کنی؟» unchanged; sourceHash right; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -161,5 +163,5 @@ Language ar, round 2 (2026-12-12), language-ar-r2: pass: danger sentence is the 
 | Translator fr      | written |                  | translator-fr-12 | 2026-12-11 |
 | Language fr        | pass    | d71614fe0b2eb1ee | language-fr-12   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-12 | 2026-12-11 |
-| Language fa        | pass    | 3e3c34409fd059bd | language-fa-fA   | 2026-12-12 |
+| Language fa        | pass    | 363684ab632b7f77 | language-fa-r2   | 2026-12-12 |
 | Advisor            | pass    | 52f31b2e80ca33a6 | advisor          | 2026-12-11 |

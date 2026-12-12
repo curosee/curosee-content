@@ -144,6 +144,8 @@ Language ar, round 2 (2026-12-12), language-ar-r2: pass: "كلامًا مشاب�
 
 Language fr, round 2 (2026-12-12), language-fr-r2: pass. « le disait à sa façon » matches "said something similar"; the quote « Parfois, je ne savais pas quoi faire. » is word for word in the SPF PDF (La Santé en action 474, p. 34: « Parfois, je ne savais pas quoi faire », explique un autre, âgé de 10 ans), so it is the source's own French words, not a translation; marker [^2] and new footnote 2 (PDF, p. 34) right; sourceHash right.
 
+Language fa, round 2 (2026-12-12), language-fa-r2: fail. Marker [^2] and footnote 2 are right (SPF PDF, «صفحهٔ ۳۴», Persian glosses, URL unchanged) and sourceHash 3e8112b8af743388 is right, but the sentence adds what the source does not say. Source: "A 10-year-old in the French challenge said something similar.[^2]" The fa «یک پسر ۱۰ ساله در چالش فرانسوی هم حرفی نزدیک به همین زد: گاهی نمی‌دانست چه کار کند.[^2]» adds the child's sex («پسر») and what the child said («گاهی نمی‌دانست چه کار کند»). Correction: «یک کودک ۱۰ ساله در چالش فرانسوی هم چیزی شبیه همین گفت.[^2]»
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -158,5 +160,5 @@ Language fr, round 2 (2026-12-12), language-fr-r2: pass. « le disait à sa faç
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
 | Language ar        | pass    | f900ea97e624f617 | language-ar-r2   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
-| Language fa        | pass    | 221892dbeceb108c | language-fa-12   | 2026-12-11 |
+| Language fa        | fail    | ef8c1b6a59a57709 | language-fa-r2   | 2026-12-12 |
 | Advisor            | pass    | c076f2b10aa40ab9 | safety-f2        | 2026-12-12 |
