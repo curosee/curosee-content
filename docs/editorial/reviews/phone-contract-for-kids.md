@@ -123,6 +123,8 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan fami
 
 Editor fr, round 2 (2026-12-12), editor-fr-r2: heading « Le jour où ça ne marche pas » → « Quand le contrat n'est pas respecté » (source: "When the contract gets broken"); sourceHash refreshed.
 
+Editor ar, round 2 (2026-12-12), editor-ar-r2: heading "اليوم الذي تتعثّر فيه الأمور" to "حين يُخرَق العقد" (source: "When the contract gets broken"); sourceHash refreshed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
