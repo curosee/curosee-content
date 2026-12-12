@@ -86,13 +86,13 @@ legacy:
 
 ## این هفته چه کاری می‌توانم بکنم؟
 
-1. **در زمانی آرام صحبت کنید.** بپرسید از آن بازی یا برنامه چه چیزی را دوست دارد و چه چیزی به او می‌دهد. پیش از پیشنهاد تغییر، گوش کنید. به فرزندتان نگویید معتاد است؛ از خواب، درس یا دوستان حرف بزنید. دورهٔ ما [Words That Open Doors](/courses/words-that-open-doors) ایده‌هایی برای گفت‌وگوی بدون دعوا دارد.
+1. **در زمانی آرام صحبت کنید.** بپرسید از آن بازی یا برنامه چه چیزی را دوست دارد و چه چیزی به او می‌دهد. پیش از پیشنهاد تغییر، گوش کنید. به فرزندتان نگویید معتاد است؛ از خواب، درس یا دوستان حرف بزنید. دورهٔ ما [کلماتی که درها را باز می‌کنند](/courses/words-that-open-doors) ایده‌هایی برای گفت‌وگوی بدون دعوا دارد.
 2. **با هم چند محدودیت روشن توافق کنید.** از شب‌ها و وعده‌های غذایی شروع کنید: دستگاه‌ها بیرون از اتاق خواب شارژ می‌شوند و وعده‌های غذایی بدون صفحه‌نمایش است.[^4]
 3. **اضافه کنید، فقط حذف نکنید.** برای زمان آفلاینی برنامه بریزید که فرزندتان واقعاً دوست دارد، با شما یا با دوستانش.
-4. **یک چالش کوتاه را امتحان کنید.** [چالش استراحت از صفحه‌نمایش](/tools/detox-challenge) ما چند روز تغییر را به بازی‌ای برای همهٔ خانواده تبدیل می‌کند.
+4. **یک چالش کوتاه را امتحان کنید.** [چالش استراحت از صفحه برای خانواده](/tools/detox-challenge) ما چند روز تغییر را به بازی‌ای برای همهٔ خانواده تبدیل می‌کند.
 5. **به عادت‌های خودتان نگاه کنید.** کودکان بیشتر از کارهای ما تقلید می‌کنند تا از حرف‌هایمان.
 
-اگر موضوع اصلی بازی است، [راهنمای ما دربارهٔ بازی و تعادل با صفحه‌نمایش](/articles/when-gaming-becomes-a-problem) عمیق‌تر به آن می‌پردازد. برای والدینی که نوجوانشان در صفحه‌نمایش گم شده به نظر می‌رسد، دورهٔ [Someone I Love Is Lost in Screens](/courses/someone-i-love-lost-in-screens) حمایت گام‌به‌گام ارائه می‌دهد.
+اگر موضوع اصلی بازی است، [راهنمای ما دربارهٔ بازی و تعادل با صفحه‌نمایش](/articles/when-gaming-becomes-a-problem) عمیق‌تر به آن می‌پردازد. برای والدینی که نوجوانشان در صفحه‌نمایش گم شده به نظر می‌رسد، دورهٔ [کسی که دوستش دارم در میان صفحه‌نمایش‌ها گم شده](/courses/someone-i-love-lost-in-screens) حمایت گام‌به‌گام ارائه می‌دهد.
 
 ## چه زمانی کمک بگیریم
 
@@ -123,18 +123,18 @@ legacy:
 3. بعد بپرسید: «بهترین قسمتش چه بود؟» بدون نصیحت.
 4. اگر خوب پیش رفت، ساعت بعدی را با هم برنامه‌ریزی کنید.
 
-برگهٔ چاپی: با [جدول برچسب ۷ روزهٔ ما](/print/sticker-chart-7) فرزندتان می‌تواند هر ساعت بدون صفحه‌نمایش را علامت بزند. یک برگه با خانه‌هایی که با دست کشیده‌اید هم همین امشب کار را راه می‌اندازد.
+برگهٔ چاپی: با [جدول برچسب: ۷ روز](/print/sticker-chart-7) ما فرزندتان می‌تواند هر ساعت بدون صفحه‌نمایش را علامت بزند. یک برگه با خانه‌هایی که با دست کشیده‌اید هم همین امشب کار را راه می‌اندازد.
 
 این مقاله اطلاعات عمومی است و جای توصیهٔ پزشکی را نمی‌گیرد. اگر نگران فرزندتان هستید، با پزشک خود یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: World Health Organization (2020). Addictive behaviours: Gaming disorder (questions and answers). https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder
-[^2]: Stevens MW, Dorstyn D, Delfabbro PH, King DL (2021). Global prevalence of gaming disorder: A systematic review and meta-analysis. *Australian & New Zealand Journal of Psychiatry*, 55(6), 553-568. https://doi.org/10.1177/0004867420962851
-[^3]: Vasconcellos RP, et al. (2025). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
-[^4]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
+[^1]: World Health Organization (۲۰۲۰). Addictive behaviours: Gaming disorder (پرسش و پاسخ). https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder
+[^2]: Stevens MW, Dorstyn D, Delfabbro PH, King DL (۲۰۲۱). Global prevalence of gaming disorder: A systematic review and meta-analysis. *Australian & New Zealand Journal of Psychiatry*, 55(6), 553-568. https://doi.org/10.1177/0004867420962851
+[^3]: Vasconcellos RP, et al. (۲۰۲۵). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
+[^4]: Munzer T, et al.; AAP Council on Communications and Media (۲۰۲۶). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
 [^5]: Cleveland Clinic. Child Abuse. https://my.clevelandclinic.org/health/articles/4018-child-abuse
 [^6]: UNICEF Parenting. What is sextortion? https://www.unicef.org/parenting/child-care/digital-parenting/what-is-sextortion
-[^7]: National Institute of Mental Health (US). 5 Action Steps to Help Someone Having Thoughts of Suicide. https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide
-[^8]: National Health Service (UK). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ and Poisoning. https://www.nhs.uk/conditions/poisoning/
-[^9]: Kids Helpline (Australia). Responding to disclosures of child abuse. https://kidshelpline.com.au/parents/issues/responding-disclosures-child-abuse
+[^7]: National Institute of Mental Health (آمریکا). 5 Action Steps to Help Someone Having Thoughts of Suicide. https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide
+[^8]: National Health Service (بریتانیا). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ و Poisoning. https://www.nhs.uk/conditions/poisoning/
+[^9]: Kids Helpline (استرالیا). Responding to disclosures of child abuse. https://kidshelpline.com.au/parents/issues/responding-disclosures-child-abuse
 [^10]: National Center for Missing & Exploited Children (NCMEC). Sextortion. https://www.missingkids.org/theissues/sextortion
 [^11]: UK Government. Sharing nudes and semi-nudes: how to respond to an incident. https://www.gov.uk/government/publications/sharing-nudes-and-semi-nudes-advice-for-education-settings-working-with-children-and-young-people/sharing-nudes-and-semi-nudes-how-to-respond-to-an-incident-overview
