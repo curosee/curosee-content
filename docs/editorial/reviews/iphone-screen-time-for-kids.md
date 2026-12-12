@@ -115,6 +115,7 @@ Optional:
 ### Language fa (language-fa-5, round 2)
 
 Applied in 2a3aa93: «دو ساعت است فرزندتان ...» and «او می‌گوید ...». Nothing else changed. Pass.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: media-plan link text = خطة الإعلام العائلية; footnotes: dates, access notes and glosses in Arabic.
 
 ## Verdicts
 
