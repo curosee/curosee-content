@@ -118,6 +118,8 @@ Optional: the description drops "depends on the study": « Le portable interdit 
 - Optional: England limits "so no cause" → «پس علت را نشان نمی‌دهد» (now «پس نشانی از علت نیست»).
 - Optional: "Its first module is free." → «ماژول اول آن رایگان است», as the course page says («ماژول»), instead of «بخش اول».
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: «بخش اول» → «ماژول اول» for the free first course module.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
