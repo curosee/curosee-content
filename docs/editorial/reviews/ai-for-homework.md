@@ -89,6 +89,30 @@ None. Optional:
 
 - "cuentan como copiar" → "cuentan como hacer trampa" (clearer outside Spain).
 
+### Language fr (language-fr-9, round 1)
+
+Fail, on fr Text 5c47bd755b91ed45. Translated from the origin/main source (with the two new links); sourceHash ee7e2dc1946aa3ba matches main.
+
+1. Footnotes 2-6: dates and notes are English (« 27 August 2024 », « 19 June 2025 », « 7 September 2023 », « updated 16 January 2026; opened 11 December 2026 », « no date; opened 11 December 2026 »). Replace those lines with:
+
+```text
+[^2]: Knowledge at Wharton (27 août 2024). Without guardrails, generative AI can harm education. https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education
+[^3]: Localtis, Banque des Territoires (19 juin 2025). IA en éducation : ce que prévoit le cadre d'usage pour la communauté éducative. https://www.banquedesterritoires.fr/ia-en-education-ce-que-prevoit-le-cadre-dusage-pour-la-communaute-educative
+[^4]: UN News (7 septembre 2023). UNESCO calls for regulations on AI use in schools. https://news.un.org/en/story/2023/09/1140477
+[^5]: OpenAI. Terms of use (mis à jour le 16 janvier 2026 ; consulté le 11 décembre 2026). https://openai.com/policies/terms-of-use/
+[^6]: OpenAI Help Center. Does ChatGPT tell the truth? (sans date ; consulté le 11 décembre 2026). https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth
+```
+
+2. « Des devoirs faits par l'IA sans autorisation comptent comme de la triche.[^3] » The cadre d'usage, as Localtis reports it, says « les devoirs réalisés en tout ou partie par IA sans autorisation sont assimilés à une fraude scolaire ». A French parent will meet that term from the school; use it (no quotation marks needed): « Des devoirs faits par l'IA sans autorisation sont assimilés à une fraude scolaire.[^3] »
+
+Checked and fine. Table: primary « Pas pour les devoirs », 11-12 with an adult at the same table and « jamais écrire », 13+ alone if the school allows it, « jamais le premier jet ». 4e at about 13 with the teacher, primary pupils without the tools, UNESCO 13, OpenAI 13 with a parent's permission under 18. Trial: nearly 1 000, 48 %, 17 %, 127 %. No translated quote in quotation marks: Wharton's "hints rather than directly giving answers" and OpenAI's "might sound confident—even when it's wrong" are paraphrased without them; the hint sentence is the child's own words. « Si la règle de l'école est de ne pas utiliser d'IA, cette règle s'applique » and « Ni l'un ni l'autre n'appelle de punition » kept. Links: both new links from main present. Status machine, title 52, description 157, U+00A0 spacing.
+
+Optional: "From about 13" is rendered « Vers 13 ans » in the description and the first paragraph; « Dès 13 ans environ » says "from then on", as the table does. « plan médias familial » (here, uk-under-16 and france-under-15) follows the tool's page title in messages/fr.json; the glossary says « plan média familial »: one of the two should change, owner's call.
+
+### Language fr (language-fr-9, round 2)
+
+Checked the diff (f2d3ad1): footnotes 2-6 are the round 1 lines; « sont assimilés à une fraude scolaire.[^3] »; optional « Dès 13 ans environ » taken in the description and the first paragraph. To stay within 160, the description now ends « À 11 et 12 ans, avec un adulte. » (156): it keeps the point that they are not alone, and the table says « avec un adulte à côté de lui ». Optional: « À 11 et 12 ans, un adulte à côté. » (158) is closer to "sits beside them". Tool name stays as in messages/fr.json (owner's decision). None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -100,4 +124,6 @@ None. Optional:
 | Language ar        | pass    | d52d81f852a42e37 | language-ar-8   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |
 | Language es        | pass    | 48c3941f8ef5cff1 | language-es-9   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-9 | 2026-12-11 |
+| Language fr        | pass    | b119ae7f6e7a14b4 | language-fr-9   | 2026-12-11 |
 | Advisor            | pass    | 96efadb8239bca22 | advisor         | 2026-12-11 |

@@ -88,6 +88,30 @@ Optional:
 
 None. The optional note was taken (e1f4d8c): "سيحظر ذلك المشروع الأضيق، إن أُقرّ، ..." and "وسيظلّ بإمكان الأطفال من 13 إلى 15 عامًا". The legal facts are unchanged. Nothing else changed; sourceHash still b8aab7dd69b16ba7.
 
+### Language fr (language-fr-9, round 1)
+
+Fail, on fr Text b4a86d4fa3b1bb72. Translated from the origin/main source (new sentence on Australia and the UK present); sourceHash b8aab7dd69b16ba7 matches main.
+
+1. Footnotes: dates and notes are English (« 14 August 2026 », « opened 11 December 2026 », « articles 1 and 3 », « by C. Morin-Desailly and P. Ouzoulias, provisional version, section on the "nouvelles écritures" notified on 14 September 2026 »). Replace the seven lines with these (the French titles also get U+00A0 before « : ? »):
+
+```text
+[^1]: Conseil constitutionnel (14 août 2026). Décision n° 2026-911 DC, Loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (consulté le 11 décembre 2026). https://www.conseil-constitutionnel.fr/decision/2026/2026911DC.htm
+[^2]: Sénat. Dossier législatif : protéger les mineurs des risques des réseaux sociaux, ppl25-304 (consulté le 11 décembre 2026). https://www.senat.fr/dossier-legislatif/ppl25-304.html
+[^3]: Assemblée nationale (21 juillet 2026). Texte adopté n° 339, proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux, articles 1 et 3 (consulté le 11 décembre 2026). https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17BTA0339.html
+[^4]: Sénat (mars 2026). L'essentiel : protéger les mineurs des risques des réseaux sociaux (ppl25-304). https://www.senat.fr/lessentiel/ppl25-304.pdf
+[^5]: Sénat, commission des affaires européennes (décembre 2026). Protection des mineurs en ligne : pour une régulation européenne complète et ambitieuse, synthèse (consulté le 11 décembre 2026). https://www.senat.fr/rap/r26-231/r26-231-syn.pdf
+[^6]: Sénat, commission des affaires européennes (2026). Rapport sur la proposition de règlement EU KIDS Act, par C. Morin-Desailly et P. Ouzoulias, version provisoire, partie sur les « nouvelles écritures » notifiées le 14 septembre 2026 (consulté le 11 décembre 2026). https://www.senat.fr/fileadmin/cru-1796113076/Presse/Documents_pdf/rapport_information_EU_Kids_Act_version_provisoire.pdf
+[^7]: Service-Public.fr (25 août 2026). Interdiction du téléphone portable au lycée dès la rentrée 2026 : quelles sont les modalités ? (consulté le 11 décembre 2026). https://www.service-public.gouv.fr/particuliers/actualites/A19051
+```
+
+Checked and fine, legal facts exact: law adopted 21 July 2026; its « article 1er » banned networks under 15 from 1 September 2026; « décision n° 2026-911 DC du 14 août 2026 », the Conseil constitutionnel « a censuré cet article, et seulement celui-là »; the three grounds (every network whatever its features, no way for parents to allow a service, everyone including adults made to prove age with no legal safeguards) and the legitimate aim; « loi n° 2026-813 du 24 août 2026 ». Table: never applied; 2023 « majorité numérique » never in force; lycées from la rentrée 2026-2027, règlement intérieur, medical use allowed; draft sent 14 September 2026, no bill found, future uncertain. Narrower draft: risky features, 13 to 15 with « autorisation expresse d'un parent », not a law; KIDS Act not law; Australia since December 2025, UK draft. « Vous n'enfreignez pas la loi », « vous n'avez rien fait d'illégal ». No translated quote: « dès septembre » stands for what French pages say, « majorité numérique » is the 2023 law's own term. Status machine, title 58, description 155, U+00A0 spacing in the body.
+
+Optional: the description drops "and what it means at home"; the 160-character limit makes that a fair cut.
+
+### Language fr (language-fr-9, round 2)
+
+Checked the diff (062f5ff): only the seven footnote lines changed, and they are the round 1 lines; legal references unchanged. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -95,8 +119,8 @@ None. The optional note was taken (e1f4d8c): "سيحظر ذلك المشروع �
 | Writer             |         | f41dc5f4ed3ed98e | writer-5k       | 2026-12-11 |
 | Sources            | pass    | f41dc5f4ed3ed98e | sources-f       | 2026-12-11 |
 | Quality and safety | pass    | f41dc5f4ed3ed98e | safety-f        | 2026-12-11 |
-| Translator fr      |         |                  |                 |            |
-| Language fr        | pending |                  |                 |            |
 | Translator ar      | written |                  | translator-ar-9 | 2026-12-11 |
 | Language ar        | pass    | f2215ab116743b36 | language-ar-8   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-9 | 2026-12-11 |
+| Language fr        | pass    | faa4ffbaea6c72ff | language-fr-9   | 2026-12-11 |
 | Advisor            | pass    | f41dc5f4ed3ed98e | advisor         | 2026-12-11 |

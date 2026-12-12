@@ -94,6 +94,29 @@ Optional:
 
 None. Both optional notes were taken (f1b32e1): "أنه بلغ 16 عامًا أو أكثر" and step 4 "ليلتقيه طفلكم وجهًا لوجه أو يتصل به هذا الأسبوع". Nothing else changed; sourceHash still 7cca5aa64ba2c9d1.
 
+### Language fr (language-fr-9, round 1)
+
+Fail, on fr Text d8fbce171fc1c4b4. Translated from the origin/main source (new paragraph on Australia and France present); sourceHash 7cca5aa64ba2c9d1 matches main.
+
+1. Footnotes: dates and notes are English (« 7 December 2026 », « GOV.UK press release (opened 11 December 2026) », « draft (status checked… ) », « paragraphs … and … », « updated 10 December 2026 »). Replace the four lines with:
+
+```text
+[^1]: Department for Culture, Media and Sport (7 décembre 2026). Childhood first: government raises social media age to 16 from May 2027. Communiqué de presse GOV.UK (consulté le 11 décembre 2026). https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027
+[^2]: legislation.gov.uk. The Online Safety (Restriction on Access to Services by Children Under 16) Regulations 2027, projet (statut vérifié le 11 décembre 2026). https://www.legislation.gov.uk/ukdsi/2027/9780348289893/contents
+[^3]: Department for Culture, Media and Sport (décembre 2026). Explanatory memorandum to the draft Online Safety (Restriction on Access to Services by Children Under 16) Regulations 2027, paragraphes 4.1, 5.3-5.19, 6.5 et 11.4-11.6 (consulté le 11 décembre 2026). https://assets.publishing.service.gov.uk/media/6b182a5b5eec5a27d8a8f9b1/_SI_2027-XX__Explanatory_memorandum_ukdsiem_9780348289893_en_001.pdf
+[^4]: NSPCC Learning (mis à jour le 10 décembre 2026). The social media ban (consulté le 11 décembre 2026). https://learning.nspcc.org.uk/news/2026/december/social-media-ban
+```
+
+2. Description: « … les grands réseaux devront exclure les moins de 16 ans dès le 26 mai 2027. Pas les familles. » The last two words read as if families were excluded, and the source's point (the duty is on the apps) is lost. Write (158 characters): « Pas encore une loi au 11 décembre 2026. Si le Parlement l'approuve, les grandes applis devront exclure les moins de 16 ans dès le 26 mai 2027. À elles d'agir. »
+
+Checked and fine. Not law on 11 December 2026; laid 8 December 2026; both Houses; make in March 2027, duties from 26 May 2027; Ofcom list by 29 April / 7 May 2027; £18 million or 10 %, whichever is greater; no duty to delete, data reachable; 16- and 17-year-olds later in 2027. « highly effective » kept verbatim in English with « (très efficaces) » after it: it is the source's own wording, marked, and the legal term, so it meets the quote rule. legislation.gov.uk's "has not yet been made" is paraphrased without quotation marks. « n'aidez pas votre enfant à contourner le contrôle »; « Exemptée ne veut pas dire sûre »; another trusted adult or a service « en plus de vous »; « vous n'avez pas échoué ». Status machine, title 60, seo title fine, U+00A0 spacing.
+
+Optional: the title « Royaume-Uni : réseaux sociaux avant 16 ans, date et conseils » no longer says it is a planned ban, and « date » sounds settled; « Royaume-Uni : le projet d'interdire les réseaux avant 16 ans » (60) keeps that. « avant qu'il puisse être adopté » / « pris » is the usual verb for a règlement, either is understood.
+
+### Language fr (language-fr-9, round 2)
+
+Checked the diff (d76722c): the four footnote lines are the round 1 lines; description « … dès le 26 mai 2027. À elles d'agir. » (158); new title « Royaume-Uni : le projet d'interdire les réseaux avant 16 ans » (60) says it is a plan. Nothing else changed. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -103,4 +126,6 @@ None. Both optional notes were taken (f1b32e1): "أنه بلغ 16 عامًا أ�
 | Quality and safety | pass    | 5817eee9e3b20b73 | safety-f        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-9 | 2026-12-11 |
 | Language ar        | pass    | e320cfa78222e399 | language-ar-8   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-9 | 2026-12-11 |
+| Language fr        | pass    | 27566aa954401df4 | language-fr-9   | 2026-12-11 |
 | Advisor            | pass    | 5817eee9e3b20b73 | advisor         | 2026-12-11 |

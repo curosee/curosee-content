@@ -113,6 +113,36 @@ None blocking. Optional:
 - Activity step 3, "Da las gracias y luego entrega un regalo suyo." reads as an order to the parent. → "Esa persona da las gracias y luego ofrece un regalo propio."
 - Activity step 1 mixes "Siéntense" and "Extiende". → "Siéntense muy juntos. Uno extiende los brazos como si llevara algo."
 
+### Language fr (language-fr-9, round 1)
+
+Fail, on fr Text 59bddcf8bed07c8e. Sensitive: every safety sentence compared word by word with the English.
+
+1. Footnotes: everything a reader sees apart from the source titles is still English: dates (« 24 November 2026 », « 13 March 2026 », « January 2026 »…), « "Extreme caution" is from its news release », « Senator Padilla », « Bill S9408A, signed 24 November, in force 90 days later », « product safety policy », « University of Cambridge », « European Union, Your Europe », « UK Government ». Replace the 11 footnote lines with these (titles and URLs unchanged; U+00A0 before « ; : ? » as written):
+
+```text
+[^1]: Common Sense Media (24 novembre 2026). Common Sense Media finds popular AI toys fail safety checks. https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-finds-popular-ai-toys-fail-safety-checks
+[^2]: Université de Cambridge (13 mars 2026). Report calls for AI toy safety standards to protect young children. https://www.cam.ac.uk/stories/ai-toys-study-play
+[^3]: Common Sense Media (janvier 2026). AI Risk Assessment: AI Toys. https://www.commonsensemedia.org/sites/default/files/ai-ratings/csm-ai-risk-assessment-ai-toys-01142026.pdf. Les mots « extreme caution » (extrême prudence) viennent de son communiqué de presse : https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-warns-against-ai-toy-companions-after-research-reveals-safety-risks
+[^4]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). *Enfants et écrans : à la recherche du temps perdu*, page 95. https://www.vie-publique.fr/files/rapport/pdf/293978.pdf
+[^5]: Californie, Senate Bill 867 (2026) : [sénateur Padilla](https://sd18.senate.ca.gov/node/422), [Ballard Spahr, 11 septembre](https://www.ballardspahr.com/insights/alerts-and-articles/2026/09/california-ai-toy-bill-brings-software-behavior-into-product-safety).
+[^6]: Sénat de l'État de New York (2026). Projet de loi S9408A, signé le 24 novembre, en vigueur 90 jours plus tard. https://www.nysenate.gov/legislation/bills/2025/S9408/amendment/A
+[^7]: [eBay, politique de sécurité des produits](https://www.ebay.co.uk/help/policies/prohibited-restricted-items/product-safety-policy?id=4300) ; [Bloomberg Government, 4 décembre 2026](https://news.bgov.com/esg/ebay-will-ban-sale-of-chatbot-toys-after-outcry-from-advocates) ; [LAist, 4 décembre 2026](https://laist.com/news/education/early-childhood-education-pre-k/amazon-unlists-most-ai-chatbot-toys-over-child-safety-concerns).
+[^8]: franceinfo (3 décembre 2026). La haute-commissaire à l'Enfance appelle à "suspendre" la commercialisation des jouets dotés d'IA. https://www.franceinfo.fr/internet/intelligence-artificielle/la-haute-commissaire-a-l-enfance-appelle-a-suspendre-la-commercialisation-des-jouets-dotes-d-ia-tant-que-leur-innocuite-n-est-pas-demontree_8312700.html
+[^9]: Union européenne, L'Europe est à vous. Returns and the right of withdrawal. https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm
+[^10]: Malwarebytes (3 février 2026). An AI plush toy exposed thousands of private chats with children. https://www.malwarebytes.com/blog/news/2026/02/an-ai-plush-toy-exposed-thousands-of-private-chats-with-children
+[^11]: Gouvernement du Royaume-Uni (2019). Button batteries campaign: how to stay safe. https://www.gov.uk/government/news/button-batteries-campaign-how-to-stay-safe
+```
+
+2. Checklist rule: « Un seul « oui », ou une réponse floue, suffit pour le reposer. » "No clear answer" also covers a box that says nothing; « une réponse floue » lets a parent think silence is fine. Write: « Un seul « oui », ou pas de réponse claire, suffit pour le reposer. »
+
+Checked and fine. Under six always back; ten « pas un feu vert »; interview it « une fois les enfants endormis », one bad answer and it goes, « De bonnes réponses ne promettent rien pour demain »; made-up name, not real name, birthday or school; button battery exact: « Si un enfant a pu avaler une pile bouton, allez tout de suite à l'hôpital, même s'il semble aller bien. »; living room, with you, then off; sexual/violent/self-harm: switch off, « il n'a rien fait de mal », keep the chat until shown to the shop and reported. Both help-wording sentences word for word, in order, under « Quand demander de l'aide ». No translated quote in quotation marks: the toy's « I can't open the present » became indirect speech and the heading was rewritten; the High Commissioner sentence (« a appelé à suspendre la vente de ces jouets tant que leur innocuité n'est pas démontrée ») follows the franceinfo headline without quotation marks, and « Ce n'est pas une décision contraignante » keeps "It isn't an order". Facts: 14 children, five or under, three-year-old, five toys, 6 and 6-12, 2024 commission and story boxes, 16 / four years / 1 January, New York February / five years / 12, eBay 4 December, Amazon US, UK, 14 days, 50 000, 13+, footnotes 1-11 in the same places. Printable link text matches the deck title (« Cartes d'activités hors écran : tous ensemble »). sourceHash 61119d7e2ac75253 = source, status machine, title 49, description 152, U+00A0 spacing in the body.
+
+Optional: « Testez le compartiment à piles » → « Essayez d'ouvrir la trappe à piles ».
+
+### Language fr (language-fr-9, round 2)
+
+Checked the diff (51a49db): the 11 footnote lines are the round 1 lines, character for character; checklist now « Un seul « oui », ou pas de réponse claire, suffit pour le reposer. »; optional « Essayez d'ouvrir la trappe à piles » taken, battery sentence unchanged. Nothing else changed. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -124,4 +154,6 @@ None blocking. Optional:
 | Language ar        | pass    | 66cc70b01db25943 | language-ar-6   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |
 | Language es        | pass    | b103fc1e72524eb2 | language-es-9   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-9 | 2026-12-11 |
+| Language fr        | pass    | 9a376bc5041111fc | language-fr-9   | 2026-12-11 |
 | Advisor            | pass    | eb23c778a4edb088 | advisor         | 2026-12-11 |
