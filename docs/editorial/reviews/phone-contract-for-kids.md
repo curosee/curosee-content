@@ -103,6 +103,8 @@ Optional:
 
 Checked the diff: "la surveillance à son insu", as written, so secret monitoring of any kind is ruled out again; optional "Si la facture dépasse le forfait" applied. Nothing else changed; sourceHash, status, title and typography checked again. None.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Accord familial sur les écrans (vierge) »; tool link text = « Plan médias familial »; INCIBE pact lines marked « (notre traduction) » (rule 7).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
