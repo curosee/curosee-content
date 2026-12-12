@@ -90,7 +90,7 @@ legacy:
 - **کنسول و دستگاه‌ها را شب‌ها بیرون از اتاق خواب نگه دارید** و یک ساعت پیش از خواب خاموششان کنید.
 - **زمان بازی را در تقویم برنامه‌ریزی کنید،** مثلاً جلسه‌های طولانی‌تر در آخر هفته.
 
-این قانون‌ها را با [ابزار برنامهٔ رسانه‌ای](/tools/media-plan) به برنامهٔ خانواده اضافه کنید. اگر خشم پس از باخت تکرار می‌شود، مقالهٔ ما دربارهٔ [صفحه‌نمایش و پرخاشگری](/articles/violent-games-and-aggression) را بخوانید.
+این قانون‌ها را با [ابزار برنامهٔ رسانه‌ای خانواده](/tools/media-plan) به برنامهٔ خانواده اضافه کنید. اگر خشم پس از باخت تکرار می‌شود، مقالهٔ ما دربارهٔ [صفحه‌نمایش و پرخاشگری](/articles/violent-games-and-aggression) را بخوانید.
 
 ## چه زمانی کمک بگیریم
 
@@ -108,7 +108,7 @@ legacy:
 
 اگر فرزندتان از آسیب زدن به خود یا نخواستن زندگی حرف می‌زند، همین امروز کمک بگیرید و کنارش بمانید.
 
-اگر از فرزند یا عزیز دیگری حمایت می‌کنید که با صفحه‌نمایش مشکل دارد، دورهٔ ما [کسی که دوستش دارم در صفحه‌نمایش گم شده است](/courses/someone-i-love-lost-in-screens) گام‌به‌گام همراهتان است.
+اگر از فرزند یا عزیز دیگری حمایت می‌کنید که با صفحه‌نمایش مشکل دارد، دورهٔ ما [کسی که دوستش دارم در میان صفحه‌نمایش‌ها گم شده](/courses/someone-i-love-lost-in-screens) گام‌به‌گام همراهتان است.
 
 ## این را آفلاین امتحان کنید
 
@@ -125,16 +125,16 @@ legacy:
 
 ## منابع
 
-[^1]: World Health Organization. Gaming disorder (questions and answers, ICD-11). https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder
+[^1]: World Health Organization. Gaming disorder (پرسش و پاسخ، ICD-11). https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder
 
-[^2]: Granic I, Lobel A, Engels RCME (2014). The benefits of playing video games. American Psychologist, 69(1). https://doi.org/10.1037/a0034857
+[^2]: Granic I, Lobel A, Engels RCME (۲۰۱۴). The benefits of playing video games. American Psychologist, 69(1). https://doi.org/10.1037/a0034857
 
-[^3]: Stevens MWR, Dorstyn D, Delfabbro PH, King DL (2021). Global prevalence of gaming disorder: a systematic review and meta-analysis. Australian & New Zealand Journal of Psychiatry, 55(6). https://doi.org/10.1177/0004867420962851
+[^3]: Stevens MWR, Dorstyn D, Delfabbro PH, King DL (۲۰۲۱). Global prevalence of gaming disorder: a systematic review and meta-analysis. Australian & New Zealand Journal of Psychiatry, 55(6). https://doi.org/10.1177/0004867420962851
 
-[^4]: Vasconcellos RP, Sanders T, Lonsdale C, Parker P, et al. (2025). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
+[^4]: Vasconcellos RP, Sanders T, Lonsdale C, Parker P, et al. (۲۰۲۵). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
 
-[^5]: PEGI (2026). PEGI expands age rating criteria with interactive risk categories. https://pegi.info/news/pegi-expands-age-rating-criteria-interactive-risk-categories
+[^5]: PEGI (۲۰۲۶). PEGI expands age rating criteria with interactive risk categories. https://pegi.info/news/pegi-expands-age-rating-criteria-interactive-risk-categories
 
-[^6]: Internet Watch Foundation. Sextortion (warning signs for parents). https://www.iwf.org.uk/resources/sextortion
+[^6]: Internet Watch Foundation. Sextortion (نشانه‌های هشدار برای والدین). https://www.iwf.org.uk/resources/sextortion
 
 [^7]: American Academy of Pediatrics (HealthyChildren.org). Where we stand: spanking. https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Where-We-Stand-Spanking.aspx
