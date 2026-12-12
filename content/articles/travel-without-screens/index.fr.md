@@ -1,7 +1,7 @@
 ---
 translationKey: travel-without-screens
 title: "Activités de voyage pour tout-petits, sans écran"
-description: "Préparez le sac comme une frise : une chose douce et nouvelle pour chaque étape du voyage, donnée l'une après l'autre. Si l'écran sort, ce sera en dernier."
+description: "Préparez le sac dans l'ordre du voyage : une chose douce et nouvelle pour chaque étape, donnée l'une après l'autre. Si l'écran sort, ce sera en dernier."
 date: "2026-12-11"
 updated: "2026-12-11"
 author: curosee-team
