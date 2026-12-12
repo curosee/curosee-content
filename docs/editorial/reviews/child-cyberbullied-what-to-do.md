@@ -22,6 +22,8 @@ Writer, fix of safety2-f's follow-up SAFETY problem (2026-12-11), editor-f, on t
 
 Second safety (safety2-f), follow-up round 2: both my sentences are in word for word; the step 6 addition sends a parent whose child is threatened with sexual pictures by someone they know to that section, where the rule is don't block or report yet; nothing else in the text changed (diff 5a98e0f..7daf3dd). Pass.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: same-sex wording → «عکسی که پای فردی هم‌جنس در میان است»; footnote years and dates in Persian; English notes and glosses (about, and, UK National Crime Agency, Australia, US, why not to block) in Persian.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
