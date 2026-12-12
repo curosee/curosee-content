@@ -78,6 +78,18 @@ Checked and fine. Safety: samovar, hot glasses, candles and fruit knife up high;
 
 Pass, on fr Text f8fb5aafe64a9d07. Fixed: « **Nom, famille, à voix haute** (esm-famil, notre « petit bac ») », a clear gloss, U+00A0 inside the guillemets. No other change.
 
+### Language ar (language-ar-9, round 1)
+
+- SAFETY, carbon monoxide. «لا تُشعلوا الفحم أو الشواء داخل البيت أبدًا، ولو لتدفئة الكُرسي، ولو كانت النافذة مفتوحة» says "don't light" where the source says "never burn": charcoal lit outside and carried in once it glows, the usual way under a korsi, passes this sentence (safety round 3 named that trap). Write: «لا تُدخلوا إلى البيت فحمًا مشتعلًا أو جمرًا أبدًا، حتى لو أُشعل في الخارج، ولا تُشعلوا فيه شوّاية، ولو لتدفئة الكُرسي، ولو كانت النافذة مفتوحة: غاز أول أكسيد الكربون بلا رائحة وقد يقتل.»
+- Printable name (coordinator ruling: the site's deck title). «وللمزيد، قصّوا [بطاقات الأنشطة "الجميع معًا"](/printables/activity-cards-together).» Write: «وللمزيد، قصّوا [بطاقات أنشطة بعيدًا عن الشاشات: الجميع معًا](/printables/activity-cards-together).»
+- Footnote 4: the gloss "England" is still in English. «Department for Education, England.» Write: «Department for Education، إنجلترا.» (the title and the date line stay as they are).
+- Checked: the korsi gloss «الكُرسي، طاولة الشتاء الإيرانية» is at first mention, and step 1 describes it again; the adult between the korsi and the children, the ring only with a child over five, the choking list and haft sang's "legs only" are all there. Title 46, description 130.
+- Optional: title «ألعاب عائلية ليلدا ...»: «ليلدا» is easy to misread; «ألعاب عائلية لليلة يلدا والنوروز والتجمّعات الكبيرة» (50 characters).
+
+### Language ar (language-ar-9, round 2)
+
+None. SAFETY fixed word for word: the carbon monoxide sentence now forbids bringing in charcoal or embers lit outside, with the korsi, the open window, "no smell" and "can kill" kept. Footnote 4 reads «Department for Education، إنجلترا», and the card link is «بطاقات أنشطة بعيدًا عن الشاشات: الجميع معًا» (a147651). Nothing else changed; sourceHash still current.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -89,4 +101,6 @@ Pass, on fr Text f8fb5aafe64a9d07. Fixed: « **Nom, famille, à voix haute** (es
 | Language fa        | pass    | aa50f6ab4ec37177 | language-fa-1    | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
 | Language fr        | pass    | f8fb5aafe64a9d07 | language-fr-10   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
+| Language ar        | pass    | d513565fa2b08a7e | language-ar-9    | 2026-12-11 |
 | Advisor            | pass    | b7f2d35c83fe427a | advisor          | 2026-12-11 |

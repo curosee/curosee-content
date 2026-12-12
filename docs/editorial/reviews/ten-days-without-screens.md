@@ -110,6 +110,14 @@ Optional: « Tout comme un appareil dont un enfant a besoin… » is a fragment:
 
 Pass, on fr Text e778230a62630eba. Fixed: « 10 jours sans écrans » in title (60) and opening, « écrans de loisirs » all four times; optional fixes taken (« Restent aussi tous les appareils… », « Le tableau »); the child's words « Parfois, je ne savais pas quoi faire. » match the SPF PDF (p. 34) word for word, and « le disait à sa façon » is fair to the en "said the same" without overstating it. No other change.
 
+### Language ar (language-ar-9, round 1)
+
+None.
+
+- Checked, no change needed. The 10-year-old: the cited article's full text (the PDF behind the footnote's page, p. 34) has a 10-year-old boy saying «Parfois, je ne savais pas quoi faire» ("Sometimes I didn't know what to do"). The HTML summary page in the footnote does not carry it, the PDF does. The Arabic does not present the words as his quote: the quoted label "لا يوجد ما أفعله." is the article's own protest line, and he only "said the same". For the coordinator (English source, not a fail here): "said the same" is a little stronger than "sometimes I didn't know what to do". If the source becomes "said something close", the Arabic follows with «قال طفل في العاشرة شارك في التحدي الفرنسي شيئًا قريبًا من ذلك.»
+- Checked: the link `/articles/family-digital-detox-plan#متى-تطلبون-المساعدة` matches the github-slugger id of the heading «## متى تطلبون المساعدة» in the ar target (one heading of that name). Tool labels match messages/ar.json (ابدؤوا تحديًا، قاعدتنا الخاصة، كم يومًا؟، مدة أخرى، ما اتفقنا عليه); "أسبوعنا بلا شاشات" is the printable's title. Every number, link and footnote is there; title 48, description 145.
+- Optional: «واحسبوا الأيام التي صمدتم فيها، لا الزلّات» (first paragraph) could follow the description, «الأيام التي صمد فيها طفلكم», but "you" also fits, since the family joins in.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -121,4 +129,6 @@ Pass, on fr Text e778230a62630eba. Fixed: « 10 jours sans écrans » in title (
 | Language es        | pass    | dc18c27ef7065d82 | language-es-10   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
 | Language fr        | pass    | e778230a62630eba | language-fr-10   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
+| Language ar        | pass    | bf35300d3d2afed5 | language-ar-9    | 2026-12-11 |
 | Advisor            | pass    | a7124aac1eff0e3e | advisor          | 2026-12-11 |

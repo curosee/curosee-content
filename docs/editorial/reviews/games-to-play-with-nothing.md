@@ -89,6 +89,17 @@ Optional: step 1 « Agités, entre les deux ou fatigués ? » → « Agités, en
 
 Pass, on fr Text 5db3c974bf899efc. Fixed: footnote 1 author « Association scientifique iranienne de travail social », university glossed in French with its English name kept; optional « calmes » taken. No other change.
 
+### Language ar (language-ar-9, round 1)
+
+- Printable name (coordinator ruling: the site's deck title). After the table: «وتجدون أفكارًا أخرى لكل الأعمار في [بطاقات الأنشطة "الجميع معًا"](/printables/activity-cards-together).» Write: «وتجدون أفكارًا أخرى لكل الأعمار في [بطاقات أنشطة بعيدًا عن الشاشات: الجميع معًا](/printables/activity-cards-together).»
+- Checked: hide-and-seek safety is complete (rooms agreed, every child counted, under-5s with an adult, each never-place, cars and boots, "check any water and any nearby car, boot included"); the small-flat rules and "never on the neck" / "stop as soon as anyone says stop" are there. Footnote glosses are in Arabic («بالفارسية»، «منشور على موقع جامعة إيران للعلوم الطبية»). Title 51, description 136.
+- Optional: «الإخوة يخشنون في اللعب» is unusual; write «يشتدّ لعب الإخوة ويصير خشنًا».
+- Optional: «والستائر ذات الحبال» drops "blind": «وحبال الستائر المتدلية».
+
+### Language ar (language-ar-9, round 2)
+
+None. Fixed: the card link is «بطاقات أنشطة بعيدًا عن الشاشات: الجميع معًا» (93f3c10). Nothing else changed; sourceHash still current.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -100,4 +111,6 @@ Pass, on fr Text 5db3c974bf899efc. Fixed: footnote 1 author « Association scien
 | Language fa        | pending |                  |                  |            |
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
 | Language fr        | pass    | 5db3c974bf899efc | language-fr-10   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
+| Language ar        | pass    | c08628ca9cef2c3e | language-ar-9    | 2026-12-11 |
 | Advisor            | pass    | 59f2130b87cb9693 | advisor          | 2026-12-11 |

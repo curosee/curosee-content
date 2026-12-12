@@ -91,6 +91,14 @@ Checked. `Quand demander de l'aide`: threats or blackmail, stay with them, not t
 
 Optional: the description loses "only" ("Carry on to thirty only if you liked the seven"): « Trente seulement si les sept vous ont plu. »
 
+### Language ar (language-ar-9, round 1)
+
+None.
+
+- Checked: both help sentences are word for word as in docs/editorial/help-wording.md; the blackmail and sexual-image paragraph keeps every "don't", "delete nothing" and "today". The anchor `#متى-تطلبون-المساعدة` matches the github-slugger id of «## متى تطلبون المساعدة». Tool labels match messages/ar.json (ابدؤوا تحديًا، قاعدتنا الخاصة، وقت بلا هاتف، أوقات بلا شاشات، اللعب أو صنع شيء بعيدًا عن الشاشات). Activity link texts match the cards' ar titles (twenty-questions, pillow-talk...). Footnote 2's "United Kingdom" is in Arabic. Title 51, description 144.
+- Optional: «وبعد شاشتين، تحت "أوقات بلا شاشات"» reads oddly in an article about screens; the tool says «الخطوة»: «وبعد خطوتين، تحت "أوقات بلا شاشات"».
+- Optional: «[لعبة ورق](/printables/activities/learn-a-card-game)»: the card's title is «تعلّم لعبة ورق»; the English cell also shortens it, so either is fine.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -102,4 +110,6 @@ Optional: the description loses "only" ("Carry on to thirty only if you liked th
 | Language es        | pass    | d00774b91b92ff7d | language-es-10   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
 | Language fr        | pass    | 14a059f1e2f8c76c | language-fr-10   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
+| Language ar        | pass    | f26d9b8dd60241b8 | language-ar-9    | 2026-12-11 |
 | Advisor            | pass    | 6e19dbf5f4733bb6 | advisor          | 2026-12-11 |
