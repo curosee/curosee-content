@@ -148,6 +148,8 @@ Language fa, round 2 (2026-12-12), language-fa-r2: fail. Marker [^2] and footnot
 
 Language es, round 2 (2026-12-12), language-es-r2: pass. «dijo algo parecido.[^2]» matches "said something similar.[^2]"; new footnote 2 (Santé publique France PDF) identical to the source, [^1] and [^2] both resolve; sourceHash right; nothing else changed.
 
+Editor fa, round 2 fix (2026-12-12), editor-fa-r2, after language-fa-r2: «یک پسر ۱۰ ساله … حرفی نزدیک به همین زد: گاهی نمی‌دانست چه کار کند.[^2]» replaced with «یک کودک ۱۰ ساله در چالش فرانسوی هم چیزی شبیه همین گفت.[^2]», to follow the en source.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
