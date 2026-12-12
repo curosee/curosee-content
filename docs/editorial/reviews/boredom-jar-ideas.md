@@ -85,6 +85,16 @@ Checked and fine. Safety: the « avec un adulte » set (stove, knife, scissors f
 
 Pass, on fr Text 52a82bd8cce611dc. Fixed: the description is the corrected sentence word for word (159). No other change.
 
+### Language ar (language-ar-9, round 1)
+
+- Printable name (coordinator ruling: the site's deck title). Step 1: «وأضيفوا إليها [بطاقات الأنشطة "الجميع معًا"](/printables/activity-cards-together) للّعب المشترك.» Write: «وأضيفوا إليها [بطاقات أنشطة بعيدًا عن الشاشات: الجميع معًا](/printables/activity-cards-together) للّعب المشترك.»
+- Checked: the RCH quote is marked «(ترجمتنا)»; every safety line (stove, knife, scissors, string, water, food, going outside, hide and seek, under-3s, jar up high, plastic not glass) is there; "You need" is «تحتاج إلى:» as on the cards; numbers, links and footnotes match. Title 45, description 142.
+- Optional: «برطمان» is understood widely but leans Egyptian; «مرطبان» is the more common written form. Keep one word across the site; not a fail.
+
+### Language ar (language-ar-9, round 2)
+
+None. Fixed: the card link is «بطاقات أنشطة بعيدًا عن الشاشات: الجميع معًا» (a26cbee). Nothing else changed; sourceHash still current.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -94,4 +104,6 @@ Pass, on fr Text 52a82bd8cce611dc. Fixed: the description is the corrected sente
 | Quality and safety | pass    | 141366ac0280f570 | safety-l         | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
 | Language fr        | pass    | 52a82bd8cce611dc | language-fr-10   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
+| Language ar        | pass    | 1094b26766ebeedd | language-ar-9    | 2026-12-11 |
 | Advisor            | pass    | 141366ac0280f570 | advisor          | 2026-12-11 |

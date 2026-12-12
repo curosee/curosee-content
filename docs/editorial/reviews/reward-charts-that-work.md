@@ -65,6 +65,15 @@
 - Optional: « votre enfant veut déjà un meilleur prix » / « Du temps de tablette comme prix ? »: « prix » also reads as "price". « une meilleure récompense » and « comme récompense » are clearer; keep « le prix à payer », which is the source's "price".
 - Optional: description « choisissez une habitude à sa portée, félicitez votre enfant »: « sa » comes before the child is named. « choisissez une habitude à la portée de votre enfant, félicitez-le à voix haute » (check the 160 limit).
 
+### Language ar (language-ar-9, round 1)
+
+- SAFETY, When to get help. «والتبوّل الذي يعود بعد ستة أشهر من الجفاف يحتاج إلى طبيب هذا الأسبوع.» «الجفاف» reads as dehydration, right after a paragraph about thirst and diabetes. Write: «والتبوّل في الفراش الذي يعود بعد ستة أشهر لم يبلّل فيها الطفل فراشه يحتاج إلى طبيب هذا الأسبوع.»
+- Checked: "a doctor today", "call your local emergency number now" (help-wording phrase), "never take a sticker back... never threaten to", "never the price", the NHS bed-wetting sentences and the 1999/2001 studies match the source. "Read 11 December 2026" is in Arabic. Title 57, seo.title and description fine.
+
+### Language ar (language-ar-9, round 2)
+
+None. SAFETY fixed word for word: «والتبوّل في الفراش الذي يعود بعد ستة أشهر لم يبلّل فيها الطفل فراشه يحتاج إلى طبيب هذا الأسبوع.» "Today", "now" and "this week" are unchanged (a63f9c9). Nothing else changed; sourceHash still current.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -74,4 +83,6 @@
 | Quality and safety | pass    | 2df893bfbc961bb3 | safety-1         | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
 | Language fr        | pass    | 84b420d73b51ff70 | language-fr-11   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
+| Language ar        | pass    | 17407f5e90aef72d | language-ar-9    | 2026-12-11 |
 | Advisor            | pass    | 2df893bfbc961bb3 | advisor          | 2026-12-11 |
