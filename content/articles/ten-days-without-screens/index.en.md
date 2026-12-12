@@ -37,7 +37,7 @@ These are the organisers' own figures. Schools chose whether to answer, everyone
 ## When a day goes wrong
 
 - **A slip.** It costs that day, not the challenge. Leave the box empty and start again in the morning. Seven days out of ten still counts.
-- **"There's nothing to do."** A 10-year-old in the French challenge said the same.[^1] Point to the list on the fridge. For the protest, read [how long a screen break takes](/articles/how-long-screen-detox-takes).
+- **"There's nothing to do."** A 10-year-old in the French challenge said something similar.[^2] Point to the list on the fridge. For the protest, read [how long a screen break takes](/articles/how-long-screen-detox-takes).
 - **You slipped.** Tell the children at dinner and leave your own box empty, as they would.
 - **A child panics without the phone.** Grumbling is part of it, panic is not. Give the phone back tonight and sit with them. Ask what is going on: someone may be waiting for an answer, or frightening them. If they tell you, they are not in trouble. Then read [When to get help](/articles/family-digital-detox-plan#when-to-get-help).
 - **Ten days is too much this time.** Start smaller, with [one phone-free hour a day for a week](/articles/family-digital-detox-plan).
@@ -53,3 +53,4 @@ On day ten, each person names one thing from the challenge they want to keep. Ch
 3. On day ten, read all the lines aloud, and each person circles the one they would like to do again.
 
 [^1]: Jorajuria E (2026). Un défi pour déconnecter les enfants. *La Santé en action*, 474, 34. Santé publique France. https://www.santepubliquefrance.fr/docs/article/un-defi-pour-deconnecter-les-enfants
+[^2]: Jorajuria E (2026). Un défi pour déconnecter les enfants. *La Santé en action*, 474, p. 34. Santé publique France. https://www.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006829.pdf
