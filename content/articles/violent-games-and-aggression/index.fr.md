@@ -45,7 +45,7 @@ Les chercheurs en débattent depuis des décennies. Voici les deux points de vue
 
 - **Un lien faible.** Une revue de 2018 a combiné 24 études de long terme portant sur plus de 17 000 enfants et adolescents, d'un âge moyen de 9 à 19 ans selon les études. Jouer à des jeux violents était associé à une légère hausse de l'agressivité physique au fil du temps, même en tenant compte du comportement antérieur.[^1]
 - **Aucun lien.** Une étude de 2019 auprès de 1 004 adolescents britanniques de 14 et 15 ans, dont le plan d'analyse avait été enregistré à l'avance, n'a trouvé aucun lien entre les jeux violents et les comportements agressifs signalés par leurs parents ou les adultes qui s'occupent d'eux.[^2]
-- **L'avis des professionnels.** L'Association américaine de psychologie (APA, 2020) juge fiable le lien entre jeux violents et comportements agressifs, et considère ces jeux comme un facteur de risque parmi beaucoup d'autres. Elle prévient aussi qu'attribuer la violence, comme les tueries de masse, aux jeux vidéo « n'est pas scientifiquement fondé ».[^3]
+- **L'avis des professionnels.** L'Association américaine de psychologie (APA, 2020) juge fiable le lien entre jeux violents et comportements agressifs, et considère ces jeux comme un facteur de risque parmi beaucoup d'autres. Elle prévient aussi qu'attribuer la violence, comme les tueries de masse, aux jeux vidéo n'est pas scientifiquement fondé.[^3]
 
 ## Quelle différence entre agressivité et violence ?
 
@@ -55,7 +55,7 @@ Les psychologues parlent d'« agressivité » pour un comportement destiné à
 
 L'APA note que très peu de ces recherches ont inclus des enfants de moins de 10 ans.[^3] Mais on sait que les jeunes enfants apprennent en imitant, et qu'ils distinguent moins facilement le faux du vrai.
 
-- **Choisissez des contenus faits pour leur âge.** Notre article sur [le choix de bonnes vidéos et applis](/articles/choose-good-videos-for-kids) donne des conseils pratiques, et notre [outil de recommandation de contenus](/tools/content-recommender) peut proposer des idées.
+- **Choisissez des contenus faits pour leur âge.** Notre article sur [le choix de bonnes vidéos et applis](/articles/choose-good-videos-for-kids) donne des conseils pratiques, et notre outil [Applis, jeux et programmes adaptés à son âge](/tools/content-recommender) peut proposer des idées.
 - **Regardez et jouez ensemble** quand vous le pouvez, surtout avec un nouveau jeu ou une nouvelle émission.
 - **Mettez des mots sur ce que vous voyez.** « Il est très en colère. Qu'est-ce qu'il pourrait faire au lieu de taper ? »
 - **Désactivez la lecture automatique**, pour qu'une vidéo ne mène pas à quelque chose de plus fort.
@@ -121,10 +121,10 @@ Cet article donne des informations générales et ne remplace pas un avis médic
 
 [^1]: Prescott AT, Sargent JD, Hull JG (2018). Metaanalysis of the relationship between violent video game play and physical aggression over time. *Proceedings of the National Academy of Sciences*, 115(40), 9882-9888. https://doi.org/10.1073/pnas.1611617114
 [^2]: Przybylski AK, Weinstein N (2019). Violent video game engagement is not associated with adolescents' aggressive behaviour: evidence from a registered report. *Royal Society Open Science*, 6(2), 171474. https://doi.org/10.1098/rsos.171474
-[^3]: American Psychological Association (2020). APA Resolution on Violent Video Games (February 2020 revision to the 2015 resolution). https://www.apa.org/about/policy/resolution-violent-video-games.pdf
+[^3]: American Psychological Association (2020). APA Resolution on Violent Video Games (révision de février 2020 de la résolution de 2015). https://www.apa.org/about/policy/resolution-violent-video-games.pdf
 [^5]: PEGI. What do the labels mean? https://pegi.info/what-do-the-labels-mean
 [^6]: ESRB. Ratings guide. https://www.esrb.org/ratings-guide/
 
 [^8]: American Academy of Pediatrics (HealthyChildren.org). Where we stand: spanking. https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Where-We-Stand-Spanking.aspx
 
-[^9]: Cleveland Clinic. How to talk to your kids about tragedy (on being honest). https://health.clevelandclinic.org/how-to-talk-to-your-kids-about-tragedy/
+[^9]: Cleveland Clinic. How to talk to your kids about tragedy (sur le fait de dire la vérité). https://health.clevelandclinic.org/how-to-talk-to-your-kids-about-tragedy/
