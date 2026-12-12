@@ -160,6 +160,8 @@ Optional, not a fail:
 - Cultural swap, accepted: "Sunday, 1 pm ... since Friday" → «جمعه... از پنجشنبه» (the Iranian weekend; no fact or advice changes).
 - Optional: «صدای خنده‌اش را پشت یک تماس می‌شنوید» → «صدای خنده‌اش را پشت تلفن می‌شنوید».
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: «بخش اول» → «ماژول اول» for the free first course module.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
