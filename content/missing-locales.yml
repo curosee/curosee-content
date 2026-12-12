@@ -2,7 +2,7 @@
 # Format: <collection>: { <key>: { locales: [<locale>, ...], reason: <why> } }
 articles:
   age-checks-and-face-scans:
-    locales: [fr, fa]
+    locales: [fa]
     reason: due 2026-12-25
   ai-for-homework:
     locales: [fr, es, fa]
@@ -20,7 +20,7 @@ articles:
     locales: [fa]
     reason: due 2026-12-25
   child-has-an-ai-friend:
-    locales: [fr, es, fa]
+    locales: [es, fa]
     reason: due 2026-12-25
   child-saw-something-sexual-online:
     locales: [fa]
@@ -50,10 +50,10 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   is-character-ai-safe:
-    locales: [fr, es, fa]
+    locales: [es, fa]
     reason: due 2026-12-25
   is-chatgpt-safe-for-kids:
-    locales: [fr, es, fa]
+    locales: [es, fa]
     reason: due 2026-12-25
   is-snapchat-safe:
     locales: [fa]
@@ -68,7 +68,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   posting-photos-of-children:
-    locales: [fr, fa]
+    locales: [fa]
     reason: due 2026-12-25
   ramadan-with-fewer-screens:
     locales: [fr, es, fa]
@@ -80,7 +80,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   signs-of-online-grooming:
-    locales: [fr, fa]
+    locales: [fa]
     reason: due 2026-12-25
   stop-scrolling-tired-parents:
     locales: [fr, es, ar, fa]

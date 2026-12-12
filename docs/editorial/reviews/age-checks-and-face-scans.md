@@ -72,6 +72,13 @@ Checked: safety sentences "Real checks start from the app itself, never from a l
 
 Optional: the description has «تحقّق من عمرك» and the body "تحقّق من عمرك". One style for both would be tidier.
 
+### Language fr (language-fr-8, round 1)
+
+Source unchanged on origin/main; sourceHash bc8af9fe2950fa61 matches.
+
+- Checked and fine. Safety and facts: the scan is « en général plus léger » than an ID upload; deletion « selon Roblox, qui ne donne aucun délai » and « c'est l'entreprise qui l'affirme »; 1,4 an on average for under-18s from Roblox's UK testing; about 70 000 Discord users' ID photos "ont peut-être été exposées" (the source's "may" kept); a 12-year-old can chat with players aged 15 and under; lending your face or ID files the child as an adult "et placé parmi des adultes"; real checks start from the app, « jamais d'un lien que quelqu'un a envoyé »; already used one: change the password and tell the app; the appeal path and the parent's once-only birthday fix for under-13s; the CNIL 2022 positions (intrusive, certified, on the device; ID uploads unreliable and poor for privacy) as reported speech, no quotation marks; the EU app proves a threshold without the exact age, identity or other details; April 2026, by the end of the year. Footnotes 1-4 unchanged; course title as on the site. Title 59 characters, description 158; French spacing throughout.
+- Optional: "The bigger risks" became « Les vrais risques » in the intro and « Le vrai risque » in the description, which hints that the scan carries no risk at all. Closer: « Les plus gros risques sont les faux liens ... » in the intro, and « Le plus risqué : les faux liens et le contournement. » in the description (same length).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -83,4 +90,6 @@ Optional: the description has «تحقّق من عمرك» and the body "تحق�
 | Language es        | pass    | 0ccf75e6529a2bc3 | language-es-7   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
 | Language ar        | pass    | 742c7e0a50af0245 | language-ar-6   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
+| Language fr        | pass    | 97f4a9f75047a4af | language-fr-8   | 2026-12-11 |
 | Advisor            | pass    | 72c0570d1c86bfdd | advisor         | 2026-12-11 |

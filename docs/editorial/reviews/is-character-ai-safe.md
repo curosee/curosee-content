@@ -128,6 +128,13 @@ Checked and fine: "Under 18, the answer is no"; the account's birthday tonight; 
 
 None. Fixed (0675e46): sourceHash is now b236605d7781134c. The AI-friend sentence, the picture-or-threat sentence linking to child-blackmailed-online, and the general-chatbot sentence linking to is-chatgpt-safe-for-kids are in, worded as asked. "لن نساعد" was also taken. The safety sentences are untouched. Links and footnotes match origin/main's en.
 
+### Language fr (language-fr-8, round 1)
+
+Checked against origin/main (sourceHash b236605d7781134c is the main source hash; the stale warning on this branch is expected). The two new links (`child-has-an-ai-friend`, `is-chatgpt-safe-for-kids`) and the new `child-blackmailed-online` link and text are in.
+
+- Checked and fine. Safety: under 18 the answer is no, and a teen who still can probably has an adult birthday on the account; the table's "if it ever turned sexual, ask the police first, and don't download or share the chats"; no mocking, no taking the phone as a punishment; the two questions; « Ce n'est pas ta faute. »; don't open a sexual picture and the picture sentence whole; note the account name and dates, ask the police; self-harm or a character that talked about dying: « agissez aujourd'hui. Restez avec lui et demandez : « Est-ce que tu penses à te tuer ? » »; we wouldn't help a teen back onto an adult account; both help-wording sentences word for word. Facts: 24 November 2025, US first; the Garante fine of 158 000 € and 120 days, no public follow-up as of 11 December 2026; Chapter 11, the 2 December buyer, under-18 accounts not transferred, Delaware court not yet approved, hearing moved to the week of 14 December; the January 2026 settlement in the Middle District of Florida, no liability admitted; footnotes 1-7 unchanged; course title as on the site. Title 58 characters, description 156; French spacing throughout.
+- Optional: « a annoncé que l'appli continuerait de fonctionner, et que les comptes des moins de 18 ans ... » reads better without the comma before « et que ».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -138,4 +145,6 @@ None. Fixed (0675e46): sourceHash is now b236605d7781134c. The AI-friend sentenc
 | Second safety      | pass    | 36642aa8723b4922 | safety2-f       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
 | Language ar        | pass    | e78310808ffa3465 | language-ar-6   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
+| Language fr        | pass    | 05b07e55bd188525 | language-fr-8   | 2026-12-11 |
 | Advisor            | pass    | 36642aa8723b4922 | advisor         | 2026-12-11 |

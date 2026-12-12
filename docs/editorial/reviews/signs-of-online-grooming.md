@@ -106,6 +106,18 @@ Checked and fine. Safety: one sign proves nothing, a calm question tonight; prom
 
 None. Fixed as given (1e8738d): the IWF quote now carries «(ترجمتنا)». Nothing else changed; sourceHash still 9ad040934394fd15 (origin/main's en).
 
+### Language fr (language-fr-8, round 1)
+
+Checked against origin/main (sourceHash 9ad040934394fd15 is the main source hash; the stale warning on this branch is expected).
+
+- LANGUAGE, the worst (and the only problem): table, row "Le contrôle par le secret", column "Ce que vous pouvez dire": « Quelqu'un qui tient à toi n'a pas besoin que tu le caches de nous. » "Cacher quelqu'un de nous" is an anglicism (French says "cacher quelque chose à quelqu'un"), in a sentence the parent is meant to say aloud. Write: « Quelqu'un qui tient à toi n'a pas besoin que tu nous le caches. » Open.
+- Checked and fine. Safety: step 3, « N'ouvrez pas les photos. Ne faites jamais de capture d'écran d'une image sexuelle, vraie ou créée par une IA, ne la copiez pas, ne la transférez pas et ne la montrez pas à l'école, même pour la signaler. » is the whole rule; « tu n'auras pas d'ennuis, et tu ne perdras pas ton téléphone »; « ce n'est jamais sa faute »; no spy apps, said as our view; police or child protection « aujourd'hui »; never write to, warn or confront the person, even « un entraîneur, un enseignant, un membre de la famille ou un ami de la famille »; block but don't delete a stranger, don't block someone known before asking the police; the threats bullet in the right order: « Ce n'est pas ta faute », how the child is coping, then « Est-ce que tu penses à te tuer ? », help today and stay with them, « Ne payez pas et n'envoyez plus rien »; family, home or honour: doctor, child-protection service or Find A Helpline; angry child: stop for tonight « sauf si quelqu'un a demandé des photos ou un rendez-vous : dans ce cas, agissez quand même ». Both help-wording sentences word for word. Facts: 512 980, 27 %, about 11 000 children aged 12 to 17, 11 countries, "all but 2"; INHOPE said to be a model, not a study; the IWF "not responsible" line is given as reported speech without quotation marks, so no translated quote. Links: the new main target `child-blackmailed-online` with the new link text; course title as on the site; footnotes 1-4 unchanged. Title 53 characters, description 156; French spacing (non-breaking spaces before : ; ? ! and inside « ») throughout.
+- Optional: « si l'honneur de la famille est en jeu » adds "de la famille" to "honour is at stake"; it is the usual reading, keep it if you like.
+
+### Language fr (language-fr-8, round 2)
+
+- Checked 8d1243b: the table line now reads « Quelqu'un qui tient à toi n'a pas besoin que tu nous le caches. », as asked; nothing else changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -118,4 +130,6 @@ None. Fixed as given (1e8738d): the IWF quote now carries «(ترجمتنا)». 
 | Language es        | pass    | 05c95425313eab17 | language-es-7   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
 | Language ar        | pass    | 65b42a9904a07b9b | language-ar-7   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
+| Language fr        | pass    | 1c407b38f5e5a1f5 | language-fr-8   | 2026-12-11 |
 | Advisor            | pass    | 3063ef44568489a2 | advisor         | 2026-12-11 |
