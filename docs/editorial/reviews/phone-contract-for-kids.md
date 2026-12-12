@@ -121,6 +121,8 @@ Editor es, follow-ups (2026-12-12), editor-es-B: tool link text now names the to
 
 Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan familiar de medios" matches messages/es.json; nothing else changed.
 
+Editor fr, round 2 (2026-12-12), editor-fr-r2: heading « Le jour où ça ne marche pas » → « Quand le contrat n'est pas respecté » (source: "When the contract gets broken"); sourceHash refreshed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
