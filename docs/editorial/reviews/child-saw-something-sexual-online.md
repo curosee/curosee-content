@@ -126,6 +126,8 @@ Checked the diff (771347b): the added sentence is gone, the paragraph now reads 
 
 - None. Fixed as written: «تبلت را رو به پایین بگذار و بیا صدایم کن.»; five footnotes now Persian («آژانس ملی جرائم بریتانیا»، «دولت فرانسه»، «به فرانسوی»). Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote years and dates in Persian.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |

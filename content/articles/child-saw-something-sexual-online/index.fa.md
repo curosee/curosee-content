@@ -67,5 +67,5 @@ draft: false
 [^1]: CEOP Education (آژانس ملی جرائم بریتانیا). What to do if your child has seen something inappropriate online. خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://www.ceopeducation.co.uk/parents/articles/what-to-do-if-your-child-has-seen-something-inappropriate-online/
 [^2]: Je protège mon enfant (دولت فرانسه). Pornographie : vos questions (به فرانسوی؛ پورنوگرافی: پرسش‌های شما). خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://www.jeprotegemonenfant.gouv.fr/pornographie/vos-questions/
 [^3]: Je protège mon enfant (دولت فرانسه). Je protège mon enfant de la pornographie (به فرانسوی). خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://jeprotegemonenfant.gouv.fr/pornographie
-[^4]: Canadian Centre for Child Protection (2025). Helping your child after exposure to pornography. خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://content.c3p.ca/pdfs/C3P_HelpingYourChildAfterExposureToPornography_en.pdf
+[^4]: Canadian Centre for Child Protection (۲۰۲۵). Helping your child after exposure to pornography. خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://content.c3p.ca/pdfs/C3P_HelpingYourChildAfterExposureToPornography_en.pdf
 [^5]: CEOP Education (آژانس ملی جرائم بریتانیا). What to do if you come across child sexual abuse material. خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://www.ceopeducation.co.uk/parents/articles/what-to-do-if-you-come-across-child-sexual-abuse-material/
