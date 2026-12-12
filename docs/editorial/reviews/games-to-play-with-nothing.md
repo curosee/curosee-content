@@ -75,13 +75,29 @@ Writer, round 1 fixes (writer-5l, 2026-12-11):
 
 Quality and safety, round 2 (safety-l, 2026-12-11, Text 59f2130b87cb9693): story chain replaced by the listening game, in the table and in "When it doesn't work"; title 57; description 154; recommended blind cords and "check any water" added. The listening game needs nothing, involves no touch and no small objects. 803 words, inside the margin. Pass.
 
+### Language fr (language-fr-10, round 1)
+
+Fail, on fr Text 83622a1a3ce8535e. One problem, easy to fix.
+
+1. FOOTNOTE (reader-visible footnote parts, publisher glosses included, are in French; only source titles stay in their language): footnote 1 names the author with the en's English gloss of a Persian name, « Iranian Scientific Association of Social Work (2019-20). » The body already says « l'Association scientifique iranienne de travail social ». Write: « [^1]: Association scientifique iranienne de travail social (2019-20). بازی‌های مناسب برای کودکان ۶ الی ۱۰ سال در منزل (Jeux pour les enfants de 6 à 10 ans à la maison, en persan). Hébergé par l'Iran University of Medical Sciences. https://… » (rest unchanged).
+
+Checked and fine. Hide and seek: agree the rooms, count every child, under 5 in the same room as an adult, heavy lids; never fridges, freezers, washing machines, dryers, chests and toy boxes with lids, locking cupboards, blind cords, near water; cars and boots out; a missing child: check water and nearby cars, boot included. Small flat: floor only, no jumping off sofas or beds, nothing on head or neck, away from stove, sleeping baby and windows, windows closed and locked, climbables moved, furniture strapped. Back-drawing game: ask first, a no means another game, never the neck, stop when anyone says stop, « Son corps lui appartient ». Table: every row, age and footnote; Persian names kept. Link texts are the fr titles (« Comptines à gestes », « Cache-cache », « cartes d'activités tous ensemble »). Footnotes 2-5 titles unchanged, glosses in French. Title 59, description 157, status machine, sourceHash 564398cc13b1ecfc = source, U+00A0 throughout.
+
+Optional: step 1 « Agités, entre les deux ou fatigués ? » → « Agités, entre les deux ou calmes ? », to match the table (Agité, Moyen, Calme) and the title. Footnote 1 could gloss the university: « Hébergé par l'université des sciences médicales d'Iran (Iran University of Medical Sciences) ».
+
+### Language fr (language-fr-10, round 2)
+
+Pass, on fr Text 5db3c974bf899efc. Fixed: footnote 1 author « Association scientifique iranienne de travail social », university glossed in French with its English name kept; optional « calmes » taken. No other change.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written |                  | writer-5l | 2026-12-11 |
-| Sources            | pass    | 59f2130b87cb9693 | sources-l | 2026-12-11 |
-| Quality and safety | pass    | 59f2130b87cb9693 | safety-l  | 2026-12-11 |
-| Translator fa      |         |                  |           |            |
-| Language fa        | pending |                  |           |            |
-| Advisor            | pass    | 59f2130b87cb9693 | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By               | Date       |
+| ------------------ | ------- | ---------------- | ---------------- | ---------- |
+| Writer             | written |                  | writer-5l        | 2026-12-11 |
+| Sources            | pass    | 59f2130b87cb9693 | sources-l        | 2026-12-11 |
+| Quality and safety | pass    | 59f2130b87cb9693 | safety-l         | 2026-12-11 |
+| Translator fa      |         |                  |                  |            |
+| Language fa        | pending |                  |                  |            |
+| Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
+| Language fr        | pass    | 5db3c974bf899efc | language-fr-10   | 2026-12-11 |
+| Advisor            | pass    | 59f2130b87cb9693 | advisor          | 2026-12-11 |

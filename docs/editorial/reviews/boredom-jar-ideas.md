@@ -73,11 +73,25 @@ Writer, round 1 fixes (writer-5l, 2026-12-11):
 
 Quality and safety, round 2 (safety-l, 2026-12-11, Text 141366ac0280f570): fix 1 (water, food and hide and seek go to the grown-up set) and fix 2 (the adult checks the "alone" pile in Three piles) applied as worded. New heading "When the jar stops working" fits only this article. 600 words. "take this as a hint, not proof" is still there; dinner no longer has it, so it's no longer repeated across the wave. Pass.
 
+### Language fr (language-fr-10, round 1)
+
+Fail, on fr Text 49b04818e19193c5. One problem, easy to fix.
+
+1. LANGUAGE: the description, shown in search results, is not correct French: « Un bocal à ennui marche si chaque carte se lance seul, tout de suite, avec ce qu'on a chez soi. » (« carte… seul » does not agree, and it says the card starts itself). Write: `description: "Un bocal à ennui marche si l'enfant peut lancer seul chaque carte, tout de suite, avec ce qu'on a chez soi. Imprimez-les, retirez celles qui exigent un adulte."` (159).
+
+Checked and fine. Safety: the « avec un adulte » set (stove, knife, scissors for a young child, string, water, food, going outside), hide and seek and why (shut in somewhere), the cook card, salt dough, snowflakes, bubbles; every card expects an adult nearby, « seul » = next room; under 3: jar up high, slips and small cards can choke, plastic jar or box safer than glass; the RCH line is given as indirect speech without quotation marks, so no translated quote is shown as theirs; scissors held by you for under-6s. Studies: 36 toddlers, 4 and 16 toys, hint not proof; 70 six-year-olds, American, a link found once. Deck links (3-5, 6-9, 10-12, together, teens, activity finder) and « Il vous faut » match the app's fr strings. Three footnotes unchanged. Title 51, status machine, sourceHash e132dc6ce62ca08a = source, U+00A0 throughout.
+
+### Language fr (language-fr-10, round 2)
+
+Pass, on fr Text 52a82bd8cce611dc. Fixed: the description is the corrected sentence word for word (159). No other change.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written |                  | writer-5l | 2026-12-11 |
-| Sources            | pass    | 141366ac0280f570 | sources-l | 2026-12-11 |
-| Quality and safety | pass    | 141366ac0280f570 | safety-l  | 2026-12-11 |
-| Advisor            | pass    | 141366ac0280f570 | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By               | Date       |
+| ------------------ | ------- | ---------------- | ---------------- | ---------- |
+| Writer             | written |                  | writer-5l        | 2026-12-11 |
+| Sources            | pass    | 141366ac0280f570 | sources-l        | 2026-12-11 |
+| Quality and safety | pass    | 141366ac0280f570 | safety-l         | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
+| Language fr        | pass    | 52a82bd8cce611dc | language-fr-10   | 2026-12-11 |
+| Advisor            | pass    | 141366ac0280f570 | advisor          | 2026-12-11 |

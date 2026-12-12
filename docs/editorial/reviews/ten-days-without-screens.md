@@ -91,6 +91,25 @@ Optional:
 
 The required fix is in: «Ellos, de acuerdo. Pero ¿y nosotros?» The optional note was taken too («no hubo comparación con niños que no participaron»). Nothing else changed. Pass.
 
+### Language fr (language-fr-10, round 1)
+
+Fail, on fr Text 20db78ec93276483. One problem, easy to fix.
+
+1. NAME (brief: the translator keeps the challenge's own name and words, "10 jours sans écrans", "écrans de loisirs"). The title and the opening write the challenge's name in the singular, and the body writes the challenge's term in the singular:
+   - `title: "10 jours sans écran : soutenir votre enfant et jouer le jeu"` → `title: "10 jours sans écrans : soutenir votre enfant et jouer le jeu"` (60).
+   - « Un mot arrive dans le cartable : 10 jours sans écran, avec un carnet de bord » → « Un mot arrive dans le cartable : 10 jours sans écrans, avec un carnet de bord ».
+   - « écrans de loisir » → « écrans de loisirs », all four times (the rule paragraph, « renoncez vous aussi à vos écrans de loisir », the 72 % sentence, offline step 1), as the SPF article and the association write it.
+
+The 10-year-old (checked, as asked). The cited HTML page (santepubliquefrance.fr/docs/article/un-defi-pour-deconnecter-les-enfants) shows only the abstract (« L'essentiel ») and a « Télécharger pdf » link; the quote is not on it. It is in the PDF of the same article (spf00006829.pdf, p. 34, opened 2026-12-12): « L'expérience n'est pas toujours facile : "Parfois, je ne savais pas quoi faire", explique un autre, âgé de 10 ans. » So the words exist and the source is not invented. The fr « Un enfant de 10 ans qui participait au défi disait à peu près la même chose » is faithful to what can be verified, and closer to it than the en "said the same" (the child said "sometimes I didn't know what to do", not "there's nothing to do"). Keep it. Optional: since the source is French, quote its own words: « Un enfant de 10 ans qui participait au défi le disait à sa façon : « Parfois, je ne savais pas quoi faire. »[^1] ». For the coordinator (source, not the fr): the en "said the same" slightly overstates, and footnote 1 points to a page that does not show the quote; "said something similar" and the PDF link in the footnote would close both.
+
+Checked and fine. Tool labels match the app's fr strings (« Lancer un défi », « Notre propre règle », « Combien de jours ? », « Autre », « Ce que nous avons décidé »), « Notre semaine sans écrans » prints seven days, print two, cross out the last four. Exemptions: school, homework and work screens; devices to communicate, hear or manage a health condition (glucose monitor); the teenager whose phone reaches a friend who helps. Panic bullet: « ce soir », « restez avec lui », someone may be waiting or frightening them, « il ne se fera pas gronder », link to `/articles/family-digital-detox-plan#quand-demander-de-laide`, which is the github-slugger id of that article's fr heading « Quand demander de l'aide » (checked with github-slugger). Figures: 2018, 682 pupils, 8 ans et demi, 72 %, 41 %, 61 % of parents, organisers' own figures, volunteer schools, self-report, no comparison group, « la plupart des enfants qui ont répondu disent ». Offline step: 5 minutes, dès 4 ans. Description 155, status machine, sourceHash 348bd767580e4b20 = source, U+00A0 throughout.
+
+Optional: « Tout comme un appareil dont un enfant a besoin… » is a fragment: « Restent aussi tous les appareils dont un enfant a besoin pour communiquer, pour entendre ou pour gérer un problème de santé, par exemple un capteur de glycémie. » « Notre tableau [Notre semaine sans écrans] » repeats « Notre »: « Le tableau [Notre semaine sans écrans] ».
+
+### Language fr (language-fr-10, round 2)
+
+Pass, on fr Text e778230a62630eba. Fixed: « 10 jours sans écrans » in title (60) and opening, « écrans de loisirs » all four times; optional fixes taken (« Restent aussi tous les appareils… », « Le tableau »); the child's words « Parfois, je ne savais pas quoi faire. » match the SPF PDF (p. 34) word for word, and « le disait à sa façon » is fair to the en "said the same" without overstating it. No other change.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -98,8 +117,8 @@ The required fix is in: «Ellos, de acuerdo. Pero ¿y nosotros?» The optional n
 | Writer             | written |                  | writer-5l        | 2026-12-11 |
 | Sources            | pass    | a7124aac1eff0e3e | sources-l        | 2026-12-11 |
 | Quality and safety | pass    | a7124aac1eff0e3e | safety-l         | 2026-12-11 |
-| Translator fr      |         |                  |                  |            |
-| Language fr        | pending |                  |                  |            |
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
 | Language es        | pass    | dc18c27ef7065d82 | language-es-10   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
+| Language fr        | pass    | e778230a62630eba | language-fr-10   | 2026-12-11 |
 | Advisor            | pass    | a7124aac1eff0e3e | advisor          | 2026-12-11 |

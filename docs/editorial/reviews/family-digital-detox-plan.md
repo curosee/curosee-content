@@ -83,6 +83,14 @@ None blocking. Optional:
 - Heading "Los otros veintitrés, si la semana fue bien" → "Los otros veintitrés, si les gustó" (source: "if you liked it").
 - "La [mesa a la hora de comer]" → "La [mesa a la hora de cenar]" (dinner table).
 
+### Language fr (language-fr-10, round 1)
+
+Pass, on fr Text 14a059f1e2f8c76c. None.
+
+Checked. `Quand demander de l'aide`: threats or blackmail, stay with them, not their fault, how they are coping; don't reply, pay, send or confront anyone, even someone you know; delete nothing; a sexual picture, real or AI-made: don't open, screenshot, copy, forward or show the school; names, dates, threats, helpline or police « aujourd'hui »; both help-wording sentences exactly as the fr row; a child low, anxious or angry for weeks needs a doctor, keep the phone they reach friends with. Panic bullet: give it back « ce soir », stay with them, « Tu ne vas pas te faire gronder », the two questions, anchor `#quand-demander-de-laide` = github-slugger id of the heading. Teenager line (« demandez-lui avant d'y toucher »). Tool and chart labels match the app's fr strings (« Temps sans téléphone », « Moments sans écran », « Jouer ou créer hors ligne »); the seven activity link texts are the activities' fr titles. Denmark: 89 families, about nine, two weeks, half, plain phone, three hours a week, parents reported, knew their group. 7 / 23 / 8-14 / 15-21 / 22-30 kept. Offline step: 20 minutes, dès 4 ans, ringer on. Footnotes unchanged, « Royaume-Uni » in French. Title 54, description 159, status machine, sourceHash 2921825be00aac49 = source, U+00A0 throughout.
+
+Optional: the description loses "only" ("Carry on to thirty only if you liked the seven"): « Trente seulement si les sept vous ont plu. »
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -92,4 +100,6 @@ None blocking. Optional:
 | Quality and safety | pass    | 6e19dbf5f4733bb6 | safety-6         | 2026-12-11 |
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
 | Language es        | pass    | d00774b91b92ff7d | language-es-10   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
+| Language fr        | pass    | 14a059f1e2f8c76c | language-fr-10   | 2026-12-11 |
 | Advisor            | pass    | 6e19dbf5f4733bb6 | advisor          | 2026-12-11 |
