@@ -177,6 +177,8 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: source file (ar): offline step 
 - Sources, re-check (sources-ar-f2, 2026-12-12): pass. `git diff origin/main` on index.ar.md is one line, offline step 2, «لا مَن يعرفه من اللعبة فقط» → «لا مَن لا يعرفه إلا من اللعبة»: wording only, no fact, figure, date, source claim or footnote changed, so the round 2 sourcing holds.
 - Second safety, re-check (safety2-ar-f, 2026-12-12): pass. `git diff origin/main` on index.ar.md is one line, offline step 2, now «ادعوا أصدقاء طفلكم من المدرسة أو الحيّ إلى الخارج، لا مَن لا يعرفه إلا من اللعبة»: read in context (steps 1 to 3), it invites school and neighbourhood friends and excludes, unambiguously, people the child knows only from the game (the old «من اللعبة فقط» could be read as "not only game friends"); no other sentence changed, and step 3 (adult between the children and the road, no hiding in anything that locks) is intact.
 
+Editor en, round 2 (2026-12-12), editor-en-r2: offline step 2 "not only the ones they know from the game" → "not people they only know from the game" (matches the ar source: people known only from the game are not invited); sourceHash 8ce085d8b8c2cced → 6292683a8833547a.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
