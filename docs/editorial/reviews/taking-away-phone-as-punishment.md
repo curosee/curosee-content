@@ -64,6 +64,20 @@ Ruling (house form of the direct question in ar): "Are you thinking about killin
 
 Optional: description "ولكن أبدًا ليس لأنه أخبركم" → "ولا تأخذوه أبدًا لأنه أخبركم" (the word order reads translated).
 
+### Language es (language-es-6, round 1)
+
+Pass. Safety: "never pull it from their hand", "Never take it because your child told you", «Nunca te quitaré el móvil por contarme que algo salió mal», the threat paragraph (stay with them, not their fault, how they are coping; don't pay, reply or send; look at the phone together tonight; sexual picture, real or AI: don't open, screenshot, copy, forward or show the school; keep messages, don't contact the person even if known; names, dates, threats; helpline or police today) and «¿Estás pensando en suicidarte?» are all complete. Both help sentences match help-wording.md word for word. Facts: 57 %, 2019, 1 a.m., ages 9 to 16, 10 minutes, three footnotes and all links unchanged; course link text «Familias inteligentes frente a las pantallas» is the site title. "La Comisionada de la Infancia" (female) is right for England in 2025. Title 51, description 143, sourceHash bab89545c860cabb matches, status machine.
+
+Optional, not blocking:
+
+- «¿Alguien te está preocupando o te está pidiendo cosas?»: "preocupar" can read as "making you worry" in a vague way. Could be: «¿Alguien te está agobiando o te está pidiendo cosas?»
+- «pide ayuda hoy a una línea de ayuda o a la policía» repeats "ayuda". Could be: «llama hoy a una línea de ayuda o a la policía».
+- "deberes" leans to Spain ("tareas" in much of Latin America); the site already uses "deberes" in 18 es articles, so keep for consistency unless the owner rules otherwise.
+
+### Language es (language-es-6, round 2)
+
+Pass. Diff since round 1: «agobiando» for «preocupando» and «llama hoy a una línea de ayuda o a la policía». The safety steps are unchanged and as strong as before; "today" kept. Nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -74,4 +88,6 @@ Optional: description "ولكن أبدًا ليس لأنه أخبركم" → "و
 | Second safety      | pass    | 8d37e28b63b2c5f8 | safety2-a       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
 | Language ar        | pass    | a9394e5dcd9fb01d | language-ar-4   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-6 | 2026-12-11 |
+| Language es        | pass    | 5f4185df516c1020 | language-es-6   | 2026-12-11 |
 | Advisor            | pass    | 8d37e28b63b2c5f8 | advisor         | 2026-12-11 |

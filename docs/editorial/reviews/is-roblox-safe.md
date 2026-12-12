@@ -70,12 +70,27 @@ Writer's notes (writer-4g, 2026-12-11):
 - Sources, round 4 (sources-g, 2026-12-11): KEEP after second safety's changes. "The US state of Oklahoma sued Roblox" matches the attorney general's release (a lawsuit filed by the state's attorney general), still with footnote 5 and "allegations, not a court's findings". The other changes (meeting, "real or AI-made", don't show the school, the direct question, the link sentence) are safety wording, no new fact. Every footnote is still cited and every cited note defined. Pass.
 - Quality and safety, round 4 (safety-g, 2026-12-11), after second safety: checked every changed sentence (diff 1d7506d..HEAD): "the US state of Oklahoma sued Roblox" (still allegations); "or to meet" added to the words to say; step 3 now also "show the school" and "real or AI-made"; step 4 ends "Then read ..."; `When to get help` keeps help-wording.md word for word and adds "Ask directly: "Are you thinking about killing yourself?"", as the checklist asks. Nothing new against the Safety checklist or the Tics table. Pass.
 
+### Language es (language-es-6, round 1)
+
+Pass. Safety: the "If it happens" steps are complete and in order (calm, not their fault; keep messages and account, delete nothing; never screenshot, copy, send on or show the school a sexual picture, real or AI, even to report it; names, dates, what was said, police or child protection; only then report and block; someone known: don't confront, police or child protection first); "already sent something and is being threatened: stay, ask how they cope, don't pay or send more"; small pieces away from siblings under 3; «¿Estás pensando en suicidarte?». Both help sentences match help-wording.md word for word. Facts: 2022, PEGI 7, June 2026, ages 5 to 8, 9 to 15, 16+, 13, 16, 18, 18+, May 2026, Oklahoma, "as young as 5", "allegations, not a court's findings" kept, 11 December 2026, 30 minutes, ages 5 to 10, footnotes and links unchanged. Rating labels with English in parentheses are accurate: Roblox's own Spanish pages use Mínima/Mínimo, Leve, Moderada/Moderado, Restringido, and «Amigos de Confianza» for Trusted Friends (create.roblox.com/docs/es-es, read today). Title 57, description 155, sourceHash ffffc24f0805d067 matches, status machine.
+
+Optional, not blocking:
+
+- Step 3 syntax: «Nunca hagas captura de pantalla, ni copies, reenvíes o enseñes al colegio una imagen sexual...». Could be: «Si hay una imagen sexual, real o hecha con IA, nunca le hagas captura de pantalla, ni la copies, la reenvíes o se la enseñes al colegio, ni siquiera para denunciarla.»
+- Title ending «Según la cuenta» is clipped; «Depende de la cuenta» would be 62 characters, so keep.
+
+### Language es (language-es-6, round 2)
+
+Pass. Diff since round 1: step 3 now reads «Si hay una imagen sexual, real o hecha con IA, nunca le hagas captura de pantalla, ni la copies, la reenvíes o se la enseñes al colegio, ni siquiera para denunciarla.» It still names screenshot, copy, forward, school and "even to report it", with the same strength. The rest of the step is unchanged.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | 250f3b4828627e5e | writer-4g | 2026-12-11 |
-| Sources            | pass    | 250f3b4828627e5e | sources-g | 2026-12-11 |
-| Quality and safety | pass    | 250f3b4828627e5e | safety-g  | 2026-12-11 |
-| Second safety      | pass    | 250f3b4828627e5e | safety2-a | 2026-12-11 |
-| Advisor            | pass    | 250f3b4828627e5e | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written | 250f3b4828627e5e | writer-4g       | 2026-12-11 |
+| Sources            | pass    | 250f3b4828627e5e | sources-g       | 2026-12-11 |
+| Quality and safety | pass    | 250f3b4828627e5e | safety-g        | 2026-12-11 |
+| Second safety      | pass    | 250f3b4828627e5e | safety2-a       | 2026-12-11 |
+| Translator es      | written |                  | translator-es-6 | 2026-12-11 |
+| Language es        | pass    | 89d99a3bcf5c2a25 | language-es-6   | 2026-12-11 |
+| Advisor            | pass    | 250f3b4828627e5e | advisor         | 2026-12-11 |
