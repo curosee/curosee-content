@@ -75,7 +75,7 @@ legacy:
 | **مشارکت** | اصول را بلد است و وقتی مشکلی پیش می‌آید خبر می‌دهد | برخی کنترل‌ها آسان‌تر، محدودیت‌های توافقی، برنامه‌ها و دوستانش را می‌شناسید، لحظه‌های باز «نشانم بده» |
 | **کنار ایستادن** | در طول زمان قضاوت خوبی نشان می‌دهد | نوجوان خودش تنظیماتش را مدیریت می‌کند، شما قانون‌های خواب را نگه می‌دارید و برای گفت‌وگو در دسترس می‌مانید |
 
-با هم به قدم بعدی بروید و تاریخ بازبینی بگذارید. اگر اوضاع خراب شد، مدتی یک قدم برگردید و دوباره امتحان کنید. برای نخستین گوشی، [مقالهٔ ما دربارهٔ سن گوشی](/articles/right-age-first-phone) مراحل فرانسوی را با توصیه‌های دیگر مقایسه می‌کند. قدم‌هایتان را با [ابزار برنامهٔ رسانه‌ای](/tools/media-plan) در برنامهٔ خانوادگی بنویسید.
+با هم به قدم بعدی بروید و تاریخ بازبینی بگذارید. اگر اوضاع خراب شد، مدتی یک قدم برگردید و دوباره امتحان کنید. برای نخستین گوشی، [مقالهٔ ما دربارهٔ سن گوشی](/articles/right-age-first-phone) مراحل فرانسوی را با توصیه‌های دیگر مقایسه می‌کند. قدم‌هایتان را با ابزار [برنامهٔ رسانه‌ای خانواده](/tools/media-plan) در برنامهٔ خانوادگی بنویسید.
 
 ## آیا فرزندم را پنهانی زیر نظر بگیرم؟
 
@@ -119,11 +119,11 @@ legacy:
 3. با هم کنارش یک مسئولیت همراه بنویسید، مثل بیرون نگه داشتن گوشی از اتاق خواب در شب.
 4. روی یک تاریخ بازبینی دو تا چهار هفته بعد توافق کنید و آن را روی برگه بنویسید.
 
-برگهٔ چاپی: آنچه را توافق کردید روی [توافق‌نامهٔ خانوادگی خالی](/print/family-agreement-blank) ما بنویسید، با هم امضا کنید و کنار نردبانتان روی یخچال بزنید.
+برگهٔ چاپی: آنچه را توافق کردید روی [توافق‌نامه‌ی رسانه‌ای خانواده (خالی)](/print/family-agreement-blank) بنویسید، با هم امضا کنید و کنار نردبانتان روی یخچال بزنید.
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی یا حقوقی. اگر نگران امنیت فرزندتان هستید، با یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: Collier KM, Coyne SM, Rasmussen EE, et al. (2016). Does parental mediation of media influence child outcomes? A meta-analysis on media time, aggression, substance use, and sexual behavior. *Developmental Psychology*, 52(5), 798-812. https://doi.org/10.1037/dev0000108
-[^2]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
-[^3]: American Academy of Pediatrics (2026). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media. https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/
-[^4]: Hawk ST, Keijsers L, Frijns T, Hale WW, Branje S, Meeus W (2013). "I still haven't found what I'm looking for": Parental privacy invasion predicts reduced parental knowledge. *Developmental Psychology*, 49(7), 1286-1298. https://doi.org/10.1037/a0029484
+[^1]: Collier KM, Coyne SM, Rasmussen EE, et al. (۲۰۱۶). Does parental mediation of media influence child outcomes? A meta-analysis on media time, aggression, substance use, and sexual behavior. *Developmental Psychology*, 52(5), 798-812. https://doi.org/10.1037/dev0000108
+[^2]: Munzer T, et al.; AAP Council on Communications and Media (۲۰۲۶). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
+[^3]: American Academy of Pediatrics (۲۰۲۶). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media. https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/
+[^4]: Hawk ST, Keijsers L, Frijns T, Hale WW, Branje S, Meeus W (۲۰۱۳). "I still haven't found what I'm looking for": Parental privacy invasion predicts reduced parental knowledge. *Developmental Psychology*, 49(7), 1286-1298. https://doi.org/10.1037/a0029484
