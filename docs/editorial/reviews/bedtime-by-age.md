@@ -140,6 +140,7 @@ Pass. New title "¿A qué hora debe acostarse mi hijo? Horas de sueño y tabla" 
 ### Language fa (language-fa-3, round 2)
 
 - Optional notes applied: heading «از زنگ ساعت شروع کنید» (no anchor links to it), «پیشنهاد ما این است که ...» in both places, and the comma in «با وجود خواب کافی، در طول روز». The diff touches nothing else. None.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: bedtime-chart-blank link text = site title.
 
 ## Verdicts
 
