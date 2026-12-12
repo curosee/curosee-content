@@ -87,7 +87,7 @@ Elige un momento relajado, uno al lado del otro en vez de cara a cara. Usa un to
 >
 > **Adolescente:** Bien.
 >
-> **Madre o padre:** Vale. No quiero quitarte el móvil. Solo quiero saber cómo estás. ¿Te ronda algo por la cabeza?
+> **Madre o padre:** De acuerdo. No quiero quitarte el móvil. Solo quiero saber cómo estás. ¿Te ronda algo por la cabeza?
 >
 > **Adolescente:** Cosas con amigos.
 >
