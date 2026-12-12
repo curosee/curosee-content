@@ -121,6 +121,7 @@ Sources, follow-up (sources-f, 2026-12-11, Text c8e7b601a0417860): punctuation o
 ### Language fa (language-fa-2, round 2)
 
 - Optional notes applied: "فعلاً کنار می‌گذاریم ... به کار می‌بریم" in the lead and the description (now 158 characters), "دست نگه دارید" in the offline step. The diff touches nothing else. None.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: "fast-paced" quote marked (ترجمتنا); footnotes: dates, access notes and glosses in Arabic (pages, news release).
 
 ## Verdicts
 
