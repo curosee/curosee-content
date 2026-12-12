@@ -128,6 +128,8 @@ Compared with `index.en.md`. Every number, rating, price, date, footnote (8) and
 
 - Language es, round 2b (language-es-8): pass. b5fdc4d changes only that sentence, now "Si un niño se vuelve agresivo de repente, puede que alguien le esté haciendo daño:", grammatical and as strong as the source.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = tool title «برنامه، بازی و سریال مناسب سن»; store-country glosses, "page read on" and dates in Persian.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
