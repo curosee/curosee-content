@@ -7,7 +7,7 @@ updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation/cover.webp
-imageAlt: Un ordenador portátil cerrado con pegatinas, un cuaderno con apuntes a mano y una mochila azul en un suelo de madera
+imageAlt: Un portátil cerrado con pegatinas, un cuaderno con apuntes a mano y una mochila azul en un suelo de madera
 imageCredit: Matt Ragland / Unsplash
 faq:
   - q: ¿Está bien escuchar música mientras estudia?
@@ -65,7 +65,7 @@ Así que una prohibición en el colegio puede reducir los móviles en clase, per
 Cuatro normas cubren la mayoría de las situaciones.
 
 1. **El móvil en otra habitación.** No boca abajo en el escritorio: en otra habitación, en silencio.
-2. **Una pantalla, una tarea.** Cierra otras pestañas, juegos y chats. Desactiva las notificaciones en el ordenador o la tableta.
+2. **Una pantalla, una tarea.** Cierra otras pestañas, juegos y chats. Desactiva las notificaciones en la computadora o la tableta.
 3. **Primero, un plan en papel.** Escribe las tareas y su orden antes de encender el dispositivo. Táchalas a medida que avanzas.
 4. **Pausas cortas.** Después de 20 a 30 minutos de trabajo, tómate unos minutos para moverte, beber agua o mirar por la ventana. Nuestro artículo sobre [las pantallas y los ojos de los niños](/articles/screens-and-childrens-eyes) lo explica mejor.
 
@@ -110,4 +110,4 @@ Nuestro [planificador familiar](/tools/family-scheduler) puede ayudarte a organi
 
 [^6]: Allcott H, Baron EJ, Dee T, Duckworth AL, Gentzkow M, Jacob B (2026). The Effects of School Phone Bans: National Evidence from Lockable Pouches. *The Quarterly Journal of Economics*. https://doi.org/10.1093/qje/qjag050
 
-[^7]: Oregon Public Broadcasting (17 November 2026). Cell phone bans may improve student learning, study finds. https://www.opb.org/article/2026/11/17/cell-phone-bans-may-improve-student-learning-study-finds/
+[^7]: Oregon Public Broadcasting (17 de noviembre de 2026). Cell phone bans may improve student learning, study finds. https://www.opb.org/article/2026/11/17/cell-phone-bans-may-improve-student-learning-study-finds/
