@@ -152,6 +152,14 @@ Optional, not a fail:
 - Facts: 13 h, 15 ans, HAS « déprime » (its own French word), 2 675 Chinese teens about 14 for a year, low to moderate vs high, one country and a link. Offline 5 minutes, a week, 12 to 18, two minutes. Pocket aid « Le lien d'abord », course « Des mots qui ouvrent des portes ». Footnotes: dates, « consulté le » and the gloss « gouvernement australien » in French, titles kept. Title 59, description 160. French spacing throughout.
 - Optional: « une porte fermée est parfois rare » is awkward for "may be rare": « une porte fermée peut être rare ».
 
+### Language fa (language-fa-10, round 1)
+
+- None blocking. sourceHash 9ca4ed599072db65 matches, status machine, title 53 characters. Figures (1 pm, 15-year-old, 2,675, about 14, a year, two weeks, two minutes, 5 minutes, ages 12 to 18), the five-row table in all four columns, links, connection-first name «اول با هم باشیم», course name and all six footnotes match; footnote dates and title glosses are Persian.
+- Safety, complete: "Get help today" column (faints or refuses to eat or drink; suddenly scared of the phone; talks of hurting themselves or not wanting to be alive); the scared-of-the-phone paragraph (not their fault, never punish, go through it together tonight rather than taking it, open no picture, never screenshot, copy, send or show the school, real or AI-made, even to report; keep messages, don't contact the person even if known, police or child protection). "See a doctor soon" → «به‌زودی به پزشک مراجعه کنید», urgency kept; "if they haven't left the house or gone to school for weeks" → «یا اگر چند هفته است از خانه بیرون نرفته یا به مدرسه نرفته», both negatives kept; "Go sooner if it is severe or getting worse" kept. Help wording word for word, «داری به خودکشی فکر می‌کنی؟» and "Asking does not put the idea in their head" kept.
+- Quotes: HAS "déprime" is given as the French term with a gloss, not as a quoted Persian sentence. The parent's line to the teen is the article's own example.
+- Cultural swap, accepted: "Sunday, 1 pm ... since Friday" → «جمعه... از پنجشنبه» (the Iranian weekend; no fact or advice changes).
+- Optional: «صدای خنده‌اش را پشت یک تماس می‌شنوید» → «صدای خنده‌اش را پشت تلفن می‌شنوید».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -166,4 +174,6 @@ Optional, not a fail:
 | Language es        | pass    | 553d98bc335cf09f | language-es-13   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-12 | 2026-12-11 |
 | Language fr        | pass    | 24ba420f72c36842 | language-fr-12   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-12 | 2026-12-11 |
+| Language fa        | pass    | d549ecfefb8293ec | language-fa-10   | 2026-12-11 |
 | Advisor            | pass    | 6151d1b0f7e396bb | advisor          | 2026-12-11 |

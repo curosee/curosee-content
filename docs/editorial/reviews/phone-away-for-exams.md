@@ -123,6 +123,27 @@ Optional: footnote 4, «según el preprint de los autores de 2021»: «según la
 
 - None. Every student-addressed sentence is now in tu, as listed in round 1 (description 151 characters, opening, « Le tien », steps 1-5, brain drain, « Quand le plan dérape », both student help sentences). The danger sentence is in tu under ruling 1 and otherwise word for word. Vous stays where it belongs: the parents' section, « Pour les parents », the disclaimer, the course title, the household offline activity, and « Vous pouvez me demander », which is said to the parents. The diff (56d7beb) changes only the person of address: no fact, link or footnote moved. Pass.
 
+### Language fa (language-fa-10, round 1)
+
+- **Register (fail).** The source speaks to the student directly, and published fa teen-voiced text uses تو (origin/main `child-cyberbullied-what-to-do`: «تو همان نوجوانی هستی که این اتفاق برایش افتاده؟ تقصیر تو نیست…»; same batch: `my-parents-are-always-on-phones`). Here the student is شما throughout. Put every student-addressed sentence in تو; keep شما in "If you're the parent" («اگر پدر یا مادر هستید»), in the reserved heading «این را آفلاین امتحان کنید», in the fixed help-wording danger paragraph and in «برای والدین». Corrections:
+  - description: «لازم نیست گوشی را برای کل سال کنار بگذاری. روی کاغذ تصمیم بگیر کی آن را چک کنی، چه چیزی رویش بماند و شب کجا بخوابد، بعد از خوابت محافظت کن.»
+  - opening: «۴۰ دقیقه کلیپ نشانتان داده است» → «۴۰ دقیقه کلیپ نشانت داده است»؛ «روی کاغذ تصمیم بگیرید کی آن را چک کنید» → «روی کاغذ تصمیم بگیر کی آن را چک کنی»
+  - table header «برنامهٔ شما» → «برنامهٔ تو»
+  - step 1: «**برنامه را خودت بنویس.** به نظر ما برنامه‌ای که خودت ساخته‌ای بهتر از برنامه‌ای که دیگران برایت ساخته‌اند دوام می‌آورد.»
+  - step 2: «**در نوبت‌های درس خواندن، برای گوشی جایی تعیین کن.** ساده‌ترین جا یک اتاق دیگر است: چیزی را که دستت به آن نمی‌رسد نمی‌توانی چک کنی. برای تکلیف‌های هر روز، [صفحه‌نمایش و تکلیف مدرسه](/articles/screens-and-homework) را ببین.»
+  - step 3: «**تا امتحان، برنامه‌های شبکه‌های اجتماعی را کنار بگذار.** از حسابت خارج شو، یا آن‌ها را از صفحهٔ اصلی گوشی بردار تا…»؛ «اگر انتخاب خودتان باشد» → «اگر انتخاب خودت باشد»
+  - step 4: «**به یک نفر بگو.**»؛ «به پدر و مادرتان» → «به پدر و مادرت»
+  - step 5: «**خوابت را چند هفته حفظ کن، نه فقط یک شب.**»؛ «بیرون از اتاقتان» → «بیرون از اتاقت»
+  - heading: «آیا گوشیِ روی میز مغزت را خالی می‌کند؟»
+  - "When the plan slips": «شب‌هایی مثل همان شب اول این مقاله خواهی داشت. آن را یک شب حساب کن، نه یک فصل شکست‌خورده. صبح روز بعد، خطی را که جور درنیامد تغییر بده: شاید وقت چک کردن زیادی دور بود. با [چالش استراحت از صفحه برای خانواده](/tools/detox-challenge) می‌توانی هر روزی را که به برنامه پایبند ماندی تیک بزنی. برای استراحت‌های وسط درس بدون صفحه‌نمایش، کارت‌های [«به‌جای گوشی»](/printables/micro-alternatives) را امتحان کن.» (also removes the translationese «به شما اجازه می‌دهد»)
+  - offline steps 2-3: «سر همان ساعتی بیدار شو که روز امتحان واقعی بیدار می‌شوی و با هم صبحانه بخورید.»؛ «پدر، مادر یا خواهر یا برادرت…»
+  - help, first paragraph: «اگر چند هفته است بد می‌خوابی، بیش از دو هفته است که دل‌گرفته یا نگرانی، یا احساس ناامیدی می‌کنی، به بزرگسالی که به او اعتماد داری بگو، مثلاً پدر یا مادرت، یک معلم، مشاور مدرسه یا پزشک.»
+  - help, self-harm line: «اگر به آسیب زدن به خودت یا نخواستن زندگی فکر می‌کنی، همین امروز به بزرگسالی که به او اعتماد داری بگو.» (as in my-parents-are-always-on-phones)
+- **Ambiguity.** Offline kit «یک ساعت» reads as "one hour" right after «یک صبح آخر هفته». Correction: «یک ساعت برای زمان‌گیری».
+- Checked, no problem: sourceHash 792af2a44654136e, status machine, title 53 characters. Every figure (10.40 pm, seven months, 40 minutes, 10 minutes, 9 pm, 10.30 pm, 88, 7,798, 16 to 19, 2017, 302, 383, 2024, 56, 7,093, ages 15 to 19), every link and all five footnotes match; footnote parts readers see are Persian, titles stay English. Safety: the three warning signs, the adult list, help wording word for word, «برای والدین» line and «داری به خودکشی فکر می‌کنی؟» all there. Parent section in شما with «پیشنهاد ما این نیست…».
+- Cultural swaps, accepted (no fact or advice changes): "the bac" → «امتحان‌های نهایی» (the Iranian school-leaving exam, same role) and the title «کنکور، نهایی، پایان‌ترم»; "easy to undo in July" → «بعد از امتحان، در تابستان» (same point: undo once exams end); "until June" → «تا خرداد» (the exam month, inside an example message); "on Sundays" → «جمعه‌ها» (weekly check, weekend day).
+- Optional: «بخش اول آن رایگان است» → «ماژول اول آن رایگان است» (course page wording); «[این‌طوری عمل کنید]» → «[این راهنما را ببین]».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -130,12 +151,12 @@ Optional: footnote 4, «según el preprint de los autores de 2021»: «según la
 | Writer             |         | 7ba5a1afde19acf4 | writer-5n        | 2026-12-11 |
 | Sources            | pass    | 7ba5a1afde19acf4 | sources-n        | 2026-12-11 |
 | Quality and safety | pass    | 7ba5a1afde19acf4 | safety-n         | 2026-12-11 |
-| Translator fa      |         |                  |                  |            |
-| Language fa        | pending |                  |                  |            |
 | Translator ar      | written |                  | translator-ar-12 | 2026-12-11 |
 | Language ar        | pass    | de827201007f2ee2 | language-ar-11   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |
 | Language es        | pass    | c86322db2bdeeb9b | language-es-12   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-12 | 2026-12-11 |
 | Language fr        | pass    | d27285b4f9946e5e | language-fr-12   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-12 | 2026-12-11 |
+| Language fa        | pass    | 0380fe50e39c4ffd | language-fa-10   | 2026-12-11 |
 | Advisor            | pass    | 7ba5a1afde19acf4 | advisor          | 2026-12-11 |

@@ -129,6 +129,13 @@ Optional, not a fail:
 - Facts: 1 453 teens aged 13 to 17, « près de la moitié », « au moins de temps en temps », parents too; Croatia, 10 to 15, two years, 284 at the start, a link not proof. Offline 10 and 20 minutes, 11 to 17. Tool « Plan médias familial » (its fr page title), course « Des mots qui ouvrent des portes », first module free. Footnotes: dates and the survey line in French, titles kept. Title 58, description 160. French spacing and « » throughout.
 - Optional: the heading « Tu n'imagines pas les choses » sounds translated; « Tu ne te fais pas des idées ».
 
+### Language fa (language-fa-10, round 1)
+
+- None blocking. sourceHash 0749998c678ccf69 matches, status machine, title 49 characters. Reader in تو throughout, parents addressed as شما inside the child's own sentences (natural respect form); reserved heading and the fixed help-wording danger paragraph kept as written.
+- Facts: 1,453, 13 to 17, "almost half" twice, Croatia 10 to 15, two years, 284 at the start, "a link, not proof", the table, the tool and course names (glossary «برنامهٔ رسانه‌ای خانواده»؛ course-names.md «کلماتی که درها را باز می‌کنند»), ages 11 to 17, 10 and 20 minutes, all three footnotes (dates and glosses in Persian) match.
+- Safety, every passage complete: "Fixing your parent's phone habit isn't your job" and the four things not to do; the other-adult list (teacher, counsellor or nurse, grandparent, aunt or uncle, friend's parent, doctor); "very sad, scared or not like themselves for a long time"; the four danger situations (eating, left alone, hurt or frightened, a grown-up who drinks or shouts) with «همین امروز به بزرگسالی که به او اعتماد داری بگو» and the full list; help wording word for word; «داری به خودکشی فکر می‌کنی؟», "That question is there to help you, and you can answer honestly" and "If the first adult doesn't listen, tell another one."
+- Optional: «این حالت را بهتر نمی‌کند» → «این حس تو را بهتر نمی‌کند» (source: "doesn't make it feel better"); «بخش اول آن رایگان است» → «ماژول اول آن رایگان است».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -143,4 +150,6 @@ Optional, not a fail:
 | Language es        | pass    | 9bb6b3893fca3d81 | language-es-13   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-12 | 2026-12-11 |
 | Language fr        | pass    | d71614fe0b2eb1ee | language-fr-12   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-12 | 2026-12-11 |
+| Language fa        | pass    | e97425900446e37d | language-fa-10   | 2026-12-11 |
 | Advisor            | pass    | 52f31b2e80ca33a6 | advisor          | 2026-12-11 |
