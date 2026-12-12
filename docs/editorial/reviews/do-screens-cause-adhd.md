@@ -121,6 +121,8 @@ Checked the diff (199ab2a): « peut contacter l'enseignante » and « ce n'est p
 
 Editor es, follow-ups (2026-12-12), editor-es-A: Spain-only "a la pata coja" -> "en un pie".
 
+Language es, follow-ups (2026-12-12), language-es-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -130,7 +132,7 @@ Editor es, follow-ups (2026-12-12), editor-es-A: Spain-only "a la pata coja" -> 
 | Quality and safety | pass    | 479612830be41215 | safety-bh       | 2026-12-11 |
 | Second safety      | pass    | 479612830be41215 | safety2-a       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-3 | 2026-12-11 |
-| Language es        | pass    | 83881084459192bf | language-es-3   | 2026-12-11 |
+| Language es        | pass    | 7a4d892008cbb37a | language-es-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
 | Language ar        | pass    | 217edf9813e65527 | language-ar-2   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |

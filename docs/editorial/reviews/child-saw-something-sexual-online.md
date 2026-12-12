@@ -128,6 +128,8 @@ Checked the diff (771347b): the added sentence is gone, the paragraph now reads 
 
 Editor es, follow-ups (2026-12-12), editor-es-A: translated quote from Je protège mon enfant as reported speech.
 
+Language es, follow-ups (2026-12-12), language-es-fA: pass. The Je protège mon enfant suggestion in reported speech keeps its meaning (like the child, the parent finds the pictures shocking) and attribution (esa web = the French government's parent site).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -137,7 +139,7 @@ Editor es, follow-ups (2026-12-12), editor-es-A: translated quote from Je protè
 | Quality and safety | pass    | b063d062a15b3757 | safety-i        | 2026-12-11 |
 | Second safety      | pass    | b063d062a15b3757 | safety2-a       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-8 | 2026-12-11 |
-| Language es        | pass    | cb8805f88259f572 | language-es-7   | 2026-12-11 |
+| Language es        | pass    | eecad65d780ced3f | language-es-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
 | Language ar        | pass    | c02e54c27408e2c0 | language-ar-7   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |

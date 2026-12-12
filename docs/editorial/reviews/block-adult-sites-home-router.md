@@ -125,6 +125,8 @@ Optional:
 
 Editor es, follow-ups (2026-12-12), editor-es-A: footnotes 2-7: dates, "For example" and "in" in Spanish.
 
+Language es, follow-ups (2026-12-12), language-es-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -136,7 +138,7 @@ Editor es, follow-ups (2026-12-12), editor-es-A: footnotes 2-7: dates, "For exam
 | Translator ar      | translated (machine), round 1 fixes applied |                  | translator-ar-1 | 2026-12-11 |
 | Language ar        | pass                                        | b7295d28bb3d91d6 | language-ar-1   | 2026-12-11 |
 | Translator es      | written                                     |                  | translator-es-6 | 2026-12-11 |
-| Language es        | pass                                        | 01120aad29ad6fbc | language-es-6   | 2026-12-11 |
+| Language es        | pass                                        | 98db4b10db7af033 | language-es-fA  | 2026-12-12 |
 | Translator fr      | written                                     |                  | translator-fr-6 | 2026-12-11 |
 | Language fr        | pass                                        | 71f548a0d3022250 | language-fr-6   | 2026-12-11 |
 | Translator fa      | written                                     |                  | translator-fa-6 | 2026-12-11 |

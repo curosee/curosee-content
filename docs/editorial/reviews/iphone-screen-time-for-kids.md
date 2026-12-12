@@ -118,6 +118,8 @@ Applied in 2a3aa93: «دو ساعت است فرزندتان ...» and «او م�
 
 Editor es, follow-ups (2026-12-12), editor-es-A: footnotes 1, 2, 7: dates and "no date on page, read" in Spanish.
 
+Language es, follow-ups (2026-12-12), language-es-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -130,7 +132,7 @@ Editor es, follow-ups (2026-12-12), editor-es-A: footnotes 1, 2, 7: dates and "n
 | Translator ar      | written |                  | translator-ar-5   | 2026-12-11 |
 | Language ar        | pass    | 0807de2c0c88f858 | language-ar-4     | 2026-12-11 |
 | Translator es      | written |                  | translator-es-6   | 2026-12-11 |
-| Language es        | pass    | b8abd9410c57da94 | language-es-6     | 2026-12-11 |
+| Language es        | pass    | af1ef18825cc2bb5 | language-es-fA    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-5   | 2026-12-11 |
 | Language fa        | pass    | eb8f79c4fc298f5d | language-fa-5     | 2026-12-11 |
 | Advisor            | pass    | 59a83ec153bafcde | advisor           | 2026-12-11 |

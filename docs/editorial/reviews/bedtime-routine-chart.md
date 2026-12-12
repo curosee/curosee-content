@@ -96,6 +96,8 @@ Pass. New title "Tabla de rutina para dormir: imprímela y haz que funcione" (57
 
 Editor es, follow-ups (2026-12-12), editor-es-A: printable link text "tabla de rutina para dormir (en blanco)".
 
+Language es, follow-ups (2026-12-12), language-es-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -108,7 +110,7 @@ Editor es, follow-ups (2026-12-12), editor-es-A: printable link text "tabla de r
 | Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
 | Language ar        | pass    | 5977c190ae9ca1cd | language-ar-3   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |
-| Language es        | pass    | 562954686a884d30 | language-es-4   | 2026-12-11 |
+| Language es        | pass    | 766d770266b48929 | language-es-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
 | Language fa        | pass    | 8cd4171eaa177682 | language-fa-4   | 2026-12-11 |
 | Advisor            | pass    | a407a6c82d5532a0 | advisor         | 2026-12-11 |

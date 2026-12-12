@@ -143,6 +143,8 @@ Pass. New title "¿A qué hora debe acostarse mi hijo? Horas de sueño y tabla" 
 
 Editor es, follow-ups (2026-12-12), editor-es-A: printable link text "tabla de rutina para dormir (en blanco)"; tool link text "Sueño y pantallas".
 
+Language es, follow-ups (2026-12-12), language-es-fA: pass. Link texts match es.json (Tabla de rutina para dormir (en blanco), Sueño y pantallas).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -155,7 +157,7 @@ Editor es, follow-ups (2026-12-12), editor-es-A: printable link text "tabla de r
 | Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
 | Language ar        | pass    | 9510b89365bcd22c | language-ar-3   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |
-| Language es        | pass    | fc8a0f625d2d7256 | language-es-4   | 2026-12-11 |
+| Language es        | pass    | 9e0c40dac620b18d | language-es-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-3 | 2026-12-11 |
 | Language fa        | pass    | 8d3dfa75a0cdfa93 | language-fa-3   | 2026-12-11 |
 | Advisor            | pass    | 2453610759797052 | advisor         | 2026-12-11 |

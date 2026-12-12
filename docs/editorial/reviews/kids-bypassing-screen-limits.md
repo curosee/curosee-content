@@ -126,6 +126,8 @@ Checked the diff (f94d9fa): "son grand frère ou sa grande sœur", then "Le tél
 
 Editor es, follow-ups (2026-12-12), editor-es-A: footnote 1 date and survey note in Spanish; translated Google quote as plain text; "ordenador" -> "computadora".
 
+Language es, follow-ups (2026-12-12), language-es-fA: pass. Google's "no filter is perfect" in reported speech keeps meaning and attribution. «Último uso» verified on Apple's es-es support page (Código y gestión > Código de tiempo de uso > Último uso).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -134,7 +136,7 @@ Editor es, follow-ups (2026-12-12), editor-es-A: footnote 1 date and survey note
 | Sources            | pass    | 64cf7a5fd287faf5 | sources-df      | 2026-12-11 |
 | Quality and safety | pass    | 64cf7a5fd287faf5 | safety-df       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-6 | 2026-12-11 |
-| Language es        | pass    | 2a7f5742d19908bb | language-es-6   | 2026-12-11 |
+| Language es        | pass    | cdf07ce8c1a58dad | language-es-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
 | Language ar        | pass    | 5fe9a9532ec50962 | language-ar-5   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |

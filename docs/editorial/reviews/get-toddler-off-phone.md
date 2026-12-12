@@ -109,6 +109,8 @@ Checked the diff (999a981): both optional fixes applied as written (« vous pous
 
 Editor es, follow-ups (2026-12-12), editor-es-A: translated UK panel quotes as reported speech.
 
+Language es, follow-ups (2026-12-12), language-es-fA: pass. UK panel sentence in reported speech keeps both claims and the attribution. Optional: age-deck link text could follow the deck title (Tarjetas de actividades sin pantallas: de 0 a 2 años).
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -120,7 +122,7 @@ Editor es, follow-ups (2026-12-12), editor-es-A: translated UK panel quotes as r
 | Translator ar      | translated (machine), round 1 fixes applied |                  | translator-ar-1 | 2026-12-11 |
 | Language ar        | pass                                        | 96325db491f4480a | language-ar-1   | 2026-12-11 |
 | Translator es      | written                                     |                  | translator-es-3 | 2026-12-11 |
-| Language es        | pass                                        | 91e63f39f5e31e95 | language-es-3   | 2026-12-11 |
+| Language es        | pass                                        | 9c5051ce7820dd63 | language-es-fA  | 2026-12-12 |
 | Translator fr      | written                                     |                  | translator-fr-3 | 2026-12-11 |
 | Language fr        | pass                                        | e73fbd806c754d5f | language-fr-3   | 2026-12-11 |
 | Translator fa      | written                                     |                  | translator-fa-2 | 2026-12-11 |

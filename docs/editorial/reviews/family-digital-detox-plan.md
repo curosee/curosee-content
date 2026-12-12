@@ -105,6 +105,8 @@ None.
 
 Editor es, follow-ups (2026-12-12), editor-es-A: link text "Aprender un juego de cartas", "Nuestra semana sin pantallas", "Reto familiar de descanso de pantallas".
 
+Language es, follow-ups (2026-12-12), language-es-fA: pass. Optional: the age-deck link text (tarjetas de actividades de 3 a 5 años) could follow the deck title (Tarjetas de actividades sin pantallas: de 3 a 5 años).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -113,7 +115,7 @@ Editor es, follow-ups (2026-12-12), editor-es-A: link text "Aprender un juego de
 | Sources            | pass    | 6e19dbf5f4733bb6 | sources-3        | 2026-12-11 |
 | Quality and safety | pass    | 6e19dbf5f4733bb6 | safety-6         | 2026-12-11 |
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
-| Language es        | pass    | d00774b91b92ff7d | language-es-10   | 2026-12-11 |
+| Language es        | pass    | a3727085a77adf5e | language-es-fA   | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
 | Language fr        | pass    | 14a059f1e2f8c76c | language-fr-10   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |

@@ -132,6 +132,8 @@ Fixed: «نقل‌قول‌های PEGI و Roblox را خودمان از انگل
 
 Editor es, follow-ups (2026-12-12), editor-es-A: footnote dates and "page read on" in Spanish; translated PEGI and Roblox quotes as reported speech; tool link text "Apps, juegos y series según la edad".
 
+Language es, follow-ups (2026-12-12), language-es-fA: pass. PEGI and Roblox sentences in reported speech keep meaning and attribution.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -141,7 +143,7 @@ Editor es, follow-ups (2026-12-12), editor-es-A: footnote dates and "page read o
 | Quality and safety | pass    | 250f3b4828627e5e | safety-g        | 2026-12-11 |
 | Second safety      | pass    | 250f3b4828627e5e | safety2-a       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-6 | 2026-12-11 |
-| Language es        | pass    | 89d99a3bcf5c2a25 | language-es-6   | 2026-12-11 |
+| Language es        | pass    | a54c005ca9e36477 | language-es-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
 | Language ar        | pass    | 4ba656d7acee8326 | language-ar-5   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-6 | 2026-12-11 |

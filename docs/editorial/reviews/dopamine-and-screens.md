@@ -112,6 +112,8 @@ None. Fixed as given (909f0fd): "كل ما يحدث أن العادة لا تت�
 
 Editor es, follow-ups (2026-12-12), editor-es-A: course link text "¿Por qué mi hijo está pegado a esa pantalla?"; translated "reinicia" quote as plain text.
 
+Language es, follow-ups (2026-12-12), language-es-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -120,7 +122,7 @@ Editor es, follow-ups (2026-12-12), editor-es-A: course link text "¿Por qué mi
 | Sources            | pass    | 6fa2bbc9482037ba | sources-ce        | 2026-12-11 |
 | Quality and safety | pass    | 6fa2bbc9482037ba | safety-ce         | 2026-12-11 |
 | Translator es      | written |                  | translator-polish | 2026-12-11 |
-| Language es        | pass    | a7fbb5beac66ed1b | language-es-2     | 2026-12-11 |
+| Language es        | pass    | 89dcdc3d5d3b68e9 | language-es-fA    | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-4   | 2026-12-11 |
 | Language fr        | pass    | 2686f6a730df6563 | language-fr-4     | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-4   | 2026-12-11 |

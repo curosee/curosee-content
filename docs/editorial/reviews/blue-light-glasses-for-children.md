@@ -99,6 +99,8 @@ Pass. "las lentes graduadas" and "frente a una pantalla" applied; nothing else c
 
 Editor es, follow-ups (2026-12-12), editor-es-A: tool link text "Sueño y pantallas".
 
+Language es, follow-ups (2026-12-12), language-es-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -111,7 +113,7 @@ Editor es, follow-ups (2026-12-12), editor-es-A: tool link text "Sueño y pantal
 | Translator ar      | written |                  | translator-ar-3   | 2026-12-11 |
 | Language ar        | pass    | 64ecc6f2b9e7e892 | language-ar-2     | 2026-12-11 |
 | Translator es      | written |                  | translator-es-4   | 2026-12-11 |
-| Language es        | pass    | cef5a8bb189b25fb | language-es-4     | 2026-12-11 |
+| Language es        | pass    | 7450b8f83fa1ea93 | language-es-fA    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-3   | 2026-12-11 |
 | Language fa        | pass    | 9a0fd23e247cb23f | language-fa-3     | 2026-12-11 |
 | Advisor            | pass    | 333a94ad390a1d81 | advisor           | 2026-12-11 |
