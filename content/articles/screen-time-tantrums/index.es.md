@@ -70,7 +70,7 @@ Una rutina corta, usada igual cada día, hace gran parte del trabajo por ti.
 - Pasa directamente a lo siguiente: «Apagado. ¿Quién llega al baño a la pata coja?».
 - Elogia el esfuerzo, no solo el resultado: «Era difícil parar y lo has conseguido».
 
-Con los mayores, decide las normas con ellos y escríbelas. Nuestro artículo sobre [las normas familiares de pantallas](/articles/family-screen-rules) y la [herramienta de plan de medios](/tools/media-plan) pueden ayudarte.
+Con los mayores, decide las normas con ellos y escríbelas. Nuestro artículo sobre [las normas familiares de pantallas](/articles/family-screen-rules) y la herramienta [Plan familiar de medios](/tools/media-plan) pueden ayudarte.
 
 ## ¿Qué hago en plena rabieta?
 
@@ -123,7 +123,7 @@ Si te preocupa que el uso de pantallas se haya vuelto difícil de controlar, nue
 3. Pasa directamente al aterrizaje: una merienda pequeña y blanda, sentados a la mesa, o un juego de movimiento rápido, como «andar como animales» por la habitación.
 4. Pasa esos 10 minutos con tu hijo, sin móvil, charlando sobre lo que ha visto o jugado.
 
-Imprimible: nuestras [tarjetas para poner límites con calma](/printables/calm-limit-setter) te dan frases listas para tener cerca de la tele.
+Imprimible: nuestras tarjetas [Límites con calma](/printables/calm-limit-setter) te dan frases listas para tener cerca de la tele.
 
 Este artículo es información general, no consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
@@ -132,4 +132,4 @@ Este artículo es información general, no consejo médico. Si te preocupa tu hi
 [^3]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
 [^4]: American Academy of Pediatrics (2026). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media. https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/
 [^5]: University of Washington News (2016). "Two-minute warnings" make kids' screen time tantrums worse. https://www.washington.edu/news/2016/05/05/two-minute-warnings-make-kids-screen-time-tantrums-worse/
-[^6]: National Health Service (UK). Soothing a crying baby. https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/
+[^6]: National Health Service (Reino Unido). Soothing a crying baby. https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/
