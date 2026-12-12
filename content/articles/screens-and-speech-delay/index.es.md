@@ -33,7 +33,7 @@ El autismo es una de esas posibles causas, y solo una evaluación puede decir si
 
 ## Primero la audición, después una evaluación del habla
 
-Una revisión estadounidense para médicos de familia dice que todo niño con una preocupación del habla o del lenguaje debe ser derivado a un logopeda (terapeuta del habla y el lenguaje) y a una prueba de audición. También dice que «no se recomienda la espera vigilante en los niños que hablan tarde».[^4] Un niño que no oye bien tiene menos palabras que imitar: en el estudio saudí, la pérdida auditiva fue una de las relaciones más fuertes con el retraso.[^3]
+Una revisión estadounidense para médicos de familia dice que todo niño con una preocupación del habla o del lenguaje debe ser derivado a un logopeda (terapeuta del habla y el lenguaje) y a una prueba de audición. También dice que no se recomienda la espera vigilante en los niños que hablan tarde.[^4] Un niño que no oye bien tiene menos palabras que imitar: en el estudio saudí, la pérdida auditiva fue una de las relaciones más fuertes con el retraso.[^3]
 
 En el Reino Unido, el NHS dice que puedes hablar con tu médico de cabecera o con la enfermera de visitas a domicilio (health visitor), o pedir tú mismo cita con un logopeda para tu hijo.[^5] Vivas donde vivas, pide a tu médico las dos cosas: una prueba de audición y una evaluación del habla.
 

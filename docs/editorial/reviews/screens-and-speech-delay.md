@@ -126,6 +126,8 @@ Pass. Blocking fix done: "Dale el que intente agarrar, mire o intente decir." Op
 
 - Fixed: «پاپ‌کورن» in the snack step, the link now reads «اول با هم باشیم», and the optional rewording «ممکن است به کودکی ... داده شود.» The diff touches nothing else. None.
 
+Editor es, follow-ups (2026-12-12), editor-es-B: AAFP sentence (translated from English) no longer in quotation marks.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
