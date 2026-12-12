@@ -144,6 +144,8 @@ Optional: footnote 4, «según el preprint de los autores de 2021»: «según la
 - Cultural swaps, accepted (no fact or advice changes): "the bac" → «امتحان‌های نهایی» (the Iranian school-leaving exam, same role) and the title «کنکور، نهایی، پایان‌ترم»; "easy to undo in July" → «بعد از امتحان، در تابستان» (same point: undo once exams end); "until June" → «تا خرداد» (the exam month, inside an example message); "on Sundays" → «جمعه‌ها» (weekly check, weekend day).
 - Optional: «بخش اول آن رایگان است» → «ماژول اول آن رایگان است» (course page wording); «[این‌طوری عمل کنید]» → «[این راهنما را ببین]».
 
+Editor ar, round 2 (2026-12-12), editor-ar-r2: danger sentence in "متى تطلبون المساعدة" now the teen-voice ar form of help-wording.md (masculine singular: اتصل، ابحث، تجد، بلدك، فتوجّه، تثق), word for word.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
