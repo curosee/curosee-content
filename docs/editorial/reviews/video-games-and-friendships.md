@@ -6,6 +6,8 @@ An article from before the program, corrected in December 2026. It is sensitive,
 
 Two safety checkers read it before the corrections, after each of two rounds of corrections, and then signed below. Part of the safety text is in a checker's own words; the other checker read it.
 
+Editor es, follow-ups (2026-12-12), editor-es-B: Granic quote (translated) no longer in quotation marks; tool link text "Apps, juegos y series según la edad"; footnotes 3-4: CEOP gloss, "and" and the English gloss written in Spanish.
+
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
