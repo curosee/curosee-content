@@ -7,7 +7,7 @@ updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation/cover.webp
-imageAlt: Un portátil cerrado con pegatinas, un cuaderno con apuntes a mano y una mochila azul en un suelo de madera
+imageAlt: Una computadora portátil cerrada con pegatinas, un cuaderno con apuntes a mano y una mochila azul en un suelo de madera
 imageCredit: Matt Ragland / Unsplash
 faq:
   - q: ¿Está bien escuchar música mientras estudia?
@@ -32,7 +32,7 @@ Las pantallas pueden ayudar a aprender cuando un docente las usa con un propósi
 
 ## Lo esencial
 
-- El informe mundial de la UNESCO sobre educación (2023) encontró "pocas pruebas sólidas del valor añadido de la tecnología digital en la educación".[^1]
+- El informe mundial de la UNESCO sobre educación (2023) encontró pocas pruebas sólidas del valor añadido de la tecnología digital en la educación.[^1]
 - El mismo informe revisó estudios de 14 países: los móviles tenían un pequeño efecto negativo en el aprendizaje, mayor en la universidad.[^1]
 - En la encuesta PISA 2022 de la OCDE, los estudiantes que se distraían con los dispositivos de otros en clase de matemáticas obtenían peores puntuaciones. Es una relación, no una prueba de causa.[^2]
 - Las normas estrictas reducen el uso del móvil en el colegio. Aún no está claro si mejoran las notas o el bienestar.[^3][^6]
@@ -42,7 +42,7 @@ Las pantallas pueden ayudar a aprender cuando un docente las usa con un propósi
 
 Las dos cosas, según cómo se usen. Las pantallas pueden ayudar cuando tienen un propósito claro: un docente que muestra un vídeo para explicar una idea, ejercicios con corrección inmediata, o herramientas como la lectura en voz alta que ayudan a algunos niños con dificultades de lectura.
 
-Las pantallas estorban cuando distraen. El informe de 2023 de la UNESCO, *Tecnología en la educación: ¿una herramienta en los términos de quién?*, concluyó que hay "pocas pruebas sólidas del valor añadido de la tecnología digital en la educación". Añadió que grandes evaluaciones internacionales como PISA "sugieren una relación negativa entre el uso excesivo de las TIC y el rendimiento de los estudiantes". En estudios de 14 países, los móviles tenían un pequeño efecto negativo en el aprendizaje, mayor en la universidad.[^1]
+Las pantallas estorban cuando distraen. El informe de 2023 de la UNESCO, *Tecnología en la educación: ¿una herramienta en los términos de quién?*, concluyó que hay pocas pruebas sólidas del valor añadido de la tecnología digital en la educación. Añadió que grandes evaluaciones internacionales como PISA sugieren una relación negativa entre el uso excesivo de las TIC y el rendimiento de los estudiantes. En estudios de 14 países, los móviles tenían un pequeño efecto negativo en el aprendizaje, mayor en la universidad.[^1]
 
 La encuesta PISA 2022 de la OCDE a jóvenes de 15 años preguntó directamente por la distracción. En los países de la OCDE, unos dos de cada tres estudiantes dijeron distraerse con dispositivos digitales en al menos algunas clases de matemáticas. Los estudiantes que se distraían con los dispositivos de otros en algunas, la mayoría o todas las clases obtenían 15 puntos menos en matemáticas que quienes rara vez se distraían.[^2] Es una relación, y pueden influir otros factores.
 
