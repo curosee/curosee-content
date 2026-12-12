@@ -107,6 +107,8 @@ Checked the diff (999a981): both optional fixes applied as written (« vous pous
 
 - Fixed: the "Cooking" row now reads "کاملاً دور از اجاق، قابلمه و ماهیتابهٔ داغ و نوشیدنی‌های داغ". Optional notes also applied (step 1 rewritten, "سراشیبی ملایم"). The diff touches nothing else. None.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: translated UK panel quotes as reported speech.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
