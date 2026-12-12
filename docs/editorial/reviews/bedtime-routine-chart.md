@@ -94,6 +94,8 @@ Pass. New title "Tabla de rutina para dormir: imprímela y haz que funcione" (57
 
 - None. Only the two optional sentences changed («بگذارید از این به بعد جدول جواب چانه‌زدن‌ها را بدهد», «شبی که دیر شده و همه خسته‌اند»); meaning and order kept, nothing else touched, sourceHash a261e4e474fd8d72 unchanged.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: printable link text = « Tableau de routine du coucher (vierge) »; chart line quoted as on the printable (« Notre histoire du soir préférée cette semaine »).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
