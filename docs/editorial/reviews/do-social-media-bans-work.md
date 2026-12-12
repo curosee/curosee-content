@@ -148,6 +148,8 @@ Both required fixes are in, word for word: the description keeps «ningún estud
 - Optional: footnote 3 "(2026)" → «(۲۰۲۶)».
 - Round 2: fixed in 1f88290. The description now says «از برنامه‌ها استفاده می‌کردند», with «هیچ» kept, which is closer to the source (159 characters). The year in footnote 3 is now Persian digits. Nothing else changed. Pass.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: headline word «جواب می‌دهد» no longer in quotation marks (our translation).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
