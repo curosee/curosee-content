@@ -29,6 +29,8 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le',
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote years and dates in Persian; English notes and glosses (about, and, UK National Crime Agency, Australia, US, why not to block) in Persian.
 
+Editor ar, round 2 (2026-12-12), editor-ar-r2: sextortion section cut to the source's one paragraph (with "هل تفكّر في قتل نفسك؟" and links to child-blackmailed-online and signs-of-online-grooming); opening now links to child-blackmailed-online; step 6 points to the sextortion section; footnotes renumbered 1-5 as in the source (old 3, 4, 7-11 dropped); sourceHash refreshed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
