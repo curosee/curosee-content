@@ -96,6 +96,7 @@ Pass. "las lentes graduadas" and "frente a una pantalla" applied; nothing else c
 ### Language fa (language-fa-3, round 2)
 
 - Optional notes applied: «ابزار ما، [خواب و صفحه‌ها](/tools/sleep-risk-calculator)، ...» and «... تغییری نکرد و عملکردشان در صبح روز بعد هم.»; link target unchanged. The diff touches nothing else. None.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: footnotes: dates, access notes and glosses in Arabic (UK, Belgium).
 
 ## Verdicts
 

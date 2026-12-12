@@ -56,8 +56,8 @@ draft: false
 هذا المقال معلومات عامة وليس نصيحة طبية. إن كنتم قلقين على عيني طفلكم أو نومه، تحدّثوا إلى طبيبكم أو إلى مختصّ في رعاية العيون.
 
 [^1]: Singh S, Keller PR, Busija L, McMillan P, Makrai E, Lawrenson JG, Hull CC, Downie LE (2023). Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults. *Cochrane Database of Systematic Reviews*, CD013244. https://doi.org/10.1002/14651858.CD013244.pub2. Summary: https://www.cochrane.org/CD013244/EYES_blue-light-filtering-spectacle-lenses-eye-strain-and-sleep
-[^2]: Test-Achats, Belgium (2020). Produits Pinocchio : lunettes anti-lumière bleue. https://www.test-achats.be/sante/produits-pinocchio/horizane
-[^3]: Association of Optometrists (UK). Screen time for kids: facts for parents. https://www.aop.org.uk/advice-and-support/for-patients/childrens-eye-health/screen-time-for-kids-facts-for-parents
+[^2]: Test-Achats، بلجيكا (2020). Produits Pinocchio : lunettes anti-lumière bleue. https://www.test-achats.be/sante/produits-pinocchio/horizane
+[^3]: Association of Optometrists (المملكة المتحدة). Screen time for kids: facts for parents. https://www.aop.org.uk/advice-and-support/for-patients/childrens-eye-health/screen-time-for-kids-facts-for-parents
 [^4]: van der Lely S, Frey S, Garbazza C, et al. (2015). Blue blocker glasses as a countermeasure for alerting effects of evening light-emitting diode screen exposure in male teenagers. *Journal of Adolescent Health*, 56(1), 113-119. https://doi.org/10.1016/j.jadohealth.2014.08.002
-[^5]: National Health Service (UK). Eye tests in children. https://www.nhs.uk/tests-and-treatments/eye-tests-in-children/
-[^6]: National Health Service (UK). Vision loss. https://www.nhs.uk/conditions/vision-loss/
+[^5]: National Health Service (المملكة المتحدة). Eye tests in children. https://www.nhs.uk/tests-and-treatments/eye-tests-in-children/
+[^6]: National Health Service (المملكة المتحدة). Vision loss. https://www.nhs.uk/conditions/vision-loss/
