@@ -31,6 +31,8 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote years and dates in Per
 
 Editor ar, round 2 (2026-12-12), editor-ar-r2: sextortion section cut to the source's one paragraph (with "هل تفكّر في قتل نفسك؟" and links to child-blackmailed-online and signs-of-online-grooming); opening now links to child-blackmailed-online; step 6 points to the sextortion section; footnotes renumbered 1-5 as in the source (old 3, 4, 7-11 dropped); sourceHash refreshed.
 
+Editor es, round 2 (2026-12-12), editor-es-r2: carried over the 4c7b7897 source change: the sextortion section is now the short paragraph pointing to child-blackmailed-online and signs-of-online-grooming ("¿Estás pensando en suicidarte?" asked straight out), the intro links to child-blackmailed-online, step 6 sends a parent threatened by someone they know to that section, footnotes renumbered to 1-5 as in the source (old 3, 4, 7-11 dropped, old 6 and 12 now 3 and 4); sourceHash refreshed. The planned [^9] gloss is moot: that footnote is gone.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
