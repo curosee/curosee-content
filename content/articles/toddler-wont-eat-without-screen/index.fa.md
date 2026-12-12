@@ -116,4 +116,4 @@ draft: false
 
 [^6]: Alder Hey Children's Hospital. Swallowed something. https://www.alderhey.nhs.uk/conditions/symptoms-checker/swallowed-something/
 
-[^7]: NHS. When to get urgent medical help for babies and children under 5 (https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/)، Dehydration (https://www.nhs.uk/conditions/dehydration/) و Swallowing problems (https://www.nhs.uk/symptoms/swallowing-problems-dysphagia/).
+[^7]: NHS. When to get urgent medical help for babies and children under 5 (https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/) Dehydration (https://www.nhs.uk/conditions/dehydration/) و Swallowing problems (https://www.nhs.uk/symptoms/swallowing-problems-dysphagia/).
