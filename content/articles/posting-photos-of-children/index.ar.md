@@ -61,6 +61,6 @@ draft: false
 
 هذا المقال معلومات عامة وليس نصيحة قانونية.
 
-[^1]: CNIL (28 November 2025). Partage de photos et vidéos de votre enfant sur les réseaux sociaux : quels sont les risques ? (opened 11 December 2026). https://www.cnil.fr/fr/partage-de-photos-et-videos-de-votre-enfant-sur-les-reseaux-sociaux-quels-sont-les-risques
-[^2]: Motevalli S, Razak RA, Bailey RP, Madihie AB, Mehdinezhadnouri K, Pan Y (2025). Parents' Sharenting Behaviours: A Systematic Review of Motivations, Attitudes, Perceptions, and Impression Management Perspectives. *F1000Research*, 14:448 (version 2). https://f1000research.com/articles/14-448/v2
-[^3]: Service-Public.fr (French government). Right to the image of the child: what are the parents' obligations? (verified 27 April 2026; opened 11 December 2026). https://www.service-public.gouv.fr/particuliers/vosdroits/F38464?lang=en
+[^1]: CNIL (28 نوفمبر 2025). Partage de photos et vidéos de votre enfant sur les réseaux sociaux : quels sont les risques ? (اطّلعنا عليها في 11 ديسمبر 2026). https://www.cnil.fr/fr/partage-de-photos-et-videos-de-votre-enfant-sur-les-reseaux-sociaux-quels-sont-les-risques
+[^2]: Motevalli S, Razak RA, Bailey RP, Madihie AB, Mehdinezhadnouri K, Pan Y (2025). Parents' Sharenting Behaviours: A Systematic Review of Motivations, Attitudes, Perceptions, and Impression Management Perspectives. *F1000Research*, 14:448 (النسخة 2). https://f1000research.com/articles/14-448/v2
+[^3]: Service-Public.fr (الحكومة الفرنسية). Right to the image of the child: what are the parents' obligations? (تحقّق منها الموقع في 27 أبريل 2026؛ اطّلعنا عليها في 11 ديسمبر 2026). https://www.service-public.gouv.fr/particuliers/vosdroits/F38464?lang=en
