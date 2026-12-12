@@ -6,6 +6,8 @@ An article from before the program, corrected in December 2026. It is sensitive,
 
 Two safety checkers read it before the corrections, after each of two rounds of corrections, and then signed below. Part of the safety text is in a checker's own words; the other checker read it.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: safety: suicide question → «هل تفكّر في الموت، أو في قتل نفسك؟» (house wording, keeps "dying" as in the source); course link text «شخص أحبه غارق في الشاشات»; pocket-card link text «بطاقات بداية الحديث»; footnote glosses 6-9 in Arabic.
+
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
