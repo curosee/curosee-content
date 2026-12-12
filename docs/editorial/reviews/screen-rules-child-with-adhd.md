@@ -116,6 +116,8 @@ Checked the diff (cae8366): « votre enfant invente un parcours » and « se cha
 
 - Fixed: "کودکی که ناگهان پرخاشگر می‌شود، شاید کسی دارد به او آسیب می‌زند: وقتی اوضاع آرام شد، با ملایمت از او بپرسید." Optional notes also applied ("تا حدی خوب پیش رفته باشند", "استفاده‌ای که دست کشیدن از آن سخت است", "شب‌ها" twice), meaning unchanged against the source. The diff touches nothing else. None.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Plan médias familial ».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
