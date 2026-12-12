@@ -66,6 +66,13 @@
 - Translator fr, polish (2026-12-11): applied the language checker's five optional suggestions: "un téléphone « brique » ou « à clapet »" (the commission's words); "_Une montre connectée pour enfant_"; "Quelles applis de messagerie peut-il utiliser ?"; "est remplacé par autre chose pendant l'appel"; "quelque chose n'allait pas".
 - Language fr, polish re-check (language-fr-2, 2026-12-11): checked the five polish changes against the English: « brique » ou « à clapet » (the commission's words), "montre connectée pour enfant", "applis de messagerie", "est remplacé par autre chose", "quelque chose n'allait pas"; the promise, 11 ans, 2G/3G dates and the 4G test unchanged; U+00A0 correct. Pass.
 
+### Language ar (language-ar-4, round 1)
+
+None. Safety: the sexual-picture sentence is complete (don't open, screenshot, copy or forward, don't show the school; keep and block, delete nothing; write down number, dates and what was said; a helpline or the police "اليوم"); the promise keeps "أبدًا"; the trusted adult who doesn't live with you; the listening watch. "We would not buy one anywhere" → "لن نشتري واحدة منها في أي بلد": same meaning, accepted. Facts: 11, September, 2024 and "from 11", 2G by the end of 2026, 3G in 2028 and 2029, the 4G/LTE test, 30 minutes, ages 9 to 13; the 5-row table, 3 footnotes and 7 links all match. FR commission named as in the glossary. Title 53 characters, description 127; sourceHash 14f88ada74208ef2 is the source's; status machine. Latin script about 1% of the prose (4G, LTE, WhatsApp). "secondary school" → "المرحلة المتوسطة" is right for an 11-year-old in Arab school systems. The source's seo.title is not carried over; the ar title is 53 characters, so none is needed.
+
+Optional: "هاتفًا بغطاء قابلًا للطيّ" → "هاتفًا قابلًا للطيّ" (as written the adjective agrees with neither noun).
+Optional: "طفلكم ذو الإحدى عشرة سنة" → "طفلكم البالغ من العمر 11 عامًا" (more natural, Western digit as elsewhere).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -75,4 +82,6 @@
 | Quality and safety | pass    | 91c6319e947a9249 | safety-ce         | 2026-12-11 |
 | Translator fr      | written |                  | translator-polish | 2026-12-11 |
 | Language fr        | pass    | a597e3db7bb64272 | language-fr-2     | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-5   | 2026-12-11 |
+| Language ar        | pass    | 1a09a3d8e0d78c49 | language-ar-4     | 2026-12-11 |
 | Advisor            | pass    | 91c6319e947a9249 | advisor           | 2026-12-11 |

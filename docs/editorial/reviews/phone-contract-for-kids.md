@@ -59,11 +59,19 @@ Quality and safety, follow-ups (2026-12-11), safety-f: pass. "When the contract 
 
 Sources, follow-up (sources-f, 2026-12-11, Text 3a8a1339fdfa5930): heading renamed "When the contract gets broken"; no link anywhere points to the old anchor. No claim or footnote changed. Pass.
 
+### Language ar (language-ar-4, round 1)
+
+None. Safety: the sexual-picture row ("لن تقع في مشكلة، ولن ننسخها ولن نعيد إرسالها ولن نعرضها"), the telling promise, and what we leave out (shared passwords, reading every message, secret tracking) are all intact; the promise "holds even on the bad day" is kept. The quoted printable lines are word for word the ar printable (messages/ar.json: "نستأذن قبل تنزيل تطبيق أو لعبة جديدة." and "إذا أزعجنا شيء على الإنترنت، نخبر شخصًا بالغًا. لا أحد يُعاقَب لأنه أخبرنا."). Facts: 12-year-old, rule 14, eight lines at most, a month, 1,217 teenagers, 13½ on average, three times a year apart, the study's limit ("about gaming, not phones"), 15 minutes, ages 9 to 15; the 7-row table, 2 footnotes and 4 links all match. Title 59 characters, description 127; sourceHash 8830d1c754a79282 is the source's; status machine. Arabic punctuation, Western digits, plural أنتم.
+
+Optional: description "يتّسع في صفحة واحدة" → "لا يتجاوز صفحة واحدة" (reads more natural).
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | 3a8a1339fdfa5930 | writer-3e | 2026-12-11 |
-| Sources            | pass    | 3a8a1339fdfa5930 | sources-f | 2026-12-11 |
-| Quality and safety | pass    | 3a8a1339fdfa5930 | safety-f  | 2026-12-11 |
-| Advisor            | pass    | 3a8a1339fdfa5930 | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written | 3a8a1339fdfa5930 | writer-3e       | 2026-12-11 |
+| Sources            | pass    | 3a8a1339fdfa5930 | sources-f       | 2026-12-11 |
+| Quality and safety | pass    | 3a8a1339fdfa5930 | safety-f        | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
+| Language ar        | pass    | 5ae896f07c23f097 | language-ar-4   | 2026-12-11 |
+| Advisor            | pass    | 3a8a1339fdfa5930 | advisor         | 2026-12-11 |
