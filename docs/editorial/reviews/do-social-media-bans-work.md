@@ -152,6 +152,8 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: headline word «جواب می�
 
 Language fa, follow-ups (2026-12-12), language-fa-fA: pass. Optional: «بخش نخست و رایگان دورهٔ ما» → «ماژول نخست و رایگان دورهٔ ما», as in the other course links.
 
+Language fa, follow-ups round 2 (2026-12-12), language-fa-fA: pass. «بخش نخست» → «ماژول نخست» for the course module; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -166,5 +168,5 @@ Language fa, follow-ups (2026-12-12), language-fa-fA: pass. Optional: «بخش �
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
 | Language es        | pass    | 3975e37f15ec57e3 | language-es-10   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-9  | 2026-12-11 |
-| Language fa        | pass    | 5a15134df64595df | language-fa-fA   | 2026-12-12 |
+| Language fa        | pass    | 92a96040fa83a7be | language-fa-fA   | 2026-12-12 |
 | Advisor            | pass    | 19bac7a11177b4c2 | advisor          | 2026-12-11 |

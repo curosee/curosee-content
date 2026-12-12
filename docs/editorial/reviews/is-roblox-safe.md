@@ -134,6 +134,8 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = tool title «برن
 
 Language fa, follow-ups (2026-12-12), language-fa-fA: pass. Optional: the Roblox quote «ممکن است بسته به منطقه فرق کند» (line 32) is covered by the "translated by us" note in the PEGI paragraph; reported speech would read cleaner there too («...به گفتهٔ خودش سن‌ها و تنظیمات ممکن است بسته به منطقه فرق کند...»).
 
+Language fa, follow-ups round 2 (2026-12-12), language-fa-fA: pass. The Roblox "may vary by region" line is now reported speech with its attribution («به گفتهٔ خودش»); nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -149,5 +151,5 @@ Language fa, follow-ups (2026-12-12), language-fa-fA: pass. Optional: the Roblox
 | Translator fr      | written |                  | translator-fr-6 | 2026-12-11 |
 | Language fr        | pass    | a7a2b519f3732ad4 | language-fr-6   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |
-| Language fa        | pass    | 202530f4be2de572 | language-fa-fA  | 2026-12-12 |
+| Language fa        | pass    | 188c2f1a0efbdeeb | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | 250f3b4828627e5e | advisor         | 2026-12-11 |
