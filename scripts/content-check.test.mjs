@@ -252,6 +252,10 @@ const BROKEN_BARE_URLS = [
   ['https://example.org/s…and more', 'https://example.org/s…and', '…'],
   ['https://example.org/t،2024 x', 'https://example.org/t،2024', '،'],
   ['«<www.example.org/u>» texte', 'www.example.org/u>»', '»'], // transform
+  ['(https://fa.wikipedia.org/wiki/تهران)و متن', 'https://fa.wikipedia.org/wiki/تهران)و', 'و'],
+  ['https://fa.wikipedia.org/wiki/تهران"و متن', 'https://fa.wikipedia.org/wiki/تهران"و', 'و'],
+  ['https://fa.wikipedia.org/wiki/تهران,و', 'https://fa.wikipedia.org/wiki/تهران,و', 'و'],
+  ['https://fa.wikipedia.org/wiki/تهران.و متن', 'https://fa.wikipedia.org/wiki/تهران.و', 'و'],
 ];
 
 const reEscape = (s) => s.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&');

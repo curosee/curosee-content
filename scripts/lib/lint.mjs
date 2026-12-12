@@ -39,8 +39,8 @@ export function footnotes(body) {
  * - the trailing run of punctuation (the ASCII marks GFM trims, any non-ASCII punctuation, symbol,
  *   invisible format character or space) holds a non-ASCII character: ".../a؛", ".../a)،", ".../a»";
  * - the URL ends in non-Latin letters glued to an ASCII letter or digit, or to sentence punctuation:
- *   ".../aمتن", ".../c)و", ".../a.متن". After "/", "-", "_" and the like they are a path segment, and
- *   so are ".../تصنيف:ألعاب" (ASCII punctuation between non-Latin letters) and ".../1۲۳";
+ *   ".../aمتن", ".../c)و", ".../a.متن", ".../تهران)و". After "/", "-", "_" and the like they are a
+ *   path segment, and so are ".../تصنيف:ألعاب" (":" between non-Latin letters) and ".../1۲۳";
  * - the URL ends in ASCII letters or digits after a mark that ends a sentence or a quote:
  *   ".../a—or", ".../a…and", ".../a،2024", ".../a»,texte", and after ’ a short ending such as ’s.
  * @param {string} url the bare URL as written in the Markdown source
@@ -68,8 +68,9 @@ function swallowedAt(url) {
     const before = url.slice(0, letters.index);
     const punct = GLUE_PUNCT_RE.exec(before)?.[0] ?? '';
     const prev = before.slice(0, before.length - punct.length).slice(-1);
-    // ".../تصنيف:ألعاب": ASCII punctuation between non-Latin letters is part of the path.
-    if (punct && /^[\x00-\x7F]+$/.test(punct) && NON_LATIN_LETTER_RE.test(prev)) return -1;
+    // ".../تصنيف:ألعاب": a ":" between non-Latin letters is a namespace in the path. Other marks
+    // there (".../تهران)و", ".../تهران.و") are the sentence around the URL.
+    if (punct === ':' && NON_LATIN_LETTER_RE.test(prev)) return -1;
     if (punct) return before.length - punct.length;
     // ".../1۲۳": digits after digits.
     if (/[0-9]$/.test(before) && /^\p{N}/u.test(letters[0])) return -1;

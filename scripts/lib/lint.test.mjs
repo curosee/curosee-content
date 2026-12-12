@@ -25,6 +25,11 @@ const BROKEN = [
   ['https://example.org/a،2024', '،', 'space'],
   ['www.example.org/g>»', '»', 'https'],
   ['www.example.org/a؛', '؛', 'space'],
+  ['https://fa.wikipedia.org/wiki/تهران)و', 'و', 'space'],
+  ['https://fa.wikipedia.org/wiki/تهران"و', 'و', 'space'],
+  ['https://fa.wikipedia.org/wiki/تهران,و', 'و', 'space'],
+  ['https://fa.wikipedia.org/wiki/تهران.و', 'و', 'space'],
+  ['https://fa.wikipedia.org/wiki/تهران:،و', '،', 'space'],
 ];
 for (const [url, char, fix] of BROKEN) {
   test(`autolinkSwallowedChar flags ${JSON.stringify(url)}`, () => assert.deepEqual(autolinkSwallowedChar(url), { char, fix }));
