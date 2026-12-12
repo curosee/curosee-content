@@ -126,6 +126,8 @@ None blocking. Optional:
 - None blocking. Legal facts exact: decision n° 2026-911 DC of 14 August 2026 struck down article 1 «همین ماده و فقط همین ماده»; the rest became loi n° 2026-813 of 24 August 2026; 21 July 2026, 1 September 2026, 14 September 2026, the 2023 law, the lycée rule from 2026-2027 and the medical exception; footnotes match. The origin/main sentence on Australia and the UK is in (sourceHash b8aab7dd69b16ba7).
 - Optional: «کودکان ۱۳ تا ۱۵ ساله همچنان می‌توانند با اجازهٔ صریح والدین عضو شوند.» → «طبق این پیش‌نویس، کودکان ۱۳ تا ۱۵ ساله همچنان می‌توانستند با اجازهٔ صریح والدین عضو شوند.» (source: "could", it is the draft). For a court's ruling «لغو کرد/لغو شد» → «ابطال کرد/ابطال شد» (body and description). The title drops "now"; «امروز» would make it 61 characters, so leave it.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: French pages' «از سپتامبر» (our translation) now reported speech.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
