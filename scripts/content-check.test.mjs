@@ -225,33 +225,68 @@ test('https, mailto, tel, anchors and site paths are allowed', () => {
   assert.equal(code, 0, out);
 });
 
-test('non-ASCII punctuation glued to a bare URL fails, even in drafts (GFM puts it in the href)', () => {
-  const bad = ['منبع: https://example.org/a؛ متن', 'Source : «https://example.org/b» texte', '(https://example.org/c)، و', 'https://example.org/dمتن'].join('\n\n');
-  const published = run(fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', {}, bad))));
+// Bare URLs GFM's autolink literal breaks: [Markdown, the URL as GFM reads it, the swallowed character].
+// Rows marked "transform" have no position in mdast (www. after a mark, a URL after an unbalanced [).
+const BROKEN_BARE_URLS = [
+  ['منبع: https://example.org/a؛ متن', 'https://example.org/a؛', '؛'],
+  ['Voir https://example.org/b، ici', 'https://example.org/b،', '،'],
+  ['آیا https://example.org/q؟ بله', 'https://example.org/q؟', '؟'],
+  ['Source : «https://example.org/c» texte', 'https://example.org/c»', '»'],
+  ['(https://example.org/d)، و', 'https://example.org/d)،', '،'],
+  ['https://example.org/eمتن', 'https://example.org/eمتن', 'م'],
+  ['https://example.org/f‌ متن', 'https://example.org/f‌', '‌'],
+  ['«www.example.org/g» texte', 'www.example.org/g»', '»'], // transform
+  ['« www.example.org/h » texte', 'www.example.org/h »', ' '], // transform
+  ['منبع:www.example.org/i؛ متن', 'www.example.org/i؛', '؛'], // transform
+  ['متن،www.example.org/j، متن', 'www.example.org/j،', '،'], // transform
+  ['“www.example.org/k”، x', 'www.example.org/k”،', '”'], // transform
+  ['[sic https://example.org/l؛ متن', 'https://example.org/l؛', '؛'], // transform
+  ['(https://example.org/m)و متن', 'https://example.org/m)و', 'و'],
+  ['https://example.org/n.متن', 'https://example.org/n.متن', 'م'],
+  ['https://example.org/o"متن', 'https://example.org/o"متن', 'م'],
+  ['«https://www.youm7.com/story/حجب-«روبلوكس»/7545223» x', 'https://www.youm7.com/story/حجب-«روبلوكس»/7545223»', '»'],
+];
+
+const reEscape = (s) => s.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&');
+
+test('non-ASCII punctuation or letters glued to the end of a bare URL fail, even in drafts (GFM puts them in the href)', () => {
+  const body = BROKEN_BARE_URLS.map(([md]) => md).join('\n\n');
+  const published = run(fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', {}, body))));
   assert.equal(published.code, 1, published.out);
-  assert.match(published.out, /error +bare URL https:\/\/example\.org\/a؛ \(body line \d+\) swallows "؛" \(U\+061B\)/);
-  assert.match(published.out, /error +bare URL https:\/\/example\.org\/b» \(body line \d+\) swallows "»"/);
-  assert.match(published.out, /error +bare URL https:\/\/example\.org\/c\)، \(body line \d+\) swallows "،"/);
-  assert.match(published.out, /error +bare URL https:\/\/example\.org\/dمتن \(body line \d+\) swallows "م"/);
+  for (const [md, url, char] of BROKEN_BARE_URLS) {
+    assert.match(published.out, new RegExp(`error +bare URL ${reEscape(url)} \\(body line \\d+\\) swallows "${reEscape(char)}"`), `${md}\n${published.out}`);
+  }
+  assert.equal(published.out.match(/bare URL/g)?.length, BROKEN_BARE_URLS.length, published.out);
+  assert.match(published.out, /swallows "»" \(U\+00BB\) into the link: write <url>/);
+  assert.match(published.out, /swallows "؛" \(U\+061B\) into the link: add a space before it, or write <url>/);
 
   const draft = run(fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', { draft: 'true', draftReason: 'wip' }, 'Voir https://example.org/a؛ ici'))));
   assert.equal(draft.code, 1, draft.out);
   assert.match(draft.out, /error +bare URL https:\/\/example\.org\/a؛/);
-
-  const faq = run(fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', { faq: '[{ q: "Où ?", a: "Voir https://example.org/a؟" }]' }))));
-  assert.equal(faq.code, 1, faq.out);
-  assert.match(faq.out, /error +bare URL https:\/\/example\.org\/a؟ in faq\.0\.a swallows "؟"/);
 });
 
-test('bare URLs followed by ASCII punctuation or a space, links, <url> and non-ASCII paths pass', () => {
-  const body = [
-    'See https://example.org/a. Then https://example.org/b, https://example.org/c; (https://example.org/d) and https://example.org/e ؛ text.',
-    '[x](https://example.org/f)؛ و <https://example.org/g>، و `https://example.org/h؛` و',
-    'https://fa.wikipedia.org/wiki/صفحه متن و https://fr.wikipedia.org/wiki/Télévision et https://www.example.com/روبلوكس-تعود/ ok',
-  ].join('\n\n');
-  const { code, out } = run(fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', {}, body))));
-  assert.equal(code, 0, out);
-  assert.doesNotMatch(out, /bare URL/);
+// Must pass: ASCII punctuation GFM trims, [text](url), <url>, code, and non-ASCII characters inside a path.
+const FINE_BARE_URLS = [
+  'See https://example.org/a. Then https://example.org/b, https://example.org/c; (https://example.org/d) and https://example.org/e ؛ text.',
+  '[x](https://example.org/f)؛ و <https://example.org/g>، و `https://example.org/h؛` و',
+  'https://fa.wikipedia.org/wiki/ویکی‌پدیا',
+  'https://fa.wikipedia.org/wiki/بازی‌های_ویدئویی متن',
+  'https://en.wikipedia.org/wiki/Dunning–Kruger_effect text',
+  'https://fr.wikipedia.org/wiki/L’Express texte',
+  'https://example.com/a·b text',
+  'https://www.youm7.com/story/حجب-«روبلوكس»/7545223 x',
+  'https://fr.wikipedia.org/wiki/Télévision et https://www.example.com/روبلوكس-تعود/ ok',
+];
+
+test('bare URLs that GFM links correctly pass, and FAQ text (plain text in the app) is not checked', () => {
+  const body = FINE_BARE_URLS.join('\n\n');
+  const fine = run(fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', {}, body))));
+  assert.equal(fine.code, 0, fine.out);
+  assert.doesNotMatch(fine.out, /bare URL/);
+
+  const faq = run(fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', { faq: '[{ q: "Où ?", a: "Voir https://example.org/a؟" }]' }))));
+  assert.equal(faq.code, 0, faq.out);
+  assert.doesNotMatch(faq.out, /bare URL/);
 });
 
 test('raw HTML fails in published files; script-capable HTML fails even in drafts', () => {

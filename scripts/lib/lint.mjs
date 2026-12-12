@@ -30,15 +30,42 @@ export function footnotes(body) {
 
 /**
  * GFM turns a bare URL into a link up to the next whitespace, dropping only trailing ASCII
- * punctuation (. , ; ) and so on). Anything else glued to the URL becomes part of the href:
- * "https://example.org/a؛ text" links to ".../a%D8%9B". Returns the first character of a bare
- * URL that is almost certainly the surrounding text, or null: non-ASCII punctuation, symbols and
- * invisible format characters (، ؛ ؟ « » ’ ” … ZWNJ), or a non-Latin letter or digit directly
- * after an ASCII letter or digit (".../aمتن"). Non-ASCII path segments such as
- * ".../wiki/صفحه" or ".../Télévision" pass.
+ * punctuation (. , ; ) and so on). Anything else glued to the end of the URL becomes part of the
+ * href: "https://example.org/a؛ text" links to ".../a%D8%9B".
+ *
+ * Only the end of the URL is looked at, so non-ASCII characters inside a path pass
+ * (".../wiki/ویکی‌پدیا", ".../Dunning–Kruger_effect", ".../حجب-«روبلوكس»/7545223"). Two cases fail:
+ * - the trailing run of punctuation (the ASCII marks GFM trims, any non-ASCII punctuation, symbol,
+ *   invisible format character or space) holds a non-ASCII character: ".../a؛", ".../a)،", ".../a»";
+ * - the URL ends in non-Latin letters glued to an ASCII letter or digit, or to sentence punctuation:
+ *   ".../aمتن", ".../c)و", ".../a.متن". After "/", "-", "_" and the like they are a path segment.
  * @param {string} url the bare URL as written in the Markdown source
+ * @returns {{ char: string, fix: 'space' | 'angle' } | null} the first swallowed character, and
+ *   whether a space before it ('space') or writing <url> ('angle', for closing quotes and brackets
+ *   and no-break spaces, which belong to the text around the URL) is the fix
  */
 export function autolinkSwallowedChar(url) {
-  const m = /(?=[^\x00-\x7F])[\p{P}\p{S}\p{Cf}]|(?<=[A-Za-z0-9])(?=[^\x00-\x7F])(?!\p{Script=Latin})[\p{L}\p{N}]/u.exec(url);
-  return m ? m[0] : null;
+  const tail = TRAIL_RE.exec(url)?.[0] ?? '';
+  let cut = -1;
+  if (/[^\x00-\x7F]/.test(tail)) cut = url.length - tail.length;
+  else if (tail === '') {
+    const letters = GLUED_LETTERS_RE.exec(url);
+    if (letters) {
+      const before = url.slice(0, letters.index);
+      const punct = GLUE_PUNCT_RE.exec(before)?.[0] ?? '';
+      if (punct) cut = before.length - punct.length;
+      else if (/[A-Za-z0-9]$/.test(before)) cut = letters.index;
+    }
+  }
+  if (cut < 0) return null;
+  const char = /[^\x00-\x7F]/u.exec(url.slice(cut))?.[0] ?? url[cut];
+  return { char, fix: /[\p{Pe}\p{Pf}\p{Zs}»›]/u.test(char) ? 'angle' : 'space' };
 }
+
+const NON_ASCII_PUNCT = String.raw`(?![\x00-\x7F])[\p{P}\p{S}\p{Cf}\p{Zs}]`;
+/** Trailing punctuation: the ASCII marks either GFM path trims, plus any non-ASCII mark. */
+const TRAIL_RE = new RegExp(String.raw`(?:[!"&')*,.:;<>?\]_}~]|${NON_ASCII_PUNCT})+$`, 'u');
+/** Non-Latin letters (with marks, digits and ZWNJ) at the end of the URL. */
+const GLUED_LETTERS_RE = /(?:(?![\x00-\x7F])(?!\p{Script=Latin})[\p{L}\p{M}\p{N}\p{Cf}])+$/u;
+/** Sentence punctuation that cannot start a path segment (unlike / - _ = # %). */
+const GLUE_PUNCT_RE = new RegExp(String.raw`(?:[!"'),.:;>?\]}]|${NON_ASCII_PUNCT})+$`, 'u');

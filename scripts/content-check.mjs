@@ -9,8 +9,8 @@
 // - body (articles, pages and authors): forbidden residue (chat.openai.com, REF [^n^], control chars, raw HTML,
 //   WP markup) is an error in published files and a warning in drafts; footnote refs/defs match; internal links
 //   and images resolve; no external images; alt text; duplicate paragraphs; stale translation sourceHash
-//   bare URLs (errors even in drafts) must not have non-ASCII punctuation or a non-Latin letter glued to them
-//   (https://x.org/a؛ text): GFM autolinks swallow it into the href
+//   bare URLs in bodies (errors even in drafts) must not end in non-ASCII punctuation or glued non-Latin letters
+//   (https://x.org/a؛ text): GFM autolinks swallow them into the href
 // - security (errors even in drafts): link schemes other than https:, mailto:, tel:, site paths and #anchors
 //   (no http:, javascript:, data:, protocol-relative //host); images only as /media/... paths; dangerous raw HTML
 //   (script, iframe, object, embed, style, on*= handlers, javascript: URLs). Other raw HTML outside
@@ -438,7 +438,7 @@ function checkMarkdown(file, text, where, report, isBody) {
     const id = normalizeLabel(node.identifier ?? node.label ?? '');
     if (!definitions.has(id)) definitions.set(id, node.url);
   });
-  visit(tree, (node) => {
+  visit(tree, (node, _index, parent) => {
     switch (node.type) {
       case 'heading':
         if (isBody && node.depth === 1) warn(file, 'body contains an H1; the title is the H1, start sections at ##');
@@ -455,7 +455,8 @@ function checkMarkdown(file, text, where, report, isBody) {
       case 'link':
       case 'definition':
         checkLink(file, node.url, report, at(node));
-        if (node.type === 'link') checkBareUrl(file, text, node, at(node));
+        // Only bodies are compiled as Markdown by the app; FAQ, alt text and credits are plain text.
+        if (node.type === 'link' && isBody) checkBareUrl(file, text, node, at(node.position ? node : (parent ?? node)));
         break;
       case 'html':
         checkHtml(file, String(node.value), report, at(node));
@@ -467,19 +468,24 @@ function checkMarkdown(file, text, where, report, isBody) {
 
 /**
  * A bare URL (GFM autolink literal, not [text](url) or <url>) swallows non-ASCII punctuation
- * glued to it into the href (scripts/lib/lint.mjs). An error even in drafts: the link is broken.
+ * glued to its end into the href (scripts/lib/lint.mjs). An error even in drafts: the link is broken.
+ * Links GFM finds inside text nodes (www. after «, a URL after an unbalanced [) have no position:
+ * their text child is the URL as written.
  * @param {string} file @param {string} text @param {any} node @param {string} where
  */
 function checkBareUrl(file, text, node, where) {
   const { start, end } = node.position ?? {};
-  if (start?.offset === undefined || end?.offset === undefined) return;
-  const source = text.slice(start.offset, end.offset);
-  if (source.startsWith('[') || source.startsWith('<')) return;
-  const char = autolinkSwallowedChar(source);
-  if (char === null) return;
-  const code = `U+${char.codePointAt(0)?.toString(16).toUpperCase().padStart(4, '0')}`;
+  let source;
+  if (start?.offset !== undefined && end?.offset !== undefined) {
+    source = text.slice(start.offset, end.offset);
+    if (source.startsWith('[') || source.startsWith('<')) return;
+  } else source = node.children?.[0]?.type === 'text' ? String(node.children[0].value) : String(node.url);
+  const found = autolinkSwallowedChar(source);
+  if (found === null) return;
+  const code = `U+${found.char.codePointAt(0)?.toString(16).toUpperCase().padStart(4, '0')}`;
   const shown = source.length > 80 ? `${source.slice(0, 40)}…${source.slice(-40)}` : source;
-  error(file, `bare URL ${shown}${where} swallows "${char}" (${code}) into the link: add a space before it or write <url>`);
+  const fix = found.fix === 'angle' ? 'write <url>, e.g. «<https://…>»' : 'add a space before it, or write <url>';
+  error(file, `bare URL ${shown}${where} swallows "${found.char}" (${code}) into the link: ${fix}`);
 }
 
 /** Normalize a link/image reference label the way CommonMark matches them (case-fold, collapse whitespace). */
