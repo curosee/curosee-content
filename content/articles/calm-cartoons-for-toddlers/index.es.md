@@ -36,7 +36,7 @@ Para hacerte una idea: en el estudio que se cita más abajo, la película rápid
 3. **Observa a tu hijo durante los diez minutos siguientes.** Si después juega tranquilo o charla contigo, quédate con ese programa. Si vuelven las carreras por la casa, prueba el siguiente más lento.
 4. **Apunta lo que ves.** Una línea en la nevera: el programa y lo que pasó después. Al cabo de una semana, compara las líneas.
 
-Nuestro [recomendador de contenidos](/tools/content-recommender) sugiere programas, juegos y libros según la edad y los intereses. Pasa también por la cuenta todo lo que te sugiera. Para los anuncios, la reproducción automática y el resto de la calidad de un vídeo, usa la [revisión de 60 segundos](/articles/choose-good-videos-for-kids).
+Nuestra herramienta [Apps, juegos y series según la edad](/tools/content-recommender) sugiere programas, juegos y libros según la edad y los intereses. Pasa también por la cuenta todo lo que te sugiera. Para los anuncios, la reproducción automática y el resto de la calidad de un vídeo, usa la [revisión de 60 segundos](/articles/choose-good-videos-for-kids).
 
 ## Por qué los cortes y la fantasía
 
@@ -44,7 +44,7 @@ En un estudio británico, 70 niños de 2 a 4 años y medio vieron la misma pelí
 
 En tres estudios estadounidenses con 300 niños de 4 y 6 años, los niños rindieron peor en tareas de autocontrol y planificación tras 10 a 20 minutos de un programa rápido y fantástico que tras uno lento y realista, o tras jugar. Un programa educativo rápido y fantástico tuvo el mismo efecto. En el tercer estudio, la fantasía pesó más que el ritmo: solo los programas fantásticos bajaron las puntuaciones, fueran rápidos o lentos.[^3] Por eso la cuenta incluye los hechos imposibles.
 
-Fueron estudios cortos, en un laboratorio o en una escuela infantil, y midieron lo que pasaba minutos después, no a lo largo de meses o años. El grupo de expertos británico califica las pruebas de limitadas y sus consejos de precaución.[^1] Las pautas del Gobierno británico (2026) aconsejan «contenidos de ritmo lento y previsibles», con historias sencillas, menos cambios de escena y personajes que hablan despacio.[^4] Un programa más lento no cuesta nada, así que nosotros lo elegiríamos igualmente.
+Fueron estudios cortos, en un laboratorio o en una escuela infantil, y midieron lo que pasaba minutos después, no a lo largo de meses o años. El grupo de expertos británico califica las pruebas de limitadas y sus consejos de precaución.[^1] Las pautas del Gobierno británico (2026) aconsejan contenidos de ritmo lento y previsibles, con historias sencillas, menos cambios de escena y personajes que hablan despacio.[^4] Un programa más lento no cuesta nada, así que nosotros lo elegiríamos igualmente.
 
 ## Cuando no funciona
 

@@ -99,6 +99,8 @@ Checked the diff (ab503c2): the three optional fixes applied as written (« Celu
 
 - Optional note applied: «آرام‌ترین برنامهٔ دنیا» است. The diff touches nothing else. None.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: translated UK guidance quote as reported speech; tool link text "Apps, juegos y series según la edad".
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
