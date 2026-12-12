@@ -59,7 +59,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   how-many-hours-of-video-games:
-    locales: [fr, es, ar, fa]
+    locales: [fr, es, fa]
     reason: due 2026-12-25
   iphone-screen-time-for-kids:
     locales: [fa]
@@ -71,19 +71,19 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   is-roblox-safe:
-    locales: [fr, ar, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   is-snapchat-safe:
-    locales: [fr, es, ar, fa]
+    locales: [fr, es, fa]
     reason: due 2026-12-25
   kids-bypassing-screen-limits:
-    locales: [fr, ar, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   my-parents-are-always-on-phones:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   parental-controls-android-and-iphone:
-    locales: [fr, ar, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   partner-always-on-phone:
     locales: [fr, es, ar, fa]
@@ -155,7 +155,7 @@ articles:
     locales: [es, ar, fa]
     reason: due 2026-12-25
   youtube-kids-or-youtube:
-    locales: [fr, es, ar, fa]
+    locales: [fr, es, fa]
     reason: due 2026-12-25
   youtube-shorts-and-reels:
     locales: [fr, es, ar, fa]

@@ -66,12 +66,26 @@ Left out, because not confirmed this week: the exact menu path and default of "W
 - Safety/quality, round 3 (safety-bh): checked the added sentence: "If they mention hurting themselves or not wanting to be alive, get help today and stay with them (below)." Help-wording words, today, points to When to get help, which has the sentence. 848 words accepted by the advisor. Pass.
 - Second safety, round 2 (safety2-d, 2026-12-11): Pass. I re-read the whole article after fe8fbb1. The self-harm step now follows "Ask how they are coping", word for word, and nothing else changed. No SAFETY sentence.
 
+### Language ar (language-ar-5, round 1)
+
+1. Tool name. "ثم اكتبوا اتفاق Snapchat في [الخطة الإعلامية العائلية](/tools/media-plan)." The tool's title on the site is «خطة الإعلام العائلية» (as in phones-out-of-the-bedroom). Correction: "ثم اكتبوا اتفاق Snapchat في [خطة الإعلام العائلية](/tools/media-plan)."
+
+Checked and fine: the sexual-image paragraph keeps the order (stay with your child first, "هذا ليس ذنبك", how they are coping, help today if they mention hurting themselves, then don't screenshot/copy/forward/show the school, keep the chat, write down usernames, dates and threats, don't pay or send, "وتوجّهوا إلى الشرطة أو جهة لحماية الطفل"). The third help paragraph sends the parent to the police or child protection and keeps "don't reply or confront, even if you know who it is". An adult the child must be kept safe from stays off the location list. Facts: 13, 13 to 17, 18, 11 December 2026, 72 hours, November 2026, UK only, Ofcom, 20 minutes, 12 and up; footnotes 1 to 6 unchanged; «بداية الحديث» is the card set's ar title. Both help-wording sentences word for word. sourceHash 5e634c27573cb703; title 51 characters.
+
+**Translator (translator-ar-6), round 1:** the tool name is fixed as written («خطة الإعلام العائلية»).
+
+### Language ar (language-ar-5, round 2)
+
+None. Fixed (518873d): the media-plan link now reads «خطة الإعلام العائلية». Nothing else changed in the diff.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By         | Date       |
-| ------------------ | ------- | ---------------- | ---------- | ---------- |
-| Writer             |         |                  | writer-4h  | 2026-12-11 |
-| Sources            | pass    | cf412c81baf69a9c | sources-bh | 2026-12-11 |
-| Quality and safety | pass    | cf412c81baf69a9c | safety-bh  | 2026-12-11 |
-| Second safety      | pass    | cf412c81baf69a9c | safety2-d  | 2026-12-11 |
-| Advisor            | pass    | cf412c81baf69a9c | advisor    | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             |         |                  | writer-4h       | 2026-12-11 |
+| Sources            | pass    | cf412c81baf69a9c | sources-bh      | 2026-12-11 |
+| Quality and safety | pass    | cf412c81baf69a9c | safety-bh       | 2026-12-11 |
+| Second safety      | pass    | cf412c81baf69a9c | safety2-d       | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
+| Language ar        | pass    | a72f4bd108e0e729 | language-ar-5   | 2026-12-11 |
+| Advisor            | pass    | cf412c81baf69a9c | advisor         | 2026-12-11 |

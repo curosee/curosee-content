@@ -79,6 +79,23 @@ Optional, not blocking (the first is worth taking):
 
 Pass. Diff since round 1: «con discreción», and «habla con tu hijo» in the three table rows. The friend row is no longer ambiguous. Nothing else changed.
 
+### Language ar (language-ar-5, round 1)
+
+None.
+
+Checked: the worrying-answer paragraph is complete (stay with your child, not their fault, how they are coping, never punish for telling, keep messages and account, delete nothing, don't pay/send/contact, don't open/screenshot/copy/forward/show a sexual picture, the school included, write down names, dates and threats, "واسألوا الشرطة أو جهة لحماية الطفل", another trusted adult or a helpline). Both help-wording sentences word for word. Facts: May 2026, 39%, 2,299, 11 to 17, one in ten, 14%, 1234, 13 to 18, 45 minutes, 8 to 14, under 3; footnotes 1 to 4 and every link target unchanged. Course title «عائلات ذكية في استخدام الشاشات»; pocket card «حدود بهدوء» is the card set's own ar title. sourceHash 2c8ad18d30e22737; title 53 characters; Arabic punctuation, Western digits.
+
+Optional, not blocking:
+
+- Intro, "وغدًا، اسألوه عمّا كان يحاول الوصول إليه": after the 7-year-old and the sibling, "ـه" is unclear. Write "وغدًا، اسألوا ابن الثانية عشرة عمّا كان يحاول الوصول إليه".
+- Table, row 3, "في متصفح لا يشمله الفلتر": the source says "your filter". Write "في متصفح لا يشمله فلتركم".
+
+**Translator (translator-ar-6), round 1:** both optional notes applied as written.
+
+### Language ar (language-ar-5, round 2)
+
+None. Fixed (3d38ca0): both optional notes applied as given («اسألوا ابن الثانية عشرة», «فلتركم»). Nothing else changed in the diff.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -88,4 +105,6 @@ Pass. Diff since round 1: «con discreción», and «habla con tu hijo» in the 
 | Quality and safety | pass    | 64cf7a5fd287faf5 | safety-df       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-6 | 2026-12-11 |
 | Language es        | pass    | 2a7f5742d19908bb | language-es-6   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
+| Language ar        | pass    | 5fe9a9532ec50962 | language-ar-5   | 2026-12-11 |
 | Advisor            | pass    | 64cf7a5fd287faf5 | advisor         | 2026-12-11 |

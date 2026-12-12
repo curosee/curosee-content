@@ -83,6 +83,24 @@ Optional, not blocking:
 
 Pass. Diff since round 1: step 3 now reads «Si hay una imagen sexual, real o hecha con IA, nunca le hagas captura de pantalla, ni la copies, la reenvíes o se la enseñes al colegio, ni siquiera para denunciarla.» It still names screenshot, copy, forward, school and "even to report it", with the same strength. The rest of the step is unchanged.
 
+### Language ar (language-ar-5, round 1)
+
+1. Tool name. "اتفقوا على متى وأين يلعب طفلكم Roblox في [الخطة الإعلامية العائلية](/tools/media-plan)،" The tool's title on the site is «خطة الإعلام العائلية» (as in phones-out-of-the-bedroom). Correction: "اتفقوا على متى وأين يلعب طفلكم Roblox في [خطة الإعلام العائلية](/tools/media-plan)،"
+
+Checked and fine: nothing added to the source. The glosses after Roblox's labels (Minimal (أدنى)، Mild (خفيف)، Moderate (متوسط)، Restricted (مقيّد، 18+)، Trusted Friends) only translate the label. Safety steps 1 to 4 complete: delete nothing; never screenshot, copy, send or show the school a sexual picture, real or AI-made, even to report it; "واسألوا الشرطة أو جهة لحماية الطفل عمّا يجب فعله"; if it may be someone you know, don't confront, "توجّهوا إلى الشرطة أو جهة لحماية الطفل أولًا"; threatened: stay with them, how they are coping, don't pay or send more. Help wording word for word; the direct question «هل تفكّر في قتل نفسك؟» names dying (language-ar-4's ruling in taking-away-phone-as-punishment has not landed, so it is accepted). Oklahoma "allegations, not a court's findings" kept. Facts: 2022, PEGI 7, June 2026, every table cell and age, 11 December 2026, May 2026, as young as 5, 24 hours, 30 minutes, 5 to 10, under 3; footnotes 1 to 5 and link targets unchanged; the content-recommender link uses the tool's title. sourceHash ffffc24f0805d067; title 55 characters.
+
+Optional, not blocking:
+
+- Table, Roblox Select, "ومطفأة إن كان العمر مكتوبًا فقط": write "ومطفأة إن اكتُفي بكتابة العمر".
+- The promise, "أو أن تدردشا في مكان آخر، أو أن تلتقيا": the dual reads oddly to a child. Write "أو أن تدردش معه في مكان آخر، أو أن تلتقي به".
+- Activity title "عالم الكرتون" can read as "cartoon world". Write "عالم من الورق المقوّى".
+
+**Translator (translator-ar-6), round 1:** the tool name is fixed as written («خطة الإعلام العائلية»), and all three optional notes are applied as written.
+
+### Language ar (language-ar-5, round 2)
+
+None. Fixed (da14b7d): the media-plan link now reads «خطة الإعلام العائلية»; the three optional notes applied as given. The direct question «هل تفكّر في قتل نفسك؟» is the ar ruling, unchanged. Nothing else changed in the diff.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -93,4 +111,6 @@ Pass. Diff since round 1: step 3 now reads «Si hay una imagen sexual, real o he
 | Second safety      | pass    | 250f3b4828627e5e | safety2-a       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-6 | 2026-12-11 |
 | Language es        | pass    | 89d99a3bcf5c2a25 | language-es-6   | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
+| Language ar        | pass    | 4ba656d7acee8326 | language-ar-5   | 2026-12-11 |
 | Advisor            | pass    | 250f3b4828627e5e | advisor         | 2026-12-11 |

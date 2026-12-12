@@ -77,6 +77,23 @@ Quality and safety, round 2 (safety-df, 2026-12-11). Pass. I re-checked the chan
 - Translator es, polish (2026-12-11): applied the language checker's two optional suggestions: activity step 3 "Después, al revés."; "Tiempo de uso" (small u) in the table, step 3 and the gloss of [^4].
 - Language es, polish re-check (language-es-2, 2026-12-11): Pass, on es Text c96fde23e7a9b0bf. Checked only the polish edits against the English: "Tiempo de uso" (Apple's Spain name) is now consistent in the table, step 3 and [^4]; "Después, al revés." renders "Swap."; the passcode steps, link and safety line are unchanged.
 
+### Language ar (language-ar-5, round 1)
+
+1. Tool name. "في [الخطة الإعلامية العائلية](/tools/media-plan)." The tool's title on the site is «خطة الإعلام العائلية» (as in phones-out-of-the-bedroom). Correction: "في [خطة الإعلام العائلية](/tools/media-plan)."
+
+Checked and fine: the domestic-abuse line ("هل تخافون من أحد في المجموعة؟ توقّفوا، واسألوا أولًا جهة متخصّصة في العنف الأسري", Find A Helpline by country); "we won't guess" kept; the torch never into anyone's eyes, an adult outside. Facts: 11 December 2026, Android 17, iOS 16, version 27, 30 minutes, 8 to 15; all four table rows; footnotes 1 to 10 and link targets unchanged. English menu labels with Arabic glosses are fine. sourceHash 2ed601b4c04a0e42; title 59 characters, seo.title translated.
+
+Optional, not blocking:
+
+- Step 3, "**اقفلوها.**": the object is unclear and "أقفل" is the usual form. Write "**أقفلوا الإعدادات.**".
+- Step 2, "الجدّ أو الجدّة الذي اختار الـiPhone": write "الجدّ أو الجدّة الذي اختار هاتف iPhone" (no article fused to a Latin name).
+
+**Translator (translator-ar-6), round 1:** the tool name is fixed as written («خطة الإعلام العائلية»), and both optional notes are applied as written.
+
+### Language ar (language-ar-5, round 2)
+
+None. Fixed (94455ef): the media-plan link now reads «خطة الإعلام العائلية»; the optional «أقفلوا الإعدادات» and «هاتف iPhone» applied. Nothing else changed in the diff.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -86,4 +103,6 @@ Quality and safety, round 2 (safety-df, 2026-12-11). Pass. I re-checked the chan
 | Quality and safety | pass    | 534bdd0001edacbf | safety-df         | 2026-12-11 |
 | Translator es      | written |                  | translator-polish | 2026-12-11 |
 | Language es        | pass    | c96fde23e7a9b0bf | language-es-2     | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-6   | 2026-12-11 |
+| Language ar        | pass    | 8227da75b5afd362 | language-ar-5     | 2026-12-11 |
 | Advisor            | pass    | 534bdd0001edacbf | advisor           | 2026-12-11 |
