@@ -29,7 +29,7 @@ draft: false
 | Find Friends (البحث عن الأصدقاء، وكان اسمها Quick Add) | تقترح أشخاصًا لإضافتهم | الإعدادات، ثم "Who Can See Me In Find Friends" (من يستطيع رؤيتي في البحث عن الأصدقاء): أطفئوها (قد يستغرق ذلك 72 ساعة)[^2] | "أضف أشخاصًا التقيت بهم في الحياة الحقيقية." |
 | الرسائل التي تختفي | تختفي الصور (Snaps) بعد مشاهدتها | لا إعداد: يستطيع أي شخص أن يلتقط صورة للشاشة، أو أن يصوّرها بهاتف آخر[^3] | "ما إن ترسل صورة، حتى تخرج من يدك." |
 | Streaks (السلاسل) | تعدّ الأيام المتتالية التي يرسل فيها كلاكما صورة أو فيديو Snap[^4] | لا إعداد | "انتهاء السلسلة لا يعني انتهاء الصداقة." |
-| My AI | روبوت محادثة يقول Snapchat إن إجاباته قد تكون "متحيّزة أو غير صحيحة أو ضارّة أو مضلّلة"[^5] | يستطيع أحد الوالدين إطفاءه في Family Center (مركز العائلة)[^1] | "يتكلّم كأنه صديق. لكنه ليس إنسانًا." |
+| My AI | روبوت محادثة يقول Snapchat إن إجاباته قد تكون "متحيّزة أو غير صحيحة أو ضارّة أو مضلّلة" (ترجمتنا)[^5] | يستطيع أحد الوالدين إطفاءه في Family Center (مركز العائلة)[^1] | "يتكلّم كأنه صديق. لكنه ليس إنسانًا." |
 
 منذ نوفمبر 2026، صارت اقتراحات الأصدقاء مطفأة افتراضيًا لمن هم دون 18 عامًا في المملكة المتحدة فقط، بعد ضغط من الجهة التنظيمية Ofcom.[^6] وفي غيرها، تغيّرون الإعداد بأيديكم. وإن قال طفلكم لـMy AI إنه يشعر بالإحباط، فهذه لحظة تحتاج إلى إنسان. وعن السلاسل والضغط للحفاظ عليها: [المراهقون والخوف من فوات الأشياء](/articles/help-teens-with-fomo).
 
@@ -63,9 +63,9 @@ draft: false
 
 هذا المقال معلومات عامة وليس نصيحة طبية. إن كنتم قلقين على طفلكم، تحدّثوا إلى طبيبكم أو إلى مختصّ مؤهّل.
 
-[^1]: Snap Inc. Privacy and safety for teens (no date; opened 11 December 2026). https://values.snap.com/privacy/teens?lang=en-GB
-[^2]: Snapchat Support. How do I change my privacy settings on Snapchat? and What happened to Quick Add? (opened 11 December 2026). https://help.snapchat.com/hc/en-us/articles/7012343074580-How-do-I-change-my-privacy-settings-on-Snapchat, https://help.snapchat.com/hc/en-us/articles/34691800487316-What-happened-to-Quick-Add
-[^3]: Snapchat Support. When does Snapchat delete Snaps and Chats? (opened 11 December 2026). https://help.snapchat.com/hc/en-us/articles/7012334940948-When-does-Snapchat-delete-Snaps-and-Chats
-[^4]: Snapchat Support. What are Snapstreaks? (opened 11 December 2026). https://help.snapchat.com/hc/en-us/articles/7012394193684-What-are-Snapstreaks
-[^5]: Snapchat Support. What is My AI on Snapchat, and how do I use it? (opened 11 December 2026). https://help.snapchat.com/hc/en-us/articles/13266788358932-What-is-My-AI-on-Snapchat-and-how-do-I-use-it
-[^6]: Khaleej Times (10 November 2026). Snapchat switches off friend suggestions for UK children amid online grooming fears. https://www.khaleejtimes.com/snapchat-switches-off-friend-suggestions-for-uk-children-amid-online-grooming-fears
+[^1]: Snap Inc. Privacy and safety for teens (بلا تاريخ؛ اطّلعنا عليه في 11 ديسمبر 2026). https://values.snap.com/privacy/teens?lang=en-GB
+[^2]: Snapchat Support. How do I change my privacy settings on Snapchat? و What happened to Quick Add? (اطّلعنا عليه في 11 ديسمبر 2026). https://help.snapchat.com/hc/en-us/articles/7012343074580-How-do-I-change-my-privacy-settings-on-Snapchat, https://help.snapchat.com/hc/en-us/articles/34691800487316-What-happened-to-Quick-Add
+[^3]: Snapchat Support. When does Snapchat delete Snaps and Chats? (اطّلعنا عليه في 11 ديسمبر 2026). https://help.snapchat.com/hc/en-us/articles/7012334940948-When-does-Snapchat-delete-Snaps-and-Chats
+[^4]: Snapchat Support. What are Snapstreaks? (اطّلعنا عليه في 11 ديسمبر 2026). https://help.snapchat.com/hc/en-us/articles/7012394193684-What-are-Snapstreaks
+[^5]: Snapchat Support. What is My AI on Snapchat, and how do I use it? (اطّلعنا عليه في 11 ديسمبر 2026). https://help.snapchat.com/hc/en-us/articles/13266788358932-What-is-My-AI-on-Snapchat-and-how-do-I-use-it
+[^6]: Khaleej Times (10 نوفمبر 2026). Snapchat switches off friend suggestions for UK children amid online grooming fears. https://www.khaleejtimes.com/snapchat-switches-off-friend-suggestions-for-uk-children-amid-online-grooming-fears

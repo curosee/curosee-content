@@ -119,6 +119,7 @@ Compared with `index.en.md`, and Snapchat's names with its Spanish help pages an
 ### Language fa (language-fa-7, round 2)
 
 - None. Fixed as written: six footnotes now Persian («بدون تاریخ»، «خوانده‌شده در ۱۱ دسامبر ۲۰۲۶»، «۱۰ نوامبر ۲۰۲۶»), description 155 characters with «چه کسی می‌تواند اضافه‌اش کند», «اینکه کجا هستی، فقط به ما در خانه مربوط است.». Optional notes applied: «استریک‌ها», «اگر به من بگویی، برنامه را از تو نمی‌گیرم.» (still the no-loss promise). Latin share 4.5%. Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: Snapchat quote marked (ترجمتنا); footnotes: dates, access notes and glosses in Arabic.
 
 ## Verdicts
 
