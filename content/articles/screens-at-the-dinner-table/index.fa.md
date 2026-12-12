@@ -71,7 +71,7 @@ legacy:
 
 سهم‌های کوچک بکشید که دست‌کم یک غذای محبوب فرزندتان در آن باشد. بگذارید کمک کند، مثلاً سفره را بچیند یا آب بریزد. برای تمام کردن بشقاب فشار نیاورید. اگر غذاهای خیلی محدودی می‌خورد یا وزن کم می‌کند، پیش از هر تغییری بخش «چه زمانی کمک بگیریم» را بخوانید.
 
-## با نوجوانان و برنامه‌های شلوغ با نوجوانان و برنامه‌های شلوغ چطور دور هم غذا بخوریم؟
+## با نوجوانان و برنامه‌های شلوغ چطور دور هم غذا بخوریم؟
 
 نوجوانان اغلب کلاس، تکلیف و دوست دارند و والدین ممکن است دیر یا شیفتی کار کنند. انعطاف می‌تواند بیشتر از قانون‌های سخت‌گیرانه کمک کند.
 
@@ -84,7 +84,7 @@ legacy:
 
 بله. در فراتحلیل ۲۰۱۸، نوع وعده (صبحانه، ناهار یا شام) پیوند میان غذای خانوادگی با مصرف غذاهای سالم، مصرف غذاهای ناسالم و وزن را تغییر نمی‌داد.[^2] اگر شب‌ها سخت است، یک صبحانهٔ ۱۰ دقیقه‌ای با هم و بدون صفحه‌نمایش شروع عالی است.
 
-برای اینکه غذای بدون صفحه‌نمایش را در قانون‌های خانواده بنویسید، [ابزار برنامهٔ رسانه‌ای](/tools/media-plan) را امتحان کنید.
+برای اینکه غذای بدون صفحه‌نمایش را در قانون‌های خانواده بنویسید، [ابزار برنامهٔ رسانه‌ای خانواده](/tools/media-plan) را امتحان کنید.
 
 ## چه زمانی کمک بگیریم
 
@@ -105,14 +105,14 @@ legacy:
 
 **زمان:** ۱۵ دقیقه. **سن:** از ۴ سالگی به بالا. **وسایل لازم:** هیچ، فقط یک وعدهٔ غذایی با هم.
 
-برای ایده‌های بیشتر برای با هم بودن، [کارت‌های فعالیت خانوادگی](/printables/activity-cards-together) ما را چاپ کنید.
+برای ایده‌های بیشتر برای با هم بودن، [کارت‌های فعالیت بدون صفحه‌نمایش «همه با هم»](/printables/activity-cards-together) ما را چاپ کنید.
 
 ## منابع
 
-[^1]: Avery A, Anderson C, McCullough F (2017). Associations between children's diet quality and watching television during meal or snack consumption: a systematic review. Maternal & Child Nutrition, 13(4). https://doi.org/10.1111/mcn.12428
+[^1]: Avery A, Anderson C, McCullough F (۲۰۱۷). Associations between children's diet quality and watching television during meal or snack consumption: a systematic review. Maternal & Child Nutrition, 13(4). https://doi.org/10.1111/mcn.12428
 
-[^2]: Dallacker M, Hertwig R, Mata J (2018). The frequency of family meals and nutritional health in children: a meta-analysis. Obesity Reviews, 19(5). https://doi.org/10.1111/obr.12659
+[^2]: Dallacker M, Hertwig R, Mata J (۲۰۱۸). The frequency of family meals and nutritional health in children: a meta-analysis. Obesity Reviews, 19(5). https://doi.org/10.1111/obr.12659
 
-[^3]: Robinson E, Aveyard P, Daley A, et al. (2013). Eating attentively: a systematic review and meta-analysis of the effect of food intake memory and awareness on eating. The American Journal of Clinical Nutrition, 97(4). https://doi.org/10.3945/ajcn.112.045245
+[^3]: Robinson E, Aveyard P, Daley A, et al. (۲۰۱۳). Eating attentively: a systematic review and meta-analysis of the effect of food intake memory and awareness on eating. The American Journal of Clinical Nutrition, 97(4). https://doi.org/10.3945/ajcn.112.045245
 
-[^4]: American Academy of Pediatrics (2026). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
+[^4]: American Academy of Pediatrics (۲۰۲۶). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
