@@ -104,6 +104,13 @@ Optional:
 - «**Se saca una tarjeta y se puede cambiar una vez**, y a jugar.» The meaning is right ("one pick, one swap"), but it reads as a rule from a manual. Closer to the source's short slogan: «**Una tarjeta, un cambio**, y a jugar.»
 - «Los papelitos y las tarjetas pequeñas pueden atragantarle» → «pueden hacer que se atragante» (avoids the leísmo for readers in Latin America).
 
+### Language fa (language-fa-12, round 1)
+
+- None blocking. Safety matches: the second set "with a grown-up" (stove, knife, scissors for a young child, string, water, food, going outside, hide and seek and why), "alone" means you are in the next room, under 3s: the jar up high, choking, plastic or a box rather than glass. The Royal Children's Hospital line is given as reported speech without quotation marks, so no translated quote is passed off as theirs. Studies: 36 toddlers, 4 vs 16 toys; 70 six-year-olds; "a hint, not proof" and "a link found once, not a trial" are kept. Deck and activity names match («همه با هم»، «لازم دارید»، «حیوان‌های کاغذی»، «پختن غذای خانوادگی»). sourceHash e132dc6ce62ca08a, status machine, title 59 characters.
+- Swaps, accepted: jar → «قوطی» (a tin or box, which keeps the advice "safer than glass"); Saturday → «جمعه» (the Iranian weekend, scene detail); "make a den" → «با پتو کلبه بساز» (how a den is made, no new fact).
+- Optional: «قوطی جای بلند می‌رود» → «قوطی را جایی بلند بگذارید».
+- Optional: "played longer with each toy" → «با هر کدام مدت طولانی‌تری … بازی کردند» (now «بیشتر», which can read as "more often").
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -117,4 +124,6 @@ Optional:
 | Language ar        | pass    | 1094b26766ebeedd | language-ar-9    | 2026-12-11 |
 | Translator es      | written |                  | translator-es-11 | 2026-12-11 |
 | Language es        | pass    | 700fbd6f4841019f | language-es-11   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
+| Language fa        | pass    | a7755a8c434b4054 | language-fa-12   | 2026-12-11 |
 | Advisor            | pass    | 141366ac0280f570 | advisor          | 2026-12-11 |

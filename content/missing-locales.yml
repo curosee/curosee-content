@@ -1,21 +1,3 @@
 # Translations known to be missing. content:check fails when a locale file is missing and not listed here.
 # Format: <collection>: { <key>: { locales: [<locale>, ...], reason: <why> } }
-articles:
-  boredom-jar-ideas:
-    locales: [fa]
-    reason: due 2026-12-25
-  do-school-phone-bans-help:
-    locales: [fa]
-    reason: due 2026-12-25
-  family-digital-detox-plan:
-    locales: [fa]
-    reason: due 2027-01-01
-  games-to-play-with-nothing:
-    locales: [fa]
-    reason: due 2026-12-25
-  ramadan-with-fewer-screens:
-    locales: [fa]
-    reason: due 2027-01-01
-  ten-days-without-screens:
-    locales: [fa]
-    reason: due 2026-12-25
+articles: {}

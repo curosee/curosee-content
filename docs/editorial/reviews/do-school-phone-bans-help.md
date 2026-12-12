@@ -108,6 +108,16 @@ Checked. United States row: « Effet sur les résultats aux tests proche de zér
 
 Optional: the description drops "depends on the study": « Le portable interdit à l'école, c'est moins de téléphone en journée. Pour les notes et le bien-être, ça dépend de l'étude : Norvège, Pays-Bas, Angleterre, États-Unis. » (156).
 
+### Language fa (language-fa-12, round 1)
+
+- None blocking. Safety and facts match: the Norway, Netherlands (317 schools; ۷۴٫۹٪، ۵۸٫۷٪، ۲۷٫۷٪), England (۱٬۲۲۷ pupils, 30 schools, 20/10, 40 and 30 minutes) and US rows, the review row, all five footnotes and the four links. The US limits cell now says the ban's effect on test scores was near zero («اثر ممنوعیت بر نمرهٔ آزمون‌ها به‌طور میانگین نزدیک به صفر بود»). "Don't ask your child to keep a phone hidden against the rules" and the emergency and medical-exception sentences are complete. Course name «عامل تغییر باش» as in course-names.md. sourceHash f5fa87a9d6f2554c, status machine, title 37 characters.
+- Swap, accepted: "from January" → «از ترم بعد». It is the scene's invented letter, not a fact; it fits the Iranian school year (January is mid-year there) and the later "rough first term". No advice changes.
+- Optional: "the pattern is fairly clear" → «الگو نسبتاً روشن است» (now «تا حد زیادی روشن», a little stronger than the source).
+- Optional: "A modest positive effect" → «اثری مثبت اما اندک» (now «مثبت و متوسط»; «متوسط» can read as "moderate" in a research sentence).
+- Optional: "Grades moved little" → «نمره‌ها تغییر چندانی نکردند» (now «نمره‌ها کمی تغییر کردند»).
+- Optional: England limits "so no cause" → «پس علت را نشان نمی‌دهد» (now «پس نشانی از علت نیست»).
+- Optional: "Its first module is free." → «ماژول اول آن رایگان است», as the course page says («ماژول»), instead of «بخش اول».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -121,4 +131,6 @@ Optional: the description drops "depends on the study": « Le portable interdit 
 | Language es        | pass    | 984c55e7a91edcb4 | language-es-10   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
 | Language fr        | pass    | aaf8c5584871843a | language-fr-10   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
+| Language fa        | pass    | 2310c6849f838bb4 | language-fa-12   | 2026-12-11 |
 | Advisor            | pass    | f2e80061ce50d06a | advisor          | 2026-12-11 |

@@ -99,6 +99,10 @@ None.
 - Optional: «وبعد شاشتين، تحت "أوقات بلا شاشات"» reads oddly in an article about screens; the tool says «الخطوة»: «وبعد خطوتين، تحت "أوقات بلا شاشات"».
 - Optional: «[لعبة ورق](/printables/activities/learn-a-card-game)»: the card's title is «تعلّم لعبة ورق»; the English cell also shortens it, so either is fine.
 
+### Language fa (language-fa-12, round 1)
+
+- None. The help section matches docs/editorial/help-wording.md word for word (both sentences), and the sextortion paragraph keeps every "don't": reply, pay, send, confront, delete, open, screenshot, copy, forward, show the school; names, dates and threats; helpline or police today. The panic item, the doctor sentence and "let them keep the phone" are there. Denmark: 89 families, about nine, two weeks, three hours a week, the caveats. UI labels («زمان بدون گوشی»، «زمان‌های بدون صفحه»، «بازی یا ساختن چیزی بدون صفحه‌نمایش») and the seven activity titles match messages/fa.json and content/activities. The heading «## چه زمانی کمک بگیریم» gives the id `چه-زمانی-کمک-بگیریم`, which this article and ten-days-without-screens link to. sourceHash 2921825be00aac49, status machine, title 50 characters.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -112,4 +116,6 @@ None.
 | Language fr        | pass    | 14a059f1e2f8c76c | language-fr-10   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
 | Language ar        | pass    | f26d9b8dd60241b8 | language-ar-9    | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
+| Language fa        | pass    | d59464647af6999b | language-fa-12   | 2026-12-11 |
 | Advisor            | pass    | 6e19dbf5f4733bb6 | advisor          | 2026-12-11 |

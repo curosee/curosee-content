@@ -118,6 +118,14 @@ None.
 - Checked: the link `/articles/family-digital-detox-plan#متى-تطلبون-المساعدة` matches the github-slugger id of the heading «## متى تطلبون المساعدة» in the ar target (one heading of that name). Tool labels match messages/ar.json (ابدؤوا تحديًا، قاعدتنا الخاصة، كم يومًا؟، مدة أخرى، ما اتفقنا عليه); "أسبوعنا بلا شاشات" is the printable's title. Every number, link and footnote is there; title 48, description 145.
 - Optional: «واحسبوا الأيام التي صمدتم فيها، لا الزلّات» (first paragraph) could follow the description, «الأيام التي صمد فيها طفلكم», but "you" also fits, since the family joins in.
 
+### Language fa (language-fa-12, round 1)
+
+- None blocking. Facts match: since 2018, 682 pupils, 8½ years, ۷۲٪ / ۴۱٪ / ۶۱٪, ten days, the 7-day chart printed twice, the tool steps. UI labels match messages/fa.json («شروع یک چالش»، «قانون خودمان»، «چند روز؟»، «مدت دیگر»، «چیزی که توافق کردیم»، «چالش استراحت از صفحه برای خانواده»، «هفتهٔ بدون صفحه‌نمایش ما»، «پیدا کردن فعالیت بدون صفحه‌نمایش»). The panic item is complete: give the phone back tonight, sit with them, someone may be waiting or frightening them, not in trouble, then the help link. «توی دردسر نیفتاده است» follows the fa wording already used for "not in trouble" across the site. The anchor `#چه-زمانی-کمک-بگیریم` matches the heading «## چه زمانی کمک بگیریم» in family-digital-detox-plan. sourceHash 348bd767580e4b20, status machine, title 56 characters.
+- The 10-year-old, checked in the source PDF (La Santé en action 474, p. 34): « Parfois, je ne savais pas quoi faire », explique un autre, âgé de 10 ans, right after « un garçon de 7 ans ». So «یک پسر ۱۰ ساله … گاهی نمی‌دانست چه کار کند» is exact, and it is reported speech, not a quote in quotation marks: fine.
+- Optional: «"écrans de loisirs"» → ««écrans de loisirs»», Persian quotation marks.
+- Optional: «او، باشد. ولی ما؟» → «برای او، باشد. ولی ما؟», a little clearer.
+- Optional: «هیچ کاری نیست بکنم.» → «هیچ کاری ندارم بکنم.», more natural.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -131,4 +139,6 @@ None.
 | Language fr        | pass    | e778230a62630eba | language-fr-10   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
 | Language ar        | pass    | bf35300d3d2afed5 | language-ar-9    | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
+| Language fa        | pass    | 221892dbeceb108c | language-fa-12   | 2026-12-11 |
 | Advisor            | pass    | a7124aac1eff0e3e | advisor          | 2026-12-11 |
