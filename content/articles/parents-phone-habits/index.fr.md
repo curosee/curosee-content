@@ -92,7 +92,7 @@ Une réparation courte et chaleureuse apprend à votre enfant que les personnes 
 3. Passez ce temps à goûter, à discuter, ou à regarder ce que votre enfant veut vous montrer.
 4. Si ça marche, passez à 30 minutes, ou ajoutez un deuxième moment corbeille au dîner.
 
-Imprimez notre [accord familial vierge](/print/family-agreement-blank) et notez-y aussi les engagements des parents. Notre [guide des règles familiales sur les écrans](/articles/family-screen-rules) peut vous aider à vous mettre d'accord sur le reste.
+Imprimez notre [Accord familial sur les écrans (vierge)](/print/family-agreement-blank) et notez-y aussi les engagements des parents. Notre [guide des règles familiales sur les écrans](/articles/family-screen-rules) peut vous aider à vous mettre d'accord sur le reste.
 
 *Cet article est une information générale et ne remplace pas un avis médical. Si vous êtes inquiet pour votre enfant, ou si vous vous sentez vous-même abattu ou dépassé, parlez-en à votre médecin ou à un professionnel qualifié.*
 
