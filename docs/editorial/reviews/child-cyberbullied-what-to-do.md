@@ -33,6 +33,8 @@ Editor ar, round 2 (2026-12-12), editor-ar-r2: sextortion section cut to the sou
 
 Editor es, round 2 (2026-12-12), editor-es-r2: carried over the 4c7b7897 source change: the sextortion section is now the short paragraph pointing to child-blackmailed-online and signs-of-online-grooming ("¿Estás pensando en suicidarte?" asked straight out), the intro links to child-blackmailed-online, step 6 sends a parent threatened by someone they know to that section, footnotes renumbered to 1-5 as in the source (old 3, 4, 7-11 dropped, old 6 and 12 now 3 and 4); sourceHash refreshed. The planned [^9] gloss is moot: that footnote is gone.
 
+Editor fa, round 2 (2026-12-12), editor-fa-r2: source follow-up carried over: lead now links to child-blackmailed-online («وقتی کسی تهدید می‌کند عکس‌های فرزندتان را پخش کند»); step 6 adds "if someone you know threatens with sexual pictures, read the strangers section first"; the strangers/grooming/sextortion section is now the single paragraph of the source (ask «داری به خودکشی فکر می‌کنی؟», do not pay/send/confront, never copy the picture, stranger: block and report; someone known: do not block or report yet, police or child-protection first), with links to child-blackmailed-online and signs-of-online-grooming («نشانه‌های گرومینگ آنلاین»); footnotes renumbered 1-5 as in the source (old 3, 4, 7-11 removed; [^6] to [^3], [^12] to [^4]); sourceHash refreshed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
