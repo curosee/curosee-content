@@ -122,6 +122,8 @@ Sources, follow-up (sources-f, 2026-12-11, Text c8e7b601a0417860): punctuation o
 
 - Optional notes applied: "فعلاً کنار می‌گذاریم ... به کار می‌بریم" in the lead and the description (now 158 characters), "دست نگه دارید" in the offline step. The diff touches nothing else. None.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: UK panel's 'fast-paced' now reported speech (no quotation marks, rule 7).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
