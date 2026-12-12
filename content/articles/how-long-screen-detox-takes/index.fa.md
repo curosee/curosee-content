@@ -35,7 +35,7 @@ draft: false
 | پایان هفتهٔ اول | درخواست‌های کمتر، یکی دو بازی تازه | جای خالی کم‌کم پر می‌شود | خشمی که به آسیب زدن به کسی می‌رسد |
 | هفتهٔ دوم | بازی، دوستان، زودتر خوابیدن، یا هنوز هیچ | استراحت را با همین هفته بسنجید | حال گرفته، بد غذا خوردن یا بد خوابیدنی که بهتر نمی‌شود |
 
-روز اول به فرزندتان بگویید این تنبیه نیست و تاریخ پایان را روی یخچال بچسبانید. [چالش استراحت از صفحه‌نمایش](/tools/detox-challenge) ما به شما اجازه می‌دهد ۱۴ روز را انتخاب کنید و هر روز را تیک بزنید. روی کاغذ، [جدول هفتهٔ بدون صفحه‌نمایش](/printables/screen-free-week) ما را دو بار چاپ کنید. برای آن ساعت خالی، [بچه‌های بی‌حوصله](/articles/bored-kids-without-screens) را ببینید.
+روز اول به فرزندتان بگویید این تنبیه نیست و تاریخ پایان را روی یخچال بچسبانید. [چالش استراحت از صفحه برای خانواده](/tools/detox-challenge) ما به شما اجازه می‌دهد ۱۴ روز را انتخاب کنید و هر روز را تیک بزنید. روی کاغذ، جدول [هفتهٔ بدون صفحه‌نمایش ما](/printables/screen-free-week) را دو بار چاپ کنید. برای آن ساعت خالی، [بچه‌های بی‌حوصله](/articles/bored-kids-without-screens) را ببینید.
 
 گوشی نوجوان ممکن است راه ارتباطش با دوستان یا با کسانی باشد که به او کمک می‌کنند، پس دربارهٔ استراحت با هم توافق کنید.
 
@@ -68,8 +68,8 @@ draft: false
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: New World Library. Reset Your Child's Brain: A Four-Week Plan, by Victoria L. Dunckley. https://newworldlibrary.com/product/reset-your-childs-brain
-[^2]: Eide TA, Aarestad SH, Andreassen CS, Bilder RM, Pallesen S (2018). Smartphone restriction and its effect on subjective withdrawal related scores. *Frontiers in Psychology*, 9, 1444. https://doi.org/10.3389/fpsyg.2018.01444
-[^3]: Wilcockson TDW, Osborne AM, Ellis DA (2019). Digital detox: the effect of smartphone abstinence on mood, anxiety, and craving. *Addictive Behaviors*, 99, 106013. https://doi.org/10.1016/j.addbeh.2019.06.002
-[^4]: Schmidt-Persson J, Rasmussen MGB, Sørensen SO, et al. (2024). Screen media use and mental health of children and adolescents: a secondary analysis of a randomized clinical trial. *JAMA Network Open*, 7(7), e2419881. https://doi.org/10.1001/jamanetworkopen.2024.19881
-[^5]: Internet Watch Foundation, United Kingdom. Advice for parents of children who are being "sextorted" online. https://www.iwf.org.uk/resources/sextortion/parents-and-carers/
+[^1]: New World Library. Reset Your Child's Brain: A Four-Week Plan، نوشتهٔ Victoria L. Dunckley. https://newworldlibrary.com/product/reset-your-childs-brain
+[^2]: Eide TA, Aarestad SH, Andreassen CS, Bilder RM, Pallesen S (۲۰۱۸). Smartphone restriction and its effect on subjective withdrawal related scores. *Frontiers in Psychology*, 9, 1444. https://doi.org/10.3389/fpsyg.2018.01444
+[^3]: Wilcockson TDW, Osborne AM, Ellis DA (۲۰۱۹). Digital detox: the effect of smartphone abstinence on mood, anxiety, and craving. *Addictive Behaviors*, 99, 106013. https://doi.org/10.1016/j.addbeh.2019.06.002
+[^4]: Schmidt-Persson J, Rasmussen MGB, Sørensen SO, et al. (۲۰۲۴). Screen media use and mental health of children and adolescents: a secondary analysis of a randomized clinical trial. *JAMA Network Open*, 7(7), e2419881. https://doi.org/10.1001/jamanetworkopen.2024.19881
+[^5]: Internet Watch Foundation، بریتانیا. Advice for parents of children who are being "sextorted" online. https://www.iwf.org.uk/resources/sextortion/parents-and-carers/
