@@ -90,11 +90,21 @@ Quality and safety, follow-ups (2026-12-11), safety-f: pass. Both new link texts
 
 Sources, follow-up (sources-f, 2026-12-11, Text 19bac7a11177b4c2): only change: links to uk-under-16-social-media-ban ("planned", matches its draft status) and france-under-15-social-media-law, both published. No claim or footnote changed. Pass.
 
+### Language ar (language-ar-8, round 1)
+
+None. Compared with origin/main's en (Hash fcd814d8240df158, the sourceHash in the file). The two links added on main (uk-under-16-social-media-ban, france-under-15-social-media-law) are in. Every figure in the table matches (4,000, 1,000, 52.4/42.1%, 85.9/81.5%, 40.5/52.3%, 400, 86%, 138 and 136, 91/44/42/9%, 5 million), as do 23.3% to 33.3%, the dates (December 2025, March 2026, July 2026, 7 December 2026), the five footnotes and the links. The course link text is «كن أنت التغيير», as on the site. "No comparison group", "too early" and "preliminary" are kept. The support sentence (an adult they trust, or a service) is there. Source quotations ("works", "too early") are reported without quotation marks. Title 55 characters.
+
+Optional:
+
+- "غيّر القانون مَن يملك حسابًا أكثر ممّا غيّر استخدام المراهقين للتطبيقات" → "أكثر ممّا غيّر إن كان المراهقون يستخدمون التطبيقات أم لا" (closer to "whether teenagers use the apps").
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             |         | 19bac7a11177b4c2 | writer-5k | 2026-12-11 |
-| Sources            | pass    | 19bac7a11177b4c2 | sources-f | 2026-12-11 |
-| Quality and safety | pass    | 19bac7a11177b4c2 | safety-f  | 2026-12-11 |
-| Advisor            | pass    | 19bac7a11177b4c2 | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             |         | 19bac7a11177b4c2 | writer-5k       | 2026-12-11 |
+| Sources            | pass    | 19bac7a11177b4c2 | sources-f       | 2026-12-11 |
+| Quality and safety | pass    | 19bac7a11177b4c2 | safety-f        | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-9 | 2026-12-11 |
+| Language ar        | pass    | 1017e1df06f6b82f | language-ar-8   | 2026-12-11 |
+| Advisor            | pass    | 19bac7a11177b4c2 | advisor         | 2026-12-11 |

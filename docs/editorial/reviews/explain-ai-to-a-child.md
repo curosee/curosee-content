@@ -71,13 +71,29 @@ Quality and safety, follow-ups (2026-12-11), safety-f: pass. The new links are a
 
 Sources, follow-up (sources-f, 2026-12-11, Text eb0198044cff4be9): cross-links only (child-has-an-ai-friend, ai-for-homework, is-chatgpt-safe-for-kids), all published; [^3] still on the ChatGPT minimum age. Pass.
 
+### Language ar (language-ar-8, round 1)
+
+None. Compared with origin/main's en (Hash 09bb4d707fc7559f, the sourceHash in the file). The three links added on main (child-has-an-ai-friend, ai-for-homework, is-chatgpt-safe-for-kids) are in. Safety sentences intact: "If it was sexual, don't screenshot or share it: close it, and tell your child it isn't their fault"; "Never tell it your name, your school or where we live"; "Not on their own", ChatGPT's minimum age 13. Ages (6 to 8, 9 to 12, from 9 or 10, from about 11, 6 and up), the three footnotes and all links match. Quoted lines are our own suggested words, not source quotes. The offline openings are well adapted ("كان يا ما…"). Title 32 characters.
+
+Optional:
+
+- "فلا تلتقطوا له صورة شاشة ولا ترسلوه" says "send", the source says "share" (which also covers showing it). Better: "فلا تلتقطوا له صورة شاشة ولا تشاركوه مع أحد".
+- "إنه ينتظر كلمات يعرفها" loses "listens". Better: "إنه يُصغي إلى كلمات يعرفها، ويخمّن ما تريده."
+- "اتركوا وراءكم ثلاث جمل" is literal. Better: "اتركوا معه ثلاث جمل".
+
+### Language ar (language-ar-8, round 2)
+
+None. The three optional notes were taken (ac1eb7a): "ولا تشاركوه مع أحد", "إنه يُصغي إلى كلمات يعرفها" and "اتركوا معه ثلاث جمل". Nothing else changed; sourceHash still 09bb4d707fc7559f.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | eb0198044cff4be9 | writer-5j | 2026-12-11 |
-| Sources            | pass    | eb0198044cff4be9 | sources-f | 2026-12-11 |
-| Quality and safety | pass    | eb0198044cff4be9 | safety-f  | 2026-12-11 |
-| Translator es      |         |                  |           |            |
-| Language es        | pending |                  |           |            |
-| Advisor            | pass    | eb0198044cff4be9 | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written | eb0198044cff4be9 | writer-5j       | 2026-12-11 |
+| Sources            | pass    | eb0198044cff4be9 | sources-f       | 2026-12-11 |
+| Quality and safety | pass    | eb0198044cff4be9 | safety-f        | 2026-12-11 |
+| Translator es      |         |                  |                 |            |
+| Language es        | pending |                  |                 |            |
+| Translator ar      | written |                  | translator-ar-9 | 2026-12-11 |
+| Language ar        | pass    | 8e9f1475d79928ad | language-ar-8   | 2026-12-11 |
+| Advisor            | pass    | eb0198044cff4be9 | advisor         | 2026-12-11 |
