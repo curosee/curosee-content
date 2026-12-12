@@ -164,6 +164,8 @@ Diff 5ab4099 checked: fixes 1-3 applied word for word (opening "¿Puede un menor
 
 - None. FACT fixed as written: «این برنامه کم‌کم گپ آزاد با شخصیت‌ها را برای نوجوانان کنار گذاشته است، اول در آمریکا» (bd6dc38). [^4] now «Character Technologies, Inc.، پروندهٔ شمارهٔ 26-11603 (BLS)». Optional notes applied: «پیشنهاد ما این است که به نوجوان کمک نکنید ...» and header «آنچه پیشنهاد می‌کنیم بررسی کنید». Nothing else changed; links, markers and sourceHash b236605d7781134c unchanged.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French (footnote 4 Stretto gloss, 'dossier n°').
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
