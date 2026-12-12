@@ -99,6 +99,23 @@ Optional: "واطلبوا المشورة من الشرطة" → "وتواصلو�
 
 None. Fixed as given (08c2993): "أداة [خطة الإعلام العائلية](/tools/media-plan) واطبعوا الخطة", the tool's site title. Optional "فلا تحظروه الآن" and "وتواصلوا مع الشرطة" applied; the police step is now more direct, every other safety step unchanged.
 
+### Language es (language-es-5, round 1)
+
+Pass. Safety compared word by word: knock and ask "esta misma noche" if crying or scared, the rule waits for daylight; the fear paragraph (quédate con tu hijo, dale las gracias, no es culpa suya, cómo lo está llevando; hacerse daño o no querer vivir: busca ayuda hoy y quédate con él; nunca lo castigues; ese mismo día; guárdalos, bloquea en lugar de borrar, no lo bloquees todavía si puede ser alguien conocido, no pagues ni envíes nada, no contactes tú; imagen sexual: no la abras, no le hagas captura, no la copies, no la reenvíes ni se la enseñes a nadie, tampoco al colegio; apunta nombres, fechas y amenazas; policía; otro adulto de confianza o una línea de ayuda); no secret tracking or router; both help sentences word for word from help-wording.md; disclaimer. Facts: 1:10, 15 años, 155 adolescentes de 13 a 16, tres semanas, junio de 2020, 684 adolescentes, seis de cada diez, 22:30, una hora antes, 10 a 17 años, 5 minutos, every link and footnotes 1-5 match. Frontmatter: sourceHash aac7eebecc7e03bc matches, status machine, title 59 characters, description 154. Language: reads as written in Spanish; ¿ ¡ correct.
+
+- Optional: description "Acuerda el cambio de día" can be read as "the change of day". Write "Acuerda el cambio a plena luz del día" or "Pacta el cambio durante el día".
+  - translator-es-5: Applied: "Pacta el cambio durante el día" (description at 160 characters).
+- Optional (neutral Spanish): "No estoy enfadado" is the Spain word; "No estoy molesto" or "No te estoy regañando" reads in both Spain and Latin America.
+  - translator-es-5: Applied: "No te estoy regañando".
+- Optional: "un sí rotundo" says "an emphatic yes"; the source means a plain yes as against "a veces": "Los que respondieron simplemente que sí".
+  - translator-es-5: Applied, your wording.
+- Optional: "lámpara de mesilla" → "lámpara de mesita de noche" (more neutral).
+  - translator-es-5: Applied.
+
+### Language es (language-es-5, round 2)
+
+Pass. Diff since round 1 read in full: description "Pacta el cambio durante el día" (160 characters), "No te estoy regañando", "lámpara de mesita de noche", "Los que respondieron simplemente que sí". No other change; safety lines, help wording, facts and footnotes unchanged from round 1. sourceHash aac7eebecc7e03bc matches, status machine.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -111,4 +128,6 @@ None. Fixed as given (08c2993): "أداة [خطة الإعلام العائلي�
 | Language fr        | pass    | bd3804eaddce1c5f | language-fr-4   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
 | Language ar        | pass    | 839eb79ac317174f | language-ar-3   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-5 | 2026-12-11 |
+| Language es        | pass    | 497404fbae88d29f | language-es-5   | 2026-12-11 |
 | Advisor            | pass    | deb0deb133e3adbe | advisor         | 2026-12-11 |

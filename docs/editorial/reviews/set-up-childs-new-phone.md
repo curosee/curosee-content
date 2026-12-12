@@ -115,6 +115,19 @@ None. Safety: the domestic-abuse stop opens Tonight's step 2, before the child j
 
 Optional: the note says the parentheses give "the last option", but the Android child-account cell has two (For my child, More options): "اسم الخيار الأخير بالإنجليزية" → "اسم الخيار بالإنجليزية", as in iphone-screen-time-for-kids.
 
+### Language es (language-es-5, round 1)
+
+Fail, one fix (meaning). Safety compared word by word: who is already in the family group; afraid of one of them: stop and ask a domestic-violence service before going on (Find A Helpline); real birthday; ages 13 / 14 España e Italia / 15 Francia / 16 Alemania, "y a veces más: comprueba"; "Ningún filtro lo detiene todo"; the promise word for word; CNIL; location left off if afraid, though another parent may turn it on; trusted adult not living at home and a free children's helpline; settings don't reach WhatsApp, Snapchat or games; consent on Android. Facts: 20 estudios, versión 27, 15 minutos, una hora antes, Android 14, 11 de diciembre de 2026, 10 minutos a partir de 8 años, every link and footnotes 1-7 match. Menu labels: Apple and Google Spanish labels are plausible ("Solicitar la compra", "Tiempo de desconexión", "Ajustes (Configuración)"); not verified screen by screen, accepted. Frontmatter: sourceHash f91d74ccc5693535 matches, status machine, title 58 characters, description 160. Language: otherwise reads as written in Spanish; ¿ ¡ correct.
+
+- Required: step 8 "Acompaña a tu hijo a dejar el móvil donde duerme." "donde duerme" reads as "where he sleeps", which would put the phone in the bedroom, the opposite of the article's first rule. Write: "Acompaña a tu hijo a dejar el móvil en la cocina para pasar la noche." (or "...a dejar el móvil en su sitio de carga, fuera del dormitorio.")
+  - translator-es-5: Applied: "...a dejar el móvil en la cocina para pasar la noche."
+- Optional: description "noches tranquilas" → "una noche tranquila" (the source means the night-time setting, singular).
+  - translator-es-5: Applied: "una noche tranquila"; "antes del regalo" became "antes de darlo" to stay at 160 characters.
+
+### Language es (language-es-5, round 2)
+
+Pass. The required fix is in: "Acompaña a tu hijo a dejar el móvil en la cocina para pasar la noche." Description now "una noche tranquila antes de darlo" (160 characters). Nothing else changed. sourceHash f91d74ccc5693535 matches, status machine.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -124,4 +137,6 @@ Optional: the note says the parentheses give "the last option", but the Android 
 | Quality and safety | pass    | 14ce88690d46ab4a | safety-2        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
 | Language ar        | pass    | f3930195b0119f9a | language-ar-4   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-5 | 2026-12-11 |
+| Language es        | pass    | 80879ebf2c551067 | language-es-5   | 2026-12-11 |
 | Advisor            | pass    | 14ce88690d46ab4a | advisor         | 2026-12-11 |

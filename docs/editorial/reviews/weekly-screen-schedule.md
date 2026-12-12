@@ -55,6 +55,19 @@ None. Safety: no screen slots under 2, with WHO (2019) "لا توصي"; Australi
 
 Optional: "ويكفي اسم الدلع" → "ويكفي اسم مستعار" ("اسم الدلع" is colloquial; "يكفي اسم مستعار" is the planner's own wording in messages/ar.json).
 
+### Language es (language-es-5, round 1)
+
+Pass. Safety compared word by word: under 2 no screen slots, OMS (2019) does not recommend screen time at that age; from 5 no hours of ours, Australia (2019) named as one country's figure, 2 horas, sin contar las tareas escolares; the plate clock with hands drawn, not pinned, and no pins or fasteners at all with a child under 3 around; two homes, the child never carries messages; TDAH or autismo with the people who support the child. Facts: up to six people, ten minutes, four weeks, 15 minutos, de 4 a 8 años, every link and footnotes 1-2 match. Planner labels checked against messages/es.json: "Empezar con una plantilla", "Días de colegio", "Sin pantallas", "Limitado", "Con pantallas", "Toda la familia", "Nuestras normas en palabras", "Imprimir" all match. Glossary: OMS, pantallas de ocio, tiempo de pantalla. Frontmatter: sourceHash 3dfec685aa5c6a84 matches, status machine, title 58 characters, description 158. Language: reads as written in Spanish; ¿ correct.
+
+- Optional: title "...en familia y plantilla gratis" → "...en familia, con plantilla gratis" (same meaning as "with a free template", 60 characters).
+  - translator-es-5: Applied in spirit: "Horario semanal de pantallas en familia, con plantilla gratis" is 61 characters, so the title is "Horario semanal de pantallas familiar, con plantilla gratis" (59).
+- Optional (neutral Spanish): "chinchetas ni encuadernadores" are Spain words; a Latin American parent may not recognise them in a safety line. "no uses alfileres, chinchetas ni broches de ningún tipo" is clearer everywhere. "rotuladores" → "rotuladores o marcadores".
+  - translator-es-5: Applied: "no uses alfileres, chinchetas ni broches de ningún tipo", "no sujetas con un broche", "rotuladores o marcadores".
+
+### Language es (language-es-5, round 2)
+
+Pass. Diff read: title "Horario semanal de pantallas familiar, con plantilla gratis" (59 characters, meaning kept); the under-3 line now "no uses alfileres, chinchetas ni broches de ningún tipo" (still "none at all"), "no sujetas con un broche", "rotuladores o marcadores". Nothing else changed. sourceHash 3dfec685aa5c6a84 matches, status machine.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -64,4 +77,6 @@ Optional: "ويكفي اسم الدلع" → "ويكفي اسم مستعار" ("
 | Quality and safety | pass    | 00ea594bf95e7faa | safety-ce       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
 | Language ar        | pass    | 0e64d82b4d500696 | language-ar-4   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-5 | 2026-12-11 |
+| Language es        | pass    | 8977acc5f2f566de | language-es-5   | 2026-12-11 |
 | Advisor            | pass    | 00ea594bf95e7faa | advisor         | 2026-12-11 |
