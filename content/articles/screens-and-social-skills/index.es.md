@@ -7,7 +7,7 @@ updated: "2026-12-11"
 author: curosee-team
 category: screen-exposure
 image: /media/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants/children-classroom-craft-table.webp
-imageAlt: Unos niños, sentados uno al lado del otro en una mesa larga de manualidades en un aula, dibujan y toman rotuladores de cajas compartidas.
+imageAlt: Unos niños, sentados uno al lado del otro en una mesa larga de manualidades en un aula, dibujan y toman marcadores de cajas compartidas.
 imageCredit: Cdc / Unsplash
 faq:
   - q: ¿Pueden las pantallas hacer que un niño sea autista?
