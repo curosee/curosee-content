@@ -93,6 +93,16 @@ Checked: the self-harm line is complete (levántate de la mesa con él ahora, pr
 
 Optional: none.
 
+### Language fa (language-fa-11, round 1)
+
+- None blocking. sourceHash 8ff378ee733307a0, status machine, title 53 characters. The title «سؤال‌هایی برای گفت‌وگو سر شام، با کاسهٔ سؤال برای چاپ» keeps the source topic (dinner conversation starters + printable question bowl); plan.csv has no fa main_query. Link text «کاسهٔ سؤال سر شام» is the activity's fa title, «کارت‌های فعالیت بدون صفحه‌نمایش «همه با هم»» matches the deck name. 24 questions in 8 rows × 3 columns, ages 3 to 6 / 7 to 12 / teenagers, Sweden 703 14-year-olds, 50 years, 10 minutes, ages 5 and up: all match. Safety: «همان روز تنها با او حرف بزنید»، «همین حالا با او از سر میز بلند شوید» and «داری به خودکشی فکر می‌کنی؟» (house wording); «با او روبه‌رو نشوید، حتی اگر کسی است که می‌شناسید»؛ both help sentences word for word as in help-wording.md. Anchor #چه-زمانی-کمک-بگیریم matches the heading's slug.
+- Optional: «نه از سرکشی و وارسی» → «نه از سر زدن و وارسی» («سرکشی» alone first reads as "rebellion").
+- Optional: «آیا زیر قول زدن هیچ‌وقت درست است؟» → «آیا پیش می‌آید که زیر قول زدن درست باشد؟» ("ever" with a positive verb reads more naturally this way).
+
+### Language fa (language-fa-11, round 2)
+
+- The optional fix is in (f31ecf4): «نه از سر زدن و وارسی». Nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -106,4 +116,6 @@ Optional: none.
 | Language ar        | pass    | 738d0c6bf489a2b1 | language-ar-10   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-11 | 2026-12-11 |
 | Language es        | pass    | df59efaa32875089 | language-es-11   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-11 | 2026-12-11 |
+| Language fa        | pass    | 666647a24aba788a | language-fa-11   | 2026-12-11 |
 | Advisor            | pass    | e5b1d918a7c8af87 | advisor          | 2026-12-11 |

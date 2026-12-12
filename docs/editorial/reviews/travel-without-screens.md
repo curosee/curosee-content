@@ -89,6 +89,15 @@ Pass.
 
 Optional: «hasta que el coche esté aparcado»: «estacionado» is understood everywhere; «aparcado» is mostly Spain.
 
+### Language fa (language-fa-11, round 1)
+
+- None blocking. sourceHash 3ea1b7c92d1bd4f7, status machine, title 46 characters. Choking warnings exact: under 3 «هیچ چیزی با قطعه‌های کوچک، هیچ برچسبی، و هیچ چیزی که بتواند با دندان تکه‌ای از آن جدا کند»؛ balloons under 8 «بادکنک ترکیده می‌تواند باعث خفگی‌شان شود»؛ under 5 no hard sweets, lollipops, nuts, popcorn or whole grapes, seated and watched. Car safety (hard/heavy items in the boot or wedged in the footwell, Highway Code rule 98, own country's car seat rules, harness snug, driver keeps to voice games, moving only when parked), break about every two hours, NHS motion-sickness advice and the pharmacist sentence: complete. 30,000 feet → «۹ هزار متری»: correct metric swap. The Highway Code and NHS quotes are paraphrased without quotation marks: fine. Activity link texts are the activities' fa titles. Footnotes 1 to 3 match, with Persian glosses.
+- Optional: "let a baby breastfeed or suck on a bottle" → «به نوزاد شیر مادر بدهید یا بگذارید از شیشهٔ شیر بمکد» («شیر بدهید» alone loses "breastfeed").
+
+### Language fa (language-fa-11, round 2)
+
+- The optional fix is in (c20d2cb): «به نوزاد شیر مادر بدهید». Nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -102,4 +111,6 @@ Optional: «hasta que el coche esté aparcado»: «estacionado» is understood e
 | Language ar        | pass    | 732b05eec1c86d25 | language-ar-10   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |
 | Language es        | pass    | 0e3190381c18591b | language-es-12   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-11 | 2026-12-11 |
+| Language fa        | pass    | 87d80d6d1663d8f4 | language-fa-11   | 2026-12-11 |
 | Advisor            | pass    | 67dc63fd567b5d42 | advisor          | 2026-12-11 |

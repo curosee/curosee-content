@@ -87,6 +87,15 @@ Optional:
 - «séptimo curso» does not exist in Spain (primaria ends at sixth) and Latin America says «grado». The ages make it clear, but «desde 4.º hasta 7.º grado (en Canadá), más o menos de los 9 a los 13 años» is exact for the Canadian source.
 - Title «Actividades sin pantallas para adolescentes que les gustan» can parse as "for teenagers who like them". Closer to the source: «Actividades sin pantallas que a los adolescentes no les aburren» (59).
 
+### Language fa (language-fa-11, round 1)
+
+- None blocking. sourceHash bb08a3821c275e7f, status machine, title 53 characters. 10,149 children (۱۰٬۱۴۹), grade 4 to grade 7, ages 9 to 13, one in ten, "a link, not a trial", WHO 2026 86% aged 11 to 17, 15 minutes, ages 13 to 17 and both footnotes match. Risk section complete (lifeguard, helmet and lights, time back, how they get home, secret tracking can cost trust). «تنبل نیست» kept. Course link text «پیشرفت در زندگی واقعی» matches course-names.md; activity link texts are the activities' fa titles (شب آشپزی نوجوان، یک چیزی یادم بده، پیاده‌روی طراحی). "If you had Saturday" → «یک روز تعطیل»: a fair local adaptation.
+- Optional: link text «کنترل والدین، نظارت و اعتماد» for "monitoring and trust" adds a term; «نظارت و اعتماد» is closer.
+
+### Language fa (language-fa-11, round 2)
+
+- The optional fix is in (f636a61): link text «نظارت و اعتماد». Nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -100,4 +109,6 @@ Optional:
 | Language ar        | pass    | 93ef65a66615cafd | language-ar-10   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |
 | Language es        | pass    | 2670c226f88aafee | language-es-12   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-11 | 2026-12-11 |
+| Language fa        | pass    | a63518378e97f183 | language-fa-11   | 2026-12-11 |
 | Advisor            | pass    | a226fe0277e5e85d | advisor          | 2026-12-11 |
