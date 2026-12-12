@@ -102,6 +102,8 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: optional notes applied: « une 
 
 Language fr, follow-ups (2026-12-12), language-fr-fB: the body now says « préparez le sac dans l'ordre du voyage » but the description still says « comme une frise ». Replace the description with: "Préparez le sac dans l'ordre du voyage : une chose douce et nouvelle pour chaque étape, donnée l'une après l'autre. Si l'écran sort, ce sera en dernier." (152 characters, non-breaking space before « : »).
 
+Language fr, follow-ups (2026-12-12), language-fr-fB, round 2: pass. 8a1891e sets the description to the exact wording (152 characters, non-breaking space before « : »); it now agrees with the body. Nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -110,7 +112,7 @@ Language fr, follow-ups (2026-12-12), language-fr-fB: the body now says « prép
 | Sources            | pass    | 67dc63fd567b5d42 | sources-m        | 2026-12-11 |
 | Quality and safety | pass    | 67dc63fd567b5d42 | safety-m         | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
-| Language fr        | fail    | f25071cb7b316c7c | language-fr-fB   | 2026-12-12 |
+| Language fr        | pass    | 3cbb6bcababf800d | language-fr-fB   | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
 | Language ar        | pass    | 732b05eec1c86d25 | language-ar-10   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |
