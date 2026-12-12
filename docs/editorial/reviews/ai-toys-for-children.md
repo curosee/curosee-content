@@ -148,6 +148,7 @@ Checked the diff (51a49db): the 11 footnote lines are the round 1 lines, charact
 - None blocking. Safety sentences compared word by word and exact: under six it always goes back; ten «این چراغ سبز نیست»; the interview «امشب، وقتی خوابید»; «اگر بدون پیچ‌گوشتی باز می‌شود، اسباب‌بازی باید برگردد. اگر ممکن است کودکی باتری سکه‌ای قورت داده باشد، فوراً به بیمارستان بروید، حتی اگر حالش خوب به نظر برسد.»; the harmful-content paragraph (switch off, no blame, keep the chat until shown and reported); both help-wording sentences word for word. Every number, date, name, link and footnote matches. sourceHash 61119d7e2ac75253 matches the source (unchanged on origin/main).
 - Cultural swap, accepted: "It's the week before Christmas" → «روزهای پیش از یلدا و کریسمس است». Christmas is kept and no fact depends on the date of the scene.
 - Optional: footnote 3, «از خبرنامهٔ آن است» → «از اطلاعیهٔ خبری آن است» ("news release", not a newsletter).
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: activity-cards-together link text = site title; footnotes: dates, access notes and glosses in Arabic ("Extreme caution" note, page, bill notes).
 
 ## Verdicts
 
