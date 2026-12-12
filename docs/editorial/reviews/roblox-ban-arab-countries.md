@@ -181,6 +181,8 @@ Editor en, round 2 (2026-12-12), editor-en-r2: offline step 2 "not only the ones
 
 - Language en, round 2 (2026-12-12), language-en-r2: pass. `git diff origin/main` on index.en.md is two lines: offline step 2 "not only the ones they know from the game" → "Invite your child's friends from school or the neighborhood to play outside, not people they only know from the game.", which matches «لا مَن لا يعرفه إلا من اللعبة» exactly (school and neighborhood friends invited, people known only from the game excluded, no "not just" reading left), natural English; translation.sourceHash 6292683a8833547a = ar source hash; nothing else changed. en Text fbd903afb5c416e0.
 
+Editor fr, round 2 (2026-12-12), editor-fr-r2: offline step 2 « pas seulement ceux qu'il connaît par le jeu en ligne » (which still invited game-only contacts) → « pas ceux qu'il ne connaît que par le jeu en ligne », as in the ar source; sourceHash refreshed.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |

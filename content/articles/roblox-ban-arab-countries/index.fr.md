@@ -11,7 +11,7 @@ seo:
 sourceLocale: ar
 translation:
   status: machine
-  sourceHash: 8ce085d8b8c2cced
+  sourceHash: 6292683a8833547a
 draft: false
 ---
 
@@ -58,7 +58,7 @@ Si votre enfant dit que quelqu'un lui a demandé des photos ou de l'argent, rest
 **« Un jeu auquel je jouais à ton âge »** (30 minutes, dès 6 ans, sans matériel)
 
 1. Choisissez un jeu de rue ou de cour de votre enfance : la marelle, le cache-cache, ou le jeu propre à votre famille.
-2. Invitez dehors les amis de votre enfant, de l'école ou du quartier, pas seulement ceux qu'il connaît par le jeu en ligne.
+2. Invitez dehors les amis de votre enfant, de l'école ou du quartier, pas ceux qu'il ne connaît que par le jeu en ligne.
 3. Placez-vous entre les enfants et toute route, et personne ne se cache dans une voiture, un coffre ou quoi que ce soit qui se ferme à clé. Laissez-les changer une règle au deuxième tour.
 
 ## Quand demander de l'aide
