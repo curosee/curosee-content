@@ -41,7 +41,7 @@ draft: false
 
 ## هل يمكن "تنقية" الجسم من الدوبامين؟
 
-لا. يوضّح علماء أعصاب تحدّثت إليهم مجلة *The Scientist* أن الاستراحة لا "تعيد ضبط" الدوبامين. ففي أثناء الاستراحة، كل ما يحدث أن العادة لا تتلقّى مكافأة. فهي لم تُمحَ، وتغييرها يتطلّب تعلّمًا جديدًا، وهذا يستغرق وقتًا.[^2] قد تجعل الاستراحة الأشياء العادية تبدو جديدة من جديد، لكن هذا ليس إعادة ضبط أيضًا.[^2]
+لا. يوضّح علماء أعصاب تحدّثت إليهم مجلة *The Scientist* أن الاستراحة لا تعيد ضبط الدوبامين. ففي أثناء الاستراحة، كل ما يحدث أن العادة لا تتلقّى مكافأة. فهي لم تُمحَ، وتغييرها يتطلّب تعلّمًا جديدًا، وهذا يستغرق وقتًا.[^2] قد تجعل الاستراحة الأشياء العادية تبدو جديدة من جديد، لكن هذا ليس إعادة ضبط أيضًا.[^2]
 
 ما تستطيع الاستراحة فعله هو أن تُريكم ما كانت الشاشة تفعله: متى كان طفلكم يمدّ يده إليها، وما الذي حلّ محلّها. تجنّبوا "صيام الدوبامين" المتطرّف، بلا موسيقى ولا أصدقاء ولا متعة. والمنتجات التي تُباع "لتعزيز" الدوبامين أو "موازنته" ليست الحل أيضًا: اسألوا طبيبكم قبل إعطاء طفلكم أي مكمّل غذائي. وإن كان طفلكم يتناول دواءً، فلا توقفوه ولا تغيّروه دون استشارة طبيبه.
 
@@ -67,7 +67,7 @@ draft: false
 4. بعد ذلك، يقول كل فرد هل كان الأمر جميلًا كما تمنّى، ثم يكتب نشاطه التالي.
 
 [^1]: Schultz W, Dayan P, Montague PR (1997). A neural substrate of prediction and reward. *Science*, 275(5306), 1593-1599. https://doi.org/10.1126/science.275.5306.1593
-[^2]: Thomasy H (2024, updated 2025). Debunking the dopamine detox trend. *The Scientist*. https://www.the-scientist.com/debunking-the-dopamine-detox-trend-72036
+[^2]: Thomasy H (2024، حُدّث في 2025). Debunking the dopamine detox trend. *The Scientist*. https://www.the-scientist.com/debunking-the-dopamine-detox-trend-72036
 [^3]: Koepp MJ, Gunn RN, Lawrence AD, et al. (1998). Evidence for striatal dopamine release during a video game. *Nature*, 393, 266-268. https://doi.org/10.1038/30498
 [^4]: Small DM, Jones-Gotman M, Dagher A (2003). Feeding-induced dopamine release in dorsal striatum correlates with meal pleasantness ratings in healthy human volunteers. *NeuroImage*, 19(4), 1709-1715. https://doi.org/10.1016/s1053-8119(03)00253-2
 [^5]: Kühn S, Romanowski A, Schilling C, et al. (2011). The neural basis of video gaming. *Translational Psychiatry*, 1, e53. https://doi.org/10.1038/tp.2011.53

@@ -109,6 +109,7 @@ None. Fixed as given (909f0fd): "كل ما يحدث أن العادة لا تت�
 ### Language fa (language-fa-3, round 2)
 
 - Optional notes applied: «پرهیز افراطی از دوپامین», «دورهٔ پرهیز», «پیشنهاد ما این است که ... کنار بگذاریم و ... نگاه کنیم». The diff touches nothing else. None.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: scare quotes around a translated word dropped; footnotes: dates, access notes and glosses in Arabic.
 
 ## Verdicts
 
