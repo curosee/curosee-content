@@ -141,6 +141,13 @@ Optional:
 
 Both required fixes are in, word for word: the description keeps «ningún estudio hallado mide el bienestar» (160 characters), and the body now says «difusión de imágenes íntimas sin consentimiento». The optional notes were taken too («entre los de niños de 10 a 12 años», «que los sostenía»). Nothing else changed, and the sourceHash is still fcd814d8240df158. Pass.
 
+### Language fa (language-fa-9, round 1)
+
+- None blocking. Every figure in the table and text matches (52.4/42.1, 85.9/81.5, 40.5/52.3, 400, 86%, 138/136, 91/44/42/9%, 5 million, 23.3/33.3%), as do the dates, the five platforms and the footnotes. The origin/main links to the UK and France articles are in (sourceHash fcd814d8240df158). Course name «عامل تغییر باش» is right. «عمو»/«دخترعمو» for uncle/cousin: accepted.
+- Optional, description: "most" is kept («بیشترشان»), but «هنوز در برنامه‌ها بودند» is vaguer than "still used the apps", which is the article's point (accounts fell, use didn't). Correction (155 characters): «تا ۱۱ دسامبر ۲۰۲۶ ممنوعیت استرالیا حساب زیر ۱۶ ساله‌ها را کم کرد، اما بیشترشان هنوز از برنامه‌ها استفاده می‌کردند و پژوهشی که یافتیم حالشان را نسنجیده بود.»
+- Optional: footnote 3 "(2026)" → «(۲۰۲۶)».
+- Round 2: fixed in 1f88290. The description now says «از برنامه‌ها استفاده می‌کردند», with «هیچ» kept, which is closer to the source (159 characters). The year in footnote 3 is now Persian digits. Nothing else changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -154,4 +161,6 @@ Both required fixes are in, word for word: the description keeps «ningún estud
 | Language fr        | pass    | 055ea55622aa76a0 | language-fr-9    | 2026-12-11 |
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
 | Language es        | pass    | 3975e37f15ec57e3 | language-es-10   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-9  | 2026-12-11 |
+| Language fa        | pass    | ad1d1f2be95c946b | language-fa-9    | 2026-12-11 |
 | Advisor            | pass    | 19bac7a11177b4c2 | advisor          | 2026-12-11 |
