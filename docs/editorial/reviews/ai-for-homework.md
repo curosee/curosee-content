@@ -118,6 +118,7 @@ Checked the diff (f2d3ad1): footnotes 2-6 are the round 1 lines; « sont assimi
 - None blocking. The origin/main link sentence is translated and sourceHash is ee7e2dc1946aa3ba. All figures (1,000, 48%, 17%, 127%), ages, the table, France 2025, UNESCO 2023, OpenAI 13/18 and footnotes match. The ChatGPT quote is paraphrased without quotation marks, with the English wording kept in footnote 6: fine.
 - Cultural swaps, accepted: "the history essay" → «تحقیق درس تاریخ», and the section to match («تحقیق امشب»، «حرف اصلی تحقیقش»). Same written assignment, same subject, no fact changes. "(4e)" → «(کلاس 4e در فرانسه)»: a gloss, the ministry is already France's; no new claim.
 - Optional: footnote 1 "(2025)" → «(۲۰۲۵)» as in the other footnotes; «به خوبیِ» → «به‌خوبیِ»، «به جای دادن» → «به‌جای دادن».
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: footnotes: dates, access notes and glosses in Arabic.
 
 ## Verdicts
 
