@@ -67,7 +67,7 @@ Una rutina corta, usada igual cada día, hace gran parte del trabajo por ti.
 **Al final**
 
 - Deja que tu hijo pulse «apagar». Tener una tarea le da algo de control.
-- Pasa directamente a lo siguiente: «Apagado. ¿Quién llega al baño a la pata coja?».
+- Pasa directamente a lo siguiente: «Apagado. ¿Quién llega al baño saltando en un pie?».
 - Elogia el esfuerzo, no solo el resultado: «Era difícil parar y lo has conseguido».
 
 Con los mayores, decide las normas con ellos y escríbelas. Nuestro artículo sobre [las normas familiares de pantallas](/articles/family-screen-rules) y la herramienta [Plan familiar de medios](/tools/media-plan) pueden ayudarte.
