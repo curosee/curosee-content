@@ -119,7 +119,7 @@ Diseñen juntos su propio juego de mesa, inspirado en el videojuego favorito de 
 3. Hagan tarjetas con retos o preguntas y usen monedas o botones como fichas.
 4. Jueguen una primera partida y luego deja que tu hijo cambie las reglas para mejorarlo.
 
-**Tiempo:** de 30 a 40 minutos. **Edades:** a partir de 6 años. **Necesitas:** papel, rotuladores, un dado o una ruleta de papel, monedas o botones. Mantén las piezas pequeñas lejos de los niños menores de 3 años.
+**Tiempo:** de 30 a 40 minutos. **Edades:** a partir de 6 años. **Necesitas:** papel, marcadores, un dado o una ruleta de papel, monedas o botones. Mantén las piezas pequeñas lejos de los niños menores de 3 años.
 
 Este artículo ofrece información general y no sustituye el consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
