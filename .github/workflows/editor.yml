@@ -3,6 +3,16 @@ name: Editor
 # Sveltia CMS editor (editor/, served on editor.curosee.com). Checks that the CMS config still matches the content
 # schemas and the files in content/, that the security headers agree, that the build has SRI, and runs the headless
 # smoke test against a mock of the GitHub API (no token or network access to GitHub needed).
+#
+# Deploying: the editor is deployed like the app, by the app repo's pipeline on its production runner
+# (curosee/curosee.com "Deploy Editor", .github/workflows/deploy-editor.yml): it pins the Coolify editor app to the
+# tip of this repo's main, builds, waits and smoke-tests editor.curosee.com. After the checks pass on a push to main
+# that changed editor/ (or a manual run with "deploy" ticked), the last job here requests that deploy.
+#
+# Three jobs on purpose (docs/DEPLOY_TRIGGER.md):
+# - editor: checkout, npm ci and repo scripts, with NO secrets.
+# - changes: asks the GitHub API whether the push touched editor/. No checkout, no repo code.
+# - deploy: holds APP_DEPLOY_TOKEN and runs only curl. No checkout, no npm, no repo code.
 on:
   pull_request:
     branches: [main]
@@ -21,6 +31,11 @@ on:
       - 'scripts/lib/**'
       - '.github/workflows/editor.yml'
   workflow_dispatch:
+    inputs:
+      deploy:
+        description: After the checks pass, request a deploy of editor.curosee.com (main only)
+        type: boolean
+        default: false
 
 concurrency:
   group: editor-${{ github.ref }}
@@ -29,18 +44,19 @@ concurrency:
 permissions:
   contents: read
 
-defaults:
-  run:
-    working-directory: editor
-
 jobs:
   editor:
     name: editor config, build and smoke test
     # Pinned: Playwright 1.58 (editor/package.json) has no Chromium build for ubuntu-latest (26.04).
     runs-on: ubuntu-24.04
     timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: editor
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-node@v4
         with:
@@ -67,3 +83,69 @@ jobs:
 
       - name: Smoke test (sign in, open, right-to-left pane, edit and save against a GitHub API mock)
         run: npm run smoke
+
+  changes:
+    name: Did editor/ change?
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      deploy: ${{ steps.diff.outputs.deploy }}
+    steps:
+      - id: diff
+        env:
+          EVENT: ${{ github.event_name }}
+          MANUAL: ${{ inputs.deploy }}
+          BEFORE: ${{ github.event.before }}
+          SHA: ${{ github.sha }}
+          REPO: ${{ github.repository }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            echo "deploy=${MANUAL:-false}" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          # A push: deploy when a changed file is under editor/. If the comparison is not available (first push,
+          # force push, more files than the API lists), deploy: redeploying main is harmless.
+          if ! [[ "$BEFORE" =~ ^[0-9a-f]{40}$ ]] || [[ "$BEFORE" =~ ^0+$ ]]; then
+            echo "deploy=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          if ! files="$(gh api "repos/$REPO/compare/$BEFORE...$SHA" --jq '(.files | length), .files[].filename')"; then
+            echo "deploy=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          count="$(printf '%s\n' "$files" | head -n1)"
+          if ! [[ "$count" =~ ^[0-9]+$ ]] || [ "$count" -ge 300 ] || printf '%s\n' "$files" | tail -n +2 | grep -q '^editor/'; then
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "deploy=false" >> "$GITHUB_OUTPUT"
+            echo "No change under editor/: the editor reads content from GitHub, no deploy needed." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+  deploy:
+    name: Request editor deploy
+    needs: [editor, changes]
+    if: github.ref == 'refs/heads/main' && needs.changes.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
+    # Keep this job to the curl below: no checkout, no setup-node, no npm, no repo scripts.
+    steps:
+      - name: Request deploy (workflow_dispatch of deploy-editor.yml in curosee/curosee.com)
+        env:
+          APP_DEPLOY_TOKEN: ${{ secrets.APP_DEPLOY_TOKEN }}
+        run: |
+          if [ -z "$APP_DEPLOY_TOKEN" ]; then
+            echo "::notice::APP_DEPLOY_TOKEN is not set: no deploy requested. Run 'Deploy Editor' in curosee/curosee.com to deploy."
+            exit 0
+          fi
+          status=$(curl -sS -o "$RUNNER_TEMP/response.txt" -w '%{http_code}' -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer ${APP_DEPLOY_TOKEN}" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            https://api.github.com/repos/curosee/curosee.com/actions/workflows/deploy-editor.yml/dispatches \
+            -d '{"ref":"main","inputs":{"content_ref":"main"}}')
+          if [ "$status" != "204" ]; then
+            echo "::error::Editor deploy request failed (HTTP $status). Check APP_DEPLOY_TOKEN (docs/DEPLOY_TRIGGER.md)."
+            cat "$RUNNER_TEMP/response.txt"
+            exit 1
+          fi
+          echo "Editor deploy requested for ${GITHUB_SHA}: see the 'Deploy Editor' runs in curosee/curosee.com." >> "$GITHUB_STEP_SUMMARY"
