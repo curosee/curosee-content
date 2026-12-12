@@ -70,11 +70,25 @@ Round 1 answers (writer-5k, 2026-12-11, new Text f2e80061ce50d06a):
 
 Round 2, quality and safety (safety-k, 2026-12-11, Text f2e80061ce50d06a): both required fixes are in ("Less phone use in the school day... the studies that measured it agree on"; "Your child has a point if the complaint is..."). The Norway limits cell and the Dutch medical sentence (sources fixes) stay safe: medical needs still go to the school's exceptions. Walk-and-talk kept: same family as two published walks but tied to the school day and break time, not a copy. No new problem. Pass.
 
+### Language ar (language-ar-8, round 1)
+
+Fail: one evidence sentence says something the study did not find.
+
+1. US row, "Its limits": "نتائج الاختبارات قريبة من الصفر في المتوسط" says pupils' test scores were close to zero. The study found the ban's effect on test scores was close to zero (Allcott et al., see Sources). Correction: "الأثر في نتائج الاختبارات قريب من الصفر في المتوسط. ولا تحسّن واضح في الانتباه داخل الصف، ولا انخفاض واضح في التنمّر الإلكتروني[^4]".
+
+Checked and fine otherwise: sourceHash f5fa87a9d6f2554c is the current en Hash (unchanged on origin/main). Every number (317, 74.9/58.7/27.7%, 1,227, 12 to 15, 30 schools 20/10, 40 and 30 minutes, five studies, 2024-2026), the five footnotes and all links match; the course link text is «كن أنت التغيير». "A link, but not a cause", "no difference in wellbeing", "don't ask your child to keep a phone hidden against the rules" and the medical exception are kept. Quoted lines are our own. Title 31 characters, description 160.
+
+### Language ar (language-ar-8, round 2)
+
+None. Fixed (97cca6d): the US row now reads "الأثر في نتائج الاختبارات قريب من الصفر في المتوسط", word for word. Nothing else changed; sourceHash still f5fa87a9d6f2554c.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             |         | f2e80061ce50d06a | writer-5k | 2026-12-11 |
-| Sources            | pass    | f2e80061ce50d06a | sources-k | 2026-12-11 |
-| Quality and safety | pass    | f2e80061ce50d06a | safety-k  | 2026-12-11 |
-| Advisor            | pass    | f2e80061ce50d06a | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             |         | f2e80061ce50d06a | writer-5k       | 2026-12-11 |
+| Sources            | pass    | f2e80061ce50d06a | sources-k       | 2026-12-11 |
+| Quality and safety | pass    | f2e80061ce50d06a | safety-k        | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-9 | 2026-12-11 |
+| Language ar        | pass    | 22aac8c0002e9688 | language-ar-8   | 2026-12-11 |
+| Advisor            | pass    | f2e80061ce50d06a | advisor         | 2026-12-11 |

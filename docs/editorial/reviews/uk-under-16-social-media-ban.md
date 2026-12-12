@@ -76,11 +76,31 @@ Quality and safety, follow-ups (2026-12-11), safety-f: pass. The new paragraph m
 
 Sources, follow-up (sources-f, 2026-12-11, Text 5817eee9e3b20b73): new paragraph checked. "Australia's under-16 ban began in December 2025": matches do-social-media-bans-work and SBS News (7 December 2026, its [^2]): "taking effect on 10 December 2025". "France's under-15 ban was struck down before it applied": matches france-under-15-social-media-law; décision n° 2026-911 DC (opened today) declares article 1 contrary to the Constitution, and it was due from 1 September 2026. Both linked articles are published. No footnote added or renumbered. Pass.
 
+### Language ar (language-ar-8, round 1)
+
+None. Compared with origin/main's en (Hash 7cca5aa64ba2c9d1, the sourceHash in the file). The paragraph added on main is in, with the legal facts exact: Australia's under-16 ban began in December 2025; France's under-15 ban "أُبطل قبل أن يُطبَّق" (struck down before it applied). Dates (7 and 8 December 2026, March 2027, 26 May 2027, 29 April 2027, 7 May 2027, 11 December 2026), £18 million or 10%, the eleven apps, the exempt examples, the four footnotes and all links match. "Not law", "if approved" and "the duty is on the apps" are kept everywhere. The support sentence keeps "another adult they trust, or a service they can turn to, as well as you". Source quotations ("highly effective", "has not yet been made") are reported without quotation marks. Title 53, seo title 47 characters.
+
+Terms asked about:
+
+- «مجتمع الميم» for LGBTQ+: keep. It is the neutral term Arabic news media and NGOs use, it is the community's own word, not a slur, and it is widely understood. «مجتمع الميم-عين» is more inclusive but less known to parents; the long UN phrasing is too heavy for one item in a list.
+- «تطبيقات المنشورات» for feed apps: keep. Clear to a parent, and the article defines it ("apps for seeing other people's posts that have an endless feed..."). «تطبيقات الموجز» would be less clear.
+
+Optional:
+
+- "كل من لم يُثبت أنه في 16 عامًا أو أكثر" → "كل من لم يُثبت أنه بلغ 16 عامًا أو أكثر".
+- Step 4: the friend is the child's. "لتلتقوه وجهًا لوجه أو تتصلوا به" → "ليلتقيه طفلكم وجهًا لوجه أو يتصل به هذا الأسبوع".
+
+### Language ar (language-ar-8, round 2)
+
+None. Both optional notes were taken (f1b32e1): "أنه بلغ 16 عامًا أو أكثر" and step 4 "ليلتقيه طفلكم وجهًا لوجه أو يتصل به هذا الأسبوع". Nothing else changed; sourceHash still 7cca5aa64ba2c9d1.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             |         | 5817eee9e3b20b73 | writer-5k | 2026-12-11 |
-| Sources            | pass    | 5817eee9e3b20b73 | sources-f | 2026-12-11 |
-| Quality and safety | pass    | 5817eee9e3b20b73 | safety-f  | 2026-12-11 |
-| Advisor            | pass    | 5817eee9e3b20b73 | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             |         | 5817eee9e3b20b73 | writer-5k       | 2026-12-11 |
+| Sources            | pass    | 5817eee9e3b20b73 | sources-f       | 2026-12-11 |
+| Quality and safety | pass    | 5817eee9e3b20b73 | safety-f        | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-9 | 2026-12-11 |
+| Language ar        | pass    | e320cfa78222e399 | language-ar-8   | 2026-12-11 |
+| Advisor            | pass    | 5817eee9e3b20b73 | advisor         | 2026-12-11 |

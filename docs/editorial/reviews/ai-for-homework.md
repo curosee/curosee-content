@@ -69,11 +69,25 @@ Quality and safety, follow-ups (2026-12-11), safety-f: pass. The new sentence of
 
 Sources, follow-up (sources-f, 2026-12-11, Text 96efadb8239bca22): cross-links only (explain-ai-to-a-child, is-chatgpt-safe-for-kids), both published. No claim or footnote changed. Pass.
 
+### Language ar (language-ar-8, round 1)
+
+None. Compared with origin/main's en (Hash ee7e2dc1946aa3ba, the sourceHash in the file). The sentence added on main, with the explain-ai-to-a-child and is-chatgpt-safe-for-kids links, is in. All numbers (1,000, 48%, 17%, 127%, 13, 18, 4e, 2025, 2023), the three age bands, the six footnotes and the three article links and /tools/media-plan («خطة الإعلام العائلية») match. The source's quotations (Wharton's "hints rather than directly giving answers", OpenAI's "might sound confident") are reported without quotation marks, so no translated quote is shown as their words. The quoted lines left are our own (the hint sentence, "ولكن لماذا؟"). Title 56 characters. Arabic punctuation and Western digits throughout.
+
+Optional:
+
+- "مع إذن أحد الوالدين دون 18" can be read as a parent under 18. Better: "ومع إذن أحد الوالدين لمن هم دون 18 عامًا".
+
+### Language ar (language-ar-8, round 2)
+
+None. The optional note was taken (3f11dfc): "ومع إذن أحد الوالدين لمن هم دون 18 عامًا". Nothing else changed; sourceHash still ee7e2dc1946aa3ba.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | 96efadb8239bca22 | writer-5j | 2026-12-11 |
-| Sources            | pass    | 96efadb8239bca22 | sources-f | 2026-12-11 |
-| Quality and safety | pass    | 96efadb8239bca22 | safety-f  | 2026-12-11 |
-| Advisor            | pass    | 96efadb8239bca22 | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written | 96efadb8239bca22 | writer-5j       | 2026-12-11 |
+| Sources            | pass    | 96efadb8239bca22 | sources-f       | 2026-12-11 |
+| Quality and safety | pass    | 96efadb8239bca22 | safety-f        | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-9 | 2026-12-11 |
+| Language ar        | pass    | d52d81f852a42e37 | language-ar-8   | 2026-12-11 |
+| Advisor            | pass    | 96efadb8239bca22 | advisor         | 2026-12-11 |

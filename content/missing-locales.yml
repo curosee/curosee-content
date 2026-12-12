@@ -5,7 +5,7 @@ articles:
     locales: [fr, fa]
     reason: due 2026-12-25
   ai-for-homework:
-    locales: [fr, es, ar, fa]
+    locales: [fr, es, fa]
     reason: due 2026-12-25
   ai-toys-for-children:
     locales: [fr, es, fa]
@@ -29,13 +29,13 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   do-school-phone-bans-help:
-    locales: [fr, es, ar, fa]
+    locales: [fr, es, fa]
     reason: due 2026-12-25
   do-social-media-bans-work:
-    locales: [fr, es, ar, fa]
+    locales: [fr, es, fa]
     reason: due 2026-12-25
   explain-ai-to-a-child:
-    locales: [fr, es, ar, fa]
+    locales: [fr, es, fa]
     reason: due 2026-12-25
   family-digital-detox-plan:
     locales: [fr, es, ar, fa]
@@ -44,7 +44,7 @@ articles:
     locales: [fr, es, ar]
     reason: due 2027-01-01
   france-under-15-social-media-law:
-    locales: [fr, es, ar, fa]
+    locales: [fr, es, fa]
     reason: due 2026-12-25
   free-fire-and-pubg-for-kids:
     locales: [es]
@@ -107,7 +107,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   uk-under-16-social-media-ban:
-    locales: [fr, es, ar, fa]
+    locales: [fr, es, fa]
     reason: due 2026-12-25
   whatsapp-age-and-class-groups:
     locales: [es, fa]

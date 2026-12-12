@@ -76,13 +76,27 @@ Writer, follow-ups (2026-12-11), editor-f: from safety-f's note (record 21bfa38)
 
 Sources, follow-up 2 (sources-f, 2026-12-11, Text f41dc5f4ed3ed98e): "required the big platforms to take reasonable steps to keep under-16s off accounts since December 2025" now matches do-social-media-bans-work and the law's wording; my earlier non-blocking note is done. Pass.
 
+### Language ar (language-ar-8, round 1)
+
+None. Compared with origin/main's en (Hash b8aab7dd69b16ba7, the sourceHash in the file). The sentence added on main (Australia since December 2025, UK draft rules, two links) is in. Legal facts exact: law adopted 21 July 2026; article 1 banned networks under 15 from 1 September 2026; decision n° 2026-911 DC of 14 August 2026 struck down that article "وتلك المادة وحدها", for the three reasons given (every network whatever its features, no way for parents to allow a service, age proof for everyone with no legal safeguards); the rest became loi n° 2026-813 of 24 August 2026; the 2023 "digital majority" law never came into force; lycée phone ban from la rentrée 2026-2027 with medical use allowed; narrower draft sent on 14 September 2026, 13 to 15 with a parent's express permission; KIDS Act not law. Seven footnotes and all links match. Title 59 characters.
+
+Optional:
+
+- The draft paragraph is in the present tense ("ذلك المشروع الأضيق يحظر... ويظلّ بإمكان"); the source says "would" and "could". The next sentence says it is not a law, so the meaning holds, but better: "سيحظر ذلك المشروع الأضيق، إن أُقرّ، الشبكات على من هم دون 15 عامًا فقط إن كانت فيها خاصية خطرة... وسيظلّ بإمكان الأطفال من 13 إلى 15 عامًا الانضمام بإذن صريح من أحد الوالدين."
+
+### Language ar (language-ar-8, round 2)
+
+None. The optional note was taken (e1f4d8c): "سيحظر ذلك المشروع الأضيق، إن أُقرّ، ..." and "وسيظلّ بإمكان الأطفال من 13 إلى 15 عامًا". The legal facts are unchanged. Nothing else changed; sourceHash still b8aab7dd69b16ba7.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             |         | f41dc5f4ed3ed98e | writer-5k | 2026-12-11 |
-| Sources            | pass    | f41dc5f4ed3ed98e | sources-f | 2026-12-11 |
-| Quality and safety | pass    | f41dc5f4ed3ed98e | safety-f  | 2026-12-11 |
-| Translator fr      |         |                  |           |            |
-| Language fr        | pending |                  |           |            |
-| Advisor            | pass    | f41dc5f4ed3ed98e | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             |         | f41dc5f4ed3ed98e | writer-5k       | 2026-12-11 |
+| Sources            | pass    | f41dc5f4ed3ed98e | sources-f       | 2026-12-11 |
+| Quality and safety | pass    | f41dc5f4ed3ed98e | safety-f        | 2026-12-11 |
+| Translator fr      |         |                  |                 |            |
+| Language fr        | pending |                  |                 |            |
+| Translator ar      | written |                  | translator-ar-9 | 2026-12-11 |
+| Language ar        | pass    | f2215ab116743b36 | language-ar-8   | 2026-12-11 |
+| Advisor            | pass    | f41dc5f4ed3ed98e | advisor         | 2026-12-11 |
