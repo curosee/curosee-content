@@ -138,6 +138,8 @@ Optional, not a fail:
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: «بخش اول» → «ماژول اول» for the free first course module.
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -153,5 +155,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: «بخش اول» → «ماژ�
 | Translator fr      | written |                  | translator-fr-12 | 2026-12-11 |
 | Language fr        | pass    | d71614fe0b2eb1ee | language-fr-12   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-12 | 2026-12-11 |
-| Language fa        | pass    | e97425900446e37d | language-fa-10   | 2026-12-11 |
+| Language fa        | pass    | 3e3c34409fd059bd | language-fa-fA   | 2026-12-12 |
 | Advisor            | pass    | 52f31b2e80ca33a6 | advisor          | 2026-12-11 |

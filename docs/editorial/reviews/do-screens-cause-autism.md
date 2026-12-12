@@ -116,6 +116,8 @@ Checked the diff (c984091): the new title « Les écrans causent-ils l'autisme ?
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: meta-analysis words (به‌اندازهٔ کافی پشتوانه ندارد) now reported speech, no quotation marks; Arabic title gloss in Persian; footnote years and dates in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
@@ -131,5 +133,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: meta-analysis words (به‌ا�
 | Translator fr      | written              |                  | translator-fr-3 | 2026-12-11 |
 | Language fr        | pass                 | b19c664c2b413920 | language-fr-3   | 2026-12-11 |
 | Translator fa      | written              |                  | translator-fa-2 | 2026-12-11 |
-| Language fa        | pass                 | e801acf66376f237 | language-fa-2   | 2026-12-11 |
+| Language fa        | pass                 | 66e06aabfb280013 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass                 | d964b6c648494815 | advisor         | 2026-12-11 |

@@ -109,6 +109,8 @@ Checked the diff (1e6b9b3): description "Éteignez sans culpabiliser, regardez l
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژول»; footnote years and dates in Persian, pages and news-release note in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -124,5 +126,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژو
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
 | Language fr        | pass    | 633840202961698c | language-fr-1   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
-| Language fa        | pass    | a4dbc648a2c9810a | language-fa-1   | 2026-12-11 |
+| Language fa        | pass    | e80a2a6cf2de2821 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | d125a2c2a1917161 | advisor         | 2026-12-11 |

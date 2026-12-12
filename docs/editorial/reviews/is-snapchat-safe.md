@@ -122,6 +122,8 @@ Compared with `index.en.md`, and Snapchat's names with its Spanish help pages an
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = pocket aid title «شروع گفت‌وگو».
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -137,5 +139,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = pocket aid title «
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |
 | Language es        | pass    | ec13c2a6912ed9f2 | language-es-8   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-7 | 2026-12-11 |
-| Language fa        | pass    | 837574144eda39b5 | language-fa-7   | 2026-12-11 |
+| Language fa        | pass    | 643e5b4cd7292a65 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | cf412c81baf69a9c | advisor         | 2026-12-11 |

@@ -96,6 +96,8 @@ Pass. New title "Tabla de rutina para dormir: imprímela y haz que funcione" (57
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = title «جدول روال خواب (خالی)»; chart line quoted as in the UI, «قصه‌ی شب محبوب ما در این هفته»; footnote years and dates in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -110,5 +112,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = title «جدول ر
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |
 | Language es        | pass    | 562954686a884d30 | language-es-4   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
-| Language fa        | pass    | 8cd4171eaa177682 | language-fa-4   | 2026-12-11 |
+| Language fa        | pass    | 00e67c2fe4785a36 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | a407a6c82d5532a0 | advisor         | 2026-12-11 |

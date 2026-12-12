@@ -126,6 +126,8 @@ The three wordings are in exactly as given (c266ec9): «cortinas y persianas con
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = title «کارت‌های فعالیت بدون صفحه‌نمایش: همه با هم».
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -140,5 +142,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = title «کارت‌
 | Translator es      | written |                  | translator-es-11 | 2026-12-11 |
 | Language es        | pass    | ed64c79e06e1a17c | language-es-11   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
-| Language fa        | pass    | e3196c1e84ef7f6f | language-fa-12   | 2026-12-11 |
+| Language fa        | pass    | 1ab9b83f0c036834 | language-fa-fA   | 2026-12-12 |
 | Advisor            | pass    | 59f2130b87cb9693 | advisor          | 2026-12-11 |

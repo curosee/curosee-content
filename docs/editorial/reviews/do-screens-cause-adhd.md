@@ -121,6 +121,8 @@ Checked the diff (199ab2a): « peut contacter l'enseignante » and « ce n'est p
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote years and dates in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -136,5 +138,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote years and dates in Per
 | Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |
 | Language fr        | pass    | 73d2b9a399dd64bb | language-fr-3   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
-| Language fa        | pass    | 17d81213dedaba86 | language-fa-2   | 2026-12-11 |
+| Language fa        | pass    | 640933d369d3f450 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | 479612830be41215 | advisor         | 2026-12-11 |

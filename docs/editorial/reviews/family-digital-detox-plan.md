@@ -105,6 +105,8 @@ None.
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = title «کارت‌های فعالیت بدون صفحه‌نمایش: سن ۳ تا ۵».
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -119,5 +121,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = title «کارت‌
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
 | Language ar        | pass    | f26d9b8dd60241b8 | language-ar-9    | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
-| Language fa        | pass    | d59464647af6999b | language-fa-12   | 2026-12-11 |
+| Language fa        | pass    | bd8881247d152a83 | language-fa-fA   | 2026-12-12 |
 | Advisor            | pass    | 6e19dbf5f4733bb6 | advisor          | 2026-12-11 |

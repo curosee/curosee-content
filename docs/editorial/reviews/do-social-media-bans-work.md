@@ -150,6 +150,8 @@ Both required fixes are in, word for word: the description keeps «ningún estud
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: headline word «جواب می‌دهد» no longer in quotation marks (our translation).
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass. Optional: «بخش نخست و رایگان دورهٔ ما» → «ماژول نخست و رایگان دورهٔ ما», as in the other course links.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -164,5 +166,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: headline word «جواب می�
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
 | Language es        | pass    | 3975e37f15ec57e3 | language-es-10   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-9  | 2026-12-11 |
-| Language fa        | pass    | ad1d1f2be95c946b | language-fa-9    | 2026-12-11 |
+| Language fa        | pass    | 5a15134df64595df | language-fa-fA   | 2026-12-12 |
 | Advisor            | pass    | 19bac7a11177b4c2 | advisor          | 2026-12-11 |

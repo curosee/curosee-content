@@ -139,6 +139,8 @@ None blocking. Optional:
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote years and dates in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -154,5 +156,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote years and dates in Per
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |
 | Language es        | pass    | 7772a9a73a01a883 | language-es-9   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
-| Language fa        | pass    | e52e5fd5bb02b439 | language-fa-8   | 2026-12-11 |
+| Language fa        | pass    | 4a93b2576b58d292 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | e9b028372cf046db | advisor         | 2026-12-11 |

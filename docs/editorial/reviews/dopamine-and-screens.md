@@ -112,6 +112,8 @@ None. Fixed as given (909f0fd): "كل ما يحدث أن العادة لا تت�
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژول»; footnote years and dates in Persian ("updated" note in Persian).
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -126,5 +128,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژو
 | Translator ar      | written |                  | translator-ar-4   | 2026-12-11 |
 | Language ar        | pass    | 38510f51633c969c | language-ar-3     | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-3   | 2026-12-11 |
-| Language fa        | pass    | c8e81f444404a94b | language-fa-3     | 2026-12-11 |
+| Language fa        | pass    | 933fc98626f24184 | language-fa-fA    | 2026-12-12 |
 | Advisor            | pass    | 6fa2bbc9482037ba | advisor           | 2026-12-11 |

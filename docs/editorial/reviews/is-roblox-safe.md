@@ -132,6 +132,8 @@ Fixed: «نقل‌قول‌های PEGI و Roblox را خودمان از انگل
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = tool title «برنامه، بازی و سریال مناسب سن»; footnote dates and "page read on" in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass. Optional: the Roblox quote «ممکن است بسته به منطقه فرق کند» (line 32) is covered by the "translated by us" note in the PEGI paragraph; reported speech would read cleaner there too («...به گفتهٔ خودش سن‌ها و تنظیمات ممکن است بسته به منطقه فرق کند...»).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -147,5 +149,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = tool title «برن
 | Translator fr      | written |                  | translator-fr-6 | 2026-12-11 |
 | Language fr        | pass    | a7a2b519f3732ad4 | language-fr-6   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |
-| Language fa        | pass    | 896477d6d3185f04 | language-fa-6   | 2026-12-11 |
+| Language fa        | pass    | 202530f4be2de572 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | 250f3b4828627e5e | advisor         | 2026-12-11 |

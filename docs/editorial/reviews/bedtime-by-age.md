@@ -143,6 +143,8 @@ Pass. New title "¿A qué hora debe acostarse mi hijo? Horas de sueño y tabla" 
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = titles «جدول روال خواب (خالی)» and «خواب و صفحه‌ها»; footnote years and dates in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -157,5 +159,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = titles «جدول �
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |
 | Language es        | pass    | fc8a0f625d2d7256 | language-es-4   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-3 | 2026-12-11 |
-| Language fa        | pass    | 8d3dfa75a0cdfa93 | language-fa-3   | 2026-12-11 |
+| Language fa        | pass    | c3aaa5551f40f26b | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | 2453610759797052 | advisor         | 2026-12-11 |

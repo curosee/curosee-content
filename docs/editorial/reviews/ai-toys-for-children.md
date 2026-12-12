@@ -151,6 +151,8 @@ Checked the diff (51a49db): the 11 footnote lines are the round 1 lines, charact
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: link text to the together cards = title «کارت‌های فعالیت بدون صفحه‌نمایش: همه با هم».
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -165,5 +167,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: link text to the together cards
 | Translator fr      | written |                  | translator-fr-9 | 2026-12-11 |
 | Language fr        | pass    | 9a376bc5041111fc | language-fr-9   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-9 | 2026-12-11 |
-| Language fa        | pass    | 341a04ff3c689757 | language-fa-9   | 2026-12-11 |
+| Language fa        | pass    | 1d707df650cd0947 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | eb23c778a4edb088 | advisor         | 2026-12-11 |

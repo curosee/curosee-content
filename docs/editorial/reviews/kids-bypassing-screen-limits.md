@@ -126,6 +126,8 @@ Checked the diff (f94d9fa): "son grand frère ou sa grande sœur", then "Le tél
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: Google's words (هیچ فیلتری کامل نیست) now reported speech; survey note and dates in footnote 1 in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -138,7 +140,7 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: Google's words (هیچ فیلت
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
 | Language ar        | pass    | 5fe9a9532ec50962 | language-ar-5   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
-| Language fa        | pass    | 765c5dc54487a470 | language-fa-5   | 2026-12-11 |
+| Language fa        | pass    | daaee552b97593af | language-fa-fA  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
 | Language fr        | pass    | 16efea40ffbe3cc3 | language-fr-5   | 2026-12-11 |
 | Advisor            | pass    | 64cf7a5fd287faf5 | advisor         | 2026-12-11 |

@@ -107,6 +107,8 @@ Optional:
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: link text to the together cards = title «کارت‌های فعالیت بدون صفحه‌نمایش: همه با هم».
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -121,5 +123,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: link text to the together cards
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |
 | Language es        | pass    | 53faf945a45875bb | language-es-12   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-11 | 2026-12-11 |
-| Language fa        | pass    | cbe2ec0b378a6d81 | language-fa-11   | 2026-12-11 |
+| Language fa        | pass    | 89f725f26f8a75ba | language-fa-fA   | 2026-12-12 |
 | Advisor            | pass    | d63624313a231fcb | advisor          | 2026-12-11 |

@@ -118,6 +118,8 @@ Applied in 2a3aa93: «دو ساعت است فرزندتان ...» and «او م�
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote dates and "no date on page, read" in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -132,5 +134,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote dates and "no date on 
 | Translator es      | written |                  | translator-es-6   | 2026-12-11 |
 | Language es        | pass    | b8abd9410c57da94 | language-es-6     | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-5   | 2026-12-11 |
-| Language fa        | pass    | eb8f79c4fc298f5d | language-fa-5     | 2026-12-11 |
+| Language fa        | pass    | bcfbb022d0bcb128 | language-fa-fA    | 2026-12-12 |
 | Advisor            | pass    | 59a83ec153bafcde | advisor           | 2026-12-11 |

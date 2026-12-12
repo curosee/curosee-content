@@ -124,6 +124,8 @@ Sources, follow-up (sources-f, 2026-12-11, Text c8e7b601a0417860): punctuation o
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژول»; UK group's term پرشتاب no longer in quotation marks (our translation); footnote years and dates in Persian, pages and news-release note in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -139,5 +141,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژو
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
 | Language ar        | pass    | b4fc14710a6c8323 | language-ar-2   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
-| Language fa        | pass    | e98f1739dcc51a0e | language-fa-2   | 2026-12-11 |
+| Language fa        | pass    | 5c12a2591d4f62b0 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | c8e7b601a0417860 | advisor         | 2026-12-11 |

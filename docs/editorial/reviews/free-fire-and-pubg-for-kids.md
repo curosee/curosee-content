@@ -130,6 +130,8 @@ Compared with `index.en.md`. Every number, rating, price, date, footnote (8) and
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = tool title «برنامه، بازی و سریال مناسب سن»; store-country glosses, "page read on" and dates in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
@@ -143,7 +145,7 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = tool title «برن
 | Translator fr      | written              |                  | translator-fr-6 | 2026-12-11 |
 | Language fr        | pass                 | b77c2cbc9f7452ce | language-fr-6   | 2026-12-11 |
 | Translator fa      | written              |                  | translator-fa-6 | 2026-12-11 |
-| Language fa        | pass                 | 3c0f392e130193d3 | language-fa-6   | 2026-12-11 |
+| Language fa        | pass                 | 6edcab57ebfe9692 | language-fa-fA  | 2026-12-12 |
 | Translator es      | written              |                  | translator-es-7 | 2026-12-11 |
 | Language es        | pass                 | 930e27f5026a3213 | language-es-8   | 2026-12-11 |
 | Advisor            | pass                 | b0d504529d1c9d49 | advisor         | 2026-12-11 |

@@ -109,6 +109,8 @@ Checked the diff (999a981): both optional fixes applied as written (« vous pous
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژول»; link text = title «کارت‌های فعالیت بدون صفحه‌نمایش: سن ۰ تا ۲»; UK group's words now reported speech; footnote years and dates in Persian, page in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -124,5 +126,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژو
 | Translator fr      | written                                     |                  | translator-fr-3 | 2026-12-11 |
 | Language fr        | pass                                        | e73fbd806c754d5f | language-fr-3   | 2026-12-11 |
 | Translator fa      | written                                     |                  | translator-fa-2 | 2026-12-11 |
-| Language fa        | pass                                        | 1e50f58d73691080 | language-fa-2   | 2026-12-11 |
+| Language fa        | pass                                        | 945ef9fef5ef90bd | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass                                        | bb44f3eedf411b15 | advisor         | 2026-12-11 |

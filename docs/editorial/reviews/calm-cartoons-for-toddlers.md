@@ -101,6 +101,8 @@ Checked the diff (ab503c2): the three optional fixes applied as written (« Celu
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = tool title «برنامه، بازی و سریال مناسب سن»; UK guidance's words (محتوای آرام و قابل‌پیش‌بینی) now reported speech; footnote years and dates in Persian, pages in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -115,5 +117,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = tool title «برن
 | Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |
 | Language fr        | pass    | afc5b9b6e85b7c4f | language-fr-3   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
-| Language fa        | pass    | 02a196e185d60c94 | language-fa-2   | 2026-12-11 |
+| Language fa        | pass    | b69705e9db16f7cb | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | 4228adb3d97fd1d9 | advisor         | 2026-12-11 |

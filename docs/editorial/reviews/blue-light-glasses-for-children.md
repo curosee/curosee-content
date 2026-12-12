@@ -99,6 +99,8 @@ Pass. "las lentes graduadas" and "frente a una pantalla" applied; nothing else c
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote years and dates in Persian; Summary, Belgium and (UK) glosses in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -113,5 +115,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote years and dates in Per
 | Translator es      | written |                  | translator-es-4   | 2026-12-11 |
 | Language es        | pass    | cef5a8bb189b25fb | language-es-4     | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-3   | 2026-12-11 |
-| Language fa        | pass    | 9a0fd23e247cb23f | language-fa-3     | 2026-12-11 |
+| Language fa        | pass    | c81fe62b6ed912b6 | language-fa-fA    | 2026-12-12 |
 | Advisor            | pass    | 333a94ad390a1d81 | advisor           | 2026-12-11 |

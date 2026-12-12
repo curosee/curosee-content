@@ -128,6 +128,8 @@ Checked the diff (771347b): the added sentence is gone, the paragraph now reads 
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote years and dates in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -143,5 +145,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote years and dates in Per
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
 | Language fr        | pass    | 8ce9150969d1e14e | language-fr-7   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-7 | 2026-12-11 |
-| Language fa        | pass    | 370f4d2af35c5e17 | language-fa-7   | 2026-12-11 |
+| Language fa        | pass    | f5d9db8c71f8fac8 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | b063d062a15b3757 | advisor         | 2026-12-11 |

@@ -118,6 +118,8 @@ None.
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = tool title «محاسبه‌گر زمان صفحه»; footnote years and dates in Persian; English notes (parent explainer, pages, launched, quoted in, Sweden gloss, China notice) in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: fail. Footnotes 2 and 4: a bare URL directly followed by «؛» takes the Arabic semicolon into the link (GFM autolink), so both links break. Fix [^2]: «https://doi.org/10.1542/peds.2025-075320؛ توضیح برای والدین:» → «https://doi.org/10.1542/peds.2025-075320. توضیح برای والدین:». Fix [^4]: «...24-hour-movement-guidelines-children-youth.html؛ عبارت مربوط به دو ساعت» → «...24-hour-movement-guidelines-children-youth.html. عبارت مربوط به دو ساعت». Everything else in the follow-up is right.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -130,7 +132,7 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = tool title «محا
 | Translator fr      | written |                  | translator-fr-6 | 2026-12-11 |
 | Language fr        | pass    | 86695b3e501e244f | language-fr-6   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |
-| Language fa        | pass    | 74956d1fbcb89998 | language-fa-6   | 2026-12-11 |
+| Language fa        | fail    | 0d8d09a3c4468fc6 | language-fa-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |
 | Language es        | pass    | 9a292ee27bf088c2 | language-es-8   | 2026-12-11 |
 | Advisor            | pass    | 5930d0b1142ef793 | advisor         | 2026-12-11 |

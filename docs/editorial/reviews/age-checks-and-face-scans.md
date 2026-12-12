@@ -87,6 +87,8 @@ Source unchanged on origin/main; sourceHash bc8af9fe2950fa61 matches.
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژول» for the free first course module.
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -101,5 +103,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژو
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
 | Language fr        | pass    | 97f4a9f75047a4af | language-fr-8   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
-| Language fa        | pass    | ea6d26eb86b4b916 | language-fa-8   | 2026-12-11 |
+| Language fa        | pass    | 22b8f6f76b1ab7c6 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | 72c0570d1c86bfdd | advisor         | 2026-12-11 |

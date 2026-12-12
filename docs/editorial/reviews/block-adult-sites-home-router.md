@@ -125,6 +125,8 @@ Optional:
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote dates and "For example" in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -140,5 +142,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote dates and "For example
 | Translator fr      | written                                     |                  | translator-fr-6 | 2026-12-11 |
 | Language fr        | pass                                        | 71f548a0d3022250 | language-fr-6   | 2026-12-11 |
 | Translator fa      | written                                     |                  | translator-fa-6 | 2026-12-11 |
-| Language fa        | pass                                        | 29067e3ea67bb783 | language-fa-6   | 2026-12-11 |
+| Language fa        | pass                                        | 77ad7663d628957e | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass                                        | 1ca93e6f7415b76a | advisor         | 2026-12-11 |

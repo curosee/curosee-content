@@ -166,6 +166,8 @@ Diff 5ab4099 checked: fixes 1-3 applied word for word (opening "¿Puede un menor
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژول».
 
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -181,5 +183,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژو
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |
 | Language es        | pass    | 122fe08dc88d94e4 | language-es-9   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
-| Language fa        | pass    | c702fb8d2d4dbb98 | language-fa-8   | 2026-12-11 |
+| Language fa        | pass    | d0e6aa13c8d7417b | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | 36642aa8723b4922 | advisor         | 2026-12-11 |
