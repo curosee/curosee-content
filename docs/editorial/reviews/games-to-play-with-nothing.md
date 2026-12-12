@@ -114,6 +114,16 @@ Optional (the first two recommended, both safety lines, though neither loses the
 
 The three wordings are in exactly as given (c266ec9): «cortinas y persianas con cordones colgantes», «revisa cualquier sitio con agua y cualquier coche cercano, maletero incluido», «El juego se para en cuanto alguien diga basta». Nothing else changed; sourceHash current. Pass.
 
+### Language fa (language-fa-12, round 1)
+
+- Required, safety sentence: «اگر کودکی پیدا نشد، هر آبی را و هر ماشینی را که نزدیک است، صندوق عقبش را هم، بگردید.» «هر آبی را … بگردید» is not Persian ("search every water"), and «آبی» can be read as "blue". Write: «اگر کودکی پیدا نشد، هر جایی را که آب دارد و هر ماشینی را که نزدیک است، صندوق عقبش را هم، بگردید.»
+- Checked, fine: "nothing on the head or neck" → «هیچ بازی‌ای روی سر یا گردن کسی نباشد» is as clear as the source and as strong. "curtains with blind cords" → «پرده‌هایی که بند کرکره دارند»: the cord that strangles (RCH, footnote 3) is named. All other hide-and-seek rules (agree rooms, count every child, under 5s with an adult, the never-places, cars and boots), the small-flat rules (floor, stove, sleeping baby, windows closed and locked, nothing to climb near them, furniture strapped) and the back-drawing consent steps ("never on the neck", stop at "stop") match. Game names («مجسمه»، «بشین پاشو»، «نشین»/«پانشو»، «آینه») and the activity titles match. The booklet is paraphrased, not quoted. Footnotes 1-5 match. sourceHash 564398cc13b1ecfc, status machine, title 51 characters.
+- Optional: the intro's added «برای بازی در خانه بدون وسایل» repeats the title; it can go.
+
+### Language fa (language-fa-12, round 2)
+
+- None. The required fix is in, word for word: «اگر کودکی پیدا نشد، هر جایی را که آب دارد و هر ماشینی را که نزدیک است، صندوق عقبش را هم، بگردید.» The optional cut of «برای بازی در خانه بدون وسایل» from the first paragraph is fine: the fa main_query «بازی در خانه بدون وسایل» (plan.csv) is still in the title, word for word, which is where the Translator step 3 asks for it (title or first paragraph). Nothing else changed (0bafe8f); sourceHash 564398cc13b1ecfc.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -121,12 +131,12 @@ The three wordings are in exactly as given (c266ec9): «cortinas y persianas con
 | Writer             | written |                  | writer-5l        | 2026-12-11 |
 | Sources            | pass    | 59f2130b87cb9693 | sources-l        | 2026-12-11 |
 | Quality and safety | pass    | 59f2130b87cb9693 | safety-l         | 2026-12-11 |
-| Translator fa      |         |                  |                  |            |
-| Language fa        | pending |                  |                  |            |
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
 | Language fr        | pass    | 5db3c974bf899efc | language-fr-10   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
 | Language ar        | pass    | c08628ca9cef2c3e | language-ar-9    | 2026-12-11 |
 | Translator es      | written |                  | translator-es-11 | 2026-12-11 |
 | Language es        | pass    | ed64c79e06e1a17c | language-es-11   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
+| Language fa        | pass    | e3196c1e84ef7f6f | language-fa-12   | 2026-12-11 |
 | Advisor            | pass    | 59f2130b87cb9693 | advisor          | 2026-12-11 |

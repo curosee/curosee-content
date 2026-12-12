@@ -91,6 +91,16 @@ Optional:
 
 - «luego ayúdale a sentarse despacio» → «luego ayúdalo a sentarse despacio» (matches «túmbalo» just before, and is neutral for Latin America).
 
+### Language fa (language-fa-12, round 1)
+
+- Required, a swap that changes a safety line: "Fold the qatayef, once they're cool." → «سمبوسه یا قطایف را، وقتی خنک شد، تا بزن.» "Once they're cool" belongs to qatayef, which are cooked first and folded afterwards. A samosa is folded raw and then fried, so the line no longer fits it and points a child at a dish whose next step is hot oil. Write: «قطایف را، وقتی خنک شد، تا بزن.»
+- Added date, verified: 8 February 2027 = ۱۹ بهمن ۱۴۰۵. 1 Farvardin 1405 = 21 March 2026 (the equinox, 20 March 2026 14:46 UTC, falls after noon in Tehran). Six 31-day months and four 30-day months (306 days) bring you to 30 Dey = 20 January 2027; 1 Bahman = 21 January, so 8 February = 19 Bahman 1405. It can stay.
+- Checked, fine: the first-aid paragraph keeps every sign and "give nothing by mouth". "starts jerking" → «بدنش شروع به تکان‌های غیرارادی می‌کند» is clear and faithful. "doesn't wake within a minute" → «ظرف یک دقیقه به هوش نمی‌آید». "Look for the moon, from the ground" → «از روی زمین، نه از جای بلند»: the addition spells out what "from the ground" means (not from a roof). It adds no fact and makes the line clearer for families who look from the roof. The fainting steps, "whatever the time", "the same day" (twice), the medicine sentence and the disclaimer match. The chart's wording «برای هر روزی که تلاش می‌کنید، یک برچسب.» matches print.tools.stickerChart.subtitle, and «برنامه‌ریز زمان صفحه برای خانواده» matches the tool's title. Saudi sleep hours (۹ تا ۱۲ at 6 to 12, ۸ تا ۱۰ for teenagers), «اگر ماه رمضان ۲۹ روزه شد» (a clearer "after 29 days") and footnotes 1-4 match. sourceHash 9b3805fe948281bd, status machine, title 56, seo title 35.
+
+### Language fa (language-fa-12, round 2)
+
+- None. The required fix is in, word for word: «قطایف را، وقتی خنک شد، تا بزن.» Samosa is gone, so the "once they're cool" line fits again. Nothing else changed (dc8df84); sourceHash 9b3805fe948281bd.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -104,4 +114,6 @@ Optional:
 | Language fr        | pass    | 1829afab68826289 | language-fr-11   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-11 | 2026-12-11 |
 | Language es        | pass    | 48c04ff5b1ed09fd | language-es-11   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
+| Language fa        | pass    | 198bda3ad4750a32 | language-fa-12   | 2026-12-11 |
 | Advisor            | pass    | 647cbae0b436fb7e | advisor          | 2026-12-11 |
