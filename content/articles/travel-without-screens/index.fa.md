@@ -59,6 +59,6 @@ draft: false
 
 [^1]: American Academy of Pediatrics, HealthyChildren.org (آکادمی اطفال آمریکا) (به‌روزرسانی ۲ دسامبر ۲۰۲۶). Travel safety tips. https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Travel-Safety-Tips.aspx
 
-[^2]: GOV.UK (دولت بریتانیا) (به‌روزرسانی ۲۲ اکتبر ۲۰۲۵). The Highway Code: rules for drivers and motorcyclists (89 to 102), rule 98 (آیین‌نامهٔ رانندگی بریتانیا، قانون ۹۸). https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102
+[^2]: GOV.UK (دولت بریتانیا) (به‌روزرسانی ۲۲ اکتبر ۲۰۲۵). The Highway Code: rules for drivers and motorcyclists (89 to 102) (آیین‌نامهٔ رانندگی بریتانیا، قانون ۹۸). https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102
 
 [^3]: NHS (خدمات ملی سلامت بریتانیا) (آخرین بازبینی صفحه ۱۹ ژوئن ۲۰۲۳، بازبینی بعدی ۱۹ ژوئن ۲۰۲۶، خوانده‌شده در ۱۱ دسامبر ۲۰۲۶). Motion sickness. https://www.nhs.uk/conditions/motion-sickness/
