@@ -66,7 +66,7 @@ Regardez la semaine entière. Selon le NHS, un tout-petit actif, qui prend du po
 
 Elle a cuisiné pendant des heures et elle veut voir un enfant manger. Confiez-lui le rôle du dessin animé : « Tu veux bien t'asseoir ici et manger avec nous ? » Parfois, dit le NHS, un enfant mange sans faire d'histoires avec un grand-parent.[^3]
 
-Une fois le petit-déjeuner apaisé, inscrivez-le dans votre [plan média familial](/tools/media-plan), pour que tous ceux qui nourrissent votre enfant soient au courant.
+Une fois le petit-déjeuner apaisé, inscrivez-le dans votre [Plan médias familial](/tools/media-plan), pour que tous ceux qui nourrissent votre enfant soient au courant.
 
 ## À essayer hors écran
 
@@ -76,7 +76,7 @@ Une fois le petit-déjeuner apaisé, inscrivez-le dans votre [plan média famili
 2. Soyez un mangeur catastrophique. Ratez la bouche. Mettez-en sur votre nez. Demandez-en encore.
 3. Quand les rires s'arrêtent, et si sa bouche s'ouvre, proposez-lui un peu avec l'autre cuillère. S'il veut descendre, le jeu est fini.
 
-Un autre jour, essayez ensemble une de nos [cartes d'activités pour les 0-2 ans](/printables/activity-cards-ages-0-2) avant de vous mettre à cuisiner.
+Un autre jour, essayez ensemble une de nos [Cartes d'activités hors écran : 0 à 2 ans](/printables/activity-cards-ages-0-2) avant de vous mettre à cuisiner.
 
 ## Quand demander de l'aide
 
