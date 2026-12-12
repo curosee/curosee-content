@@ -140,6 +140,10 @@ Editor fr, round 2 (2026-12-12), editor-fr-r2: source change ("Netflix;" to "Net
 
 Editor ar, round 2 (2026-12-12), editor-ar-r2: "Netflix؛" to "Netflix." to match the source; sourceHash refreshed.
 
+Editor es, round 2 (2026-12-12), editor-es-r2: the 4c7b7897 source change ("Netflix;" to "Netflix.") was already in the es text; sourceHash refreshed only.
+
+Editor fa, round 2 (2026-12-12), editor-fa-r2: "نتفلیکس هست؛ در YouTube" to "نتفلیکس هست. در YouTube" to match the source; sourceHash refreshed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
