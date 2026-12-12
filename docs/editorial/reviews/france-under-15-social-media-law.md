@@ -112,15 +112,26 @@ Optional: the description drops "and what it means at home"; the 160-character l
 
 Checked the diff (062f5ff): only the seven footnote lines changed, and they are the round 1 lines; legal references unchanged. None.
 
+### Language es (language-es-10, round 1)
+
+Checked against the source on origin/main (sourceHash b8aab7dd69b16ba7). Legal facts are exact: law adopted 21 July 2026, article 1 from 1 September 2026, décision n.º 2026-911 DC of 14 August 2026 striking down that article only, loi n° 2026-813 of 24 August 2026, lycée ban from la rentrée 2026-2027 with medical use allowed, the narrower draft sent on 14 September 2026, 13 to 15 with a parent's express permission, KIDS Act not law, Australia since December 2025. All seven footnotes match, with Spanish dates and "consultado el". French terms (collège, lycée, rentrée, règlement intérieur, carnet de correspondance, Sénat) are glossed. «majorité numérique» is the 2023 law's own French term, glossed: acceptable. "Busquen juntos... léanlo" is ustedes for something done together. No vosotros forms.
+
+None blocking. Optional:
+
+- Description drops "and what it means at home", and "lycée" is unglossed there. → "...Lo que cambió es el móvil en el lycée (bachillerato) y qué supone en casa." if it fits 160.
+- "la propuesta KIDS Act" → "la propuesta de reglamento KIDS Act".
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By              | Date       |
-| ------------------ | ------- | ---------------- | --------------- | ---------- |
-| Writer             |         | f41dc5f4ed3ed98e | writer-5k       | 2026-12-11 |
-| Sources            | pass    | f41dc5f4ed3ed98e | sources-f       | 2026-12-11 |
-| Quality and safety | pass    | f41dc5f4ed3ed98e | safety-f        | 2026-12-11 |
-| Translator ar      | written |                  | translator-ar-9 | 2026-12-11 |
-| Language ar        | pass    | f2215ab116743b36 | language-ar-8   | 2026-12-11 |
-| Translator fr      | written |                  | translator-fr-9 | 2026-12-11 |
-| Language fr        | pass    | faa4ffbaea6c72ff | language-fr-9   | 2026-12-11 |
-| Advisor            | pass    | f41dc5f4ed3ed98e | advisor         | 2026-12-11 |
+| Check              | Verdict | Text             | By               | Date       |
+| ------------------ | ------- | ---------------- | ---------------- | ---------- |
+| Writer             |         | f41dc5f4ed3ed98e | writer-5k        | 2026-12-11 |
+| Sources            | pass    | f41dc5f4ed3ed98e | sources-f        | 2026-12-11 |
+| Quality and safety | pass    | f41dc5f4ed3ed98e | safety-f         | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-9  | 2026-12-11 |
+| Language ar        | pass    | f2215ab116743b36 | language-ar-8    | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-9  | 2026-12-11 |
+| Language fr        | pass    | faa4ffbaea6c72ff | language-fr-9    | 2026-12-11 |
+| Translator es      | written |                  | translator-es-10 | 2026-12-11 |
+| Language es        | pass    | 98da83309d46e672 | language-es-10   | 2026-12-11 |
+| Advisor            | pass    | f41dc5f4ed3ed98e | advisor          | 2026-12-11 |

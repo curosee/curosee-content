@@ -15,11 +15,11 @@
 
 ## Sources
 
-| Source | What was read | Supports |
-| --- | --- | --- |
-| [Schmidt-Persson et al. 2024](https://doi.org/10.1001/jamanetworkopen.2024.19881) | abstract, and the methods, adherence and limits sections of the full text, read through the Europe PMC API (PMC and PubMed refused) | In Denmark, 89 families joined a two-week trial... three hours a week each... fewer worries and friendship troubles, more kindness. (Internalizing score: "emotional symptoms and peer problems"; prosocial behaviour up; answered by parents, open label) |
-| [Internet Watch Foundation](https://www.iwf.org.uk/resources/sextortion/parents-and-carers/) | page | Not to blame, don't pay or engage, delete nothing, police |
-| Our tool, chart and cards | app source, `messages/en.json`, `content/activities/` | "Our own rule", "Phone-free time", 7 days and the optional "Screen-free times" two screens later are real choices in the challenge; any number of days up to 30 can be typed; every card in the table exists |
+| Source                                                                                       | What was read                                                                                                                       | Supports                                                                                                                                                                                                                                                   |
+| -------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Schmidt-Persson et al. 2024](https://doi.org/10.1001/jamanetworkopen.2024.19881)            | abstract, and the methods, adherence and limits sections of the full text, read through the Europe PMC API (PMC and PubMed refused) | In Denmark, 89 families joined a two-week trial... three hours a week each... fewer worries and friendship troubles, more kindness. (Internalizing score: "emotional symptoms and peer problems"; prosocial behaviour up; answered by parents, open label) |
+| [Internet Watch Foundation](https://www.iwf.org.uk/resources/sextortion/parents-and-carers/) | page                                                                                                                                | Not to blame, don't pay or engage, delete nothing, police                                                                                                                                                                                                  |
+| Our tool, chart and cards                                                                    | app source, `messages/en.json`, `content/activities/`                                                                               | "Our own rule", "Phone-free time", 7 days and the optional "Screen-free times" two screens later are real choices in the challenge; any number of days up to 30 can be typed; every card in the table exists                                               |
 
 Writer's notes:
 
@@ -47,7 +47,7 @@ Writer's notes:
   - writer-3, round 1: Kept. The hotel's phone is now "away", not "asleep".
 - Sources, round 1: CUT, the worst: "Set up our free digital detox challenge: choose 'Phone-free time' and 7 days. It asks for one hour a day without phones, the parents' first." Read the code: it opens on "Ready-made plan", and that plan ignores "Phone-free time": for seven days it picks tasks such as "Log baseline usage", "App clean-up" and "Password health check". It never asks for an hour, or for the parents first. Write: "In [our free challenge](/tools/detox-challenge), choose 'Our own rule', then 'Phone-free time' and 7 days. Two screens later, under 'Screen-free times', change the two hours it suggests to your one." It is free and needs no account: true. Answered below.
   - writer-3, round 1: Fixed, except that we say to delete the two suggested hours: our hour is at a different time each day, and the field is optional.
-- Sources, round 1: NARROW: "Twenty trials of social media breaks, mostly with students, found a small lift in well-being." True of that review (12 of 20 with students), but not the whole story: [Lemahieu et al. 2025](https://doi.org/10.1038/s41598-025-90984-3), *Scientific Reports*, 15(1), 7581, ten studies, 4,674 people, found no clear change in mood or life satisfaction, and the writer's own third review found none in well-being. Write: "Grown-ups? The reviews of social media breaks disagree. One, of twenty trials, mostly with students, found a small lift in well-being.[^2] Another, of ten, found none.[^3]" Answered below.
+- Sources, round 1: NARROW: "Twenty trials of social media breaks, mostly with students, found a small lift in well-being." True of that review (12 of 20 with students), but not the whole story: [Lemahieu et al. 2025](https://doi.org/10.1038/s41598-025-90984-3), _Scientific Reports_, 15(1), 7581, ten studies, 4,674 people, found no clear change in mood or life satisfaction, and the writer's own third review found none in well-being. Write: "Grown-ups? The reviews of social media breaks disagree. One, of twenty trials, mostly with students, found a small lift in well-being.[^2] Another, of ten, found none.[^3]" Answered below.
   - writer-3, round 1: Fixed: both reviews, "disagree". Abstract of the second opened.
 - Sources, round 1: NARROW: "Half handed over their phones and tablets and cut screens for fun to three hours a week each. Parents then saw fewer worries and friendship troubles in their children, and more kindness." All in the paper. Three things a parent needs are missing: the age (4 to 17, about nine on average); they were given a plain phone for calls and texts, which is our own safety advice; and the families had volunteered. Write: "In Denmark, 89 families, with children about nine years old, volunteered for a two-week trial. Half swapped their phones and tablets for a plain phone and cut screens for fun to three hours a week each. Their parents then reported fewer worries and friendship troubles, and more kindness, than the other half.[^1] But those parents knew which half they were in, and the trial stopped at two weeks." Also in the paper, if there is room: children with few troubles to begin with showed no clear change. Answered below.
   - writer-3, round 1: Fixed, with your sentences. The children with few troubles to begin with are left out, for length.
@@ -74,11 +74,22 @@ Writer's notes:
 - Safety/quality, round 3: Final reading: pass. The blackmail paragraph is complete: coping first, no reply, payment or confrontation, nothing deleted, no screenshot, nothing to the school, a helpline or the police today. The help section is a link.
 - Sources, final: Final reading: the clicks are right. The threat lines are the Internet Watch Foundation's (not their fault, don't pay or engage, delete nothing, police), and the picture lines the UK government's ("Never view, copy, print, share"); the footnote's title matches the page. The same page suggests telling the school, if the child agrees: no clash, we only say not to show it the picture. The adult reviews are cut, with nothing left hanging on them.
 
+### Language es (language-es-10, round 1)
+
+Checked against the source (unchanged on origin/main; sourceHash 2921825be00aac49). Both help sentences are word for word as in help-wording.md (es). The blackmail and image paragraph keeps every step (stay with them, not their fault, how they are coping, don't reply, pay, send or confront, delete nothing, don't open, screenshot, copy, forward or show the school, note names, dates and threats, helpline or police today), and the last paragraph keeps "needs a doctor" and the phone. The anchor #cuándo-pedir-ayuda matches its own heading. Button and printable labels match messages/es.json (Tiempo sin móvil, Momentos sin pantallas, Jugar o crear algo sin pantallas); activity link texts match the activity titles. Denmark figures (89 families, about nine, two weeks, three hours) and footnotes match ("Reino Unido" in footnote 2). No vosotros forms.
+
+None blocking. Optional:
+
+- Heading "Los otros veintitrés, si la semana fue bien" → "Los otros veintitrés, si les gustó" (source: "if you liked it").
+- "La [mesa a la hora de comer]" → "La [mesa a la hora de cenar]" (dinner table).
+
 ## Verdicts
 
-| Check | Verdict | Text | By | Date |
-| --- | --- | --- | --- | --- |
-| Writer | written | | writer-3 | 2026-12-11 |
-| Sources | pass | 6e19dbf5f4733bb6 | sources-3 | 2026-12-11 |
-| Quality and safety | pass | 6e19dbf5f4733bb6 | safety-6 | 2026-12-11 |
-| Advisor | pass | 6e19dbf5f4733bb6 | advisor | 2026-12-11 |
+| Check              | Verdict | Text             | By               | Date       |
+| ------------------ | ------- | ---------------- | ---------------- | ---------- |
+| Writer             | written |                  | writer-3         | 2026-12-11 |
+| Sources            | pass    | 6e19dbf5f4733bb6 | sources-3        | 2026-12-11 |
+| Quality and safety | pass    | 6e19dbf5f4733bb6 | safety-6         | 2026-12-11 |
+| Translator es      | written |                  | translator-es-10 | 2026-12-11 |
+| Language es        | pass    | d00774b91b92ff7d | language-es-10   | 2026-12-11 |
+| Advisor            | pass    | 6e19dbf5f4733bb6 | advisor          | 2026-12-11 |
