@@ -22,6 +22,8 @@ Writer, fix of safety2-f's follow-up SAFETY problem (2026-12-11), editor-f, on t
 
 Second safety (safety2-f), follow-up round 2: both my sentences are in word for word; the step 6 addition sends a parent whose child is threatened with sexual pictures by someone they know to that section, where the rule is don't block or report yet; nothing else in the text changed (diff 5a98e0f..7daf3dd). Pass.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French (dates, 'à propos de', 'et', Australie, États-Unis, footnote 11 gloss).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
