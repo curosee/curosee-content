@@ -84,19 +84,19 @@ legacy:
 
 ## ماذا أستطيع أن أفعل هذا الأسبوع؟
 
-1. **تحدّثوا في وقت هادئ.** اسألوا عمّا يحبّه في اللعبة أو التطبيق وما الذي يقدّمه له. استمعوا قبل اقتراح أي تغيير. لا تقولوا لطفلكم إنه مدمن، بل تحدّثوا عن النوم أو الدراسة أو الأصدقاء. تقدّم دورتنا [Words That Open Doors](/courses/words-that-open-doors) أفكارًا للحديث بلا شجار.
+1. **تحدّثوا في وقت هادئ.** اسألوا عمّا يحبّه في اللعبة أو التطبيق وما الذي يقدّمه له. استمعوا قبل اقتراح أي تغيير. لا تقولوا لطفلكم إنه مدمن، بل تحدّثوا عن النوم أو الدراسة أو الأصدقاء. تقدّم دورتنا [كلمات تفتح الأبواب](/courses/words-that-open-doors) أفكارًا للحديث بلا شجار.
 2. **اتفقوا معًا على حدود واضحة قليلة.** ابدؤوا بالليل والوجبات: تُشحن الأجهزة خارج غرفة النوم، والوجبات بلا شاشات.[^4]
 3. **أضيفوا ولا تكتفوا بالمنع.** خطّطوا لوقت بلا شاشات يحبّه طفلكم فعلًا، معكم أو مع أصدقائه.
-4. **جرّبوا تحدّيًا قصيرًا.** يحوّل [تحدّي استراحة الشاشات](/tools/detox-challenge) لدينا بضعة أيام من التغيير إلى لعبة للعائلة كلها.
+4. **جرّبوا تحدّيًا قصيرًا.** يحوّل [تحدي استراحة الشاشات للعائلة](/tools/detox-challenge) لدينا بضعة أيام من التغيير إلى لعبة للعائلة كلها.
 5. **انظروا إلى عاداتكم أنتم.** يقلّد الأطفال ما نفعله أكثر مما نقوله.
 
-إن كانت الألعاب هي المسألة الأساسية، فإن [دليلنا عن الألعاب والتوازن مع الشاشات](/articles/when-gaming-becomes-a-problem) يتعمّق أكثر. وللآباء والأمهات الذين يبدو أبناؤهم المراهقون غارقين في الشاشات، تقدّم دورة [Someone I Love Is Lost in Screens](/courses/someone-i-love-lost-in-screens) دعمًا خطوة بخطوة.
+إن كانت الألعاب هي المسألة الأساسية، فإن [دليلنا عن الألعاب والتوازن مع الشاشات](/articles/when-gaming-becomes-a-problem) يتعمّق أكثر. وللآباء والأمهات الذين يبدو أبناؤهم المراهقون غارقين في الشاشات، تقدّم دورة [شخص أحبه غارق في الشاشات](/courses/someone-i-love-lost-in-screens) دعمًا خطوة بخطوة.
 
 ## متى تطلبون المساعدة
 
 إذا كان أحدٌ في خطر مباشر، اتصلوا فورًا برقم الطوارئ المحلي. ابحثوا عن خط مساعدة مجاني عبر [Find A Helpline](https://findahelpline.com). وإن لم تجدوا خطًّا في بلدكم، فتوجّهوا إلى طبيب أو مستشفى أو شخص بالغ تثقون به.
 
-إن تحدّث طفلكم عن إيذاء نفسه أو عن عدم رغبته في الحياة، فاطلبوا المساعدة اليوم وابقوا معه. خذوا كلامه على محمل الجدّ، حتى لو قاله وهو غاضب بسبب الشاشة. اسألوه مباشرة وبهدوء: "هل تفكّر في الموت أو في إنهاء حياتك؟" السؤال لا يزرع الفكرة في رأسه.[^7]
+إن تحدّث طفلكم عن إيذاء نفسه أو عن عدم رغبته في الحياة، فاطلبوا المساعدة اليوم وابقوا معه. خذوا كلامه على محمل الجدّ، حتى لو قاله وهو غاضب بسبب الشاشة. اسألوه مباشرة وبهدوء: "هل تفكّر في الموت، أو في قتل نفسك؟" السؤال لا يزرع الفكرة في رأسه.[^7]
 
 وإن كان قد آذى نفسه أذًى شديدًا، أو ابتلع شيئًا خطرًا، أو لم تستطيعوا إبقاءه في أمان، فاتصلوا فورًا برقم الطوارئ المحلي، حتى لو بدا بخير.[^8]
 
@@ -125,14 +125,14 @@ legacy:
 
 هذا المقال معلومات عامة وليس نصيحة طبية. إن كنتم قلقين على طفلكم، تحدّثوا إلى طبيبكم أو إلى مختصّ مؤهّل.
 
-[^1]: World Health Organization (2020). Addictive behaviours: Gaming disorder (questions and answers). https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder
+[^1]: World Health Organization (2020). Addictive behaviours: Gaming disorder (أسئلة وأجوبة). https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder
 [^2]: Stevens MW, Dorstyn D, Delfabbro PH, King DL (2021). Global prevalence of gaming disorder: A systematic review and meta-analysis. *Australian & New Zealand Journal of Psychiatry*, 55(6), 553-568. https://doi.org/10.1177/0004867420962851
 [^3]: Vasconcellos RP, et al. (2025). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
 [^4]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
 [^5]: Cleveland Clinic. Child Abuse. https://my.clevelandclinic.org/health/articles/4018-child-abuse
 [^6]: UNICEF Parenting. What is sextortion? https://www.unicef.org/parenting/child-care/digital-parenting/what-is-sextortion
-[^7]: National Institute of Mental Health (US). 5 Action Steps to Help Someone Having Thoughts of Suicide. https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide
-[^8]: National Health Service (UK). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ and Poisoning. https://www.nhs.uk/conditions/poisoning/
-[^9]: Kids Helpline (Australia). Responding to disclosures of child abuse. https://kidshelpline.com.au/parents/issues/responding-disclosures-child-abuse
+[^7]: National Institute of Mental Health (الولايات المتحدة). 5 Action Steps to Help Someone Having Thoughts of Suicide. https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide
+[^8]: National Health Service (المملكة المتحدة). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ و Poisoning. https://www.nhs.uk/conditions/poisoning/
+[^9]: Kids Helpline (أستراليا). Responding to disclosures of child abuse. https://kidshelpline.com.au/parents/issues/responding-disclosures-child-abuse
 [^10]: National Center for Missing & Exploited Children (NCMEC). Sextortion. https://www.missingkids.org/theissues/sextortion
 [^11]: UK Government. Sharing nudes and semi-nudes: how to respond to an incident. https://www.gov.uk/government/publications/sharing-nudes-and-semi-nudes-advice-for-education-settings-working-with-children-and-young-people/sharing-nudes-and-semi-nudes-how-to-respond-to-an-incident-overview
