@@ -69,7 +69,7 @@ Regardez-la ou testez-la vous-même pendant une minute avant votre enfant. Cherc
 5. **Sans publicité.** Pas de publicités, pas d'achats intégrés, pas de fenêtres qui demandent de payer ou de continuer.
 6. **Adaptée à l'âge.** Conçue pour les jeunes enfants, sans rien d'effrayant ni de destiné aux plus grands.
 
-Si elle échoue sur deux points ou plus, cherchez autre chose. Notre [outil de recommandation de contenus](/tools/content-recommender) peut vous donner des idées de départ.
+Si elle échoue sur deux points ou plus, cherchez autre chose. Notre outil [Applis, jeux et programmes adaptés à son âge](/tools/content-recommender) peut vous donner des idées de départ.
 
 ## Comment désactiver la lecture automatique et les publicités ?
 
@@ -114,7 +114,7 @@ Une télévision allumée en fond est un signal plus discret. Elle était associ
 3. Rejouez ce qui s'est passé, puis inventez une autre fin ensemble.
 4. Posez une question : « Et toi, qu'est-ce que tu aurais fait ? »
 
-Imprimez nos [cartes d'activités 3-5 ans](/printables/activity-cards-ages-3-5) pour d'autres jeux. Pour faire bouger les plus jeunes, lisez nos [idées de jeux sans écran avant 5 ans](/articles/offline-play-ideas-under-5).
+Imprimez nos [Cartes d'activités hors écran : 3 à 5 ans](/printables/activity-cards-ages-3-5) pour d'autres jeux. Pour faire bouger les plus jeunes, lisez nos [idées de jeux sans écran avant 5 ans](/articles/offline-play-ideas-under-5).
 
 Cet article donne des informations générales et ne remplace pas un avis médical. Si vous vous inquiétez pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
