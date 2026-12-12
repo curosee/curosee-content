@@ -116,6 +116,8 @@ None.
 
 - Optional: offline step 1 mixes "Elijan ... escriban" with "Mantén": "Elijan un juego al que pueda jugar toda la familia y escriban los nombres de los jugadores en una hoja. Mantengan las piezas pequeñas lejos de los menores de 3 años." "juega casi todas las tardes, a menudo más" → "juega casi todas las tardes, a menudo más de una hora".
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote 8 date in French.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
