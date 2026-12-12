@@ -129,6 +129,7 @@ Optional:
 ### Language fa (language-fa-6, round 2)
 
 Fixed: «نقل‌قول‌های PEGI و Roblox را خودمان از انگلیسی ترجمه کرده‌ایم» after the PEGI sentence, before all three quotes; Trusted Friends line now «به نظر ما بهتر است کسانی باشند که شما هم دیده‌اید»; nothing else changed. Pass.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: three translated quotes marked (ترجمتنا); footnotes: dates, access notes and glosses in Arabic.
 
 ## Verdicts
 
