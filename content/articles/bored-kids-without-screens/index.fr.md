@@ -71,7 +71,7 @@ Oui. Ce qui compte, c'est de savoir si votre enfant fabrique quelque chose ou se
 | Dessins animés en lecture automatique | Dessiner, peindre ou écrire une BD dans une appli |
 | Suivre les tendances | Composer de la musique ou apprendre à coder |
 
-Les applis de création comptent quand même comme du temps d'écran : gardez un œil sur l'équilibre et le sommeil. Notre [outil de recommandation de contenus](/tools/content-recommender) peut suggérer des applis et des programmes créatifs adaptés à l'âge de votre enfant.
+Les applis de création comptent quand même comme du temps d'écran : gardez un œil sur l'équilibre et le sommeil. Notre outil [Applis, jeux et programmes adaptés à son âge](/tools/content-recommender) peut suggérer des applis et des programmes créatifs adaptés à l'âge de votre enfant.
 
 ## Comment installer un coin « oui » ?
 
