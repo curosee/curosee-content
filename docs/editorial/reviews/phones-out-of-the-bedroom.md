@@ -125,6 +125,8 @@ Pass. Diff since round 1 read in full: description "Pacta el cambio durante el d
 
 - None. Only the three optional phrases changed («من از ساعت ۱۰:۳۰ آفلاینم», «مدام صفحه را بالا و پایین می‌کند», «بی‌خبر از او»); ۱۰:۳۰ and the table kept, no safety sentence touched, sourceHash aac7eebecc7e03bc unchanged.
 
+Editor es, follow-ups (2026-12-12), editor-es-B: tool link text now "Sueño y pantallas" (title in messages/es.json).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
