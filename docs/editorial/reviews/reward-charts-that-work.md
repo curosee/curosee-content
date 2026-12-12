@@ -84,6 +84,10 @@ Optional:
 - «Nunca quites una pegatina» → «Nunca quites una pegatina ya ganada» (the source's "take back").
 - «Pulsar yo el botón de apagar» → «Apagar yo la tableta» (reads more naturally on the chart).
 
+### Language fa (language-fa-11, round 1)
+
+- None. sourceHash f755b84d4ec6d479, status machine, title 43 characters. Every number (7, 14, 30 days; ages 3 to 5, 4 to 9, 10 to 12, under 3, 4 and up; 1999, 128 studies; six dry months), all links, the table and the six footnotes match. Under 3 and small children's stickers: kept. Bed-wetting: «شب‌ادراری تقصیر کودک نیست و تنبیه ممکن است بدترش کند» and «به چیزی جایزه بدهید که در اختیار کودک است» match the NHS sentence. Same-day doctor («باید همین امروز پزشک ببیندش»)، emergency now («همین حالا با شمارهٔ اورژانس محلی تماس بگیرید») with all four signs (sick, sleepy, confused, breathing fast) and the six-month «همین هفته» sentence: complete. Printable names match messages/fa.json (برگهٔ برچسب، توافق‌نامهٔ رسانه‌ای خانواده). ی/ک, ZWNJ, Persian digits and punctuation correct.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -97,4 +101,6 @@ Optional:
 | Language ar        | pass    | 17407f5e90aef72d | language-ar-9    | 2026-12-11 |
 | Translator es      | written |                  | translator-es-11 | 2026-12-11 |
 | Language es        | pass    | 800fbc89528fbb33 | language-es-11   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-11 | 2026-12-11 |
+| Language fa        | pass    | 95c9fb4d6b071828 | language-fa-11   | 2026-12-11 |
 | Advisor            | pass    | 2df893bfbc961bb3 | advisor          | 2026-12-11 |

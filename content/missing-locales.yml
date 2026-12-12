@@ -1,13 +1,7 @@
 # Translations known to be missing. content:check fails when a locale file is missing and not listed here.
 # Format: <collection>: { <key>: { locales: [<locale>, ...], reason: <why> } }
 articles:
-  audiobooks-instead-of-screens:
-    locales: [fa]
-    reason: due 2026-12-25
   boredom-jar-ideas:
-    locales: [fa]
-    reason: due 2026-12-25
-  dinner-conversation-starters:
     locales: [fa]
     reason: due 2026-12-25
   do-school-phone-bans-help:
@@ -19,21 +13,9 @@ articles:
   games-to-play-with-nothing:
     locales: [fa]
     reason: due 2026-12-25
-  partner-always-on-phone:
-    locales: [fa]
-    reason: due 2027-01-01
   ramadan-with-fewer-screens:
     locales: [fa]
     reason: due 2027-01-01
-  reward-charts-that-work:
-    locales: [fa]
-    reason: due 2027-01-01
-  screen-free-activities-for-teens:
-    locales: [fa]
-    reason: due 2026-12-25
   ten-days-without-screens:
-    locales: [fa]
-    reason: due 2026-12-25
-  travel-without-screens:
     locales: [fa]
     reason: due 2026-12-25

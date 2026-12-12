@@ -133,6 +133,17 @@ Both sentences are in word for word (44b9255): «o les ha hecho lo mismo a los n
 
 - None. The SAFETY fix is in word for word: « utilisez-en un auquel il ou elle n'a pas accès, par exemple celui d'un ami, pour lire cette page et pour appeler une ligne d'écoute.[^1] », with « En cas d'urgence, appelez depuis n'importe quel téléphone » kept. Both optionals taken (« vos propres gestes », « cache votre téléphone ou vous l'interdit »). The diff (2455282) touches nothing else. Pass.
 
+### Language fa (language-fa-11, round 1)
+
+- SAFETY, must fix: "If your partner has ever hit, hurt or threatened you or the children" became «اگر همسرتان تا به حال شما یا بچه‌ها را زده، به شما آسیب زده یا تهدیدتان کرده». The children now go only with "hit": a partner who hurt or threatened the children is dropped from the warning list. Write: «اگر همسرتان تا به حال شما یا بچه‌ها را زده، به شما یا بچه‌ها آسیب زده یا شما یا آن‌ها را تهدید کرده، پیام‌هایتان را می‌خواند، ...».
+- Meaning, must fix: "Anyone who needs theirs to reach work, family or a friend keeps it" became «هر کسی که برای در دسترس بودنِ کار، خانواده یا یک دوست به گوشی‌اش نیاز دارد» ("the availability of work"). Write: «هر کسی که برای تماس با محل کار، خانواده یا یک دوست به گوشی‌اش نیاز دارد، آن را نگه می‌دارد و لازم نیست توضیح بدهد.»
+- Checked and right: "Leave the phone out and ask" → «حرف گوشی را پیش نکشید و بپرسید»: in the source it means don't make it about the phone, so this is correct. "thinking of leaving" → «به جدا شدن فکر می‌کنید»: natural for leaving a partner, keep. Every other abuse passage is complete and in source order: the first list (messages, tracking, hiding or forbidding the phone, keeping you from people, changing what you do out of fear), «تقصیر شما نیست»، «این موضوع را با او مطرح نکنید», read on a device they can't see, pages can be traced; the controlling reader (control, «متوقف کردنش با خود شماست», doctor or helpline, the frightened reader sent to help); shouting or threats (stop, never again, get away with the children, emergency number); partner talks of dying («همین امروز کمک بگیرید و تنهایش نگذارید») and the afraid-of-them line; the help section (call on a phone they can't see, any phone in an emergency, both help-wording sentences word for word, the NHS signs, hides or forbids the phone, don't confront, don't tell, plan with a helpline, children frightened or hurt, no need to wait for an emergency). Numbers (173, two weeks, 52, Southampton, 196, 141, ten-month-old, 10 minutes), course name «کلماتی که درها را باز می‌کنند», links, the four anchors (#چه-زمانی-کمک-بگیریم matches the heading slug), sourceHash db36ab3e0d3de0a1, status machine, title 43 characters: all right.
+- Optional: the opening says «یک درخواست کوچک و مهربان» but the next heading calls it «آن سؤال». Closer to the source: «پیشنهاد ما این است که با مهربانی یک سؤال کوچک بپرسید: یک لحظه با هم بدون گوشی، که او آزاد است ردش کند.»
+
+### Language fa (language-fa-11, round 2)
+
+- Both fixes from round 1 are in, word for word (974cf71): the children now go with hit, hurt and threatened; «برای تماس با محل کار، خانواده یا یک دوست». Nothing else changed. The optional opening wording stays as it was, which is fine.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -147,4 +158,6 @@ Both sentences are in word for word (44b9255): «o les ha hecho lo mismo a los n
 | Language es        | pass    | 2497e7c864b28f07 | language-es-12   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-12 | 2026-12-11 |
 | Language fr        | pass    | 9f7ad24ec84b91d7 | language-fr-12   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-11 | 2026-12-11 |
+| Language fa        | pass    | 11d3d6f901068130 | language-fa-11   | 2026-12-11 |
 | Advisor            | pass    | aee5a304c68198ab | advisor          | 2026-12-11 |
