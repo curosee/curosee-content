@@ -90,6 +90,8 @@ Problems: None blocking. Optional:
 
 Checked the diff (dcde641): "voyez" → "consultez", as suggested. Nothing else changed; sourceHash, status, title and U+00A0 typography checked again. None.
 
+Editor es, follow-ups (2026-12-12), editor-es-B: link text "planificador familiar de pantallas" (tool title).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |

@@ -13,7 +13,7 @@ translation:
 draft: false
 ---
 
-Dos hijos, una tableta y una discusión sobre quién la tuvo más rato ayer. Nadie se acuerda, y el "¿Puedo?" depende ahora de quién lo pide más alto. Un horario semanal decide el *cuándo* una sola vez, para que nadie discuta el *si* cincuenta veces al día. Abre nuestro [planificador familiar de tiempo de pantalla](/tools/family-scheduler), colorea primero los ratos sin pantallas y mantén el mismo plan durante cuatro semanas.
+Dos hijos, una tableta y una discusión sobre quién la tuvo más rato ayer. Nadie se acuerda, y el "¿Puedo?" depende ahora de quién lo pide más alto. Un horario semanal decide el *cuándo* una sola vez, para que nadie discuta el *si* cincuenta veces al día. Abre nuestro [planificador familiar de pantallas](/tools/family-scheduler), colorea primero los ratos sin pantallas y mantén el mismo plan durante cuatro semanas.
 
 ## Abre el planificador y elige "Días de colegio"
 
