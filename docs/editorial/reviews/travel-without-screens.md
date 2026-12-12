@@ -68,11 +68,20 @@ Writer, round 1 answers (writer-5m, 2026-12-11, new Text 67dc63fd567b5d42, 778 w
 
 Quality and safety, round 2 (safety-m, 2026-12-11, Text 67dc63fd567b5d42): car step 2 now offers songs or a story from the front seat, finger rhymes only from "an adult sitting beside your child", and "whoever drives keeps to games played with the voice": nothing for the driver to look at or do with their hands. Car step 1: hard or heavy things "in the boot, or in a bag wedged in the footwell, out of your child's reach": nothing loose on a seat. Opening replaced (58 words, no 11 p.m. scene); heading "Car sickness, meltdowns and early exits"; title "Travel activities for toddlers, without a screen" (48). Drawing now marked as our addition, and the NHS footnote gives the overdue review date. 778 words. Pass.
 
+### Language fr (language-fr-11, round 1)
+
+- Checked and fine. Safety: under 3, « rien avec de petites pièces, pas de gommettes, et rien dont il pourrait arracher un morceau en mâchant »; only soft, light things in reach, tablet, bottle and anything hard or heavy in the boot or wedged on the floor, « hors de portée »; harness « bien ajusté »; the driver keeps to voice games; moving only when the car is parked; balloons refused for under-8s, « un ballon éclaté peut les étouffer »; under 5 no hard sweets, lollipops, nuts, popcorn or whole grapes, seated and watched; stop « dès que c'est sans danger »; remedies for a pharmacist. The Highway Code and NHS quotations became reported speech, no quotation marks, so no invented quotes.
+- Facts: 6 a.m. → « 6 h »; 30,000 feet → « 9 000 mètres » (9 144 m, rounded fairly); every two hours; four stretches; links and footnotes 1-3 unchanged, dates translated. Printable link texts are their fr titles. Title 48 characters, description 155. French spacing throughout.
+- Optional: « la nourriture n'est pas une façon d'occuper » lacks its object: « une façon de l'occuper ».
+- Optional: « préparez le sac comme une frise » reads oddly; « comme une frise chronologique » or « dans l'ordre du voyage ».
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | 67dc63fd567b5d42 | writer-5m | 2026-12-11 |
-| Sources            | pass    | 67dc63fd567b5d42 | sources-m | 2026-12-11 |
-| Quality and safety | pass    | 67dc63fd567b5d42 | safety-m  | 2026-12-11 |
-| Advisor            | pass    | 67dc63fd567b5d42 | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By               | Date       |
+| ------------------ | ------- | ---------------- | ---------------- | ---------- |
+| Writer             | written | 67dc63fd567b5d42 | writer-5m        | 2026-12-11 |
+| Sources            | pass    | 67dc63fd567b5d42 | sources-m        | 2026-12-11 |
+| Quality and safety | pass    | 67dc63fd567b5d42 | safety-m         | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
+| Language fr        | pass    | b83c61631c2d19af | language-fr-11   | 2026-12-11 |
+| Advisor            | pass    | 67dc63fd567b5d42 | advisor          | 2026-12-11 |

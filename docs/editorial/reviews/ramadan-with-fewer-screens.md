@@ -15,13 +15,13 @@
 
 ## Sources
 
-| Source | What was read | Supports |
-| --- | --- | --- |
-| [Fiqh Council of North America](https://fiqhcouncil.org/calendar/) | page (Monday 8 February 2027) | "Ramadan 2027 is expected around 8 February". [Ajel](https://ajel.sa/guide/ramadan/ramadan-date) agrees (Umm al-Qura) |
-| [Saudi Ministry of Health, نوم الطلاب](https://www.moh.gov.sa/HealthAwareness/EducationalContent/Miscellaneous/Pages/024.aspx), in Arabic | page (modified 27 Dhu al-Hijja 1447) | "9 to 12 hours of sleep a day at ages 6 to 12, and 8 to 10 hours for teenagers" (the page says 13 to 18) |
-| [NHS, Fainting](https://www.nhs.uk/symptoms/fainting/) | page (reviewed 17 August 2026) | "lay them on their back with their legs raised until it passes [...] drink"; "don't wake within a minute"; "start jerking, get hurt, have chest pain, or don't fully recover". "The same day" and sitting up are ours |
-| [NHS, Dehydration](https://www.nhs.uk/conditions/dehydration/) | page (reviewed 1 May 2026) | "confused, unusually sleepy, hard to wake or breathing fast [...] call your local emergency number now"; small sips |
-| Our own sheet (`/print/sticker-chart-30`) | its template in the app | "It says 'One sticker for every day you try'"; our stickers don't fit its boxes; the pictures and the last line at the foot |
+| Source                                                                                                                                    | What was read                        | Supports                                                                                                                                                                                                              |
+| ----------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Fiqh Council of North America](https://fiqhcouncil.org/calendar/)                                                                        | page (Monday 8 February 2027)        | "Ramadan 2027 is expected around 8 February". [Ajel](https://ajel.sa/guide/ramadan/ramadan-date) agrees (Umm al-Qura)                                                                                                 |
+| [Saudi Ministry of Health, نوم الطلاب](https://www.moh.gov.sa/HealthAwareness/EducationalContent/Miscellaneous/Pages/024.aspx), in Arabic | page (modified 27 Dhu al-Hijja 1447) | "9 to 12 hours of sleep a day at ages 6 to 12, and 8 to 10 hours for teenagers" (the page says 13 to 18)                                                                                                              |
+| [NHS, Fainting](https://www.nhs.uk/symptoms/fainting/)                                                                                    | page (reviewed 17 August 2026)       | "lay them on their back with their legs raised until it passes [...] drink"; "don't wake within a minute"; "start jerking, get hurt, have chest pain, or don't fully recover". "The same day" and sitting up are ours |
+| [NHS, Dehydration](https://www.nhs.uk/conditions/dehydration/)                                                                            | page (reviewed 1 May 2026)           | "confused, unusually sleepy, hard to wake or breathing fast [...] call your local emergency number now"; small sips                                                                                                   |
+| Our own sheet (`/print/sticker-chart-30`)                                                                                                 | its template in the app              | "It says 'One sticker for every day you try'"; our stickers don't fit its boxes; the pictures and the last line at the foot                                                                                           |
 
 ## Problems
 
@@ -76,13 +76,22 @@
 - Language ar, round 2: all five are fixed, and nothing else moved but the three tips; both first-aid paragraphs are unchanged. "بعد أن يبرد العجين والحشو": better than mine, keep it. It is right for all three (folded before cooking) and safer, because it names the hot filling too.
 - Advisor: the cap of two fix rounds was passed (a third safety round on the first-aid paragraphs). Held as a draft, then published on 2026-12-11 with the owner's explicit yes. Read in full: every check passes on this text (en 647cbae0b436fb7e, ar 8ce1f5bcbe3b672e).
 
+### Language fr (language-fr-11, round 1)
+
+- Checked and fine. Safety: both first-aid paragraphs compared word by word, nothing lost: « tout de suite », « ne donnez rien à boire ni à manger », every emergency sign (« ne se réveille pas en moins d'une minute », confus, somnolent, difficile à réveiller, respire vite, secousses, gravement blessé, mal à la poitrine, ne récupère pas complètement), then « quelle que soit l'heure », « tout de suite », sur le dos les jambes surélevées « jusqu'à ce que ça passe », s'asseoir doucement, petites gorgées, « le jour même ». No word about fasting near them, no ruling; « l'étoile récompense la tâche, jamais le jeûne ». The pointer « lisez d'abord « Quand demander de l'aide » » is there. Dates stoned and cut small, moon « depuis le sol, avec un adulte », lantern without a candle, don't change a dose « ni son horaire ».
+- Facts: « Ramadan 2027 [...] vers le 8 février, si la lune le confirme » matches the Fiqh Council (1 Ramadan 1448 = 8 February 2027). « Si le mois s'arrête après 29 jours, la case 30 est pour l'Aïd »: faithful. The source's "After 29 days" can only mean a 29-day month (Ramadan has 29 or 30), and the Arabic says the same (« وإن جاء الشهر 29 يومًا »). Sleep 9 to 12 hours « par jour » at 6 to 12, 8 to 10 for teenagers, the usual bedtime at weekends. The sheet's line « Un autocollant pour chaque jour où vous essayez » is exactly `stickerChart.subtitle` in messages/fr.json. 30 jobs of 30, the same 18 in bold. Links, footnotes 1-4 unchanged (French glosses added, titles kept). Planner link text is the tool's fr title. Title 59 characters, seo.title 48, description 154; French spacing throughout.
+- Optional: « Remercier la personne qui a cuisiné, en l'appelant par son prénom. » "By name" is not "first name", and a child calling Maman or Mamie by her first name is odd at a French table. Closer: « **Remercier la personne qui a cuisiné, en la nommant.** »
+- Optional, for the owner: the glossary says « tableau à gommettes », the printable's fr title says « Tableau d'autocollants », so the article says « gommettes » for the chart and « autocollants » for the sheet's stickers. Not wrong for a reader; align glossary and UI next time.
+
 ## Verdicts
 
-| Check | Verdict | Text | By | Date |
-| --- | --- | --- | --- | --- |
-| Writer | written | | writer-1 | 2026-12-11 |
-| Sources | pass | 647cbae0b436fb7e | sources-1 | 2026-12-11 |
-| Quality and safety | pass | 647cbae0b436fb7e | safety-1 | 2026-12-11 |
-| Translator ar | written | | translator-ar-1 | 2026-12-11 |
-| Language ar | pass | 8ce1f5bcbe3b672e | language-ar-1 | 2026-12-11 |
-| Advisor | pass | 647cbae0b436fb7e | advisor | 2026-12-11 |
+| Check              | Verdict | Text             | By               | Date       |
+| ------------------ | ------- | ---------------- | ---------------- | ---------- |
+| Writer             | written |                  | writer-1         | 2026-12-11 |
+| Sources            | pass    | 647cbae0b436fb7e | sources-1        | 2026-12-11 |
+| Quality and safety | pass    | 647cbae0b436fb7e | safety-1         | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-1  | 2026-12-11 |
+| Language ar        | pass    | 8ce1f5bcbe3b672e | language-ar-1    | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
+| Language fr        | pass    | 1829afab68826289 | language-fr-11   | 2026-12-11 |
+| Advisor            | pass    | 647cbae0b436fb7e | advisor          | 2026-12-11 |
