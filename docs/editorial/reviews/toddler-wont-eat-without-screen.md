@@ -179,6 +179,8 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Footnotes 4 and 7: "
 
 Language ar/fa, URL punctuation fix (2026-12-12), language-arfa-url: commit 10603ac6 changed only footnote 7, "،" after a URL's ")" replaced by a space (ar 2, fa 1). ar: pass; the items are already joined by "و" ("(…) وDehydration (…) وSwallowing problems (…)"), which reads correctly without commas. fa: fail; with the space alone the three-item list has no joiner between the first two titles ("(…/under-5/) Dehydration (…) و Swallowing problems"). Fix: after "…children-under-5/)" replace the space with " و ", giving "(…/under-5/) و Dehydration (https://www.nhs.uk/conditions/dehydration/) و Swallowing problems (…)."
 
+Language fa, URL punctuation fix round 2 (2026-12-12), language-arfa-url: pass. Commit 768a9c06 adds only " و " after "…children-under-5/)" in footnote 7; the list now reads "A (…) و Dehydration (…) و Swallowing problems (…)." Nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -194,5 +196,5 @@ Language ar/fa, URL punctuation fix (2026-12-12), language-arfa-url: commit 1060
 | Translator fr      | written |                  | translator-fr-2   | 2026-12-11 |
 | Language fr        | pass    | 4dfecd7a9ff7cafc | language-fr-fB    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-1   | 2026-12-11 |
-| Language fa        | fail    | c7f65deadeb1a538 | language-arfa-url | 2026-12-12 |
+| Language fa        | pass    | 20e98eebe36c0fce | language-arfa-url | 2026-12-12 |
 | Advisor            | pass    | 3700607a06c81309 | advisor           | 2026-12-11 |
