@@ -58,9 +58,6 @@ articles:
   how-many-hours-of-video-games:
     locales: [fr, es, fa]
     reason: due 2026-12-25
-  iphone-screen-time-for-kids:
-    locales: [fa]
-    reason: due 2026-12-25
   is-character-ai-safe:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -74,13 +71,13 @@ articles:
     locales: [fr, es, fa]
     reason: due 2026-12-25
   kids-bypassing-screen-limits:
-    locales: [fr, fa]
+    locales: [fr]
     reason: due 2026-12-25
   my-parents-are-always-on-phones:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   parental-controls-android-and-iphone:
-    locales: [fr, fa]
+    locales: [fr]
     reason: due 2026-12-25
   partner-always-on-phone:
     locales: [fr, es, ar, fa]
@@ -107,7 +104,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   set-up-childs-new-phone:
-    locales: [fr, fa]
+    locales: [fr]
     reason: due 2027-01-01
   signs-of-online-grooming:
     locales: [fr, es, ar, fa]
@@ -116,13 +113,13 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   taking-away-phone-as-punishment:
-    locales: [fr, fa]
+    locales: [fr]
     reason: due 2026-12-25
   teen-stays-in-room:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   teen-wont-get-off-phone:
-    locales: [fr, fa]
+    locales: [fr]
     reason: due 2026-12-25
   ten-days-without-screens:
     locales: [fr, es, ar, fa]

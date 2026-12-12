@@ -94,6 +94,12 @@ Optional, not blocking:
 
 None. Fixed (94455ef): the media-plan link now reads «خطة الإعلام العائلية»; the optional «أقفلوا الإعدادات» and «هاتف iPhone» applied. Nothing else changed in the diff.
 
+### Language fa (language-fa-5, round 1)
+
+None.
+
+Checked: step 1 keeps "every parent or guardian in the group can manage the controls" and the domestic-abuse sentence whole: «از کسی در گروه می‌ترسید؟ دست نگه دارید و اول از یک نهاد حمایت در برابر خشونت خانگی کمک بخواهید» with the Find A Helpline link; step 4 keeps "we won't guess" and "ask Apple Support before you buy"; "a Google account isn't supervision" and the router filter "only at home"; torch never into someone's eyes. Facts: four table rows and every cell (Android ۱۷, iOS ۱۶, version ۲۷, "another country"), ۱۱ December ۲۰۲۶, ۳۰ minutes, ages ۸ to ۱۵; 10 footnotes and all links unchanged; tool name «برنامهٔ رسانه‌ای خانواده» as in messages/fa.json. The English-menu label note is acceptable; Latin script (32%) is the menu paths, product names and footnotes. Frontmatter: sourceHash 2ed601b4c04a0e42 matches, status machine, title 58, seo.title 60, description 158. ی/ک, ZWNJ, digits, punctuation correct.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -105,4 +111,6 @@ None. Fixed (94455ef): the media-plan link now reads «خطة الإعلام ا�
 | Language es        | pass    | c96fde23e7a9b0bf | language-es-2     | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-6   | 2026-12-11 |
 | Language ar        | pass    | 8227da75b5afd362 | language-ar-5     | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-5   | 2026-12-11 |
+| Language fa        | pass    | 9ed8553c79725b17 | language-fa-5     | 2026-12-11 |
 | Advisor            | pass    | 534bdd0001edacbf | advisor           | 2026-12-11 |

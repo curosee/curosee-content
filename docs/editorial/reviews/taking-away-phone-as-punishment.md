@@ -78,6 +78,12 @@ Optional, not blocking:
 
 Pass. Diff since round 1: «agobiando» for «preocupando» and «llama hoy a una línea de ayuda o a la policía». The safety steps are unchanged and as strong as before; "today" kept. Nothing else changed.
 
+### Language fa (language-fa-5, round 1)
+
+None.
+
+Checked: «هرگز آن را از دستش نکشید»; «هرگز گوشی را به این دلیل نگیرید که فرزندتان به شما گفته آنلاین اتفاق بدی افتاده»; the threat paragraph keeps every step: ask privately, stay with them, «تقصیر او نیست», how they are coping, don't pay, reply or send, look at the phone together tonight, the sexual-picture rule (real or AI-made; don't open, screenshot, copy, forward, don't show the school), keep the messages, don't contact the person even someone you know, names/dates/threats, a helpline or the police today. Violence: separate everyone, make everyone safe, a child who suddenly turns aggressive may be being hurt: ask. Both help-wording sentences word for word, in order; the suicide question is «داری به خودکشی فکر می‌کنی؟». Facts: UNICEF quote (a week / one hour), ۲۰۱۹, ۵۷ درصد, 1 a.m., ten minutes, ages ۹ to ۱۶; 3 footnotes, 5 links unchanged. Card names «مرزهای آرام», «تنبیه نیست» and «من اینجا هستم» and the quoted card line match content/pocket-aids/calm-limit-setter/index.fa.yml; course link text matches course-names.md. Frontmatter: sourceHash bab89545c860cabb matches, status machine, title 48 characters, description 150. ی/ک, ZWNJ, digits, punctuation correct.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -90,4 +96,6 @@ Pass. Diff since round 1: «agobiando» for «preocupando» and «llama hoy a un
 | Language ar        | pass    | a9394e5dcd9fb01d | language-ar-4   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-6 | 2026-12-11 |
 | Language es        | pass    | 5f4185df516c1020 | language-es-6   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
+| Language fa        | pass    | 42caea79fa378b6d | language-fa-5   | 2026-12-11 |
 | Advisor            | pass    | 8d37e28b63b2c5f8 | advisor         | 2026-12-11 |
