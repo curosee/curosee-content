@@ -110,6 +110,8 @@ None. Fixed as given (909f0fd): "كل ما يحدث أن العادة لا تت�
 
 - Optional notes applied: «پرهیز افراطی از دوپامین», «دورهٔ پرهیز», «پیشنهاد ما این است که ... کنار بگذاریم و ... نگاه کنیم». The diff touches nothing else. None.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: course link text "¿Por qué mi hijo está pegado a esa pantalla?"; translated "reinicia" quote as plain text.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
