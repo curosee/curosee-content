@@ -136,6 +136,8 @@ Editor fr, round 2 (2026-12-12), editor-fr-r2: the child's words (« Parfois, je
 
 Editor ar, round 2 (2026-12-12), editor-ar-r2: "الشيء نفسه" to "كلامًا مشابهًا" (source: "something similar"), marker [^1] to [^2]; new footnote 2 (SPF PDF, "ص 34"); sourceHash refreshed.
 
+Editor es, round 2 (2026-12-12), editor-es-r2: carried over 66082b19: "dijo lo mismo.[^1]" to "dijo algo parecido.[^2]" and the new footnote 2 (the Santé publique France PDF, p. 34); sourceHash refreshed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
