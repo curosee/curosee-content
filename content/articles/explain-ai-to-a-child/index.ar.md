@@ -57,6 +57,6 @@ draft: false
 2. تبادلوا الأدوار: يبدأ طفلكم، وتخمّنون أنتم.
 3. ثم جرّبوا جملة ليس لها نهاية معتادة: "غيمتي المفضّلة هي…". التخمينات السهلة هي ما يُحسنه الذكاء الاصطناعي. والغريبة هي حيث يبدأ في اختلاق الأشياء.
 
-[^1]: UNICEF Latin America and the Caribbean. Artificial intelligence and childhood (no date; opened 11 December 2026). https://www.unicef.org/lac/en/crianza/seguridad-proteccion/artificial-intelligence-childhood
-[^2]: Google. Gemini Apps for children under 13 (no date; opened 11 December 2026). https://support.google.com/gemini/answer/16109150?hl=en-GB
-[^3]: OpenAI. Terms of use (updated 16 January 2026; opened 11 December 2026). https://openai.com/policies/terms-of-use/
+[^1]: UNICEF Latin America and the Caribbean. Artificial intelligence and childhood (بلا تاريخ؛ اطّلعنا عليه في 11 ديسمبر 2026). https://www.unicef.org/lac/en/crianza/seguridad-proteccion/artificial-intelligence-childhood
+[^2]: Google. Gemini Apps for children under 13 (بلا تاريخ؛ اطّلعنا عليه في 11 ديسمبر 2026). https://support.google.com/gemini/answer/16109150?hl=en-GB
+[^3]: OpenAI. Terms of use (حُدّث في 16 يناير 2026؛ اطّلعنا عليه في 11 ديسمبر 2026). https://openai.com/policies/terms-of-use/

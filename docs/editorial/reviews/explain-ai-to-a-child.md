@@ -121,6 +121,7 @@ Checked the diff (8803117): only the three footnote lines changed, and they are 
 - Everything else matches: the three origin/main links are in (sourceHash 09bb4d707fc7559f); the sexual-content line «از آن اسکرین‌شات نگیرید و برای کسی نفرستید: ببندیدش، و به فرزندتان بگویید تقصیر او نیست» is exact; ages 6-8/9-12, 11, 13 and footnotes match. «یکی بود، یکی …» for "Once upon a…" is a good local swap.
 - Optional: «اما مثل آدم‌ها فکر نمی‌کنند و احساس ندارند» → «اما مثل آدم‌ها فکر نمی‌کنند و احساس نمی‌کنند» (UNICEF: "don't think or feel the way people do"; «احساس ندارند» says a little more). «سیزده سال» → «۱۳ سال», as elsewhere.
 - Round 2: fixed in 5eab4f1. «یا دستیار صوتی گوشی» is gone, and «احساس نمی‌کنند» (the optional one) is applied too. Nothing else changed. Pass.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: footnotes: dates, access notes and glosses in Arabic.
 
 ## Verdicts
 
