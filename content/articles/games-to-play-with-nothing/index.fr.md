@@ -36,7 +36,7 @@ Un livret de jeux à la maison de l'Association scientifique iranienne de travai
 | Calme | **Les lions endormis** | Dès 3 ans | Tout le monde s'allonge par terre sans bouger. Une personne fait le tour en racontant des blagues, sans toucher personne. Le dernier lion à bouger gagne |
 | Calme | **Le jeu de l'écoute** | Dès 3 ans | Tout le monde s'allonge sans bouger, les yeux fermés, et compte les bruits entendus pendant une minute. Puis chacun en nomme un, en chuchotant |
 
-Avec un tout-petit, chantez plutôt des [comptines à gestes](/printables/activities/finger-rhymes), et voyez nos [idées de jeux pour les moins de 5 ans](/articles/offline-play-ideas-under-5). Pour une maison pleine de cousins, essayez nos [jeux pour les réunions de famille](/articles/family-games-yalda-nowruz). D'autres idées pour tous les âges vous attendent sur les [cartes d'activités tous ensemble](/printables/activity-cards-together).
+Avec un tout-petit, chantez plutôt des [comptines à gestes](/printables/activities/finger-rhymes), et voyez nos [idées de jeux pour les moins de 5 ans](/articles/offline-play-ideas-under-5). Pour une maison pleine de cousins, essayez nos [jeux pour les réunions de famille](/articles/family-games-yalda-nowruz). D'autres idées pour tous les âges vous attendent sur les [Cartes d'activités hors écran : tous ensemble](/printables/activity-cards-together).
 
 ## Cache-cache en toute sécurité
 

@@ -124,6 +124,8 @@ The three wordings are in exactly as given (c266ec9): «cortinas y persianas con
 
 - None. The required fix is in, word for word: «اگر کودکی پیدا نشد، هر جایی را که آب دارد و هر ماشینی را که نزدیک است، صندوق عقبش را هم، بگردید.» The optional cut of «برای بازی در خانه بدون وسایل» from the first paragraph is fine: the fa main_query «بازی در خانه بدون وسایل» (plan.csv) is still in the title, word for word, which is where the Translator step 3 asks for it (title or first paragraph). Nothing else changed (0bafe8f); sourceHash 564398cc13b1ecfc.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: deck link text = « Cartes d'activités hors écran : tous ensemble ».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
