@@ -90,7 +90,7 @@ legacy:
 - **أبقوا أجهزة الألعاب والأجهزة الأخرى خارج غرف النوم ليلًا،** وأطفئوها قبل النوم بساعة.
 - **خطّطوا لوقت اللعب** في التقويم، مثل جلسات أطول في عطلة نهاية الأسبوع.
 
-أضيفوا هذه القواعد إلى خطة أسرتكم عبر [أداة الخطة الإعلامية](/tools/media-plan). وإذا تكرّر الغضب بعد الخسارة، فاقرؤوا مقالنا عن [الشاشات والعدوانية](/articles/violent-games-and-aggression).
+أضيفوا هذه القواعد إلى خطة أسرتكم عبر أداة [خطة الإعلام العائلية](/tools/media-plan). وإذا تكرّر الغضب بعد الخسارة، فاقرؤوا مقالنا عن [الشاشات والعدوانية](/articles/violent-games-and-aggression).
 
 ## متى تطلبون المساعدة
 
@@ -108,7 +108,7 @@ legacy:
 
 إن تحدّث طفلكم عن إيذاء نفسه أو عن عدم رغبته في الحياة، فاطلبوا المساعدة اليوم وابقوا معه.
 
-إذا كنتم تدعمون طفلًا أو شخصًا عزيزًا آخر يجد صعوبة مع الشاشات، فإن دورتنا [شخص أحبه تائه في الشاشات](/courses/someone-i-love-lost-in-screens) تقدّم دعمًا خطوة بخطوة.
+إذا كنتم تدعمون طفلًا أو شخصًا عزيزًا آخر يجد صعوبة مع الشاشات، فإن دورتنا [شخص أحبه غارق في الشاشات](/courses/someone-i-love-lost-in-screens) تقدّم دعمًا خطوة بخطوة.
 
 ## جرّبوا هذا بعيدًا عن الشاشات
 
@@ -125,7 +125,7 @@ legacy:
 
 ## المصادر
 
-[^1]: World Health Organization. Gaming disorder (questions and answers, ICD-11). https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder
+[^1]: World Health Organization. Gaming disorder (أسئلة وأجوبة، ICD-11). https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder
 
 [^2]: Granic I, Lobel A, Engels RCME (2014). The benefits of playing video games. American Psychologist, 69(1). https://doi.org/10.1037/a0034857
 
@@ -135,6 +135,6 @@ legacy:
 
 [^5]: PEGI (2026). PEGI expands age rating criteria with interactive risk categories. https://pegi.info/news/pegi-expands-age-rating-criteria-interactive-risk-categories
 
-[^6]: Internet Watch Foundation. Sextortion (warning signs for parents). https://www.iwf.org.uk/resources/sextortion
+[^6]: Internet Watch Foundation. Sextortion (علامات تحذيرية للأهل). https://www.iwf.org.uk/resources/sextortion
 
 [^7]: American Academy of Pediatrics (HealthyChildren.org). Where we stand: spanking. https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Where-We-Stand-Spanking.aspx
