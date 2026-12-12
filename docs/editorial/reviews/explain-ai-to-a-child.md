@@ -95,6 +95,26 @@ None. Optional:
 
 - "Esta es una explicación sencilla de la inteligencia artificial para niños:" is longer than the source's "Here is a simple answer:". → "Esta es una respuesta sencilla:" if the keyword isn't needed here.
 
+### Language fr (language-fr-9, round 1)
+
+Fail, on fr Text f624bc3b24a363f8. Translated from the origin/main source (three new links); sourceHash 09bb4d707fc7559f matches main.
+
+1. Footnotes: « UNICEF Latin America and the Caribbean », « no date; opened 11 December 2026 », « updated 16 January 2026 » are English. Replace the three lines with:
+
+```text
+[^1]: UNICEF Amérique latine et Caraïbes. Artificial intelligence and childhood (sans date ; consulté le 11 décembre 2026). https://www.unicef.org/lac/en/crianza/seguridad-proteccion/artificial-intelligence-childhood
+[^2]: Google. Gemini Apps for children under 13 (sans date ; consulté le 11 décembre 2026). https://support.google.com/gemini/answer/16109150?hl=en-GB
+[^3]: OpenAI. Terms of use (mis à jour le 16 janvier 2026 ; consulté le 11 décembre 2026). https://openai.com/policies/terms-of-use/
+```
+
+Checked and fine. Sexual content: « ne faites pas de capture d'écran et ne le partagez pas : fermez l'appli, et dites à votre enfant que ce n'est pas sa faute ». Homework: not in primary, from about 11 only with you beside them, « jamais pour écrire ». Tablet: « Pas seul », ChatGPT 13, together on your account. The three sentences (« Elle devine, elle ne sait pas. », not a person so not a friend nor « te protéger », « Ne lui dis jamais ton nom, ton école ni où on habite. »). 9 or 10 step, table 6-8 / 9-12. UNICEF and Google points paraphrased without quotation marks. New links from main all present (child-has-an-ai-friend, ai-for-homework, is-chatgpt-safe-for-kids). Printable link text matches the deck title. Status machine, title 34, description 159, U+00A0 spacing. Reads as French throughout.
+
+Optional: none.
+
+### Language fr (language-fr-9, round 2)
+
+Checked the diff (8803117): only the three footnote lines changed, and they are the round 1 lines. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -106,4 +126,6 @@ None. Optional:
 | Language ar        | pass    | 8e9f1475d79928ad | language-ar-8   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |
 | Language es        | pass    | 48114c3b3e793076 | language-es-9   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-9 | 2026-12-11 |
+| Language fr        | pass    | 6b64da70a54345ba | language-fr-9   | 2026-12-11 |
 | Advisor            | pass    | eb0198044cff4be9 | advisor         | 2026-12-11 |

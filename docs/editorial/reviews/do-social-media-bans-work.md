@@ -98,6 +98,31 @@ Optional:
 
 - "غيّر القانون مَن يملك حسابًا أكثر ممّا غيّر استخدام المراهقين للتطبيقات" → "أكثر ممّا غيّر إن كان المراهقون يستخدمون التطبيقات أم لا" (closer to "whether teenagers use the apps").
 
+### Language fr (language-fr-9, round 1)
+
+Fail, on fr Text c1233f4f17c043f4. Translated from the origin/main source (two new links); sourceHash fcd814d8240df158 matches main.
+
+1. Footnotes: dates and notes are English (« 31 July 2026 », « On the eSafety Commissioner's evaluation report », « opened 11 December 2026 », « research letter, published online… (article page opened; results behind a paywall) », « republished by »). Replace the five lines with:
+
+```text
+[^1]: Stanford Freeman Spogli Institute for International Studies (31 juillet 2026). Australia's Age Ban, Three Months In: What We're Learning. Sur le rapport d'évaluation de l'eSafety Commissioner, « Early days, early insights » (consulté le 11 décembre 2026). https://fsi.stanford.edu/node/39560
+[^2]: Conte S (7 décembre 2026). 'A David and Goliath battle': There's a big question hanging over Australia's world-first move. *SBS News* (consulté le 11 décembre 2026). https://www.sbs.com.au/news/article/one-year-on-australias-social-media-ban-faces-its-biggest-test/pblq7fjdv
+[^3]: Teague S, Jarman HK, Aarsman SR, Hutchinson D (2026). Australia's Social Media Age Restrictions and Adolescent Experiences. *JAMA Pediatrics*, lettre de recherche, publiée en ligne le 7 décembre 2026 (page de l'article consultée ; résultats derrière un accès payant). https://doi.org/10.1001/jamapediatrics.2026.5753
+[^4]: Jarman H, Hutchinson D, Teague S, Aarsman S (8 décembre 2026). One year into Australia's social media ban, most teens are still scrolling. *The Conversation*, republié par *InDaily* (consulté le 11 décembre 2026). https://www.indailysa.com.au/news/in-depth/2026/12/08/one-year-into-australias-social-media-ban-most-teens-are-still-scrolling
+[^5]: Science Media Centre (7 décembre 2026). Expert reaction to study looking at reported platform use and experiences of teenagers up to eight months after implementation of Australia's social media age restrictions (consulté le 11 décembre 2026). https://www.sciencemediacentre.org/expert-reaction-to-study-looking-at-reported-platform-use-and-experiences-of-teenagers-up-to-eight-months-after-implementation-of-australias-social-media-age-restrictions/
+```
+
+2. Description: « … Bien-être non mesuré. » The source says "no study we could find had measured wellbeing"; the cut states as fact that nobody measured it, which the body does not claim. Write (159 characters): « Au 11 décembre 2026, la loi australienne a réduit les comptes des moins de 16 ans, mais la plupart restent sur les applis. Le bien-être ? Aucune étude trouvée. »
+3. « les signalements de cyberharcèlement ou d'abus fondés sur l'image » is a calque a French parent will not read as intimate images. eSafety's "image-based abuse" is sharing, or threatening to share, intimate images without consent. Write: « les signalements de cyberharcèlement ou de diffusion d'images intimes sans consentement.[^2] »
+
+Checked and fine. Every figure in the table (4 000 / 1 000, 52,4 % → 42,1 %, 85,9 % → 81,5 %, 40,5 % → 52,3 %, 400 aged 12 to 17, 86 %, 138 / 136 aged 14 and 15, 91 / 44 / 42 / 9 %, 5 million) and every caveat (no comparison group, press only, small groups from New South Wales, two groups, no mental-health measure, accounts not children). Stanford's "too early" is paraphrased without quotation marks; « marche » keeps the headlines' word, as the source does. Half never asked to prove age; investigations, no fine by 7 December 2026; 23,3 % → 33,3 %, girls and 10- to 12-year-olds. Thank them before deciding; trusted adult or a service. Course link text « Soyez le changement » matches the course page. Status machine, title 60, U+00A0 spacing.
+
+Optional: « On compte des comptes, pas des enfants » → « Ce sont des comptes, pas des enfants ».
+
+### Language fr (language-fr-9, round 2)
+
+Checked the diff (97c8584): the five footnote lines are the round 1 lines; description « … Le bien-être ? Aucune étude trouvée. » (159), the hedge is back; « diffusion d'images intimes sans consentement »; optional « Ce sont des comptes, pas des enfants » taken. Nothing else changed. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -107,4 +132,6 @@ Optional:
 | Quality and safety | pass    | 19bac7a11177b4c2 | safety-f        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-9 | 2026-12-11 |
 | Language ar        | pass    | 1017e1df06f6b82f | language-ar-8   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-9 | 2026-12-11 |
+| Language fr        | pass    | 055ea55622aa76a0 | language-fr-9   | 2026-12-11 |
 | Advisor            | pass    | 19bac7a11177b4c2 | advisor         | 2026-12-11 |
