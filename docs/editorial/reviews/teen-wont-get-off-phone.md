@@ -116,6 +116,22 @@ Fail, on one sentence that is now ungrammatical. It is a safety sentence. Diff s
 
 Pass. Diff since round 2: only the sentence I flagged changed. It now reads «Si un adolescente se vuelve agresivo de pronto, puede que alguien le esté haciendo daño: cuando las cosas estén tranquilas, pregúntale.», word for word as given. Nothing else changed.
 
+### Language fa (language-fa-5, round 1)
+
+None.
+
+Checked: the teen's threat «بگیرش، خودم را می‌کشم» is followed by the whole response: «آن را جدی بگیرید، همین امروز. کنارش بمانید. صریح از او بپرسید: «داری به خودکشی فکر می‌کنی؟» بعد همین امروز کمک بگیرید». «هرگز گوشی را از دست نوجوانتان نکشید»; shove/grab/hit, step back, make everyone safe; a teen who turns aggressive may be being hurt, ask when calm. Threat paragraph: stay with them, not their fault, how they are coping, then at once the self-harm line (help today, stay with them), never punish for telling, tonight together, keep messages and account, delete nothing, don't pay/send/contact, the sexual-picture rule with the school included, police or child protection, another trusted adult or a helpline, reading in secret. Buttons away from under-3s with the choking reason. `When to get help`: two weeks, stops sleeping, avoids friends, aggressive in a new way; both help-wording sentences word for word. Weekend: "the weekend bedtime or Saturday's dinner" → «ساعت خواب آخر هفته یا شام روز تعطیل» is a good adaptation (no fixed Saturday for a Persian reader) and changes no fact. Backgammon opponents localized («عمه، خاله، عمو یا دایی»), "best of five" explained. Facts: ۱۵, ۲۰۲۳, ۱٬۴۵۳, ۱۳ to ۱۷, ۷۲ / ۴۴ / ۴۶ درصد, ۲۰۲۲, nearly ۲۸۰٬۰۰۰, ۱۱ to ۱۵, ۴۴ countries, ۳۶ درصد, ۶ to ۷, twenty minutes, two weeks, ۳۰ minutes, ۱۲ to ۱۷; 2 footnotes, 6 links unchanged. Course title matches course-names.md; card link text «وقتی صداها بالا می‌رود» is the card's fa title. Frontmatter: sourceHash 41709e97424451be matches, status machine, title 51, description 147.
+
+Optional:
+
+- "«روز طولانی‌ای بود. امشب آن تو چه خبر است؟»": «آن تو» points at the phone only if the reader pictures the gesture (language-ar-1 asked for the same fix in ar). Write "«روز طولانی‌ای بود. امشب توی گوشی چه خبر است؟»".
+- "[وقتی کنترل استفاده از صفحه‌نمایش سخت می‌شود](/articles/is-my-child-addicted-to-screens)": the source says "has become a problem", not "becomes hard to control". Closer, with the glossary term: "[وقتی استفاده از صفحه‌نمایش مشکل‌ساز شده است](/articles/is-my-child-addicted-to-screens)".
+- Heading "شاید نوجوانتان تا نیمه با شما موافق باشد" → "شاید نوجوانتان تا حدی با شما موافق باشد".
+
+### Language fa (language-fa-5, round 2)
+
+Applied in 3da33e4: «امشب توی گوشی چه خبر است؟», the link text «وقتی استفاده از صفحه‌نمایش مشکل‌ساز شده است» and the heading «تا حدی», word for word. The threat paragraph and the help sentences are unchanged. Pass.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -128,4 +144,6 @@ Pass. Diff since round 2: only the sentence I flagged changed. It now reads «Si
 | Language ar        | pass                                        | 02ebac864a5749b7 | language-ar-1   | 2026-12-11 |
 | Translator es      | written                                     |                  | translator-es-6 | 2026-12-11 |
 | Language es        | pass                                        | e58220bfbcfe35c2 | language-es-6   | 2026-12-11 |
+| Translator fa      | written                                     |                  | translator-fa-5 | 2026-12-11 |
+| Language fa        | pass                                        | 2c6c343a448c55b1 | language-fa-5   | 2026-12-11 |
 | Advisor            | pass                                        | fae6356763164372 | advisor         | 2026-12-11 |

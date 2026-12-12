@@ -102,6 +102,20 @@ Optional, not blocking:
 
 Pass. Diff since round 1: the title is now «Tiempo de uso del iPhone para niños: si los límites fallan» (58 characters, keeps the main query), the description says «puede escaparse», and «contactarte» replaces «localizarte». FaceTime, Mapas, Teléfono and Mensajes stay «Déjalos activados». Menu names are unchanged.
 
+### Language fa (language-fa-5, round 1)
+
+None.
+
+Checked: Calls and messages row keeps "on purpose ... so your child can reach you" and "Leave them on" («روشن بگذاریدشان»); bottle timer keeps "an adult makes the hole" and caps and salt away from under-3s. Facts: September ۲۰۲۶, version ۲۷ (iOS/iPadOS/macOS 27), ۹۰ days, version ۲۶ or earlier, ۱۱ December ۲۰۲۶, under ۱۸, ۳۰ minutes, ages ۶ to ۱۲; six table rows and every menu path match the source; 7 footnotes and all links unchanged; tool link text «برنامهٔ رسانه‌ای خانواده» matches messages/fa.json. The added English-menu note is a label note: acceptable. Latin script (36%) is the menu names (Screen Time, Settings paths) and footnotes; every sentence around them is Persian. Frontmatter: sourceHash 00e1a6ab6a6d4fab matches, status machine, title 53, description 157. ی/ک, ZWNJ, digits, punctuation correct.
+
+Optional:
+
+- First sentence has no subject until the next one: "دو ساعت است با آیپد اتاق نشیمن بازی می‌کند" → "دو ساعت است فرزندتان با آیپد اتاق نشیمن بازی می‌کند" (then "او می‌گوید" in the next sentence).
+
+### Language fa (language-fa-5, round 2)
+
+Applied in 2a3aa93: «دو ساعت است فرزندتان ...» and «او می‌گوید ...». Nothing else changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -115,4 +129,6 @@ Pass. Diff since round 1: the title is now «Tiempo de uso del iPhone para niño
 | Language ar        | pass    | 0807de2c0c88f858 | language-ar-4     | 2026-12-11 |
 | Translator es      | written |                  | translator-es-6   | 2026-12-11 |
 | Language es        | pass    | b8abd9410c57da94 | language-es-6     | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-5   | 2026-12-11 |
+| Language fa        | pass    | eb8f79c4fc298f5d | language-fa-5     | 2026-12-11 |
 | Advisor            | pass    | 59a83ec153bafcde | advisor           | 2026-12-11 |

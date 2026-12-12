@@ -128,6 +128,22 @@ Fail, one fix (meaning). Safety compared word by word: who is already in the fam
 
 Pass. The required fix is in: "Acompaña a tu hijo a dejar el móvil en la cocina para pasar la noche." Description now "una noche tranquila antes de darlo" (160 characters). Nothing else changed. sourceHash f91d74ccc5693535 matches, status machine.
 
+### Language fa (language-fa-5, round 1)
+
+None.
+
+Checked: both domestic-abuse warnings are whole and in place: Tonight step 2 («از یکی از آن‌ها می‌ترسید؟ همین‌جا دست نگه دارید و پیش از ادامه از یک نهاد حمایت در برابر خشونت خانگی کمک بخواهید») before the child joins the group, and Tomorrow step 3 with «هرچند ممکن است والد دیگری در گروه بتواند روشنش کند». "Domestic-abuse service" as «نهاد حمایت در برابر خشونت خانگی» is clear Persian. Step 4 keeps the trusted adult who doesn't live with you, the free helpline for children, why («وگرنه این تنظیمات ممکن است جلوی همان تماس را بگیرند») and the WhatsApp/Snapchat/games limit; the promise «هیچ‌وقت به خاطر اینکه به ما بگویی اتفاق بدی افتاده، این گوشی را از دست نمی‌دهی» is right. Facts: ۲۰ studies, version ۲۷, ۱۵ minutes, ages ۱۳ / ۱۴ Spain and Italy / ۱۵ France / ۱۶ Germany / sometimes higher, ۱۱ December ۲۰۲۶, Android ۱۴, ۱۰ minutes, ۸ and up; all nine table rows and every menu path match the source character for character; 7 footnotes and all links unchanged. The added line «نام منوها را به انگلیسی آورده‌ایم، همان‌طور که روی گوشی با زبان انگلیسی دیده می‌شوند» is a label note and changes no instruction: acceptable. Latin script (36%) is the menu table and the footnotes; the prose is Persian. Frontmatter: sourceHash f91d74ccc5693535 matches, status machine, title 47 characters, description 131. ی/ک, ZWNJ, Persian digits and punctuation correct.
+
+Optional:
+
+- "[ابزار برنامهٔ رسانه‌ای](/tools/media-plan)": the tool's name in messages/fa.json is «برنامهٔ رسانه‌ای خانواده»; write "[ابزار برنامهٔ رسانه‌ای خانواده](/tools/media-plan)".
+- "یا مثل طبل با دست بزنید" → "یا مثل طبل با کف دست ضربش را بگیرید".
+- "[توافق‌نامهٔ خانوادگی خالی](/print/family-agreement-blank)": the printable is «توافق‌نامه‌ی رسانه‌ای خانواده (خالی)» in messages/fa.json; "[توافق‌نامهٔ رسانه‌ای خانوادهٔ خالی]" would match it. Meaning is the same either way.
+
+### Language fa (language-fa-5, round 2)
+
+Applied in 8278999: «ابزار برنامهٔ رسانه‌ای خانواده» and «مثل طبل با کف دست ضربش را بگیرید», word for word. The printable-name option was left as it was, which is fine. Nothing else changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -139,4 +155,6 @@ Pass. The required fix is in: "Acompaña a tu hijo a dejar el móvil en la cocin
 | Language ar        | pass    | f3930195b0119f9a | language-ar-4   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
 | Language es        | pass    | 80879ebf2c551067 | language-es-5   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
+| Language fa        | pass    | b10a6fd4deeba56a | language-fa-5   | 2026-12-11 |
 | Advisor            | pass    | 14ce88690d46ab4a | advisor         | 2026-12-11 |

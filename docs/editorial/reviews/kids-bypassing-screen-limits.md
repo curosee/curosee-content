@@ -96,6 +96,21 @@ Optional, not blocking:
 
 None. Fixed (3d38ca0): both optional notes applied as given («اسألوا ابن الثانية عشرة», «فلتركم»). Nothing else changed in the diff.
 
+### Language fa (language-fa-5, round 1)
+
+None.
+
+Checked: the worrying-answer paragraph keeps every step (stay with your child, not their fault, how they are coping, never punish for telling, keep messages and account, delete nothing, don't pay/send/contact, the sexual-picture rule with the school included, names/dates/threats, police or child protection, another trusted adult or a helpline); both help-wording sentences word for word; ping-pong ball not marbles near under-3s. Weekend: "Saturday breakfast" → «صبحانهٔ آخر هفته» and "on Fridays" (twice) → «شب‌های آخر هفته»: right for a reader whose weekend is Thursday-Friday or Saturday-Sunday, and no fact depends on the day. Facts: ۷ and ۱۲ year olds, nine o'clock, twenty minutes, May ۲۰۲۶ («مهٔ ۲۰۲۶»), ۳۹ درصد of ۲٬۲۹۹, ۱۱ to ۱۷, one in ten, ۱۴ درصد, 1234, ۱۳ to ۱۸, ten o'clock, five-step repair, ۴۵ minutes, ۸ to ۱۴; five table rows; 4 footnotes and 5 links unchanged; card «مرزهای آرام» and course title as in the fa sources. Frontmatter: sourceHash 2c8ad18d30e22737 matches, status machine, title 55, description 139.
+
+Optional:
+
+- Title "بچه‌ها چطور محدودیت صفحه‌نمایش را دور می‌زنند و چه کنیم": the glossary term is «زمان صفحه‌نمایش», as in the description. "بچه‌ها چطور محدودیت زمان صفحه‌نمایش را دور می‌زنند و چه کنیم" is exactly 60 characters.
+- Table: "گوگل می‌گوید فیلتر Chrome آن روی این دستگاه‌ها..." → "گوگل می‌گوید فیلتر Chrome خودش روی این دستگاه‌ها...".
+
+### Language fa (language-fa-5, round 2)
+
+Applied in 2be28ab: the title is now «بچه‌ها چطور محدودیت زمان صفحه‌نمایش را دور می‌زنند و چه کنیم» (60 characters, within the limit), and the table has «فیلتر Chrome خودش». Nothing else changed. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -107,4 +122,6 @@ None. Fixed (3d38ca0): both optional notes applied as given («اسألوا اب
 | Language es        | pass    | 2a7f5742d19908bb | language-es-6   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
 | Language ar        | pass    | 5fe9a9532ec50962 | language-ar-5   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
+| Language fa        | pass    | 765c5dc54487a470 | language-fa-5   | 2026-12-11 |
 | Advisor            | pass    | 64cf7a5fd287faf5 | advisor         | 2026-12-11 |
