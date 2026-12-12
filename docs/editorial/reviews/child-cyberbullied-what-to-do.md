@@ -41,6 +41,8 @@ Editor es, round 2 (2026-12-12), editor-es-r2: footnote 3, "UK Government" to «
 
 Editor fa, round 2 fix (2026-12-12), editor-fa-r2, after language-fa-r2 (optional note): «گام‌به‌گام همراهتان می‌آیند» to «گام‌به‌گام راهنمایی‌تان می‌کنند».
 
+Language fa, round 2 (2026-12-12), language-fa-r2: pass. Source follow-up carried over in full: footnotes 1-5 all resolve; «داری به خودکشی فکر می‌کنی؟»; someone known: do not block or report yet, police or child-protection first; «دو پسر یا دو دختر» kept as in the en; sourceHash right. The optional wording «گام‌به‌گام راهنمایی‌تان می‌کنند» is applied. Text ee81ab4109fdabd8. No Language fa row in this record.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |

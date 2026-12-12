@@ -150,6 +150,8 @@ Language es, round 2 (2026-12-12), language-es-r2: pass. «dijo algo parecido.[^
 
 Editor fa, round 2 fix (2026-12-12), editor-fa-r2, after language-fa-r2: «یک پسر ۱۰ ساله … حرفی نزدیک به همین زد: گاهی نمی‌دانست چه کار کند.[^2]» replaced with «یک کودک ۱۰ ساله در چالش فرانسوی هم چیزی شبیه همین گفت.[^2]», to follow the en source.
 
+Language fa, round 2 recheck (2026-12-12), language-fa-r2: pass. The sentence now reads «یک کودک ۱۰ ساله در چالش فرانسوی هم چیزی شبیه همین گفت.[^2]», matching "A 10-year-old in the French challenge said something similar.[^2]" with nothing added; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -164,5 +166,5 @@ Editor fa, round 2 fix (2026-12-12), editor-fa-r2, after language-fa-r2: «یک 
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
 | Language ar        | pass    | f900ea97e624f617 | language-ar-r2   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
-| Language fa        | fail    | ef8c1b6a59a57709 | language-fa-r2   | 2026-12-12 |
+| Language fa        | pass    | 244e021d7338458c | language-fa-r2   | 2026-12-12 |
 | Advisor            | pass    | c076f2b10aa40ab9 | safety-f2        | 2026-12-12 |
