@@ -119,6 +119,8 @@ Checked the diff (f2d3ad1): footnotes 2-6 are the round 1 lines; « sont assimi
 - Cultural swaps, accepted: "the history essay" → «تحقیق درس تاریخ», and the section to match («تحقیق امشب»، «حرف اصلی تحقیقش»). Same written assignment, same subject, no fact changes. "(4e)" → «(کلاس 4e در فرانسه)»: a gloss, the ministry is already France's; no new claim.
 - Optional: footnote 1 "(2025)" → «(۲۰۲۵)» as in the other footnotes; «به خوبیِ» → «به‌خوبیِ»، «به جای دادن» → «به‌جای دادن».
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote years and dates in Persian.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
