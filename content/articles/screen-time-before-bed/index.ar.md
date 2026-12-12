@@ -104,7 +104,7 @@ legacy:
 3. اقرؤوا قصة معًا، أو دعوا الأطفال الأكبر يقرؤون وحدهم.
 4. اختموا بخمس دقائق من الحديث الهادئ: شيء جميل حدث اليوم، وشيء تنتظرونه غدًا.
 
-اطبعوا [جدول النوم الفارغ](/print/bedtime-chart-blank)، واكتبوا فيه خطواتكم، ودعوا طفلكم يضع علامة على كل خطوة. ولمراجعة أمسيتكم كلها، جرّبوا [حاسبة مخاطر النوم](/tools/sleep-risk-calculator).
+اطبعوا [جدول النوم الفارغ](/print/bedtime-chart-blank)، واكتبوا فيه خطواتكم، ودعوا طفلكم يضع علامة على كل خطوة. ولمراجعة أمسيتكم كلها، جرّبوا أداة [النوم والشاشات](/tools/sleep-risk-calculator).
 
 ## متى تطلبون المساعدة
 
@@ -132,4 +132,4 @@ legacy:
 
 [^5]: Bauducco S, Pillion M, Bartel K, et al. (2024). A bidirectional model of sleep and technology use: A theoretical review of how much, for whom, and which mechanisms. *Sleep Medicine Reviews*, 76, 101933. https://doi.org/10.1016/j.smrv.2024.101933
 
-[^6]: National Health Service (UK). When to get urgent medical help for babies and children under 5. https://www.nhs.uk/baby/health/is-your-baby-or-toddler-seriously-ill/ and Alder Hey Children's NHS Foundation Trust. Difficulty breathing or noisy breathing. https://www.alderhey.nhs.uk/conditions/symptoms-checker/difficulty-breathing/
+[^6]: National Health Service (المملكة المتحدة). When to get urgent medical help for babies and children under 5. https://www.nhs.uk/baby/health/is-your-baby-or-toddler-seriously-ill/ و Alder Hey Children's NHS Foundation Trust. Difficulty breathing or noisy breathing. https://www.alderhey.nhs.uk/conditions/symptoms-checker/difficulty-breathing/
