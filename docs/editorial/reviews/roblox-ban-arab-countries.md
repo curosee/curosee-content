@@ -183,6 +183,8 @@ Editor en, round 2 (2026-12-12), editor-en-r2: offline step 2 "not only the ones
 
 Editor fr, round 2 (2026-12-12), editor-fr-r2: offline step 2 « pas seulement ceux qu'il connaît par le jeu en ligne » (which still invited game-only contacts) → « pas ceux qu'il ne connaît que par le jeu en ligne », as in the ar source; sourceHash refreshed.
 
+Editor es, round 2 (2026-12-12), editor-es-r2: offline step 2 already said the safe thing ("no a los que solo conoce por el juego", not people the child knows only from the game), so no text change; sourceHash refreshed to the 9237d7fd ar source.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
