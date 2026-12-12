@@ -73,6 +73,19 @@ None. Safety: the sexual-picture sentence is complete (don't open, screenshot, c
 Optional: "هاتفًا بغطاء قابلًا للطيّ" → "هاتفًا قابلًا للطيّ" (as written the adjective agrees with neither noun).
 Optional: "طفلكم ذو الإحدى عشرة سنة" → "طفلكم البالغ من العمر 11 عامًا" (more natural, Western digit as elsewhere).
 
+### Language es (language-es-5, round 1)
+
+Pass. Safety compared word by word: skip any device that can listen without the child knowing; Germany bans these watches, "Nosotros no compraríamos uno en ningún país"; trusted adult who doesn't live at home; unknown numbers to voicemail together; who else in the family account can see location; the promise "Nunca te vas a quedar sin este móvil por contarnos que algo ha ido mal"; stranger: guárdalos, bloquea, no borres nada; sexual picture real or made with IA: no la abras, no le hagas captura, no la copies ni la reenvíes, no se la enseñes al colegio; apunta; línea de ayuda o policía hoy. Facts: 11 años, septiembre, 4G/2G/3G, antes de que termine 2026, 2028 y 2029, 30 minutos de 9 a 13 años, the commission (glossary form) 2024, pp. 99-101, propuesta 13, every link and footnotes 1-3 match. Frontmatter: sourceHash 14f88ada74208ef2 matches, status machine, title 58 characters, description 156. Language: reads as written in Spanish; ¿ correct.
+
+- Optional: "así que promételo:" → "así que prométele:" (promise to the child).
+  - translator-es-5: Applied.
+- Optional: the title drops "what to buy"; "Móvil sin internet para niños: qué comprar antes del smartphone" is 63 characters, so the present title is acceptable.
+  - translator-es-5: Not changed: 63 characters, title kept.
+
+### Language es (language-es-5, round 2)
+
+Pass. Diff read: "así que prométele:" only; title kept at 58 characters (accepted). sourceHash 14f88ada74208ef2 matches, status machine.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -84,4 +97,6 @@ Optional: "طفلكم ذو الإحدى عشرة سنة" → "طفلكم الب�
 | Language fr        | pass    | a597e3db7bb64272 | language-fr-2     | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-5   | 2026-12-11 |
 | Language ar        | pass    | 1a09a3d8e0d78c49 | language-ar-4     | 2026-12-11 |
+| Translator es      | written |                  | translator-es-5   | 2026-12-11 |
+| Language es        | pass    | 5bc65dd07ad3ddf2 | language-es-5     | 2026-12-11 |
 | Advisor            | pass    | 91c6319e947a9249 | advisor           | 2026-12-11 |

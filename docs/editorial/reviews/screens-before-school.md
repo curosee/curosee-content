@@ -74,6 +74,23 @@ Optional: "جدول الملصقات لأربعة عشر يومًا" → "جدو
 
 None. Optional wordings applied (517a043): "أوشك أن ينتهي!" and "جدول الملصقات: 14 يومًا" (the printable's site title). Nothing else changed.
 
+### Language es (language-es-5, round 1)
+
+Fail, one fix (the locale's logopeda ruling). Safety compared word by word: under 3 nothing small enough to swallow, chunky crayons only, adult within arm's reach; the speech sentence ("necesita pronto un médico o un logopeda. Una mañana sin pantallas no sustituye eso"); the worry signs (barriga, lágrimas, ansiedad o acoso; pregunta con suavidad, profesor y médico); "Eso es una relación, no una prueba"; "Ninguno de los dos estudios demuestra"; never a sticker for "no pantalla", never screen time as the prize; disclaimer. Facts: 8:10, seis años, 167 and 109 niños de 3 años y medio a 6 años y medio, 44 % frente a 22 %, 60 niños de cuatro años, 9 minutos, 7:30 and 8, de 3 a 5 / de 6 a 10, 14 días, 5:30, 5 minutos de 3 a 10 años, every link and footnotes 1-3 match. Frontmatter: sourceHash 32a2a99e2c1d1545 matches, status machine, title 57 characters, description 150. Title: "Pantallas antes del colegio: por qué sale mal y qué hacer" keeps the meaning ("antes del colegio" is the school morning; "instead" is implied by "qué hacer" after "por qué sale mal"); accepted.
+
+- Required: "necesita pronto un médico o un logopeda." A bare "logopeda" at its first (and only) mention, against the es ruling (language-es-4, screens-and-speech-delay): a parent in Mexico or the Southern Cone may not know whom to ask for. Write: "necesita pronto un médico o un logopeda (terapeuta del habla y el lenguaje)."
+  - translator-es-5: Applied, your wording.
+- Optional: step 3 "luego la fila de los zapatos de más abajo" reads as "the lower row of shoes". Write "luego la fila de los zapatos (la explicamos más abajo)".
+  - translator-es-5: Applied, your wording.
+- Optional (neutral Spanish): "el mando" is the Spain word; "el control remoto" (or "el mando a distancia") is understood everywhere. "ceras" → "ceras o crayones" likewise.
+  - translator-es-5: Applied: "el control remoto", "ceras o crayones" (and "ceras o crayones gruesos" in the under-3 line).
+- Optional: "y tú siempre al alcance de la mano" is correct but can read oddly; "y tú siempre a su lado, al alcance de la mano" keeps the safety point clearer.
+  - translator-es-5: Applied, your wording.
+
+### Language es (language-es-5, round 2)
+
+Pass. The required fix is in: "necesita pronto un médico o un logopeda (terapeuta del habla y el lenguaje)". Also applied: "el control remoto", "la fila de los zapatos (la explicamos más abajo)", "ceras o crayones", and the under-3 line "solo ceras o crayones gruesos, y tú siempre a su lado, al alcance de la mano" (as strong as the source). Nothing else changed. sourceHash 32a2a99e2c1d1545 matches, status machine.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -85,4 +102,6 @@ None. Optional wordings applied (517a043): "أوشك أن ينتهي!" and "جد
 | Language fr        | pass    | 597b910108aecf1f | language-fr-2     | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-4   | 2026-12-11 |
 | Language ar        | pass    | 414c5e123956e00a | language-ar-3     | 2026-12-11 |
+| Translator es      | written |                  | translator-es-5   | 2026-12-11 |
+| Language es        | pass    | c66af10654be1108 | language-es-5     | 2026-12-11 |
 | Advisor            | pass    | f91074c5312a558f | advisor           | 2026-12-11 |

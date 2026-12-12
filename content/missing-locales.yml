@@ -92,13 +92,13 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   phone-contract-for-kids:
-    locales: [fr, es, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   phones-out-of-the-bedroom:
-    locales: [es, fa]
+    locales: [fa]
     reason: due 2026-12-25
   phones-without-internet-for-kids:
-    locales: [es, fa]
+    locales: [fa]
     reason: due 2026-12-25
   posting-photos-of-children:
     locales: [fr, es, ar, fa]
@@ -116,10 +116,10 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   screens-before-school:
-    locales: [es, fa]
+    locales: [fa]
     reason: due 2026-12-25
   set-up-childs-new-phone:
-    locales: [fr, es, fa]
+    locales: [fr, fa]
     reason: due 2027-01-01
   signs-of-online-grooming:
     locales: [fr, es, ar, fa]
@@ -149,7 +149,7 @@ articles:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   weekly-screen-schedule:
-    locales: [fr, es, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   whatsapp-age-and-class-groups:
     locales: [es, ar, fa]

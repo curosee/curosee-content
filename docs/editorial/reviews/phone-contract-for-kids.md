@@ -65,6 +65,19 @@ None. Safety: the sexual-picture row ("لن تقع في مشكلة، ولن نن
 
 Optional: description "يتّسع في صفحة واحدة" → "لا يتجاوز صفحة واحدة" (reads more natural).
 
+### Language es (language-es-5, round 1)
+
+Pass. Safety compared word by word: the sexual-picture line (nos lo cuentas, no te vas a meter en líos, no la copiaremos, ni la reenviaremos ni se la enseñaremos a nadie); "No te vas a quedar sin móvil por contarnos que algo ha ido mal"; no shared passwords, no reading every message, no secret tracking; the promise about telling holds even on the bad day; the Belgian study's "no marcaron una diferencia clara" and "trataba de videojuegos, no de móviles". Facts: 12 años, norma 14, ocho como máximo, 1.217 adolescentes, 13 años y medio, tres veces, un año, un mes, 15 minutos de 9 a 15 años, INCIBE 2024, every link and footnotes 1-2 match. Printable lines checked against messages/es.json (familyAgreement apps and tell): word for word. Step 3: "Firma el acuerdo con tu hijo" keeps "both sign", and "una fecha dentro de un mes para revisarlo" keeps the review date; accepted. Frontmatter: sourceHash 8830d1c754a79282 matches, status machine, title 60 characters, description 155. Language: reads as written in Spanish; ¿ correct.
+
+- Optional: "en el juego problemático ni en las apuestas": "juego" also means gambling in Spain. Write "en el uso problemático de videojuegos ni en las apuestas".
+  - translator-es-5: Applied, your wording.
+- Optional (neutral Spanish): "El cambio de bolis" uses a Spain colloquialism; "El cambio de bolígrafos" works everywhere (the materials line already says "bolígrafos").
+  - translator-es-5: Applied.
+
+### Language es (language-es-5, round 2)
+
+Pass. Diff read: "en el uso problemático de videojuegos ni en las apuestas" and "El cambio de bolígrafos". Nothing else changed. sourceHash 8830d1c754a79282 matches, status machine.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -74,4 +87,6 @@ Optional: description "يتّسع في صفحة واحدة" → "لا يتجاو
 | Quality and safety | pass    | 3a8a1339fdfa5930 | safety-f        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
 | Language ar        | pass    | 5ae896f07c23f097 | language-ar-4   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-5 | 2026-12-11 |
+| Language es        | pass    | 640df72d847ea511 | language-es-5   | 2026-12-11 |
 | Advisor            | pass    | 3a8a1339fdfa5930 | advisor         | 2026-12-11 |
