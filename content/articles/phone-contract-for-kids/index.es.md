@@ -9,7 +9,7 @@ category: parental-education
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 8830d1c754a79282
+  sourceHash: 3a5b8563604e77b8
 draft: false
 ---
 
@@ -41,7 +41,7 @@ Dejamos fuera compartir contraseñas, leer todos los mensajes y el rastreo en se
 
 Sé sincero contigo mismo sobre lo que puede hacer un papel. Un estudio de dos universidades belgas encuestó tres veces, con un año de distancia, a 1.217 adolescentes de 13 años y medio de media. Los límites de los padres a los videojuegos, y el tono con que los ponían, no marcaron una diferencia clara en el uso problemático de videojuegos ni en las apuestas con el tiempo.[^2] Ese estudio trataba de videojuegos, no de móviles. Un contrato ayuda a ponerse de acuerdo y a recordarlo; la conversación hace el resto.
 
-## El día que todo se tuerce
+## Cuando no se cumple el contrato
 
 Una norma se rompe la primera semana. Saca el papel en lugar de levantar la voz: lee la línea con tu hijo, pregúntale qué ha pasado y acuerda con él qué cambia hasta la fecha de revisión. Escribe por adelantado una línea sobre qué pasa cuando se rompe una norma, y que sea corta; [quitar el móvil como castigo](/articles/taking-away-phone-as-punishment) explica qué encaja. La promesa sobre contarlo va antes de esa línea, y se mantiene incluso el día malo.
 

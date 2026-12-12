@@ -21,7 +21,7 @@ seo:
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 360a7311a6fd2b20
+  sourceHash: 311e39a63693271c
 draft: false
 aliases:
   - /articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation
@@ -37,7 +37,7 @@ legacy:
 - وجد التقرير العالمي لليونسكو عن التعليم (2023) "أدلة قوية قليلة على القيمة المضافة للتكنولوجيا الرقمية في التعليم" (ترجمتنا).[^1]
 - واستعرض التقرير نفسه دراسات من 14 بلدًا: كان للهواتف أثر سلبي صغير في التعلّم، وأكبر في الجامعة.[^1]
 - في مسح PISA 2022 لمنظمة التعاون الاقتصادي والتنمية، حصل الطلاب الذين تشتّتهم أجهزة زملائهم في حصص الرياضيات على درجات أقل. هذا ارتباط، لا دليل على السبب.[^2]
-- قواعد الهواتف الصارمة تقلّل استخدام الهاتف في المدرسة. أما هل تحسّن الدرجات أو الرفاه فلم يتّضح بعد.[^3][^6]
+- قواعد الهواتف الصارمة تقلّل استخدام الهاتف في المدرسة. أما هل تحسّن الدرجات أو الرفاه فلم يتّضح بعد.[^3][^4]
 - في البيت، قد تساعد أربع قواعد بسيطة: الهاتف في غرفة أخرى، ومهمة واحدة في كل مرة، وخطة على الورق، واستراحات منتظمة.
 
 ## هل تساعد الشاشات على التعلّم أم تضرّ به؟
@@ -48,17 +48,11 @@ legacy:
 
 سأل مسح PISA 2022 لمنظمة التعاون الاقتصادي والتنمية الطلاب في سنّ 15 مباشرةً عن التشتّت. وفي بلدان المنظمة، قال نحو طالبين من كل ثلاثة إنهم تشتّتوا باستخدام الأجهزة الرقمية في بعض حصص الرياضيات على الأقل. وحصل الطلاب الذين شتّتتهم أجهزة زملائهم في بعض الحصص أو معظمها أو كلها على 15 نقطة أقل في الرياضيات ممن نادرًا ما تشتّتوا.[^2] هذا ارتباط، وقد تؤدّي عوامل أخرى دورًا.
 
-تقترح الجمعية الكندية لطب الأطفال (2019) أربعة مبادئ للعائلات: إدارة صحية، واستخدام هادف للشاشات، وقدوة إيجابية من الكبار، ومتابعة متوازنة لوقت الشاشة والسلوك.[^4]
+تقترح الجمعية الكندية لطب الأطفال (2019) أربعة مبادئ للعائلات: إدارة صحية، واستخدام هادف للشاشات، وقدوة إيجابية من الكبار، ومتابعة متوازنة لوقت الشاشة والسلوك.[^5]
 
 ## هل ينجح منع الهواتف في المدارس؟
 
-يقلّل المنع استخدام الهاتف أثناء اليوم الدراسي. أما هل يحسّن الدرجات أو الرفاه فلم يتّضح بعد.
-
-قيّدت بلدان ومدارس كثيرة استخدام الهواتف، وبدأت تصل أولى الدراسات الدقيقة.
-
-تناولت دراسة أمريكية كبيرة (2026) مدارس تضع الهواتف في أكياس مقفلة.[^6] قلّ استخدام الطلاب لهواتفهم كثيرًا. وفي السنة الأولى زادت مشكلات الانضباط وبدا أن الرفاه تراجع، ثم بدا أن الأمرين تحسّنا لاحقًا. وفي المتوسط، لم تتغيّر نتائج الاختبارات تقريبًا، ولم يظهر بوضوح انتباه أفضل في الصف ولا تنمّر إلكتروني أقل. ووجدت دراسة أمريكية أخرى، شملت أكثر من 3 ملايين طالب، مكاسب صغيرة: نحو أسبوع إلى أسبوعين من التعلّم في السنة. صدرت في نوفمبر 2026 ولم يراجعها باحثون آخرون بعد.[^7]
-
-وفي إنجلترا، قارن باحثون بين 1227 تلميذًا تتراوح أعمارهم بين 12 و15 عامًا في 30 مدرسة ثانوية. استخدم تلاميذ المدارس ذات السياسات الصارمة هواتفهم ووسائل التواصل أقل خلال وقت المدرسة. لكنهم لم يستخدموها أقل إجمالًا، ولم يختلف رفاههم النفسي عن تلاميذ المدارس ذات السياسات الأكثر مرونة.[^3] نظرت هذه الدراسة إلى لحظة واحدة، فلا يمكنها إثبات السبب. ويقول الباحثون إن سياسات المدارس تحتاج إلى مزيد من التطوير.
+يقلّل المنع استخدام الهاتف أثناء اليوم الدراسي.[^3][^4] أما هل يحسّن الدرجات أو الرفاه فلم يتّضح بعد. ويعرض مقالنا [هل يفيد حظر الهواتف في المدارس؟](/articles/do-school-phone-bans-help) ما وجدته الدراسات الأولى.
 
 لذا قد يقلّل المنع في المدرسة الهواتف في الصف، لكن ما يحدث في البيت مساءً ما زال مهمًّا.
 
@@ -71,7 +65,7 @@ legacy:
 3. **خطة على الورق أولًا.** اكتبوا المهام وترتيبها قبل فتح الجهاز. وضعوا علامة على كل مهمة عند إنجازها.
 4. **استراحات قصيرة.** بعد 20 إلى 30 دقيقة من العمل، خذوا بضع دقائق للحركة أو شرب الماء أو النظر من النافذة. ويشرح مقالنا عن [الشاشات وعيون الأطفال](/articles/screens-and-childrens-eyes) المزيد.
 
-في القراءة الطويلة، للورق غالبًا أفضلية صغيرة: فقد وجدت مراجعة لـ54 دراسة فهمًا أفضل قليلًا للنصوص المعلوماتية على الورق منها على الشاشات.[^5]
+في القراءة الطويلة، للورق غالبًا أفضلية صغيرة: فقد وجدت مراجعة لـ54 دراسة فهمًا أفضل قليلًا للنصوص المعلوماتية على الورق منها على الشاشات.[^6]
 
 ## ماذا يمكنني أن أسأل مدرسة طفلي؟
 
@@ -106,10 +100,8 @@ legacy:
 
 [^3]: Goodyear VA, Randhawa A, Adab P, et al. (2025). School phone policies and their association with mental wellbeing, phone use, and social media use (SMART Schools): a cross-sectional observational study. *The Lancet Regional Health - Europe*, 51, 101211. https://doi.org/10.1016/j.lanepe.2025.101211
 
-[^4]: Canadian Paediatric Society, Digital Health Task Force (2019). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-408. https://doi.org/10.1093/pch/pxz095
+[^4]: Allcott H, Baron EJ, Dee T, Duckworth AL, Gentzkow M, Jacob B (2026). The Effects of School Phone Bans: National Evidence from Lockable Pouches. *The Quarterly Journal of Economics*. https://doi.org/10.1093/qje/qjag050
 
-[^5]: Delgado P, Vargas C, Ackerman R, Salmerón L (2018). Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension. *Educational Research Review*, 25, 23-38. https://doi.org/10.1016/j.edurev.2018.09.003
+[^5]: Canadian Paediatric Society, Digital Health Task Force (2019). Digital media: Promoting healthy screen use in school-aged children and adolescents. *Paediatrics & Child Health*, 24(6), 402-408. https://doi.org/10.1093/pch/pxz095
 
-[^6]: Allcott H, Baron EJ, Dee T, Duckworth AL, Gentzkow M, Jacob B (2026). The Effects of School Phone Bans: National Evidence from Lockable Pouches. *The Quarterly Journal of Economics*. https://doi.org/10.1093/qje/qjag050
-
-[^7]: Oregon Public Broadcasting (17 نوفمبر 2026). Cell phone bans may improve student learning, study finds. https://www.opb.org/article/2026/11/17/cell-phone-bans-may-improve-student-learning-study-finds/
+[^6]: Delgado P, Vargas C, Ackerman R, Salmerón L (2018). Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension. *Educational Research Review*, 25, 23-38. https://doi.org/10.1016/j.edurev.2018.09.003

@@ -144,6 +144,14 @@ Optional: footnote 4, «según el preprint de los autores de 2021»: «según la
 - Cultural swaps, accepted (no fact or advice changes): "the bac" → «امتحان‌های نهایی» (the Iranian school-leaving exam, same role) and the title «کنکور، نهایی، پایان‌ترم»; "easy to undo in July" → «بعد از امتحان، در تابستان» (same point: undo once exams end); "until June" → «تا خرداد» (the exam month, inside an example message); "on Sundays" → «جمعه‌ها» (weekly check, weekend day).
 - Optional: «بخش اول آن رایگان است» → «ماژول اول آن رایگان است» (course page wording); «[این‌طوری عمل کنید]» → «[این راهنما را ببین]».
 
+Editor ar, round 2 (2026-12-12), editor-ar-r2: danger sentence in "متى تطلبون المساعدة" now the teen-voice ar form of help-wording.md (masculine singular: اتصل، ابحث، تجد، بلدك، فتوجّه، تثق), word for word.
+
+Editor fa, round 2 (2026-12-12), editor-fa-r2: the danger sentence in When to get help (addressed to the student) is now the teen-voiced fa form of help-wording.md (تو), word for word; the **برای والدین.** line keeps the شما form.
+
+Language ar, round 2 (2026-12-12), language-ar-r2: pass: danger sentence is the ar teen-voiced form of help-wording.md word for word; the **للأهل.** paragraph and the disclaimer stay plural; heading kept by ruling; nothing else changed.
+
+Language fa, round 2 (2026-12-12), language-fa-r2: pass. The danger sentence is the teen-voiced fa form of help-wording.md word for word; the **برای والدین.** line keeps شما (کمک بگیرید، کنارش بمانید); sourceHash right; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -152,11 +160,11 @@ Optional: footnote 4, «según el preprint de los autores de 2021»: «según la
 | Sources            | pass    | 7ba5a1afde19acf4 | sources-n        | 2026-12-11 |
 | Quality and safety | pass    | 7ba5a1afde19acf4 | safety-n         | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-12 | 2026-12-11 |
-| Language ar        | pass    | de827201007f2ee2 | language-ar-11   | 2026-12-11 |
+| Language ar        | pass    | dc92d3dfa011baab | language-ar-r2   | 2026-12-12 |
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |
 | Language es        | pass    | c86322db2bdeeb9b | language-es-12   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-12 | 2026-12-11 |
 | Language fr        | pass    | d27285b4f9946e5e | language-fr-12   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-12 | 2026-12-11 |
-| Language fa        | pass    | 0380fe50e39c4ffd | language-fa-10   | 2026-12-11 |
+| Language fa        | pass    | b9d793af1e6f329f | language-fa-r2   | 2026-12-12 |
 | Advisor            | pass    | 7ba5a1afde19acf4 | advisor          | 2026-12-11 |

@@ -11,7 +11,7 @@ seo:
 sourceLocale: ar
 translation:
   status: machine
-  sourceHash: 8ce085d8b8c2cced
+  sourceHash: 6292683a8833547a
 draft: false
 ---
 
@@ -56,7 +56,7 @@ If your child says someone asked them for pictures or money, stay with them and 
 **"A game I played at your age"** (30 minutes, ages 6 and up, nothing needed)
 
 1. Pick a street or courtyard game from your own childhood: hopscotch, hide-and-seek, or your family's own game.
-2. Invite your child's friends from school or the neighborhood to play outside, not only the ones they know from the game.
+2. Invite your child's friends from school or the neighborhood to play outside, not people they only know from the game.
 3. Stand between the children and any road, and nobody hides in a car, a box or anything that locks. Let them change one rule in the second round.
 
 ## When to get help

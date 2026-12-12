@@ -27,7 +27,7 @@ Durante una semana, apunta cada vez que alguien le da el móvil y quién lo hizo
 | Una llamada que tienes que atender | Una «caja de entretenimiento» a la vista: una cuchara de madera, un táper de plástico, un libro de cartón |
 | Cocinar | Una olla vacía y una cuchara de madera en el suelo, donde puedas verlas, bien lejos de los fogones, las sartenes calientes y las bebidas calientes |
 
-Las comidas tienen [su propio plan de 14 días](/articles/toddler-wont-eat-without-screen). Una videollamada con un abuelo es una conversación, no un momento que haya que quitar. Más ideas: nuestras [tarjetas de actividades de 0 a 2 años](/printables/activity-cards-ages-0-2), ocho juegos sin pantallas para imprimir.
+Las comidas tienen [su propio plan de 14 días](/articles/toddler-wont-eat-without-screen). Una videollamada con un abuelo es una conversación, no un momento que haya que quitar. Más ideas: nuestras [Tarjetas de actividades sin pantallas: de 0 a 2 años](/printables/activity-cards-ages-0-2), ocho juegos para imprimir.
 
 ## 2. Empieza por el momento más fácil, no por el más ruidoso
 

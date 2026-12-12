@@ -136,6 +136,22 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژو
 
 Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 
+Editor fr, round 2 (2026-12-12), editor-fr-r2: source change ("Netflix;" to "Netflix.") already matched in fr; sourceHash refreshed only.
+
+Editor ar, round 2 (2026-12-12), editor-ar-r2: "Netflix؛" to "Netflix." to match the source; sourceHash refreshed.
+
+Editor es, round 2 (2026-12-12), editor-es-r2: the 4c7b7897 source change ("Netflix;" to "Netflix.") was already in the es text; sourceHash refreshed only.
+
+Editor fa, round 2 (2026-12-12), editor-fa-r2: "نتفلیکس هست؛ در YouTube" to "نتفلیکس هست. در YouTube" to match the source; sourceHash refreshed.
+
+Language ar, round 2 (2026-12-12), language-ar-r2: pass: "Netflix؛" to "Netflix." matches the source split; nothing else changed; footnotes and sourceHash right.
+
+Language fr, round 2 (2026-12-12), language-fr-r2: pass. The fr text already had « Netflix. Sur YouTube », matching the source fix; only sourceHash changed, and it is right; nothing else changed.
+
+Language fa, round 2 (2026-12-12), language-fa-r2: pass. «نتفلیکس هست. در YouTube» splits the sentence as the source now does ("Netflix. On YouTube"); [^6] kept; sourceHash 1e3a52b034d6c973 right; nothing else changed.
+
+Language es, round 2 (2026-12-12), language-es-r2: pass. Only sourceHash changed, and it is right (1e3a52b034d6c973); the es text already had «Netflix. En YouTube», as the source now does; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -145,11 +161,11 @@ Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 | Quality and safety | pass    | c8e7b601a0417860 | safety-f        | 2026-12-11 |
 | Second safety      | pass    | c8e7b601a0417860 | safety2-f       | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
-| Language fr        | pass    | f3badd6a835f4c87 | language-fr-fA  | 2026-12-12 |
+| Language fr        | pass    | f3badd6a835f4c87 | language-fr-r2  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-3 | 2026-12-11 |
-| Language es        | pass    | 0fce7549111289d0 | language-es-fA  | 2026-12-12 |
+| Language es        | pass    | 0fce7549111289d0 | language-es-r2  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
-| Language ar        | pass    | ef3a6883b6a07f91 | language-ar-fA  | 2026-12-12 |
+| Language ar        | pass    | 8506464c829ecfc4 | language-ar-r2  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
-| Language fa        | pass    | 5c12a2591d4f62b0 | language-fa-fA  | 2026-12-12 |
+| Language fa        | pass    | f7112f8e47103573 | language-fa-r2  | 2026-12-12 |
 | Advisor            | pass    | c8e7b601a0417860 | advisor         | 2026-12-11 |

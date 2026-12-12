@@ -136,6 +136,8 @@ Editor es, follow-ups (2026-12-12), editor-es-B: course link text matches course
 
 Language es, follow-ups (2026-12-12), language-es-fB: pass. Course link text "Criar a los hijos en un mundo digital" matches course-names.md; the stranger sentence is clear (the stranger writes to the child, the child comes to you); nothing else changed.
 
+Editor fa, round 2 (2026-12-12), editor-fa-r2: checked the strangers sentence: «اگر غریبه‌ای به نوجوانتان پیام داد یا در LIVE به او هدیه پیشنهاد کرد، نوجوانتان پیش شما می‌آید» names the teen as the one who comes to the parent; unambiguous, no change.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |

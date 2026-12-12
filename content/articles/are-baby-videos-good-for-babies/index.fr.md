@@ -9,7 +9,7 @@ category: screen-exposure
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 3b177261e7779688
+  sourceHash: 1e3a52b034d6c973
 draft: false
 ---
 

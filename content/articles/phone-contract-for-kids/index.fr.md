@@ -9,7 +9,7 @@ category: parental-education
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 8830d1c754a79282
+  sourceHash: 3a5b8563604e77b8
 draft: false
 ---
 
@@ -41,7 +41,7 @@ Nous laissons de côté le partage des mots de passe, la lecture de chaque messa
 
 Soyez honnête avec vous-même sur ce qu'un papier peut faire. Une étude de deux universités belges a interrogé 1 217 adolescents, âgés de 13 ans et demi en moyenne, à trois reprises, à un an d'intervalle. Les limites posées par les parents sur le jeu vidéo, et le ton employé pour les poser, n'ont pas fait de différence nette sur l'usage problématique des jeux vidéo ou des jeux d'argent au fil du temps.[^2] Cette étude portait sur le jeu vidéo, pas sur le téléphone. Un contrat vous aide à vous mettre d'accord et à vous en souvenir ; la discussion fait le reste.
 
-## Le jour où ça ne marche pas
+## Quand le contrat n'est pas respecté
 
 Une règle saute dès la première semaine. Sortez le papier plutôt que d'élever la voix : relisez la ligne ensemble, demandez ce qui s'est passé, et convenez de ce qui change jusqu'à la date du bilan. Écrivez à l'avance une ligne sur ce qui se passe quand une règle n'est pas respectée, et gardez-la courte ; l'article [confisquer le téléphone pour punir](/articles/taking-away-phone-as-punishment) explique ce qui convient. La promesse sur le fait d'en parler passe avant cette ligne, et elle tient même les mauvais jours.
 

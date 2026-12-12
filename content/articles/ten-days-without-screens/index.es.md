@@ -9,7 +9,7 @@ category: screen-time-alternatives
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 348bd767580e4b20
+  sourceHash: 3e8112b8af743388
 draft: false
 ---
 
@@ -38,7 +38,7 @@ Son las cifras de los propios organizadores. Los colegios decidieron si respond�
 ## Cuando un día sale mal
 
 - **Un fallo.** Cuesta ese día, no el reto. Deja la casilla vacía y vuelve a empezar por la mañana. Siete días de diez también cuentan.
-- **«No hay nada que hacer».** Un niño de 10 años del reto francés dijo lo mismo.[^1] Señala la lista de la nevera. Para las protestas, lee [cuánto dura un descanso de pantallas](/articles/how-long-screen-detox-takes).
+- **«No hay nada que hacer».** Un niño de 10 años del reto francés dijo algo parecido.[^2] Señala la lista de la nevera. Para las protestas, lee [cuánto dura un descanso de pantallas](/articles/how-long-screen-detox-takes).
 - **Fallaste tú.** Cuéntaselo a los niños en la cena y deja tu casilla vacía, como harían ellos.
 - **Un niño entra en pánico sin el móvil.** Refunfuñar es parte del reto; el pánico, no. Devuélvele el móvil esta noche y quédate con él. Pregúntale qué está pasando: puede que alguien esté esperando una respuesta, o que alguien le esté asustando. Si te lo cuenta, no se ha metido en ningún lío. Luego lee [Cuándo pedir ayuda](/articles/family-digital-detox-plan#cuándo-pedir-ayuda).
 - **Diez días son demasiados esta vez.** Empieza con algo más pequeño: [una hora sin móvil al día durante una semana](/articles/family-digital-detox-plan).
@@ -54,3 +54,4 @@ El décimo día, cada persona dice una cosa del reto que quiere conservar. Elija
 3. El décimo día, lean en voz alta todas las líneas, y cada persona rodea con un círculo la que le gustaría repetir.
 
 [^1]: Jorajuria E (2026). Un défi pour déconnecter les enfants. *La Santé en action*, 474, 34. Santé publique France. https://www.santepubliquefrance.fr/docs/article/un-defi-pour-deconnecter-les-enfants
+[^2]: Jorajuria E (2026). Un défi pour déconnecter les enfants. *La Santé en action*, 474, p. 34. Santé publique France. https://www.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006829.pdf

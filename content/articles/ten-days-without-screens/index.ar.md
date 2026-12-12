@@ -9,7 +9,7 @@ category: screen-time-alternatives
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 348bd767580e4b20
+  sourceHash: 3e8112b8af743388
 draft: false
 ---
 
@@ -38,7 +38,7 @@ draft: false
 ## حين يسوء يوم
 
 - **زلّة.** تكلّف ذلك اليوم، لا التحدي كله. اتركوا الخانة فارغة وابدؤوا من جديد في الصباح. سبعة أيام من عشرة ما زالت تُحسب.
-- **"لا يوجد ما أفعله."** قال طفل في العاشرة شارك في التحدي الفرنسي الشيء نفسه.[^1] أشيروا إلى القائمة على الثلاجة. وللتعامل مع الاحتجاج، اقرؤوا [كم يدوم انقطاع الطفل عن الشاشات](/articles/how-long-screen-detox-takes).
+- **"لا يوجد ما أفعله."** قال طفل في العاشرة شارك في التحدي الفرنسي كلامًا مشابهًا.[^2] أشيروا إلى القائمة على الثلاجة. وللتعامل مع الاحتجاج، اقرؤوا [كم يدوم انقطاع الطفل عن الشاشات](/articles/how-long-screen-detox-takes).
 - **زللتم أنتم.** أخبروا الأطفال على العشاء واتركوا خانتكم فارغة، كما يفعلون هم.
 - **طفل يصيبه الذعر من دون الهاتف.** التذمّر جزء من التحدي، أمّا الذعر فلا. أعيدوا إليه الهاتف الليلة واجلسوا معه. اسألوه عمّا يجري: قد يكون أحد ينتظر منه ردًّا، أو يخيفه. وإن أخبركم، فهو ليس في ورطة. ثم اقرؤوا [متى تطلبون المساعدة](/articles/family-digital-detox-plan#متى-تطلبون-المساعدة).
 - **عشرة أيام كثيرة هذه المرة.** ابدؤوا بأقل، بـ[ساعة واحدة بلا هاتف كل يوم لمدة أسبوع](/articles/family-digital-detox-plan).
@@ -54,3 +54,4 @@ draft: false
 3. في اليوم العاشر، اقرؤوا كل الأسطر بصوت عالٍ، ويضع كل شخص دائرة حول السطر الذي يودّ أن يعيشه مرة أخرى.
 
 [^1]: Jorajuria E (2026). Un défi pour déconnecter les enfants. *La Santé en action*, 474, 34. Santé publique France. https://www.santepubliquefrance.fr/docs/article/un-defi-pour-deconnecter-les-enfants
+[^2]: Jorajuria E (2026). Un défi pour déconnecter les enfants. *La Santé en action*, 474، ص 34. Santé publique France. https://www.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006829.pdf

@@ -29,6 +29,20 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le',
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote years and dates in Persian; English notes and glosses (about, and, UK National Crime Agency, Australia, US, why not to block) in Persian.
 
+Editor ar, round 2 (2026-12-12), editor-ar-r2: sextortion section cut to the source's one paragraph (with "هل تفكّر في قتل نفسك؟" and links to child-blackmailed-online and signs-of-online-grooming); opening now links to child-blackmailed-online; step 6 points to the sextortion section; footnotes renumbered 1-5 as in the source (old 3, 4, 7-11 dropped); sourceHash refreshed.
+
+Editor es, round 2 (2026-12-12), editor-es-r2: carried over the 4c7b7897 source change: the sextortion section is now the short paragraph pointing to child-blackmailed-online and signs-of-online-grooming ("¿Estás pensando en suicidarte?" asked straight out), the intro links to child-blackmailed-online, step 6 sends a parent threatened by someone they know to that section, footnotes renumbered to 1-5 as in the source (old 3, 4, 7-11 dropped, old 6 and 12 now 3 and 4); sourceHash refreshed. The planned [^9] gloss is moot: that footnote is gone.
+
+Editor fa, round 2 (2026-12-12), editor-fa-r2: source follow-up carried over: lead now links to child-blackmailed-online («وقتی کسی تهدید می‌کند عکس‌های فرزندتان را پخش کند»); step 6 adds "if someone you know threatens with sexual pictures, read the strangers section first"; the strangers/grooming/sextortion section is now the single paragraph of the source (ask «داری به خودکشی فکر می‌کنی؟», do not pay/send/confront, never copy the picture, stranger: block and report; someone known: do not block or report yet, police or child-protection first), with links to child-blackmailed-online and signs-of-online-grooming («نشانه‌های گرومینگ آنلاین»); footnotes renumbered 1-5 as in the source (old 3, 4, 7-11 removed; [^6] to [^3], [^12] to [^4]); sourceHash refreshed.
+
+Editor fr, round 2 (2026-12-12), editor-fr-r2: carried over the 4c7b7897 source change. Opening now points to our article « quand quelqu'un menace de diffuser des photos de votre enfant »; 24-hour step 6 adds the line sending readers to the sextortion section first when someone they know threatens with sexual pictures; the sextortion section is now the source's single paragraph (direct question « Est-ce que tu penses à te tuer ? », as in child-blackmailed-online fr; don't block or report a known person's account yet; links to child-blackmailed-online and signs-of-online-grooming with their fr link names); grooming/sextortion definitions, numbered steps, Take It Down and the old footnotes 3, 4, 7-11 removed; footnotes renumbered as in en (UK Government [^3], National Domestic Violence Hotline (États-Unis) [^4]); sourceHash refreshed.
+
+Editor es, round 2 (2026-12-12), editor-es-r2: footnote 3, "UK Government" to «Gobierno del Reino Unido», as in the other es footnotes.
+
+Editor fa, round 2 fix (2026-12-12), editor-fa-r2, after language-fa-r2 (optional note): «گام‌به‌گام همراهتان می‌آیند» to «گام‌به‌گام راهنمایی‌تان می‌کنند».
+
+Language fa, round 2 (2026-12-12), language-fa-r2: pass. Source follow-up carried over in full: footnotes 1-5 all resolve; «داری به خودکشی فکر می‌کنی؟»; someone known: do not block or report yet, police or child-protection first; «دو پسر یا دو دختر» kept as in the en; sourceHash right. The optional wording «گام‌به‌گام راهنمایی‌تان می‌کنند» is applied. Text ee81ab4109fdabd8. No Language fa row in this record.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |

@@ -177,6 +177,22 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: source file (ar): offline step 
 - Sources, re-check (sources-ar-f2, 2026-12-12): pass. `git diff origin/main` on index.ar.md is one line, offline step 2, «لا مَن يعرفه من اللعبة فقط» → «لا مَن لا يعرفه إلا من اللعبة»: wording only, no fact, figure, date, source claim or footnote changed, so the round 2 sourcing holds.
 - Second safety, re-check (safety2-ar-f, 2026-12-12): pass. `git diff origin/main` on index.ar.md is one line, offline step 2, now «ادعوا أصدقاء طفلكم من المدرسة أو الحيّ إلى الخارج، لا مَن لا يعرفه إلا من اللعبة»: read in context (steps 1 to 3), it invites school and neighbourhood friends and excludes, unambiguously, people the child knows only from the game (the old «من اللعبة فقط» could be read as "not only game friends"); no other sentence changed, and step 3 (adult between the children and the road, no hiding in anything that locks) is intact.
 
+Editor en, round 2 (2026-12-12), editor-en-r2: offline step 2 "not only the ones they know from the game" → "not people they only know from the game" (matches the ar source: people known only from the game are not invited); sourceHash 8ce085d8b8c2cced → 6292683a8833547a.
+
+- Language en, round 2 (2026-12-12), language-en-r2: pass. `git diff origin/main` on index.en.md is two lines: offline step 2 "not only the ones they know from the game" → "Invite your child's friends from school or the neighborhood to play outside, not people they only know from the game.", which matches «لا مَن لا يعرفه إلا من اللعبة» exactly (school and neighborhood friends invited, people known only from the game excluded, no "not just" reading left), natural English; translation.sourceHash 6292683a8833547a = ar source hash; nothing else changed. en Text fbd903afb5c416e0.
+
+Editor fr, round 2 (2026-12-12), editor-fr-r2: offline step 2 « pas seulement ceux qu'il connaît par le jeu en ligne » (which still invited game-only contacts) → « pas ceux qu'il ne connaît que par le jeu en ligne », as in the ar source; sourceHash refreshed.
+
+Editor es, round 2 (2026-12-12), editor-es-r2: offline step 2 already said the safe thing ("no a los que solo conoce por el juego", not people the child knows only from the game), so no text change; sourceHash refreshed to the 9237d7fd ar source.
+
+Editor fa, round 2 (2026-12-12), editor-fa-r2: offline step 2 already says the safe thing («نه کسانی را که فقط از بازی می‌شناسد»: "فقط" sits inside the relative clause, so it reads "not people the child knows only from the game", not "not only"); wording unchanged, sourceHash refreshed only.
+
+Language fr, round 2 (2026-12-12), language-fr-r2: pass. Step 2 « pas ceux qu'il ne connaît que par le jeu en ligne » now excludes game-only contacts, as the ar « لا مَن لا يعرفه إلا من اللعبة » and the en "not people they only know from the game"; sourceHash right; nothing else changed.
+
+Language fa, round 2 (2026-12-12), language-fa-r2: pass. Offline step 2 «نه کسانی را که فقط از بازی می‌شناسد» means "not people the child knows only from the game", as the ar source now says («لا مَن لا يعرفه إلا من اللعبة»); only sourceHash changed, to 6292683a8833547a, which is right.
+
+Language es, round 2 (2026-12-12), language-es-r2: pass. Only sourceHash changed, and it is right (6292683a8833547a); step 2 «no a los que solo conoce por el juego» already says not people the child knows only from the game, as the ar source now does.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
@@ -186,11 +202,11 @@ Editor ar, follow-ups (2026-12-12), editor-ar-B: source file (ar): offline step 
 | Quality and safety | pass                 | 4d3cb4dec79cce85 | safety-ar-f     | 2026-12-12 |
 | Second safety      | pass                 | 4d3cb4dec79cce85 | safety2-ar-f    | 2026-12-12 |
 | Translator en      | translated (machine) |                  | translator-ar-1 | 2026-12-11 |
-| Language en        | pass                 | 211f6bd9dbdc0177 | language-en-f   | 2026-12-11 |
+| Language en        | pass                 | fbd903afb5c416e0 | language-en-r2  | 2026-12-12 |
 | Translator fr      | written              |                  | translator-fr-6 | 2026-12-11 |
-| Language fr        | pass                 | 28be310c43e850b0 | language-fr-6   | 2026-12-11 |
+| Language fr        | pass                 | 2bdda74fa4415357 | language-fr-r2  | 2026-12-12 |
 | Translator fa      | written              |                  | translator-fa-6 | 2026-12-11 |
-| Language fa        | pass                 | 6401cffb4f9e04a9 | language-fa-6   | 2026-12-11 |
+| Language fa        | pass                 | 6401cffb4f9e04a9 | language-fa-r2  | 2026-12-12 |
 | Translator es      | written              |                  | translator-es-7 | 2026-12-11 |
-| Language es        | pass                 | 6ca431a573c943f2 | language-es-8   | 2026-12-11 |
+| Language es        | pass                 | 6ca431a573c943f2 | language-es-r2  | 2026-12-12 |
 | Advisor            | pass                 | 4d3cb4dec79cce85 | safety-ar-f     | 2026-12-12 |

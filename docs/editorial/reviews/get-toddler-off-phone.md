@@ -121,6 +121,10 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژو
 
 Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 
+Editor es, round 2 (2026-12-12), editor-es-r2: deck link text is now the printable's title in the app, «Tarjetas de actividades sin pantallas: de 0 a 2 años»; "ocho juegos sin pantallas para imprimir" shortened to "ocho juegos para imprimir" so "sin pantallas" is not said twice.
+
+Language es, round 2 (2026-12-12), language-es-r2: pass. Link text «Tarjetas de actividades sin pantallas: de 0 a 2 años» equals the deck title in messages/es.json; dropping the second «sin pantallas» from «ocho juegos para imprimir» removes the repeat and loses nothing (the source's "offline" is in the title); nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -132,7 +136,7 @@ Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 | Translator ar      | translated (machine), round 1 fixes applied |                  | translator-ar-1 | 2026-12-11 |
 | Language ar        | pass                                        | ec828d4d29c9a953 | language-ar-fA  | 2026-12-12 |
 | Translator es      | written                                     |                  | translator-es-3 | 2026-12-11 |
-| Language es        | pass                                        | 9c5051ce7820dd63 | language-es-fA  | 2026-12-12 |
+| Language es        | pass                                        | 32b7e176c2038ea8 | language-es-r2  | 2026-12-12 |
 | Translator fr      | written                                     |                  | translator-fr-3 | 2026-12-11 |
 | Language fr        | pass                                        | ecd71346cd330f65 | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written                                     |                  | translator-fa-2 | 2026-12-11 |

@@ -105,6 +105,10 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: printable named « Tableau d'au
 
 Language fr, follow-ups (2026-12-12), language-fr-fB: pass
 
+Editor es, round 2 (2026-12-12), editor-es-r2: step 1 quotes the sticker chart as the app now prints it, «Una pegatina por cada día que lo intenten» (was «...lo intentéis»).
+
+Language es, round 2 (2026-12-12), language-es-r2: pass. Step 1 quote «Una pegatina por cada día que lo intenten» now equals print.tools.stickerChart.subtitle in messages/es.json (origin/main) and drops the vosotros form; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -117,7 +121,7 @@ Language fr, follow-ups (2026-12-12), language-fr-fB: pass
 | Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
 | Language fr        | pass    | 1ab8d9dc76291c17 | language-fr-fB   | 2026-12-12 |
 | Translator es      | written |                  | translator-es-11 | 2026-12-11 |
-| Language es        | pass    | 48c04ff5b1ed09fd | language-es-11   | 2026-12-11 |
+| Language es        | pass    | 2b9277f5724ea560 | language-es-r2   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
 | Language fa        | pass    | 198bda3ad4750a32 | language-fa-12   | 2026-12-11 |
 | Advisor            | pass    | 647cbae0b436fb7e | advisor          | 2026-12-11 |

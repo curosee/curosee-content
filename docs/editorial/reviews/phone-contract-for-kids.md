@@ -121,6 +121,22 @@ Editor es, follow-ups (2026-12-12), editor-es-B: tool link text now names the to
 
 Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan familiar de medios" matches messages/es.json; nothing else changed.
 
+Editor fr, round 2 (2026-12-12), editor-fr-r2: heading « Le jour où ça ne marche pas » → « Quand le contrat n'est pas respecté » (source: "When the contract gets broken"); sourceHash refreshed.
+
+Editor ar, round 2 (2026-12-12), editor-ar-r2: heading "اليوم الذي تتعثّر فيه الأمور" to "حين يُخرَق العقد" (source: "When the contract gets broken"); sourceHash refreshed.
+
+Editor es, round 2 (2026-12-12), editor-es-r2: heading "El día que todo se tuerce" to "Cuando no se cumple el contrato", as the source's "When the contract gets broken"; sourceHash refreshed.
+
+Editor fa, round 2 (2026-12-12), editor-fa-r2: heading «روزی که جواب نمی‌دهد» to «وقتی قرارداد شکسته می‌شود» to match the source ("When the contract gets broken"); sourceHash refreshed.
+
+Language ar, round 2 (2026-12-12), language-ar-r2: pass: heading "حين يُخرَق العقد" matches "When the contract gets broken"; no link used the old anchor; sourceHash right.
+
+Language fr, round 2 (2026-12-12), language-fr-r2: pass. Heading « Quand le contrat n'est pas respecté » matches "When the contract gets broken" and reads naturally; no link used the old anchor; sourceHash right; nothing else changed.
+
+Language fa, round 2 (2026-12-12), language-fa-r2: pass. Heading «وقتی قرارداد شکسته می‌شود» matches "When the contract gets broken"; sourceHash 3a5b8563604e77b8 right; nothing else changed.
+
+Language es, round 2 (2026-12-12), language-es-r2: pass. Heading «Cuando no se cumple el contrato» matches the source's "When the contract gets broken" and reads naturally; sourceHash right; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -129,11 +145,11 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan fami
 | Sources            | pass    | 3a8a1339fdfa5930 | sources-f       | 2026-12-11 |
 | Quality and safety | pass    | 3a8a1339fdfa5930 | safety-f        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
-| Language ar        | pass    | d113d318f8a3cdc0 | language-ar-fB  | 2026-12-12 |
+| Language ar        | pass    | 209c015a5b0c8be3 | language-ar-r2  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
-| Language es        | pass    | e4f391eaed935976 | language-es-fB  | 2026-12-12 |
+| Language es        | pass    | 2d650d54509fbd59 | language-es-r2  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
-| Language fa        | pass    | c6946886fb7ee005 | language-fa-fB  | 2026-12-12 |
+| Language fa        | pass    | bd88ae72731c08c3 | language-fa-r2  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
-| Language fr        | pass    | 3a84b8eff6ff8ace | language-fr-fB  | 2026-12-12 |
+| Language fr        | pass    | 2593b592561501b4 | language-fr-r2  | 2026-12-12 |
 | Advisor            | pass    | 3a8a1339fdfa5930 | advisor         | 2026-12-11 |

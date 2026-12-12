@@ -132,6 +132,26 @@ None.
 - Optional: «او، باشد. ولی ما؟» → «برای او، باشد. ولی ما؟», a little clearer.
 - Optional: «هیچ کاری نیست بکنم.» → «هیچ کاری ندارم بکنم.», more natural.
 
+Editor fr, round 2 (2026-12-12), editor-fr-r2: the child's words (« Parfois, je ne savais pas quoi faire. », verbatim from the SPF PDF, p. 34) and « le disait à sa façon » already match "said something similar", so the wording is unchanged; the marker on that line is now [^2] and footnote 2 (the PDF, p. 34) is added as in en; footnote 1 unchanged; sourceHash refreshed.
+
+Editor ar, round 2 (2026-12-12), editor-ar-r2: "الشيء نفسه" to "كلامًا مشابهًا" (source: "something similar"), marker [^1] to [^2]; new footnote 2 (SPF PDF, "ص 34"); sourceHash refreshed.
+
+Editor es, round 2 (2026-12-12), editor-es-r2: carried over 66082b19: "dijo lo mismo.[^1]" to "dijo algo parecido.[^2]" and the new footnote 2 (the Santé publique France PDF, p. 34); sourceHash refreshed.
+
+Editor fa, round 2 (2026-12-12), editor-fa-r2: "said something similar" was already matched («حرفی نزدیک به همین زد»: reported speech, no quotation marks); the marker on that line is now [^2] and footnote 2 (the SPF PDF, «صفحهٔ ۳۴», glosses in Persian) is added; sourceHash refreshed.
+
+Language ar, round 2 (2026-12-12), language-ar-r2: pass: "كلامًا مشابهًا" is reported speech for "said something similar"; marker [^2] and new footnote 2 (SPF PDF, "ص 34", title and URL unchanged) match the source; sourceHash right.
+
+Language fr, round 2 (2026-12-12), language-fr-r2: pass. « le disait à sa façon » matches "said something similar"; the quote « Parfois, je ne savais pas quoi faire. » is word for word in the SPF PDF (La Santé en action 474, p. 34: « Parfois, je ne savais pas quoi faire », explique un autre, âgé de 10 ans), so it is the source's own French words, not a translation; marker [^2] and new footnote 2 (PDF, p. 34) right; sourceHash right.
+
+Language fa, round 2 (2026-12-12), language-fa-r2: fail. Marker [^2] and footnote 2 are right (SPF PDF, «صفحهٔ ۳۴», Persian glosses, URL unchanged) and sourceHash 3e8112b8af743388 is right, but the sentence adds what the source does not say. Source: "A 10-year-old in the French challenge said something similar.[^2]" The fa «یک پسر ۱۰ ساله در چالش فرانسوی هم حرفی نزدیک به همین زد: گاهی نمی‌دانست چه کار کند.[^2]» adds the child's sex («پسر») and what the child said («گاهی نمی‌دانست چه کار کند»). Correction: «یک کودک ۱۰ ساله در چالش فرانسوی هم چیزی شبیه همین گفت.[^2]»
+
+Language es, round 2 (2026-12-12), language-es-r2: pass. «dijo algo parecido.[^2]» matches "said something similar.[^2]"; new footnote 2 (Santé publique France PDF) identical to the source, [^1] and [^2] both resolve; sourceHash right; nothing else changed.
+
+Editor fa, round 2 fix (2026-12-12), editor-fa-r2, after language-fa-r2: «یک پسر ۱۰ ساله … حرفی نزدیک به همین زد: گاهی نمی‌دانست چه کار کند.[^2]» replaced with «یک کودک ۱۰ ساله در چالش فرانسوی هم چیزی شبیه همین گفت.[^2]», to follow the en source.
+
+Language fa, round 2 recheck (2026-12-12), language-fa-r2: pass. The sentence now reads «یک کودک ۱۰ ساله در چالش فرانسوی هم چیزی شبیه همین گفت.[^2]», matching "A 10-year-old in the French challenge said something similar.[^2]" with nothing added; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -140,11 +160,11 @@ None.
 | Sources            | pass    | c076f2b10aa40ab9 | sources-f2       | 2026-12-12 |
 | Quality and safety | pass    | c076f2b10aa40ab9 | safety-f2        | 2026-12-12 |
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
-| Language es        | pass    | dc18c27ef7065d82 | language-es-10   | 2026-12-11 |
+| Language es        | pass    | 655962bd444c4d1c | language-es-r2   | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
-| Language fr        | pass    | e778230a62630eba | language-fr-10   | 2026-12-11 |
+| Language fr        | pass    | a0abdb788b7ade68 | language-fr-r2   | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
-| Language ar        | pass    | bf35300d3d2afed5 | language-ar-9    | 2026-12-11 |
+| Language ar        | pass    | f900ea97e624f617 | language-ar-r2   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
-| Language fa        | pass    | 221892dbeceb108c | language-fa-12   | 2026-12-11 |
+| Language fa        | pass    | 244e021d7338458c | language-fa-r2   | 2026-12-12 |
 | Advisor            | pass    | c076f2b10aa40ab9 | safety-f2        | 2026-12-12 |
