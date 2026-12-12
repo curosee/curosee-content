@@ -138,6 +138,8 @@ Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 
 Editor fr, round 2 (2026-12-12), editor-fr-r2: source change ("Netflix;" to "Netflix.") already matched in fr; sourceHash refreshed only.
 
+Editor ar, round 2 (2026-12-12), editor-ar-r2: "Netflix؛" to "Netflix." to match the source; sourceHash refreshed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
