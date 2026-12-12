@@ -128,6 +128,8 @@ Pass. Blocking fix done: "Dale el que intente agarrar, mire o intente decir." Op
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: AAFP review sentence as reported speech (our translation); footnote years in Persian digits.
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -143,5 +145,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: AAFP review sentence as reporte
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |
 | Language es        | pass    | fc7acc29b98f1e35 | language-es-4   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-3 | 2026-12-11 |
-| Language fa        | pass    | 84722fa96cc5eafb | language-fa-3   | 2026-12-11 |
+| Language fa        | pass    | 22ba81082010e03a | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | c3edc63ec21f6955 | advisor         | 2026-12-11 |

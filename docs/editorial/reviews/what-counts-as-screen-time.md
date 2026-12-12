@@ -120,6 +120,8 @@ Checked the diff (806a3f2): the three optional fixes applied as written ("À 22 
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: screen-time tool link text «محاسبه‌گر زمان صفحه»; footnotes: years, page numbers, Swedish agency gloss and the news-release note in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: fail. WHO's words are still translated quotes, the same terms the follow-up unquoted in screen-time-advice-by-country: «برای زمان صفحه‌نمایش «بی‌تحرک»، یعنی نشسته و بی‌حرکت» → «برای زمان صفحه‌نمایش بی‌تحرک، یعنی نشسته و بی‌حرکت»; «از زمان صفحه‌نمایش «تفریحی» حرف می‌زند» → «از زمان صفحه‌نمایش تفریحی حرف می‌زند». Rest of the diff (tool link, footnotes) right.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -134,5 +136,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: screen-time tool link text «م
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
 | Language fr        | pass    | 7e33618565bd5ae1 | language-fr-1   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
-| Language fa        | pass    | 201d0b51c47a3ca8 | language-fa-1   | 2026-12-11 |
+| Language fa        | fail    | 1a4d455c390b6579 | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | 3bf5e1717704abcb | advisor         | 2026-12-11 |

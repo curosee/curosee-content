@@ -122,6 +122,8 @@ Checked the diff (3ae9444): « Si un inconnu envoie des messages à votre ado o
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: footnote year in Persian digits; checked the stranger sentence (stranger messages the teen, the teen comes to you): already clear, unchanged.
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -137,5 +139,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: footnote year in Persian digits
 | Translator fr      | written |                  | translator-fr-7   | 2026-12-11 |
 | Language fr        | pass    | 02f591db6627065a | language-fr-7     | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-7   | 2026-12-11 |
-| Language fa        | pass    | 5f054ce32c91f138 | language-fa-7     | 2026-12-11 |
+| Language fa        | pass    | f526f19b6d9cd4c6 | language-fa-fB    | 2026-12-12 |
 | Advisor            | pass    | 0d50878fa9c18331 | advisor           | 2026-12-11 |

@@ -127,6 +127,8 @@ Checked against origin/main (sourceHash 9ad040934394fd15 is the main source hash
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: «پودمان ۲» → «ماژول ۲» for the course module.
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -142,5 +144,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: «پودمان ۲» → «ما�
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
 | Language fr        | pass    | 1c407b38f5e5a1f5 | language-fr-8   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
-| Language fa        | pass    | cec677552cb32390 | language-fa-8   | 2026-12-11 |
+| Language fa        | pass    | 466066614141d13b | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | 3063ef44568489a2 | advisor         | 2026-12-11 |

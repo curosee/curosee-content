@@ -92,6 +92,8 @@ Checked the diff (dcde641): "voyez" → "consultez", as suggested. Nothing else 
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: footnote dates in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -104,7 +106,7 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: footnote dates in Persian.
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
 | Language es        | pass    | 8977acc5f2f566de | language-es-5   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
-| Language fa        | pass    | 748931f97476835d | language-fa-4   | 2026-12-11 |
+| Language fa        | pass    | 32e8432f79134199 | language-fa-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
 | Language fr        | pass    | ab38122d29d02324 | language-fr-5   | 2026-12-11 |
 | Advisor            | pass    | 00ea594bf95e7faa | advisor         | 2026-12-11 |

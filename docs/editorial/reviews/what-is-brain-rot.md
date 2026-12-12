@@ -82,6 +82,8 @@ Pass. "pregúntale por el rato que pasa deslizando en el móvil" applied; nothin
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: «پودمان» → «ماژول»; Oxford definition (our translation) without quotation marks; footnote years in Persian digits.
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -96,5 +98,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: «پودمان» → «ماژو
 | Translator es      | written                                     |                  | translator-es-4 | 2026-12-11 |
 | Language es        | pass                                        | 11d02fcbeb263eac | language-es-4   | 2026-12-11 |
 | Translator fa      | written                                     |                  | translator-fa-3 | 2026-12-11 |
-| Language fa        | pass                                        | e0a614a488601fa1 | language-fa-3   | 2026-12-11 |
+| Language fa        | pass                                        | 8851ced7e25ebe58 | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass                                        | a5449cb84a9cafaf | advisor         | 2026-12-11 |

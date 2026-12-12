@@ -151,6 +151,8 @@ Checked the diff: "Si les prévenir semble risqué pour votre ado, trouvez aussi
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: footnotes: dates and survey notes in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -164,7 +166,7 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: footnotes: dates and survey not
 | Translator es      | written                                     |                  | translator-es-6 | 2026-12-11 |
 | Language es        | pass                                        | e58220bfbcfe35c2 | language-es-6   | 2026-12-11 |
 | Translator fa      | written                                     |                  | translator-fa-5 | 2026-12-11 |
-| Language fa        | pass                                        | 2c6c343a448c55b1 | language-fa-5   | 2026-12-11 |
+| Language fa        | pass                                        | bb4b248ac3c6ff74 | language-fa-fB  | 2026-12-12 |
 | Translator fr      | written                                     |                  | translator-fr-5 | 2026-12-11 |
 | Language fr        | pass                                        | c094eb6f9fe8c00c | language-fr-5   | 2026-12-11 |
 | Advisor            | pass                                        | fae6356763164372 | advisor         | 2026-12-11 |

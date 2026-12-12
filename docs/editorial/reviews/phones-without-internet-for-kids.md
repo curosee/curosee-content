@@ -98,6 +98,8 @@ Pass. Diff read: "así que prométele:" only; title kept at 58 characters (accep
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: German watch terms (our translation) without quotation marks; footnotes: dates in Persian, French report note (Report to the President, pp., Proposition) in Persian. Blank agreement link text spelled as in messages/fa.json («توافق‌نامه‌ی رسانه‌ای خانواده (خالی)»).
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -112,5 +114,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: German watch terms (our transla
 | Translator es      | written |                  | translator-es-5   | 2026-12-11 |
 | Language es        | pass    | 5bc65dd07ad3ddf2 | language-es-5     | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-4   | 2026-12-11 |
-| Language fa        | pass    | 98f3119615371699 | language-fa-4     | 2026-12-11 |
+| Language fa        | pass    | ba5dac9aeacc0875 | language-fa-fB    | 2026-12-12 |
 | Advisor            | pass    | 91c6319e947a9249 | advisor           | 2026-12-11 |

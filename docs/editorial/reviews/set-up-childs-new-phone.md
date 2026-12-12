@@ -166,6 +166,8 @@ Checked the diff (86fe1fd): "ce soir de votre côté", as suggested. Nothing els
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: blank agreement link text «توافق‌نامهٔ رسانه‌ای خانواده (خالی)»; footnotes: dates, the Google note and the Apple/Google help link labels in Persian (feature names kept). Blank agreement link text spelled as in messages/fa.json («توافق‌نامه‌ی رسانه‌ای خانواده (خالی)»).
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -178,7 +180,7 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: blank agreement link text «ت�
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
 | Language es        | pass    | 80879ebf2c551067 | language-es-5   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
-| Language fa        | pass    | b10a6fd4deeba56a | language-fa-5   | 2026-12-11 |
+| Language fa        | pass    | bc02e42785882461 | language-fa-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
 | Language fr        | pass    | 358da2b6b0db51c3 | language-fr-5   | 2026-12-11 |
 | Advisor            | pass    | 14ce88690d46ab4a | advisor         | 2026-12-11 |

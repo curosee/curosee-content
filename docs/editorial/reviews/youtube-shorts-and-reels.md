@@ -95,6 +95,8 @@ Optional: description « Fixez-lui une fin. » is unclear (to whom?): « Pré
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: footnote year in Persian digits.
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -109,5 +111,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: footnote year in Persian digits
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
 | Language fr        | pass    | 265d8dea3dbf8e77 | language-fr-7   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-7 | 2026-12-11 |
-| Language fa        | pass    | 96d3f45bb8ad4b90 | language-fa-7   | 2026-12-11 |
+| Language fa        | pass    | 18b14eb55c403923 | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | d1a1e15ce409b7d0 | advisor         | 2026-12-11 |

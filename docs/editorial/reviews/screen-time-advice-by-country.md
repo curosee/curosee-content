@@ -122,6 +122,8 @@ Checked the diff (ea71fe2): the three optional fixes applied as written ("écran
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: quoted words of WHO, AAP, the French commission, AEP, Sweden and the 2017 review (our translations) without quotation marks; screen-time tool link text «محاسبه‌گر زمان صفحه»; footnotes: years, page numbers and English notes (Free full text, Launched, What it leaves out, Public Health Agency of Sweden) in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass. All ten WHO, AAP, French commission, AEP, Sweden and 2017-review terms unquoted with meaning and attribution kept; footnotes Persian, titles and URLs untouched.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -136,5 +138,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: quoted words of WHO, AAP, the F
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
 | Language fr        | pass    | b1ed74032e140472 | language-fr-1   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
-| Language fa        | pass    | c1b558f32444c312 | language-fa-1   | 2026-12-11 |
+| Language fa        | pass    | 6ebba2e92e982641 | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | 15ca7c4d485b6e63 | advisor         | 2026-12-11 |

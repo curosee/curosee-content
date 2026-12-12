@@ -108,6 +108,8 @@ Compared with `index.en.md`, and each Google quote with Google's Spanish help pa
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: content tool link text matches its fa title «برنامه، بازی و سریال مناسب سن»; footnotes: 'page read on' dates in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -120,7 +122,7 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: content tool link text matches 
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
 | Language fr        | pass    | cc5c0290798c6935 | language-fr-7   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |
-| Language fa        | pass    | f61bb805f4def6c9 | language-fa-6   | 2026-12-11 |
+| Language fa        | pass    | 0b8134a0597372ac | language-fa-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |
 | Language es        | pass    | 26658f0f94b03235 | language-es-8   | 2026-12-11 |
 | Advisor            | pass    | 41bd7397d976c6cb | advisor         | 2026-12-11 |

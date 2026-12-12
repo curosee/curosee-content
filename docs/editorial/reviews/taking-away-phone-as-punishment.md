@@ -98,6 +98,8 @@ Checked the diff: "**Votre enfant a écrit des messages blessants dans une conve
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: «پودمان» → «ماژول»; UNICEF advice as reported speech (our translation); footnotes: dates and 'with' in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -111,7 +113,7 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: «پودمان» → «ماژو
 | Translator es      | written |                  | translator-es-6 | 2026-12-11 |
 | Language es        | pass    | 5f4185df516c1020 | language-es-6   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
-| Language fa        | pass    | 42caea79fa378b6d | language-fa-5   | 2026-12-11 |
+| Language fa        | pass    | c2af668f8a1c990e | language-fa-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
 | Language fr        | pass    | 1b5d2551e30ecfbd | language-fr-5   | 2026-12-11 |
 | Advisor            | pass    | 8d37e28b63b2c5f8 | advisor         | 2026-12-11 |

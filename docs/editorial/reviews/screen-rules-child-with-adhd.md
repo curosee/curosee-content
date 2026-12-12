@@ -118,6 +118,8 @@ Checked the diff (cae8366): « votre enfant invente un parcours » and « se cha
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: footnote years in Persian digits.
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -133,5 +135,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: footnote years in Persian digit
 | Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |
 | Language fr        | pass    | e4db65e9ef6743ed | language-fr-3   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
-| Language fa        | pass    | 6d1a952a3f406625 | language-fa-2   | 2026-12-11 |
+| Language fa        | pass    | da7354c1356f3b12 | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | c17fbb305c49d96a | advisor         | 2026-12-11 |

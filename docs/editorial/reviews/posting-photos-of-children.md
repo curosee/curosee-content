@@ -130,6 +130,8 @@ Checked against origin/main (sourceHash b1adb31c5276f582 is the main source hash
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: blank agreement link text matches its fa printable title. Blank agreement link text spelled as in messages/fa.json («توافق‌نامه‌ی رسانه‌ای خانواده (خالی)»).
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -145,5 +147,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: blank agreement link text match
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
 | Language fr        | pass    | 1a14bcaab8376930 | language-fr-8   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
-| Language fa        | pass    | 63456c8f28880664 | language-fa-8   | 2026-12-11 |
+| Language fa        | pass    | 992822f5c9a2eee5 | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | 5cac05f06a862b4e | advisor         | 2026-12-11 |

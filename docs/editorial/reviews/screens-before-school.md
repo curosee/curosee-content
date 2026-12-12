@@ -103,6 +103,8 @@ Pass. The required fix is in: "necesita pronto un médico o un logopeda (terapeu
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: French government advice as reported speech (our translation); footnotes: dates, publisher gloss and 'Summary in' in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -117,5 +119,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: French government advice as rep
 | Translator es      | written |                  | translator-es-5   | 2026-12-11 |
 | Language es        | pass    | c66af10654be1108 | language-es-5     | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-4   | 2026-12-11 |
-| Language fa        | pass    | 2693cb62f8cbb2c9 | language-fa-4     | 2026-12-11 |
+| Language fa        | pass    | c138bdef4351f658 | language-fa-fB    | 2026-12-12 |
 | Advisor            | pass    | f91074c5312a558f | advisor           | 2026-12-11 |

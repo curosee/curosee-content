@@ -127,6 +127,8 @@ Pass. Diff since round 1 read in full: description "Pacta el cambio durante el d
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: sleep tool link text matches its fa title «خواب و صفحه‌ها»; footnotes: years and dates in Persian digits, English notes and publisher gloss (Free full text, Where the teenagers lived, reaffirmed, Public Health Agency of Sweden) in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -142,5 +144,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: sleep tool link text matches it
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
 | Language es        | pass    | 497404fbae88d29f | language-es-5   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
-| Language fa        | pass    | f791ff83b10a4d41 | language-fa-4   | 2026-12-11 |
+| Language fa        | pass    | 594bc08c99ce8bf9 | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | deb0deb133e3adbe | advisor         | 2026-12-11 |

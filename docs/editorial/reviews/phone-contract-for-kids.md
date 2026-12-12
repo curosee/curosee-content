@@ -105,6 +105,8 @@ Checked the diff: "la surveillance à son insu", as written, so secret monitorin
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: INCIBE example lines as reported speech (our translation, no quotation marks); footnote years in Persian digits. Blank agreement link text spelled as in messages/fa.json («توافق‌نامه‌ی رسانه‌ای خانواده (خالی)»).
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass. INCIBE lines as reported speech keep meaning and attribution. Optional: step 3 link «ابزار برنامهٔ رسانه‌ای» could read «ابزار برنامهٔ رسانه‌ای خانواده» like the other files (mirrors the English «media plan tool», so not a fail).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -117,7 +119,7 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: INCIBE example lines as reporte
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
 | Language es        | pass    | 640df72d847ea511 | language-es-5   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
-| Language fa        | pass    | 8cdc8a97d01841e5 | language-fa-4   | 2026-12-11 |
+| Language fa        | pass    | 21af39a7551bf2c5 | language-fa-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
 | Language fr        | pass    | babb8b933b380775 | language-fr-5   | 2026-12-11 |
 | Advisor            | pass    | 3a8a1339fdfa5930 | advisor         | 2026-12-11 |

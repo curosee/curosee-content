@@ -96,6 +96,8 @@ Checked the diff (94a047f): title "Faut-il payer les tâches ménagères en temp
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: «پودمان» → «ماژول» for the course module; footnote years in Persian digits.
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: fail. The study's words are still a translated quote: «کودکانِ والدینی که از صفحه‌نمایش «به‌عنوان پاداش یا تنبیه» استفاده می‌کردند». Write: «کودکانِ والدینی که از صفحه‌نمایش به‌عنوان پاداش یا تنبیه استفاده می‌کردند» (no quotation marks). Rest of the diff (ماژول, footnote years) right.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -110,5 +112,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: «پودمان» → «ماژو
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
 | Language fr        | pass    | 61e7c0d8db414390 | language-fr-1   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
-| Language fa        | pass    | e731e98b19a04291 | language-fa-1   | 2026-12-11 |
+| Language fa        | fail    | 45a6838e4013a55d | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | eec619d802525301 | advisor         | 2026-12-11 |

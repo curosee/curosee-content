@@ -163,6 +163,8 @@ Checked the diff (8568fa5): title "Mon enfant ne mange pas sans écran : un repa
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: footnotes: years, publisher gloss (Government of Victoria, Australia) and 'and' in Persian.
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -178,5 +180,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: footnotes: years, publisher glo
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
 | Language fr        | pass    | 8d3bf085491c0d28 | language-fr-1   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
-| Language fa        | pass    | f897eaa763c73d36 | language-fa-1   | 2026-12-11 |
+| Language fa        | pass    | 6c785e8511e3e86e | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | 3700607a06c81309 | advisor         | 2026-12-11 |

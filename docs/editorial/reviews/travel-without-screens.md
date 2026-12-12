@@ -100,6 +100,8 @@ Optional: «hasta que el coche esté aparcado»: «estacionado» is understood e
 
 Editor fa, follow-ups (2026-12-12), editor-fa-B: footnote 2: English 'rule 98' note dropped (the Persian gloss already says it).
 
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -114,5 +116,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: footnote 2: English 'rule 98' n
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |
 | Language es        | pass    | 0e3190381c18591b | language-es-12   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-11 | 2026-12-11 |
-| Language fa        | pass    | 87d80d6d1663d8f4 | language-fa-11   | 2026-12-11 |
+| Language fa        | pass    | 002ce73d4553f984 | language-fa-fB   | 2026-12-12 |
 | Advisor            | pass    | 67dc63fd567b5d42 | advisor          | 2026-12-11 |
