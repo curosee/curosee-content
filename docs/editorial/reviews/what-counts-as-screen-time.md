@@ -122,6 +122,8 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: screen-time tool link text «م
 
 Language fa, follow-ups (2026-12-12), language-fa-fB: fail. WHO's words are still translated quotes, the same terms the follow-up unquoted in screen-time-advice-by-country: «برای زمان صفحه‌نمایش «بی‌تحرک»، یعنی نشسته و بی‌حرکت» → «برای زمان صفحه‌نمایش بی‌تحرک، یعنی نشسته و بی‌حرکت»; «از زمان صفحه‌نمایش «تفریحی» حرف می‌زند» → «از زمان صفحه‌نمایش تفریحی حرف می‌زند». Rest of the diff (tool link, footnotes) right.
 
+Language fa, follow-ups round 2 (2026-12-12), language-fa-fB: pass. «بی‌تحرک» and «تفریحی» are now unquoted, as written; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -136,5 +138,5 @@ Language fa, follow-ups (2026-12-12), language-fa-fB: fail. WHO's words are stil
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
 | Language fr        | pass    | 7e33618565bd5ae1 | language-fr-1   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
-| Language fa        | fail    | 1a4d455c390b6579 | language-fa-fB  | 2026-12-12 |
+| Language fa        | pass    | 4131891d42fa131e | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | 3bf5e1717704abcb | advisor         | 2026-12-11 |

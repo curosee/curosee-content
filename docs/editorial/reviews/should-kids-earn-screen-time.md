@@ -98,6 +98,8 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: «پودمان» → «ماژو
 
 Language fa, follow-ups (2026-12-12), language-fa-fB: fail. The study's words are still a translated quote: «کودکانِ والدینی که از صفحه‌نمایش «به‌عنوان پاداش یا تنبیه» استفاده می‌کردند». Write: «کودکانِ والدینی که از صفحه‌نمایش به‌عنوان پاداش یا تنبیه استفاده می‌کردند» (no quotation marks). Rest of the diff (ماژول, footnote years) right.
 
+Language fa, follow-ups round 2 (2026-12-12), language-fa-fB: pass. The study phrase is now unquoted («از صفحه‌نمایش به‌عنوان پاداش یا تنبیه استفاده می‌کردند»), as written; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -112,5 +114,5 @@ Language fa, follow-ups (2026-12-12), language-fa-fB: fail. The study's words ar
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
 | Language fr        | pass    | 61e7c0d8db414390 | language-fr-1   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
-| Language fa        | fail    | 45a6838e4013a55d | language-fa-fB  | 2026-12-12 |
+| Language fa        | pass    | 9f4e38cfb1bbcf03 | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | eec619d802525301 | advisor         | 2026-12-11 |
