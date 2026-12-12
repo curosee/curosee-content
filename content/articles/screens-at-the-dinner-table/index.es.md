@@ -84,7 +84,7 @@ Los adolescentes suelen tener actividades, deberes y amigos, y los padres pueden
 
 Sí. En el metaanálisis de 2018, el tipo de comida (desayuno, comida o cena) no cambiaba la relación entre comidas familiares y el consumo de alimentos saludables, el consumo de alimentos poco saludables o el peso.[^2] Si las tardes son difíciles, un desayuno de 10 minutos juntos y sin pantallas es un gran comienzo.
 
-Para incluir las comidas sin pantallas en las normas familiares, prueba nuestra [herramienta de plan de medios](/tools/media-plan).
+Para incluir las comidas sin pantallas en las normas familiares, prueba nuestra herramienta [Plan familiar de medios](/tools/media-plan).
 
 ## Cuándo pedir ayuda
 
