@@ -105,6 +105,8 @@ Editor fr, follow-ups (2026-12-12), editor-fr-B: printable named « Tableau d'au
 
 Language fr, follow-ups (2026-12-12), language-fr-fB: pass
 
+Editor es, round 2 (2026-12-12), editor-es-r2: step 1 quotes the sticker chart as the app now prints it, «Una pegatina por cada día que lo intenten» (was «...lo intentéis»).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |

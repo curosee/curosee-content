@@ -19,7 +19,7 @@ Imprime [nuestra tabla de 30 días](/print/sticker-chart-30) y cuélgala junto a
 
 ## Antes de la primera tarde
 
-1. **Cambia el título de la hoja.** Dice «Una pegatina por cada día que lo intentéis». Escribe encima «Una pequeña tarea al día», o alguna tía la tomará por una tabla de ayuno. La estrella es por la tarea, nunca por ayunar ni por lo que alguien haya comido.
+1. **Cambia el título de la hoja.** Dice «Una pegatina por cada día que lo intenten». Escribe encima «Una pequeña tarea al día», o alguna tía la tomará por una tabla de ayuno. La estrella es por la tarea, nunca por ayunar ni por lo que alguien haya comido.
 2. **Llena el cuenco** con las tareas de abajo, en 30 papelitos.
 3. **Dibuja estrellas.** Nuestras pegatinas no caben; no hagas caso de los dibujos de abajo.
 4. **Escribe el premio del Eid** en la última línea. Se espera que el Ramadán de 2027 empiece hacia el 8 de febrero, si la luna lo confirma.[^1] Si el mes termina a los 29 días, la casilla 30 es para el Eid.
