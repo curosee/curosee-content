@@ -127,7 +127,7 @@ Parlez-en à votre médecin ou à un professionnel de santé mentale si :
 3. Remarquez ensemble trois choses autour de vous : un son, une couleur, quelque chose qui vous fait sourire.
 4. À la fin, demandez : « On recommence cette semaine ? »
 
-Fiche à imprimer : nos [idées pour lancer la conversation](/printables/conversation-starters) peuvent vous aider à parler en chemin.
+Fiche à imprimer : nos cartes [Ouvrir le dialogue](/printables/conversation-starters) peuvent vous aider à parler en chemin.
 
 Cet article est une information générale, pas un avis médical. Si vous êtes inquiet pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
@@ -136,7 +136,7 @@ Cet article est une information générale, pas un avis médical. Si vous êtes 
 [^3]: Orben A, Przybylski AK (2019). The association between adolescent well-being and digital technology use. *Nature Human Behaviour*, 3(2), 173-182. https://doi.org/10.1038/s41562-018-0506-1
 [^4]: National Academies of Sciences, Engineering, and Medicine (2024). *Social Media and Adolescent Health*. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396
 [^5]: Dazzi T, Gribble R, Wessely S, Fear NT (2014). Does asking about suicide and related behaviours induce suicidal ideation? What is the evidence? *Psychological Medicine*, 44(16), 3361-3363. https://doi.org/10.1017/S0033291714001299
-[^6]: National Institute of Mental Health (US). Warning Signs of Suicide. https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide
-[^7]: MyHealth.Alberta.ca (Government of Alberta, Canada). Talking About Suicide to Someone You're Worried About. https://myhealth.alberta.ca/Health/pages/conditions.aspx?hwid=acl8543&lang=en
-[^8]: Kids Helpline (Australia). Responding to disclosures of child abuse. https://kidshelpline.com.au/parents/issues/responding-disclosures-child-abuse
-[^9]: National Health Service (UK). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ and Poisoning. https://www.nhs.uk/conditions/poisoning/
+[^6]: National Institute of Mental Health (États-Unis). Warning Signs of Suicide. https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide
+[^7]: MyHealth.Alberta.ca (gouvernement de l'Alberta, Canada). Talking About Suicide to Someone You're Worried About. https://myhealth.alberta.ca/Health/pages/conditions.aspx?hwid=acl8543&lang=en
+[^8]: Kids Helpline (Australie). Responding to disclosures of child abuse. https://kidshelpline.com.au/parents/issues/responding-disclosures-child-abuse
+[^9]: National Health Service (Royaume-Uni). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ et Poisoning. https://www.nhs.uk/conditions/poisoning/
