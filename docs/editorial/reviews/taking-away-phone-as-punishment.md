@@ -84,6 +84,18 @@ None.
 
 Checked: «هرگز آن را از دستش نکشید»; «هرگز گوشی را به این دلیل نگیرید که فرزندتان به شما گفته آنلاین اتفاق بدی افتاده»; the threat paragraph keeps every step: ask privately, stay with them, «تقصیر او نیست», how they are coping, don't pay, reply or send, look at the phone together tonight, the sexual-picture rule (real or AI-made; don't open, screenshot, copy, forward, don't show the school), keep the messages, don't contact the person even someone you know, names/dates/threats, a helpline or the police today. Violence: separate everyone, make everyone safe, a child who suddenly turns aggressive may be being hurt: ask. Both help-wording sentences word for word, in order; the suicide question is «داری به خودکشی فکر می‌کنی؟». Facts: UNICEF quote (a week / one hour), ۲۰۱۹, ۵۷ درصد, 1 a.m., ten minutes, ages ۹ to ۱۶; 3 footnotes, 5 links unchanged. Card names «مرزهای آرام», «تنبیه نیست» and «من اینجا هستم» and the quoted card line match content/pocket-aids/calm-limit-setter/index.fa.yml; course link text matches course-names.md. Frontmatter: sourceHash bab89545c860cabb matches, status machine, title 48 characters, description 150. ی/ک, ZWNJ, digits, punctuation correct.
 
+### Language fr (language-fr-5, round 1)
+
+Safety: both help sentences word for word as help-wording.md; « Est-ce que tu penses à te tuer ? »; violence: "séparez tout le monde et mettez chacun en sécurité", "est peut-être lui-même victime de quelqu'un : demandez-lui"; "ne le lui arrachez jamais des mains"; "Ne le confisquez jamais parce que votre enfant vous a dit..."; the threats paragraph complete (privately, stay with them, not their fault, how they are coping, don't pay, reply or send, together tonight, sexual picture real or AI: no opening, screenshot, copy, forward, not to the school; keep the messages; don't contact the person even if you know them; names, dates, threats; helpline or police today). Children's Commissioner kept with a gloss, as the house rule says. Facts: UNICEF quote, 57 %, 2019, hour, week, 1 h du matin, 9 to 16 years, 10 minutes, [^1]-[^3]: all match. Card titles « Pas une punition », « Je reste là » and the quoted front match content/pocket-aids/calm-limit-setter/index.fr.yml; its title « Des limites en douceur »; course link "Familles avisées face aux écrans". sourceHash bab89545c860cabb = source, status machine, title 53, description 159. Typography fine.
+
+Problems:
+
+- "**Des messages blessants dans une conversation de groupe :** des excuses, et quelques jours à relire les messages ensemble avant de les envoyer." The list is what your child did, and the source ("Unkind in a group chat") means your child was the unkind one. "Des messages blessants" doesn't say who wrote them: a parent can read it as the child receiving hurtful messages, and the line then sets a consequence for a child who was hurt, against "Jamais pour en avoir parlé". Write: "**Votre enfant a écrit des messages blessants dans une conversation de groupe :** des excuses, et quelques jours à relire ses messages ensemble avant de les envoyer."
+
+### Language fr (language-fr-5, round 2)
+
+Checked the diff: "**Votre enfant a écrit des messages blessants dans une conversation de groupe :** des excuses, et quelques jours à relire ses messages ensemble avant de les envoyer.", as written: the child is now clearly the one who was unkind. Nothing else changed; help wording, sourceHash, status, title and typography checked again. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -98,4 +110,6 @@ Checked: «هرگز آن را از دستش نکشید»; «هرگز گوشی ر
 | Language es        | pass    | 5f4185df516c1020 | language-es-6   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
 | Language fa        | pass    | 42caea79fa378b6d | language-fa-5   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
+| Language fr        | pass    | 1b5d2551e30ecfbd | language-fr-5   | 2026-12-11 |
 | Advisor            | pass    | 8d37e28b63b2c5f8 | advisor         | 2026-12-11 |

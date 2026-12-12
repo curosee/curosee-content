@@ -70,9 +70,6 @@ articles:
   is-snapchat-safe:
     locales: [fr, es, fa]
     reason: due 2026-12-25
-  kids-bypassing-screen-limits:
-    locales: [fr]
-    reason: due 2026-12-25
   my-parents-are-always-on-phones:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -84,9 +81,6 @@ articles:
     reason: due 2027-01-01
   phone-away-for-exams:
     locales: [fr, es, ar, fa]
-    reason: due 2026-12-25
-  phone-contract-for-kids:
-    locales: [fr]
     reason: due 2026-12-25
   posting-photos-of-children:
     locales: [fr, es, ar, fa]
@@ -103,23 +97,14 @@ articles:
   screen-free-activities-for-teens:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
-  set-up-childs-new-phone:
-    locales: [fr]
-    reason: due 2027-01-01
   signs-of-online-grooming:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
   stop-scrolling-tired-parents:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
-  taking-away-phone-as-punishment:
-    locales: [fr]
-    reason: due 2026-12-25
   teen-stays-in-room:
     locales: [fr, es, ar, fa]
-    reason: due 2026-12-25
-  teen-wont-get-off-phone:
-    locales: [fr]
     reason: due 2026-12-25
   ten-days-without-screens:
     locales: [fr, es, ar, fa]
@@ -132,9 +117,6 @@ articles:
     reason: due 2026-12-25
   uk-under-16-social-media-ban:
     locales: [fr, es, ar, fa]
-    reason: due 2026-12-25
-  weekly-screen-schedule:
-    locales: [fr]
     reason: due 2026-12-25
   whatsapp-age-and-class-groups:
     locales: [es, ar, fa]

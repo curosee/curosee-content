@@ -111,6 +111,19 @@ Optional:
 
 Applied in 2be28ab: the title is now «بچه‌ها چطور محدودیت زمان صفحه‌نمایش را دور می‌زنند و چه کنیم» (60 characters, within the limit), and the table has «فیلتر Chrome خودش». Nothing else changed. Pass.
 
+### Language fr (language-fr-5, round 1)
+
+Safety: complete. "Ne le punissez jamais de vous en avoir parlé"; keep messages and account, delete nothing; don't pay, send or contact; sexual picture to nobody, the school included; police or child protection, and "Si cela semble risqué pour votre enfant, trouvez aussi un autre adulte en qui il a confiance, ou une ligne d'écoute"; both help sentences word for word; ping-pong ball, not marbles, under 3. Facts: 39 %, 2 299, 11 to 17, May 2026, one in ten, 14 %, 21 h and 22 h for nine and ten, 13 to 18, 45 minutes, 8 to 14 years, 18-29 May, [^1]-[^4], links: all match; "self-reported" and "about age checks, not parental controls" kept. Apple labels « Code et gestion », « Dernière utilisation » match Apple's French page (ty3v2rlzjie5). Card « Des limites en douceur », course "Familles avisées face aux écrans". sourceHash 2c8ad18d30e22737 = source, status machine, title 57, description 158. Typography fine.
+
+Problems: None blocking. Optional:
+
+- "son grand frère": "big sibling" has no gender in the source. Write "son grand frère ou sa grande sœur".
+- "changez le code de temps d'écran": Apple writes « code "Temps d'écran" ». Write "changez le code « Temps d'écran »".
+
+### Language fr (language-fr-5, round 2)
+
+Checked the diff (f94d9fa): "son grand frère ou sa grande sœur", then "Le téléphone de l'aîné, 12 ans" (agrees with either), and "changez le code « Temps d'écran »" (Apple's label, U+00A0 inside the guillemets). Nothing else changed; sourceHash, status, title and typography checked again. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -124,4 +137,6 @@ Applied in 2be28ab: the title is now «بچه‌ها چطور محدودیت ز�
 | Language ar        | pass    | 5fe9a9532ec50962 | language-ar-5   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
 | Language fa        | pass    | 765c5dc54487a470 | language-fa-5   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
+| Language fr        | pass    | 16efea40ffbe3cc3 | language-fr-5   | 2026-12-11 |
 | Advisor            | pass    | 64cf7a5fd287faf5 | advisor         | 2026-12-11 |

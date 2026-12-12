@@ -77,6 +77,19 @@ Pass. Diff read: title "Horario semanal de pantallas familiar, con plantilla gra
 
 - None. Only «اینکه بشود یا نه» and the heading «سه قدم» changed; sourceHash 3dfec685aa5c6a84 unchanged.
 
+### Language fr (language-fr-5, round 1)
+
+Safety: complete. Under 2: "ne prévoyez aucun créneau d'écran : l'OMS (2019) ne recommande pas d'écran à cet âge"; Australia (2019) kept as "le chiffre d'un seul pays", 2 heures par jour, schoolwork not counted; "À partir de 5 ans, nous ne donnons pas de nombre d'heures"; two homes, "votre enfant ne sert jamais de messager"; TDAH/autism sentence; under 3, "n'utilisez aucune épingle ni attache". Facts: ten minutes, six people, four weeks, 15 minutes, 4 to 8 years, [^1] and [^2] in place, both links: all match. Tool labels checked against messages/fr.json (toolFamilyScheduler): tool title "Planning familial du temps d'écran", « Partir d'un modèle », **Jours d'école**, « Sans écran », « Limité », « Écrans permis », « Toute la famille », « Nos règles en mots »: all as the app shows them. sourceHash 3dfec685aa5c6a84 = source, status machine, title 57, description 153. U+00A0 before : ; ? and inside « »: none missing.
+
+Problems: None blocking. Optional:
+
+- "Pour le reste de vos règles à la maison, voyez [les règles d'écran en famille]": "voyez" is stiff. Write "consultez".
+- For the advisor: the under-2 sentence cites WHO only, as the source does. The translation skill leads with the French commission in fr (no screens before 3); not added, which is right without a ruling. If wanted: "(avant 3 ans selon la commission d'experts sur l'exposition des jeunes aux écrans, 2024)" with its footnote.
+
+### Language fr (language-fr-5, round 2)
+
+Checked the diff (dcde641): "voyez" → "consultez", as suggested. Nothing else changed; sourceHash, status, title and U+00A0 typography checked again. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -90,4 +103,6 @@ Pass. Diff read: title "Horario semanal de pantallas familiar, con plantilla gra
 | Language es        | pass    | 8977acc5f2f566de | language-es-5   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
 | Language fa        | pass    | 748931f97476835d | language-fa-4   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
+| Language fr        | pass    | ab38122d29d02324 | language-fr-5   | 2026-12-11 |
 | Advisor            | pass    | 00ea594bf95e7faa | advisor         | 2026-12-11 |

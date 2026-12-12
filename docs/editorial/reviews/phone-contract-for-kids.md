@@ -87,6 +87,22 @@ Pass. Diff read: "en el uso problemático de videojuegos ni en las apuestas" and
 
 - None. Optional changes in: heading «با هم بنویسیدش», the Belgian study sentence (۱٬۲۱۷, ۱۳ و نیم, three times a year apart all kept). The printable link «توافق‌نامهٔ رسانه‌ای خانواده (خالی)» matches blankTitle word for word; the ezafe spelling differs (ـهٔ vs fa.json «توافق‌نامه‌ی»), not a fail, same optional note as phones-without-internet-for-kids. sourceHash 8830d1c754a79282 unchanged.
 
+### Language fr (language-fr-5, round 1)
+
+Safety: the sexual-picture row is complete ("Tu n'auras pas d'ennuis, et nous ne la copierons pas, ne la transférerons pas et ne la montrerons pas"); "Tu ne perdras pas ton téléphone pour nous avoir dit que quelque chose s'est mal passé"; the promise "tient même les mauvais jours". The two quoted lines of the printable match messages/fr.json print.tools.agreement.agree (apps, tell) word for word. Facts: 12 ans, règle 14, eight lines at most, 1 217 adolescents, 13 ans et demi, three waves a year apart, a month, 9 to 15 years, [^1] [^2], four links: all match. sourceHash 8830d1c754a79282 = source, status machine, title 53, description 157. Typography fine.
+
+Problems:
+
+- "Nous laissons de côté le partage des mots de passe, la lecture de chaque message et la géolocalisation à son insu." The source says "secret tracking": any secret monitoring (spy apps, hidden activity reports), not only location. Narrowed to geolocation, the sentence no longer rules out other secret monitoring (safety checklist: "no secret monitoring"). Write: "Nous laissons de côté le partage des mots de passe, la lecture de chaque message et la surveillance à son insu."
+
+Optional:
+
+- "Si le forfait dépasse, nous regardons ensemble pourquoi" is loose. Write: "Si la facture dépasse le forfait, nous regardons ensemble pourquoi".
+
+### Language fr (language-fr-5, round 2)
+
+Checked the diff: "la surveillance à son insu", as written, so secret monitoring of any kind is ruled out again; optional "Si la facture dépasse le forfait" applied. Nothing else changed; sourceHash, status, title and typography checked again. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -100,4 +116,6 @@ Pass. Diff read: "en el uso problemático de videojuegos ni en las apuestas" and
 | Language es        | pass    | 640df72d847ea511 | language-es-5   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
 | Language fa        | pass    | 8cdc8a97d01841e5 | language-fa-4   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
+| Language fr        | pass    | babb8b933b380775 | language-fr-5   | 2026-12-11 |
 | Advisor            | pass    | 3a8a1339fdfa5930 | advisor         | 2026-12-11 |
