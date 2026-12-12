@@ -101,6 +101,8 @@ Optional:
 
 - None. The required fix is in, word for word: «قطایف را، وقتی خنک شد، تا بزن.» Samosa is gone, so the "once they're cool" line fits again. Nothing else changed (dc8df84); sourceHash 9b3805fe948281bd.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: printable named « Tableau d'autocollants : 30 jours » (link text and description); optional note applied (« en la nommant »).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
