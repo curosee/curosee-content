@@ -144,6 +144,8 @@ Editor ar, round 2 (2026-12-12), editor-ar-r2: danger sentence in "متى تطل
 
 Editor fa, round 2 (2026-12-12), editor-fa-r2: the danger sentence in When to get help (addressed to the teen) is now the teen-voiced fa form of help-wording.md (تو: تماس بگیر، بگرد، کشورت، اعتماد داری، مراجعه کن), word for word.
 
+Language ar, round 2 (2026-12-12), language-ar-r2: pass: danger sentence is the ar teen-voiced form of help-wording.md word for word; heading "متى تطلبون المساعدة" kept by ruling; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -153,7 +155,7 @@ Editor fa, round 2 (2026-12-12), editor-fa-r2: the danger sentence in When to ge
 | Quality and safety | pass    | 52f31b2e80ca33a6 | safety-n         | 2026-12-11 |
 | Second safety      | pass    | 52f31b2e80ca33a6 | safety2-a        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-12 | 2026-12-11 |
-| Language ar        | pass    | aa8c4b7ad92fd3c9 | language-ar-11   | 2026-12-11 |
+| Language ar        | pass    | b473b426b9617c71 | language-ar-r2   | 2026-12-12 |
 | Translator es      | written |                  | translator-es-13 | 2026-12-11 |
 | Language es        | pass    | 9bb6b3893fca3d81 | language-es-13   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-12 | 2026-12-11 |

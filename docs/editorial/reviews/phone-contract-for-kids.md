@@ -129,6 +129,8 @@ Editor es, round 2 (2026-12-12), editor-es-r2: heading "El día que todo se tuer
 
 Editor fa, round 2 (2026-12-12), editor-fa-r2: heading «روزی که جواب نمی‌دهد» to «وقتی قرارداد شکسته می‌شود» to match the source ("When the contract gets broken"); sourceHash refreshed.
 
+Language ar, round 2 (2026-12-12), language-ar-r2: pass: heading "حين يُخرَق العقد" matches "When the contract gets broken"; no link used the old anchor; sourceHash right.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -137,7 +139,7 @@ Editor fa, round 2 (2026-12-12), editor-fa-r2: heading «روزی که جواب 
 | Sources            | pass    | 3a8a1339fdfa5930 | sources-f       | 2026-12-11 |
 | Quality and safety | pass    | 3a8a1339fdfa5930 | safety-f        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
-| Language ar        | pass    | d113d318f8a3cdc0 | language-ar-fB  | 2026-12-12 |
+| Language ar        | pass    | 209c015a5b0c8be3 | language-ar-r2  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
 | Language es        | pass    | e4f391eaed935976 | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |

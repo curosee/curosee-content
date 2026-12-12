@@ -140,6 +140,8 @@ Editor es, round 2 (2026-12-12), editor-es-r2: carried over 66082b19: "dijo lo m
 
 Editor fa, round 2 (2026-12-12), editor-fa-r2: "said something similar" was already matched («حرفی نزدیک به همین زد»: reported speech, no quotation marks); the marker on that line is now [^2] and footnote 2 (the SPF PDF, «صفحهٔ ۳۴», glosses in Persian) is added; sourceHash refreshed.
 
+Language ar, round 2 (2026-12-12), language-ar-r2: pass: "كلامًا مشابهًا" is reported speech for "said something similar"; marker [^2] and new footnote 2 (SPF PDF, "ص 34", title and URL unchanged) match the source; sourceHash right.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -152,7 +154,7 @@ Editor fa, round 2 (2026-12-12), editor-fa-r2: "said something similar" was alre
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
 | Language fr        | pass    | e778230a62630eba | language-fr-10   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
-| Language ar        | pass    | bf35300d3d2afed5 | language-ar-9    | 2026-12-11 |
+| Language ar        | pass    | f900ea97e624f617 | language-ar-r2   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
 | Language fa        | pass    | 221892dbeceb108c | language-fa-12   | 2026-12-11 |
 | Advisor            | pass    | c076f2b10aa40ab9 | safety-f2        | 2026-12-12 |

@@ -144,6 +144,8 @@ Editor es, round 2 (2026-12-12), editor-es-r2: the 4c7b7897 source change ("Netf
 
 Editor fa, round 2 (2026-12-12), editor-fa-r2: "نتفلیکس هست؛ در YouTube" to "نتفلیکس هست. در YouTube" to match the source; sourceHash refreshed.
 
+Language ar, round 2 (2026-12-12), language-ar-r2: pass: "Netflix؛" to "Netflix." matches the source split; nothing else changed; footnotes and sourceHash right.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -157,7 +159,7 @@ Editor fa, round 2 (2026-12-12), editor-fa-r2: "نتفلیکس هست؛ در You
 | Translator es      | written |                  | translator-es-3 | 2026-12-11 |
 | Language es        | pass    | 0fce7549111289d0 | language-es-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
-| Language ar        | pass    | ef3a6883b6a07f91 | language-ar-fA  | 2026-12-12 |
+| Language ar        | pass    | 8506464c829ecfc4 | language-ar-r2  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
 | Language fa        | pass    | 5c12a2591d4f62b0 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | c8e7b601a0417860 | advisor         | 2026-12-11 |
