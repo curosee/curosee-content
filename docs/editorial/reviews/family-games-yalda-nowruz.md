@@ -90,6 +90,12 @@ Pass, on fr Text f8fb5aafe64a9d07. Fixed: « **Nom, famille, à voix haute** (es
 
 None. SAFETY fixed word for word: the carbon monoxide sentence now forbids bringing in charcoal or embers lit outside, with the korsi, the open window, "no smell" and "can kill" kept. Footnote 4 reads «Department for Education، إنجلترا», and the card link is «بطاقات أنشطة بعيدًا عن الشاشات: الجميع معًا» (a147651). Nothing else changed; sourceHash still current.
 
+### Language es (language-es-11, round 1)
+
+Checked: the carbon monoxide sentence is complete (nunca carbón ni barbacoa dentro de casa, ni siquiera para calentar un korsi, ni siquiera con una ventana abierta, no huele y puede matar), nobody on or under the korsi, an adult between the korsi and the children; no ring or coin with under-5s; the full choking list (frutos secos, semillas, uvas enteras, palomitas, caramelos duros) with the pomegranate seeds and the ajil out of reach; an adult between the children and any road or water at Sizdah Bedar. Numbers, links and footnotes match (footnote 4: "Read" is «consultado», glosses in Spanish). Title 56, description 133; sourceHash current; no vosotros. «móvil» is the house word across the es articles.
+
+Optional: none.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -103,4 +109,6 @@ None. SAFETY fixed word for word: the carbon monoxide sentence now forbids bring
 | Language fr        | pass    | f8fb5aafe64a9d07 | language-fr-10   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
 | Language ar        | pass    | d513565fa2b08a7e | language-ar-9    | 2026-12-11 |
+| Translator es      | written |                  | translator-es-11 | 2026-12-11 |
+| Language es        | pass    | 5f584fee4261d357 | language-es-11   | 2026-12-11 |
 | Advisor            | pass    | b7f2d35c83fe427a | advisor          | 2026-12-11 |

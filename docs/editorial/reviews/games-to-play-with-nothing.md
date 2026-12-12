@@ -100,6 +100,20 @@ Pass, on fr Text 5db3c974bf899efc. Fixed: footnote 1 author « Association scien
 
 None. Fixed: the card link is «بطاقات أنشطة بعيدًا عن الشاشات: الجميع معًا» (93f3c10). Nothing else changed; sourceHash still current.
 
+### Language es (language-es-11, round 1)
+
+Checked: under-5s hide in the same room as an adult; every place that is never a hiding place is there (neveras y congeladores, lavadoras y secadoras, baúles y cajas de juguetes con tapa, armarios que se cierran con llave, the cords, cerca del agua); cars and boots out, and the search for a missing child; nothing on the head or neck, away from the stove, a sleeping baby and windows; windows closed and locked, furniture strapped to the wall; asking before drawing on a back. Footnote glosses are in Spanish, titles in their language. Title 60, description 158; sourceHash current; no vosotros.
+
+Optional (the first two recommended, both safety lines, though neither loses the danger):
+
+- «cortinas con cordones de persiana» is understandable (the cord is named) but reads as a calque. Clearer: «cortinas y persianas con cordones colgantes».
+- «si no encuentras a un niño, revisa el agua que haya cerca y cualquier coche cercano, maletero incluido» narrows "check any water" a little. Write: «revisa cualquier sitio con agua y cualquier coche cercano, maletero incluido».
+- «Se para en cuanto alguien diga basta.» «Se para» can read as "stands up". Write: «El juego se para en cuanto alguien diga basta.»
+
+### Language es (language-es-11, round 2)
+
+The three wordings are in exactly as given (c266ec9): «cortinas y persianas con cordones colgantes», «revisa cualquier sitio con agua y cualquier coche cercano, maletero incluido», «El juego se para en cuanto alguien diga basta». Nothing else changed; sourceHash current. Pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -113,4 +127,6 @@ None. Fixed: the card link is «بطاقات أنشطة بعيدًا عن الش
 | Language fr        | pass    | 5db3c974bf899efc | language-fr-10   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
 | Language ar        | pass    | c08628ca9cef2c3e | language-ar-9    | 2026-12-11 |
+| Translator es      | written |                  | translator-es-11 | 2026-12-11 |
+| Language es        | pass    | ed64c79e06e1a17c | language-es-11   | 2026-12-11 |
 | Advisor            | pass    | 59f2130b87cb9693 | advisor          | 2026-12-11 |
