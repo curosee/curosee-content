@@ -51,7 +51,7 @@ draft: false
 
 - **تظهر حسابات جديدة.** لا تردّوا على أيٍّ منها، دوّنوها، وأبلغوا عن كل واحد منها.
 - **نُشرت الصورة.** أبلغوا عنها على المنصّة، وأخبروا الشرطة.
-- **إخبار الشرطة أو العائلة غير آمن** (شرف العائلة، أو صورة تُظهر فتيَين أو فتاتَين، أو الشخص يعيش معكم). اختاروا شخصًا آخر: طبيبًا، أو معلّمًا، أو جهة لحماية الطفل، أو خط مساعدة مجانيًا عبر [Find A Helpline](https://findahelpline.com). المزيد في [ماذا لو كان إخبار الآخرين غير آمن](/articles/child-cyberbullied-what-to-do).
+- **إخبار الشرطة أو العائلة غير آمن** (شرف العائلة، أو صورة تُظهر شخصين من الجنس نفسه، أو الشخص يعيش معكم). اختاروا شخصًا آخر: طبيبًا، أو معلّمًا، أو جهة لحماية الطفل، أو خط مساعدة مجانيًا عبر [Find A Helpline](https://findahelpline.com). المزيد في [ماذا لو كان إخبار الآخرين غير آمن](/articles/child-cyberbullied-what-to-do).
 - **يصمت طفلكم في الأيام التالية.** اطمئنوا عليه كل مساء، باختصار. ولاحقًا، قد يساعدكم درس الرسائل الجنسية والصور العارية والموافقة في دورتنا [تنشئة البشر في عالم رقمي](/courses/raising-humans-digital-world) على الحديث عن الأمر (يلزم تسجيل الدخول).
 
 ## متى تطلبون المساعدة
@@ -70,10 +70,10 @@ draft: false
 2. أدّوا العمل معًا، واتركوا ما حدث خارجه.
 3. إن فتح طفلكم الموضوع، فتوقفوا واستمعوا.
 
-[^1]: National Center for Missing & Exploited Children (NCMEC). Sextortion (opened 11 December 2026). https://www.missingkids.org/theissues/sextortion
-[^2]: UNICEF Parenting. ما هو الابتزاز الجنسي (What is sextortion?), with Michael Seto, University of Ottawa (Arabic; opened 11 December 2026). https://www.unicef.org/parenting/ar/%D9%85%D8%A7-%D9%87%D9%88-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%B2%D8%A7%D8%B2-%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A/%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%B7%D9%81%D8%A7%D9%84
-[^3]: UK National Crime Agency. Sextortion (financially motivated sexual extortion) (opened 11 December 2026). https://www.nationalcrimeagency.gov.uk/what-we-do/crime-threats/kidnap-and-extortion/sextortion
-[^4]: CEOP Education (UK National Crime Agency). What to do if you come across child sexual abuse material (opened 11 December 2026). https://www.ceopeducation.co.uk/parents/articles/what-to-do-if-you-come-across-child-sexual-abuse-material/
-[^5]: NCMEC. Take It Down: frequently asked questions (opened 11 December 2026). https://takeitdown.ncmec.org/faq/
-[^6]: NCMEC. Take It Down (opened 11 December 2026). https://takeitdown.ncmec.org/
-[^7]: Internet Watch Foundation. Report Remove (opened 11 December 2026). https://www.iwf.org.uk/our-technology/report-remove/
+[^1]: National Center for Missing & Exploited Children (NCMEC). Sextortion (اطّلعنا عليه في 11 ديسمبر 2026). https://www.missingkids.org/theissues/sextortion
+[^2]: UNICEF Parenting. ما هو الابتزاز الجنسي، بمشاركة Michael Seto، University of Ottawa (بالعربية؛ اطّلعنا عليه في 11 ديسمبر 2026). https://www.unicef.org/parenting/ar/%D9%85%D8%A7-%D9%87%D9%88-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%B2%D8%A7%D8%B2-%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A/%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%B7%D9%81%D8%A7%D9%84
+[^3]: UK National Crime Agency. Sextortion (financially motivated sexual extortion) (اطّلعنا عليه في 11 ديسمبر 2026). https://www.nationalcrimeagency.gov.uk/what-we-do/crime-threats/kidnap-and-extortion/sextortion
+[^4]: CEOP Education (الوكالة الوطنية لمكافحة الجريمة في المملكة المتحدة). What to do if you come across child sexual abuse material (اطّلعنا عليه في 11 ديسمبر 2026). https://www.ceopeducation.co.uk/parents/articles/what-to-do-if-you-come-across-child-sexual-abuse-material/
+[^5]: NCMEC. Take It Down: frequently asked questions (اطّلعنا عليه في 11 ديسمبر 2026). https://takeitdown.ncmec.org/faq/
+[^6]: NCMEC. Take It Down (اطّلعنا عليه في 11 ديسمبر 2026). https://takeitdown.ncmec.org/
+[^7]: Internet Watch Foundation. Report Remove (اطّلعنا عليه في 11 ديسمبر 2026). https://www.iwf.org.uk/our-technology/report-remove/

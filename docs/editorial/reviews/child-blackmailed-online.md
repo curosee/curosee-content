@@ -137,6 +137,7 @@ Checked the diff (adfac02): description now « On menace de diffuser une photo 
 ### Language fa (language-fa-7, round 2)
 
 - None. SAFETY fixed as written: «بی‌آنکه آن فرد را خبردار کنید». Unsafe-to-tell route: «عکسی که پای فردی هم‌جنس در میان است», other trusted people and Find A Helpline unchanged. Seven footnotes now Persian (ي only in the Arabic title). Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: SAFETY: "a same-sex picture" now صورة تُظهر شخصين من الجنس نفسه (was two boys or two girls); footnotes: dates, access notes and glosses in Arabic; English gloss of the Arabic UNICEF title removed.
 
 ## Verdicts
 
