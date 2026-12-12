@@ -57,7 +57,7 @@ Las preguntas sobre la medicación, a favor o en contra, son para el médico de 
 1. Una persona da las órdenes. «Verde» significa correr, «amarillo» significa caminar y «rojo» significa quedarse congelado.
 2. Quien se mueva en rojo vuelve a la salida, y se vale reírse.
 3. Cambio de papeles: tu hijo da las órdenes y tú te quedas congelado.
-4. Añade un color que elija tu hijo, como «azul: saltar a la pata coja». Es un juego, no un tratamiento.
+4. Añade un color que elija tu hijo, como «azul: saltar en un pie». Es un juego, no un tratamiento.
 
 ## Cuándo pedir ayuda
 
