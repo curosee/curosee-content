@@ -103,6 +103,8 @@ Optional:
 
 Checked the diff: "la surveillance à son insu", as written, so secret monitoring of any kind is ruled out again; optional "Si la facture dépasse le forfait" applied. Nothing else changed; sourceHash, status, title and typography checked again. None.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: INCIBE quotes (translated from Spanish) marked «(ترجمتنا)»; /tools/media-plan link text «خطة الإعلام العائلية».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
