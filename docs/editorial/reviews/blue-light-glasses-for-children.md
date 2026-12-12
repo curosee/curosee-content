@@ -97,6 +97,8 @@ Pass. "las lentes graduadas" and "frente a una pantalla" applied; nothing else c
 
 - Optional notes applied: «ابزار ما، [خواب و صفحه‌ها](/tools/sleep-risk-calculator)، ...» and «... تغییری نکرد و عملکردشان در صبح روز بعد هم.»; link target unchanged. The diff touches nothing else. None.
 
+Editor es, follow-ups (2026-12-12), editor-es-A: tool link text "Sueño y pantallas".
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
