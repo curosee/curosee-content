@@ -84,8 +84,8 @@ legacy:
 
 قانون‌ها وقتی بهتر جواب می‌دهند که بچه‌ها در ساختنشان سهم داشته باشند و بزرگ‌ترها هم رعایتشان کنند.
 
-- **برنامهٔ خانوادگی را با هم بسازید.** [ابزار برنامهٔ رسانه‌ای](/tools/media-plan) شما را در انتخاب دستگاه‌ها، زمان‌ها و مکان‌ها راهنمایی می‌کند.
-- **ببینید وقت کجا می‌رود.** [محاسبه‌گر زمان صفحه‌نمایش](/tools/screen-time) یک روز معمولی را در یک نگاه نشان می‌دهد تا آرام درباره‌اش حرف بزنید.
+- **برنامهٔ خانوادگی را با هم بسازید.** [ابزار برنامهٔ رسانه‌ای خانواده](/tools/media-plan) شما را در انتخاب دستگاه‌ها، زمان‌ها و مکان‌ها راهنمایی می‌کند.
+- **ببینید وقت کجا می‌رود.** [محاسبه‌گر زمان صفحه](/tools/screen-time) یک روز معمولی را در یک نگاه نشان می‌دهد تا آرام درباره‌اش حرف بزنید.
 - **با مکان‌ها و زمان‌های بدون صفحه‌نمایش شروع کنید.** اتاق خواب، وعده‌های غذایی و ساعت پیش از خواب در هر سنی قدم اول خوبی است.[^3]
 - **برای بچه‌های کوچک‌تر دستگاه مشترک را ترجیح دهید.** یک تبلت خانوادگی در اتاق نشیمن تماشای مشترک را آسان‌تر می‌کند.
 - **برای نخستین گوشی برنامه بریزید.** هیچ سنی برای همهٔ کودکان مناسب نیست. [مقالهٔ نخستین گوشی](/articles/right-age-first-phone) مراحل فرانسوی را با توصیه‌های دیگر مقایسه می‌کند.
@@ -100,17 +100,17 @@ legacy:
 3. فهرست را روی یخچال بچسبانید.
 4. دفعهٔ بعد که زمان صفحه‌نمایش تمام شد، فرزندتان یک ایده از فهرست انتخاب می‌کند.
 
-برگهٔ چاپی: [توافق‌نامهٔ خانوادگی خالی](/print/family-agreement-blank) ما را با هم پر کنید و روی یخچال بگذارید.
+برگهٔ چاپی: [توافق‌نامهٔ رسانه‌ای خانواده (خالی)](/print/family-agreement-blank) ما را با هم پر کنید و روی یخچال بگذارید.
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: World Health Organization (2019). *Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age*. https://www.who.int/publications/i/item/9789241550536
-[^2]: World Health Organization (2020). *WHO guidelines on physical activity and sedentary behaviour*. https://www.who.int/publications/i/item/9789240015128
-[^3]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
-[^4]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). *Enfants et écrans. À la recherche du temps perdu*. https://www.vie-publique.fr/rapport/293978-exposition-des-enfants-aux-ecrans-rapport-au-president-de-la-republique
-[^5]: Takahashi I, et al. (2023). Screen Time at Age 1 Year and Communication and Problem-Solving Developmental Delay at 2 and 4 Years. *JAMA Pediatrics*, 177(10), 1039-1046. https://doi.org/10.1001/jamapediatrics.2023.3057
-[^6]: American Academy of Pediatrics (2026). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media (the 5 Cs: Child, Content, Calm, Crowding Out, Communication). https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/
-[^7]: Canadian Society for Exercise Physiology (2016). *Canadian 24-Hour Movement Guidelines for the Children and Youth (5-17 years)*. https://csepguidelines.ca/guidelines/children-youth/
-[^8]: Australian Government Department of Health (2019). *Australian 24-Hour Movement Guidelines for Children and Young People (5 to 17 years)*. https://extranet.who.int/ncdccs/Data/AUS_B13_brochure-24hr-guidelines-5-17yrs.pdf
-[^9]: Folkhälsomyndigheten (Public Health Agency of Sweden) (2024). *Hjälp ditt barn på nätet*. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/
+[^1]: World Health Organization (۲۰۱۹). *Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age*. https://www.who.int/publications/i/item/9789241550536
+[^2]: World Health Organization (۲۰۲۰). *WHO guidelines on physical activity and sedentary behaviour*. https://www.who.int/publications/i/item/9789240015128
+[^3]: Munzer T, et al.; AAP Council on Communications and Media (۲۰۲۶). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
+[^4]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (۲۰۲۴). *Enfants et écrans. À la recherche du temps perdu*. https://www.vie-publique.fr/rapport/293978-exposition-des-enfants-aux-ecrans-rapport-au-president-de-la-republique
+[^5]: Takahashi I, et al. (۲۰۲۳). Screen Time at Age 1 Year and Communication and Problem-Solving Developmental Delay at 2 and 4 Years. *JAMA Pediatrics*, 177(10), 1039-1046. https://doi.org/10.1001/jamapediatrics.2023.3057
+[^6]: American Academy of Pediatrics (۲۰۲۶). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media (پنج C: Child یا کودک، Content یا محتوا، Calm یا آرامش، Crowding Out یا گرفتن جای کارهای دیگر، Communication یا گفت‌وگو). https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/
+[^7]: Canadian Society for Exercise Physiology (۲۰۱۶). *Canadian 24-Hour Movement Guidelines for the Children and Youth (5-17 years)*. https://csepguidelines.ca/guidelines/children-youth/
+[^8]: Australian Government Department of Health (۲۰۱۹). *Australian 24-Hour Movement Guidelines for Children and Young People (5 to 17 years)*. https://extranet.who.int/ncdccs/Data/AUS_B13_brochure-24hr-guidelines-5-17yrs.pdf
+[^9]: Folkhälsomyndigheten (ادارهٔ سلامت عمومی سوئد) (۲۰۲۴). *Hjälp ditt barn på nätet*. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/
 [^10]: Centers for Disease Control and Prevention (CDC). Milestones by 2 Years. *Learn the Signs. Act Early.* https://www.cdc.gov/act-early/milestones/2-years.html
