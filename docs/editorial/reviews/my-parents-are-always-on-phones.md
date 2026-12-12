@@ -136,6 +136,8 @@ Optional, not a fail:
 - Safety, every passage complete: "Fixing your parent's phone habit isn't your job" and the four things not to do; the other-adult list (teacher, counsellor or nurse, grandparent, aunt or uncle, friend's parent, doctor); "very sad, scared or not like themselves for a long time"; the four danger situations (eating, left alone, hurt or frightened, a grown-up who drinks or shouts) with «همین امروز به بزرگسالی که به او اعتماد داری بگو» and the full list; help wording word for word; «داری به خودکشی فکر می‌کنی؟», "That question is there to help you, and you can answer honestly" and "If the first adult doesn't listen, tell another one."
 - Optional: «این حالت را بهتر نمی‌کند» → «این حس تو را بهتر نمی‌کند» (source: "doesn't make it feel better"); «بخش اول آن رایگان است» → «ماژول اول آن رایگان است».
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: «بخش اول» → «ماژول اول» for the free first course module.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
