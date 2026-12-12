@@ -177,20 +177,24 @@ Editor es, follow-ups (2026-12-12), editor-es-B: footnotes 4 and 7: "Government 
 
 Language es, follow-ups (2026-12-12), language-es-fB: pass. Footnotes 4 and 7: "Gobierno de Victoria" and "y" in Spanish; nothing else changed.
 
+Language ar/fa, URL punctuation fix (2026-12-12), language-arfa-url: commit 10603ac6 changed only footnote 7, "،" after a URL's ")" replaced by a space (ar 2, fa 1). ar: pass; the items are already joined by "و" ("(…) وDehydration (…) وSwallowing problems (…)"), which reads correctly without commas. fa: fail; with the space alone the three-item list has no joiner between the first two titles ("(…/under-5/) Dehydration (…) و Swallowing problems"). Fix: after "…children-under-5/)" replace the space with " و ", giving "(…/under-5/) و Dehydration (https://www.nhs.uk/conditions/dehydration/) و Swallowing problems (…)."
+
+Language fa, URL punctuation fix round 2 (2026-12-12), language-arfa-url: pass. Commit 768a9c06 adds only " و " after "…children-under-5/)" in footnote 7; the list now reads "A (…) و Dehydration (…) و Swallowing problems (…)." Nothing else changed.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By              | Date       |
-| ------------------ | ------- | ---------------- | --------------- | ---------- |
-| Writer             | written |                  | writer-3        | 2026-12-11 |
-| Sources            | pass    | 3700607a06c81309 | sources-3       | 2026-12-11 |
-| Quality and safety | pass    | 3700607a06c81309 | safety-6        | 2026-12-11 |
-| Second safety      | pass    | 3700607a06c81309 | safety-7        | 2026-12-11 |
-| Translator ar      | written |                  | translator-ar-2 | 2026-12-11 |
-| Language ar        | pass    | 556b1b6d884e4311 | language-ar-fB  | 2026-12-12 |
-| Translator es      | written |                  | translator-es-2 | 2026-12-11 |
-| Language es        | pass    | 5246455668c80b1f | language-es-fB  | 2026-12-12 |
-| Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
-| Language fr        | pass    | 4dfecd7a9ff7cafc | language-fr-fB  | 2026-12-12 |
-| Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
-| Language fa        | pass    | 6c785e8511e3e86e | language-fa-fB  | 2026-12-12 |
-| Advisor            | pass    | 3700607a06c81309 | advisor         | 2026-12-11 |
+| Check              | Verdict | Text             | By                | Date       |
+| ------------------ | ------- | ---------------- | ----------------- | ---------- |
+| Writer             | written |                  | writer-3          | 2026-12-11 |
+| Sources            | pass    | 3700607a06c81309 | sources-3         | 2026-12-11 |
+| Quality and safety | pass    | 3700607a06c81309 | safety-6          | 2026-12-11 |
+| Second safety      | pass    | 3700607a06c81309 | safety-7          | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-2   | 2026-12-11 |
+| Language ar        | pass    | f097c59679f0bd76 | language-arfa-url | 2026-12-12 |
+| Translator es      | written |                  | translator-es-2   | 2026-12-11 |
+| Language es        | pass    | 5246455668c80b1f | language-es-fB    | 2026-12-12 |
+| Translator fr      | written |                  | translator-fr-2   | 2026-12-11 |
+| Language fr        | pass    | 4dfecd7a9ff7cafc | language-fr-fB    | 2026-12-12 |
+| Translator fa      | written |                  | translator-fa-1   | 2026-12-11 |
+| Language fa        | pass    | 20e98eebe36c0fce | language-arfa-url | 2026-12-12 |
+| Advisor            | pass    | 3700607a06c81309 | advisor           | 2026-12-11 |

@@ -9,6 +9,8 @@
 // - body (articles, pages and authors): forbidden residue (chat.openai.com, REF [^n^], control chars, raw HTML,
 //   WP markup) is an error in published files and a warning in drafts; footnote refs/defs match; internal links
 //   and images resolve; no external images; alt text; duplicate paragraphs; stale translation sourceHash
+//   bare URLs in bodies (errors even in drafts) must not end in non-ASCII punctuation or glued non-Latin letters
+//   (https://x.org/a؛ text): GFM autolinks swallow them into the href
 // - security (errors even in drafts): link schemes other than https:, mailto:, tel:, site paths and #anchors
 //   (no http:, javascript:, data:, protocol-relative //host); images only as /media/... paths; dangerous raw HTML
 //   (script, iframe, object, embed, style, on*= handlers, javascript: URLs). Other raw HTML outside
@@ -59,7 +61,7 @@ import {
 import { PLAN_FILE, REVIEWS_DIR, checkEditorial, parsePlan } from './lib/editorial.mjs';
 import { parseFrontmatter } from './lib/frontmatter.mjs';
 import { bodyHash, textFingerprint } from './lib/hash.mjs';
-import { duplicateParagraphs, footnotes } from './lib/lint.mjs';
+import { autolinkSwallowedChar, duplicateParagraphs, footnotes } from './lib/lint.mjs';
 import { FORBIDDEN_PATTERNS, SUSPICIOUS_PATTERNS, findPatterns } from './lib/patterns.mjs';
 import { CRISIS_FILE, loadCrisis, withNumbersSection } from './lib/crisis.mjs';
 import { POCKET_AIDS_COLLECTION, checkPocketAids } from './lib/pocket-aids.mjs';
@@ -436,7 +438,7 @@ function checkMarkdown(file, text, where, report, isBody) {
     const id = normalizeLabel(node.identifier ?? node.label ?? '');
     if (!definitions.has(id)) definitions.set(id, node.url);
   });
-  visit(tree, (node) => {
+  visit(tree, (node, _index, parent) => {
     switch (node.type) {
       case 'heading':
         if (isBody && node.depth === 1) warn(file, 'body contains an H1; the title is the H1, start sections at ##');
@@ -453,6 +455,8 @@ function checkMarkdown(file, text, where, report, isBody) {
       case 'link':
       case 'definition':
         checkLink(file, node.url, report, at(node));
+        // Only bodies are compiled as Markdown by the app; FAQ, alt text and credits are plain text.
+        if (node.type === 'link' && isBody) checkBareUrl(file, text, node, at(node.position ? node : (parent ?? node)));
         break;
       case 'html':
         checkHtml(file, String(node.value), report, at(node));
@@ -460,6 +464,32 @@ function checkMarkdown(file, text, where, report, isBody) {
       default:
     }
   });
+}
+
+/**
+ * A bare URL (GFM autolink literal, not [text](url) or <url>) swallows non-ASCII punctuation
+ * glued to its end into the href (scripts/lib/lint.mjs). An error even in drafts: the link is broken.
+ * Links GFM finds inside text nodes (www. after «, a URL after an unbalanced [) have no position:
+ * their text child is the URL as written.
+ * @param {string} file @param {string} text @param {any} node @param {string} where
+ */
+function checkBareUrl(file, text, node, where) {
+  const { start, end } = node.position ?? {};
+  let source;
+  if (start?.offset !== undefined && end?.offset !== undefined) {
+    source = text.slice(start.offset, end.offset);
+    if (source.startsWith('[') || source.startsWith('<')) return;
+  } else source = node.children?.[0]?.type === 'text' ? String(node.children[0].value) : String(node.url);
+  const found = autolinkSwallowedChar(source);
+  if (found === null) return;
+  const code = `U+${found.char.codePointAt(0)?.toString(16).toUpperCase().padStart(4, '0')}`;
+  const shown = source.length > 80 ? `${source.slice(0, 40)}…${source.slice(-40)}` : source;
+  const fix = {
+    angle: 'write <url>, e.g. «<https://…>»',
+    https: 'add https:// and write <https://…> (<www…> is not a link)',
+    space: 'add a space before it, or write <url>',
+  }[found.fix];
+  error(file, `bare URL ${shown}${where} swallows "${found.char}" (${code}) into the link: ${fix}`);
 }
 
 /** Normalize a link/image reference label the way CommonMark matches them (case-fold, collapse whitespace). */

@@ -214,6 +214,7 @@ docs/editorial/help-wording.md.
 For each article:
 1. Write content/articles/<slug>/index.{locale}.md from the source file, never from another
    translation. Same facts, same warnings, same footnotes. Free wording, local examples.
+   A bare URL needs a space after it, or ، ؛ ؟ » become part of the link (content:check fails).
 2. Translate safety sentences first, and completely. Every "not", "never", "today" and "stay with
    them" must survive. If one cannot be said clearly, tell the advisor.
 3. If the article's main_query in docs/editorial/plan.csv is in {language}, keep those words in the
