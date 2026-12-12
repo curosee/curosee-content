@@ -107,6 +107,8 @@ Checked the diff (1e6b9b3): description "Éteignez sans culpabiliser, regardez l
 
 - Fixed: "۷۲٪ مقداری زمان صفحه‌نمایش داشتند" and the course link "[خانواده‌های هوشمند در استفاده از صفحه‌نمایش](/courses/screen-smart-families)". The diff touches nothing else. Optional "محتوای پرشتاب" not taken; it stays optional. None.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژول»; footnote years and dates in Persian, pages and news-release note in Persian.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
