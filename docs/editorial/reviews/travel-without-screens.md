@@ -98,6 +98,8 @@ Optional: «hasta que el coche esté aparcado»: «estacionado» is understood e
 
 - The optional fix is in (c20d2cb): «به نوزاد شیر مادر بدهید». Nothing else changed.
 
+Editor es, follow-ups (2026-12-12), editor-es-B: footnote 2 "rule 98" → "norma 98".
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |

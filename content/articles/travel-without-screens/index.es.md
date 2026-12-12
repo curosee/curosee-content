@@ -59,6 +59,6 @@ Hay más ideas para esperar juntos en las [Tarjetas de actividades sin pantallas
 
 [^1]: American Academy of Pediatrics, HealthyChildren.org (actualizado el 2 de diciembre de 2026). Travel safety tips. https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Travel-Safety-Tips.aspx
 
-[^2]: GOV.UK (actualizado el 22 de octubre de 2025). The Highway Code: rules for drivers and motorcyclists (89 to 102), rule 98. https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102
+[^2]: GOV.UK (actualizado el 22 de octubre de 2025). The Highway Code: rules for drivers and motorcyclists (89 to 102), norma 98. https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102
 
 [^3]: NHS (página revisada por última vez el 19 de junio de 2023, próxima revisión prevista para el 19 de junio de 2026, consultado el 11 de diciembre de 2026). Motion sickness. https://www.nhs.uk/conditions/motion-sickness/
