@@ -53,6 +53,6 @@ draft: false
 3. حين تنتهون، اسألوا طفلكم عن أصعب جزء فيه، وماذا سيفعل في المرة القادمة.
 
 [^1]: Nguyen L, et al. (2025). Feeds, feelings, and focus: a systematic review and meta-analysis examining the cognitive and mental health correlates of short-form video use. *Psychological Bulletin*, 151(9), 1125-1146. https://doi.org/10.1037/bul0000498
-[^2]: Dolan EW, PsyPost (18 December 2025). Large meta-analysis links TikTok and Instagram Reels to poorer cognitive and mental health. https://www.psypost.org/large-meta-analysis-links-tiktok-and-instagram-reels-to-poorer-cognitive-and-mental-health/
-[^3]: YouTube Help. Parental controls and settings for supervised kid accounts on YouTube (opened 11 December 2026). https://support.google.com/youtube/answer/13877231
-[^4]: YouTube Official Blog (20 April 2026). Helping families across Europe build healthy digital habits. https://blog.youtube/news-and-events/new-youtube-shorts-parental-controls-europe/
+[^2]: Dolan EW, PsyPost (18 ديسمبر 2025). Large meta-analysis links TikTok and Instagram Reels to poorer cognitive and mental health. https://www.psypost.org/large-meta-analysis-links-tiktok-and-instagram-reels-to-poorer-cognitive-and-mental-health/
+[^3]: YouTube Help. Parental controls and settings for supervised kid accounts on YouTube (اطّلعنا عليها في 11 ديسمبر 2026). https://support.google.com/youtube/answer/13877231
+[^4]: YouTube Official Blog (20 أبريل 2026). Helping families across Europe build healthy digital habits. https://blog.youtube/news-and-events/new-youtube-shorts-parental-controls-europe/
