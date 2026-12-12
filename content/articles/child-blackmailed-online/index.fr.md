@@ -70,10 +70,10 @@ Cet article donne des informations générales et ne remplace pas un avis médic
 2. Faites-la ensemble, et laissez ce qui s'est passé en dehors de ce moment.
 3. Si votre ado en parle, arrêtez-vous et écoutez.
 
-[^1]: National Center for Missing & Exploited Children (NCMEC). Sextortion (opened 11 December 2026). https://www.missingkids.org/theissues/sextortion
-[^2]: UNICEF Parenting. ما هو الابتزاز الجنسي (What is sextortion?), with Michael Seto, University of Ottawa (Arabic; opened 11 December 2026). https://www.unicef.org/parenting/ar/%D9%85%D8%A7-%D9%87%D9%88-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%B2%D8%A7%D8%B2-%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A/%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%B7%D9%81%D8%A7%D9%84
-[^3]: UK National Crime Agency. Sextortion (financially motivated sexual extortion) (opened 11 December 2026). https://www.nationalcrimeagency.gov.uk/what-we-do/crime-threats/kidnap-and-extortion/sextortion
-[^4]: CEOP Education (UK National Crime Agency). What to do if you come across child sexual abuse material (opened 11 December 2026). https://www.ceopeducation.co.uk/parents/articles/what-to-do-if-you-come-across-child-sexual-abuse-material/
-[^5]: NCMEC. Take It Down: frequently asked questions (opened 11 December 2026). https://takeitdown.ncmec.org/faq/
-[^6]: NCMEC. Take It Down (opened 11 December 2026). https://takeitdown.ncmec.org/
-[^7]: Internet Watch Foundation. Report Remove (opened 11 December 2026). https://www.iwf.org.uk/our-technology/report-remove/
+[^1]: National Center for Missing & Exploited Children (NCMEC). Sextortion (consulté le 11 décembre 2026). https://www.missingkids.org/theissues/sextortion
+[^2]: UNICEF Parenting. ما هو الابتزاز الجنسي (Qu'est-ce que la sextorsion ?, en arabe), avec Michael Seto, University of Ottawa (consulté le 11 décembre 2026). https://www.unicef.org/parenting/ar/%D9%85%D8%A7-%D9%87%D9%88-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%B2%D8%A7%D8%B2-%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A/%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%B7%D9%81%D8%A7%D9%84
+[^3]: UK National Crime Agency. Sextortion (financially motivated sexual extortion) (consulté le 11 décembre 2026). https://www.nationalcrimeagency.gov.uk/what-we-do/crime-threats/kidnap-and-extortion/sextortion
+[^4]: CEOP Education (UK National Crime Agency). What to do if you come across child sexual abuse material (consulté le 11 décembre 2026). https://www.ceopeducation.co.uk/parents/articles/what-to-do-if-you-come-across-child-sexual-abuse-material/
+[^5]: NCMEC. Take It Down: frequently asked questions (consulté le 11 décembre 2026). https://takeitdown.ncmec.org/faq/
+[^6]: NCMEC. Take It Down (consulté le 11 décembre 2026). https://takeitdown.ncmec.org/
+[^7]: Internet Watch Foundation. Report Remove (consulté le 11 décembre 2026). https://www.iwf.org.uk/our-technology/report-remove/

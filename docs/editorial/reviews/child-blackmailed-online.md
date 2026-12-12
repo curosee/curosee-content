@@ -138,6 +138,8 @@ Checked the diff (adfac02): description now « On menace de diffuser une photo 
 
 - None. SAFETY fixed as written: «بی‌آنکه آن فرد را خبردار کنید». Unsafe-to-tell route: «عکسی که پای فردی هم‌جنس در میان است», other trusted people and Find A Helpline unchanged. Seven footnotes now Persian (ي only in the Arabic title). Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French; Arabic title gloss in French.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
