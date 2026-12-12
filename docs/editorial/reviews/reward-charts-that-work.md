@@ -88,6 +88,8 @@ Optional:
 
 - None. sourceHash f755b84d4ec6d479, status machine, title 43 characters. Every number (7, 14, 30 days; ages 3 to 5, 4 to 9, 10 to 12, under 3, 4 and up; 1999, 128 studies; six dry months), all links, the table and the six footnotes match. Under 3 and small children's stickers: kept. Bed-wetting: «شب‌ادراری تقصیر کودک نیست و تنبیه ممکن است بدترش کند» and «به چیزی جایزه بدهید که در اختیار کودک است» match the NHS sentence. Same-day doctor («باید همین امروز پزشک ببیندش»)، emergency now («همین حالا با شمارهٔ اورژانس محلی تماس بگیرید») with all four signs (sick, sleepy, confused, breathing fast) and the six-month «همین هفته» sentence: complete. Printable names match messages/fa.json (برگهٔ برچسب، توافق‌نامهٔ رسانه‌ای خانواده). ی/ک, ZWNJ, Persian digits and punctuation correct.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Tableau d'autocollants : 7 jours »; optional note applied (« récompense » for « prix », twice). Description note not applied: it would pass 160 characters.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
