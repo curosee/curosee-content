@@ -70,11 +70,29 @@ Writer's notes (writer-4g, 2026-12-11):
 - Sources, round 3 (sources-g, 2026-12-11): KEEP. "Your country's figure is a fair place..." changes no fact. The new sentence linking when-gaming-becomes-a-problem for limits "in matches and levels rather than minutes" and for the signs is true of that article ("Limits work better when they fit how games are built, such as matches and levels, rather than minutes"; "Count rounds, not minutes"; "Which signs should parents watch for?"). "A building game or an open world never does" is a general description, our view. Pass.
 - Quality and safety, round 3 (safety-g, 2026-12-11): FIXED: "A match, a level, a world with no end" is now one description and a link to when-gaming-becomes-a-problem for limits in matches and levels; no repeat of its tips, no "play one round together". The section on a country's figure opens "Your country's figure is a fair place...". Only those two paragraphs changed since round 2 (diff 53b6ae8..HEAD); still no hour limit of ours, and no tic as a habit. Pass.
 
+### Language ar (language-ar-5, round 1)
+
+1. Date dropped, in the description. "وقاعدة الصين وحدها للألعاب." The source says "Only China's 2021 rule was about games." Correction (159 characters): "لا تحدّد منظمة الصحة العالمية عددًا يوميًا من الساعات من سنّ الخامسة. بعض البلدان وأطباء الأطفال يحدّدونه للشاشات عمومًا، وقاعدة الصين لعام 2021 وحدها للألعاب."
+
+Checked and fine: all eight table rows, cell by cell (WHO 2020 "الحدّ منها"; AAP 2026; French commission 2024 weekly over daily; Canada 2016 at most 2 hours; Australia 2019; Sweden 2024 1 to 2 and 2 to 3 hours; Spain 2025 under 1 and under 2 hours, homework included; China 2021, 8 to 9 pm, Friday to Sunday and public holidays). Oxford 2014, 10 to 15, under one hour / over three, less than 1.6%, "neither a cause nor a safe amount". Glossary: منظمة الصحة العالمية، الأكاديمية الأمريكية لطب الأطفال (AAP)، لجنة الخبراء الفرنسية المعنية بالشاشات (2024)، الشاشات الترفيهية. Tool links use the site titles («مخطط وقت الشاشة للعائلة», «حاسبة وقت الشاشة»). Footnotes 1 to 9 unchanged. sourceHash 8ec72dfc472baa2e; title 45 characters.
+
+Optional, not blocking:
+
+- Intro, "بعض البلدان فقط يحدّد رقمًا.": write "وبعض البلدان فقط تحدّد رقمًا.".
+
+**Translator (translator-ar-6), round 1:** the description is now the corrected 159-character text, with 2021, and the optional note is applied as written.
+
+### Language ar (language-ar-5, round 2)
+
+None. Fixed (466c8c5): the description has «وقاعدة الصين لعام 2021 وحدها للألعاب» (159 characters, as given); the optional «وبعض البلدان فقط تحدّد رقمًا» applied. Nothing else changed in the diff.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | 5930d0b1142ef793 | writer-4g | 2026-12-11 |
-| Sources            | pass    | 5930d0b1142ef793 | sources-g | 2026-12-11 |
-| Quality and safety | pass    | 5930d0b1142ef793 | safety-g  | 2026-12-11 |
-| Advisor            | pass    | 5930d0b1142ef793 | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written | 5930d0b1142ef793 | writer-4g       | 2026-12-11 |
+| Sources            | pass    | 5930d0b1142ef793 | sources-g       | 2026-12-11 |
+| Quality and safety | pass    | 5930d0b1142ef793 | safety-g        | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
+| Language ar        | pass    | 70eb04b8093275a3 | language-ar-5   | 2026-12-11 |
+| Advisor            | pass    | 5930d0b1142ef793 | advisor         | 2026-12-11 |

@@ -56,11 +56,19 @@ Writer's notes (writer-4g, 2026-12-11):
 - Sources, round 2 (sources-g, 2026-12-11): KEEP. The 13+ row and the paragraph now match Google: "country or region" quoted exactly; "can no longer be supervised with these controls"; supervised teen account from 13 to 17, both must agree to link, either can switch it off (YouTube Help 15253498, footnote 9 right). The new opening ("Neither app is safe on its own") repeats a view already backed by Google's "aren't perfect and will make mistakes". Pass.
 - Quality and safety, round 2 (safety-g, 2026-12-11): FIXED: the new opening ("For babies.", a sleepover, a friend's big sister) shares no scene with free-fire-and-pubg-for-kids or any other article in the wave. 58 words, and it answers alone. FIXED: heading "When the lock isn't enough"; the offline step no longer ends on a punchline, and leaves small toys off a shelf a child under 3 can reach. Safety, changed sentences: the 13+ row and the supervised teen account (both agree to link, either can switch it off) control nobody in secret; never "safe"; nothing on getting round a lock. Note, not blocking, only if the text is touched again: "Neither app is safe on its own" is now said twice (first paragraph and below the table); the second could go. Pass.
 
+### Language ar (language-ar-5, round 1)
+
+None.
+
+Checked: every table row and age (under 2, 2 to 4, 5 to 8, 9 to 12, 13 and up; Preschool 4 and under, Younger 5 to 8, Older kids 9+, Teens 13+); "Neither app is safe on its own" both times; Google's quotes translated faithfully; four-digit passcode never seen typed; "under 13 (or the applicable age...)"; 13 to 17 teen account needs both to agree, either can switch it off; Australia 10 December 2025, under-16s, "YouTube Kids لا يتأثّر"; 10 minutes, 3 to 8, six items, under 3. Footnotes 1 to 9 and link targets unchanged; the content-recommender link uses the tool's title. English menu labels with Arabic glosses are fine. sourceHash f4191459a928528c; title 53 characters.
+
 ## Verdicts
 
-| Check              | Verdict | Text             | By        | Date       |
-| ------------------ | ------- | ---------------- | --------- | ---------- |
-| Writer             | written | 41bd7397d976c6cb | writer-4g | 2026-12-11 |
-| Sources            | pass    | 41bd7397d976c6cb | sources-g | 2026-12-11 |
-| Quality and safety | pass    | 41bd7397d976c6cb | safety-g  | 2026-12-11 |
-| Advisor            | pass    | 41bd7397d976c6cb | advisor   | 2026-12-11 |
+| Check              | Verdict | Text             | By              | Date       |
+| ------------------ | ------- | ---------------- | --------------- | ---------- |
+| Writer             | written | 41bd7397d976c6cb | writer-4g       | 2026-12-11 |
+| Sources            | pass    | 41bd7397d976c6cb | sources-g       | 2026-12-11 |
+| Quality and safety | pass    | 41bd7397d976c6cb | safety-g        | 2026-12-11 |
+| Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
+| Language ar        | pass    | dca9c59d26453d56 | language-ar-5   | 2026-12-11 |
+| Advisor            | pass    | 41bd7397d976c6cb | advisor         | 2026-12-11 |
