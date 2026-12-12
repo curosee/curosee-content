@@ -56,7 +56,7 @@ Las pantallas pueden afectar el sueño de cuatro maneras.[^5]
 Las dos cosas. Nosotros empezaríamos por dos hábitos: nada de dispositivos en el dormitorio por la noche y una última hora sin pantallas antes de dormir.
 
 - **El dormitorio.** Una revisión de 20 estudios con más de 125 000 niños de 6 a 19 años encontró que usar un teléfono o una tableta a la hora de dormir se asociaba con dormir poco, dormir peor y tener sueño durante el día. El simple hecho de tener el dispositivo en el cuarto por la noche mostraba asociaciones parecidas.[^3] Estos estudios muestran asociaciones, no prueban la causa, pero el patrón fue constante.
-- **La última hora.** La AAP (2026) sugiere empezar con zonas sin pantallas en el dormitorio y en las comidas, "sobre todo una hora antes de dormir".[^2] Las recomendaciones de CuroSee usan la misma regla para todas las edades; nuestra [guía sobre un tiempo de pantalla saludable](/articles/screen-time-by-age) explica el resto.
+- **La última hora.** La AAP (2026) sugiere empezar con zonas sin pantallas en el dormitorio y en las comidas, sobre todo una hora antes de dormir.[^2] Las recomendaciones de CuroSee usan la misma regla para todas las edades; nuestra [guía sobre un tiempo de pantalla saludable](/articles/screen-time-by-age) explica el resto.
 
 Un lugar común para cargar los dispositivos, en la cocina o la entrada, ayuda a todos, padres incluidos. Los niños copian lo que ven, como explicamos en [nuestro artículo sobre los hábitos digitales de los padres](/articles/parents-phone-habits).
 
@@ -106,7 +106,7 @@ Muchos niños están acostumbrados a ver un programa antes de dormir, y cambiarl
 3. Lean un cuento juntos, o deja que los mayores lean solos.
 4. Terminen con cinco minutos de charla tranquila: algo bueno de hoy y algo que les haga ilusión mañana.
 
-Imprime nuestro [cuadro en blanco para la hora de dormir](/print/bedtime-chart-blank), escribe tus pasos y deja que tu hijo los marque. Para revisar toda la rutina de la tarde, prueba nuestra [calculadora de riesgo de sueño](/tools/sleep-risk-calculator).
+Imprime nuestro [tabla de rutina para dormir en blanco](/print/bedtime-chart-blank), escribe tus pasos y deja que tu hijo los marque. Para revisar toda la rutina de la tarde, prueba nuestra herramienta [Sueño y pantallas](/tools/sleep-risk-calculator).
 
 ## Cuándo pedir ayuda
 
@@ -134,4 +134,4 @@ Habla con tu médico o con un especialista del sueño si tu hijo:
 
 [^5]: Bauducco S, Pillion M, Bartel K, et al. (2024). A bidirectional model of sleep and technology use: A theoretical review of how much, for whom, and which mechanisms. *Sleep Medicine Reviews*, 76, 101933. https://doi.org/10.1016/j.smrv.2024.101933
 
-[^6]: National Health Service (UK). When to get urgent medical help for babies and children under 5. https://www.nhs.uk/baby/health/is-your-baby-or-toddler-seriously-ill/ and Alder Hey Children's NHS Foundation Trust. Difficulty breathing or noisy breathing. https://www.alderhey.nhs.uk/conditions/symptoms-checker/difficulty-breathing/
+[^6]: National Health Service (Reino Unido). When to get urgent medical help for babies and children under 5. https://www.nhs.uk/baby/health/is-your-baby-or-toddler-seriously-ill/ y Alder Hey Children's NHS Foundation Trust. Difficulty breathing or noisy breathing. https://www.alderhey.nhs.uk/conditions/symptoms-checker/difficulty-breathing/
