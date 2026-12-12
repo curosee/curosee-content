@@ -132,6 +132,8 @@ Language fa, follow-ups (2026-12-12), language-fa-fA: fail. Footnotes 2 and 4: a
 
 Language fa, follow-ups round 2 (2026-12-12), language-fa-fA: pass. «؛» → «.» after both URLs in [^2] and [^4]; the parser now gives both links clean (no Persian character in any URL). Nothing else changed.
 
+Editor es, round 2 (2026-12-12), editor-es-r2: footnote 4, "Government of Canada" to «Gobierno de Canadá», as in the other es footnotes.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
