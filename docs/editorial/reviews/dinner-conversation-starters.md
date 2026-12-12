@@ -103,6 +103,8 @@ Optional: none.
 
 - The optional fix is in (f31ecf4): «نه از سر زدن و وارسی». Nothing else changed.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: link text to the together cards = title «کارت‌های فعالیت بدون صفحه‌نمایش: همه با هم».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
