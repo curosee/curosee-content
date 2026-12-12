@@ -6,6 +6,8 @@ An article from before the program, corrected in December 2026. It is sensitive,
 
 Two safety checkers read it before the corrections, after each of two rounds of corrections, and then signed below. Part of the safety text is in a checker's own words; the other checker read it.
 
+Editor es, follow-ups (2026-12-12), editor-es-B: "logopeda" glossed at first use (terapeuta del habla y el lenguaje); footnotes 1-3 "Page last reviewed …" written in Spanish.
+
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
