@@ -118,6 +118,8 @@ Checked the diff (806a3f2): the three optional fixes applied as written ("À 22 
 
 - Fixed: "فیلمی بود که راضی هستید فرزندتان ببیند" restores the safety meaning. The diff touches nothing else. Optional items (the title, "نفسش را بند می‌آورد") were not taken; they stay optional. None.
 
+Editor ar, follow-ups (2026-12-12), editor-ar-B: footnote 7 page note in Arabic.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
