@@ -36,7 +36,7 @@ draft: false
 3. **به هفتهٔ معمولی نگاه کنید.** سازمان جهانی بهداشت (۲۰۱۹) توصیه می‌کند پیش از ۱ سالگی صفحه‌نمایش نباشد، و برای کودکان ۱ ساله هم نه.[^4] این همان روز معمولی است که هدفش را دارید، نه امتحانی که یک بعدازظهر در آن رد شوید. توصیه‌ها بر اساس سن، و کمک برای روزهایی که توانتان ته کشیده، در [راهنمای ما برای ۰ تا ۳ سالگی](/articles/screens-babies-and-toddlers) آمده است.
 4. **یک بار، با مهربانی، از مادربزرگ خواهش کنید.** «می‌شود وقتی بچه در بغلتان است تلویزیون خاموش باشد؟» بعد کاری به او بسپارید، مثلاً آوازی که بلد است. اینکه تلویزیونِ روشن چه اثری بر حرف زدن و بازی دارد، در [مقالهٔ ما دربارهٔ تلویزیونِ روشن در پس‌زمینه](/articles/background-tv-and-toddlers) آمده است.
 
-اگر در هر دیدار تلویزیون روشن است، شاید بزرگ‌ترها به یک برنامهٔ مشترک نیاز داشته باشند که همه رعایتش کنند. پودمان اول و رایگان دورهٔ ما، [خانواده‌های هوشمند در استفاده از صفحه‌نمایش](/courses/screen-smart-families)، شما را قدم‌به‌قدم در نوشتن آن همراهی می‌کند.
+اگر در هر دیدار تلویزیون روشن است، شاید بزرگ‌ترها به یک برنامهٔ مشترک نیاز داشته باشند که همه رعایتش کنند. ماژول اول و رایگان دورهٔ ما، [خانواده‌های هوشمند در استفاده از صفحه‌نمایش](/courses/screen-smart-families)، شما را قدم‌به‌قدم در نوشتن آن همراهی می‌کند.
 
 این پاسخ برای یک بعدازظهر یا گاه‌به‌گاه است. اگر بیشتر روزها چند ساعت صفحه‌نمایش روشن است، روز معمولی را تغییر دهید، و اگر چیزی از فهرست زیر نگرانتان می‌کند، درخواست معاینه کنید.
 
@@ -63,12 +63,12 @@ draft: false
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: Campbell T, Cooper K (2026). Babies and screen time: recent evidence from the national Children of the 2020s cohort study. Education Policy Institute. https://epi.org.uk/publications-and-research/babies-and-screentime/
+[^1]: Campbell T, Cooper K (۲۰۲۶). Babies and screen time: recent evidence from the national Children of the 2020s cohort study. Education Policy Institute. https://epi.org.uk/publications-and-research/babies-and-screentime/
 
-[^2]: Takahashi I, Obara T, Ishikuro M, et al. (2023). Screen time at age 1 year and communication and problem-solving developmental delay at 2 and 4 years. *JAMA Pediatrics*, 177(10), 1039-1046. https://doi.org/10.1001/jamapediatrics.2023.3057
+[^2]: Takahashi I, Obara T, Ishikuro M, et al. (۲۰۲۳). Screen time at age 1 year and communication and problem-solving developmental delay at 2 and 4 years. *JAMA Pediatrics*, 177(10), 1039-1046. https://doi.org/10.1001/jamapediatrics.2023.3057
 
-[^3]: Early Years Screen Time Advisory Group (2026). Screen use by children aged under 5: independent report. Department for Education and Department of Health and Social Care, pp. 5 and 30. https://www.gov.uk/government/publications/screen-use-by-children-aged-under-5
+[^3]: Early Years Screen Time Advisory Group (۲۰۲۶). Screen use by children aged under 5: independent report. Department for Education و Department of Health and Social Care، صفحه‌های ۵ و ۳۰. https://www.gov.uk/government/publications/screen-use-by-children-aged-under-5
 
-[^4]: World Health Organization (2019). To grow up healthy, children need to sit less and play more (news release, 24 April 2019). https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
+[^4]: World Health Organization (۲۰۱۹). To grow up healthy, children need to sit less and play more (اطلاعیهٔ خبری، ۲۴ آوریل ۲۰۱۹). https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
 
-[^5]: Centers for Disease Control and Prevention (2026). Milestones by 9 months. *Learn the Signs. Act Early.* https://www.cdc.gov/act-early/milestones/9-months.html
+[^5]: Centers for Disease Control and Prevention (۲۰۲۶). Milestones by 9 months. *Learn the Signs. Act Early.* https://www.cdc.gov/act-early/milestones/9-months.html

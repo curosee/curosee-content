@@ -161,6 +161,10 @@ Checked the diff (8568fa5): title "Mon enfant ne mange pas sans écran : un repa
 
 - Fixed: "بدون غذا در تخت نوزادش بگذارید", as the source; "یا جای امن دیگری" is gone. Optional "مغزهای درسته (مثل پسته و بادام)" taken; the ruling stands (examples, every whole nut still excluded). The diff touches nothing else. Optional "غذاهای جدید" not taken; it stays optional. None.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: footnotes: years, publisher gloss (Government of Victoria, Australia) and 'and' in Persian.
+
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Plan médias familial »; printable link text = « Cartes d'activités hors écran : 0 à 2 ans ».
 
 Language fr, follow-ups (2026-12-12), language-fr-fB: pass
@@ -188,5 +192,5 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Footnotes 4 and 7: "
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
 | Language fr        | pass    | 4dfecd7a9ff7cafc | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
-| Language fa        | pass    | f897eaa763c73d36 | language-fa-1   | 2026-12-11 |
+| Language fa        | pass    | 6c785e8511e3e86e | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | 3700607a06c81309 | advisor         | 2026-12-11 |

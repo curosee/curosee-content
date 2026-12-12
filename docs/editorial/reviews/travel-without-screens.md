@@ -98,6 +98,10 @@ Optional: «hasta que el coche esté aparcado»: «estacionado» is understood e
 
 - The optional fix is in (c20d2cb): «به نوزاد شیر مادر بدهید». Nothing else changed.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: footnote 2: English 'rule 98' note dropped (the Persian gloss already says it).
+
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 Editor fr, follow-ups (2026-12-12), editor-fr-B: optional notes applied: « une façon de l'occuper »; body « préparez le sac dans l'ordre du voyage » (description kept: the change would pass 160 characters).
 
 Language fr, follow-ups (2026-12-12), language-fr-fB: the body now says « préparez le sac dans l'ordre du voyage » but the description still says « comme une frise ». Replace the description with: "Préparez le sac dans l'ordre du voyage : une chose douce et nouvelle pour chaque étape, donnée l'une après l'autre. Si l'écran sort, ce sera en dernier." (152 characters, non-breaking space before « : »).
@@ -122,5 +126,5 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Footnote 2 "norma 98
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |
 | Language es        | pass    | 1a1c9ac26acfcc55 | language-es-fB   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-11 | 2026-12-11 |
-| Language fa        | pass    | 87d80d6d1663d8f4 | language-fa-11   | 2026-12-11 |
+| Language fa        | pass    | 002ce73d4553f984 | language-fa-fB   | 2026-12-12 |
 | Advisor            | pass    | 67dc63fd567b5d42 | advisor          | 2026-12-11 |

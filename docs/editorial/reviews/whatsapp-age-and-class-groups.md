@@ -98,6 +98,10 @@ None.
 
 - None. Fixed as written: six footnotes now Persian; table labels marked with (Who can add me to groups) and (My contacts); printable link «توافق‌نامهٔ رسانه‌ای خانواده (خالی)». Optional notes applied: «شبی که فردایش مدرسه دارد», «تصمیمی که با شما می‌گیرد». Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: blank agreement link text spelled exactly as in messages/fa.json («توافق‌نامه‌ی رسانه‌ای خانواده (خالی)»).
+
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1-6: dates, notes and joiners in Arabic.
 
 Language ar, follow-ups (2026-12-12), language-ar-fB: pass
@@ -116,5 +120,5 @@ Language ar, follow-ups (2026-12-12), language-ar-fB: pass
 | Translator es      | written |                  | translator-es-7   | 2026-12-11 |
 | Language es        | pass    | 18226056c2b7714e | language-es-8     | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-7   | 2026-12-11 |
-| Language fa        | pass    | 02e8da54a3bdae60 | language-fa-7     | 2026-12-11 |
+| Language fa        | pass    | 4898abe89c14f982 | language-fa-fB    | 2026-12-12 |
 | Advisor            | pass    | 64526b3c49483a07 | advisor           | 2026-12-11 |

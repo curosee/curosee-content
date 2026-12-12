@@ -170,6 +170,10 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le',
 
 Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnotes 1-7 dates, « consulté le », footnote 4 gloss (mandataire, tribunal des faillites du Delaware, « dossier n° ») in French; titles and URLs untouched.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژول».
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -185,5 +189,5 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnotes 1-7 dates,
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |
 | Language es        | pass    | 122fe08dc88d94e4 | language-es-9   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
-| Language fa        | pass    | c702fb8d2d4dbb98 | language-fa-8   | 2026-12-11 |
+| Language fa        | pass    | d0e6aa13c8d7417b | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | 36642aa8723b4922 | advisor         | 2026-12-11 |

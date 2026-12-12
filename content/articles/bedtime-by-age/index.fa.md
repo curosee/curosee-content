@@ -56,7 +56,7 @@ draft: false
 
 از بلوغ به بعد، ساعت بدن ممکن است تا دو ساعت دیرتر شود،[^5] برای همین پیشنهاد ما این است که نوجوان خودش انتخاب کند کدام سر را اول جابه‌جا کند.
 
-نتیجه را روی [جدول خالی وقت خواب](/print/bedtime-chart-blank) ما بنویسید. اگر تبلت مانع است، [صفحه‌نمایش پیش از خواب](/articles/screen-time-before-bed) را ببینید، یا بگذارید [سنجش خواب و صفحه‌نمایش](/tools/sleep-risk-calculator) ما شب‌هایتان را بررسی کند.
+نتیجه را روی [جدول روال خواب (خالی)](/print/bedtime-chart-blank) بنویسید. اگر تبلت مانع است، [صفحه‌نمایش پیش از خواب](/articles/screen-time-before-bed) را ببینید، یا بگذارید ابزار [خواب و صفحه‌ها](/tools/sleep-risk-calculator) ما شب‌هایتان را بررسی کند.
 
 ## اگر در خانهٔ شما شام ساعت نه است
 
@@ -80,13 +80,13 @@ draft: false
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: Paruthi S, Brooks LJ, D'Ambrosio C, et al. (2016). Recommended amount of sleep for pediatric populations: a consensus statement of the American Academy of Sleep Medicine. *Journal of Clinical Sleep Medicine*, 12(6), 785-786. https://doi.org/10.5664/jcsm.5866
+[^1]: Paruthi S, Brooks LJ, D'Ambrosio C, et al. (۲۰۱۶). Recommended amount of sleep for pediatric populations: a consensus statement of the American Academy of Sleep Medicine. *Journal of Clinical Sleep Medicine*, 12(6), 785-786. https://doi.org/10.5664/jcsm.5866
 
-[^2]: World Health Organization (2019). To grow up healthy, children need to sit less and play more. https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
+[^2]: World Health Organization (۲۰۱۹). To grow up healthy, children need to sit less and play more. https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
 
-[^3]: Réseau Morphée (2020). Le sommeil de l'enfant de 3 à 10 ans. https://reseau-morphee.fr/wp-content/uploads/2021/01/Brochure-le-sommeil-de-lenfant-Reseau-Morphee-2020-12-18.pdf
+[^3]: Réseau Morphée (۲۰۲۰). Le sommeil de l'enfant de 3 à 10 ans. https://reseau-morphee.fr/wp-content/uploads/2021/01/Brochure-le-sommeil-de-lenfant-Reseau-Morphee-2020-12-18.pdf
 
-[^4]: Mindell JA, Sadeh A, Wiegand B, How TH, Goh DYT (2010). Cross-cultural differences in infant and toddler sleep. *Sleep Medicine*, 11(3), 274-280. https://doi.org/10.1016/j.sleep.2009.04.012
+[^4]: Mindell JA, Sadeh A, Wiegand B, How TH, Goh DYT (۲۰۱۰). Cross-cultural differences in infant and toddler sleep. *Sleep Medicine*, 11(3), 274-280. https://doi.org/10.1016/j.sleep.2009.04.012
 
 [^5]: American Academy of Pediatrics. Healthy sleep habits: how many hours does your child need? HealthyChildren.org. https://www.healthychildren.org/English/healthy-living/sleep/Pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx
 

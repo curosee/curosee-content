@@ -71,7 +71,7 @@ legacy:
 5. **بدون تبلیغ.** بدون آگهی، بدون خرید درون‌برنامه‌ای، بدون پنجره‌هایی که برای پرداخت یا ادامهٔ تماشا اصرار می‌کنند.
 6. **مناسب سن.** برای کودکان خردسال ساخته شده و چیز ترسناک یا مخصوص بچه‌های بزرگ‌تر ندارد.
 
-اگر در دو مورد یا بیشتر رد شد، سراغ چیز دیگری بروید. [ابزار پیشنهاد محتوای](/tools/content-recommender) ما می‌تواند ایده‌هایی برای شروع بدهد.
+اگر در دو مورد یا بیشتر رد شد، سراغ چیز دیگری بروید. ابزار [برنامه، بازی و سریال مناسب سن](/tools/content-recommender) ما می‌تواند ایده‌هایی برای شروع بدهد.
 
 ## چطور پخش خودکار و تبلیغات را خاموش کنم؟
 
@@ -116,18 +116,18 @@ legacy:
 3. آنچه اتفاق افتاد را بازی کنید و بعد با هم پایانش را عوض کنید.
 4. یک سؤال بپرسید: «تو بودی چه کار می‌کردی؟»
 
-[کارت‌های فعالیت ۳ تا ۵ سال](/printables/activity-cards-ages-3-5) ما را برای بازی‌های بیشتر چاپ کنید. برای ایده‌هایی که بچه‌های کوچک را به حرکت درمی‌آورد، [ایده‌های بازی آفلاین برای زیر ۵ سال](/articles/offline-play-ideas-under-5) را بخوانید.
+[کارت‌های فعالیت بدون صفحه‌نمایش: سن ۳ تا ۵](/printables/activity-cards-ages-3-5) را برای بازی‌های بیشتر چاپ کنید. برای ایده‌هایی که بچه‌های کوچک را به حرکت درمی‌آورد، [ایده‌های بازی آفلاین برای زیر ۵ سال](/articles/offline-play-ideas-under-5) را بخوانید.
 
 این مقاله اطلاعات عمومی است و توصیهٔ پزشکی نیست. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: Mallawaarachchi S, Burley J, Mavilidi M, et al. (2024). Early childhood screen use contexts and cognitive and psychosocial outcomes: a systematic review and meta-analysis. *JAMA Pediatrics*, 178(10), 1017-1026. https://doi.org/10.1001/jamapediatrics.2024.2620
+[^1]: Mallawaarachchi S, Burley J, Mavilidi M, et al. (۲۰۲۴). Early childhood screen use contexts and cognitive and psychosocial outcomes: a systematic review and meta-analysis. *JAMA Pediatrics*, 178(10), 1017-1026. https://doi.org/10.1001/jamapediatrics.2024.2620
 
-[^2]: World Health Organization (2019). Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age. https://www.who.int/publications/i/item/9789241550536. خبرنامه (به انگلیسی): https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
+[^2]: World Health Organization (۲۰۱۹). Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age. https://www.who.int/publications/i/item/9789241550536. خبرنامه (به انگلیسی): https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
 
-[^3]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). Enfants et écrans. À la recherche du temps perdu. گزارش به رئیس‌جمهور فرانسه، صفحهٔ ۹۴. https://www.vie-publique.fr/files/rapport/pdf/293978.pdf
+[^3]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (۲۰۲۴). Enfants et écrans. À la recherche du temps perdu. گزارش به رئیس‌جمهور فرانسه، صفحهٔ ۹۴. https://www.vie-publique.fr/files/rapport/pdf/293978.pdf
 
-[^4]: Munzer T, et al.; American Academy of Pediatrics (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. خلاصه برای والدین (به انگلیسی): https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
+[^4]: Munzer T, et al.; American Academy of Pediatrics (۲۰۲۶). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. خلاصه برای والدین (به انگلیسی): https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 
 [^5]: American Academy of Pediatrics, Center of Excellence on Social Media and Youth Mental Health. The 5 Cs of Media Use. https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/5cs-of-media-use/
 
-[^6]: World Health Organization (2020). WHO guidelines on physical activity and sedentary behaviour. https://www.who.int/publications/i/item/9789240015128
+[^6]: World Health Organization (۲۰۲۰). WHO guidelines on physical activity and sedentary behaviour. https://www.who.int/publications/i/item/9789240015128

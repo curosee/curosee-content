@@ -33,7 +33,7 @@ draft: false
 
 ## اول شنوایی، بعد ارزیابی گفتار
 
-یک مقالهٔ مروری آمریکایی برای پزشکان خانواده می‌گوید هر کودکی که دربارهٔ گفتار یا زبانش نگرانی وجود دارد، باید به گفتاردرمانگر و برای شنوایی‌سنجی ارجاع داده شود. همچنین می‌گوید «صبر کردن و منتظر ماندن برای کودکانی که دیر حرف می‌زنند توصیه نمی‌شود».[^4] کودکی که خوب نمی‌شنود، کلمه‌های کمتری برای تقلید دارد: در پژوهش سعودی، کم‌شنوایی یکی از قوی‌ترین پیوندها با تأخیر بود.[^3]
+یک مقالهٔ مروری آمریکایی برای پزشکان خانواده می‌گوید هر کودکی که دربارهٔ گفتار یا زبانش نگرانی وجود دارد، باید به گفتاردرمانگر و برای شنوایی‌سنجی ارجاع داده شود. همچنین می‌گوید صبر کردن و منتظر ماندن برای کودکانی که دیر حرف می‌زنند توصیه نمی‌شود.[^4] کودکی که خوب نمی‌شنود، کلمه‌های کمتری برای تقلید دارد: در پژوهش سعودی، کم‌شنوایی یکی از قوی‌ترین پیوندها با تأخیر بود.[^3]
 
 در بریتانیا، NHS (خدمات درمانی ملی) می‌گوید می‌توانید با پزشک عمومی یا مراقب سلامت خانواده صحبت کنید، یا خودتان فرزندتان را به گفتاردرمانگر ارجاع دهید.[^5] هر جا که زندگی می‌کنید، از پزشکتان هر دو را بخواهید: شنوایی‌سنجی و ارزیابی گفتار.
 
@@ -71,16 +71,16 @@ draft: false
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: Takahashi I, Obara T, Ishikuro M, et al. (2023). Screen time at age 1 year and communication and problem-solving developmental delay at 2 and 4 years. *JAMA Pediatrics*, 177(10), 1039-1046. https://doi.org/10.1001/jamapediatrics.2023.3057
+[^1]: Takahashi I, Obara T, Ishikuro M, et al. (۲۰۲۳). Screen time at age 1 year and communication and problem-solving developmental delay at 2 and 4 years. *JAMA Pediatrics*, 177(10), 1039-1046. https://doi.org/10.1001/jamapediatrics.2023.3057
 
-[^2]: Madigan S, McArthur BA, Anhorn C, Eirich R, Christakis DA (2020). Associations between screen use and child language skills: a systematic review and meta-analysis. *JAMA Pediatrics*, 174(7), 665-675. https://doi.org/10.1001/jamapediatrics.2020.0327
+[^2]: Madigan S, McArthur BA, Anhorn C, Eirich R, Christakis DA (۲۰۲۰). Associations between screen use and child language skills: a systematic review and meta-analysis. *JAMA Pediatrics*, 174(7), 665-675. https://doi.org/10.1001/jamapediatrics.2020.0327
 
-[^3]: Ali SA, El-Setouhy M, Albasheer O, et al. (2025). Sociodemographic, health, and environmental determinants of speech delay in children: a case-control study. *Medicine*, 104(34), e43817. https://doi.org/10.1097/md.0000000000043817
+[^3]: Ali SA, El-Setouhy M, Albasheer O, et al. (۲۰۲۵). Sociodemographic, health, and environmental determinants of speech delay in children: a case-control study. *Medicine*, 104(34), e43817. https://doi.org/10.1097/md.0000000000043817
 
-[^4]: Rupert J, Hughes P, Schoenherr D (2023). Speech and language delay in children. *American Family Physician*, 108(2), 181-188. https://www.aafp.org/pubs/afp/issues/2023/0800/speech-language-delay-children.html
+[^4]: Rupert J, Hughes P, Schoenherr D (۲۰۲۳). Speech and language delay in children. *American Family Physician*, 108(2), 181-188. https://www.aafp.org/pubs/afp/issues/2023/0800/speech-language-delay-children.html
 
-[^5]: NHS (2023). Help your baby learn to talk. https://www.nhs.uk/baby/babys-development/play-and-learning/help-your-baby-learn-to-talk/
+[^5]: NHS (۲۰۲۳). Help your baby learn to talk. https://www.nhs.uk/baby/babys-development/play-and-learning/help-your-baby-learn-to-talk/
 
-[^6]: World Health Organization (2019). To grow up healthy, children need to sit less and play more. https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
+[^6]: World Health Organization (۲۰۱۹). To grow up healthy, children need to sit less and play more. https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
 
-[^7]: Centers for Disease Control and Prevention (2026). CDC's developmental milestones. https://www.cdc.gov/act-early/milestones/index.html
+[^7]: Centers for Disease Control and Prevention (۲۰۲۶). CDC's developmental milestones. https://www.cdc.gov/act-early/milestones/index.html

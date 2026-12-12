@@ -120,6 +120,10 @@ Optional: the description drops "depends on the study": « Le portable interdit 
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: footnotes: dates, access notes and glosses in Arabic.
 - Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: «بخش اول» → «ماژول اول» for the free first course module.
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -134,5 +138,5 @@ Optional: the description drops "depends on the study": « Le portable interdit 
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
 | Language fr        | pass    | aaf8c5584871843a | language-fr-10   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
-| Language fa        | pass    | 2310c6849f838bb4 | language-fa-12   | 2026-12-11 |
+| Language fa        | pass    | 7e53dbea8e204ace | language-fa-fA   | 2026-12-12 |
 | Advisor            | pass    | f2e80061ce50d06a | advisor          | 2026-12-11 |

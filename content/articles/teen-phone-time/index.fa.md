@@ -39,7 +39,7 @@ draft: false
 
 سازمان جهانی بهداشت، آکادمی اطفال آمریکا و کمیسیون کارشناسان فرانسه برای این سن عدد روزانه‌ای تعیین نکرده‌اند؛ برخی کشورها تعیین کرده‌اند، همان‌طور که [مقایسهٔ ما میان کشورها](/articles/screen-time-advice-by-country) نشان می‌دهد.
 
-برای اینکه یک روز معمولی را با هم بررسی کنید، [ماشین‌حساب زمان صفحه‌نمایش](/tools/screen-time) ما را امتحان کنید. ویدیو، بازی، شبکه‌های اجتماعی و کارهای مدرسه را از هم جدا می‌کند. پودمان اول و رایگان دورهٔ ما، [پرورش انسان‌ها در دنیای دیجیتال](/courses/raising-humans-digital-world)، نشان می‌دهد برنامه‌ها چطور طوری ساخته می‌شوند که نوجوانان را به پیمایش بی‌پایان وادارند.
+برای اینکه یک روز معمولی را با هم بررسی کنید، [محاسبه‌گر زمان صفحه](/tools/screen-time) ما را امتحان کنید. ویدیو، بازی، شبکه‌های اجتماعی و کارهای مدرسه را از هم جدا می‌کند. ماژول اول و رایگان دورهٔ ما، [پرورش انسان‌ها در دنیای دیجیتال](/courses/raising-humans-digital-world)، نشان می‌دهد برنامه‌ها چطور طوری ساخته می‌شوند که نوجوانان را به پیمایش بی‌پایان وادارند.
 
 ## وقتی دیگر جمع ساعت‌ها مسئلهٔ اصلی نیست
 
@@ -63,8 +63,8 @@ draft: false
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: Spilka S, Godeau E (2026). L'utilisation des réseaux sociaux se développe au collège. *La Santé en action*, 474, page 10. Santé publique France. https://www.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006811.pdf
+[^1]: Spilka S, Godeau E (۲۰۲۶). L'utilisation des réseaux sociaux se développe au collège. *La Santé en action*, 474، صفحهٔ ۱۰. Santé publique France. https://www.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006811.pdf
 
-[^2]: WHO Regional Office for Europe (2024). Teens, screens and mental health. https://www.who.int/europe/news-room/25-09-2024-teens--screens-and-mental-health
+[^2]: WHO Regional Office for Europe (۲۰۲۴). Teens, screens and mental health. https://www.who.int/europe/news-room/25-09-2024-teens--screens-and-mental-health
 
-[^3]: Pew Research Center (2025). Teens, Social Media and Mental Health. https://www.pewresearch.org/internet/2025/04/22/teens-social-media-and-mental-health/
+[^3]: Pew Research Center (۲۰۲۵). Teens, Social Media and Mental Health. https://www.pewresearch.org/internet/2025/04/22/teens-social-media-and-mental-health/

@@ -126,6 +126,12 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote 8 date in French.
 
 Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnote 8 date in French.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = tool title «محاسبه‌گر زمان صفحه»; footnote years and dates in Persian; English notes (parent explainer, pages, launched, quoted in, Sweden gloss, China notice) in Persian.
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: fail. Footnotes 2 and 4: a bare URL directly followed by «؛» takes the Arabic semicolon into the link (GFM autolink), so both links break. Fix [^2]: «https://doi.org/10.1542/peds.2025-075320؛ توضیح برای والدین:» → «https://doi.org/10.1542/peds.2025-075320. توضیح برای والدین:». Fix [^4]: «...24-hour-movement-guidelines-children-youth.html؛ عبارت مربوط به دو ساعت» → «...24-hour-movement-guidelines-children-youth.html. عبارت مربوط به دو ساعت». Everything else in the follow-up is right.
+
+Language fa, follow-ups round 2 (2026-12-12), language-fa-fA: pass. «؛» → «.» after both URLs in [^2] and [^4]; the parser now gives both links clean (no Persian character in any URL). Nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -138,7 +144,7 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnote 8 date in F
 | Translator fr      | written |                  | translator-fr-6 | 2026-12-11 |
 | Language fr        | pass    | 60a748b427e45b67 | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |
-| Language fa        | pass    | 74956d1fbcb89998 | language-fa-6   | 2026-12-11 |
+| Language fa        | pass    | c775ff2aea16ac1a | language-fa-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |
 | Language es        | pass    | 7e30854938b9a84d | language-es-fA  | 2026-12-12 |
 | Advisor            | pass    | 5930d0b1142ef793 | advisor         | 2026-12-11 |

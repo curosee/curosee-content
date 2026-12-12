@@ -128,6 +128,10 @@ None blocking. Optional:
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: footnotes: dates, access notes and glosses in Arabic.
 - Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: French pages' «از سپتامبر» (our translation) now reported speech.
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -142,5 +146,5 @@ None blocking. Optional:
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
 | Language es        | pass    | 98da83309d46e672 | language-es-10   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-9  | 2026-12-11 |
-| Language fa        | pass    | 5b065355d81b76b0 | language-fa-9    | 2026-12-11 |
+| Language fa        | pass    | 4cf8204d45bdea9c | language-fa-fA   | 2026-12-12 |
 | Advisor            | pass    | f41dc5f4ed3ed98e | advisor          | 2026-12-11 |

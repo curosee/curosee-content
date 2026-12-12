@@ -124,6 +124,10 @@ Checked the diff (8803117): only the three footnote lines changed, and they are 
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: footnotes: dates, access notes and glosses in Arabic.
 - Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = title «کارت‌های فعالیت بدون صفحه‌نمایش: سن ۶ تا ۹».
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -138,5 +142,5 @@ Checked the diff (8803117): only the three footnote lines changed, and they are 
 | Translator fr      | written |                  | translator-fr-9 | 2026-12-11 |
 | Language fr        | pass    | 6b64da70a54345ba | language-fr-9   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-9 | 2026-12-11 |
-| Language fa        | pass    | 15463eb3f8b8e750 | language-fa-9   | 2026-12-11 |
+| Language fa        | pass    | a96839a4e4a3f4e1 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | eb0198044cff4be9 | advisor         | 2026-12-11 |

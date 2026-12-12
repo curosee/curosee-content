@@ -17,7 +17,7 @@ draft: false
 
 ## چند ساعت، نه چند هفته
 
-توصیه‌های فرزندپروری یونیسف، که با همکاری Parenting for Lifelong Health نوشته شده، از والدین می‌خواهد پیامدی انتخاب کنند که بتوانند سرش بمانند: «گرفتن گوشی نوجوان برای یک هفته سخت اجرا می‌شود. گرفتنش برای یک ساعت واقع‌بینانه‌تر است.»[^1] تنبیهی که روز سوم رهایش می‌کنید کمتر از تنبیه کوتاهی که سرش می‌مانید یاد می‌دهد.
+توصیه‌های فرزندپروری یونیسف، که با همکاری Parenting for Lifelong Health نوشته شده، از والدین می‌خواهد پیامدی انتخاب کنند که بتوانند سرش بمانند: گرفتن گوشی نوجوان برای یک هفته سخت اجرا می‌شود؛ گرفتنش برای یک ساعت واقع‌بینانه‌تر است.[^1] تنبیهی که روز سوم رهایش می‌کنید کمتر از تنبیه کوتاهی که سرش می‌مانید یاد می‌دهد.
 
 پس بگویید چقدر طول می‌کشد: یک ساعت، یک عصر، یک شب. یک بار و با آرامش دلیلش را بگویید و گوشی را سر همان ساعتی که گفته‌اید پس بدهید، بدون سخنرانی. اگر فرزندتان گوشی را نمی‌دهد، هرگز آن را از دستش نکشید: یک قدم عقب بروید و وقتی هر دو آرام شدید به موضوع برگردید.
 
@@ -42,7 +42,7 @@ draft: false
 
 تغییر ناگهانی ممکن است یعنی کسی به فرزندتان فشار می‌آورد یا آسیب می‌زند: پنهان‌کاری، یا وحشت وقتی گوشی از دسترسش دور است. پیش از آنکه چیزی را بگیرید، در خلوت بپرسید: «کسی نگرانت کرده یا از تو چیزی می‌خواهد؟» اگر گفت بله، کنارش بمانید، بگویید تقصیر او نیست و بپرسید چطور با آن کنار می‌آید. پول ندهید، جواب ندهید و چیزی نفرستید. اگر به گوشی نگاه می‌کنید، با هم نگاه کنید، همین امشب. اگر تصویر جنسی‌ای هست، واقعی یا ساختهٔ هوش مصنوعی، آن را باز نکنید، از آن عکس صفحه نگیرید، کپی نکنید و برای کسی نفرستید، و به مدرسه هم نشانش ندهید. پیام‌ها را نگه دارید و با آن فرد تماس نگیرید، حتی اگر او را می‌شناسید. نام‌ها، تاریخ‌ها و تهدیدها را یادداشت کنید و همین امروز از یک خط کمک یا پلیس بپرسید چه کنید. قدم‌های بعدی در راهنمای ما دربارهٔ [تهدید و تصویر در فضای آنلاین](/articles/child-cyberbullied-what-to-do) آمده است.
 
-پیش از آنکه مشکلی پیش بیاید روی قانون‌ها توافق کنید: پودمان اول دورهٔ ما [خانواده‌های هوشمند در استفاده از صفحه‌نمایش](/courses/screen-smart-families) رایگان است.
+پیش از آنکه مشکلی پیش بیاید روی قانون‌ها توافق کنید: ماژول اول دورهٔ ما [خانواده‌های هوشمند در استفاده از صفحه‌نمایش](/courses/screen-smart-families) رایگان است.
 
 ## این را آفلاین امتحان کنید
 
@@ -62,8 +62,8 @@ draft: false
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: UNICEF Indonesia, with Parenting for Lifelong Health (1 April 2020). 6 tips for parenting during the coronavirus (COVID-19) outbreak. https://www.unicef.org/indonesia/coronavirus/COVID-19-parenting-tips
+[^1]: UNICEF Indonesia، با همکاری Parenting for Lifelong Health (۱ آوریل ۲۰۲۰). 6 tips for parenting during the coronavirus (COVID-19) outbreak. https://www.unicef.org/indonesia/coronavirus/COVID-19-parenting-tips
 
-[^2]: Anderson M, Pew Research Center (22 March 2019). How parents feel about – and manage – their teens' online behavior and screen time. https://www.pewresearch.org/short-reads/2019/03/22/how-parents-feel-about-and-manage-their-teens-online-behavior-and-screen-time/
+[^2]: Anderson M, Pew Research Center (۲۲ مارس ۲۰۱۹). How parents feel about – and manage – their teens' online behavior and screen time. https://www.pewresearch.org/short-reads/2019/03/22/how-parents-feel-about-and-manage-their-teens-online-behavior-and-screen-time/
 
-[^3]: Children's Commissioner for England (18 December 2025). Press notice: Children say parents in the dark about online experiences as Children's Commissioner launches new guide on online safety. https://www.childrenscommissioner.gov.uk/news-and-blogs/press-notice-children-say-parents-in-the-dark-about-online-experiences-as-childrens-commissioner-launches-new-guide-on-online-safety/
+[^3]: Children's Commissioner for England (۱۸ دسامبر ۲۰۲۵). Press notice: Children say parents in the dark about online experiences as Children's Commissioner launches new guide on online safety. https://www.childrenscommissioner.gov.uk/news-and-blogs/press-notice-children-say-parents-in-the-dark-about-online-experiences-as-childrens-commissioner-launches-new-guide-on-online-safety/

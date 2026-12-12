@@ -130,6 +130,10 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le',
 
 Language fr, follow-ups (2026-12-12), language-fr-fA: pass. My AI row: Snapchat's "biased, incorrect, harmful, or misleading" now reported speech after « selon Snapchat », same meaning; footnotes 1-6 in French, titles untouched.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = pocket aid title «شروع گفت‌وگو».
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -145,5 +149,5 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. My AI row: Snapchat'
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |
 | Language es        | pass    | 48ceac7bfe1b8471 | language-es-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-7 | 2026-12-11 |
-| Language fa        | pass    | 837574144eda39b5 | language-fa-7   | 2026-12-11 |
+| Language fa        | pass    | 643e5b4cd7292a65 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | cf412c81baf69a9c | advisor         | 2026-12-11 |

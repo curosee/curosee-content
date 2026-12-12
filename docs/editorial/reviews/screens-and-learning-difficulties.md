@@ -6,6 +6,8 @@ An article from before the program, corrected in December 2026. It is sensitive,
 
 Two safety checkers read it before the corrections, after each of two rounds of corrections, and then signed below. Part of the safety text is in a checker's own words; the other checker read it.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: footnotes: years and review dates in Persian, "Page last reviewed" in Persian.
+
 Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Tableau d'autocollants : 14 jours »; footnote dates, 'consulté le' and glosses in French.
 
 Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1-3: review dates in Arabic.

@@ -70,7 +70,7 @@ legacy:
 - بلافاصله سراغ کار بعدی بروید: «خاموش شد. کی می‌تواند لی‌لی‌کنان تا حمام برود؟»
 - از تلاش تعریف کنید، نه فقط از نتیجه: «دست کشیدن سخت بود و تو انجامش دادی.»
 
-با بچه‌های بزرگ‌تر قانون‌ها را با هم بگذارید و بنویسید. مقالهٔ ما دربارهٔ [قانون‌های خانوادگی صفحه‌نمایش](/articles/family-screen-rules) و [ابزار برنامهٔ رسانه‌ای](/tools/media-plan) می‌توانند کمک کنند.
+با بچه‌های بزرگ‌تر قانون‌ها را با هم بگذارید و بنویسید. مقالهٔ ما دربارهٔ [قانون‌های خانوادگی صفحه‌نمایش](/articles/family-screen-rules) و [ابزار برنامهٔ رسانه‌ای خانواده](/tools/media-plan) می‌توانند کمک کنند.
 
 ## وسط قشقرق چه کنم؟
 
@@ -123,13 +123,13 @@ legacy:
 3. مستقیم بروید سراغ فرود: یک میان‌وعدهٔ کوچک و نرم، نشسته سر میز، یا یک بازی حرکتی سریع، مثل «راه رفتن مثل حیوانات» در اتاق.
 4. این ۱۰ دقیقه را بدون گوشی با هم بگذرانید و دربارهٔ آنچه دیده یا بازی کرده گپ بزنید.
 
-برگهٔ چاپی: [کارت‌های مرزگذاری آرام ما](/printables/calm-limit-setter) جمله‌های آماده‌ای دارد که می‌توانید کنار تلویزیون نگه دارید.
+برگهٔ چاپی: [کارت‌های «مرزهای آرام» ما](/printables/calm-limit-setter) جمله‌های آماده‌ای دارد که می‌توانید کنار تلویزیون نگه دارید.
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: Hiniker A, Suh H, Cao S, Kientz JA (2016). Screen Time Tantrums: How Families Manage Screen Media Experiences for Toddlers and Preschoolers. *Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems*, 648-660. https://doi.org/10.1145/2858036.2858278
-[^2]: Radesky JS, Kaciroti N, Weeks HM, Schaller A, Miller AL (2023). Longitudinal Associations Between Use of Mobile Devices for Calming and Emotional Reactivity and Executive Functioning in Children Aged 3 to 5 Years. *JAMA Pediatrics*, 177(1), 62-70. https://doi.org/10.1001/jamapediatrics.2022.4793
-[^3]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
-[^4]: American Academy of Pediatrics (2026). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media. https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/
-[^5]: University of Washington News (2016). "Two-minute warnings" make kids' screen time tantrums worse. https://www.washington.edu/news/2016/05/05/two-minute-warnings-make-kids-screen-time-tantrums-worse/
-[^6]: National Health Service (UK). Soothing a crying baby. https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/
+[^1]: Hiniker A, Suh H, Cao S, Kientz JA (۲۰۱۶). Screen Time Tantrums: How Families Manage Screen Media Experiences for Toddlers and Preschoolers. *Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems*, 648-660. https://doi.org/10.1145/2858036.2858278
+[^2]: Radesky JS, Kaciroti N, Weeks HM, Schaller A, Miller AL (۲۰۲۳). Longitudinal Associations Between Use of Mobile Devices for Calming and Emotional Reactivity and Executive Functioning in Children Aged 3 to 5 Years. *JAMA Pediatrics*, 177(1), 62-70. https://doi.org/10.1001/jamapediatrics.2022.4793
+[^3]: Munzer T, et al.; AAP Council on Communications and Media (۲۰۲۶). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
+[^4]: American Academy of Pediatrics (۲۰۲۶). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media. https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/
+[^5]: University of Washington News (۲۰۱۶). "Two-minute warnings" make kids' screen time tantrums worse. https://www.washington.edu/news/2016/05/05/two-minute-warnings-make-kids-screen-time-tantrums-worse/
+[^6]: National Health Service (بریتانیا). Soothing a crying baby. https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/

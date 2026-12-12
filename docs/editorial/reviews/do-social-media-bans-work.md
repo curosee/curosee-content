@@ -150,6 +150,12 @@ Both required fixes are in, word for word: the description keeps «ningún estud
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: footnotes: dates, access notes and glosses in Arabic.
 - Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: headline word «جواب می‌دهد» no longer in quotation marks (our translation).
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass. Optional: «بخش نخست و رایگان دورهٔ ما» → «ماژول نخست و رایگان دورهٔ ما», as in the other course links.
+
+Language fa, follow-ups round 2 (2026-12-12), language-fa-fA: pass. «بخش نخست» → «ماژول نخست» for the course module; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -164,5 +170,5 @@ Both required fixes are in, word for word: the description keeps «ningún estud
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
 | Language es        | pass    | 3975e37f15ec57e3 | language-es-10   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-9  | 2026-12-11 |
-| Language fa        | pass    | ad1d1f2be95c946b | language-fa-9    | 2026-12-11 |
+| Language fa        | pass    | 92a96040fa83a7be | language-fa-fA   | 2026-12-12 |
 | Advisor            | pass    | 19bac7a11177b4c2 | advisor          | 2026-12-11 |

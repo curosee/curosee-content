@@ -55,7 +55,7 @@ draft: false
 2. می‌تواند روی کاغذ شکل بکشد، اما به کتاب نگاه نمی‌کند.
 3. جایی که گیر می‌کند، همان چیزی است که فردا باید تمرین کند.
 
-[^1]: Bastani H, Bastani O, Sungu A, Ge H, Kabakcı Ö, Mariman R (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *PNAS*, 122(26), e2422633122. https://ideas.repec.org/a/nas/journl/v122y2025pe2422633122.html
+[^1]: Bastani H, Bastani O, Sungu A, Ge H, Kabakcı Ö, Mariman R (۲۰۲۵). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *PNAS*, 122(26), e2422633122. https://ideas.repec.org/a/nas/journl/v122y2025pe2422633122.html
 [^2]: Knowledge at Wharton (۲۷ اوت ۲۰۲۴). Without guardrails, generative AI can harm education. https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education
 [^3]: Localtis, Banque des Territoires (۱۹ ژوئن ۲۰۲۵). IA en éducation : ce que prévoit le cadre d'usage pour la communauté éducative. https://www.banquedesterritoires.fr/ia-en-education-ce-que-prevoit-le-cadre-dusage-pour-la-communaute-educative
 [^4]: UN News (اخبار سازمان ملل) (۷ سپتامبر ۲۰۲۳). UNESCO calls for regulations on AI use in schools. https://news.un.org/en/story/2023/09/1140477

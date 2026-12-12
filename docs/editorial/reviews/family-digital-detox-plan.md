@@ -103,6 +103,10 @@ None.
 
 - None. The help section matches docs/editorial/help-wording.md word for word (both sentences), and the sextortion paragraph keeps every "don't": reply, pay, send, confront, delete, open, screenshot, copy, forward, show the school; names, dates and threats; helpline or police today. The panic item, the doctor sentence and "let them keep the phone" are there. Denmark: 89 families, about nine, two weeks, three hours a week, the caveats. UI labels («زمان بدون گوشی»، «زمان‌های بدون صفحه»، «بازی یا ساختن چیزی بدون صفحه‌نمایش») and the seven activity titles match messages/fa.json and content/activities. The heading «## چه زمانی کمک بگیریم» gives the id `چه-زمانی-کمک-بگیریم`, which this article and ten-days-without-screens link to. sourceHash 2921825be00aac49, status machine, title 50 characters.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = title «کارت‌های فعالیت بدون صفحه‌نمایش: سن ۳ تا ۵».
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 Editor fr, follow-ups (2026-12-12), editor-fr-A: detox tool link text = « Défi pause écrans en famille »; UI label quoted as « Moments sans écran (facultatif) »; deck link = « Cartes d'activités hors écran : 3 à 5 ans ».
 
 Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link texts « Défi pause écrans en famille » and « Cartes d'activités hors écran : 3 à 5 ans » match; UI label « Moments sans écran (facultatif) » matches messages/fr.json.
@@ -125,5 +129,5 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass. Optional: the age-de
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
 | Language ar        | pass    | f26d9b8dd60241b8 | language-ar-9    | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
-| Language fa        | pass    | d59464647af6999b | language-fa-12   | 2026-12-11 |
+| Language fa        | pass    | bd8881247d152a83 | language-fa-fA   | 2026-12-12 |
 | Advisor            | pass    | 6e19dbf5f4733bb6 | advisor          | 2026-12-11 |

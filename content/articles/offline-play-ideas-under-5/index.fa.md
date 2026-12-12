@@ -55,7 +55,7 @@ legacy:
 
 کودکان خردسال با بازی همه‌چیز را هم‌زمان تمرین می‌کنند: تعادل، قدرت، کنترل دست، کلمه‌ها و احساس‌ها. گزارش آکادمی اطفال آمریکا دربارهٔ بازی (۲۰۱۸) توضیح می‌دهد که بازی با بزرگ‌ترها و بچه‌های دیگر زبان، فکر کردن و خویشتن‌داری را پرورش می‌دهد و بازی مشترک به تنظیم استرس کودک کمک می‌کند.[^2]
 
-صفحه‌نمایش ممکن است جای این نوع بازی و گفت‌وگو را بگیرد و پژوهشگران هنوز در حال بررسی این هستند که استفاده از صفحه‌نمایش دقیقاً چگونه بر رشد اولیه اثر می‌گذارد.[^3] به همین دلیل سازمان جهانی بهداشت (۲۰۱۹) بازی فعال، کتاب‌خوانی و قصه‌گویی با یک بزرگسال و خواب کافی را برای کودکان زیر ۵ سال بر زمان صفحه‌نمایش مقدم می‌داند.[^1] برای راهنمای صفحه‌نمایش بر اساس سن، [محاسبه‌گر زمان صفحه‌نمایش](/tools/screen-time) و مقالهٔ ما دربارهٔ [صفحه‌نمایش و کودکان نوپا](/articles/screens-babies-and-toddlers) را ببینید.
+صفحه‌نمایش ممکن است جای این نوع بازی و گفت‌وگو را بگیرد و پژوهشگران هنوز در حال بررسی این هستند که استفاده از صفحه‌نمایش دقیقاً چگونه بر رشد اولیه اثر می‌گذارد.[^3] به همین دلیل سازمان جهانی بهداشت (۲۰۱۹) بازی فعال، کتاب‌خوانی و قصه‌گویی با یک بزرگسال و خواب کافی را برای کودکان زیر ۵ سال بر زمان صفحه‌نمایش مقدم می‌داند.[^1] برای راهنمای صفحه‌نمایش بر اساس سن، [محاسبه‌گر زمان صفحه](/tools/screen-time) و مقالهٔ ما دربارهٔ [صفحه‌نمایش و کودکان نوپا](/articles/screens-babies-and-toddlers) را ببینید.
 
 ## ۱۲ ایدهٔ بازی آفلاین برای نوزادان، نوپاها و کودکان پیش‌دبستانی کدام‌اند؟
 
@@ -117,13 +117,13 @@ legacy:
 
 ## منابع
 
-[^1]: World Health Organization (2019). Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age. https://www.who.int/publications/i/item/9789241550536. Summary: https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
+[^1]: World Health Organization (۲۰۱۹). Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age. https://www.who.int/publications/i/item/9789241550536. خلاصه: https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
 
-[^2]: Yogman M, Garner A, Hutchinson J, Hirsh-Pasek K, Golinkoff RM, et al. (2018). The Power of Play: A Pediatric Role in Enhancing Development in Young Children. Pediatrics, 142(3). https://doi.org/10.1542/peds.2018-2058
+[^2]: Yogman M, Garner A, Hutchinson J, Hirsh-Pasek K, Golinkoff RM, et al. (۲۰۱۸). The Power of Play: A Pediatric Role in Enhancing Development in Young Children. Pediatrics, 142(3). https://doi.org/10.1542/peds.2018-2058
 
-[^3]: García SV, Dias de Carvalho T (2022). Screen use among toddlers and preschool children. Archivos Argentinos de Pediatría, 120(5). https://doi.org/10.5546/aap.2022.eng.340
+[^3]: García SV, Dias de Carvalho T (۲۰۲۲). Screen use among toddlers and preschool children. Archivos Argentinos de Pediatría, 120(5). https://doi.org/10.5546/aap.2022.eng.340
 
-[^4]: U.S. Consumer Product Safety Commission (2022). CPSC Reminds Early Holiday Shoppers to Follow These Top Safety Tips. https://www.cpsc.gov/Newsroom/News-Releases/2023/CPSC-Reminds-Early-Holiday-Shoppers-to-Follow-These-Top-Safety-Tips
+[^4]: U.S. Consumer Product Safety Commission (۲۰۲۲). CPSC Reminds Early Holiday Shoppers to Follow These Top Safety Tips. https://www.cpsc.gov/Newsroom/News-Releases/2023/CPSC-Reminds-Early-Holiday-Shoppers-to-Follow-These-Top-Safety-Tips
 
 [^5]: NHS. Baby and toddler safety. https://www.nhs.uk/baby/first-aid-and-safety/safety/baby-and-toddler-safety/
 

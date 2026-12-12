@@ -45,7 +45,7 @@ legacy:
 همه قبول دارند که آدم‌ها در اولویت‌اند، اما مرز را در جاهای متفاوتی می‌گذارند.
 
 - **سازمان جهانی بهداشت (۲۰۱۹):** صفحه‌نمایش برای نوزادان زیر ۱ سال و کودکان ۱ ساله توصیه نمی‌شود. در ۲ سالگی، بیش از ۱ ساعت در روز نشستن پای صفحه‌نمایش نه؛ کمتر بهتر است. کتاب خواندن و قصه گفتن همراه یک بزرگسال تشویق می‌شود.[^1]
-- **آکادمی اطفال آمریکا (AAP، ۲۰۲۶):** محدودیت زمانی ثابتی ندارد. نوزادان زیر ۱۸ ماه «با تعامل‌های دنیای واقعی بهتر یاد می‌گیرند». تمرکز بر تماشای مشترک، کیفیت محتوا و زمان‌های خانوادگی بدون صفحه‌نمایش است.[^2]
+- **آکادمی اطفال آمریکا (AAP، ۲۰۲۶):** محدودیت زمانی ثابتی ندارد. نوزادان زیر ۱۸ ماه با تعامل‌های دنیای واقعی بهتر یاد می‌گیرند. تمرکز بر تماشای مشترک، کیفیت محتوا و زمان‌های خانوادگی بدون صفحه‌نمایش است.[^2]
 - **کمیسیون کارشناسان فرانسه دربارهٔ صفحه‌نمایش‌ها (۲۰۲۴):** هیچ صفحه‌نمایشی پیش از ۳ سالگی. تماس‌های تصویری کوتاه و گاه‌به‌گاه با خانواده رد نمی‌شوند.[^3]
 
 این دیدگاه‌ها متفاوت‌اند چون هر کدام به پرسش متفاوتی پاسخ می‌دهند. سازمان جهانی بهداشت به فعالیت و خواب کودکان زیر ۵ سال نگاه می‌کند، آکادمی اطفال آمریکا به زمینه و کیفیت، و کمیسیون فرانسوی رویکردی احتیاطی دارد. هر سه موافق‌اند که کودکان خردسال از آدم‌های واقعی، بازی و گفت‌وگو بهتر یاد می‌گیرند.
@@ -116,19 +116,19 @@ legacy:
 
 *این مقاله اطلاعات عمومی است و توصیهٔ پزشکی نیست. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.*
 
-[^1]: World Health Organization (2019). Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age. https://www.who.int/publications/i/item/9789241550536. خبرنامه (به انگلیسی): To grow up healthy, children need to sit less and play more (24 April 2019). https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
+[^1]: World Health Organization (۲۰۱۹). Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age. https://www.who.int/publications/i/item/9789241550536. خبرنامه (به انگلیسی): To grow up healthy, children need to sit less and play more (۲۴ آوریل ۲۰۱۹). https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
 
-[^2]: Munzer T, et al.; American Academy of Pediatrics (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. خلاصه برای والدین (به انگلیسی): https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
+[^2]: Munzer T, et al.; American Academy of Pediatrics (۲۰۲۶). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. خلاصه برای والدین (به انگلیسی): https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 
-[^3]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). Enfants et écrans. À la recherche du temps perdu. گزارش به رئیس‌جمهور فرانسه، صفحه‌های ۹۴ و ۹۵. https://www.vie-publique.fr/files/rapport/pdf/293978.pdf
+[^3]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (۲۰۲۴). Enfants et écrans. À la recherche du temps perdu. گزارش به رئیس‌جمهور فرانسه، صفحه‌های ۹۴ و ۹۵. https://www.vie-publique.fr/files/rapport/pdf/293978.pdf
 
-[^4]: Brushe ME, Haag DG, Melhuish EC, Reilly S, Gregory T (2024). Screen time and parent-child talk when children are aged 12 to 36 months. *JAMA Pediatrics*, 178(4), 369-375. https://doi.org/10.1001/jamapediatrics.2023.6790
+[^4]: Brushe ME, Haag DG, Melhuish EC, Reilly S, Gregory T (۲۰۲۴). Screen time and parent-child talk when children are aged 12 to 36 months. *JAMA Pediatrics*, 178(4), 369-375. https://doi.org/10.1001/jamapediatrics.2023.6790
 
-[^5]: Madigan S, McArthur BA, Anhorn C, Eirich R, Christakis DA (2020). Associations between screen use and child language skills: a systematic review and meta-analysis. *JAMA Pediatrics*, 174(7), 665-675. https://doi.org/10.1001/jamapediatrics.2020.0327
+[^5]: Madigan S, McArthur BA, Anhorn C, Eirich R, Christakis DA (۲۰۲۰). Associations between screen use and child language skills: a systematic review and meta-analysis. *JAMA Pediatrics*, 174(7), 665-675. https://doi.org/10.1001/jamapediatrics.2020.0327
 
-[^6]: Guellai B, Somogyi E, Esseily R, Chopin A (2022). Effects of screen exposure on young children's cognitive development: A review. *Frontiers in Psychology*, 13, 923370. https://doi.org/10.3389/fpsyg.2022.923370
+[^6]: Guellai B, Somogyi E, Esseily R, Chopin A (۲۰۲۲). Effects of screen exposure on young children's cognitive development: A review. *Frontiers in Psychology*, 13, 923370. https://doi.org/10.3389/fpsyg.2022.923370
 
-[^7]: Brauchli V, Sticca F, Edelsbrunner P, von Wyl A, Lannen P (2024). Are screen media the new pacifiers? The role of parenting stress and parental attitudes for children's screen time in early childhood. *Computers in Human Behavior*, 152, 108057. https://doi.org/10.1016/j.chb.2023.108057
+[^7]: Brauchli V, Sticca F, Edelsbrunner P, von Wyl A, Lannen P (۲۰۲۴). Are screen media the new pacifiers? The role of parenting stress and parental attitudes for children's screen time in early childhood. *Computers in Human Behavior*, 152, 108057. https://doi.org/10.1016/j.chb.2023.108057
 
 [^8]: NHS. Soothing a crying baby. https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/
 

@@ -61,10 +61,10 @@ draft: false
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: Zheng Q, Wang X, Chiu KY, Shum KK (2022). Time perception deficits in children and adolescents with ADHD: a meta-analysis. *Journal of Attention Disorders*, 26(2), 267-281. https://doi.org/10.1177/1087054720978557
+[^1]: Zheng Q, Wang X, Chiu KY, Shum KK (۲۰۲۲). Time perception deficits in children and adolescents with ADHD: a meta-analysis. *Journal of Attention Disorders*, 26(2), 267-281. https://doi.org/10.1177/1087054720978557
 
-[^2]: Thorell LB, Burén J, Ström Wiman J, Sandberg D, Nutley SB (2024). Longitudinal associations between digital media use and ADHD symptoms in children and adolescents: a systematic literature review. *European Child & Adolescent Psychiatry*, 33, 2503-2526. https://doi.org/10.1007/s00787-022-02130-3
+[^2]: Thorell LB, Burén J, Ström Wiman J, Sandberg D, Nutley SB (۲۰۲۴). Longitudinal associations between digital media use and ADHD symptoms in children and adolescents: a systematic literature review. *European Child & Adolescent Psychiatry*, 33, 2503-2526. https://doi.org/10.1007/s00787-022-02130-3
 
-[^3]: NHS (2025). Living with ADHD. https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/living-with/
+[^3]: NHS (۲۰۲۵). Living with ADHD. https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/living-with/
 
-[^4]: Royal College of Psychiatrists (2025). ADHD and hyperkinetic disorder: information for parents, carers and anyone working with young people. https://www.rcpsych.ac.uk/mental-health/parents-and-young-people/information-for-parents-and-carers/attention-deficit-hyperactivity-disorder-and-hyperkinetic-disorder-information-for-parents-carers-and-anyone-working-with-young-people
+[^4]: Royal College of Psychiatrists (۲۰۲۵). ADHD and hyperkinetic disorder: information for parents, carers and anyone working with young people. https://www.rcpsych.ac.uk/mental-health/parents-and-young-people/information-for-parents-and-carers/attention-deficit-hyperactivity-disorder-and-hyperkinetic-disorder-information-for-parents-carers-and-anyone-working-with-young-people

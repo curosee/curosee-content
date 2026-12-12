@@ -36,7 +36,7 @@ draft: false
 3. **تا ده دقیقه پس از تمام شدنش فرزندتان را نگاه کنید.** اگر بعدش بازی آرام یا گپ آمد، برنامه را نگه دارید. اگر باز دور آپارتمان دوید، آرام‌ترین برنامهٔ بعدی را امتحان کنید.
 4. **آنچه می‌بینید را یادداشت کنید.** یک خط روی در یخچال: اسم برنامه، و اتفاقی که بعدش افتاد. پس از یک هفته، خط‌ها را با هم مقایسه کنید.
 
-[ابزار پیشنهاد محتوای](/tools/content-recommender) ما بر اساس سن و علاقه، برنامه، بازی و کتاب پیشنهاد می‌کند. هر چیزی را که پیشنهاد می‌دهد هم از این شمارش بگذرانید. برای آگهی، پخش خودکار و بقیهٔ جنبه‌های کیفیت یک ویدیو، از [بررسی ۶۰ ثانیه‌ای](/articles/choose-good-videos-for-kids) استفاده کنید.
+ابزار [برنامه، بازی و سریال مناسب سن](/tools/content-recommender) ما بر اساس سن و علاقه، برنامه، بازی و کتاب پیشنهاد می‌کند. هر چیزی را که پیشنهاد می‌دهد هم از این شمارش بگذرانید. برای آگهی، پخش خودکار و بقیهٔ جنبه‌های کیفیت یک ویدیو، از [بررسی ۶۰ ثانیه‌ای](/articles/choose-good-videos-for-kids) استفاده کنید.
 
 ## چرا برش‌ها و خیال‌پردازی
 
@@ -44,7 +44,7 @@ draft: false
 
 در سه پژوهش آمریکایی با ۳۰۰ کودک ۴ و ۶ ساله، کودکان پس از ۱۰ تا ۲۰ دقیقه تماشای یک برنامهٔ پرشتاب و خیالی، در تکلیف‌های خودکنترلی و برنامه‌ریزی بدتر عمل کردند تا پس از یک برنامهٔ آرام و واقع‌گرایانه یا پس از بازی. یک برنامهٔ آموزشیِ پرشتاب و خیالی هم همین اثر را داشت. در پژوهش سوم، خیالی بودن از سرعت مهم‌تر بود: فقط برنامه‌های خیالی امتیازها را پایین آوردند، چه پرشتاب بودند چه آرام.[^3] به همین دلیل اتفاق‌های ناممکن هم در شمارش هست.
 
-این‌ها پژوهش‌هایی کوتاه، در آزمایشگاه یا پیش‌دبستانی، بودند و آنچه را چند دقیقه بعد رخ داد اندازه گرفتند، نه در طول ماه‌ها یا سال‌ها. گروه کارشناسان بریتانیا شواهد را محدود و توصیه‌اش را احتیاطی می‌داند.[^1] راهنمای دولت بریتانیا (۲۰۲۶) «محتوای آرام و قابل‌پیش‌بینی» را توصیه می‌کند، با قصه‌های ساده، تغییر صحنهٔ کمتر و شخصیت‌هایی که آهسته حرف می‌زنند.[^4] برنامهٔ آرام‌تر هزینه‌ای ندارد، پس ما باز هم آن را انتخاب می‌کردیم.
+این‌ها پژوهش‌هایی کوتاه، در آزمایشگاه یا پیش‌دبستانی، بودند و آنچه را چند دقیقه بعد رخ داد اندازه گرفتند، نه در طول ماه‌ها یا سال‌ها. گروه کارشناسان بریتانیا شواهد را محدود و توصیه‌اش را احتیاطی می‌داند.[^1] راهنمای دولت بریتانیا (۲۰۲۶) محتوای آرام و قابل‌پیش‌بینی را توصیه می‌کند، با قصه‌های ساده، تغییر صحنهٔ کمتر و شخصیت‌هایی که آهسته حرف می‌زنند.[^4] برنامهٔ آرام‌تر هزینه‌ای ندارد، پس ما باز هم آن را انتخاب می‌کردیم.
 
 ## وقتی جواب نمی‌دهد
 
@@ -60,10 +60,10 @@ draft: false
 2. هر چه را رد می‌شود بگویید: یک اتوبوس، یک پرنده، همسایه‌ای با کیسه‌های خرید. بعد منتظر چیز بعدی بمانید و با هم حدس بزنید چه خواهد بود.
 3. وقتی تمام شد، فرزندتان یک دکمهٔ خیالی «خاموش» را فشار می‌دهد.
 
-[^1]: Early Years Screen Time Advisory Group (2026). Screen use by children aged under 5: independent report. Department for Education and Department of Health and Social Care, pp. 8-9. https://www.gov.uk/government/publications/screen-use-by-children-aged-under-5
+[^1]: Early Years Screen Time Advisory Group (۲۰۲۶). Screen use by children aged under 5: independent report. Department for Education و Department of Health and Social Care، صفحه‌های ۸ و ۹. https://www.gov.uk/government/publications/screen-use-by-children-aged-under-5
 
-[^2]: Kostyrka-Allchorne K, Cooper NR, Gossmann AM, Barber KJ, Simpson A (2017). Differential effects of film on preschool children's behaviour dependent on editing pace. *Acta Paediatrica*, 106(5), 831-836. https://doi.org/10.1111/apa.13770
+[^2]: Kostyrka-Allchorne K, Cooper NR, Gossmann AM, Barber KJ, Simpson A (۲۰۱۷). Differential effects of film on preschool children's behaviour dependent on editing pace. *Acta Paediatrica*, 106(5), 831-836. https://doi.org/10.1111/apa.13770
 
-[^3]: Lillard AS, Drell MB, Richey EM, Boguszewski K, Smith ED (2015). Further examination of the immediate impact of television on children's executive function. *Developmental Psychology*, 51(6), 792-805. https://doi.org/10.1037/a0039097
+[^3]: Lillard AS, Drell MB, Richey EM, Boguszewski K, Smith ED (۲۰۱۵). Further examination of the immediate impact of television on children's executive function. *Developmental Psychology*, 51(6), 792-805. https://doi.org/10.1037/a0039097
 
-[^4]: Best Start in Life, UK Government (2026). Screen time for under 5s. https://beststartinlife.gov.uk/screen-time-under-5s
+[^4]: Best Start in Life, UK Government (۲۰۲۶). Screen time for under 5s. https://beststartinlife.gov.uk/screen-time-under-5s

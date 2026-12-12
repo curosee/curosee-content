@@ -125,6 +125,10 @@ Pass. Diff since round 1 read in full: description "Pacta el cambio durante el d
 
 - None. Only the three optional phrases changed («من از ساعت ۱۰:۳۰ آفلاینم», «مدام صفحه را بالا و پایین می‌کند», «بی‌خبر از او»); ۱۰:۳۰ and the table kept, no safety sentence touched, sourceHash aac7eebecc7e03bc unchanged.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: sleep tool link text matches its fa title «خواب و صفحه‌ها»; footnotes: years and dates in Persian digits, English notes and publisher gloss (Free full text, Where the teenagers lived, reaffirmed, Public Health Agency of Sweden) in Persian.
+
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Plan médias familial ».
 
 Language fr, follow-ups (2026-12-12), language-fr-fB: pass
@@ -152,5 +156,5 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Sueño y 
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
 | Language es        | pass    | b60fb3bf2d96095a | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
-| Language fa        | pass    | f791ff83b10a4d41 | language-fa-4   | 2026-12-11 |
+| Language fa        | pass    | 594bc08c99ce8bf9 | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | deb0deb133e3adbe | advisor         | 2026-12-11 |

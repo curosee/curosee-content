@@ -103,6 +103,12 @@ Optional:
 
 Checked the diff: "la surveillance à son insu", as written, so secret monitoring of any kind is ruled out again; optional "Si la facture dépasse le forfait" applied. Nothing else changed; sourceHash, status, title and typography checked again. None.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: INCIBE example lines as reported speech (our translation, no quotation marks); footnote years in Persian digits. Blank agreement link text spelled as in messages/fa.json («توافق‌نامه‌ی رسانه‌ای خانواده (خالی)»).
+
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass. INCIBE lines as reported speech keep meaning and attribution. Optional: step 3 link «ابزار برنامهٔ رسانه‌ای» could read «ابزار برنامهٔ رسانه‌ای خانواده» like the other files (mirrors the English «media plan tool», so not a fail).
+
+Language fa, follow-ups round 2 (2026-12-12), language-fa-fB: pass. The optional step 3 link now reads «ابزار برنامهٔ رسانه‌ای خانواده»; nothing else changed.
+
 Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Accord familial sur les écrans (vierge) »; tool link text = « Plan médias familial »; INCIBE pact lines marked « (notre traduction) » (rule 7).
 
 Language fr, follow-ups (2026-12-12), language-fr-fB: pass
@@ -127,7 +133,7 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan fami
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
 | Language es        | pass    | e4f391eaed935976 | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
-| Language fa        | pass    | 8cdc8a97d01841e5 | language-fa-4   | 2026-12-11 |
+| Language fa        | pass    | c6946886fb7ee005 | language-fa-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
 | Language fr        | pass    | 3a84b8eff6ff8ace | language-fr-fB  | 2026-12-12 |
 | Advisor            | pass    | 3a8a1339fdfa5930 | advisor         | 2026-12-11 |

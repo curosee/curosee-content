@@ -132,6 +132,10 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: UK panel's 'fast-paced' now rep
 
 Language fr, follow-ups (2026-12-12), language-fr-fA: pass. The UK panel's "fast-paced" is now reported speech (« qualifie de contenus au rythme rapide »), same meaning and attribution.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژول»; UK group's term پرشتاب no longer in quotation marks (our translation); footnote years and dates in Persian, pages and news-release note in Persian.
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -147,5 +151,5 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. The UK panel's "fast
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
 | Language ar        | pass    | ef3a6883b6a07f91 | language-ar-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
-| Language fa        | pass    | e98f1739dcc51a0e | language-fa-2   | 2026-12-11 |
+| Language fa        | pass    | 5c12a2591d4f62b0 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | c8e7b601a0417860 | advisor         | 2026-12-11 |

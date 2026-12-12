@@ -134,6 +134,10 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: Google's 'no filter is perfect'
 
 Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Google's "no filter is perfect" now reported speech (« qu'aucun filtre n'est parfait »), same meaning and attribution.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: Google's words (هیچ فیلتری کامل نیست) now reported speech; survey note and dates in footnote 1 in Persian.
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -146,7 +150,7 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Google's "no filter 
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
 | Language ar        | pass    | 2606dd2e5b578bb6 | language-ar-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
-| Language fa        | pass    | 765c5dc54487a470 | language-fa-5   | 2026-12-11 |
+| Language fa        | pass    | daaee552b97593af | language-fa-fA  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
 | Language fr        | pass    | f18b6605b0e20871 | language-fr-fA  | 2026-12-12 |
 | Advisor            | pass    | 64cf7a5fd287faf5 | advisor         | 2026-12-11 |

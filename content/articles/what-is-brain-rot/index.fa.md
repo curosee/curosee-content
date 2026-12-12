@@ -17,7 +17,7 @@ draft: false
 
 ## واژهٔ سال، نه یک تشخیص
 
-انتشارات دانشگاه آکسفورد «brain rot» را واژهٔ سال ۲۰۲۴ خود اعلام کرد. تعریفش: «زوال ادعایی وضعیت ذهنی یا فکری یک فرد»، که تقصیرش به گردن محتوای سطحی بیش از حد در اینترنت انداخته می‌شود. استفاده از این واژه میان ۲۰۲۳ و ۲۰۲۴، ۲۳۰٪ بیشتر شد. واژهٔ تازه‌ای نیست: هنری دیوید ثورو در سال ۱۸۵۴ در کتاب *Walden* (والدن) «brain-rot» را نوشته بود. زندگی تازه‌اش در TikTok آغاز شد، میان نسل زد و نسل آلفا، یعنی جوانان، نوجوانان و کودکان امروز، اغلب به‌عنوان شوخی‌ای با خودشان.[^1]
+انتشارات دانشگاه آکسفورد «brain rot» را واژهٔ سال ۲۰۲۴ خود اعلام کرد. تعریفش: زوال ادعایی وضعیت ذهنی یا فکری یک فرد، که تقصیرش به گردن محتوای سطحی بیش از حد در اینترنت انداخته می‌شود. استفاده از این واژه میان ۲۰۲۳ و ۲۰۲۴، ۲۳۰٪ بیشتر شد. واژهٔ تازه‌ای نیست: هنری دیوید ثورو در سال ۱۸۵۴ در کتاب *Walden* (والدن) «brain-rot» را نوشته بود. زندگی تازه‌اش در TikTok آغاز شد، میان نسل زد و نسل آلفا، یعنی جوانان، نوجوانان و کودکان امروز، اغلب به‌عنوان شوخی‌ای با خودشان.[^1]
 
 به واژهٔ «ادعایی» دقت کنید. «پوسیدگی مغز» اسم یک نگرانی است، نه یک بیماری، پس پشت فهرست نشانه‌ها یا درمانی که در اینترنت می‌بینید، هیچ بیماری‌ای نیست. پس وقتی فرزندتان کلیپی را «پوسیدگی مغز» می‌نامد، اول آن را همان شوخی‌ای بدانید که اغلب هست.
 
@@ -44,7 +44,7 @@ draft: false
 
 بیشتر گوش بدهید تا حرف بزنید. به نظر ما، کودکی که دربارهٔ «پوسیدگی مغز» شوخی می‌کند اغلب خودش مشکل را دیده است، و جواب‌هایش راهنمای بهتری از هر میمی است. ببینید چه چیزی دارد از دست می‌رود: خواب، تکالیف، وقت با آدم‌ها.
 
-برای نوجوانان، دورهٔ ما [گوشی شما رئیس شما نیست](/courses/your-phone-not-your-boss) برای خودشان نوشته شده و پودمان اولش رایگان است. اگر پیمایش کم‌کم همه‌چیز را گرفته، [وقتی کنترل استفاده از صفحه‌نمایش سخت می‌شود](/articles/is-my-child-addicted-to-screens) را بخوانید.
+برای نوجوانان، دورهٔ ما [گوشی شما رئیس شما نیست](/courses/your-phone-not-your-boss) برای خودشان نوشته شده و ماژول اولش رایگان است. اگر پیمایش کم‌کم همه‌چیز را گرفته، [وقتی کنترل استفاده از صفحه‌نمایش سخت می‌شود](/articles/is-my-child-addicted-to-screens) را بخوانید.
 
 ## این را آفلاین امتحان کنید
 
@@ -65,7 +65,7 @@ draft: false
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: Oxford University Press (2024). 'Brain rot' named Oxford Word of the Year 2024. https://corp.oup.com/news/brain-rot-named-oxford-word-of-the-year-2024/
-[^2]: Nguyen L, Walters J, Paul S, et al. (2025). Feeds, feelings, and focus: a systematic review and meta-analysis examining the cognitive and mental health correlates of short-form video use. *Psychological Bulletin*, 151, 1125-1146. https://doi.org/10.1037/bul0000498
-[^3]: Dolan EW (2025). Large meta-analysis links TikTok and Instagram Reels to poorer cognitive and mental health. *PsyPost*. https://www.psypost.org/large-meta-analysis-links-tiktok-and-instagram-reels-to-poorer-cognitive-and-mental-health/
-[^4]: Sauce B, Liebherr M, Judd N, Klingberg T (2022). The impact of digital media on children's intelligence while controlling for genetic differences in cognition and socioeconomic background. *Scientific Reports*, 12, 7720. https://doi.org/10.1038/s41598-022-11341-2
+[^1]: Oxford University Press (۲۰۲۴). 'Brain rot' named Oxford Word of the Year 2024. https://corp.oup.com/news/brain-rot-named-oxford-word-of-the-year-2024/
+[^2]: Nguyen L, Walters J, Paul S, et al. (۲۰۲۵). Feeds, feelings, and focus: a systematic review and meta-analysis examining the cognitive and mental health correlates of short-form video use. *Psychological Bulletin*, 151, 1125-1146. https://doi.org/10.1037/bul0000498
+[^3]: Dolan EW (۲۰۲۵). Large meta-analysis links TikTok and Instagram Reels to poorer cognitive and mental health. *PsyPost*. https://www.psypost.org/large-meta-analysis-links-tiktok-and-instagram-reels-to-poorer-cognitive-and-mental-health/
+[^4]: Sauce B, Liebherr M, Judd N, Klingberg T (۲۰۲۲). The impact of digital media on children's intelligence while controlling for genetic differences in cognition and socioeconomic background. *Scientific Reports*, 12, 7720. https://doi.org/10.1038/s41598-022-11341-2

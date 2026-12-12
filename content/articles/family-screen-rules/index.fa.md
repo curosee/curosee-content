@@ -52,7 +52,7 @@ legacy:
 هر برنامه باید به این پنج پرسش پاسخ دهد. هر پاسخ را کوتاه نگه دارید.
 
 1. **کجا؟** جاهایی بدون صفحه‌نمایش انتخاب کنید. آکادمی اطفال آمریکا (۲۰۲۶) می‌گوید اتاق خواب و وعده‌های غذایی جای خوبی برای شروع است، به‌ویژه یک ساعت پیش از خواب.[^2] یک گوشهٔ شارژ خانوادگی بیرون از اتاق‌های خواب کار را برای همه آسان‌تر می‌کند.
-2. **کی؟** تصمیم بگیرید صفحه‌نمایش‌ها کی خاموش باشند: سر غذا، موقع تکلیف، یک ساعت پیش از خواب و شاید یک صبح یا عصر آخر هفته. برای توصیه‌های هر سن، [ماشین‌حساب زمان صفحه‌نمایش](/tools/screen-time) دیدگاه سازمان جهانی بهداشت، آکادمی اطفال آمریکا و کارشناسان فرانسوی را نشان می‌دهد.
+2. **کی؟** تصمیم بگیرید صفحه‌نمایش‌ها کی خاموش باشند: سر غذا، موقع تکلیف، یک ساعت پیش از خواب و شاید یک صبح یا عصر آخر هفته. برای توصیه‌های هر سن، [محاسبه‌گر زمان صفحه](/tools/screen-time) دیدگاه سازمان جهانی بهداشت، آکادمی اطفال آمریکا و کارشناسان فرانسوی را نشان می‌دهد.
 3. **چه چیزی؟** توافق کنید کدام برنامه‌ها، بازی‌ها و نمایش‌ها مجازند و چه کسی انتخاب می‌کند. برای بچه‌های کوچک‌تر، آکادمی دستگاه‌های مشترک خانوادگی را به تبلت شخصی ترجیح می‌دهد، چون استفادهٔ مشترک را آسان‌تر می‌کنند.[^2]
 4. **با چه کسی؟** تصمیم بگیرید کی با هم تماشا یا بازی می‌کنید و فرزندتان با چه کسانی می‌تواند آنلاین حرف بزند یا بازی کند.
 5. **اگر لغزیدیم چه؟** از همین حالا توافق کنید اگر کسی قانونی را زیر پا گذاشت چه می‌شود، تا کسی مجبور نباشد وسط عصبانیت تصمیم بگیرد. مثلاً: «مکث می‌کنیم، دستگاه به جای شارژ برمی‌گردد و فردا دوباره امتحان می‌کنیم.»
@@ -69,10 +69,10 @@ legacy:
 
 1. **از آنچه همین حالا جواب می‌دهد شروع کنید** (۲ دقیقه). یک عادت خوب صفحه‌نمایش را که خانواده‌تان دارد نام ببرید.
 2. **پنج پرسش را مرور کنید** (۱۰ دقیقه). هر کس، از جمله بزرگ‌ترها، یک قانون پیشنهاد می‌دهد. یکی از والدین ممکن است «گوشی موقع قصهٔ شب نه» را انتخاب کند.
-3. **بنویسیدش** (۵ دقیقه)، روی یک برگه یا روی [توافق‌نامهٔ خانوادگی خالی](/print/family-agreement-blank) ما. از کلمات خود فرزندتان استفاده کنید. بچه‌های کوچک‌تر می‌توانند کنار هر قانون نقاشی بکشند.
+3. **بنویسیدش** (۵ دقیقه)، روی یک برگه یا روی [توافق‌نامه‌ی رسانه‌ای خانواده (خالی)](/print/family-agreement-blank). از کلمات خود فرزندتان استفاده کنید. بچه‌های کوچک‌تر می‌توانند کنار هر قانون نقاشی بکشند.
 4. **امضا کنید و تاریخ مرور بگذارید** (۳ دقیقه). آن را جایی بگذارید که همه ببینند و تاریخی حدود سه ماه بعد انتخاب کنید.
 
-اگر ترجیح می‌دهید روی صفحه پر کنید، [ابزار برنامهٔ رسانه‌ای](/tools/media-plan) همین مراحل را طی می‌کند. برای برنامه‌ریزی هفته، [برنامه‌ریز خانوادگی](/tools/family-scheduler) را امتحان کنید.
+اگر ترجیح می‌دهید روی صفحه پر کنید، ابزار [برنامهٔ رسانه‌ای خانواده](/tools/media-plan) همین مراحل را طی می‌کند. برای برنامه‌ریزی هفته، [برنامه‌ریز زمان صفحه برای خانواده](/tools/family-scheduler) را امتحان کنید.
 
 ## چطور خاموش کردن صفحه‌نمایش را آسان‌تر کنیم؟
 
@@ -107,16 +107,16 @@ legacy:
 
 **زمان:** ۲۰ دقیقه. **سن:** از ۴ سالگی به بالا (کوچک‌ترها می‌توانند نقاشی بکشند). **وسایل لازم:** کاغذ و خودکار.
 
-[توافق‌نامهٔ خانوادگی خالی](/print/family-agreement-blank) ما را چاپ کنید و قانون‌هایتان را رویش بنویسید، یا آن را با [ابزار برنامهٔ رسانه‌ای](/tools/media-plan) پر کنید.
+[توافق‌نامه‌ی رسانه‌ای خانواده (خالی)](/print/family-agreement-blank) را چاپ کنید و قانون‌هایتان را رویش بنویسید، یا آن را با ابزار [برنامهٔ رسانه‌ای خانواده](/tools/media-plan) پر کنید.
 
 ## منابع
 
-[^1]: Munzer T, et al. (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. Pediatrics, 157(2). https://doi.org/10.1542/peds.2025-075320
+[^1]: Munzer T, et al. (۲۰۲۶). Digital Ecosystems, Children, and Adolescents: Policy Statement. Pediatrics, 157(2). https://doi.org/10.1542/peds.2025-075320
 
-[^2]: American Academy of Pediatrics (2026). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
+[^2]: American Academy of Pediatrics (۲۰۲۶). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 
-[^3]: American Academy of Pediatrics. Media and Children (Family Media Plan), 2021. https://www.aap.org/en/patient-care/media-and-children/ (ابزار: https://www.healthychildren.org/English/fmp/Pages/MediaPlan.aspx)
+[^3]: American Academy of Pediatrics. Media and Children (Family Media Plan)، ۲۰۲۱. https://www.aap.org/en/patient-care/media-and-children/ (ابزار: https://www.healthychildren.org/English/fmp/Pages/MediaPlan.aspx)
 
 [^4]: American Academy of Pediatrics. The 5 Cs of Media Use. https://www.aap.org/5cs
 
-[^5]: Collier KM, Coyne SM, Rasmussen EE, et al. (2016). Does parental mediation of media influence child outcomes? A meta-analysis on media time, aggression, substance use, and sexual behavior. Developmental Psychology, 52(5). https://doi.org/10.1037/dev0000108
+[^5]: Collier KM, Coyne SM, Rasmussen EE, et al. (۲۰۱۶). Does parental mediation of media influence child outcomes? A meta-analysis on media time, aggression, substance use, and sexual behavior. Developmental Psychology, 52(5). https://doi.org/10.1037/dev0000108

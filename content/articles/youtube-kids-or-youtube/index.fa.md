@@ -32,7 +32,7 @@ draft: false
 تنظیمی که فرزندتان بتواند با دو ضربه عوضش کند، تنظیم نیست؛ پس اول قفل.
 
 1. **به جای مسئلهٔ ضرب، رمز بگذارید.** در YouTube Kids، روی نماد Settings (تنظیمات) در گوشهٔ صفحه بزنید و مسئلهٔ ضرب را حل کنید. روی «Create passcode» (ساختن رمز) بزنید و چهار رقم انتخاب کنید که فرزندتان هرگز تایپ کردنشان را از شما ندیده است.[^4]
-2. **انتخاب کنید چه چیزی ببیند.** در Settings، روی نمایهٔ فرزندتان بزنید، رمز حساب گوگل خودتان را وارد کنید و روی «Edit settings» (ویرایش تنظیمات) بزنید. «Approve content yourself» را انتخاب کنید: فرزندتان «فقط می‌تواند ویدیوها، کانال‌ها و مجموعه‌هایی را ببیند که شما دست‌چین کرده‌اید» و «نمی‌تواند جست‌وجو کند».[^1] [ابزار پیشنهاد محتوای](/tools/content-recommender) ما می‌تواند در پر کردن این فهرست کمکتان کند.
+2. **انتخاب کنید چه چیزی ببیند.** در Settings، روی نمایهٔ فرزندتان بزنید، رمز حساب گوگل خودتان را وارد کنید و روی «Edit settings» (ویرایش تنظیمات) بزنید. «Approve content yourself» را انتخاب کنید: فرزندتان «فقط می‌تواند ویدیوها، کانال‌ها و مجموعه‌هایی را ببیند که شما دست‌چین کرده‌اید» و «نمی‌تواند جست‌وجو کند».[^1] ابزار [برنامه، بازی و سریال مناسب سن](/tools/content-recommender) ما می‌تواند در پر کردن این فهرست کمکتان کند.
 3. **یا یک سطح، با جست‌وجوی خاموش.** اگر تأیید همه‌چیز برایتان زیاد است، Younger را انتخاب کنید و Search (جست‌وجو) را خاموش کنید. آن‌وقت فرزندتان فقط کانال‌هایی را می‌بیند که «YouTube Kids تأییدشان کرده است».[^1]
 
 در یک جمله بگویید: «در ۷ سالگی، YouTube Kids. وقتی ۹ ساله شدی، YouTube واقعی را با هم نگاه می‌کنیم.»
@@ -60,12 +60,12 @@ draft: false
 2. در تمام هفته، فرزندتان آزادانه از همان قفسه انتخاب می‌کند، و فقط از همان یکی.
 3. آخر هفته، یک چیز را عوض کنید که با هم انتخابش می‌کنید.
 
-[^1]: YouTube Kids Help. Parental controls for YouTube Kids profiles (content settings; page read on 11 December 2026). https://support.google.com/youtubekids/answer/6172308?hl=en
-[^2]: YouTube Help. Choose content settings for supervised kid accounts on YouTube (page read on 11 December 2026). https://support.google.com/youtube/answer/10315823?hl=en
-[^3]: YouTube Kids Help. Understand YouTube & YouTube Kids options for your child (page read on 11 December 2026). https://support.google.com/youtubekids/answer/10495678
-[^4]: YouTube Kids Help. Set a custom passcode on YouTube Kids (page read on 11 December 2026). https://support.google.com/youtubekids/answer/6292172?hl=en
-[^5]: YouTube Help. Set up supervised kid accounts (page read on 11 December 2026). https://support.google.com/youtube/answer/10314074
-[^6]: YouTube Kids Help. Content policies for YouTube Kids (page read on 11 December 2026). https://support.google.com/youtubekids/answer/10938174?hl=en
-[^7]: YouTube Help. YouTube access restrictions for users under 16 in Australia (page read on 11 December 2026). https://support.google.com/youtube/answer/16758081
-[^8]: Google Australia. What's changing for under 16s and parents on YouTube in Australia (page read on 11 December 2026). https://blog.google/intl/en-au/products/whats-changing-on-youtube-in-australia/
-[^9]: YouTube Help. Supervised teen account (page read on 11 December 2026). https://support.google.com/youtube/answer/15253498?hl=en
+[^1]: YouTube Kids Help. Parental controls for YouTube Kids profiles (تنظیمات محتوا؛ خوانده‌شده در ۱۱ دسامبر ۲۰۲۶). https://support.google.com/youtubekids/answer/6172308?hl=en
+[^2]: YouTube Help. Choose content settings for supervised kid accounts on YouTube (خوانده‌شده در ۱۱ دسامبر ۲۰۲۶). https://support.google.com/youtube/answer/10315823?hl=en
+[^3]: YouTube Kids Help. Understand YouTube & YouTube Kids options for your child (خوانده‌شده در ۱۱ دسامبر ۲۰۲۶). https://support.google.com/youtubekids/answer/10495678
+[^4]: YouTube Kids Help. Set a custom passcode on YouTube Kids (خوانده‌شده در ۱۱ دسامبر ۲۰۲۶). https://support.google.com/youtubekids/answer/6292172?hl=en
+[^5]: YouTube Help. Set up supervised kid accounts (خوانده‌شده در ۱۱ دسامبر ۲۰۲۶). https://support.google.com/youtube/answer/10314074
+[^6]: YouTube Kids Help. Content policies for YouTube Kids (خوانده‌شده در ۱۱ دسامبر ۲۰۲۶). https://support.google.com/youtubekids/answer/10938174?hl=en
+[^7]: YouTube Help. YouTube access restrictions for users under 16 in Australia (خوانده‌شده در ۱۱ دسامبر ۲۰۲۶). https://support.google.com/youtube/answer/16758081
+[^8]: Google Australia. What's changing for under 16s and parents on YouTube in Australia (خوانده‌شده در ۱۱ دسامبر ۲۰۲۶). https://blog.google/intl/en-au/products/whats-changing-on-youtube-in-australia/
+[^9]: YouTube Help. Supervised teen account (خوانده‌شده در ۱۱ دسامبر ۲۰۲۶). https://support.google.com/youtube/answer/15253498?hl=en

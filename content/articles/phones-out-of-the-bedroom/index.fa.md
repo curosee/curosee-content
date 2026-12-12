@@ -35,7 +35,7 @@ draft: false
    کار آخر رایج است. در پیمایشی روی ۶۸۴ نوجوان در استرالیای جنوبی، حدود شش نفر از هر ده نفر دست‌کم گاهی موقع خواب از فناوری استفاده می‌کردند تا ذهنشان را از فکرهای منفی دور کنند. کسانی که پاسخ صریح «بله» دادند، بیشتر از مشکل خواب خبر دادند.[^4] نوجوانی که برای آرام کردن نگرانی‌ها مدام صفحه را بالا و پایین می‌کند، به جای دیگری برای آن نگرانی‌ها نیاز دارد.
 3. **یک جای شارژ انتخاب کنید**، بیرون از اتاق‌های خواب، برای همهٔ گوشی‌های خانه. توافق کنید گوشی‌ها کی به آنجا می‌روند. انجمن پزشکان کودکان کانادا پیشنهاد می‌کند صفحه‌نمایش‌ها دست‌کم یک ساعت پیش از خواب خاموش شوند.[^5] این را در [برنامهٔ رسانه‌ای خانواده](/tools/media-plan) ما بنویسید و چاپش کنید.
 4. **همه از همان شب شروع کنید.** اگر گوشی پدر یا مادر هنوز طبقهٔ بالا می‌خوابد، قانون منصفانه به نظر نمی‌رسد. جای شارژ یک قانون خانه است، نه تنبیه، پس به خاطر رفتار نه گرفته می‌شود و نه پس داده می‌شود.
-5. **بعد از هفتهٔ اول، شب‌ها را با هم بررسی کنید**، با [سنجش خواب و صفحه‌نمایش](/tools/sleep-risk-calculator) ما.
+5. **بعد از هفتهٔ اول، شب‌ها را با هم بررسی کنید**، با [خواب و صفحه‌ها](/tools/sleep-risk-calculator) ما.
 
 ## وقتی گوشی از روی شارژر غیب می‌شود
 
@@ -63,12 +63,12 @@ draft: false
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: Siebers T, Beyens I, Baumgartner SE, Valkenburg PM (2026). Adolescents' digital nightlife: the comparative effects of day- and nighttime smartphone use on sleep quality. *Communication Research*, 53(5), 632-658. https://doi.org/10.1177/00936502241276793. Free full text: https://pure.uva.nl/ws/files/335600142/Adolescents_digital_nightlife.pdf
+[^1]: Siebers T, Beyens I, Baumgartner SE, Valkenburg PM (۲۰۲۶). Adolescents' digital nightlife: the comparative effects of day- and nighttime smartphone use on sleep quality. *Communication Research*, 53(5), 632-658. https://doi.org/10.1177/00936502241276793. متن کامل رایگان: https://pure.uva.nl/ws/files/335600142/Adolescents_digital_nightlife.pdf
 
-[^2]: Folkhälsomyndigheten, the Public Health Agency of Sweden (2024). Hjälp ditt barn på nätet. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/
+[^2]: Folkhälsomyndigheten، ادارهٔ سلامت عمومی سوئد (۲۰۲۴). Hjälp ditt barn på nätet. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/
 
-[^3]: Asociación Española de Pediatría (2025). Plan Digital Familiar. https://plandigitalfamiliar.aeped.es/
+[^3]: Asociación Española de Pediatría (۲۰۲۵). Plan Digital Familiar. https://plandigitalfamiliar.aeped.es/
 
-[^4]: Daniels A, Pillion M, Rullo B, et al. (2023). Technology use as a sleep-onset aid: are adolescents using apps to distract themselves from negative thoughts? *Sleep Advances*, 4(1), zpac047. https://doi.org/10.1093/sleepadvances/zpac047. Where the teenagers lived: Flinders University news, https://news.flinders.edu.au/blog/2023/03/16/plus-side-of-app-use-before-bed/
+[^4]: Daniels A, Pillion M, Rullo B, et al. (۲۰۲۳). Technology use as a sleep-onset aid: are adolescents using apps to distract themselves from negative thoughts? *Sleep Advances*, 4(1), zpac047. https://doi.org/10.1093/sleepadvances/zpac047. محل زندگی نوجوانان: خبرهای Flinders University، https://news.flinders.edu.au/blog/2023/03/16/plus-side-of-app-use-before-bed/
 
-[^5]: Canadian Paediatric Society (2019, reaffirmed 2025). Digital media: promoting healthy screen use in school-aged children and adolescents. https://cps.ca/en/documents/position/digital-media
+[^5]: Canadian Paediatric Society (۲۰۱۹، تأیید دوباره در ۲۰۲۵). Digital media: promoting healthy screen use in school-aged children and adolescents. https://cps.ca/en/documents/position/digital-media

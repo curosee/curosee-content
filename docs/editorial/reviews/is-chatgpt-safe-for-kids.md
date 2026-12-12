@@ -147,6 +147,10 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le',
 
 Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnotes 1-10: dates, « mis à jour le », « sans date ; consulté le » and footnote 8's description in French; titles and URLs untouched.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژول».
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -162,5 +166,5 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnotes 1-10: date
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |
 | Language es        | pass    | ad8ad069edd54221 | language-es-9   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
-| Language fa        | pass    | 0f7184ec44a550f0 | language-fa-8   | 2026-12-11 |
+| Language fa        | pass    | a8aca77228a9b604 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | ab7a3993a48895d0 | advisor         | 2026-12-11 |

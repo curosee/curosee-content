@@ -134,6 +134,10 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote 2 connector in French 
 
 Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnote 2: « dans » in French, titles untouched.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote dates and "For example" in Persian.
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -149,5 +153,5 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnote 2: « dans 
 | Translator fr      | written                                     |                  | translator-fr-6 | 2026-12-11 |
 | Language fr        | pass                                        | f739c727c7ebeede | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written                                     |                  | translator-fa-6 | 2026-12-11 |
-| Language fa        | pass                                        | 29067e3ea67bb783 | language-fa-6   | 2026-12-11 |
+| Language fa        | pass                                        | 77ad7663d628957e | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass                                        | 1ca93e6f7415b76a | advisor         | 2026-12-11 |

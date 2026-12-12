@@ -104,6 +104,10 @@ Editor es, follow-ups (2026-12-12), editor-es-A: tool link text "Sueño y pantal
 
 Language es, follow-ups (2026-12-12), language-es-fA: pass.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote years and dates in Persian; Summary, Belgium and (UK) glosses in Persian.
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -118,5 +122,5 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass.
 | Translator es      | written |                  | translator-es-4   | 2026-12-11 |
 | Language es        | pass    | 7450b8f83fa1ea93 | language-es-fA    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-3   | 2026-12-11 |
-| Language fa        | pass    | 9a0fd23e247cb23f | language-fa-3     | 2026-12-11 |
+| Language fa        | pass    | c81fe62b6ed912b6 | language-fa-fA    | 2026-12-12 |
 | Advisor            | pass    | 333a94ad390a1d81 | advisor           | 2026-12-11 |

@@ -133,16 +133,16 @@ legacy:
 این مقاله اطلاعات عمومی است و جای توصیهٔ پزشکی یا حقوقی را نمی‌گیرد. اگر نگران فرزندتان هستید، با پزشک خود، مدرسه یا یک متخصص واجد شرایط صحبت کنید.
 
 [^1]: UNICEF. Cyberbullying: What is it and how to stop it. https://www.unicef.org/stories/how-to-stop-cyberbullying
-[^2]: WHO Regional Office for Europe (2024). One in six school-aged children experiences cyberbullying, finds new WHO/Europe study (27 March 2024), about *A focus on adolescent peer violence and bullying in Europe, central Asia and Canada. Health Behaviour in School-aged Children international report from the 2021/2022 survey. Volume 2*. https://www.who.int/europe/news/item/27-03-2024-one-in-six-school-aged-children-experiences-cyberbullying--finds-new-who-europe-study and https://www.who.int/europe/publications/i/item/9789289060929
+[^2]: WHO Regional Office for Europe (۲۰۲۴). One in six school-aged children experiences cyberbullying, finds new WHO/Europe study (۲۷ مارس ۲۰۲۴)، دربارهٔ *A focus on adolescent peer violence and bullying in Europe, central Asia and Canada. Health Behaviour in School-aged Children international report from the 2021/2022 survey. Volume 2*. https://www.who.int/europe/news/item/27-03-2024-one-in-six-school-aged-children-experiences-cyberbullying--finds-new-who-europe-study و https://www.who.int/europe/publications/i/item/9789289060929
 [^3]: National Center for Missing & Exploited Children (NCMEC). Sextortion. https://www.missingkids.org/theissues/sextortion
 [^4]: National Center for Missing & Exploited Children (NCMEC). Take It Down. https://takeitdown.ncmec.org/
-[^5]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
+[^5]: Munzer T, et al.; AAP Council on Communications and Media (۲۰۲۶). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
 [^6]: UK Government (Department for Science, Innovation and Technology; UK Council for Internet Safety). Sharing nudes and semi-nudes: how to respond to an incident. https://www.gov.uk/government/publications/sharing-nudes-and-semi-nudes-advice-for-education-settings-working-with-children-and-young-people/sharing-nudes-and-semi-nudes-how-to-respond-to-an-incident-overview
-[^7]: UNICEF Innocenti, ECPAT and INTERPOL (2022). Who perpetrates online child sexual exploitation and abuse? Disrupting Harm, Data Insight 8. https://www.unicef.org/innocenti/media/13961/file/UNICEF-Innocenti-Disrupting-Harm-data-insights-8-2022.pdf
-[^8]: CEOP Education (UK National Crime Agency). Online grooming. https://www.ceopeducation.co.uk/parents/articles/online-grooming/ and Kids Helpline (Australia). Understanding online grooming. https://kidshelpline.com.au/parents/issues/understanding-online-grooming
+[^7]: UNICEF Innocenti، ECPAT و INTERPOL (۲۰۲۲). Who perpetrates online child sexual exploitation and abuse? Disrupting Harm, Data Insight 8. https://www.unicef.org/innocenti/media/13961/file/UNICEF-Innocenti-Disrupting-Harm-data-insights-8-2022.pdf
+[^8]: CEOP Education (آژانس ملی جرائم بریتانیا). Online grooming. https://www.ceopeducation.co.uk/parents/articles/online-grooming/ و Kids Helpline (استرالیا). Understanding online grooming. https://kidshelpline.com.au/parents/issues/understanding-online-grooming
 [^9]: UK National Crime Agency. Sextortion. https://www.nationalcrimeagency.gov.uk/what-we-do/crime-threats/kidnap-and-extortion/sextortion
 [^10]: Child Mind Institute. What is sextortion? https://childmind.org/article/what-is-sextortion/
 
-[^11]: The Cyber Helpline. Dealing with online grooming (why not to block or delete straight away). https://thecyberhelpline.com/guides/online-grooming-usa
+[^11]: The Cyber Helpline. Dealing with online grooming (چرا نباید فوراً مسدود یا پاک کرد). https://thecyberhelpline.com/guides/online-grooming-usa
 
-[^12]: National Domestic Violence Hotline (US). Internet safety. https://www.thehotline.org/plan-for-safety/internet-safety/
+[^12]: National Domestic Violence Hotline (آمریکا). Internet safety. https://www.thehotline.org/plan-for-safety/internet-safety/

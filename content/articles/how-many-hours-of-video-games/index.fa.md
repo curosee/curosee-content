@@ -42,7 +42,7 @@ draft: false
 
 ## یک مسابقه، یک مرحله، دنیایی بی‌پایان
 
-ساعت برای بعضی بازی‌ها بهتر جواب می‌دهد تا بعضی دیگر. یک مسابقه یا یک رقابت سرعت خودش تمام می‌شود؛ یک بازی ساختنی یا یک دنیای باز هرگز تمام نمی‌شود، پس آنجا توقف باید از طرف شما بیاید. اینکه چطور محدودیت را به‌جای دقیقه با تعداد مسابقه و مرحله تعیین کنید، در [بازی ویدیویی کی مشکل می‌شود؟](/articles/when-gaming-becomes-a-problem) آمده است؛ آن مقاله نشانه‌ها را هم فهرست می‌کند، اگر خواب، مدرسه یا حال فرزندتان همین حالا آسیب دیده است. برای اینکه ببینید ساعت‌ها الان کجا می‌روند، [محاسبه‌گر زمان صفحه‌نمایش](/tools/screen-time) ما را امتحان کنید.
+ساعت برای بعضی بازی‌ها بهتر جواب می‌دهد تا بعضی دیگر. یک مسابقه یا یک رقابت سرعت خودش تمام می‌شود؛ یک بازی ساختنی یا یک دنیای باز هرگز تمام نمی‌شود، پس آنجا توقف باید از طرف شما بیاید. اینکه چطور محدودیت را به‌جای دقیقه با تعداد مسابقه و مرحله تعیین کنید، در [بازی ویدیویی کی مشکل می‌شود؟](/articles/when-gaming-becomes-a-problem) آمده است؛ آن مقاله نشانه‌ها را هم فهرست می‌کند، اگر خواب، مدرسه یا حال فرزندتان همین حالا آسیب دیده است. برای اینکه ببینید ساعت‌ها الان کجا می‌روند، [محاسبه‌گر زمان صفحه](/tools/screen-time) ما را امتحان کنید.
 
 ## این را آفلاین امتحان کنید
 
@@ -52,12 +52,12 @@ draft: false
 2. هر شب یک دور بازی کنید و امتیازها را بنویسید.
 3. آخر هفته، فینال را بازی کنید. برنده بازی هفتهٔ بعد را انتخاب می‌کند.
 
-[^1]: World Health Organization (2020). WHO guidelines on physical activity and sedentary behaviour. https://www.who.int/publications/i/item/9789240015128
-[^2]: Munzer T, et al.; American Academy of Pediatrics (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320; parent explainer: https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
-[^3]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). Enfants et écrans. À la recherche du temps perdu, pages 94-95. https://www.vie-publique.fr/files/rapport/pdf/293978.pdf
-[^4]: Government of Canada (2016). Canadian 24-Hour Movement Guidelines for Children and Youth, launched in June 2016. https://www.canada.ca/en/public-health/services/health-promotion/healthy-living/physical-activity/24-hour-movement-guidelines-children-youth.html; the 2-hour wording, quoted in: Public Health Agency of Canada (2025). Recreational screen time and mental health among Canadian children and youth. *Health Promotion and Chronic Disease Prevention in Canada*, 45(7/8). https://www.canada.ca/en/public-health/services/reports-publications/health-promotion-chronic-disease-prevention-canada-research-policy-practice/vol-45-no-7-8-2025/recreational-screen-time-mental-health-canadian-children-youth.html
-[^5]: Australian Government Department of Health (2019). Australian 24-Hour Movement Guidelines for Children and Young People (5 to 17 years). https://extranet.who.int/ncdccs/Data/AUS_B13_brochure-24hr-guidelines-5-17yrs.pdf
-[^6]: Folkhälsomyndigheten, Public Health Agency of Sweden (2024). Hjälp ditt barn på nätet. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/
-[^7]: Asociación Española de Pediatría (2025). Plan Digital Familiar. https://plandigitalfamiliar.aeped.es/
-[^8]: China Daily (2021). New curbs safeguard minors playing online games (18 September 2021), on the National Press and Publication Administration's notice of 30 August 2021. https://govt.chinadaily.com.cn/s/202109/18/WS61457a80498e6a12c1205db7/new-curbs-safeguard-minors-playing-online-games.html
-[^9]: Przybylski AK (2014). Electronic gaming and psychosocial adjustment. *Pediatrics*, 134(3), e716-e722. https://doi.org/10.1542/peds.2013-4021
+[^1]: World Health Organization (۲۰۲۰). WHO guidelines on physical activity and sedentary behaviour. https://www.who.int/publications/i/item/9789240015128
+[^2]: Munzer T, et al.; American Academy of Pediatrics (۲۰۲۶). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. توضیح برای والدین: https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
+[^3]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (۲۰۲۴). Enfants et écrans. À la recherche du temps perdu، صفحه‌های ۹۴ و ۹۵. https://www.vie-publique.fr/files/rapport/pdf/293978.pdf
+[^4]: Government of Canada (۲۰۱۶). Canadian 24-Hour Movement Guidelines for Children and Youth، منتشرشده در ژوئن ۲۰۱۶. https://www.canada.ca/en/public-health/services/health-promotion/healthy-living/physical-activity/24-hour-movement-guidelines-children-youth.html. عبارت مربوط به دو ساعت، نقل‌شده در: Public Health Agency of Canada (۲۰۲۵). Recreational screen time and mental health among Canadian children and youth. *Health Promotion and Chronic Disease Prevention in Canada*, 45(7/8). https://www.canada.ca/en/public-health/services/reports-publications/health-promotion-chronic-disease-prevention-canada-research-policy-practice/vol-45-no-7-8-2025/recreational-screen-time-mental-health-canadian-children-youth.html
+[^5]: Australian Government Department of Health (۲۰۱۹). Australian 24-Hour Movement Guidelines for Children and Young People (5 to 17 years). https://extranet.who.int/ncdccs/Data/AUS_B13_brochure-24hr-guidelines-5-17yrs.pdf
+[^6]: Folkhälsomyndigheten (سازمان بهداشت عمومی سوئد) (۲۰۲۴). Hjälp ditt barn på nätet. https://www.folkhalsomyndigheten.se/vara-amnesomraden/digitala-medier-och-halsa/hjalp-ditt-barn-pa-natet/
+[^7]: Asociación Española de Pediatría (۲۰۲۵). Plan Digital Familiar. https://plandigitalfamiliar.aeped.es/
+[^8]: China Daily (۲۰۲۱). New curbs safeguard minors playing online games (۱۸ سپتامبر ۲۰۲۱)، دربارهٔ اطلاعیهٔ ۳۰ اوت ۲۰۲۱ National Press and Publication Administration چین. https://govt.chinadaily.com.cn/s/202109/18/WS61457a80498e6a12c1205db7/new-curbs-safeguard-minors-playing-online-games.html
+[^9]: Przybylski AK (۲۰۱۴). Electronic gaming and psychosocial adjustment. *Pediatrics*, 134(3), e716-e722. https://doi.org/10.1542/peds.2013-4021

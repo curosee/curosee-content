@@ -80,6 +80,10 @@ Pass. "pregúntale por el rato que pasa deslizando en el móvil" applied; nothin
 
 - Optional notes applied: «زوال ادعایی» in the definition and «به واژهٔ «ادعایی» دقت کنید» both changed together, and «حاکی از آن است». The diff touches nothing else. None.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: «پودمان» → «ماژول»; Oxford definition (our translation) without quotation marks; footnote years in Persian digits.
+
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 Editor fr, follow-ups (2026-12-12), editor-fr-B: Oxford definition marked « (notre traduction) » (rule 7).
 
 Language fr, follow-ups (2026-12-12), language-fr-fB: pass
@@ -106,5 +110,5 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Oxford definition no
 | Translator es      | written                                     |                  | translator-es-4 | 2026-12-11 |
 | Language es        | pass                                        | da3b894137a34f63 | language-es-fB  | 2026-12-12 |
 | Translator fa      | written                                     |                  | translator-fa-3 | 2026-12-11 |
-| Language fa        | pass                                        | e0a614a488601fa1 | language-fa-3   | 2026-12-11 |
+| Language fa        | pass                                        | 8851ced7e25ebe58 | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass                                        | a5449cb84a9cafaf | advisor         | 2026-12-11 |

@@ -122,6 +122,10 @@ Editor es, follow-ups (2026-12-12), editor-es-A: footnotes 1, 2, 7: dates and "n
 
 Language es, follow-ups (2026-12-12), language-es-fA: pass.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote dates and "no date on page, read" in Persian.
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -136,5 +140,5 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass.
 | Translator es      | written |                  | translator-es-6   | 2026-12-11 |
 | Language es        | pass    | af1ef18825cc2bb5 | language-es-fA    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-5   | 2026-12-11 |
-| Language fa        | pass    | eb8f79c4fc298f5d | language-fa-5     | 2026-12-11 |
+| Language fa        | pass    | bcfbb022d0bcb128 | language-fa-fA    | 2026-12-12 |
 | Advisor            | pass    | 59a83ec153bafcde | advisor           | 2026-12-11 |

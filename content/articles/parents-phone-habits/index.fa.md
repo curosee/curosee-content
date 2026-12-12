@@ -92,20 +92,20 @@ legacy:
 3. این وقت را صرف یک میان‌وعده، گپ زدن یا دیدن چیزی کنید که فرزندتان می‌خواهد نشانتان بدهد.
 4. اگر جواب داد، آن را به ۳۰ دقیقه برسانید یا یک نوبت سبدِ دیگر هم سر شام اضافه کنید.
 
-[توافق‌نامهٔ خانوادگی خالی](/print/family-agreement-blank) ما را چاپ کنید و قول‌های والدین را هم در آن بنویسید. [راهنمای ما برای قواعد خانوادگیِ صفحه‌نمایش](/articles/family-screen-rules) می‌تواند در توافق بر سر بقیهٔ موارد کمک کند.
+[توافق‌نامه‌ی رسانه‌ای خانواده (خالی)](/print/family-agreement-blank) را چاپ کنید و قول‌های والدین را هم در آن بنویسید. [راهنمای ما برای قواعد خانوادگیِ صفحه‌نمایش](/articles/family-screen-rules) می‌تواند در توافق بر سر بقیهٔ موارد کمک کند.
 
 *این مقاله اطلاعات عمومی است و توصیهٔ پزشکی نیست. اگر نگران فرزندتان هستید، یا خودتان غمگین یا درمانده‌اید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.*
 
-[^1]: Toledo-Vargas M, Chong KH, Maddren CI, Howard SJ, Wakefield B, Okely AD (2025). Parental technology use in a child's presence and health and development in the early years: a systematic review and meta-analysis. *JAMA Pediatrics*, 179(7), 730-737. https://doi.org/10.1001/jamapediatrics.2025.0682
+[^1]: Toledo-Vargas M, Chong KH, Maddren CI, Howard SJ, Wakefield B, Okely AD (۲۰۲۵). Parental technology use in a child's presence and health and development in the early years: a systematic review and meta-analysis. *JAMA Pediatrics*, 179(7), 730-737. https://doi.org/10.1001/jamapediatrics.2025.0682
 
-[^2]: McDaniel BT, Radesky JS (2018). Technoference: parent distraction with technology and associations with child behavior problems. *Child Development*, 89(1), 100-109. https://doi.org/10.1111/cdev.12822
+[^2]: McDaniel BT, Radesky JS (۲۰۱۸). Technoference: parent distraction with technology and associations with child behavior problems. *Child Development*, 89(1), 100-109. https://doi.org/10.1111/cdev.12822
 
-[^3]: Xu H, Wen LM, Rissel C (2015). Associations of parental influences with physical activity and screen time among young children: a systematic review. *Journal of Obesity*, 2015, 546925. https://doi.org/10.1155/2015/546925
+[^3]: Xu H, Wen LM, Rissel C (۲۰۱۵). Associations of parental influences with physical activity and screen time among young children: a systematic review. *Journal of Obesity*, 2015, 546925. https://doi.org/10.1155/2015/546925
 
-[^4]: Brauchli V, Sticca F, Edelsbrunner P, von Wyl A, Lannen P (2024). Are screen media the new pacifiers? The role of parenting stress and parental attitudes for children's screen time in early childhood. *Computers in Human Behavior*, 152, 108057. https://doi.org/10.1016/j.chb.2023.108057
+[^4]: Brauchli V, Sticca F, Edelsbrunner P, von Wyl A, Lannen P (۲۰۲۴). Are screen media the new pacifiers? The role of parenting stress and parental attitudes for children's screen time in early childhood. *Computers in Human Behavior*, 152, 108057. https://doi.org/10.1016/j.chb.2023.108057
 
-[^5]: Hesketh KD, Hinkley T, Campbell KJ (2012). Children's physical activity and screen time: qualitative comparison of views of parents of infants and preschool children. *International Journal of Behavioral Nutrition and Physical Activity*, 9, 152. https://doi.org/10.1186/1479-5868-9-152
+[^5]: Hesketh KD, Hinkley T, Campbell KJ (۲۰۱۲). Children's physical activity and screen time: qualitative comparison of views of parents of infants and preschool children. *International Journal of Behavioral Nutrition and Physical Activity*, 9, 152. https://doi.org/10.1186/1479-5868-9-152
 
-[^6]: Munzer T, et al.; American Academy of Pediatrics (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. خلاصه برای والدین (به انگلیسی): https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
+[^6]: Munzer T, et al.; American Academy of Pediatrics (۲۰۲۶). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320. خلاصه برای والدین (به انگلیسی): https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 
-[^7]: Myruski S, Gulyayeva O, Birk S, Pérez-Edgar K, Buss KA, Dennis-Tiwary TA (2018). Digital disruption? Maternal mobile device use is related to infant social-emotional functioning. *Developmental Science*, 21(4), e12610. https://doi.org/10.1111/desc.12610
+[^7]: Myruski S, Gulyayeva O, Birk S, Pérez-Edgar K, Buss KA, Dennis-Tiwary TA (۲۰۱۸). Digital disruption? Maternal mobile device use is related to infant social-emotional functioning. *Developmental Science*, 21(4), e12610. https://doi.org/10.1111/desc.12610

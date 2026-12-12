@@ -164,6 +164,10 @@ Problems: None blocking. Optional:
 
 Checked the diff (86fe1fd): "ce soir de votre côté", as suggested. Nothing else changed; table labels, sourceHash, status, title and typography checked again. None. The "Temps accordés" alignment note for iphone-screen-time-for-kids stands for the advisor.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: blank agreement link text «توافق‌نامهٔ رسانه‌ای خانواده (خالی)»; footnotes: dates, the Google note and the Apple/Google help link labels in Persian (feature names kept). Blank agreement link text spelled as in messages/fa.json («توافق‌نامه‌ی رسانه‌ای خانواده (خالی)»).
+
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Accord familial sur les écrans (vierge) »; tool link text = « Plan médias familial ».
 
 Language fr, follow-ups (2026-12-12), language-fr-fB: pass
@@ -188,7 +192,7 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan fami
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
 | Language es        | pass    | 15e8d01769845d85 | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
-| Language fa        | pass    | b10a6fd4deeba56a | language-fa-5   | 2026-12-11 |
+| Language fa        | pass    | bc02e42785882461 | language-fa-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
 | Language fr        | pass    | 58cbe288a3237d88 | language-fr-fB  | 2026-12-12 |
 | Advisor            | pass    | 14ce88690d46ab4a | advisor         | 2026-12-11 |

@@ -121,6 +121,10 @@ Checked the diff (f2d3ad1): footnotes 2-6 are the round 1 lines; « sont assimi
 - Editor ar, follow-ups (2026-12-12), editor-ar-A: footnotes: dates, access notes and glosses in Arabic.
 - Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote years and dates in Persian.
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -135,5 +139,5 @@ Checked the diff (f2d3ad1): footnotes 2-6 are the round 1 lines; « sont assimi
 | Translator fr      | written |                  | translator-fr-9 | 2026-12-11 |
 | Language fr        | pass    | b119ae7f6e7a14b4 | language-fr-9   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-9 | 2026-12-11 |
-| Language fa        | pass    | ea83e5dcd05f206f | language-fa-9   | 2026-12-11 |
+| Language fa        | pass    | a6e9e24dc60430f4 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | 96efadb8239bca22 | advisor         | 2026-12-11 |

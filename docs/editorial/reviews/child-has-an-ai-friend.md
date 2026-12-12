@@ -143,6 +143,10 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le',
 
 Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnotes 1-6 dates, « sans date ; consulté le », « Sur » in French. Optional: footnote 1 « UNICEF Amérique latine et Caraïbes » is UNICEF's own French name and matches explain-ai-to-a-child; « UNICEF Latin America and the Caribbean » would also be fine under the publisher-name rule.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote years and dates in Persian.
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -158,5 +162,5 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnotes 1-6 dates,
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |
 | Language es        | pass    | 7772a9a73a01a883 | language-es-9   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
-| Language fa        | pass    | e52e5fd5bb02b439 | language-fa-8   | 2026-12-11 |
+| Language fa        | pass    | 4a93b2576b58d292 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | e9b028372cf046db | advisor         | 2026-12-11 |

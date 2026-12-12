@@ -38,7 +38,7 @@ draft: false
 | **اسم‌فامیل شفاهی** | ۸ سال به بالا، ۳ نفر یا بیشتر، ۱۰ دقیقه | یک حرف انتخاب کنید. هر نفر پنج ثانیه وقت دارد یک اسم، یک شهر و یک میوه با آن حرف بگوید |
 | **مشاعره** | ۹ سال به بالا، ۲ نفر یا بیشتر، ۱۵ دقیقه | بیت شما با حرف آخر بیت قبلی شروع می‌شود.[^3] بچه‌ها می‌توانند با ترانه جواب بدهند |
 
-اگر باز هم بازی خواستید، [کارت‌های «همه با هم»](/printables/activity-cards-together) ما را چاپ و قیچی کنید.
+اگر باز هم بازی خواستید، [کارت‌های فعالیت بدون صفحه‌نمایش: همه با هم](/printables/activity-cards-together) را چاپ و قیچی کنید.
 
 اگر در خانهٔ شما حافظ می‌خوانند، بگذارید کوچک‌ترین نفر کتاب را باز کند و بزرگ‌ترین نفر بخواند. بعد از همه بپرسید: «شما کدام بیت را برای خودتان برمی‌دارید؟»
 
@@ -79,6 +79,6 @@ draft: false
 
 [^5]: فرارو (۱۳۹۶). بازی با تخم مرغ! https://fararu.com/fa/news/342804/%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%AA%D8%AE%D9%85-%D9%85%D8%B1%D8%BA
 
-[^6]: Duke MP, Lazarus A, Fivush R (2008). Knowledge of family history as a clinically useful index of psychological well-being and prognosis: A brief report. *Psychotherapy*, 45(2), 268-272. https://doi.org/10.1037/0033-3204.45.2.268
+[^6]: Duke MP, Lazarus A, Fivush R (۲۰۰۸). Knowledge of family history as a clinically useful index of psychological well-being and prognosis: A brief report. *Psychotherapy*, 45(2), 268-272. https://doi.org/10.1037/0033-3204.45.2.268
 
 [^7]: مرکز مسمومیت سوئیس (Tox Info Suisse، ۲۰۲۳). BBQ with charcoal: Never indoors! (کباب‌پز زغالی: هرگز در فضای بسته!). https://www.toxinfo.ch/gefahr_kohlenmonoxid_beim_grillieren_in_innenraumen_en

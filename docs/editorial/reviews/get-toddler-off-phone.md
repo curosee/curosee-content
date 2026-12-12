@@ -117,6 +117,10 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: UK panel's two quoted phrases n
 
 Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link text « Cartes d'activités hors écran : 0 à 2 ans » matches; the UK panel's "strongly influences" and "very unlikely to be harmful" now reported speech, same meaning and attribution.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژول»; link text = title «کارت‌های فعالیت بدون صفحه‌نمایش: سن ۰ تا ۲»; UK group's words now reported speech; footnote years and dates in Persian, page in Persian.
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -132,5 +136,5 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link text « Cartes 
 | Translator fr      | written                                     |                  | translator-fr-3 | 2026-12-11 |
 | Language fr        | pass                                        | ecd71346cd330f65 | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written                                     |                  | translator-fa-2 | 2026-12-11 |
-| Language fa        | pass                                        | 1e50f58d73691080 | language-fa-2   | 2026-12-11 |
+| Language fa        | pass                                        | 945ef9fef5ef90bd | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass                                        | bb44f3eedf411b15 | advisor         | 2026-12-11 |

@@ -96,6 +96,10 @@ Problems:
 
 Checked the diff: "**Votre enfant a écrit des messages blessants dans une conversation de groupe :** des excuses, et quelques jours à relire ses messages ensemble avant de les envoyer.", as written: the child is now clearly the one who was unkind. Nothing else changed; help wording, sourceHash, status, title and typography checked again. None.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: «پودمان» → «ماژول»; UNICEF advice as reported speech (our translation); footnotes: dates and 'with' in Persian.
+
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 Editor fr, follow-ups (2026-12-12), editor-fr-B: UNICEF advice now reported speech (rule 7).
 
 Language fr, follow-ups (2026-12-12), language-fr-fB: pass
@@ -123,7 +127,7 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. UNICEF advice now re
 | Translator es      | written |                  | translator-es-6 | 2026-12-11 |
 | Language es        | pass    | 65b611d1bdcd5307 | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
-| Language fa        | pass    | 42caea79fa378b6d | language-fa-5   | 2026-12-11 |
+| Language fa        | pass    | c2af668f8a1c990e | language-fa-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
 | Language fr        | pass    | 239cb04b22283e03 | language-fr-fB  | 2026-12-12 |
 | Advisor            | pass    | 8d37e28b63b2c5f8 | advisor         | 2026-12-11 |

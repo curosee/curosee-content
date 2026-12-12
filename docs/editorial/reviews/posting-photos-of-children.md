@@ -128,6 +128,10 @@ Checked against origin/main (sourceHash b1adb31c5276f582 is the main source hash
 
 - None. [^2] fixed as written: «_F1000Research_، 14:448 (نسخهٔ ۲).», and the optional «(۲۰۲۵)» applied (624c95b); URL and title unchanged, nothing else changed. Printable link text «توافق‌نامهٔ رسانه‌ای خانواده» in the sentence is fine under the coordinator ruling (blank printable: «توافق‌نامهٔ رسانه‌ای خانواده (خالی)»). sourceHash b1adb31c5276f582 unchanged.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: blank agreement link text matches its fa printable title. Blank agreement link text spelled as in messages/fa.json («توافق‌نامه‌ی رسانه‌ای خانواده (خالی)»).
+
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Accord familial sur les écrans (vierge) »; footnote dates, 'consulté le' and glosses in French.
 
 Language fr, follow-ups (2026-12-12), language-fr-fB: pass
@@ -155,5 +159,5 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. CNIL now reported sp
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
 | Language fr        | pass    | e86605caf898b16a | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
-| Language fa        | pass    | 63456c8f28880664 | language-fa-8   | 2026-12-11 |
+| Language fa        | pass    | 992822f5c9a2eee5 | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | 5cac05f06a862b4e | advisor         | 2026-12-11 |

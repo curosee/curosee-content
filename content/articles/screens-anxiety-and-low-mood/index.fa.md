@@ -99,7 +99,7 @@ legacy:
 
 اگر گفت کسی به او آسیب می‌زند یا تهدیدش می‌کند، بگویید تقصیر او نیست. فرزندتان را از آن شخص دور نگه دارید، اما با آن شخص روبه‌رو نشوید، حتی اگر او را می‌شناسید، و چیزی را پاک نکنید.[^8] همان روز از یک نهاد حمایت از کودکان، پزشک، خط کمک یا پلیس کمک بگیرید و از جایی شروع کنید که برای فرزندتان امن‌تر است.
 
-اگر یکی از اعضای خانواده با صفحه‌نمایش مشکل دارد و نمی‌دانید چطور کمکش کنید، دورهٔ ما [کسی که دوستش دارم در صفحه‌نمایش گم شده](/courses/someone-i-love-lost-in-screens) حمایتی گام‌به‌گام ارائه می‌دهد.
+اگر یکی از اعضای خانواده با صفحه‌نمایش مشکل دارد و نمی‌دانید چطور کمکش کنید، دورهٔ ما [کسی که دوستش دارم در میان صفحه‌نمایش‌ها گم شده](/courses/someone-i-love-lost-in-screens) حمایتی گام‌به‌گام ارائه می‌دهد.
 
 ## چه زمانی کمک بگیریم
 
@@ -131,12 +131,12 @@ legacy:
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: Vasconcellos RP, Sanders T, Lonsdale C, Parker P, et al. (2025). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
-[^2]: Eirich R, McArthur BA, Anhorn C, McGuinness C, Christakis DA, Madigan S (2022). Association of Screen Time With Internalizing and Externalizing Behavior Problems in Children 12 Years or Younger: A Systematic Review and Meta-analysis. *JAMA Psychiatry*, 79(5), 393-405. https://doi.org/10.1001/jamapsychiatry.2022.0155
-[^3]: Orben A, Przybylski AK (2019). The association between adolescent well-being and digital technology use. *Nature Human Behaviour*, 3(2), 173-182. https://doi.org/10.1038/s41562-018-0506-1
-[^4]: National Academies of Sciences, Engineering, and Medicine (2024). *Social Media and Adolescent Health*. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396
-[^5]: Dazzi T, Gribble R, Wessely S, Fear NT (2014). Does asking about suicide and related behaviours induce suicidal ideation? What is the evidence? *Psychological Medicine*, 44(16), 3361-3363. https://doi.org/10.1017/S0033291714001299
-[^6]: National Institute of Mental Health (US). Warning Signs of Suicide. https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide
-[^7]: MyHealth.Alberta.ca (Government of Alberta, Canada). Talking About Suicide to Someone You're Worried About. https://myhealth.alberta.ca/Health/pages/conditions.aspx?hwid=acl8543&lang=en
-[^8]: Kids Helpline (Australia). Responding to disclosures of child abuse. https://kidshelpline.com.au/parents/issues/responding-disclosures-child-abuse
-[^9]: National Health Service (UK). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ and Poisoning. https://www.nhs.uk/conditions/poisoning/
+[^1]: Vasconcellos RP, Sanders T, Lonsdale C, Parker P, et al. (۲۰۲۵). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
+[^2]: Eirich R, McArthur BA, Anhorn C, McGuinness C, Christakis DA, Madigan S (۲۰۲۲). Association of Screen Time With Internalizing and Externalizing Behavior Problems in Children 12 Years or Younger: A Systematic Review and Meta-analysis. *JAMA Psychiatry*, 79(5), 393-405. https://doi.org/10.1001/jamapsychiatry.2022.0155
+[^3]: Orben A, Przybylski AK (۲۰۱۹). The association between adolescent well-being and digital technology use. *Nature Human Behaviour*, 3(2), 173-182. https://doi.org/10.1038/s41562-018-0506-1
+[^4]: National Academies of Sciences, Engineering, and Medicine (۲۰۲۴). *Social Media and Adolescent Health*. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396
+[^5]: Dazzi T, Gribble R, Wessely S, Fear NT (۲۰۱۴). Does asking about suicide and related behaviours induce suicidal ideation? What is the evidence? *Psychological Medicine*, 44(16), 3361-3363. https://doi.org/10.1017/S0033291714001299
+[^6]: National Institute of Mental Health (آمریکا). Warning Signs of Suicide. https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide
+[^7]: MyHealth.Alberta.ca (دولت آلبرتا، کانادا). Talking About Suicide to Someone You're Worried About. https://myhealth.alberta.ca/Health/pages/conditions.aspx?hwid=acl8543&lang=en
+[^8]: Kids Helpline (استرالیا). Responding to disclosures of child abuse. https://kidshelpline.com.au/parents/issues/responding-disclosures-child-abuse
+[^9]: National Health Service (بریتانیا). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ و Poisoning. https://www.nhs.uk/conditions/poisoning/

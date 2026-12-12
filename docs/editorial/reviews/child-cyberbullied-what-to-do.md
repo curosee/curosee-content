@@ -27,6 +27,8 @@ Editor es, follow-ups (2026-12-12), editor-es-A: footnotes 2, 7, 8, 11, 12: date
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French (dates, 'à propos de', 'et', Australie, États-Unis, footnote 11 gloss).
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote years and dates in Persian; English notes and glosses (about, and, UK National Crime Agency, Australia, US, why not to block) in Persian.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |

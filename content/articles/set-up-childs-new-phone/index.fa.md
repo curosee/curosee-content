@@ -38,7 +38,7 @@ draft: false
 4. **تماس‌ها و پیام‌ها.** خانواده، دوستان، مدرسه، یک بزرگسال مورد اعتماد که با شما زندگی نمی‌کند و یک خط کمک رایگان برای کودکان را اضافه کنید ([Find A Helpline](https://findahelpline.com) این خط‌ها را به تفکیک کشور فهرست کرده است). وگرنه این تنظیمات ممکن است جلوی همان تماس را بگیرند. این تنظیمات به WhatsApp، Snapchat یا بازی‌ها نمی‌رسند. آنجا بیشترین کمک همان قول قدم ۱ است.
 5. **تماس‌گیرندگان ناشناس.** می‌توانند به پیغام‌گیر بروند و شما با هم آن را گوش کنید.
 6. **محدودیت برنامه‌ها.** آن‌ها را همراه فرزندتان انتخاب کنید.
-7. **توافق‌نامه.** [توافق‌نامهٔ خانوادگی خالی](/print/family-agreement-blank) ما از قبل می‌گوید گوشی‌ها بیرون از اتاق خواب شارژ می‌شوند و هیچ‌کس به خاطر گفتن به دردسر نمی‌افتد. بزرگ‌ترها هم امضا می‌کنند. برای قانون‌های بیشتر، [ابزار برنامهٔ رسانه‌ای خانواده](/tools/media-plan) را امتحان کنید.
+7. **توافق‌نامه.** [توافق‌نامه‌ی رسانه‌ای خانواده (خالی)](/print/family-agreement-blank) ما از قبل می‌گوید گوشی‌ها بیرون از اتاق خواب شارژ می‌شوند و هیچ‌کس به خاطر گفتن به دردسر نمی‌افتد. بزرگ‌ترها هم امضا می‌کنند. برای قانون‌های بیشتر، [ابزار برنامهٔ رسانه‌ای خانواده](/tools/media-plan) را امتحان کنید.
 8. **شارژ.** گوشی را با هم تا جای خوابش ببرید.
 
 ## کجا را بزنید
@@ -77,10 +77,10 @@ draft: false
 2. هر شماره را به یک آهنگ تبدیل کنید، یا مثل طبل با کف دست ضربش را بگیرید.
 3. کاغذ را پنهان کنید. سر صبحانه از هم بپرسید، بزرگ‌ترها هم. به نظرمان بچه‌ها برنده می‌شوند.
 
-[^1]: Carter B, Rees P, Hale L, Bhattacharjee D, Paradkar MS (2016). Association between portable screen-based media device access or use and sleep outcomes. *JAMA Pediatrics*, 170(12), 1202-1208. https://pubmed.ncbi.nlm.nih.gov/27802500/
-[^2]: Apple (14 September 2026). Apple's new child safety features now available. https://www.apple.com/newsroom/2026/09/apples-new-child-safety-features-now-available/
-[^3]: Apple (26 October 2026). Region-specific rules for managing an Apple Account. https://support.apple.com/125666. Google, ages and the 15 minutes: https://support.google.com/accounts/answer/1350409 and https://support.google.com/families/answer/7103338
-[^4]: CNIL (2021). Recommandation 5 : promouvoir des outils de contrôle parental respectueux de la vie privée et de l'intérêt de l'enfant. https://cnil.fr/fr/recommandation-5-promouvoir-des-outils-de-controle-parental-respectueux-de-la-vie-privee-et-de
-[^5]: Apple Support: [create a Child Account](https://support.apple.com/102617), [Ask to Buy](https://support.apple.com/105055), [schedule, allowances and websites](https://support.apple.com/105121), [location](https://support.apple.com/en-gw/105107), [allowed contacts](https://support.apple.com/149088), [unknown callers](https://support.apple.com/en-us/111106).
-[^6]: Google Help: [devices, app limits](https://support.google.com/families/answer/7101025), [create a child's account](https://support.google.com/families/answer/7103338), [approvals](https://support.google.com/families/answer/7039872), [Downtime](https://support.google.com/families/answer/15938652), [websites](https://support.google.com/families/answer/7087030), [location](https://support.google.com/families/answer/7103413), [contacts](https://support.google.com/families/answer/15843584).
+[^1]: Carter B, Rees P, Hale L, Bhattacharjee D, Paradkar MS (۲۰۱۶). Association between portable screen-based media device access or use and sleep outcomes. *JAMA Pediatrics*, 170(12), 1202-1208. https://pubmed.ncbi.nlm.nih.gov/27802500/
+[^2]: Apple (۱۴ سپتامبر ۲۰۲۶). Apple's new child safety features now available. https://www.apple.com/newsroom/2026/09/apples-new-child-safety-features-now-available/
+[^3]: Apple (۲۶ اکتبر ۲۰۲۶). Region-specific rules for managing an Apple Account. https://support.apple.com/125666. Google، سن‌ها و آن ۱۵ دقیقه: https://support.google.com/accounts/answer/1350409 و https://support.google.com/families/answer/7103338
+[^4]: CNIL (۲۰۲۱). Recommandation 5 : promouvoir des outils de contrôle parental respectueux de la vie privée et de l'intérêt de l'enfant. https://cnil.fr/fr/recommandation-5-promouvoir-des-outils-de-controle-parental-respectueux-de-la-vie-privee-et-de
+[^5]: Apple Support: [ساختن Child Account](https://support.apple.com/102617)، [Ask to Buy](https://support.apple.com/105055)، [زمان‌بندی، سهمیه‌ها و وب‌سایت‌ها](https://support.apple.com/105121)، [موقعیت مکانی](https://support.apple.com/en-gw/105107)، [مخاطبان مجاز](https://support.apple.com/149088)، [تماس‌گیرندگان ناشناس](https://support.apple.com/en-us/111106).
+[^6]: Google Help: [دستگاه‌ها و محدودیت برنامه‌ها](https://support.google.com/families/answer/7101025)، [ساختن حساب کودک](https://support.google.com/families/answer/7103338)، [تأییدها](https://support.google.com/families/answer/7039872)، [Downtime](https://support.google.com/families/answer/15938652)، [وب‌سایت‌ها](https://support.google.com/families/answer/7087030)، [موقعیت مکانی](https://support.google.com/families/answer/7103413)، [مخاطبان](https://support.google.com/families/answer/15843584).
 [^7]: Google. Add & manage supervision on a current Google Account. https://support.google.com/families/answer/9055704

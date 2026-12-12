@@ -29,13 +29,13 @@ draft: false
 | **Roblox Select**، ۹ تا ۱۵ سال | تا ردهٔ Moderate (متوسط) | بعد از بررسی سن، قدم‌به‌قدم باز می‌شود. اگر سن فقط تایپ شده باشد، خاموش است | همان موارد |
 | **Roblox**، ۱۶ سال به بالا | همه به‌جز Restricted (محدود، ۱۸+) | روشن، بعد از بررسی سن | از ۱۶ تا ۱۸ سالگی، هشدارهای خرج کردن و دیدن زمان صفحه‌نمایش و دوستان |
 
-این‌ها توضیح‌های خودِ Roblox است، و به گفتهٔ خودش سن‌ها و تنظیمات «ممکن است بسته به منطقه فرق کند» (صفحه‌ها در ۱۱ دسامبر ۲۰۲۶ بررسی شدند).[^2][^3] به گفتهٔ Roblox، در هر سنی هیچ‌کس بدون گذراندن بررسی سن، با تخمین سن از روی چهره یا با کارت شناسایی، نمی‌تواند گفت‌وگو کند.[^3] نام حساب‌ها و رده‌ها را به انگلیسی آورده‌ایم، همان‌طور که در اپ دیده می‌شوند.
+این‌ها توضیح‌های خودِ Roblox است، و به گفتهٔ خودش سن‌ها و تنظیمات ممکن است بسته به منطقه فرق کند (صفحه‌ها در ۱۱ دسامبر ۲۰۲۶ بررسی شدند).[^2][^3] به گفتهٔ Roblox، در هر سنی هیچ‌کس بدون گذراندن بررسی سن، با تخمین سن از روی چهره یا با کارت شناسایی، نمی‌تواند گفت‌وگو کند.[^3] نام حساب‌ها و رده‌ها را به انگلیسی آورده‌ایم، همان‌طور که در اپ دیده می‌شوند.
 
 ## وصل کردن حساب شما، در ۵ تا ۸ و ۹ تا ۱۲ سالگی
 
 **از ۵ تا ۸ سالگی.** فرزندتان Settings و بعد Parental Controls را باز می‌کند و ایمیل شما را اضافه می‌کند. شما روی پیوند می‌زنید، حساب خودتان را می‌سازید و سنتان را با کارت شناسایی یا کارت بانکی ثابت می‌کنید.[^4] گفت‌وگو را خاموش بگذارید. برای خرج ماهانه سقف بگذارید. بعد سه بازی اول را کنار فرزندتان بازی کنید.
 
-**از ۹ تا ۱۲ سالگی.** حساب خودتان را به همان شکل وصل کنید. گفت‌وگو را فقط با Trusted Friends (دوستان مورد اعتماد) مجاز کنید: منظور Roblox کسانی است که فرزندتان بیرون از بازی می‌شناسد، و به نظر ما بهتر است کسانی باشند که شما هم دیده‌اید.[^3] سقف خرج را نگه دارید. اینکه Roblox کی و کجا بازی شود را در یک [برنامهٔ رسانه‌ای خانواده](/tools/media-plan) توافق کنید، و با [ابزار پیشنهاد محتوا](/tools/content-recommender) بازی‌های دیگری برای این سن پیدا کنید.
+**از ۹ تا ۱۲ سالگی.** حساب خودتان را به همان شکل وصل کنید. گفت‌وگو را فقط با Trusted Friends (دوستان مورد اعتماد) مجاز کنید: منظور Roblox کسانی است که فرزندتان بیرون از بازی می‌شناسد، و به نظر ما بهتر است کسانی باشند که شما هم دیده‌اید.[^3] سقف خرج را نگه دارید. اینکه Roblox کی و کجا بازی شود را در یک [برنامهٔ رسانه‌ای خانواده](/tools/media-plan) توافق کنید، و با ابزار [برنامه، بازی و سریال مناسب سن](/tools/content-recommender) بازی‌های دیگری برای این سن پیدا کنید.
 
 اگر به ممنوع کردنش فکر می‌کنید، مقالهٔ [بازی ویدیویی کی مشکل می‌شود؟](/articles/when-gaming-becomes-a-problem) کمکتان می‌کند آن را بسنجید.
 
@@ -68,8 +68,8 @@ draft: false
 
 این مقاله اطلاعات عمومی است و توصیهٔ پزشکی یا حقوقی نیست. اگر نگران فرزندتان هستید، با پزشک، مدرسه یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: PEGI (2022). PEGI changes rating advice for Roblox (30 September 2022). https://pegi.info/index.php/cs/node/76
-[^2]: Roblox (2026). Age-based Roblox Kids and Select accounts now globally available (16 June 2026). https://about.roblox.com/newsroom/2026/06/age-based-roblox-kids-and-select-accounts-now-globally-available
-[^3]: Roblox (2026). What families should know about Roblox Kids and Select (20 May 2026). https://about.roblox.com/newsroom/2026/05/what-families-should-know-roblox-kids-select
-[^4]: Roblox. Parental controls (page read on 11 December 2026). https://about.roblox.com/parental-controls
-[^5]: Oklahoma Office of the Attorney General (2026). Drummond files lawsuit against Roblox for endangering children and deceiving parents (14 May 2026). https://oklahoma.gov/oag/news/newsroom/2026/may/drummond-files-lawsuit-against-roblox-for-endangering-children-and-deceiving-parents.html
+[^1]: PEGI (۲۰۲۲). PEGI changes rating advice for Roblox (۳۰ سپتامبر ۲۰۲۲). https://pegi.info/index.php/cs/node/76
+[^2]: Roblox (۲۰۲۶). Age-based Roblox Kids and Select accounts now globally available (۱۶ ژوئن ۲۰۲۶). https://about.roblox.com/newsroom/2026/06/age-based-roblox-kids-and-select-accounts-now-globally-available
+[^3]: Roblox (۲۰۲۶). What families should know about Roblox Kids and Select (۲۰ مهٔ ۲۰۲۶). https://about.roblox.com/newsroom/2026/05/what-families-should-know-roblox-kids-select
+[^4]: Roblox. Parental controls (خوانده‌شده در ۱۱ دسامبر ۲۰۲۶). https://about.roblox.com/parental-controls
+[^5]: Oklahoma Office of the Attorney General (۲۰۲۶). Drummond files lawsuit against Roblox for endangering children and deceiving parents (۱۴ مهٔ ۲۰۲۶). https://oklahoma.gov/oag/news/newsroom/2026/may/drummond-files-lawsuit-against-roblox-for-endangering-children-and-deceiving-parents.html

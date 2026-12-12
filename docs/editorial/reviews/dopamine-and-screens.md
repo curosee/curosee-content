@@ -116,6 +116,10 @@ Editor es, follow-ups (2026-12-12), editor-es-A: course link text "¿Por qué mi
 
 Language es, follow-ups (2026-12-12), language-es-fA: pass.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژول»; footnote years and dates in Persian ("updated" note in Persian).
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -130,5 +134,5 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass.
 | Translator ar      | written |                  | translator-ar-4   | 2026-12-11 |
 | Language ar        | pass    | 6392e5cc8ea93a97 | language-ar-fA    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-3   | 2026-12-11 |
-| Language fa        | pass    | c8e81f444404a94b | language-fa-3     | 2026-12-11 |
+| Language fa        | pass    | 933fc98626f24184 | language-fa-fA    | 2026-12-12 |
 | Advisor            | pass    | 6fa2bbc9482037ba | advisor           | 2026-12-11 |

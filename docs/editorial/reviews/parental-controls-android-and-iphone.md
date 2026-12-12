@@ -120,6 +120,10 @@ Editor es, follow-ups (2026-12-12), editor-es-A: translated Apple quote as repor
 
 Language es, follow-ups (2026-12-12), language-es-fA: pass. Apple sentence in reported speech keeps meaning and attribution. "Aprobar en" verified on Apple's es-es page (the button reads “Aprobar en [dispositivo]”).
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: Apple's words (یا مستقیماً روی دستگاه فرزندتان) now reported speech; footnote dates in Persian.
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -132,7 +136,7 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass. Apple sentence in re
 | Translator ar      | written |                  | translator-ar-6   | 2026-12-11 |
 | Language ar        | pass    | cd9ae68cda117627 | language-ar-fA    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-5   | 2026-12-11 |
-| Language fa        | pass    | 9ed8553c79725b17 | language-fa-5     | 2026-12-11 |
+| Language fa        | pass    | 3aceb2ba343647ad | language-fa-fA    | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-6   | 2026-12-11 |
 | Language fr        | pass    | 956118f540ca1b37 | language-fr-6     | 2026-12-11 |
 | Advisor            | pass    | 534bdd0001edacbf | advisor           | 2026-12-11 |

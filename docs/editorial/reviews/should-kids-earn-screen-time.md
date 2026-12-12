@@ -94,6 +94,12 @@ Checked the diff (94a047f): title "Faut-il payer les tâches ménagères en temp
 
 - Fixed: the course link now reads "[خانواده‌های هوشمند در استفاده از صفحه‌نمایش](/courses/screen-smart-families)". The diff touches nothing else. None.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: «پودمان» → «ماژول» for the course module; footnote years in Persian digits.
+
+Language fa, follow-ups (2026-12-12), language-fa-fB: fail. The study's words are still a translated quote: «کودکانِ والدینی که از صفحه‌نمایش «به‌عنوان پاداش یا تنبیه» استفاده می‌کردند». Write: «کودکانِ والدینی که از صفحه‌نمایش به‌عنوان پاداش یا تنبیه استفاده می‌کردند» (no quotation marks). Rest of the diff (ماژول, footnote years) right.
+
+Language fa, follow-ups round 2 (2026-12-12), language-fa-fB: pass. The study phrase is now unquoted («از صفحه‌نمایش به‌عنوان پاداش یا تنبیه استفاده می‌کردند»), as written; nothing else changed.
+
 Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Tableau d'autocollants : 14 jours »; study wording now reported speech (rule 7).
 
 Language fr, follow-ups (2026-12-12), language-fr-fB: pass
@@ -116,5 +122,5 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. "como premio o casti
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
 | Language fr        | pass    | a0d93024905c937a | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
-| Language fa        | pass    | e731e98b19a04291 | language-fa-1   | 2026-12-11 |
+| Language fa        | pass    | 9f4e38cfb1bbcf03 | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | eec619d802525301 | advisor         | 2026-12-11 |

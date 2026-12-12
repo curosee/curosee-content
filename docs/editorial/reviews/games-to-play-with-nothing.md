@@ -124,6 +124,10 @@ The three wordings are in exactly as given (c266ec9): «cortinas y persianas con
 
 - None. The required fix is in, word for word: «اگر کودکی پیدا نشد، هر جایی را که آب دارد و هر ماشینی را که نزدیک است، صندوق عقبش را هم، بگردید.» The optional cut of «برای بازی در خانه بدون وسایل» from the first paragraph is fine: the fa main_query «بازی در خانه بدون وسایل» (plan.csv) is still in the title, word for word, which is where the Translator step 3 asks for it (title or first paragraph). Nothing else changed (0bafe8f); sourceHash 564398cc13b1ecfc.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = title «کارت‌های فعالیت بدون صفحه‌نمایش: همه با هم».
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 Editor fr, follow-ups (2026-12-12), editor-fr-A: deck link text = « Cartes d'activités hors écran : tous ensemble ».
 
 Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link text « Cartes d'activités hors écran : tous ensemble » matches messages/fr.json.
@@ -146,5 +150,5 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass.
 | Translator es      | written |                  | translator-es-11 | 2026-12-11 |
 | Language es        | pass    | b4f3f9e1658e4932 | language-es-fA   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
-| Language fa        | pass    | e3196c1e84ef7f6f | language-fa-12   | 2026-12-11 |
+| Language fa        | pass    | 1ab9b83f0c036834 | language-fa-fA   | 2026-12-12 |
 | Advisor            | pass    | 59f2130b87cb9693 | advisor          | 2026-12-11 |

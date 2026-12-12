@@ -136,6 +136,10 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: main query « mon fils a vu une
 
 Language fr, follow-ups (2026-12-12), language-fr-fA: pass. First paragraph: « Mon fils a vu une photo inappropriée : la phrase vous traverse l'esprit, et le rouge vous monte au visage. » carries the main query naturally as the parent's thought, so it no longer states what the child saw (the round 1 objection); the rest of the paragraph is unchanged. Footnotes 1-5: « consulté le », dates and « (gouvernement français) » in French, titles untouched.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: footnote years and dates in Persian.
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -151,5 +155,5 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. First paragraph: « 
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
 | Language fr        | pass    | f2615e56b81d2383 | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-7 | 2026-12-11 |
-| Language fa        | pass    | 370f4d2af35c5e17 | language-fa-7   | 2026-12-11 |
+| Language fa        | pass    | f5d9db8c71f8fac8 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | b063d062a15b3757 | advisor         | 2026-12-11 |

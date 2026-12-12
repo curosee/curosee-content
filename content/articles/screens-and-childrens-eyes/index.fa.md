@@ -65,7 +65,7 @@ legacy:
 
 ## در خانه چه کار کنیم؟
 
-- **اول وقت فضای باز را بگذارید** و بعد صفحه‌نمایش را دور آن بچینید. [ابزار برنامهٔ رسانه‌ای](/tools/media-plan) می‌تواند کمک کند.
+- **اول وقت فضای باز را بگذارید** و بعد صفحه‌نمایش را دور آن بچینید. [ابزار برنامهٔ رسانه‌ای خانواده](/tools/media-plan) می‌تواند کمک کند.
 - **به کارهایی که چشم از نزدیک انجام می‌دهد استراحت بدهید،** چه کتاب و تکالیف، چه صفحه‌نمایش.
 - **وقت معاینهٔ چشم بگیرید.** بپرسید در محل زندگی شما کودکان هر چند وقت معاینه می‌شوند. معاینهٔ منظم حتی بدون نشانه هم مهم است.
 - **اگر فرزندتان عینک دارد، بگذارید بزند.** عینک بینایی را بدتر نمی‌کند.[^3]
@@ -98,17 +98,17 @@ legacy:
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران چشم فرزندتان هستید، با پزشک یا متخصص چشم صحبت کنید.
 
-[^1]: National Health Service (UK). Short-sightedness (myopia). https://www.nhs.uk/conditions/short-sightedness/
-[^2]: Ha A, Lee YJ, Lee M, Shim SR, Kim YK (2025). Digital Screen Time and Myopia: A Systematic Review and Dose-Response Meta-Analysis. *JAMA Network Open*, 8(2), e2460026. https://doi.org/10.1001/jamanetworkopen.2024.60026
+[^1]: National Health Service (بریتانیا). Short-sightedness (myopia). https://www.nhs.uk/conditions/short-sightedness/
+[^2]: Ha A, Lee YJ, Lee M, Shim SR, Kim YK (۲۰۲۵). Digital Screen Time and Myopia: A Systematic Review and Dose-Response Meta-Analysis. *JAMA Network Open*, 8(2), e2460026. https://doi.org/10.1001/jamanetworkopen.2024.60026
 [^3]: World Health Organization. Science in 5, episode 108: How can you protect your child's vision? https://www.who.int/activities/raising-awareness-on-eye-care/science-in-5/episode--108---how-can-you-protect-your-child-s-vision
-[^4]: He M, Xiang F, Zeng Y, et al. (2015). Effect of Time Spent Outdoors at School on the Development of Myopia Among Children in China: A Randomized Clinical Trial. *JAMA*, 314(11), 1142-1148. https://doi.org/10.1001/jama.2015.10803
-[^5]: Kido A, Miyake M, Watanabe N (2024). Interventions to increase time spent outdoors for preventing incidence and progression of myopia in children. *Cochrane Database of Systematic Reviews*, CD013549. https://doi.org/10.1002/14651858.CD013549.pub2
-[^6]: Association of Optometrists (UK). Screen time for kids: facts for parents. https://www.aop.org.uk/advice-and-support/for-patients/childrens-eye-health/screen-time-for-kids-facts-for-parents
-[^7]: Johnson S, Rosenfield M (2023). 20-20-20 Rule: Are These Numbers Justified? *Optometry and Vision Science*, 100(1), 52-56. https://doi.org/10.1097/OPX.0000000000001971
-[^8]: Talens-Estarelles C, Cerviño A, García-Lázaro S, et al. (2023). The effects of breaks on digital eye strain, dry eye and binocular vision: Testing the 20-20-20 rule. *Contact Lens and Anterior Eye*, 46(2), 101744. https://doi.org/10.1016/j.clae.2022.101744
-[^9]: Singh S, Keller PR, Busija L, et al. (2023). Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults. *Cochrane Database of Systematic Reviews*, CD013244. https://doi.org/10.1002/14651858.CD013244.pub2
-[^10]: National Health Service (UK). Symptoms of retinoblastoma. https://www.nhs.uk/conditions/retinoblastoma/symptoms/
-[^11]: National Health Service (UK). Double vision. https://www.nhs.uk/conditions/double-vision/
-[^12]: National Health Service (UK). Eye tests in children. https://www.nhs.uk/tests-and-treatments/eye-tests-in-children/
-[^13]: National Health Service (UK). Vision loss. https://www.nhs.uk/conditions/vision-loss/
-[^14]: National Health Service (UK). Eye injuries. https://www.nhs.uk/conditions/eye-injuries/
+[^4]: He M, Xiang F, Zeng Y, et al. (۲۰۱۵). Effect of Time Spent Outdoors at School on the Development of Myopia Among Children in China: A Randomized Clinical Trial. *JAMA*, 314(11), 1142-1148. https://doi.org/10.1001/jama.2015.10803
+[^5]: Kido A, Miyake M, Watanabe N (۲۰۲۴). Interventions to increase time spent outdoors for preventing incidence and progression of myopia in children. *Cochrane Database of Systematic Reviews*, CD013549. https://doi.org/10.1002/14651858.CD013549.pub2
+[^6]: Association of Optometrists (بریتانیا). Screen time for kids: facts for parents. https://www.aop.org.uk/advice-and-support/for-patients/childrens-eye-health/screen-time-for-kids-facts-for-parents
+[^7]: Johnson S, Rosenfield M (۲۰۲۳). 20-20-20 Rule: Are These Numbers Justified? *Optometry and Vision Science*, 100(1), 52-56. https://doi.org/10.1097/OPX.0000000000001971
+[^8]: Talens-Estarelles C, Cerviño A, García-Lázaro S, et al. (۲۰۲۳). The effects of breaks on digital eye strain, dry eye and binocular vision: Testing the 20-20-20 rule. *Contact Lens and Anterior Eye*, 46(2), 101744. https://doi.org/10.1016/j.clae.2022.101744
+[^9]: Singh S, Keller PR, Busija L, et al. (۲۰۲۳). Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults. *Cochrane Database of Systematic Reviews*, CD013244. https://doi.org/10.1002/14651858.CD013244.pub2
+[^10]: National Health Service (بریتانیا). Symptoms of retinoblastoma. https://www.nhs.uk/conditions/retinoblastoma/symptoms/
+[^11]: National Health Service (بریتانیا). Double vision. https://www.nhs.uk/conditions/double-vision/
+[^12]: National Health Service (بریتانیا). Eye tests in children. https://www.nhs.uk/tests-and-treatments/eye-tests-in-children/
+[^13]: National Health Service (بریتانیا). Vision loss. https://www.nhs.uk/conditions/vision-loss/
+[^14]: National Health Service (بریتانیا). Eye injuries. https://www.nhs.uk/conditions/eye-injuries/

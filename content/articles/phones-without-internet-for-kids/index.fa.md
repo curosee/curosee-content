@@ -28,7 +28,7 @@ draft: false
    - *گوشی هوشمندی که اینترنتش خاموش است* فقط یک تنظیم با همه‌چیز فاصله دارد. اگر چنین گوشی‌ای انتخاب می‌کنید، [چک‌لیست روز اول](/articles/set-up-childs-new-phone) ما نشان می‌دهد چطور راه‌اندازی‌اش کنید.
 3. **در مغازه پنج سؤال بپرسید.** فهرست ما در جدول پایین است.
 4. **در خانه، با هم راه‌اندازی‌اش کنید.** خانواده، دوستان، مدرسه و یک بزرگسال مورد اعتماد را که با شما زندگی نمی‌کند اضافه کنید. توافق کنید با شماره‌های ناشناس چه کنید: «جواب نده. به من بگو، با هم پیغام صوتی را گوش می‌دهیم.» اگر گوشی موقعیت مکانی را به اشتراک می‌گذارد، این را بگویید و به فرزندتان نشان دهید چه کسی می‌تواند آن را ببیند. بررسی کنید چه کس دیگری در حساب خانوادگی‌تان هم می‌تواند آن را ببیند، مثلاً پدر یا مادر دیگر. گوشی ساده هم می‌تواند از غریبه‌ها پیامک و عکس دریافت کند، پس قول بدهید: «هیچ‌وقت این گوشی را به خاطر اینکه به ما گفتی چیزی درست پیش نرفته از دست نمی‌دهی.»
-5. **سه یا چهار خط بنویسید.** گوشی با چه کسانی تماس می‌گیرد، شب‌ها کجا شارژ می‌شود، با شماره‌های ناشناس چه می‌شود، و آن قول. [توافق‌نامهٔ رسانه‌ای خانواده (خالی)](/print/family-agreement-blank) ما دو تا از آن‌ها را از پیش چاپ می‌کند؛ دو تای دیگر را پشتش بنویسید و با هم امضایش کنید. برای مجموعهٔ کامل‌تری از قانون‌ها، [قرارداد گوشی برای بچه‌ها](/articles/phone-contract-for-kids) یا [ابزار برنامهٔ رسانه‌ای خانواده](/tools/media-plan) ما را ببینید.
+5. **سه یا چهار خط بنویسید.** گوشی با چه کسانی تماس می‌گیرد، شب‌ها کجا شارژ می‌شود، با شماره‌های ناشناس چه می‌شود، و آن قول. [توافق‌نامه‌ی رسانه‌ای خانواده (خالی)](/print/family-agreement-blank) ما دو تا از آن‌ها را از پیش چاپ می‌کند؛ دو تای دیگر را پشتش بنویسید و با هم امضایش کنید. برای مجموعهٔ کامل‌تری از قانون‌ها، [قرارداد گوشی برای بچه‌ها](/articles/phone-contract-for-kids) یا [ابزار برنامهٔ رسانه‌ای خانواده](/tools/media-plan) ما را ببینید.
 
 ## پنج سؤال برای پرسیدن در مغازه
 
@@ -36,7 +36,7 @@ draft: false
 | --- | --- |
 | آیا مرورگر وب یا فروشگاه برنامه دارد، حتی در یک منو؟ | در این صورت گوشی بدون اینترنت نیست. |
 | کدام برنامه‌های پیام‌رسان رویش اجرا می‌شود؟ | پیامک به هر گوشی‌ای می‌رسد. یک برنامه، گروه‌های گفت‌وگو و غریبه‌ها را هم اضافه می‌کند. |
-| چه کسی می‌تواند از دوربین و میکروفون استفاده کند؟ | بعضی ساعت‌های کودکان به برنامهٔ والدین اجازه می‌دهند بی‌خبر از کودک صدای اطرافش را بشنوند. آلمان این ساعت‌ها را ممنوع کرده است؛ نهاد ناظر آن می‌گوید در راهنمای دستگاه اغلب به آن «پایش صدا» یا «گفت‌وگوی یک‌طرفه» می‌گویند.[^2] ما در هیچ کشوری چنین ساعتی نمی‌خریم. |
+| چه کسی می‌تواند از دوربین و میکروفون استفاده کند؟ | بعضی ساعت‌های کودکان به برنامهٔ والدین اجازه می‌دهند بی‌خبر از کودک صدای اطرافش را بشنوند. آلمان این ساعت‌ها را ممنوع کرده است؛ نهاد ناظر آن می‌گوید در راهنمای دستگاه اغلب به آن پایش صدا یا گفت‌وگوی یک‌طرفه می‌گویند.[^2] ما در هیچ کشوری چنین ساعتی نمی‌خریم. |
 | آیا می‌شود تنظیمش کرد که فقط از شماره‌های ذخیره‌شده تماس دریافت کند؟ | تماس کمتری از غریبه‌ها. |
 | آیا از طریق 4G تماس برقرار می‌کند؟ | گوشی‌هایی که فقط از 2G یا 3G استفاده می‌کنند، با بسته شدن این شبکه‌ها دیگر تماس نمی‌گیرند. |
 
@@ -57,8 +57,8 @@ draft: false
 2. در ایستگاه، فرزندتان به خانه زنگ می‌زند. بعد شما به او زنگ می‌زنید.
 3. در راه برگشت، فرزندتان جلو می‌افتد و نشانتان می‌دهد اگر شارژ گوشی تمام شده بود کجا می‌رفت.
 
-[^1]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (30 April 2024). Enfants et écrans. À la recherche du temps perdu. Report to the President of the French Republic, pp. 99-101 (Proposition 13). https://www.vie-publique.fr/rapport/293978-exposition-des-enfants-aux-ecrans-rapport-au-president-de-la-republique
+[^1]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (۳۰ آوریل ۲۰۲۴). Enfants et écrans. À la recherche du temps perdu. گزارش به رئیس‌جمهور فرانسه، صفحه‌های ۹۹ تا ۱۰۱ (پیشنهاد ۱۳). https://www.vie-publique.fr/rapport/293978-exposition-des-enfants-aux-ecrans-rapport-au-president-de-la-republique
 
-[^2]: Bundesnetzagentur (July 2024). Verbraucherinformation zu Kinderuhren mit Abhörfunktion. https://www.bundesnetzagentur.de/SharedDocs/Downloads/DE/Sachgebiete/Telekommunikation/Unternehmen_Institutionen/Anbieterpflichten/Datenschutz/VerbraucherInformation.pdf?__blob=publicationFile&v=3
+[^2]: Bundesnetzagentur (ژوئیهٔ ۲۰۲۴). Verbraucherinformation zu Kinderuhren mit Abhörfunktion. https://www.bundesnetzagentur.de/SharedDocs/Downloads/DE/Sachgebiete/Telekommunikation/Unternehmen_Institutionen/Anbieterpflichten/Datenschutz/VerbraucherInformation.pdf?__blob=publicationFile&v=3
 
-[^3]: Arcep (updated 27 November 2026). Extinction des réseaux mobiles 2G et 3G. https://www.arcep.fr/mes-demarches-et-services/consommateurs/fiches-pratiques/extinction-reseaux-mobiles-2g-3g.html
+[^3]: Arcep (به‌روزرسانی ۲۷ نوامبر ۲۰۲۶). Extinction des réseaux mobiles 2G et 3G. https://www.arcep.fr/mes-demarches-et-services/consommateurs/fiches-pratiques/extinction-reseaux-mobiles-2g-3g.html

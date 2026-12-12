@@ -71,7 +71,7 @@ legacy:
 | کارتون‌هایی که خودکار پخش می‌شوند | نقاشی، رنگ‌آمیزی یا کشیدن کمیک در یک برنامه |
 | دنبال کردن ترندها | آهنگ‌سازی یا یادگیری برنامه‌نویسی |
 
-برنامه‌های ساختنی هم زمان صفحه‌نمایش به حساب می‌آیند، پس حواستان به تعادل و خواب باشد. [پیشنهاددهندهٔ محتوای](/tools/content-recommender) ما می‌تواند برنامه‌ها و برنامه‌های تلویزیونی خلاقانهٔ مناسب سن فرزندتان را پیشنهاد کند.
+برنامه‌های ساختنی هم زمان صفحه‌نمایش به حساب می‌آیند، پس حواستان به تعادل و خواب باشد. ابزار [برنامه، بازی و سریال مناسب سن](/tools/content-recommender) ما می‌تواند برنامه‌ها و برنامه‌های تلویزیونی خلاقانهٔ مناسب سن فرزندتان را پیشنهاد کند.
 
 ## چگونه یک گوشهٔ «بله» درست کنم؟
 
@@ -88,7 +88,7 @@ legacy:
 
 ## قانون ۱۰ دقیقه چیست؟
 
-وقتی فرزندتان می‌گوید «حوصله‌ام سر رفته»، توافق کنید پیش از هر صفحه‌نمایشی ۱۰ دقیقه صبر کنید. به گوشهٔ «بله» یا ظرف ایده‌ها اشاره کنید و بعد کنار بکشید. اگر چیزی پیدا نکرد، اشکالی ندارد: شاید با تمرین آسان‌تر شود. برای ایده‌های بیشتر بر اساس سن و زمان، [فعالیت‌یاب](/printables/activities) ما را امتحان کنید.
+وقتی فرزندتان می‌گوید «حوصله‌ام سر رفته»، توافق کنید پیش از هر صفحه‌نمایشی ۱۰ دقیقه صبر کنید. به گوشهٔ «بله» یا ظرف ایده‌ها اشاره کنید و بعد کنار بکشید. اگر چیزی پیدا نکرد، اشکالی ندارد: شاید با تمرین آسان‌تر شود. برای ایده‌های بیشتر بر اساس سن و زمان، صفحهٔ [پیدا کردن فعالیت بدون صفحه‌نمایش](/printables/activities) ما را امتحان کنید.
 
 ## چه ایده‌هایی در ظرف بگذاریم؟
 
@@ -110,7 +110,7 @@ legacy:
 3. کاغذها را تا کنید و در ظرف بریزید.
 4. دفعهٔ بعد که کسی بی‌حوصله شد، یک کاغذ برمی‌دارد. یک بار هم می‌تواند عوضش کند.
 
-برگهٔ چاپی: [فعالیت‌یاب](/printables/activities) ما بر اساس سن و زمانی که دارید ایده می‌دهد، با کارت‌هایی که می‌توانید چاپ کنید و در ظرف بیندازید. کاغذهای دست‌نویس هم همین کار را می‌کنند.
+برگهٔ چاپی: صفحهٔ [پیدا کردن فعالیت بدون صفحه‌نمایش](/printables/activities) ما بر اساس سن و زمانی که دارید ایده می‌دهد، با کارت‌هایی که می‌توانید چاپ کنید و در ظرف بیندازید. کاغذهای دست‌نویس هم همین کار را می‌کنند.
 
-[^1]: Mann S, Cadman R (2014). Does Being Bored Make Us More Creative? *Creativity Research Journal*, 26(2), 165-173. https://doi.org/10.1080/10400419.2014.901073
-[^2]: Yogman M, Garner A, Hutchinson J, Hirsh-Pasek K, Golinkoff RM; AAP Committee on Psychosocial Aspects of Child and Family Health; Council on Communications and Media (2018). The Power of Play: A Pediatric Role in Enhancing Development in Young Children. *Pediatrics*, 142(3), e20182058. https://doi.org/10.1542/peds.2018-2058
+[^1]: Mann S, Cadman R (۲۰۱۴). Does Being Bored Make Us More Creative? *Creativity Research Journal*, 26(2), 165-173. https://doi.org/10.1080/10400419.2014.901073
+[^2]: Yogman M, Garner A, Hutchinson J, Hirsh-Pasek K, Golinkoff RM; AAP Committee on Psychosocial Aspects of Child and Family Health; Council on Communications and Media (۲۰۱۸). The Power of Play: A Pediatric Role in Enhancing Development in Young Children. *Pediatrics*, 142(3), e20182058. https://doi.org/10.1542/peds.2018-2058

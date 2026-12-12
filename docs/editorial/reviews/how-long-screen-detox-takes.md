@@ -129,6 +129,10 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: link text = « Défi pause écr
 
 Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link texts « Défi pause écrans en famille » and « Notre semaine sans écrans » match messages/fr.json.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = titles «چالش استراحت از صفحه برای خانواده» and «هفتهٔ بدون صفحه‌نمایش ما»; footnote years and dates in Persian; "by" and "United Kingdom" in Persian.
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -144,5 +148,5 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link texts « Défi 
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |
 | Language es        | pass    | 6cd0f67cf8fbddaa | language-es-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-3 | 2026-12-11 |
-| Language fa        | pass    | d18cfc899c0c839f | language-fa-3   | 2026-12-11 |
+| Language fa        | pass    | 9e5e8dd6ba6043ea | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | 7a10234df2e44620 | advisor         | 2026-12-11 |

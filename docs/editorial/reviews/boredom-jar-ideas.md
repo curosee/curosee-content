@@ -121,6 +121,10 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: deck link text = « Cartes d'ac
 
 Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link texts « Cartes d'activités hors écran : tous ensemble » and « … : ados » match messages/fr.json; sentences intact.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: link text to the together cards = title «کارت‌های فعالیت بدون صفحه‌نمایش: همه با هم».
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -135,5 +139,5 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link texts « Cartes
 | Translator es      | written |                  | translator-es-11 | 2026-12-11 |
 | Language es        | pass    | e0913a2d7425a787 | language-es-fA   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
-| Language fa        | pass    | a7755a8c434b4054 | language-fa-12   | 2026-12-11 |
+| Language fa        | pass    | 250f64e6180b96a2 | language-fa-fA   | 2026-12-12 |
 | Advisor            | pass    | 141366ac0280f570 | advisor          | 2026-12-11 |

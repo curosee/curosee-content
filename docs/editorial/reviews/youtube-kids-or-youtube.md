@@ -106,6 +106,10 @@ Compared with `index.en.md`, and each Google quote with Google's Spanish help pa
 
 - Language es, round 2 (language-es-8): pass. All five quote corrections applied word for word (Niños mayores, edad estipulada, no revisamos manualmente, Australia as reported speech, «ver los vídeos...»); nothing else changed.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: content tool link text matches its fa title «برنامه، بازی و سریال مناسب سن»; footnotes: 'page read on' dates in Persian.
+
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 Editor fr, follow-ups (2026-12-12), editor-fr-B: Google quotes checked against the French help pages (kept); the supervised-account age line, which differed, is now reported speech (rule 7); footnote dates, 'consulté le' and glosses in French.
 
 Language fr, follow-ups (2026-12-12), language-fr-fB: pass
@@ -130,7 +134,7 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Apps, jue
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
 | Language fr        | pass    | 8896e78109d293a5 | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |
-| Language fa        | pass    | f61bb805f4def6c9 | language-fa-6   | 2026-12-11 |
+| Language fa        | pass    | 0b8134a0597372ac | language-fa-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |
 | Language es        | pass    | d0c6cd3988a0fa8c | language-es-fB  | 2026-12-12 |
 | Advisor            | pass    | 41bd7397d976c6cb | advisor         | 2026-12-11 |

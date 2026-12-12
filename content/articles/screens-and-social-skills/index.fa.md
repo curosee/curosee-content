@@ -87,7 +87,7 @@ legacy:
 4. **با هم تماشا کنید و حرف بزنید** دربارهٔ اینکه شخصیت‌ها چه حسی داشتند و چه کار دیگری می‌توانستند بکنند.
 5. **برای دوستان جا باز کنید:** مهمانی بازی، کلاس، ورزش یا وقت با پسرعمو و دخترخاله‌ها.
 
-زمان‌های بدون صفحه‌نمایش، مثل وقت غذا و مهمانی‌های بازی، را با [ابزار برنامهٔ رسانه‌ای](/tools/media-plan) در برنامهٔ خانوادگی بنویسید.
+زمان‌های بدون صفحه‌نمایش، مثل وقت غذا و مهمانی‌های بازی، را با [ابزار برنامهٔ رسانه‌ای خانواده](/tools/media-plan) در برنامهٔ خانوادگی بنویسید.
 
 ## چه زمانی کمک بگیریم
 
@@ -118,5 +118,5 @@ legacy:
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران رشد فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: Vasconcellos RP, Sanders T, Lonsdale C, Parker P, et al. (2025). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
-[^2]: Raman S, Guerrero-Duby S, McCullough JL, et al. (2017). Screen Exposure During Daily Routines and a Young Child's Risk for Having Social-Emotional Delay. *Clinical Pediatrics*, 56(13), 1244-1253. https://doi.org/10.1177/0009922816684600
+[^1]: Vasconcellos RP, Sanders T, Lonsdale C, Parker P, et al. (۲۰۲۵). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
+[^2]: Raman S, Guerrero-Duby S, McCullough JL, et al. (۲۰۱۷). Screen Exposure During Daily Routines and a Young Child's Risk for Having Social-Emotional Delay. *Clinical Pediatrics*, 56(13), 1244-1253. https://doi.org/10.1177/0009922816684600

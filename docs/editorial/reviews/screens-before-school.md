@@ -101,6 +101,10 @@ Pass. The required fix is in: "necesita pronto un médico o un logopeda (terapeu
 
 - The round 1 failure is fixed: «ممکن است مضطرب باشد یا مورد آزار و قلدری قرار گرفته باشد», no place named, as in the source. The four optional changes are in; the under-3 sentence keeps all three parts («فقط مداد رنگی‌های کلفت، و شما جایی می‌مانید که دستتان به او برسد»). Nothing else changed; sourceHash 32a2a99e2c1d1545 unchanged.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: French government advice as reported speech (our translation); footnotes: dates, publisher gloss and 'Summary in' in Persian.
+
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Planning familial du temps d'écran »; printable link text = « Tableau d'autocollants : 14 jours ».
 
 Language fr, follow-ups (2026-12-12), language-fr-fB: pass
@@ -127,5 +131,5 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. French government ad
 | Translator es      | written |                  | translator-es-5   | 2026-12-11 |
 | Language es        | pass    | 335f7184776834a9 | language-es-fB    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4   | 2026-12-11 |
-| Language fa        | pass    | 2693cb62f8cbb2c9 | language-fa-4     | 2026-12-11 |
+| Language fa        | pass    | c138bdef4351f658 | language-fa-fB    | 2026-12-12 |
 | Advisor            | pass    | f91074c5312a558f | advisor           | 2026-12-11 |

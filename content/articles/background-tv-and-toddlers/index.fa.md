@@ -95,9 +95,9 @@ legacy:
 
 این مقاله اطلاعات عمومی است و جای توصیهٔ پزشکی را نمی‌گیرد. اگر نگران گفتار یا زبان فرزندتان هستید، با پزشک خود یا یک متخصص واجد شرایط صحبت کنید. اگر کلمه‌هایی را که می‌گفت از دست داد، زود به پزشک مراجعه کنید.[^6]
 
-[^1]: Kirkorian HL, Pempek TA, Murphy LA, Schmidt ME, Anderson DR (2009). The Impact of Background Television on Parent-Child Interaction. *Child Development*, 80(5), 1350-1359. https://doi.org/10.1111/j.1467-8624.2009.01337.x
-[^2]: Christakis DA, et al. (2009). Audible Television and Decreased Adult Words, Infant Vocalizations, and Conversational Turns: A Population-Based Study. *Archives of Pediatrics & Adolescent Medicine*, 163(6), 554-558. https://doi.org/10.1001/archpediatrics.2009.61
-[^3]: Brushe ME, Haag DG, Melhuish EC, Reilly S, Gregory T (2024). Screen Time and Parent-Child Talk When Children Are Aged 12 to 36 Months. *JAMA Pediatrics*, 178(4), 369-375. https://doi.org/10.1001/jamapediatrics.2023.6790
-[^4]: Mallawaarachchi S, et al. (2024). Early Childhood Screen Use Contexts and Cognitive and Psychosocial Outcomes: A Systematic Review and Meta-analysis. *JAMA Pediatrics*, 178(10), 1017-1026. https://doi.org/10.1001/jamapediatrics.2024.2620
-[^5]: Schmidt ME, Pempek TA, Kirkorian HL, Lund AF, Anderson DR (2008). The Effects of Background Television on the Toy Play Behavior of Very Young Children. *Child Development*, 79(4), 1137-1151. https://doi.org/10.1111/j.1467-8624.2008.01180.x
+[^1]: Kirkorian HL, Pempek TA, Murphy LA, Schmidt ME, Anderson DR (۲۰۰۹). The Impact of Background Television on Parent-Child Interaction. *Child Development*, 80(5), 1350-1359. https://doi.org/10.1111/j.1467-8624.2009.01337.x
+[^2]: Christakis DA, et al. (۲۰۰۹). Audible Television and Decreased Adult Words, Infant Vocalizations, and Conversational Turns: A Population-Based Study. *Archives of Pediatrics & Adolescent Medicine*, 163(6), 554-558. https://doi.org/10.1001/archpediatrics.2009.61
+[^3]: Brushe ME, Haag DG, Melhuish EC, Reilly S, Gregory T (۲۰۲۴). Screen Time and Parent-Child Talk When Children Are Aged 12 to 36 Months. *JAMA Pediatrics*, 178(4), 369-375. https://doi.org/10.1001/jamapediatrics.2023.6790
+[^4]: Mallawaarachchi S, et al. (۲۰۲۴). Early Childhood Screen Use Contexts and Cognitive and Psychosocial Outcomes: A Systematic Review and Meta-analysis. *JAMA Pediatrics*, 178(10), 1017-1026. https://doi.org/10.1001/jamapediatrics.2024.2620
+[^5]: Schmidt ME, Pempek TA, Kirkorian HL, Lund AF, Anderson DR (۲۰۰۸). The Effects of Background Television on the Toy Play Behavior of Very Young Children. *Child Development*, 79(4), 1137-1151. https://doi.org/10.1111/j.1467-8624.2008.01180.x
 [^6]: Centers for Disease Control and Prevention (CDC). Milestones by 2 Years. *Learn the Signs. Act Early.* https://www.cdc.gov/act-early/milestones/2-years.html

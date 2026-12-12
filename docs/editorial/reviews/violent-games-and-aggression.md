@@ -6,6 +6,8 @@ An article from before the program, corrected in December 2026. It is sensitive,
 
 Two safety checkers read it before the corrections, after each of two rounds of corrections, and then signed below. Part of the safety text is in a checker's own words; the other checker read it.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: APA warning (our translation) without quotation marks; content tool link text matches its fa title «برنامه، بازی و سریال مناسب سن»; footnotes: years and English notes in Persian.
+
 Editor fr, follow-ups (2026-12-12), editor-fr-B: APA wording now reported speech (rule 7); tool link text = « Applis, jeux et programmes adaptés à son âge »; footnote dates, 'consulté le' and glosses in French.
 
 Editor ar, follow-ups (2026-12-12), editor-ar-B: /tools/content-recommender link text = tool title; footnotes 3 and 9 notes in Arabic.

@@ -96,6 +96,10 @@ Checked: the carbon monoxide sentence is complete (nunca carbón ni barbacoa den
 
 Optional: none.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = title «کارت‌های فعالیت بدون صفحه‌نمایش: همه با هم»; footnote years and dates in Persian.
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 Editor fr, follow-ups (2026-12-12), editor-fr-A: deck link text = « Cartes d'activités hors écran : tous ensemble ».
 
 Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link text « Cartes d'activités hors écran : tous ensemble » matches messages/fr.json.
@@ -112,7 +116,7 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass.
 | Sources            | pass    | b7f2d35c83fe427a | sources-1        | 2026-12-11 |
 | Quality and safety | pass    | b7f2d35c83fe427a | safety-1         | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-1  | 2026-12-11 |
-| Language fa        | pass    | aa50f6ab4ec37177 | language-fa-1    | 2026-12-11 |
+| Language fa        | pass    | c3ccf69ec69a54ed | language-fa-fA   | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
 | Language fr        | pass    | bdd04a369b9b3b7c | language-fr-fA   | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |

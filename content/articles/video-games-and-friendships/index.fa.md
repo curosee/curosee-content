@@ -43,7 +43,7 @@ legacy:
 
 برای بسیاری از کودکان، بله. دوستان بعد از مدرسه در یک بازی هم را می‌بینند، همان‌طور که نسل‌های قبل در پارک هم را می‌دیدند. بازی‌ها همچنین موضوعی برای حرف زدن در مدرسه به کودکان می‌دهند.
 
-مروری پراستناد از گرانیک و همکارانش (۲۰۱۴) استدلال کرد که پژوهش‌ها بیشتر بر آسیب‌ها تمرکز کرده‌اند و نگاهی متعادل‌تر لازم است. نویسندگان اشاره کردند که بازی‌ها «روزبه‌روز پیچیده‌تر، متنوع‌تر، واقعی‌تر و اجتماعی‌تر» شده‌اند و نخستین شواهدِ فایده‌ها، از جمله فایده‌های اجتماعی، را خلاصه کردند.[^1] آن‌ها همچنین گفتند پژوهش بیشتری لازم است.
+مروری پراستناد از گرانیک و همکارانش (۲۰۱۴) استدلال کرد که پژوهش‌ها بیشتر بر آسیب‌ها تمرکز کرده‌اند و نگاهی متعادل‌تر لازم است. نویسندگان اشاره کردند که بازی‌ها روزبه‌روز پیچیده‌تر، متنوع‌تر، واقعی‌تر و اجتماعی‌تر شده‌اند و نخستین شواهدِ فایده‌ها، از جمله فایده‌های اجتماعی، را خلاصه کردند.[^1] آن‌ها همچنین گفتند پژوهش بیشتری لازم است.
 
 پژوهش‌های تازه‌تر نگران‌کننده‌ترند. مروری در ۲۰۲۵ پژوهش‌های بلندمدتی را با نزدیک به ۳۰۰ هزار کودک کنار هم گذاشت. کودکانی که بیشتر بازی می‌کردند بعدها معمولاً مشکلات هیجانی و رفتاری بیشتری داشتند، و آن‌هایی که از پیش این مشکلات را داشتند بعدها معمولاً بیشتر بازی می‌کردند. هر دو ارتباط برای بازی قوی‌تر از دیگر استفاده‌ها از صفحه‌نمایش بود.[^2] این مرور به‌طور خاص دربارهٔ دوستی نبود و چنین پژوهش‌هایی نمی‌توانند به‌طور کامل روشن کنند کدام علت دیگری است.
 
@@ -83,7 +83,7 @@ legacy:
 - **از بعضی وقت‌ها محافظت کنید.** وعده‌های غذایی و یک ساعت پیش از خواب را بدون بازی نگه دارید.
 - **دوستان را به خانه بیاورید.** دوستی را که فرزندتان از قبل حضوری می‌شناسد، مثل یک هم‌کلاسی، دعوت کنید تا با هم بازی کنند و بعد کار دیگری انجام دهند.
 
-دنبال بازی‌های خوبی برای امتحان کردن با هم هستید؟ [ابزار پیشنهاد محتوای](/tools/content-recommender) ما می‌تواند بر اساس سن و علاقه ایده بدهد.
+دنبال بازی‌های خوبی برای امتحان کردن با هم هستید؟ ابزار [برنامه، بازی و سریال مناسب سن](/tools/content-recommender) ما می‌تواند بر اساس سن و علاقه ایده بدهد.
 
 ## چه زمانی کمک بگیریم
 
@@ -115,10 +115,10 @@ legacy:
 3. یک دور بازی کنید، بعد نقش‌ها را عوض کنید تا کس دیگری به کوچک‌ترین بازیکن کمک کند.
 4. در پایان بپرسید: «بهترین لحظه چه بود؟» بعد بازی هفتهٔ بعد را انتخاب کنید.
 
-[^1]: Granic I, Lobel A, Engels RCME (2014). The benefits of playing video games. *American Psychologist*, 69(1), 66-78. https://doi.org/10.1037/a0034857
+[^1]: Granic I, Lobel A, Engels RCME (۲۰۱۴). The benefits of playing video games. *American Psychologist*, 69(1), 66-78. https://doi.org/10.1037/a0034857
 
-[^2]: Vasconcellos RP, Sanders T, Lonsdale C, Parker P, et al. (2025). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
+[^2]: Vasconcellos RP, Sanders T, Lonsdale C, Parker P, et al. (۲۰۲۵). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
 
-[^3]: CEOP Education (UK National Crime Agency). Online grooming. https://www.ceopeducation.co.uk/parents/articles/online-grooming/ and Kids Helpline (Australia). Understanding online grooming. https://kidshelpline.com.au/parents/issues/understanding-online-grooming
+[^3]: CEOP Education (آژانس ملی جرائم بریتانیا، UK National Crime Agency). Online grooming. https://www.ceopeducation.co.uk/parents/articles/online-grooming/ و Kids Helpline (استرالیا). Understanding online grooming. https://kidshelpline.com.au/parents/issues/understanding-online-grooming
 
-[^4]: The Cyber Helpline. Dealing with online grooming (why not to block or delete straight away). https://thecyberhelpline.com/guides/online-grooming-usa
+[^4]: The Cyber Helpline. Dealing with online grooming (چرا نباید فوراً مسدود یا پاک کرد). https://thecyberhelpline.com/guides/online-grooming-usa

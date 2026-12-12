@@ -31,7 +31,7 @@ draft: false
 | --- | --- | --- |
 | فرزندتان، با رمز شما که از روی شانه دیده یا حدس زده | تنظیماتی که شما عوض نکرده‌اید عوض شده‌اند | رمز را جایی عوض کنید که کسی صفحه را نبیند |
 | فرزندتان، روی دستگاه یا حساب دیگری: تبلت خواهر یا برادر، یک گوشی قدیمی، یک کنسول | گزارش زمان کمتری از آنچه دیدید نشان می‌دهد | بپرسید کدام دستگاه. آن را در اتاقی مشترک نگه دارید یا به تنظیمات خانواده اضافه‌اش کنید |
-| فرزندتان، در مرورگری که فیلترتان پوشش نمی‌دهد | سایت‌های مسدود روی آیفون، آیپد یا رایانه باز می‌شوند. گوگل می‌گوید فیلتر Chrome خودش روی این دستگاه‌ها به مرورگرهای دیگر نمی‌رسد و «هیچ فیلتری کامل نیست»[^4] | از کنترل‌های خود دستگاه استفاده کنید و حرف بزنید |
+| فرزندتان، در مرورگری که فیلترتان پوشش نمی‌دهد | سایت‌های مسدود روی آیفون، آیپد یا رایانه باز می‌شوند. گوگل می‌گوید فیلتر Chrome خودش روی این دستگاه‌ها به مرورگرهای دیگر نمی‌رسد و هیچ فیلتری کامل نیست[^4] | از کنترل‌های خود دستگاه استفاده کنید و حرف بزنید |
 | نوجوانتان، در اندروید | اعلانی که می‌گوید نظارت قطع شده است[^3] | همان روز حرف بزنید |
 | یک دوست، یا گوشی یک دوست | چیزی دیده نمی‌شود، اما ماجرا جور درنمی‌آید | حرف بزنید: هیچ تنظیمی این را پوشش نمی‌دهد |
 
@@ -59,7 +59,7 @@ draft: false
 
 اگر فرزندتان از آسیب زدن به خود یا نخواستن زندگی حرف می‌زند، همین امروز کمک بگیرید و کنارش بمانید.
 
-[^1]: Department for Science, Innovation and Technology (14 July 2026). Children's circumvention behaviours online. Survey by BMG Research of 2,299 UK children aged 11 to 17, 18 to 29 May 2026. https://www.gov.uk/government/publications/childrens-circumvention-behaviours-online/childrens-circumvention-behaviours-online
+[^1]: Department for Science, Innovation and Technology (۱۴ ژوئیهٔ ۲۰۲۶). Children's circumvention behaviours online. نظرسنجی BMG Research از ۲٬۲۹۹ کودک ۱۱ تا ۱۷ سالهٔ بریتانیایی، ۱۸ تا ۲۹ مهٔ ۲۰۲۶. https://www.gov.uk/government/publications/childrens-circumvention-behaviours-online/childrens-circumvention-behaviours-online
 
 [^2]: Apple Support. Set, change, and manage a Screen Time passcode. https://support.apple.com/guide/child-safety/set-change-and-manage-a-screen-time-passcode-ty3v2rlzjie5/web
 

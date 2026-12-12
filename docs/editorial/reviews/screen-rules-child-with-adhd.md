@@ -116,6 +116,10 @@ Checked the diff (cae8366): « votre enfant invente un parcours » and « se cha
 
 - Fixed: "کودکی که ناگهان پرخاشگر می‌شود، شاید کسی دارد به او آسیب می‌زند: وقتی اوضاع آرام شد، با ملایمت از او بپرسید." Optional notes also applied ("تا حدی خوب پیش رفته باشند", "استفاده‌ای که دست کشیدن از آن سخت است", "شب‌ها" twice), meaning unchanged against the source. The diff touches nothing else. None.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-B: footnote years in Persian digits.
+
+Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
+
 Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Plan médias familial ».
 
 Language fr, follow-ups (2026-12-12), language-fr-fB: pass
@@ -143,5 +147,5 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "planifica
 | Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |
 | Language fr        | pass    | 964e3ae32e1c8747 | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
-| Language fa        | pass    | 6d1a952a3f406625 | language-fa-2   | 2026-12-11 |
+| Language fa        | pass    | da7354c1356f3b12 | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | c17fbb305c49d96a | advisor         | 2026-12-11 |

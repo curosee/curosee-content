@@ -33,7 +33,7 @@ draft: false
 
 ## پیش از ۱۳ سالگی هنوز نه، از ۱۳ سالگی بله با سه قانون
 
-پیش از ۱۳ سالگی، دلیل واقعی را به فرزندتان بگویید: ردهٔ بازی برای نوجوانان است، و غریبه‌ها می‌توانند با بازیکنان حرف بزنند. بعد با [ابزار پیشنهاد محتوا](/tools/content-recommender) بازی دیگری برای تیمِ بچه‌های فامیل پیدا کنید.
+پیش از ۱۳ سالگی، دلیل واقعی را به فرزندتان بگویید: ردهٔ بازی برای نوجوانان است، و غریبه‌ها می‌توانند با بازیکنان حرف بزنند. بعد با ابزار [برنامه، بازی و سریال مناسب سن](/tools/content-recommender) بازی دیگری برای تیمِ بچه‌های فامیل پیدا کنید.
 
 از ۱۳ سالگی، جواب ما بله است، وقتی این سه چیز تنظیم شده باشد:
 
@@ -69,11 +69,11 @@ draft: false
 
 این مقاله اطلاعات عمومی است و توصیهٔ پزشکی نیست. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: Apple App Store (Hong Kong). Free Fire, Garena International I Private Limited (page read on 11 December 2026). https://apps.apple.com/hk/app/free-fire/id1300146617?l=en
-[^2]: Apple App Store (United States). PUBG MOBILE, Tencent Mobile International Limited (page read on 11 December 2026). https://apps.apple.com/app/pubg-mobile/id1330123889
-[^3]: Google Play (United Kingdom). Free Fire (page read on 11 December 2026). https://play.google.com/store/apps/details?id=com.dts.freefireth&hl=en_GB&gl=GB
-[^4]: Google Play (United Kingdom). PUBG MOBILE (page read on 11 December 2026). https://play.google.com/store/apps/details?id=com.tencent.ig&hl=en_GB&gl=GB
-[^5]: PEGI. What do the labels mean? (page read on 11 December 2026). https://www.pegi.info/what-do-the-labels-mean
-[^6]: Apple. iPhone User Guide: Control access to hardware features on iPhone (page read on 11 December 2026). https://support.apple.com/guide/iphone/control-access-to-hardware-features-iph168c4bbd5/ios
-[^7]: World Health Organization (2020). Addictive behaviours: Gaming disorder (22 October 2020). https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder
-[^8]: Osborne Clarke (2026). Games with loot boxes get 16-plus age rating in Europe under PEGI overhaul (8 May 2026). https://www.osborneclarke.com/insights/games-loot-boxes-get-16-plus-age-rating-europe-under-pegi-overhaul
+[^1]: Apple App Store (هنگ‌کنگ). Free Fire, Garena International I Private Limited (خوانده‌شده در ۱۱ دسامبر ۲۰۲۶). https://apps.apple.com/hk/app/free-fire/id1300146617?l=en
+[^2]: Apple App Store (آمریکا). PUBG MOBILE, Tencent Mobile International Limited (خوانده‌شده در ۱۱ دسامبر ۲۰۲۶). https://apps.apple.com/app/pubg-mobile/id1330123889
+[^3]: Google Play (بریتانیا). Free Fire (خوانده‌شده در ۱۱ دسامبر ۲۰۲۶). https://play.google.com/store/apps/details?id=com.dts.freefireth&hl=en_GB&gl=GB
+[^4]: Google Play (بریتانیا). PUBG MOBILE (خوانده‌شده در ۱۱ دسامبر ۲۰۲۶). https://play.google.com/store/apps/details?id=com.tencent.ig&hl=en_GB&gl=GB
+[^5]: PEGI. What do the labels mean? (خوانده‌شده در ۱۱ دسامبر ۲۰۲۶). https://www.pegi.info/what-do-the-labels-mean
+[^6]: Apple. iPhone User Guide: Control access to hardware features on iPhone (خوانده‌شده در ۱۱ دسامبر ۲۰۲۶). https://support.apple.com/guide/iphone/control-access-to-hardware-features-iph168c4bbd5/ios
+[^7]: World Health Organization (۲۰۲۰). Addictive behaviours: Gaming disorder (۲۲ اکتبر ۲۰۲۰). https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder
+[^8]: Osborne Clarke (۲۰۲۶). Games with loot boxes get 16-plus age rating in Europe under PEGI overhaul (۸ مهٔ ۲۰۲۶). https://www.osborneclarke.com/insights/games-loot-boxes-get-16-plus-age-rating-europe-under-pegi-overhaul

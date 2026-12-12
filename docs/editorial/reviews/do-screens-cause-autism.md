@@ -124,6 +124,10 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: translated quotes (rule 7): 'is
 
 Language fr, follow-ups (2026-12-12), language-fr-fA: pass. The two labels stay in English in quotation marks with a French gloss in parentheses (« post-digital nannying autism syndrome » (syndrome d'autisme post-nounou numérique); « screen-related developmental delay » (retard de développement lié aux écrans)): clear, and not a translated quote. "is not sufficiently supported" is now reported speech, same meaning and attribution (the review's authors).
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: meta-analysis words (به‌اندازهٔ کافی پشتوانه ندارد) now reported speech, no quotation marks; Arabic title gloss in Persian; footnote years and dates in Persian.
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
@@ -139,5 +143,5 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. The two labels stay 
 | Translator fr      | written              |                  | translator-fr-3 | 2026-12-11 |
 | Language fr        | pass                 | 66db243d867083f0 | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written              |                  | translator-fa-2 | 2026-12-11 |
-| Language fa        | pass                 | e801acf66376f237 | language-fa-2   | 2026-12-11 |
+| Language fa        | pass                 | 66e06aabfb280013 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass                 | d964b6c648494815 | advisor         | 2026-12-11 |

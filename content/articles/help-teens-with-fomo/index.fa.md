@@ -71,7 +71,7 @@ legacy:
 
 آیا کم کردن کمک می‌کند؟ یک پژوهش کوچک روی ۱۴۳ دانشجو نشان داد محدود کردن شبکه‌های اجتماعی به حدود ۱۰ دقیقه برای هر برنامه در روز، به مدت سه هفته، تنهایی و خلق پایین را در مقایسه با گروهی که مثل همیشه استفاده می‌کردند کاهش داد.[^2] آن را یک سرنخ بدانید نه اثبات. جالب اینکه هر دو گروه اضطراب و ترس از جا ماندن کمتری حس کردند، شاید فقط چون به استفادهٔ خود توجه می‌کردند.
 
-اگر نوجوانتان چالش می‌خواهد، [ابزار چالش سم‌زدایی دیجیتال](/tools/detox-challenge) به برنامه‌ریزی یک وقفهٔ کوتاه با هم کمک می‌کند.
+اگر نوجوانتان چالش می‌خواهد، ابزار [چالش استراحت از صفحه برای خانواده](/tools/detox-challenge) به برنامه‌ریزی یک وقفهٔ کوتاه با هم کمک می‌کند.
 
 ## دوستان چطور روی زمان پاسخ توافق کنند؟
 
@@ -119,9 +119,9 @@ legacy:
 3. بعد، یک چیزی که از آن لذت بردید و یک چیزی که فکر می‌کردید دلتان برایش تنگ می‌شود ولی نشد را با هم در میان بگذارید.
 4. با هم تصمیم بگیرید که آن را عادت هفتگی کنید یا نه.
 
-[کارت جیبیِ گذر از وسوسهٔ چک کردن گوشی](/printables/urge-surfing) را چاپ کنید و کنار جای شارژ بگذارید.
+کارت جیبی [سوار بر موج](/printables/urge-surfing) را برای گذر از وسوسهٔ چک کردن گوشی چاپ کنید و کنار جای شارژ بگذارید.
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: Przybylski AK, Murayama K, DeHaan CR, Gladwell V (2013). Motivational, emotional, and behavioral correlates of fear of missing out. *Computers in Human Behavior*, 29(4), 1841-1848. https://doi.org/10.1016/j.chb.2013.02.014
-[^2]: Hunt MG, Marx R, Lipson C, Young J (2018). No More FOMO: Limiting Social Media Decreases Loneliness and Depression. *Journal of Social and Clinical Psychology*, 37(10), 751-768. https://doi.org/10.1521/jscp.2018.37.10.751
+[^1]: Przybylski AK, Murayama K, DeHaan CR, Gladwell V (۲۰۱۳). Motivational, emotional, and behavioral correlates of fear of missing out. *Computers in Human Behavior*, 29(4), 1841-1848. https://doi.org/10.1016/j.chb.2013.02.014
+[^2]: Hunt MG, Marx R, Lipson C, Young J (۲۰۱۸). No More FOMO: Limiting Social Media Decreases Loneliness and Depression. *Journal of Social and Clinical Psychology*, 37(10), 751-768. https://doi.org/10.1521/jscp.2018.37.10.751

@@ -104,6 +104,10 @@ Editor fr, follow-ups (2026-12-12), editor-fr-A: printable link text = « Tablea
 
 Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link text « Tableau de routine du coucher (vierge) » and the chart line « Notre histoire du soir préférée cette semaine » match messages/fr.json.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = title «جدول روال خواب (خالی)»; chart line quoted as in the UI, «قصه‌ی شب محبوب ما در این هفته»; footnote years and dates in Persian.
+
+Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -118,5 +122,5 @@ Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link text « Tableau
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |
 | Language es        | pass    | 766d770266b48929 | language-es-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
-| Language fa        | pass    | 8cd4171eaa177682 | language-fa-4   | 2026-12-11 |
+| Language fa        | pass    | 00e67c2fe4785a36 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | a407a6c82d5532a0 | advisor         | 2026-12-11 |

@@ -11,6 +11,8 @@ Editor es, follow-ups (2026-12-12), editor-es-A: course link texts in Spanish (A
 
 Editor fr, follow-ups (2026-12-12), editor-fr-A: course link text in French (Des mots qui ouvrent des portes; Quelqu'un que j'aime est perdu dans les écrans); « Défi pause écrans en famille »; sticker chart link = « Tableau d'autocollants : 7 jours »; footnote glosses in French.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: course link text in Persian (کلماتی که درها را باز می‌کنند، کسی که دوستش دارم در میان صفحه‌نمایش‌ها گم شده); tool and printable titles «چالش استراحت از صفحه برای خانواده»، «جدول برچسب: ۷ روز»; footnote years and dates in Persian; glosses (US, UK, Australia, questions and answers, and) in Persian.
+
 ## Verdicts
 
 | Check | Verdict | Text | By | Date |
