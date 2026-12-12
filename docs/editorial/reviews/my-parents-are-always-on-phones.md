@@ -140,6 +140,8 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: «بخش اول» → «ماژ�
 
 Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 
+Editor ar, round 2 (2026-12-12), editor-ar-r2: danger sentence in "متى تطلبون المساعدة" now the teen-voice ar form of help-wording.md (masculine singular: اتصل، ابحث، تجد، بلدك، فتوجّه، تثق), word for word.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
