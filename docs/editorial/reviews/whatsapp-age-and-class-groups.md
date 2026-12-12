@@ -80,6 +80,24 @@ None.
 
 - Optional: «Quién puede añadirme a grupos» could not be matched to WhatsApp's Spanish help (guides give «Quién puede añadirme a los grupos»; the official path is Ajustes > Privacidad > Grupos, option «Mis contactos»). Safer: "cualquier otra persona necesita su sí, con Ajustes > Privacidad > Grupos en «Mis contactos»". "no le hagas captura de pantalla" → "no hagas captura de pantalla".
 
+### Language fa (language-fa-7, round 1)
+
+- Footnotes (house rule: reader-visible parts in Persian; titles stay in their language). Replace with:
+  - `[^1]: WhatsApp. Terms of Service, European Region (لازم‌الاجرا از ۱۷ اوت ۲۰۲۶) و Terms of Service (بیرون از اروپا). خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://www.whatsapp.com/legal/terms-of-service-eea, https://www.whatsapp.com/legal/terms-of-service`
+  - `[^2]: WhatsApp (۱۱ مارس ۲۰۲۶). Introducing parent-managed accounts on WhatsApp. https://blog.whatsapp.com/introducing-parent-managed-accounts-on-whatsapp?lang=en`
+  - `[^3]: WhatsApp. Security features, safety tools and tips. خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://www.whatsapp.com/security`
+  - `[^4]: Santé.fr (۱۲ ژوئن ۲۰۲۵). Cyberharcèlement (به فرانسوی؛ آزار سایبری)، بر پایهٔ پیمایش e-Enfance در ژوئن ۲۰۲۳. https://www.sante.fr/node/1239885`
+  - `[^5]: Meta (۳ آوریل ۲۰۱۹). New privacy settings for groups. https://about.fb.com/news/2019/04/new-privacy-settings-for-groups/`
+  - `[^6]: WhatsApp (۳۰ سپتامبر ۲۰۲۶). New controls to help parents guide their teens on WhatsApp و Parent-managed accounts. خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://blog.whatsapp.com/new-controls-to-help-parents-guide-their-teens-on-whatsapp, https://www.whatsapp.com/security/parent-managed-accounts`
+- Table, 13 and up: «وقتی گزینهٔ «چه کسی می‌تواند مرا به گروه‌ها اضافه کند» روی «مخاطبین من» باشد» puts a translated setting name in quotation marks as if it were WhatsApp's label (translated-quotes rule). Mark the English label, as the body already does for My contacts: «وقتی گزینهٔ «چه کسی می‌تواند مرا به گروه‌ها اضافه کند» (Who can add me to groups) روی «مخاطبین من» (My contacts) باشد».
+- Printable name: «[توافق‌نامهٔ خانوادگی خالی](/print/family-agreement-blank)» is not the printable's name in messages/fa.json (print.tools.agreement.blankTitle «توافق‌نامه‌ی رسانه‌ای خانواده (خالی)»). Write «آن را روی [توافق‌نامهٔ رسانه‌ای خانواده (خالی)](/print/family-agreement-blank) بنویسید».
+- Checked and fine: «هرگز از تصویر جنسی هیچ‌کس اسکرین‌شات نگیر و آن را برای کسی نفرست.»; for the parent: no screenshot, copy, forward or showing the school; group, sender and time written down; police or a child-protection service. Agreement 2: the child doesn't answer back in the group, comes to you that evening, «به خاطر اینکه به من گفتی، گوشی‌ات را از دست نمی‌دهی.» Reading chats in secret breaks the deal. Both help-wording sentences word for word. Facts: 8.15 (۸ و ربع), 11, ninety, thirty, 13, March 2026, September 2026, 2023, 1,200, 8 to 18, 15% and 25%, three days; "6B official" → «ششم ب رسمی» and lower secondary → «متوسطهٔ اول»: good adaptation. Six footnotes, three links and Find A Helpline unchanged. Frontmatter: sourceHash 42132c0ecf974b15 matches, status machine, title 40, description 149. ی/ک, ZWNJ, digits, punctuation correct; Latin share 2.9%.
+- Optional: «یک شب مدرسه» is a calque: «ساعت ۸ و ربع شب است، شبی که فردایش مدرسه دارد». «انتخابی که همراه شما می‌کند» → «تصمیمی که با شما می‌گیرد».
+
+### Language fa (language-fa-7, round 2)
+
+- None. Fixed as written: six footnotes now Persian; table labels marked with (Who can add me to groups) and (My contacts); printable link «توافق‌نامهٔ رسانه‌ای خانواده (خالی)». Optional notes applied: «شبی که فردایش مدرسه دارد», «تصمیمی که با شما می‌گیرد». Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -93,4 +111,6 @@ None.
 | Language ar        | pass    | 5affc194ff38b494 | language-ar-7     | 2026-12-11 |
 | Translator es      | written |                  | translator-es-7   | 2026-12-11 |
 | Language es        | pass    | 18226056c2b7714e | language-es-8     | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-7   | 2026-12-11 |
+| Language fa        | pass    | 02e8da54a3bdae60 | language-fa-7     | 2026-12-11 |
 | Advisor            | pass    | 64526b3c49483a07 | advisor           | 2026-12-11 |

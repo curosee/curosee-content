@@ -120,6 +120,24 @@ Optional: title drops "now" (« que faire maintenant » would pass 60 characte
 
 Checked the diff (adfac02): description now « On menace de diffuser une photo de votre enfant s'il ne paie pas ou n'en envoie pas d'autres. Restez avec lui, ne payez plus, gardez les preuves, pas l'image. » (158), the threat explicit; step 3 now « arrête rarement le chantage, indique le […] NCMEC », no quotation marks, attribution kept; optional « une photo qui révèle une relation avec une personne du même sexe » taken. Nothing else changed; sourceHash, status, title 55 checked again. None.
 
+### Language fa (language-fa-7, round 1)
+
+- SAFETY: table, someone the child knows: «فرزندتان را از آن فرد دور نگه دارید، بی‌آنکه به او هشدار بدهید» can be read as "without warning your child". The source means without warning the person. Write: «فرزندتان را از آن فرد دور نگه دارید، بی‌آنکه آن فرد را خبردار کنید».
+- Footnotes (house rule: reader-visible parts in Persian; titles stay in their language). Replace with:
+  - `[^1]: National Center for Missing & Exploited Children (NCMEC). Sextortion. خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://www.missingkids.org/theissues/sextortion`
+  - `[^2]: UNICEF Parenting. ما هو الابتزاز الجنسي (به عربی؛ اخاذی جنسی چیست؟)، با Michael Seto از دانشگاه اتاوا. خوانده‌شده در ۱۱ دسامبر ۲۰۲۶.` followed by the same URL.
+  - `[^3]: UK National Crime Agency (آژانس ملی جرائم بریتانیا). Sextortion (financially motivated sexual extortion). خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://www.nationalcrimeagency.gov.uk/what-we-do/crime-threats/kidnap-and-extortion/sextortion`
+  - `[^4]: CEOP Education (آژانس ملی جرائم بریتانیا). What to do if you come across child sexual abuse material. خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://www.ceopeducation.co.uk/parents/articles/what-to-do-if-you-come-across-child-sexual-abuse-material/`
+  - `[^5]: NCMEC. Take It Down: frequently asked questions. خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://takeitdown.ncmec.org/faq/`
+  - `[^6]: NCMEC. Take It Down. خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://takeitdown.ncmec.org/`
+  - `[^7]: Internet Watch Foundation. Report Remove. خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://www.iwf.org.uk/our-technology/report-remove/`
+- Unsafe-to-tell route: «عکسی که پای رابطه با هم‌جنس در آن است» is not idiomatic («پای ... در آن است») and narrows "a same-sex picture" to a relationship. Neutral and clear: «عکسی که پای فردی هم‌جنس در میان است».
+- Checked and fine, safety in source order: stay with your child tonight, not their fault; «ممنونم که به من گفتی. هیچ‌کدام از این‌ها تقصیر تو نیست. با هم از پسش برمی‌آییم.»; blame on the blackmailer even if a picture was sent; how they are coping, then «داری به خودکشی فکر می‌کنی؟», help today and stay with them if yes or unsure; don't pay, send nothing more, don't reply, bargain or threaten; already paid: still not their fault, not too late, pay nothing more; threats seen together with the child holding the phone, no picture opened, phone stays with the child; keep chat and account, write down usernames, profile links, dates, threats, payment details; «هرگز» no screenshot, copy, send or showing the school, real or AI-made, even to report; illegal; the Report Remove exception (child sends it to the IWF through Childline, you never handle it); fake nudes. Table: stranger: block after writing down, block don't delete, police or child protection then the platform; someone known: not yet, police or child protection today, don't confront the person or their family. Take It Down / Report Remove facts (anywhere, fingerprint only, anonymous, not encrypted chats, may not remove what is up; UK, Childline account, age check, counsellor); never download or ask anyone to send it. Unsafe to tell: doctor, teacher, child-protection service or Find A Helpline. Both help-wording sentences word for word; disclaimer "medical or legal". NCMEC's "rarely stops the blackmail" given as reported speech, no quotation marks (fine). Course link «پرورش انسان‌ها در دنیای دیجیتال» matches; anchor #چه-زمانی-کمک-بگیریم resolves; seven footnotes and three links unchanged. Frontmatter: sourceHash 53569c0897a402d2 matches, status machine, title 49, description 158. ی/ک (ي only inside the Arabic source title), ZWNJ, digits, punctuation correct; Latin share 3.6%.
+
+### Language fa (language-fa-7, round 2)
+
+- None. SAFETY fixed as written: «بی‌آنکه آن فرد را خبردار کنید». Unsafe-to-tell route: «عکسی که پای فردی هم‌جنس در میان است», other trusted people and Find A Helpline unchanged. Seven footnotes now Persian (ي only in the Arabic title). Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -134,4 +152,6 @@ Checked the diff (adfac02): description now « On menace de diffuser une photo 
 | Language ar        | pass    | 4ded55ee743c7a50 | language-ar-7   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
 | Language fr        | pass    | cd7ac69824eb1427 | language-fr-7   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-7 | 2026-12-11 |
+| Language fa        | pass    | 8b2be556f4f49c79 | language-fa-7   | 2026-12-11 |
 | Advisor            | pass    | 877a77335b384505 | advisor         | 2026-12-11 |

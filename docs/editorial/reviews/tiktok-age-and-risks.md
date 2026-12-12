@@ -103,6 +103,23 @@ Optional: « ses limites de temps se contournent facilement » for "easy to di
 
 Checked the diff (3ae9444): « Si un inconnu envoie des messages à votre ado ou lui offre des cadeaux en LIVE, votre ado vient vous en parler, et personne ne perd l'appli pour autant. » The subject is now the teen. Optional « sont faciles à ignorer » taken. Nothing else changed. None.
 
+### Language fa (language-fa-7, round 1)
+
+- SAFETY, the worst: «اگر غریبه‌ای به نوجوانتان پیام داد یا در LIVE به او هدیه پیشنهاد کرد، پیش شما می‌آید، و هیچ‌کس به خاطرش برنامه را از دست نمی‌دهد.» The subject of «پیش شما می‌آید» reads as the stranger ("the stranger comes to you"). The source says the teen comes to the parent. Write: «اگر غریبه‌ای به نوجوانتان پیام داد یا در LIVE به او هدیه پیشنهاد کرد، نوجوانتان پیش شما می‌آید، و هیچ‌کس به خاطر گفتنش برنامه را از دست نمی‌دهد.»
+- Footnotes (house rule: reader-visible parts in Persian; titles stay in their language). Replace with:
+  - `[^1]: TikTok Transparency Center. Protecting teens (© ۲۰۲۵). خوانده‌شده در ۱۱ دسامبر ۲۰۲۶. https://www.tiktok.com/transparency/en/protecting-teens/`
+  - `[^2]: اسپانیا. Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales (به اسپانیایی؛ قانون حفاظت از داده‌های شخصی)، مادهٔ ۷ (متن تلفیقی ۲۷ دسامبر ۲۰۲۵). https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673`
+  - `[^3]: Mobile World Live (۶ اکتبر ۲۰۲۶). Las elecciones españolas del 29-N dejan en el cajón las leyes de IA, menores y deepfakes (به اسپانیایی). https://www.mobileworldlive.com/spanish/las-elecciones-espanolas-del-29-n-dejan-en-el-cajon-las-leyes-de-ia-menores-y-deepfakes/`
+  - `[^4]: European Commission (۶ فوریه ۲۰۲۶). Commission preliminarily finds TikTok's addictive design in breach of the Digital Services Act. https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act`
+  - `[^5]`: unchanged.
+  - `[^6]: Science Media Centre Spain (۲۳ نوامبر ۲۰۲۶). High consumption of short-form videos online is linked to poorer mental health in adolescents, according to a study. https://sciencemediacentre.es/en/node/8342`
+- «ما تا ۱۳ سالگی صبر می‌کنیم.» reads as a habit ("we wait"), not advice. Write: «پیشنهاد ما این است که تا ۱۳ سالگی صبر کنید.»
+- Checked and fine: «همین امروز، آرام و با ملایمت، حرف بزنید»; self-harm or suicide in the feed: ask how they are first, in plain words, then «چه زمانی کمک بگیریم»; doctor sentence (low or withdrawn for weeks, stops seeing friends, can't stop); «اگر نوجوانتان از مردن حرف می‌زند، همین امروز دست به کار شوید. کنارش بمانید و مستقیم بپرسید: «داری به خودکشی فکر می‌کنی؟»»; both help-wording sentences word for word; disclaimer. Facts: every table cell (13 to 15, 16 and 17, 60 minutes, 9 pm, 10 pm, LIVE can watch, can't host, Family Pairing items), Spain 2018 law and 14, bill to 16 lapsed October 2026, Commission February 2026 preliminary, none final by 11 December 2026, 10,048, southern China, three years from 2022, self-report, "not at clearly higher risk", both-ways sentence, sign not cause; course link «پرورش انسان‌ها در دنیای دیجیتال» matches course-names.md; six footnotes and five links unchanged. Sunday → «جمعه»: the weekend day for an Iranian reader, no fact changed. Frontmatter: sourceHash 097c57274dbe3b87 matches, status machine, title 46, description 153. ی/ک, ZWNJ, digits, punctuation correct; Latin share 3.6%.
+
+### Language fa (language-fa-7, round 2)
+
+- None. SAFETY fixed as written: «نوجوانتان پیش شما می‌آید، و هیچ‌کس به خاطر گفتنش برنامه را از دست نمی‌دهد» (the teen comes to the parent). «پیشنهاد ما این است که تا ۱۳ سالگی صبر کنید.» Footnotes 1-4 and 6 now Persian, 5 unchanged. Checked against the source again after the fix; URLs unchanged; ی/ک, ZWNJ, digits and punctuation correct; nothing new.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -117,4 +134,6 @@ Checked the diff (3ae9444): « Si un inconnu envoie des messages à votre ado o
 | Language ar        | pass    | c38ba7c8934c2f7e | language-ar-7     | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-7   | 2026-12-11 |
 | Language fr        | pass    | 02f591db6627065a | language-fr-7     | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-7   | 2026-12-11 |
+| Language fa        | pass    | 5f054ce32c91f138 | language-fa-7     | 2026-12-11 |
 | Advisor            | pass    | 0d50878fa9c18331 | advisor           | 2026-12-11 |
