@@ -27,7 +27,7 @@ draft: false
 | تماسی که باید جوابش را بدهید | یک «جعبهٔ سرگرمی» جلوی چشم خودتان: یک قاشق چوبی، یک ظرف پلاستیکی، یک کتاب مقوایی |
 | آشپزی | یک قابلمهٔ خالی و یک قاشق چوبی روی زمین، جایی که آن‌ها را می‌بینید، کاملاً دور از اجاق، قابلمه و ماهیتابهٔ داغ و نوشیدنی‌های داغ |
 
-وعده‌های غذا [برنامهٔ ۱۴ روزهٔ خودشان](/articles/toddler-wont-eat-without-screen) را دارند. تماس تصویری با پدربزرگ یا مادربزرگ یک گفت‌وگوست، نه لحظهٔ دادن گوشی که باید حذفش کرد. ایده‌های بیشتر: [کارت‌های فعالیت ۰ تا ۲ سال](/printables/activity-cards-ages-0-2) ما، هشت بازی آفلاین برای چاپ.
+وعده‌های غذا [برنامهٔ ۱۴ روزهٔ خودشان](/articles/toddler-wont-eat-without-screen) را دارند. تماس تصویری با پدربزرگ یا مادربزرگ یک گفت‌وگوست، نه لحظهٔ دادن گوشی که باید حذفش کرد. ایده‌های بیشتر: [کارت‌های فعالیت بدون صفحه‌نمایش: سن ۰ تا ۲](/printables/activity-cards-ages-0-2)، هشت بازی آفلاین برای چاپ.
 
 ## ۲. از آسان‌ترین لحظه شروع کنید، نه پرسروصداترین
 
@@ -35,7 +35,7 @@ draft: false
 
 ## ۳. گوشی‌تان را جایی بگذارید که فرزندتان نبیند
 
-رو به پایین، بی‌صدا، در کیفی که همراه خودتان است یا در یک کمد بسته: دور از چشم، نه روی یک قفسهٔ بلند که فرزندتان برای رسیدن به آن بالا برود. گروه کارشناسان بریتانیا می‌گوید استفادهٔ پدر و مادر از گوشی در کنار کودکان خردسال بر استفادهٔ خود آن‌ها «به‌شدت اثر می‌گذارد»، هرچند استفادهٔ کوتاه و گاه‌به‌گاه خود پدر و مادر «بسیار بعید است آسیب‌زا باشد».[^1] بیشتر در [مقالهٔ ما دربارهٔ گوشی پدر و مادرها](/articles/parents-phone-habits).
+رو به پایین، بی‌صدا، در کیفی که همراه خودتان است یا در یک کمد بسته: دور از چشم، نه روی یک قفسهٔ بلند که فرزندتان برای رسیدن به آن بالا برود. گروه کارشناسان بریتانیا می‌گوید استفادهٔ پدر و مادر از گوشی در کنار کودکان خردسال بر استفادهٔ خود آن‌ها به‌شدت اثر می‌گذارد، هرچند استفادهٔ کوتاه و گاه‌به‌گاه خود پدر و مادر بسیار بعید است آسیب‌زا باشد.[^1] بیشتر در [مقالهٔ ما دربارهٔ گوشی پدر و مادرها](/articles/parents-phone-habits).
 
 ## ۴. وقتی جیغ می‌آید
 
@@ -59,7 +59,7 @@ draft: false
 
 در پژوهشی کانادایی روی ۸۹۳ کودک ۱۸ ماهه، ۲۲٪ از یک دستگاه دستی استفاده می‌کردند، معمولاً حدود ۱۶ دقیقه در روز. در میان آن‌ها، هر نیم ساعت بیشتر در روز با احتمال بالاتر تأخیر گفتاری‌ای که پدر و مادر گزارش کرده بودند همراه بود.[^4] این پژوهش فقط یک مقطع را بررسی کرد و از گزارش پدر و مادرها استفاده کرد: یک ارتباط را نشان می‌دهد، نه اثبات را، و چیزی دربارهٔ فرزند شما نمی‌گوید.
 
-ما هیچ کارآزمایی‌ای دربارهٔ این قدم‌ها پیدا نکردیم، پس این‌ها توصیهٔ خود ماست. منتظر چند روز پرسروصدا باشید. اگر با کلمه‌ای مثل «معتاد» جست‌وجو کرده‌اید، ما می‌گوییم فرزندتان در این سن به‌سختی دست می‌کشد و چیزی را می‌خواهد که در دست شماست. اینکه چرا گوشی این‌قدر کشش دارد، موضوع پودمان اول و رایگان دورهٔ ما، [چرا فرزندم به آن صفحه‌نمایش چسبیده است؟](/courses/why-is-my-kid-glued)، است.
+ما هیچ کارآزمایی‌ای دربارهٔ این قدم‌ها پیدا نکردیم، پس این‌ها توصیهٔ خود ماست. منتظر چند روز پرسروصدا باشید. اگر با کلمه‌ای مثل «معتاد» جست‌وجو کرده‌اید، ما می‌گوییم فرزندتان در این سن به‌سختی دست می‌کشد و چیزی را می‌خواهد که در دست شماست. اینکه چرا گوشی این‌قدر کشش دارد، موضوع ماژول اول و رایگان دورهٔ ما، [چرا فرزندم به آن صفحه‌نمایش چسبیده است؟](/courses/why-is-my-kid-glued)، است.
 
 ## این را آفلاین امتحان کنید
 
@@ -82,12 +82,12 @@ draft: false
 
 این مقاله اطلاعات عمومی است، نه توصیهٔ پزشکی. اگر نگران فرزندتان هستید، با پزشک یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: Early Years Screen Time Advisory Group (2026). Screen use by children aged under 5: independent report. Department for Education and Department of Health and Social Care, p. 10. https://www.gov.uk/government/publications/screen-use-by-children-aged-under-5
+[^1]: Early Years Screen Time Advisory Group (۲۰۲۶). Screen use by children aged under 5: independent report. Department for Education و Department of Health and Social Care، صفحهٔ ۱۰. https://www.gov.uk/government/publications/screen-use-by-children-aged-under-5
 
-[^2]: NHS (2026). Soothing a crying baby. https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/
+[^2]: NHS (۲۰۲۶). Soothing a crying baby. https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/
 
-[^3]: Best Start in Life, UK Government (2026). Screen time for under 5s. https://beststartinlife.gov.uk/screen-time-under-5s
+[^3]: Best Start in Life, UK Government (۲۰۲۶). Screen time for under 5s. https://beststartinlife.gov.uk/screen-time-under-5s
 
-[^4]: van den Heuvel M, Ma J, Borkhoff CM, et al. (2019). Mobile media device use is associated with expressive language delay in 18-month-old children. *Journal of Developmental and Behavioral Pediatrics*, 40(2), 99-104. https://doi.org/10.1097/DBP.0000000000000630
+[^4]: van den Heuvel M, Ma J, Borkhoff CM, et al. (۲۰۱۹). Mobile media device use is associated with expressive language delay in 18-month-old children. *Journal of Developmental and Behavioral Pediatrics*, 40(2), 99-104. https://doi.org/10.1097/DBP.0000000000000630
 
-[^5]: Centers for Disease Control and Prevention (2026). Milestones by 18 months. *Learn the Signs. Act Early.* https://www.cdc.gov/act-early/milestones/18-months.html
+[^5]: Centers for Disease Control and Prevention (۲۰۲۶). Milestones by 18 months. *Learn the Signs. Act Early.* https://www.cdc.gov/act-early/milestones/18-months.html
