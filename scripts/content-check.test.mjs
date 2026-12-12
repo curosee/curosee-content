@@ -225,6 +225,35 @@ test('https, mailto, tel, anchors and site paths are allowed', () => {
   assert.equal(code, 0, out);
 });
 
+test('non-ASCII punctuation glued to a bare URL fails, even in drafts (GFM puts it in the href)', () => {
+  const bad = ['منبع: https://example.org/a؛ متن', 'Source : «https://example.org/b» texte', '(https://example.org/c)، و', 'https://example.org/dمتن'].join('\n\n');
+  const published = run(fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', {}, bad))));
+  assert.equal(published.code, 1, published.out);
+  assert.match(published.out, /error +bare URL https:\/\/example\.org\/a؛ \(body line \d+\) swallows "؛" \(U\+061B\)/);
+  assert.match(published.out, /error +bare URL https:\/\/example\.org\/b» \(body line \d+\) swallows "»"/);
+  assert.match(published.out, /error +bare URL https:\/\/example\.org\/c\)، \(body line \d+\) swallows "،"/);
+  assert.match(published.out, /error +bare URL https:\/\/example\.org\/dمتن \(body line \d+\) swallows "م"/);
+
+  const draft = run(fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', { draft: 'true', draftReason: 'wip' }, 'Voir https://example.org/a؛ ici'))));
+  assert.equal(draft.code, 1, draft.out);
+  assert.match(draft.out, /error +bare URL https:\/\/example\.org\/a؛/);
+
+  const faq = run(fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', { faq: '[{ q: "Où ?", a: "Voir https://example.org/a؟" }]' }))));
+  assert.equal(faq.code, 1, faq.out);
+  assert.match(faq.out, /error +bare URL https:\/\/example\.org\/a؟ in faq\.0\.a swallows "؟"/);
+});
+
+test('bare URLs followed by ASCII punctuation or a space, links, <url> and non-ASCII paths pass', () => {
+  const body = [
+    'See https://example.org/a. Then https://example.org/b, https://example.org/c; (https://example.org/d) and https://example.org/e ؛ text.',
+    '[x](https://example.org/f)؛ و <https://example.org/g>، و `https://example.org/h؛` و',
+    'https://fa.wikipedia.org/wiki/صفحه متن و https://fr.wikipedia.org/wiki/Télévision et https://www.example.com/روبلوكس-تعود/ ok',
+  ].join('\n\n');
+  const { code, out } = run(fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', {}, body))));
+  assert.equal(code, 0, out);
+  assert.doesNotMatch(out, /bare URL/);
+});
+
 test('raw HTML fails in published files; script-capable HTML fails even in drafts', () => {
   const published = run(fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', {}, 'H<sub>2</sub>O and E = mc<sup>2</sup><br>'))));
   assert.equal(published.code, 1);

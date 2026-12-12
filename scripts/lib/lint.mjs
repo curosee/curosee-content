@@ -27,3 +27,18 @@ export function footnotes(body) {
   const refs = new Set([...body.matchAll(/\[\^([^\]\s]+)\](?!:)/g)].map((m) => m[1]));
   return { defs, refs };
 }
+
+/**
+ * GFM turns a bare URL into a link up to the next whitespace, dropping only trailing ASCII
+ * punctuation (. , ; ) and so on). Anything else glued to the URL becomes part of the href:
+ * "https://example.org/a؛ text" links to ".../a%D8%9B". Returns the first character of a bare
+ * URL that is almost certainly the surrounding text, or null: non-ASCII punctuation, symbols and
+ * invisible format characters (، ؛ ؟ « » ’ ” … ZWNJ), or a non-Latin letter or digit directly
+ * after an ASCII letter or digit (".../aمتن"). Non-ASCII path segments such as
+ * ".../wiki/صفحه" or ".../Télévision" pass.
+ * @param {string} url the bare URL as written in the Markdown source
+ */
+export function autolinkSwallowedChar(url) {
+  const m = /(?=[^\x00-\x7F])[\p{P}\p{S}\p{Cf}]|(?<=[A-Za-z0-9])(?=[^\x00-\x7F])(?!\p{Script=Latin})[\p{L}\p{N}]/u.exec(url);
+  return m ? m[0] : null;
+}

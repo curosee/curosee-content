@@ -9,6 +9,8 @@
 // - body (articles, pages and authors): forbidden residue (chat.openai.com, REF [^n^], control chars, raw HTML,
 //   WP markup) is an error in published files and a warning in drafts; footnote refs/defs match; internal links
 //   and images resolve; no external images; alt text; duplicate paragraphs; stale translation sourceHash
+//   bare URLs (errors even in drafts) must not have non-ASCII punctuation or a non-Latin letter glued to them
+//   (https://x.org/a؛ text): GFM autolinks swallow it into the href
 // - security (errors even in drafts): link schemes other than https:, mailto:, tel:, site paths and #anchors
 //   (no http:, javascript:, data:, protocol-relative //host); images only as /media/... paths; dangerous raw HTML
 //   (script, iframe, object, embed, style, on*= handlers, javascript: URLs). Other raw HTML outside
@@ -59,7 +61,7 @@ import {
 import { PLAN_FILE, REVIEWS_DIR, checkEditorial, parsePlan } from './lib/editorial.mjs';
 import { parseFrontmatter } from './lib/frontmatter.mjs';
 import { bodyHash, textFingerprint } from './lib/hash.mjs';
-import { duplicateParagraphs, footnotes } from './lib/lint.mjs';
+import { autolinkSwallowedChar, duplicateParagraphs, footnotes } from './lib/lint.mjs';
 import { FORBIDDEN_PATTERNS, SUSPICIOUS_PATTERNS, findPatterns } from './lib/patterns.mjs';
 import { CRISIS_FILE, loadCrisis, withNumbersSection } from './lib/crisis.mjs';
 import { POCKET_AIDS_COLLECTION, checkPocketAids } from './lib/pocket-aids.mjs';
@@ -453,6 +455,7 @@ function checkMarkdown(file, text, where, report, isBody) {
       case 'link':
       case 'definition':
         checkLink(file, node.url, report, at(node));
+        if (node.type === 'link') checkBareUrl(file, text, node, at(node));
         break;
       case 'html':
         checkHtml(file, String(node.value), report, at(node));
@@ -460,6 +463,23 @@ function checkMarkdown(file, text, where, report, isBody) {
       default:
     }
   });
+}
+
+/**
+ * A bare URL (GFM autolink literal, not [text](url) or <url>) swallows non-ASCII punctuation
+ * glued to it into the href (scripts/lib/lint.mjs). An error even in drafts: the link is broken.
+ * @param {string} file @param {string} text @param {any} node @param {string} where
+ */
+function checkBareUrl(file, text, node, where) {
+  const { start, end } = node.position ?? {};
+  if (start?.offset === undefined || end?.offset === undefined) return;
+  const source = text.slice(start.offset, end.offset);
+  if (source.startsWith('[') || source.startsWith('<')) return;
+  const char = autolinkSwallowedChar(source);
+  if (char === null) return;
+  const code = `U+${char.codePointAt(0)?.toString(16).toUpperCase().padStart(4, '0')}`;
+  const shown = source.length > 80 ? `${source.slice(0, 40)}…${source.slice(-40)}` : source;
+  error(file, `bare URL ${shown}${where} swallows "${char}" (${code}) into the link: add a space before it or write <url>`);
 }
 
 /** Normalize a link/image reference label the way CommonMark matches them (case-fold, collapse whitespace). */
