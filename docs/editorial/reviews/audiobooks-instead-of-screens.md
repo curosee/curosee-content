@@ -105,6 +105,8 @@ Optional:
 
 - None. sourceHash dfd0877fd355eda9, status machine, title 59 characters. The table (3 rows × 4 columns), the three tests, WHO 2026 (speakers, avoid headphones where possible, below ۶۰٪, parental loudness limit), the trial (314 children aged 8 to 10, eight weeks, twice a week, no gain on general vocabulary), AAP 2026, under 2, the UK review, 15 minutes, ages 3 to 8 and the four footnotes match. Choking: under 3, small parts, magnet or button battery, «فوراً کمک اورژانسی بگیرید»: complete. The two AAP quotes are given as reported speech, without quotation marks: fine under the translated-quotes rule.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: optional polish applied (title « à la place des écrans ? », heading « L'histoire n'est pas le problème », « quelques données »); 'Questions and answers'/'Q&A portal' glosses in French.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
