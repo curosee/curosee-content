@@ -96,6 +96,8 @@ Checked: the carbon monoxide sentence is complete (nunca carbón ni barbacoa den
 
 Optional: none.
 
+Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = title «کارت‌های فعالیت بدون صفحه‌نمایش: همه با هم»; footnote years and dates in Persian.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
