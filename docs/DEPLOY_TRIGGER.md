@@ -26,6 +26,25 @@ That starts **Deploy to Production (app/content only)** in the app repo
 are pending, and smoke-tests the new build. The app build validates the content once more and
 fails on invalid published content, so a bad merge cannot reach the site.
 
+## The editor (editor.curosee.com)
+
+The editor is deployed the same way, by the app repo's **Deploy Editor** workflow
+(`.github/workflows/deploy-editor.yml` there). The **Editor** workflow here
+(`.github/workflows/editor.yml`) requests it after its checks pass on a push to `main` that
+changed `editor/`, with the same token and the same rules: the checks run in a job without
+secrets, a second job without checkout asks the GitHub API which files changed, and the job that
+holds the token runs a single `curl`:
+
+```bash
+curl -X POST -H "Authorization: Bearer $APP_DEPLOY_TOKEN" \
+  https://api.github.com/repos/curosee/curosee.com/actions/workflows/deploy-editor.yml/dispatches \
+  -d '{"ref":"main","inputs":{"content_ref":"main"}}'
+```
+
+**Deploy Editor** only deploys commits of this repo's `main`, and a run started by the trigger bot
+only the tip of `main`. Content-only pushes do not redeploy the editor: it reads content from
+GitHub. Owner setup: [cms-editor.md](cms-editor.md) §3.5.
+
 ## Setup (owner, once)
 
 The workflow does nothing until this secret exists; it stays green and prints a notice.
@@ -39,7 +58,9 @@ The workflow does nothing until this secret exists; it stays green and prints a 
 2. In **this** repo: Settings → Secrets and variables → Actions → New repository secret
    `APP_DEPLOY_TOKEN` = the token.
 3. Test: Actions → **Trigger app deploy** → Run workflow (on `main`), then check the
-   **Deploy to Production (app/content only)** run in `curosee/curosee.com`.
+   **Deploy to Production (app/content only)** run in `curosee/curosee.com`. For the editor:
+   Actions → **Editor** → Run workflow on `main` with *deploy* ticked, then check the
+   **Deploy Editor** run there.
 
 Notes:
 
