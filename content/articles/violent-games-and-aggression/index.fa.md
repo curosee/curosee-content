@@ -43,7 +43,7 @@ legacy:
 
 - **ارتباطی کوچک.** مروری در سال ۲۰۱۸، ۲۴ پژوهش بلندمدت روی بیش از ۱۷٬۰۰۰ کودک و نوجوان، با میانگین سنی ۹ تا ۱۹ سال، را با هم ترکیب کرد. بازی با بازی‌های خشن با افزایش کوچکی در پرخاشگری جسمی در طول زمان همراه بود، حتی با در نظر گرفتن رفتار پیشین.[^1]
 - **بدون ارتباط.** پژوهشی در سال ۲۰۱۹ روی ۱٬۰۰۴ نوجوان ۱۴ و ۱۵ سالهٔ بریتانیایی، که برنامهٔ تحلیلش از پیش ثبت شده بود، هیچ ارتباطی میان بازی با بازی‌های خشن و رفتار پرخاشگرانه‌ای که والدین یا مراقبانشان گزارش کردند نیافت.[^2]
-- **دیدگاه متخصصان.** انجمن روان‌شناسی آمریکا (APA، ۲۰۲۰) ارتباط میان بازی‌های خشن و رفتار پرخاشگرانه را قابل‌اعتماد می‌داند و این بازی‌ها را یکی از عوامل خطر در میان عوامل بسیار به شمار می‌آورد. این انجمن همچنین هشدار می‌دهد که مقصر دانستن بازی‌های ویدئویی برای خشونت، مثل تیراندازی‌های جمعی، «از نظر علمی درست نیست».[^3]
+- **دیدگاه متخصصان.** انجمن روان‌شناسی آمریکا (APA، ۲۰۲۰) ارتباط میان بازی‌های خشن و رفتار پرخاشگرانه را قابل‌اعتماد می‌داند و این بازی‌ها را یکی از عوامل خطر در میان عوامل بسیار به شمار می‌آورد. این انجمن همچنین هشدار می‌دهد که مقصر دانستن بازی‌های ویدئویی برای خشونت، مثل تیراندازی‌های جمعی، از نظر علمی درست نیست.[^3]
 
 ## فرق پرخاشگری و خشونت چیست؟
 
@@ -53,7 +53,7 @@ legacy:
 
 انجمن روان‌شناسی آمریکا یادآوری می‌کند که بخش بسیار کمی از این پژوهش‌ها کودکان زیر ۱۰ سال را شامل می‌شد.[^3] اما می‌دانیم کودکان خردسال با تقلید یاد می‌گیرند و تشخیص خیال از واقعیت برایشان سخت‌تر است.
 
-- **محتوای ساخته‌شده برای سنشان را انتخاب کنید.** مقالهٔ ما دربارهٔ [انتخاب ویدئوها و برنامه‌های خوب](/articles/choose-good-videos-for-kids) نکته‌های کاربردی دارد و [ابزار پیشنهاد محتوای](/tools/content-recommender) ما می‌تواند ایده بدهد.
+- **محتوای ساخته‌شده برای سنشان را انتخاب کنید.** مقالهٔ ما دربارهٔ [انتخاب ویدئوها و برنامه‌های خوب](/articles/choose-good-videos-for-kids) نکته‌های کاربردی دارد و ابزار [برنامه، بازی و سریال مناسب سن](/tools/content-recommender) ما می‌تواند ایده بدهد.
 - **هر وقت توانستید با هم تماشا و بازی کنید**، به‌ویژه با بازی‌ها یا برنامه‌های تازه.
 - **آنچه را می‌بینید نام ببرید.** «خیلی عصبانی است. به جای زدن چه کار دیگری می‌توانست بکند؟»
 - **پخش خودکار را خاموش کنید** تا یک ویدئو به چیزی شدیدتر نرسد.
@@ -117,12 +117,12 @@ legacy:
 
 این مقاله اطلاعات عمومی است و جای توصیهٔ پزشکی را نمی‌گیرد. اگر نگران فرزندتان هستید، با پزشک خود یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: Prescott AT, Sargent JD, Hull JG (2018). Metaanalysis of the relationship between violent video game play and physical aggression over time. *Proceedings of the National Academy of Sciences*, 115(40), 9882-9888. https://doi.org/10.1073/pnas.1611617114
-[^2]: Przybylski AK, Weinstein N (2019). Violent video game engagement is not associated with adolescents' aggressive behaviour: evidence from a registered report. *Royal Society Open Science*, 6(2), 171474. https://doi.org/10.1098/rsos.171474
-[^3]: American Psychological Association (2020). APA Resolution on Violent Video Games (February 2020 revision to the 2015 resolution). https://www.apa.org/about/policy/resolution-violent-video-games.pdf
+[^1]: Prescott AT, Sargent JD, Hull JG (۲۰۱۸). Metaanalysis of the relationship between violent video game play and physical aggression over time. *Proceedings of the National Academy of Sciences*, 115(40), 9882-9888. https://doi.org/10.1073/pnas.1611617114
+[^2]: Przybylski AK, Weinstein N (۲۰۱۹). Violent video game engagement is not associated with adolescents' aggressive behaviour: evidence from a registered report. *Royal Society Open Science*, 6(2), 171474. https://doi.org/10.1098/rsos.171474
+[^3]: American Psychological Association (۲۰۲۰). APA Resolution on Violent Video Games (بازنگری فوریهٔ ۲۰۲۰ در قطعنامهٔ ۲۰۱۵). https://www.apa.org/about/policy/resolution-violent-video-games.pdf
 [^5]: PEGI. What do the labels mean? https://pegi.info/what-do-the-labels-mean
 [^6]: ESRB. Ratings guide. https://www.esrb.org/ratings-guide/
 
 [^8]: American Academy of Pediatrics (HealthyChildren.org). Where we stand: spanking. https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Where-We-Stand-Spanking.aspx
 
-[^9]: Cleveland Clinic. How to talk to your kids about tragedy (on being honest). https://health.clevelandclinic.org/how-to-talk-to-your-kids-about-tragedy/
+[^9]: Cleveland Clinic. How to talk to your kids about tragedy (دربارهٔ صادق بودن). https://health.clevelandclinic.org/how-to-talk-to-your-kids-about-tragedy/
