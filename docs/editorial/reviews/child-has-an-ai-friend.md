@@ -137,6 +137,8 @@ None blocking. Optional:
 - Six footnotes, reader-visible parts in Persian. Links and markers identical. Title 48, description 159, status machine. ی/ک, ZWNJ, digits, punctuation correct; Latin share 1.5% outside footnotes.
 - Optional: opening «وقتی نگران شوید که جای آدم‌ها را بگیرد، ...» can read as "when you worry that it replaces people". Plainer: «جای نگرانی وقتی است که جای آدم‌ها را بگیرد، پنهانی یا جنسی شود، یا چیزهایی را بشنود که فرزندتان به هیچ‌کس دیگری نمی‌گوید.» «ما برای بزرگسالان نگه می‌داشتیم» can read as "we used to": «پیشنهاد ما این است که برنامهٔ همدم ... فقط برای بزرگسالان بماند.» [^2] «Kurian N. (2024)» could read «(۲۰۲۴)».
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French ('Sur Kurian', UNICEF Amérique latine et Caraïbes as in explain-ai-to-a-child).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
