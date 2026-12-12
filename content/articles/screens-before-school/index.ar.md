@@ -19,7 +19,7 @@ draft: false
 
 ## ماذا تفعل الرسوم المتحركة الصباحية، بحسب ما نعرفه
 
-تضع نصائح الحكومة الفرنسية للعائلات "تجنّب الشاشات عند الاستيقاظ" بين العادات اليومية الجيدة.[^1] وتقف دراستان وراء هذا القلق.
+تضع نصائح الحكومة الفرنسية للعائلات "تجنّب الشاشات عند الاستيقاظ" (ترجمتنا) بين العادات اليومية الجيدة.[^1] وتقف دراستان وراء هذا القلق.
 
 في فرنسا، قارن باحثون 167 طفلًا تتراوح أعمارهم بين 3 سنوات ونصف و6 سنوات ونصف لديهم اضطراب في اللغة بـ109 أطفال ليس لديهم هذا الاضطراب. وكانت الشاشات صباحًا قبل الحضانة أو المدرسة أكثر شيوعًا بمرتين في المجموعة الأولى: 44% مقابل 22%.[^2] هذا ارتباط، لا دليل. فالدراسة لا تستطيع أن تقول أيهما جاء أولًا، ولا ما الذي كان مختلفًا أيضًا في تلك البيوت.
 
@@ -58,8 +58,8 @@ draft: false
 
 هذا المقال معلومات عامة وليس نصيحة طبية. إن كنتم قلقين على طفلكم، تحدّثوا إلى طبيبكم أو إلى مختصّ مؤهّل.
 
-[^1]: French government, solidarites.gouv.fr (2 July 2025, updated 31 March 2026). Écrans : des risques pour la santé physique et mentale des enfants. https://solidarites.gouv.fr/enfants-et-ecrans-des-risques-sanitaires-reels-un-accompagnement-necessaire
+[^1]: الحكومة الفرنسية، solidarites.gouv.fr (2 يوليو 2025، حُدّثت في 31 مارس 2026). Écrans : des risques pour la santé physique et mentale des enfants. https://solidarites.gouv.fr/enfants-et-ecrans-des-risques-sanitaires-reels-un-accompagnement-necessaire
 
-[^2]: Collet M, et al. (2020). Does screen time in young children contribute to the development of primary language disorders? A case-control study in Ille-et-Vilaine. Summary in *Bulletin épidémiologique hebdomadaire*, 2020(1). Santé publique France. https://www.santepubliquefrance.fr/index.php/en/regions-et-territoires/bretagne/article/does-screen-time-young-children-contribute-development-primary-language-disorders-a-case-control
+[^2]: Collet M, et al. (2020). Does screen time in young children contribute to the development of primary language disorders? A case-control study in Ille-et-Vilaine. ملخّص في *Bulletin épidémiologique hebdomadaire*, 2020(1). Santé publique France. https://www.santepubliquefrance.fr/index.php/en/regions-et-territoires/bretagne/article/does-screen-time-young-children-contribute-development-primary-language-disorders-a-case-control
 
 [^3]: Lillard AS, Peterson J (2011). The immediate impact of different types of television on young children's executive function. *Pediatrics*, 128(4), 644-649. https://doi.org/10.1542/peds.2010-1919
