@@ -133,6 +133,18 @@ Translator ar (translator-ar-12), fix: safety sentence replaced with the full co
 
 None. Checked bda3902: the safety sentence is now «راجعوا طبيبًا في أقرب وقت ... أو إن لم يغادر البيت أو لم يذهب إلى المدرسة منذ أسابيع», as corrected; «إلى الانفراد» with «إليه» agrees; the description (134 characters) drops the added sentence and «لدى ابنكم المراهق» only names who is watched, as the title does. Declining optional 3 is fine (generic masculine). Nothing else changed; sourceHash 9ca4ed599072db65 = source Hash, status machine.
 
+### Language es (language-es-13, round 1)
+
+On es Text 553d98bc335cf09f against en Text 6151d1b0f7e396bb. None.
+
+Checked: "See a doctor soon" kept as «Consulta pronto a un médico», with "Acude antes si es grave o va a peor."; the weeks-at-home sign keeps both negatives («si lleva semanas sin salir de casa ni ir a clase»); the "Get help today" column («Busca ayuda hoy») keeps all four cells (desmayo or refusing to eat or drink, sudden fear of the phone, talk of self-harm or not wanting to live) and the empty ones stay empty; the phone paragraph is complete (not their fault, never punish, together tonight rather than taking it, no picture opened; never screenshot, copy, send on or show the school, real or AI-made, even to report it; keep the messages, no contact even with someone known, police or child-protection service); no door removal, room ban or secret checks; both help-wording sentences word for word, then «¿Estás pensando en suicidarte?» and "Asking does not put the idea in their head"; the disclaimer. «déprime» stays in French, as HAS wrote it, with the gloss (bajón): that keeps the translated-quotes rule. Facts: Sunday 13:00, 15 years, Friday, two weeks (four times), 2675, about 14, one year, ages 12 to 18, 5 minutes, two minutes, every link and footnote date; reader-visible footnote parts in Spanish, source titles kept. Names: [tarjetas «Primero, la conexión»](/printables/connection-first) as in content/pocket-aids/connection-first/index.es.yml (and two other es articles); [Palabras que abren puertas](/courses/words-that-open-doors) as in course-names.md. Title «Mi hijo adolescente vive en su cuarto: ¿cuándo preocuparme?» (59 characters): "vive en su cuarto" is the usual Spanish hyperbole for "stays in their room all day", same meaning, within 60. Status machine, sourceHash 9ca4ed599072db65 matches. «No te estoy regañando» for "I'm not cross" avoids enfadado/enojado: good neutral choice. No vosotros.
+
+Optional, not a fail:
+
+- "Llamas para comer" can read as a phone call in Latin America. Suggest: "Llamas a la puerta para comer".
+- "bajón" now appears twice in one sentence (the gloss and "un bajón en los estudios"). Suggest: "una caída en los estudios".
+- Link text "pantallas, ansiedad y bajo ánimo": "ánimo bajo" is the more usual order.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -145,4 +157,6 @@ None. Checked bda3902: the safety sentence is now «راجعوا طبيبًا ف
 | Language fr        | pending |                  |                  |            |
 | Translator ar      | written |                  | translator-ar-12 | 2026-12-11 |
 | Language ar        | pass    | 570721b9b86e482a | language-ar-11   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-13 | 2026-12-11 |
+| Language es        | pass    | 553d98bc335cf09f | language-es-13   | 2026-12-11 |
 | Advisor            | pass    | 6151d1b0f7e396bb | advisor          | 2026-12-11 |
