@@ -71,6 +71,15 @@ Pass. Safety compared word by word: "no hay nada que tratar"; doctor or school i
 
 Pass. "pregúntale por el rato que pasa deslizando en el móvil" applied; nothing else changed. sourceHash a92f4990da643855, machine, title 48.
 
+### Language fa (language-fa-3, round 1)
+
+- None. «پوسیدگی مغز» is the usual Persian rendering of the 2024 Oxford word, with "brain rot" in brackets on first mention: good. Safety matches: concentration, sleep, mood or results down for weeks to the doctor or school, lost skills to a doctor soon, both help sentences word for word. Facts: ۱۲ ساله, ۲۰۲۴, ۲۳۰٪, Thoreau ۱۸۵۴ _Walden_, Griffith ۲۰۲۵, ۷۱ / ۹۸٬۲۹۹, Asia, ۹٬۸۵۵ aged ۹ تا ۱۰, two years; four footnotes and links unchanged; course title «گوشی شما رئیس شما نیست» right. Frontmatter: sourceHash a92f4990da643855 matches, status machine, title 50 characters, description 150.
+- Optional: "supposed deterioration" is «زوال ظاهری», and the next paragraph leans on that word. «ظاهری» can mean "visible"; «زوال ادعایی» (and «به واژهٔ «ادعایی» دقت کنید») says "claimed, not shown" more plainly. "اما نشان می‌دهد که «پوسیدن» تصویر درستی نیست" is a bit stronger than "suggests": «اما حاکی از آن است که ...».
+
+### Language fa (language-fa-3, round 2)
+
+- Optional notes applied: «زوال ادعایی» in the definition and «به واژهٔ «ادعایی» دقت کنید» both changed together, and «حاکی از آن است». The diff touches nothing else. None.
+
 ## Verdicts
 
 | Check              | Verdict                                     | Text             | By              | Date       |
@@ -84,4 +93,6 @@ Pass. "pregúntale por el rato que pasa deslizando en el móvil" applied; nothin
 | Language fr        | pass                                        | c1c2c5fd765392da | language-fr-4   | 2026-12-11 |
 | Translator es      | written                                     |                  | translator-es-4 | 2026-12-11 |
 | Language es        | pass                                        | 11d02fcbeb263eac | language-es-4   | 2026-12-11 |
+| Translator fa      | written                                     |                  | translator-fa-3 | 2026-12-11 |
+| Language fa        | pass                                        | e0a614a488601fa1 | language-fa-3   | 2026-12-11 |
 | Advisor            | pass                                        | a5449cb84a9cafaf | advisor         | 2026-12-11 |

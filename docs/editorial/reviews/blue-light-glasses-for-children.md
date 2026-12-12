@@ -88,6 +88,15 @@ Pass. Safety compared word by word: "Di que no, salvo que un oftalmólogo recete
 
 Pass. "las lentes graduadas" and "frente a una pantalla" applied; nothing else changed. sourceHash fa0dcb06338f6fd9, machine, title 45.
 
+### Language fa (language-fa-3, round 1)
+
+- None. Safety matches: "say no, unless an eye doctor prescribes a tint", eye test soon for the listed signs, «نوبت فوری» for blurred or double sight or flashing lights, emergency number or hospital for sudden loss of sight or sudden severe pain, sleep poor for weeks to the doctor, «هرگز مستقیم به خورشید نگاه نکنید», «دور از رفت‌وآمد ماشین‌ها». Facts: ۴۰ یورو, Cochrane ۲۰۲۳, ۱۷ / ۶۱۹, six trials 3/3, ۱۳ boys ۱۵ تا ۱۷, every two years from three; table cells, six footnotes and links unchanged. Frontmatter: sourceHash fa0dcb06338f6fd9 matches, status machine, title 41 characters, description 158. Reads as Persian.
+- Optional: the tool is called «خواب و صفحه‌ها» in the app (messages/fa.json toolSleepRisk.title); "[سنجش خواب و صفحه‌نمایش]" works as a description, but «ابزار [خواب و صفحه‌ها]» would match what the parent sees. "اما خوابشان ... تغییری نکرد، عملکردشان در صبح روز بعد هم تغییری نکرد." reads better with «و»: «... تغییری نکرد و عملکردشان در صبح روز بعد هم.»
+
+### Language fa (language-fa-3, round 2)
+
+- Optional notes applied: «ابزار ما، [خواب و صفحه‌ها](/tools/sleep-risk-calculator)، ...» and «... تغییری نکرد و عملکردشان در صبح روز بعد هم.»; link target unchanged. The diff touches nothing else. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -101,4 +110,6 @@ Pass. "las lentes graduadas" and "frente a una pantalla" applied; nothing else c
 | Language ar        | pass    | 64ecc6f2b9e7e892 | language-ar-2     | 2026-12-11 |
 | Translator es      | written |                  | translator-es-4   | 2026-12-11 |
 | Language es        | pass    | cef5a8bb189b25fb | language-es-4     | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-3   | 2026-12-11 |
+| Language fa        | pass    | 9a0fd23e247cb23f | language-fa-3     | 2026-12-11 |
 | Advisor            | pass    | 333a94ad390a1d81 | advisor           | 2026-12-11 |

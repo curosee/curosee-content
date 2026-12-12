@@ -132,6 +132,15 @@ Pass. Every time converted to the 24-hour clock checked against the source: 21:1
 
 Pass. New title "¿A qué hora debe acostarse mi hijo? Horas de sueño y tabla" (58); "no parar quieto", "le falta el aire" and "para los niños de 1 a 4 años" applied, no sign lost. Nothing else changed; sourceHash 803abd0943e3284a, machine.
 
+### Language fa (language-fa-3, round 1)
+
+- None. "Find your wake-up time on the left" became «در ستون سمت راست»: correct, because the wake-up column is the table's first column and the fa page renders right to left, so it sits on the right. Every table cell checked (16 bold times and ranges), hours list (AASM ۲۰۱۶, WHO ۲۰۱۹ for ۱ تا ۴), nine in ten / half, four days for ۳ تا ۱۰, within an hour, up to two hours, ۲۹٬۲۸۷ under three, twelve Asian and five English-speaking; six footnotes, links and the anchor unchanged. Safety matches: «به‌سختی نفس می‌کشد» with the emergency sentence, the rest of help-wording word for word, the self-harm sentence, the doctor list (loud snoring, gasps or stops breathing, worn out, sleeps far more, can't settle after weeks, teenager low for weeks). Frontmatter: sourceHash 803abd0943e3284a matches, status machine, title 56 characters, description 145.
+- Optional: "با وجود خواب کافی در طول روز از پا افتاده است" can be read as "despite enough sleep during the day"; add a comma: «با وجود خواب کافی، در طول روز از پا افتاده است». "ما به نوجوان اجازه می‌دادیم" and "ما اول به بچه‌ها شام می‌دادیم" can read as "we used to"; «پیشنهاد ما این است که نوجوان خودش انتخاب کند...» and «در روزهای مدرسه، پیشنهاد ما این است که اول به بچه‌ها شام بدهید.» «ساعت زنگ‌دار» could be «زنگ ساعت».
+
+### Language fa (language-fa-3, round 2)
+
+- Optional notes applied: heading «از زنگ ساعت شروع کنید» (no anchor links to it), «پیشنهاد ما این است که ...» in both places, and the comma in «با وجود خواب کافی، در طول روز». The diff touches nothing else. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -145,4 +154,6 @@ Pass. New title "¿A qué hora debe acostarse mi hijo? Horas de sueño y tabla" 
 | Language ar        | pass    | 9510b89365bcd22c | language-ar-3   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |
 | Language es        | pass    | fc8a0f625d2d7256 | language-es-4   | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-3 | 2026-12-11 |
+| Language fa        | pass    | 8d3dfa75a0cdfa93 | language-fa-3   | 2026-12-11 |
 | Advisor            | pass    | 2453610759797052 | advisor         | 2026-12-11 |

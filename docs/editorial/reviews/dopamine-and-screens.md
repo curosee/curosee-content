@@ -101,6 +101,15 @@ Optional: "الأمفيتامين، وهو مخدّر منشّط" → "الأم�
 
 None. Fixed as given (909f0fd): "كل ما يحدث أن العادة لا تتلقّى مكافأة. فهي لم تُمحَ، ..." now says the habit simply isn't rewarded and hasn't been unlearned. Optional "عقار منشّط" applied. Nothing else changed.
 
+### Language fa (language-fa-3, round 1)
+
+- None. Safety matches: ask the doctor before any supplement, «بدون مشورت با پزشکش آن را قطع نکنید و تغییر ندهید». Facts: ۱۰ ساله, 1990s, London ۱۹۹۸, eight men ۳۶ تا ۴۶, amphetamine (not cocaine), seven volunteers, ۱۵۴ fourteen-year-olds, پنجاه‌پنجاه; table cells, six footnotes and links unchanged; course title «چرا فرزندم به آن صفحه‌نمایش چسبیده است؟» right. Frontmatter: sourceHash 327bcd88a1cdb076 matches, status machine, title 46 characters, description 146. Reads as Persian.
+- Optional: "پس ما «سیل» و «سم‌زدایی» را کنار می‌گذاشتیم و ... نگاه می‌کردیم" can read as "we used to"; «پس پیشنهاد ما این است که «سیل» و «سم‌زدایی» را کنار بگذاریم و به جایش به نشانه‌ها نگاه کنیم». «روزه‌های دوپامین» / «یک روزه» carry a religious echo the source doesn't have; «پرهیز افراطی از دوپامین» / «یک دورهٔ پرهیز» would avoid it.
+
+### Language fa (language-fa-3, round 2)
+
+- Optional notes applied: «پرهیز افراطی از دوپامین», «دورهٔ پرهیز», «پیشنهاد ما این است که ... کنار بگذاریم و ... نگاه کنیم». The diff touches nothing else. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -114,4 +123,6 @@ None. Fixed as given (909f0fd): "كل ما يحدث أن العادة لا تت�
 | Language fr        | pass    | 2686f6a730df6563 | language-fr-4     | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-4   | 2026-12-11 |
 | Language ar        | pass    | 38510f51633c969c | language-ar-3     | 2026-12-11 |
+| Translator fa      | written |                  | translator-fa-3   | 2026-12-11 |
+| Language fa        | pass    | c8e81f444404a94b | language-fa-3     | 2026-12-11 |
 | Advisor            | pass    | 6fa2bbc9482037ba | advisor           | 2026-12-11 |

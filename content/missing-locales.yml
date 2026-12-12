@@ -13,17 +13,11 @@ articles:
   audiobooks-instead-of-screens:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
-  bedtime-by-age:
-    locales: [fa]
-    reason: due 2027-01-01
   bedtime-routine-chart:
     locales: [fa]
     reason: due 2026-12-25
   block-adult-sites-home-router:
     locales: [fr, es, fa]
-    reason: due 2026-12-25
-  blue-light-glasses-for-children:
-    locales: [fa]
     reason: due 2026-12-25
   boredom-jar-ideas:
     locales: [fr, es, ar, fa]
@@ -46,9 +40,6 @@ articles:
   do-social-media-bans-work:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
-  dopamine-and-screens:
-    locales: [fa]
-    reason: due 2026-12-25
   explain-ai-to-a-child:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
@@ -66,9 +57,6 @@ articles:
     reason: due 2026-12-25
   games-to-play-with-nothing:
     locales: [fr, es, ar, fa]
-    reason: due 2026-12-25
-  how-long-screen-detox-takes:
-    locales: [fa]
     reason: due 2026-12-25
   how-many-hours-of-video-games:
     locales: [fr, es, ar, fa]
@@ -127,9 +115,6 @@ articles:
   screen-free-activities-for-teens:
     locales: [fr, es, ar, fa]
     reason: due 2026-12-25
-  screens-and-speech-delay:
-    locales: [fa]
-    reason: due 2026-12-25
   screens-before-school:
     locales: [es, fa]
     reason: due 2026-12-25
@@ -165,9 +150,6 @@ articles:
     reason: due 2026-12-25
   weekly-screen-schedule:
     locales: [fr, es, ar, fa]
-    reason: due 2026-12-25
-  what-is-brain-rot:
-    locales: [fa]
     reason: due 2026-12-25
   whatsapp-age-and-class-groups:
     locales: [es, ar, fa]
