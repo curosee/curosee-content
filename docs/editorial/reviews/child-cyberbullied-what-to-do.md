@@ -37,6 +37,8 @@ Editor fa, round 2 (2026-12-12), editor-fa-r2: source follow-up carried over: le
 
 Editor fr, round 2 (2026-12-12), editor-fr-r2: carried over the 4c7b7897 source change. Opening now points to our article « quand quelqu'un menace de diffuser des photos de votre enfant »; 24-hour step 6 adds the line sending readers to the sextortion section first when someone they know threatens with sexual pictures; the sextortion section is now the source's single paragraph (direct question « Est-ce que tu penses à te tuer ? », as in child-blackmailed-online fr; don't block or report a known person's account yet; links to child-blackmailed-online and signs-of-online-grooming with their fr link names); grooming/sextortion definitions, numbered steps, Take It Down and the old footnotes 3, 4, 7-11 removed; footnotes renumbered as in en (UK Government [^3], National Domestic Violence Hotline (États-Unis) [^4]); sourceHash refreshed.
 
+Editor es, round 2 (2026-12-12), editor-es-r2: footnote 3, "UK Government" to «Gobierno del Reino Unido», as in the other es footnotes.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By        | Date       |
