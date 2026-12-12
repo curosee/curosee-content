@@ -69,7 +69,7 @@ legacy:
 - فرزندتان پیام‌ها را در استراحت‌های برنامه‌ریزی‌شده، مثلاً هر ۳۰ دقیقه، نگاه می‌کند.
 - اگر تکالیف به صفحه‌نمایش نیاز دارد، اول برنامه‌ها و زبانه‌های دیگر را ببندید.
 
-[برنامه‌ریز خانوادگی](/tools/family-scheduler) ما می‌تواند به شما کمک کند تکالیف، فعالیت‌ها و زمان‌های بدون صفحه‌نمایش کل هفته را برنامه‌ریزی کنید.
+[برنامه‌ریز زمان صفحه برای خانواده](/tools/family-scheduler) ما می‌تواند به شما کمک کند تکالیف، فعالیت‌ها و زمان‌های بدون صفحه‌نمایش کل هفته را برنامه‌ریزی کنید.
 
 ## گوشی شب کجا بخوابد؟
 
@@ -107,13 +107,13 @@ legacy:
 3. در بخش عملی کمکش کنید: پیامی به والدین دوستش، یک ساعت مشخص، رفت‌وآمد.
 4. بعد بپرسید از چه چیزی لذت برد. آن را به یک عادت تبدیل کنید.
 
-برگهٔ چاپی: قواعد گروه‌های گفت‌وگو را روی [توافق‌نامهٔ خانوادگی خالی](/print/family-agreement-blank) ما بنویسید. یک فهرست دست‌نویس روی در یخچال هم کار را راه می‌اندازد.
+برگهٔ چاپی: قواعد گروه‌های گفت‌وگو را روی [توافق‌نامه‌ی رسانه‌ای خانواده (خالی)](/print/family-agreement-blank) بنویسید. یک فهرست دست‌نویس روی در یخچال هم کار را راه می‌اندازد.
 
 این مقاله اطلاعات عمومی است و جای توصیهٔ پزشکی را نمی‌گیرد. اگر نگران فرزندتان هستید، با پزشک خود یا یک متخصص واجد شرایط صحبت کنید.
 
-[^1]: World Health Organization (2020). *WHO guidelines on physical activity and sedentary behaviour*. https://www.who.int/publications/i/item/9789240015128
-[^2]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
-[^3]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (2024). *Enfants et écrans. À la recherche du temps perdu* (Proposition 13). https://www.vie-publique.fr/rapport/293978-exposition-des-enfants-aux-ecrans-rapport-au-president-de-la-republique
-[^4]: Carter B, Rees P, Hale L, Bhattacharjee D, Paradkar MS (2016). Association Between Portable Screen-Based Media Device Access or Use and Sleep Outcomes: A Systematic Review and Meta-analysis. *JAMA Pediatrics*, 170(12), 1202-1208. https://doi.org/10.1001/jamapediatrics.2016.2341
-[^5]: Huang S, et al. (2022). Beyond Screen Time: Exploring the Associations between Types of Smartphone Use Content and Adolescents' Social Relationships. *International Journal of Environmental Research and Public Health*, 19(15), 8940. https://doi.org/10.3390/ijerph19158940
-[^6]: Orben A, Przybylski AK, Blakemore SJ, Kievit RA (2022). Windows of developmental sensitivity to social media. *Nature Communications*, 13, 1649. https://doi.org/10.1038/s41467-022-29296-3
+[^1]: World Health Organization (۲۰۲۰). *WHO guidelines on physical activity and sedentary behaviour*. https://www.who.int/publications/i/item/9789240015128
+[^2]: Munzer T, et al.; AAP Council on Communications and Media (۲۰۲۶). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
+[^3]: Commission d'experts sur l'impact de l'exposition des jeunes aux écrans (۲۰۲۴). *Enfants et écrans. À la recherche du temps perdu* (پیشنهاد ۱۳). https://www.vie-publique.fr/rapport/293978-exposition-des-enfants-aux-ecrans-rapport-au-president-de-la-republique
+[^4]: Carter B, Rees P, Hale L, Bhattacharjee D, Paradkar MS (۲۰۱۶). Association Between Portable Screen-Based Media Device Access or Use and Sleep Outcomes: A Systematic Review and Meta-analysis. *JAMA Pediatrics*, 170(12), 1202-1208. https://doi.org/10.1001/jamapediatrics.2016.2341
+[^5]: Huang S, et al. (۲۰۲۲). Beyond Screen Time: Exploring the Associations between Types of Smartphone Use Content and Adolescents' Social Relationships. *International Journal of Environmental Research and Public Health*, 19(15), 8940. https://doi.org/10.3390/ijerph19158940
+[^6]: Orben A, Przybylski AK, Blakemore SJ, Kievit RA (۲۰۲۲). Windows of developmental sensitivity to social media. *Nature Communications*, 13, 1649. https://doi.org/10.1038/s41467-022-29296-3
