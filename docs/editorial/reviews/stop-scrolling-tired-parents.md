@@ -68,6 +68,17 @@ Optional (wording, not a fail):
 
 1. «أو بعد الولادة بقليل، أو حتى بعد سنة» can read as "or even after a year"; the source says "up to a year later": «أو بعد الولادة بقليل، أو في أي وقت حتى سنة بعدها».
 
+### Language es (language-es-12, round 1)
+
+Checked: the NHS list keeps all three signs (sleep even with time to rest, hard to enjoy anything, hopeless or can't cope), given without quotation marks as paraphrase (translated-quotes rule met); onset in pregnancy, soon after birth or up to a year later; fathers and partners; "even if you only have some of the signs"; «la enfermera que te hace el seguimiento» names a person without promising a service. Thoughts of suicide or of harming yourself or your baby: «busca ayuda ahora»; both help-wording.md sentences word for word. The baby line (put the baby somewhere safe such as the cot, leave the room, call someone) is complete. Numbers (23:40, nine, half past ten, 177, 80, Korea, 23:00, 9 a.m., 2 minutes), the pocket-aid title «Surfear las ganas» and course «Recupera tu atención» match. Footnote date in Spanish. Title 49, description 156; sourceHash current; no vosotros.
+
+Pass.
+
+Optional:
+
+- «y los padres y las parejas también pueden tener depresión»: «padres» can read as "parents". The source means fathers: «y también los padres, no solo las madres, y las parejas pueden tener depresión después de tener un bebé».
+- «matrona» is the Spain word; «tu matrona o partera» covers Latin America.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -77,4 +88,6 @@ Optional (wording, not a fail):
 | Quality and safety | pass    | f5169ffd5883db84 | safety-m         | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
 | Language ar        | pass    | 3842a9387ad3e06a | language-ar-10   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-12 | 2026-12-11 |
+| Language es        | pass    | 72cb84e818cb2b1c | language-es-12   | 2026-12-11 |
 | Advisor            | pass    | f5169ffd5883db84 | advisor          | 2026-12-11 |

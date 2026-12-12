@@ -90,6 +90,17 @@ Optional (wording, not a fail):
 1. "only when a trained student _also_ went through the books": add «أيضًا»: «فلم يستفيدوا إلا حين راجع معهم طالب مدرَّب الكتبَ أيضًا عبر الإنترنت، فردًا لفرد، مرتين في الأسبوع.» (without it, a reader may think the tutoring replaced the audiobooks).
 2. The two AAP quotes use straight quotes ("ليس بديلًا مثاليًا"، "لم تُدرَس") where the rest of the ar set uses « »: «ليس بديلًا مثاليًا» (ترجمتنا)، «لم تُدرَس» (ترجمتنا).
 
+### Language es (language-es-12, round 1)
+
+Checked: small figures or cards out of reach of under-3s, who can choke on small parts; no magnet or button battery that can come loose; swallowed: emergency help at once. WHO: built-in or external speakers, avoid headphones where possible, volume below 60 % of the maximum, headphones with a parental limit. The two AAP phrases are given without quotation marks, as paraphrase, so the translated-quotes rule is met. Trial facts (US, 314 children, 8 to 10, eight weeks, words highlighted, the tutored group, no gain on general vocabulary), under 2, the UK review, the table cells and the three tests all match. Printable link text is the live title. Footnote dates and "actualizado" are in Spanish, titles in English. Title 60, description 157; sourceHash current; no vosotros.
+
+Pass.
+
+Optional:
+
+- «Si un niño se traga uno» follows «imán ni ninguna pila»: «Si un niño se traga alguno» reads a little more naturally.
+- «papel y ceras»: «ceras» is mostly Spain; «papel y ceras o crayones» works on both sides of the Atlantic.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -101,4 +112,6 @@ Optional (wording, not a fail):
 | Language fr        | pass    | ee28ec58425266cb | language-fr-11   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
 | Language ar        | pass    | 75abcb2a12bbdc03 | language-ar-10   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-12 | 2026-12-11 |
+| Language es        | pass    | 53faf945a45875bb | language-es-12   | 2026-12-11 |
 | Advisor            | pass    | d63624313a231fcb | advisor          | 2026-12-11 |

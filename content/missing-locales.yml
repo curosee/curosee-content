@@ -2,7 +2,7 @@
 # Format: <collection>: { <key>: { locales: [<locale>, ...], reason: <why> } }
 articles:
   audiobooks-instead-of-screens:
-    locales: [es, fa]
+    locales: [fa]
     reason: due 2026-12-25
   boredom-jar-ideas:
     locales: [fa]
@@ -23,10 +23,10 @@ articles:
     locales: [fr, es, fa]
     reason: due 2026-12-25
   partner-always-on-phone:
-    locales: [fr, es, fa]
+    locales: [fr, fa]
     reason: due 2027-01-01
   phone-away-for-exams:
-    locales: [fr, es, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   ramadan-with-fewer-screens:
     locales: [fa]
@@ -35,10 +35,10 @@ articles:
     locales: [fa]
     reason: due 2027-01-01
   screen-free-activities-for-teens:
-    locales: [es, fa]
+    locales: [fa]
     reason: due 2026-12-25
   stop-scrolling-tired-parents:
-    locales: [fr, es, fa]
+    locales: [fr, fa]
     reason: due 2026-12-25
   teen-stays-in-room:
     locales: [fr, es, fa]
@@ -47,5 +47,5 @@ articles:
     locales: [fa]
     reason: due 2026-12-25
   travel-without-screens:
-    locales: [es, fa]
+    locales: [fa]
     reason: due 2026-12-25

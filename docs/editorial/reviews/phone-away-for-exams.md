@@ -90,6 +90,14 @@ Optional (wording, not a fail):
 1. The title drops "finals" (الثانوية العامة); the full list is in the first sentence, and the three names don't fit in 60 characters, so this is acceptable.
 2. The description adds «حتى يوم الامتحان» at the end ("then protect your sleep"). Closer: «... وأين ينام، ثم احمِ نومك.» (it would fall to about 112 characters, so keep it if the 120 minimum matters more).
 
+### Language es (language-es-12, round 1)
+
+Checked: the teen help section: tell an adult you trust (parent, teacher, school counsellor, doctor) after weeks of bad sleep, over two weeks low or worried, or feeling hopeless; «Si piensas en hacerte daño o en no querer vivir, díselo hoy a un adulto de confianza» keeps "today"; both help-wording.md sentences word for word; for parents, the help-wording sentence and the direct question «¿Estás pensando en suicidarte?», which names it as the source does. Table cells, times (22:40, 21:00, 22:30), 40 minutes, July/June, 88 students, the month and week before, 7798 aged 16-19, 2017, Switzerland 302, Canada 383, 2024 review of 56 studies with 7093 people, ages 15 to 19 all match. Konkur and bac glossed (iraní, francés) without changing the meaning. Course «Reprograma tu día», tool «Reto familiar de descanso de pantallas» and pocket aid «En lugar de deslizar» are the live titles. Footnotes 3 and 4: the reader-visible notes are in Spanish, titles in English. Title 59, description 147; sourceHash current; tú to the teen; no vosotros.
+
+Pass.
+
+Optional: footnote 4, «según el preprint de los autores de 2021»: «según la prepublicación (preprint) de los autores de 2021» is more Spanish.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -101,4 +109,6 @@ Optional (wording, not a fail):
 | Language fa        | pending |                  |                  |            |
 | Translator ar      | written |                  | translator-ar-12 | 2026-12-11 |
 | Language ar        | pass    | de827201007f2ee2 | language-ar-11   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-12 | 2026-12-11 |
+| Language es        | pass    | c86322db2bdeeb9b | language-es-12   | 2026-12-11 |
 | Advisor            | pass    | 7ba5a1afde19acf4 | advisor          | 2026-12-11 |

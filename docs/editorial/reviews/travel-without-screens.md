@@ -81,6 +81,14 @@ None.
 
 Checked: choking lines complete, as in the source: under 3, nothing with small parts, no stickers, nothing they could chew a piece off; balloons refused for children under 8 ("a burst balloon can choke them"); under 5, no hard sweets, lollipops, nuts, popcorn or whole grapes, eating sitting down with an adult watching. "30,000 feet" → «9,000 متر» is right (30,000 ft = 9,144 m). Car safety (hard or heavy things out of reach, Highway Code "secured safely", own country's car seat rules, harness snug) complete; the Highway Code and NHS quotes are paraphrased without quotation marks, every item kept (fixed point, window, talking, music or songs; no reading, films or devices; pharmacist for remedies; breaks for fresh air, water and a walk). Activity link texts match the cards' ar titles; «بطاقات أنشطة بعيدًا عن الشاشات: الجميع معًا» as ruled. Footnotes: dates, "rule 98" and "opened" in Arabic, source titles in English. Title 39 characters, description 131, sourceHash 3ea1b7c92d1bd4f7 = source Hash, status machine.
 
+### Language es (language-es-12, round 1)
+
+Checked: under 3, nothing with small parts, no stickers, nothing they could chew a piece off; hard or heavy things in the boot or wedged in the footwell, out of reach; the Highway Code and NHS wording given without quotation marks, as paraphrase (translated-quotes rule met); car seat rules and a snug harness; finger rhymes only from an adult beside the child, the driver keeps to voice games; breaks about every two hours, moving only when parked; NHS motion sickness advice complete (fixed point, window, talking, music, songs; no reading, films or devices) and the pharmacist line; feeding or sucking on descent, straw for older children; no balloons under 8 (choking); under 5: no hard sweets, lollipops («caramelos duros ni de palo»), nuts, popcorn or whole grapes, eating sitting down and watched. 30,000 feet given as «9000 metros». Activity titles «Canciones con las manos» and «Veo, veo en el camino» are the live ones. Footnote dates and the NHS review/opened dates in Spanish. Title 55, description 156; sourceHash current; no vosotros.
+
+Pass.
+
+Optional: «hasta que el coche esté aparcado»: «estacionado» is understood everywhere; «aparcado» is mostly Spain.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -92,4 +100,6 @@ Checked: choking lines complete, as in the source: under 3, nothing with small p
 | Language fr        | pass    | b83c61631c2d19af | language-fr-11   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
 | Language ar        | pass    | 732b05eec1c86d25 | language-ar-10   | 2026-12-11 |
+| Translator es      | written |                  | translator-es-12 | 2026-12-11 |
+| Language es        | pass    | 0e3190381c18591b | language-es-12   | 2026-12-11 |
 | Advisor            | pass    | 67dc63fd567b5d42 | advisor          | 2026-12-11 |
