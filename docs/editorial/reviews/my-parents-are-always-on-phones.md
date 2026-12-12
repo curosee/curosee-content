@@ -142,6 +142,8 @@ Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 
 Editor ar, round 2 (2026-12-12), editor-ar-r2: danger sentence in "متى تطلبون المساعدة" now the teen-voice ar form of help-wording.md (masculine singular: اتصل، ابحث، تجد، بلدك، فتوجّه، تثق), word for word.
 
+Editor fa, round 2 (2026-12-12), editor-fa-r2: the danger sentence in When to get help (addressed to the teen) is now the teen-voiced fa form of help-wording.md (تو: تماس بگیر، بگرد، کشورت، اعتماد داری، مراجعه کن), word for word.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
