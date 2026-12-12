@@ -110,6 +110,16 @@ Optional:
 - Swaps, accepted: jar → «قوطی» (a tin or box, which keeps the advice "safer than glass"); Saturday → «جمعه» (the Iranian weekend, scene detail); "make a den" → «با پتو کلبه بساز» (how a den is made, no new fact).
 - Optional: «قوطی جای بلند می‌رود» → «قوطی را جایی بلند بگذارید».
 - Optional: "played longer with each toy" → «با هر کدام مدت طولانی‌تری … بازی کردند» (now «بیشتر», which can read as "more often").
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: activity finder link text = site title.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
+
+Editor es, follow-ups (2026-12-12), editor-es-A: link text "buscador de actividades sin pantallas" and "Tarjetas de actividades sin pantallas: todos juntos".
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass.
+
+Editor fr, follow-ups (2026-12-12), editor-fr-A: deck link text = « Cartes d'activités hors écran : tous ensemble » / « : ados ».
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link texts « Cartes d'activités hors écran : tous ensemble » and « … : ados » match messages/fr.json; sentences intact.
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: link text to the together cards = title «کارت‌های فعالیت بدون صفحه‌نمایش: همه با هم».
 
@@ -123,11 +133,11 @@ Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 | Sources            | pass    | 141366ac0280f570 | sources-l        | 2026-12-11 |
 | Quality and safety | pass    | 141366ac0280f570 | safety-l         | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
-| Language fr        | pass    | 52a82bd8cce611dc | language-fr-10   | 2026-12-11 |
+| Language fr        | pass    | bdd3d87f92a4b338 | language-fr-fA   | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
-| Language ar        | pass    | 1094b26766ebeedd | language-ar-9    | 2026-12-11 |
+| Language ar        | pass    | be375ebc17e93fa9 | language-ar-fA   | 2026-12-12 |
 | Translator es      | written |                  | translator-es-11 | 2026-12-11 |
-| Language es        | pass    | 700fbd6f4841019f | language-es-11   | 2026-12-11 |
+| Language es        | pass    | e0913a2d7425a787 | language-es-fA   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
 | Language fa        | pass    | 250f64e6180b96a2 | language-fa-fA   | 2026-12-12 |
 | Advisor            | pass    | 141366ac0280f570 | advisor          | 2026-12-11 |

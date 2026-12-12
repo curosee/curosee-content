@@ -28,7 +28,7 @@ La commission d'experts sur l'exposition des jeunes aux écrans (2024) a propos�
    - *Un smartphone avec internet désactivé* n'est qu'à un réglage de tout le reste. Si vous le choisissez, notre [liste du premier jour](/articles/set-up-childs-new-phone) explique comment le configurer.
 3. **En boutique, posez cinq questions.** Notre liste est dans le tableau ci-dessous.
 4. **À la maison, configurez-le ensemble.** Ajoutez la famille, des amis, l'école et un adulte de confiance qui ne vit pas avec vous. Mettez-vous d'accord sur les numéros inconnus : « Ne réponds pas. Dis-le-moi, et on écoutera le message ensemble. » Si le téléphone partage la position, dites-le, et montrez à votre enfant qui peut la voir. Vérifiez aussi qui d'autre dans votre compte familial peut la voir, par exemple un autre parent. Un téléphone basique peut quand même recevoir des SMS et des photos d'inconnus, alors promettez : « Tu ne perdras jamais ce téléphone parce que tu nous as dit que quelque chose n'allait pas. »
-5. **Écrivez trois ou quatre lignes.** Qui le téléphone appelle, où il charge la nuit, ce qu'on fait avec les numéros inconnus, et la promesse. Notre [accord familial vierge](/print/family-agreement-blank) en imprime déjà deux ; écrivez les deux autres au dos et signez-le ensemble. Pour des règles plus complètes, voyez [un contrat de téléphone pour enfant](/articles/phone-contract-for-kids) ou notre [outil Plan médias familial](/tools/media-plan).
+5. **Écrivez trois ou quatre lignes.** Qui le téléphone appelle, où il charge la nuit, ce qu'on fait avec les numéros inconnus, et la promesse. Notre [Accord familial sur les écrans (vierge)](/print/family-agreement-blank) en imprime déjà deux ; écrivez les deux autres au dos et signez-le ensemble. Pour des règles plus complètes, voyez [un contrat de téléphone pour enfant](/articles/phone-contract-for-kids) ou notre outil [Plan médias familial](/tools/media-plan).
 
 ## Les cinq questions à poser en boutique
 
@@ -36,7 +36,7 @@ La commission d'experts sur l'exposition des jeunes aux écrans (2024) a propos�
 | --- | --- |
 | Y a-t-il un navigateur web ou une boutique d'applis, même dans un menu ? | Alors ce n'est pas un téléphone sans internet. |
 | Quelles applis de messagerie peut-il utiliser ? | Les SMS arrivent sur n'importe quel téléphone. Une appli ajoute les discussions de groupe et les inconnus. |
-| Qui peut utiliser l'appareil photo et le micro ? | Certaines montres pour enfants permettent à l'appli d'un parent d'écouter à l'insu de l'enfant. L'Allemagne interdit ces montres ; son régulateur indique que les notices parlent souvent de « surveillance vocale » ou de « conversation à sens unique ».[^2] Nous n'en achèterions pas, où que vous viviez. |
+| Qui peut utiliser l'appareil photo et le micro ? | Certaines montres pour enfants permettent à l'appli d'un parent d'écouter à l'insu de l'enfant. L'Allemagne interdit ces montres ; son régulateur indique que les notices parlent souvent de « surveillance vocale » ou de « conversation à sens unique » (notre traduction).[^2] Nous n'en achèterions pas, où que vous viviez. |
 | Peut-il n'accepter que les appels des numéros enregistrés ? | Moins d'appels d'inconnus. |
 | Appelle-t-il en 4G ? | Les téléphones qui n'utilisent que la 2G ou la 3G ne pourront plus appeler quand ces réseaux fermeront. |
 

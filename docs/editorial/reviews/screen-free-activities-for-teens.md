@@ -96,6 +96,10 @@ Optional:
 
 - The optional fix is in (f636a61): link text «نظارت و اعتماد». Nothing else changed.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: optional note applied: « de la 4e à la 7e année au Canada (du CM1 à la 5e en France) ».
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -104,7 +108,7 @@ Optional:
 | Sources            | pass    | a226fe0277e5e85d | sources-m        | 2026-12-11 |
 | Quality and safety | pass    | a226fe0277e5e85d | safety-m         | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
-| Language fr        | pass    | 80f2fee45dce0490 | language-fr-11   | 2026-12-11 |
+| Language fr        | pass    | 1533ca7c941f23bc | language-fr-fB   | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
 | Language ar        | pass    | 93ef65a66615cafd | language-ar-10   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |

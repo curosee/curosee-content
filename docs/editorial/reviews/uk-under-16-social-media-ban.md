@@ -142,6 +142,14 @@ Both required fixes are in, word for word: the seo.title is now «Veto a las red
 - Optional: description «شبکه‌های بزرگ باید» → «برنامه‌های بزرگِ فیددار باید» ("big feed apps"); «هنوز آن را پیش‌نویسی معرفی می‌کرد که هنوز وضع نشده است» → «همچنان آن را پیش‌نویسی معرفی می‌کرد که هنوز وضع نشده است»; «پیش از اجرا لغو شد» → «پیش از اجرا ابطال شد» (struck down by a court).
 - Round 2: fixed in 3d47e69. The title is now «طرح ممنوعیت شبکه‌های اجتماعی زیر ۱۶ سال در بریتانیا: از کی؟» (59 characters), with «همچنان» and «ابطال شد» from the optional points. Nothing else changed. Pass.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Plan médias familial ».
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
+Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1-4: dates and notes in Arabic.
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -150,9 +158,9 @@ Both required fixes are in, word for word: the seo.title is now «Veto a las red
 | Sources            | pass    | 5817eee9e3b20b73 | sources-f        | 2026-12-11 |
 | Quality and safety | pass    | 5817eee9e3b20b73 | safety-f         | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-9  | 2026-12-11 |
-| Language ar        | pass    | e320cfa78222e399 | language-ar-8    | 2026-12-11 |
+| Language ar        | pass    | 5d2bae1d4eed4f84 | language-ar-fB   | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-9  | 2026-12-11 |
-| Language fr        | pass    | 27566aa954401df4 | language-fr-9    | 2026-12-11 |
+| Language fr        | pass    | 4a10e2e3ef400cd3 | language-fr-fB   | 2026-12-12 |
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
 | Language es        | pass    | f60abc8343896e2a | language-es-10   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-9  | 2026-12-11 |

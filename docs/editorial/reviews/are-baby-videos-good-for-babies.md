@@ -121,6 +121,16 @@ Sources, follow-up (sources-f, 2026-12-11, Text c8e7b601a0417860): punctuation o
 ### Language fa (language-fa-2, round 2)
 
 - Optional notes applied: "فعلاً کنار می‌گذاریم ... به کار می‌بریم" in the lead and the description (now 158 characters), "دست نگه دارید" in the offline step. The diff touches nothing else. None.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: "fast-paced" quote marked (ترجمتنا); footnotes: dates, access notes and glosses in Arabic (pages, news release).
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
+
+Editor es, follow-ups (2026-12-12), editor-es-A: logopeda glossed at first use (terapeuta del habla y el lenguaje); translated quote «de ritmo rápido» as plain text.
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass. Gloss matches screens-and-speech-delay; «de ritmo rápido» as plain text keeps the UK panel's attribution.
+
+Editor fr, follow-ups (2026-12-12), editor-fr-A: UK panel's 'fast-paced' now reported speech (no quotation marks, rule 7).
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. The UK panel's "fast-paced" is now reported speech (« qualifie de contenus au rythme rapide »), same meaning and attribution.
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژول»; UK group's term پرشتاب no longer in quotation marks (our translation); footnote years and dates in Persian, pages and news-release note in Persian.
 
@@ -135,11 +145,11 @@ Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 | Quality and safety | pass    | c8e7b601a0417860 | safety-f        | 2026-12-11 |
 | Second safety      | pass    | c8e7b601a0417860 | safety2-f       | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
-| Language fr        | pass    | 04e8cf1c3f617590 | language-fr-1   | 2026-12-11 |
+| Language fr        | pass    | f3badd6a835f4c87 | language-fr-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-3 | 2026-12-11 |
-| Language es        | pass    | cd1ece0a008d4482 | language-es-3   | 2026-12-11 |
+| Language es        | pass    | 0fce7549111289d0 | language-es-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
-| Language ar        | pass    | b4fc14710a6c8323 | language-ar-2   | 2026-12-11 |
+| Language ar        | pass    | ef3a6883b6a07f91 | language-ar-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
 | Language fa        | pass    | 5c12a2591d4f62b0 | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | c8e7b601a0417860 | advisor         | 2026-12-11 |

@@ -19,7 +19,7 @@ A la salida del colegio, otra madre asegura con firmeza que «la recomendación 
 
 | Quién y cuándo | Edades | Qué cuenta | La cifra |
 | --- | --- | --- | --- |
-| OMS (2020) | 5 a 17 | Pantallas de ocio | Sin cifra: «limitarlas»[^1] |
+| OMS (2020) | 5 a 17 | Pantallas de ocio | Sin cifra: limitarlas[^1] |
 | AAP, Estados Unidos (2026) | 0 a 18 | Todos los medios | Sin cifra: calidad, contexto y conversación[^2] |
 | Comisión de expertos francesa sobre las pantallas (2024) | 0 a 18 | Todas las pantallas | Sin cifra; si un gobierno fija un límite, prefiere uno semanal a uno diario[^3] |
 | Canadá (2016) | 5 a 17 | Pantallas de ocio | No más de 2 horas al día[^4] |
@@ -38,7 +38,7 @@ Todas estas diferencias eran mínimas: las horas de juego explicaban menos del 1
 
 ## Si tu país da una cifra
 
-La cifra de tu país es un buen punto de partida para hablar con tu hijo, como consejo de ese país, no como un límite médico. Cuenta todas las pantallas de ocio, así que los videojuegos van dentro de ella, no se suman. Acuerda con tu hijo qué parte es para videojuegos y anótalo en el [planificador familiar](/tools/family-scheduler). Para lo que importa más que las horas, consulta las [mejores preguntas que «¿cuántas horas?»](/articles/screen-time-by-age) en nuestra guía del tiempo de pantalla por edades.
+La cifra de tu país es un buen punto de partida para hablar con tu hijo, como consejo de ese país, no como un límite médico. Cuenta todas las pantallas de ocio, así que los videojuegos van dentro de ella, no se suman. Acuerda con tu hijo qué parte es para videojuegos y anótalo en el [planificador familiar de pantallas](/tools/family-scheduler). Para lo que importa más que las horas, consulta las [mejores preguntas que «¿cuántas horas?»](/articles/screen-time-by-age) en nuestra guía del tiempo de pantalla por edades.
 
 ## Una partida, un nivel, un mundo sin fin
 

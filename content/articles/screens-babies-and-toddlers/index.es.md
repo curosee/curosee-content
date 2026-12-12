@@ -45,7 +45,7 @@ Los bebés y los niños pequeños aprenden de las personas, del juego y de la co
 Coinciden en que las personas van primero, pero ponen el límite en lugares distintos.
 
 - **OMS (2019):** no se recomiendan las pantallas para bebés menores de 1 año ni para niños de 1 año. A los 2 años, no más de 1 hora al día sentados frente a una pantalla; cuanto menos, mejor. Se recomienda leer y contar cuentos con un adulto.[^1]
-- **Academia Estadounidense de Pediatría (AAP, 2026):** sin un límite de tiempo fijo. Los menores de 18 meses "aprenden mejor con interacciones en el mundo real". Se pone el foco en ver juntos, en la calidad del contenido y en tiempos en familia sin pantallas.[^2]
+- **Academia Estadounidense de Pediatría (AAP, 2026):** sin un límite de tiempo fijo. Los menores de 18 meses aprenden mejor con interacciones en el mundo real. Se pone el foco en ver juntos, en la calidad del contenido y en tiempos en familia sin pantallas.[^2]
 - **Comisión de expertos francesa (2024):** nada de pantallas antes de los 3 años. Las videollamadas breves y ocasionales con la familia no se condenan.[^3]
 
 Difieren porque cada uno responde a una pregunta distinta. La OMS mira la actividad y el sueño en menores de 5 años, la AAP el contexto y la calidad, y la comisión francesa adopta una postura de precaución. Los tres coinciden en que los niños pequeños aprenden mejor con personas reales, juego y conversación.

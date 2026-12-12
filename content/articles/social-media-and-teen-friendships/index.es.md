@@ -118,13 +118,13 @@ Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy y quéda
 3. Propón una actividad, luego da un paso atrás y deja que ellos lleven la iniciativa.
 4. Después, pregúntale a tu hijo qué le gustó, sin hacer ningún comentario sobre los teléfonos.
 
-Imprime nuestras [ideas para empezar a conversar](/printables/conversation-starters) para las cenas en familia o los viajes en coche.
+Imprime nuestras tarjetas [Abrir la conversación](/printables/conversation-starters) para las cenas en familia o los viajes en coche.
 
 *Este artículo es información general, no consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.*
 
 [^1]: American Psychological Association (2023). Health advisory on social media use in adolescence. https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use
 
-[^2]: National Academies of Sciences, Engineering, and Medicine (2024). Social Media and Adolescent Health. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396. Summary: https://www.nationalacademies.org/news/to-minimize-harms-and-maximize-benefits-of-social-media-to-adolescent-health-new-report-recommends-setting-industrywide-standards-new-protections-against-harassment
+[^2]: National Academies of Sciences, Engineering, and Medicine (2024). Social Media and Adolescent Health. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396. Resumen: https://www.nationalacademies.org/news/to-minimize-harms-and-maximize-benefits-of-social-media-to-adolescent-health-new-report-recommends-setting-industrywide-standards-new-protections-against-harassment
 
 [^3]: Office of the US Surgeon General (2023). Social Media and Youth Mental Health: The U.S. Surgeon General's Advisory. https://www.hhs.gov/sites/default/files/sg-youth-mental-health-social-media-advisory.pdf
 
@@ -132,4 +132,4 @@ Imprime nuestras [ideas para empezar a conversar](/printables/conversation-start
 
 [^5]: Valkenburg PM, van Driel II, Beyens I (2022). The associations of active and passive social media use with well-being: A critical scoping review. *New Media & Society*, 24(2), 530-549. https://doi.org/10.1177/14614448211065425
 
-[^6]: Hampton KN, Shin I (2022). Disconnection More Problematic for Adolescent Self-Esteem than Heavy Social Media Use: Evidence from Access Inequalities and Restrictive Media Parenting in Rural America. *Social Science Computer Review*, 41(2), 626-647 (print issue 2023). https://doi.org/10.1177/08944393221117466
+[^6]: Hampton KN, Shin I (2022). Disconnection More Problematic for Adolescent Self-Esteem than Heavy Social Media Use: Evidence from Access Inequalities and Restrictive Media Parenting in Rural America. *Social Science Computer Review*, 41(2), 626-647 (edición impresa de 2023). https://doi.org/10.1177/08944393221117466

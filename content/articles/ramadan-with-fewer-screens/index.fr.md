@@ -1,7 +1,7 @@
 ---
 translationKey: ramadan-with-fewer-screens
 title: "Ramadan, enfants et moins d'écrans : un tableau de 30 jours"
-description: "Imprimez un tableau à gommettes gratuit de 30 jours pour le ramadan : 30 petites tâches pour les 4 à 14 ans, une par jour, loin de l'écran, jusqu'à l'Aïd."
+description: "Imprimez un tableau d'autocollants gratuit de 30 jours pour le ramadan : 30 petites tâches pour les 4 à 14 ans, une par jour, loin de l'écran, jusqu'à l'Aïd."
 date: "2026-12-11"
 updated: "2026-12-11"
 author: curosee-team
@@ -15,7 +15,7 @@ translation:
 draft: false
 ---
 
-Imprimez [notre tableau à gommettes de 30 jours](/print/sticker-chart-30) et accrochez-le près de la porte de la cuisine. Chaque jour du ramadan, votre enfant tire d'un bol une petite tâche, la fait, et dessine une étoile dans la case du jour. Ce tableau est fait pour l'heure qui précède l'iftar, quand la soupe a besoin de vous et que le dessin animé semble votre seul allié.
+Imprimez notre [Tableau d'autocollants : 30 jours](/print/sticker-chart-30) et accrochez-le près de la porte de la cuisine. Chaque jour du ramadan, votre enfant tire d'un bol une petite tâche, la fait, et dessine une étoile dans la case du jour. Ce tableau est fait pour l'heure qui précède l'iftar, quand la soupe a besoin de vous et que le dessin animé semble votre seul allié.
 
 ## Avant le premier soir
 
@@ -37,7 +37,7 @@ En gras : les tâches qu'un enfant de 4 ans peut faire.
 - **Annoncer le menu comme un serveur.**
 - Écrire une des recettes de grand-mère.
 - Plier les qatayef, une fois refroidis.
-- **Remercier la personne qui a cuisiné, en l'appelant par son prénom.**
+- **Remercier la personne qui a cuisiné, en la nommant.**
 
 ### Pour quelqu'un d'autre
 

@@ -17,7 +17,7 @@ Les devoirs manquent encore, écrit l'école, pour la troisième semaine, et un 
 
 ## Des heures, pas des semaines
 
-Les conseils aux parents de l'UNICEF, rédigés avec Parenting for Lifelong Health, invitent à choisir une conséquence que l'on peut tenir : « confisquer le téléphone d'un adolescent pendant une semaine est difficile à faire respecter. Le confisquer pendant une heure est plus réaliste. »[^1] Une punition abandonnée au troisième jour apprend moins qu'une punition courte que vous tenez.
+Les conseils aux parents de l'UNICEF, rédigés avec Parenting for Lifelong Health, invitent à choisir une conséquence que l'on peut tenir : confisquer le téléphone d'un adolescent pendant une semaine est difficile à faire respecter, le confisquer pendant une heure est plus réaliste.[^1] Une punition abandonnée au troisième jour apprend moins qu'une punition courte que vous tenez.
 
 Dites donc combien de temps : une heure, une soirée, une nuit. Expliquez pourquoi une seule fois, calmement, et rendez le téléphone à l'heure dite, sans sermon. Si votre enfant refuse de le donner, ne le lui arrachez jamais des mains : reculez, et revenez-y quand vous serez calmes tous les deux.
 

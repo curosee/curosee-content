@@ -69,7 +69,7 @@ Mírala o pruébala tú durante un minuto antes que tu hijo. Busca seis cosas.
 5. **Sin anuncios.** Sin publicidad, sin compras dentro de la app, sin ventanas que pidan pagar o seguir viendo.
 6. **Adecuado para la edad.** Hecho para niños pequeños, sin nada que dé miedo ni pensado para niños mayores.
 
-Si falla en dos puntos o más, busca otra cosa. Nuestro [recomendador de contenidos](/tools/content-recommender) puede darte ideas para empezar.
+Si falla en dos puntos o más, busca otra cosa. Nuestra herramienta [Apps, juegos y series según la edad](/tools/content-recommender) puede darte ideas para empezar.
 
 ## ¿Cómo desactivo la reproducción automática y los anuncios?
 

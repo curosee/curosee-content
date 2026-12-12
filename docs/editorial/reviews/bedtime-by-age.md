@@ -140,6 +140,16 @@ Pass. New title "¿A qué hora debe acostarse mi hijo? Horas de sueño y tabla" 
 ### Language fa (language-fa-3, round 2)
 
 - Optional notes applied: heading «از زنگ ساعت شروع کنید» (no anchor links to it), «پیشنهاد ما این است که ...» in both places, and the comma in «با وجود خواب کافی، در طول روز». The diff touches nothing else. None.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: bedtime-chart-blank link text = site title.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
+
+Editor es, follow-ups (2026-12-12), editor-es-A: printable link text "tabla de rutina para dormir (en blanco)"; tool link text "Sueño y pantallas".
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass. Link texts match es.json (Tabla de rutina para dormir (en blanco), Sueño y pantallas).
+
+Editor fr, follow-ups (2026-12-12), editor-fr-A: printable link text = « Tableau de routine du coucher (vierge) ».
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link text « Tableau de routine du coucher (vierge) » matches messages/fr.json.
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = titles «جدول روال خواب (خالی)» and «خواب و صفحه‌ها»; footnote years and dates in Persian.
 
@@ -153,11 +163,11 @@ Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 | Sources            | pass    | 2453610759797052 | sources-3       | 2026-12-11 |
 | Quality and safety | pass    | 2453610759797052 | safety-6        | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-4 | 2026-12-11 |
-| Language fr        | pass    | 80a55faccb904cd7 | language-fr-4   | 2026-12-11 |
+| Language fr        | pass    | f6bbc6d8faaa27ef | language-fr-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
-| Language ar        | pass    | 9510b89365bcd22c | language-ar-3   | 2026-12-11 |
+| Language ar        | pass    | 035e2d7f3c7874ae | language-ar-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |
-| Language es        | pass    | fc8a0f625d2d7256 | language-es-4   | 2026-12-11 |
+| Language es        | pass    | 9e0c40dac620b18d | language-es-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-3 | 2026-12-11 |
 | Language fa        | pass    | c3aaa5551f40f26b | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | 2453610759797052 | advisor         | 2026-12-11 |

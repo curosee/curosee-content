@@ -106,6 +106,16 @@ Checked the diff (999a981): both optional fixes applied as written (« vous pous
 ### Language fa (language-fa-2, round 2)
 
 - Fixed: the "Cooking" row now reads "کاملاً دور از اجاق، قابلمه و ماهیتابهٔ داغ و نوشیدنی‌های داغ". Optional notes also applied (step 1 rewritten, "سراشیبی ملایم"). The diff touches nothing else. None.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: two UK panel quotes marked (ترجمتنا); course link text = لماذا طفلي ملتصق بتلك الشاشة؟; footnotes: dates, access notes and glosses in Arabic (page).
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
+
+Editor es, follow-ups (2026-12-12), editor-es-A: translated UK panel quotes as reported speech.
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass. UK panel sentence in reported speech keeps both claims and the attribution. Optional: age-deck link text could follow the deck title (Tarjetas de actividades sin pantallas: de 0 a 2 años).
+
+Editor fr, follow-ups (2026-12-12), editor-fr-A: UK panel's two quoted phrases now reported speech (rule 7); deck link = « Cartes d'activités hors écran : 0 à 2 ans ».
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link text « Cartes d'activités hors écran : 0 à 2 ans » matches; the UK panel's "strongly influences" and "very unlikely to be harmful" now reported speech, same meaning and attribution.
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژول»; link text = title «کارت‌های فعالیت بدون صفحه‌نمایش: سن ۰ تا ۲»; UK group's words now reported speech; footnote years and dates in Persian, page in Persian.
 
@@ -120,11 +130,11 @@ Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 | Quality and safety | pass                                        | bb44f3eedf411b15 | safety-3a       | 2026-12-11 |
 | Second safety      | pass                                        | bb44f3eedf411b15 | safety2-a       | 2026-12-11 |
 | Translator ar      | translated (machine), round 1 fixes applied |                  | translator-ar-1 | 2026-12-11 |
-| Language ar        | pass                                        | 96325db491f4480a | language-ar-1   | 2026-12-11 |
+| Language ar        | pass                                        | ec828d4d29c9a953 | language-ar-fA  | 2026-12-12 |
 | Translator es      | written                                     |                  | translator-es-3 | 2026-12-11 |
-| Language es        | pass                                        | 91e63f39f5e31e95 | language-es-3   | 2026-12-11 |
+| Language es        | pass                                        | 9c5051ce7820dd63 | language-es-fA  | 2026-12-12 |
 | Translator fr      | written                                     |                  | translator-fr-3 | 2026-12-11 |
-| Language fr        | pass                                        | e73fbd806c754d5f | language-fr-3   | 2026-12-11 |
+| Language fr        | pass                                        | ecd71346cd330f65 | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written                                     |                  | translator-fa-2 | 2026-12-11 |
 | Language fa        | pass                                        | 945ef9fef5ef90bd | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass                                        | bb44f3eedf411b15 | advisor         | 2026-12-11 |

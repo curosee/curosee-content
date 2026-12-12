@@ -32,7 +32,7 @@ Les écrans peuvent aider à apprendre quand un enseignant les utilise dans un b
 
 ## À retenir
 
-- Le rapport mondial de l'UNESCO sur l'éducation (2023) a trouvé « peu de preuves solides de la valeur ajoutée des technologies numériques dans l'éducation ».[^1]
+- Le rapport mondial de l'UNESCO sur l'éducation (2023) a trouvé peu de preuves solides de la valeur ajoutée des technologies numériques dans l'éducation.[^1]
 - Le même rapport a examiné des études de 14 pays : les téléphones avaient un petit effet négatif sur l'apprentissage, plus grand à l'université.[^1]
 - Dans l'enquête PISA 2022 de l'OCDE, les élèves distraits par les appareils d'autres élèves en cours de maths obtenaient de moins bons scores. C'est un lien, pas une preuve de cause.[^2]
 - Des règles strictes réduisent l'usage du téléphone à l'école. On ne sait pas encore si elles améliorent les notes ou le bien-être.[^3][^6]
@@ -42,7 +42,7 @@ Les écrans peuvent aider à apprendre quand un enseignant les utilise dans un b
 
 Les deux, selon la façon de les utiliser. Les écrans peuvent aider quand ils ont un but clair : un enseignant qui montre une vidéo pour expliquer une idée, des exercices avec correction immédiate, ou des outils comme la synthèse vocale qui aident certains enfants ayant des difficultés de lecture.
 
-Les écrans gênent quand ils distraient. Le rapport 2023 de l'UNESCO, *Les technologies dans l'éducation : qui est aux commandes ?*, conclut qu'il existe « peu de preuves solides de la valeur ajoutée des technologies numériques dans l'éducation ». Il ajoute que les grandes évaluations internationales comme PISA « suggèrent un lien négatif entre un usage excessif des TIC et les performances des élèves ». Dans des études de 14 pays, les téléphones avaient un petit effet négatif sur l'apprentissage, plus grand à l'université.[^1]
+Les écrans gênent quand ils distraient. Le rapport 2023 de l'UNESCO, *Les technologies dans l'éducation : qui est aux commandes ?*, conclut qu'il existe peu de preuves solides de la valeur ajoutée des technologies numériques dans l'éducation. Il ajoute que les grandes évaluations internationales comme PISA suggèrent un lien négatif entre un usage excessif des TIC et les performances des élèves. Dans des études de 14 pays, les téléphones avaient un petit effet négatif sur l'apprentissage, plus grand à l'université.[^1]
 
 L'enquête PISA 2022 de l'OCDE auprès des jeunes de 15 ans a posé directement la question de la distraction. Dans les pays de l'OCDE, environ deux élèves sur trois ont dit être distraits par l'usage d'appareils numériques dans au moins certains cours de maths. Les élèves distraits par les appareils d'autres élèves dans certains cours, la plupart ou tous obtenaient 15 points de moins en maths que ceux qui l'étaient rarement.[^2] C'est un lien, et d'autres facteurs peuvent jouer.
 
@@ -96,7 +96,7 @@ Les chatbots d'IA peuvent expliquer un sujet autrement, mais ils peuvent aussi d
 3. Réglez le minuteur sur 20 minutes et commencez la première tâche.
 4. Quand il sonne, faites une pause de cinq minutes pour bouger, puis décidez ensemble de faire ou non un autre bloc.
 
-Notre [planificateur familial](/tools/family-scheduler) peut vous aider à organiser devoirs, écrans et temps libre.
+Notre [Planning familial du temps d'écran](/tools/family-scheduler) peut vous aider à organiser devoirs, écrans et temps libre.
 
 [^1]: UNESCO (2023). Global Education Monitoring Report 2023: Technology in education: A tool on whose terms? Paris: UNESCO. https://doi.org/10.54676/UZQV8501. Messages clés (en anglais) : https://gem-report-2023.unesco.org/
 
@@ -110,4 +110,4 @@ Notre [planificateur familial](/tools/family-scheduler) peut vous aider à organ
 
 [^6]: Allcott H, Baron EJ, Dee T, Duckworth AL, Gentzkow M, Jacob B (2026). The Effects of School Phone Bans: National Evidence from Lockable Pouches. *The Quarterly Journal of Economics*. https://doi.org/10.1093/qje/qjag050
 
-[^7]: Oregon Public Broadcasting (17 November 2026). Cell phone bans may improve student learning, study finds. https://www.opb.org/article/2026/11/17/cell-phone-bans-may-improve-student-learning-study-finds/
+[^7]: Oregon Public Broadcasting (17 novembre 2026). Cell phone bans may improve student learning, study finds. https://www.opb.org/article/2026/11/17/cell-phone-bans-may-improve-student-learning-study-finds/

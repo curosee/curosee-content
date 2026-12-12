@@ -168,6 +168,18 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: blank agreement link text «ت�
 
 Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Accord familial sur les écrans (vierge) »; tool link text = « Plan médias familial ».
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
+Editor ar, follow-ups (2026-12-12), editor-ar-B: /tools/media-plan link text «خطة الإعلام العائلية»; footnotes 2-3 dates in Arabic.
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
+Editor es, follow-ups (2026-12-12), editor-es-B: tool link text now names the tool "Plan familiar de medios".
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan familiar de medios" matches; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -176,11 +188,11 @@ Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
 | Sources            | pass    | 14ce88690d46ab4a | sources-2       | 2026-12-11 |
 | Quality and safety | pass    | 14ce88690d46ab4a | safety-2        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
-| Language ar        | pass    | f3930195b0119f9a | language-ar-4   | 2026-12-11 |
+| Language ar        | pass    | 363a8d4e05d13f25 | language-ar-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
-| Language es        | pass    | 80879ebf2c551067 | language-es-5   | 2026-12-11 |
+| Language es        | pass    | 15e8d01769845d85 | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-5 | 2026-12-11 |
 | Language fa        | pass    | bc02e42785882461 | language-fa-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
-| Language fr        | pass    | 358da2b6b0db51c3 | language-fr-5   | 2026-12-11 |
+| Language fr        | pass    | 58cbe288a3237d88 | language-fr-fB  | 2026-12-12 |
 | Advisor            | pass    | 14ce88690d46ab4a | advisor         | 2026-12-11 |

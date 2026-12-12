@@ -51,7 +51,7 @@ Si chaque nouvelle appli tourne à la dispute, notre cours [Élever des enfants 
 2. À tour de rôle, devinez l'âge qu'avait un membre de la famille sur chaque photo, puis vérifiez.
 3. Comptez les points de celui qui s'approche le plus. Même ceux qui connaissent bien le visage se trompent souvent d'un an ou deux.
 
-[^1]: Roblox. About facial age estimation (© 2026; opened 11 December 2026). https://about.roblox.com/age-estimation
-[^2]: CNIL (26 July 2022). Vérification de l'âge en ligne : trouver l'équilibre entre protection des mineurs et respect de la vie privée. https://www.cnil.fr/fr/verification-de-lage-en-ligne-trouver-lequilibre-entre-protection-des-mineurs-et-respect-de-la-vie
-[^3]: Discord (3 October 2025, updated 9 October 2025). Update on a security incident involving a third-party customer service provider. https://discord.com/press-releases/update-on-security-incident-involving-third-party-customer-service
-[^4]: European Commission (29 April 2026). Commission urges Member States to roll out EU age verification app, and The EU approach to age verification (opened 11 December 2026). https://digital-strategy.ec.europa.eu/en/news/commission-urges-member-states-rollout-eu-age-verification-app, https://digital-strategy.ec.europa.eu/en/policies/eu-age-verification
+[^1]: Roblox. About facial age estimation (© 2026 ; consulté le 11 décembre 2026). https://about.roblox.com/age-estimation
+[^2]: CNIL (26 juillet 2022). Vérification de l'âge en ligne : trouver l'équilibre entre protection des mineurs et respect de la vie privée. https://www.cnil.fr/fr/verification-de-lage-en-ligne-trouver-lequilibre-entre-protection-des-mineurs-et-respect-de-la-vie
+[^3]: Discord (3 octobre 2025, mis à jour le 9 octobre 2025). Update on a security incident involving a third-party customer service provider. https://discord.com/press-releases/update-on-security-incident-involving-third-party-customer-service
+[^4]: European Commission (29 avril 2026). Commission urges Member States to roll out EU age verification app, et The EU approach to age verification (consulté le 11 décembre 2026). https://digital-strategy.ec.europa.eu/en/news/commission-urges-member-states-rollout-eu-age-verification-app, https://digital-strategy.ec.europa.eu/en/policies/eu-age-verification

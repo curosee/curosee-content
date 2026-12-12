@@ -95,7 +95,7 @@ Si a tu hijo la lectura, la escritura, los números o la concentración le resul
 
 1. **Habla con el docente** o con el orientador del centro. Pueden contarte lo que ven en clase y proponer apoyos.
 2. **Consulta a tu médico o al pediatra.** Puede revisar la audición y la vista, que pueden afectar al aprendizaje, y derivarte si hace falta.[^1]
-3. **Pregunta por especialistas:** un logopeda para el lenguaje y la lectura, o un psicólogo o psicopedagogo para una evaluación.
+3. **Pregunta por especialistas:** un logopeda (terapeuta del habla y el lenguaje) para el lenguaje y la lectura, o un psicólogo o psicopedagogo para una evaluación.
 
 No empieces, suspendas ni cambies ningún medicamento sin consultar al médico.
 
@@ -120,11 +120,11 @@ Este artículo ofrece información general y no sustituye el consejo médico. Si
 
 ## Fuentes
 
-[^1]: NHS. Dyslexia in children. Page last reviewed 11 March 2026. https://www.nhs.uk/conditions/dyslexia-in-children/
+[^1]: NHS. Dyslexia in children. Página revisada por última vez el 11 de marzo de 2026. https://www.nhs.uk/conditions/dyslexia-in-children/
 
-[^2]: NHS. ADHD in children and young people. Page last reviewed 19 March 2025. https://www.nhs.uk/conditions/adhd-children-teenagers/
+[^2]: NHS. ADHD in children and young people. Página revisada por última vez el 19 de marzo de 2025. https://www.nhs.uk/conditions/adhd-children-teenagers/
 
-[^3]: NHS. What is autism? Page last reviewed 6 May 2026. https://www.nhs.uk/conditions/autism/what-is-autism/
+[^3]: NHS. What is autism? Página revisada por última vez el 6 de mayo de 2026. https://www.nhs.uk/conditions/autism/what-is-autism/
 
 [^4]: American Academy of Pediatrics (2026). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 

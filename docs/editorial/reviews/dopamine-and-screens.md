@@ -109,6 +109,12 @@ None. Fixed as given (909f0fd): "كل ما يحدث أن العادة لا تت�
 ### Language fa (language-fa-3, round 2)
 
 - Optional notes applied: «پرهیز افراطی از دوپامین», «دورهٔ پرهیز», «پیشنهاد ما این است که ... کنار بگذاریم و ... نگاه کنیم». The diff touches nothing else. None.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: scare quotes around a translated word dropped; footnotes: dates, access notes and glosses in Arabic.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
+
+Editor es, follow-ups (2026-12-12), editor-es-A: course link text "¿Por qué mi hijo está pegado a esa pantalla?"; translated "reinicia" quote as plain text.
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass.
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژول»; footnote years and dates in Persian ("updated" note in Persian).
 
@@ -122,11 +128,11 @@ Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 | Sources            | pass    | 6fa2bbc9482037ba | sources-ce        | 2026-12-11 |
 | Quality and safety | pass    | 6fa2bbc9482037ba | safety-ce         | 2026-12-11 |
 | Translator es      | written |                  | translator-polish | 2026-12-11 |
-| Language es        | pass    | a7fbb5beac66ed1b | language-es-2     | 2026-12-11 |
+| Language es        | pass    | 89dcdc3d5d3b68e9 | language-es-fA    | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-4   | 2026-12-11 |
 | Language fr        | pass    | 2686f6a730df6563 | language-fr-4     | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-4   | 2026-12-11 |
-| Language ar        | pass    | 38510f51633c969c | language-ar-3     | 2026-12-11 |
+| Language ar        | pass    | 6392e5cc8ea93a97 | language-ar-fA    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-3   | 2026-12-11 |
 | Language fa        | pass    | 933fc98626f24184 | language-fa-fA    | 2026-12-12 |
 | Advisor            | pass    | 6fa2bbc9482037ba | advisor           | 2026-12-11 |

@@ -27,7 +27,7 @@ Pendant une semaine, notez chaque fois qu'on lui tend le téléphone, et qui le 
 | Pendant un appel que vous devez prendre | Une « boîte d'occupation » sous vos yeux : une cuillère en bois, une boîte en plastique, un livre cartonné |
 | Pendant que vous cuisinez | Une casserole vide et une cuillère en bois par terre, là où vous les voyez, bien loin de la cuisinière, des casseroles chaudes et des boissons chaudes |
 
-Les repas ont [leur propre plan sur 14 jours](/articles/toddler-wont-eat-without-screen). Un appel vidéo avec un grand-parent est une conversation, pas un moment à supprimer. D'autres idées : nos [cartes d'activités pour les 0-2 ans](/printables/activity-cards-ages-0-2), huit jeux hors écran à imprimer.
+Les repas ont [leur propre plan sur 14 jours](/articles/toddler-wont-eat-without-screen). Un appel vidéo avec un grand-parent est une conversation, pas un moment à supprimer. D'autres idées : nos [Cartes d'activités hors écran : 0 à 2 ans](/printables/activity-cards-ages-0-2), huit jeux hors écran à imprimer.
 
 ## 2. Commencez par le moment le plus facile, pas le plus bruyant
 
@@ -35,7 +35,7 @@ Choisissez le moment le plus facile, peut-être la voiture. Préparez son rempla
 
 ## 3. Rangez votre téléphone là où votre enfant ne le voit pas
 
-Écran retourné, en silencieux, dans un sac que vous gardez avec vous ou dans un placard fermé : hors de sa vue, pas sur une étagère en hauteur qu'il essaiera d'escalader. Le groupe d'experts britannique dit que l'usage du téléphone par les parents près des jeunes enfants « influence fortement » le leur, même si un usage bref et occasionnel par un parent est « très peu susceptible d'être nocif ».[^1] Pour en savoir plus, lisez [notre article sur le téléphone des parents](/articles/parents-phone-habits).
+Écran retourné, en silencieux, dans un sac que vous gardez avec vous ou dans un placard fermé : hors de sa vue, pas sur une étagère en hauteur qu'il essaiera d'escalader. Le groupe d'experts britannique dit que l'usage du téléphone par les parents près des jeunes enfants influence fortement le leur, même si un usage bref et occasionnel par un parent est très peu susceptible d'être nocif.[^1] Pour en savoir plus, lisez [notre article sur le téléphone des parents](/articles/parents-phone-habits).
 
 ## 4. Quand les cris arrivent
 

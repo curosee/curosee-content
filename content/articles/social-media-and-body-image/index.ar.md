@@ -124,12 +124,12 @@ legacy:
 
 [^1]: American Psychological Association (2023). Health advisory on social media use in adolescence. https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use
 
-[^2]: National Academies of Sciences, Engineering, and Medicine (2024). Social Media and Adolescent Health. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396. Summary: https://www.nationalacademies.org/news/to-minimize-harms-and-maximize-benefits-of-social-media-to-adolescent-health-new-report-recommends-setting-industrywide-standards-new-protections-against-harassment
+[^2]: National Academies of Sciences, Engineering, and Medicine (2024). Social Media and Adolescent Health. Washington, DC: The National Academies Press. https://doi.org/10.17226/27396. ملخّص: https://www.nationalacademies.org/news/to-minimize-harms-and-maximize-benefits-of-social-media-to-adolescent-health-new-report-recommends-setting-industrywide-standards-new-protections-against-harassment
 
 [^3]: Thai H, Davis CG, Mahboob W, Perry S, Adams A, Goldfield GS (2024). Reducing social media use improves appearance and weight esteem in youth with emotional distress. *Psychology of Popular Media*, 13(1), 162-169. https://doi.org/10.1037/ppm0000460. شملت التجربة 220 طالبًا جامعيًا بين 17 و25 عامًا، معظمهم من النساء، لمدة ثلاثة أسابيع، ويصفها الباحثون بأنها دراسة لإثبات المفهوم.
 
-[^4]: CHOC (Children's Health of Orange County). Eating disorders guide. https://health.choc.org/guide/eating-disorders/ and National Eating Disorders Collaboration (Australia). Understanding the warning signs. https://nedc.com.au/eating-disorders/early-intervention/understanding-the-warning-signs and Derbyshire Healthcare NHS Foundation Trust (UK). CAMHS eating disorders: parents and carers. https://www.derbyshirehealthcareft.nhs.uk/services/childrens-mental-health-services-camhs-derby-and-southern-derbyshire/eating-disorders/camhs-eating-disorders-self-referral-form-parents-and-carers
+[^4]: CHOC (Children's Health of Orange County). Eating disorders guide. https://health.choc.org/guide/eating-disorders/ و National Eating Disorders Collaboration (أستراليا). Understanding the warning signs. https://nedc.com.au/eating-disorders/early-intervention/understanding-the-warning-signs و Derbyshire Healthcare NHS Foundation Trust (المملكة المتحدة). CAMHS eating disorders: parents and carers. https://www.derbyshirehealthcareft.nhs.uk/services/childrens-mental-health-services-camhs-derby-and-southern-derbyshire/eating-disorders/camhs-eating-disorders-self-referral-form-parents-and-carers
 
-[^5]: National Institute of Mental Health (US). Eating Disorders: What You Need to Know. https://www.nimh.nih.gov/health/publications/eating-disorders
+[^5]: National Institute of Mental Health (الولايات المتحدة). Eating Disorders: What You Need to Know. https://www.nimh.nih.gov/health/publications/eating-disorders
 
-[^6]: Oxford Health NHS Foundation Trust (UK). Advice for parents and carers of young people with eating disorders. https://oxfordhealth.nhs.uk/camhs/carers/ed/
+[^6]: Oxford Health NHS Foundation Trust (المملكة المتحدة). Advice for parents and carers of young people with eating disorders. https://oxfordhealth.nhs.uk/camhs/carers/ed/

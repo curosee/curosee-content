@@ -56,8 +56,8 @@ draft: false
 3. المكان الذي يتعثّر فيه هو ما يتمرّن عليه غدًا.
 
 [^1]: Bastani H, Bastani O, Sungu A, Ge H, Kabakcı Ö, Mariman R (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *PNAS*, 122(26), e2422633122. https://ideas.repec.org/a/nas/journl/v122y2025pe2422633122.html
-[^2]: Knowledge at Wharton (27 August 2024). Without guardrails, generative AI can harm education. https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education
-[^3]: Localtis, Banque des Territoires (19 June 2025). IA en éducation : ce que prévoit le cadre d'usage pour la communauté éducative. https://www.banquedesterritoires.fr/ia-en-education-ce-que-prevoit-le-cadre-dusage-pour-la-communaute-educative
-[^4]: UN News (7 September 2023). UNESCO calls for regulations on AI use in schools. https://news.un.org/en/story/2023/09/1140477
-[^5]: OpenAI. Terms of use (updated 16 January 2026; opened 11 December 2026). https://openai.com/policies/terms-of-use/
-[^6]: OpenAI Help Center. Does ChatGPT tell the truth? (no date; opened 11 December 2026). https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth
+[^2]: Knowledge at Wharton (27 أغسطس 2024). Without guardrails, generative AI can harm education. https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education
+[^3]: Localtis, Banque des Territoires (19 يونيو 2025). IA en éducation : ce que prévoit le cadre d'usage pour la communauté éducative. https://www.banquedesterritoires.fr/ia-en-education-ce-que-prevoit-le-cadre-dusage-pour-la-communaute-educative
+[^4]: UN News (7 سبتمبر 2023). UNESCO calls for regulations on AI use in schools. https://news.un.org/en/story/2023/09/1140477
+[^5]: OpenAI. Terms of use (حُدّث في 16 يناير 2026؛ اطّلعنا عليه في 11 ديسمبر 2026). https://openai.com/policies/terms-of-use/
+[^6]: OpenAI Help Center. Does ChatGPT tell the truth? (بلا تاريخ؛ اطّلعنا عليه في 11 ديسمبر 2026). https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth

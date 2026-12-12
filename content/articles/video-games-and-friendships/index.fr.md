@@ -41,7 +41,7 @@ Les jeux vidéo peuvent nourrir les amitiés, et ils peuvent aussi prendre leur 
 
 Pour beaucoup d'enfants, oui. Les amis se retrouvent dans un jeu après l'école, comme les générations précédentes se retrouvaient au parc. Les jeux donnent aussi aux enfants des sujets de conversation à l'école.
 
-Une revue très citée de Granic et ses collègues (2014) a avancé que la recherche s'était surtout intéressée aux méfaits et qu'un regard plus équilibré était nécessaire. Les auteurs notaient que les jeux sont devenus « de plus en plus complexes, variés, réalistes et sociaux », et résumaient les premiers indices de bénéfices, y compris sociaux.[^1] Ils précisaient aussi que d'autres recherches étaient nécessaires.
+Une revue très citée de Granic et ses collègues (2014) a avancé que la recherche s'était surtout intéressée aux méfaits et qu'un regard plus équilibré était nécessaire. Les auteurs notaient que les jeux sont devenus de plus en plus complexes, variés, réalistes et sociaux, et résumaient les premiers indices de bénéfices, y compris sociaux.[^1] Ils précisaient aussi que d'autres recherches étaient nécessaires.
 
 Des recherches plus récentes sont plus préoccupantes. Une revue de 2025 a réuni des études à long terme portant sur près de 300 000 enfants. Ceux qui jouaient davantage avaient ensuite tendance à présenter plus de problèmes émotionnels et de comportement, et ceux qui avaient déjà ces problèmes avaient tendance à jouer davantage par la suite. Ces deux liens étaient plus forts pour le jeu vidéo que pour les autres usages des écrans.[^2] Cette revue ne portait pas sur l'amitié en particulier, et de telles études ne peuvent pas dire avec certitude ce qui cause quoi.
 
@@ -81,7 +81,7 @@ Montrez de l'intérêt avant de fixer des règles. Essayez ces cinq questions.
 - **Protéger certains moments.** Gardez les repas et l'heure avant le coucher sans jeux.
 - **Faire venir les amis.** Invitez à la maison un ami que votre enfant connaît déjà en vrai, comme un camarade de classe, pour jouer ensemble en vrai, puis faire autre chose.
 
-Vous cherchez de bons jeux à essayer ensemble ? Notre [outil de recommandation de contenus](/tools/content-recommender) peut proposer des idées selon l'âge et les centres d'intérêt.
+Vous cherchez de bons jeux à essayer ensemble ? Notre outil [Applis, jeux et programmes adaptés à son âge](/tools/content-recommender) peut proposer des idées selon l'âge et les centres d'intérêt.
 
 ## Quand demander de l'aide
 
@@ -117,6 +117,6 @@ Parlez aussi à un médecin si votre enfant semble très triste ou seul, ou si l
 
 [^2]: Vasconcellos RP, Sanders T, Lonsdale C, Parker P, et al. (2025). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
 
-[^3]: CEOP Education (UK National Crime Agency). Online grooming. https://www.ceopeducation.co.uk/parents/articles/online-grooming/ and Kids Helpline (Australia). Understanding online grooming. https://kidshelpline.com.au/parents/issues/understanding-online-grooming
+[^3]: CEOP Education (National Crime Agency, Royaume-Uni). Online grooming. https://www.ceopeducation.co.uk/parents/articles/online-grooming/ et Kids Helpline (Australie). Understanding online grooming. https://kidshelpline.com.au/parents/issues/understanding-online-grooming
 
-[^4]: The Cyber Helpline. Dealing with online grooming (why not to block or delete straight away). https://thecyberhelpline.com/guides/online-grooming-usa
+[^4]: The Cyber Helpline. Dealing with online grooming (pourquoi ne pas bloquer ni supprimer tout de suite). https://thecyberhelpline.com/guides/online-grooming-usa

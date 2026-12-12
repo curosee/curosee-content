@@ -107,6 +107,14 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = title «کارت‌
 
 Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: detox tool link text = « Défi pause écrans en famille »; UI label quoted as « Moments sans écran (facultatif) »; deck link = « Cartes d'activités hors écran : 3 à 5 ans ».
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link texts « Défi pause écrans en famille » and « Cartes d'activités hors écran : 3 à 5 ans » match; UI label « Moments sans écran (facultatif) » matches messages/fr.json.
+
+Editor es, follow-ups (2026-12-12), editor-es-A: link text "Aprender un juego de cartas", "Nuestra semana sin pantallas", "Reto familiar de descanso de pantallas".
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass. Optional: the age-deck link text (tarjetas de actividades de 3 a 5 años) could follow the deck title (Tarjetas de actividades sin pantallas: de 3 a 5 años).
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -115,9 +123,9 @@ Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 | Sources            | pass    | 6e19dbf5f4733bb6 | sources-3        | 2026-12-11 |
 | Quality and safety | pass    | 6e19dbf5f4733bb6 | safety-6         | 2026-12-11 |
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
-| Language es        | pass    | d00774b91b92ff7d | language-es-10   | 2026-12-11 |
+| Language es        | pass    | a3727085a77adf5e | language-es-fA   | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
-| Language fr        | pass    | 14a059f1e2f8c76c | language-fr-10   | 2026-12-11 |
+| Language fr        | pass    | 50ced35153e9ef98 | language-fr-fA   | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
 | Language ar        | pass    | f26d9b8dd60241b8 | language-ar-9    | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |

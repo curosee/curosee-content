@@ -51,7 +51,7 @@ Roblox مثال واحد بين تطبيقات كثيرة صارت تطلب ذل
 2. تناوبوا على تخمين عمر أحد الأقارب في كل صورة، ثم تحقّقوا.
 3. سجّلوا النقاط لمن يقترب أكثر. حتى من يعرفون الوجه جيدًا يخطئون في الغالب بسنة أو سنتين.
 
-[^1]: Roblox. About facial age estimation (© 2026; opened 11 December 2026). https://about.roblox.com/age-estimation
-[^2]: CNIL (26 July 2022). Vérification de l'âge en ligne : trouver l'équilibre entre protection des mineurs et respect de la vie privée. https://www.cnil.fr/fr/verification-de-lage-en-ligne-trouver-lequilibre-entre-protection-des-mineurs-et-respect-de-la-vie
-[^3]: Discord (3 October 2025, updated 9 October 2025). Update on a security incident involving a third-party customer service provider. https://discord.com/press-releases/update-on-security-incident-involving-third-party-customer-service
-[^4]: European Commission (29 April 2026). Commission urges Member States to roll out EU age verification app, and The EU approach to age verification (opened 11 December 2026). https://digital-strategy.ec.europa.eu/en/news/commission-urges-member-states-rollout-eu-age-verification-app, https://digital-strategy.ec.europa.eu/en/policies/eu-age-verification
+[^1]: Roblox. About facial age estimation (© 2026؛ اطّلعنا عليه في 11 ديسمبر 2026). https://about.roblox.com/age-estimation
+[^2]: CNIL (26 يوليو 2022). Vérification de l'âge en ligne : trouver l'équilibre entre protection des mineurs et respect de la vie privée. https://www.cnil.fr/fr/verification-de-lage-en-ligne-trouver-lequilibre-entre-protection-des-mineurs-et-respect-de-la-vie
+[^3]: Discord (3 أكتوبر 2025، حُدّث في 9 أكتوبر 2025). Update on a security incident involving a third-party customer service provider. https://discord.com/press-releases/update-on-security-incident-involving-third-party-customer-service
+[^4]: European Commission (29 أبريل 2026). Commission urges Member States to roll out EU age verification app، وThe EU approach to age verification (اطّلعنا عليه في 11 ديسمبر 2026). https://digital-strategy.ec.europa.eu/en/news/commission-urges-member-states-rollout-eu-age-verification-app, https://digital-strategy.ec.europa.eu/en/policies/eu-age-verification

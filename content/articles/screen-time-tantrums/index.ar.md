@@ -70,7 +70,7 @@ legacy:
 - انتقلوا مباشرة إلى النشاط التالي: «أطفأناها. من يصل إلى الحمّام قفزًا على رجل واحدة؟»
 - امدحوا الجهد لا النتيجة فقط: «كان التوقف صعبًا، وقد فعلتها».
 
-مع الأطفال الأكبر، اتفقوا على القواعد معًا واكتبوها. يمكن أن يساعدكم مقالنا عن [قواعد الشاشات العائلية](/articles/family-screen-rules) و[أداة الخطة الإعلامية](/tools/media-plan).
+مع الأطفال الأكبر، اتفقوا على القواعد معًا واكتبوها. يمكن أن يساعدكم مقالنا عن [قواعد الشاشات العائلية](/articles/family-screen-rules) وأداة [خطة الإعلام العائلية](/tools/media-plan).
 
 ## ماذا أفعل في منتصف نوبة الغضب؟
 
@@ -123,7 +123,7 @@ legacy:
 3. انتقلوا مباشرة إلى الهبوط: وجبة خفيفة صغيرة وطريّة جلوسًا إلى الطاولة، أو لعبة حركة سريعة، مثل «المشي كالحيوانات» في الغرفة.
 4. اقضوا الدقائق العشر معًا بلا هاتف، وتحدّثوا عمّا شاهده أو لعبه.
 
-ورقة للطباعة: تمنحكم [بطاقات وضع الحدود بهدوء](/printables/calm-limit-setter) عبارات جاهزة تضعونها قرب التلفاز.
+ورقة للطباعة: تمنحكم [بطاقات حدود بهدوء](/printables/calm-limit-setter) عبارات جاهزة تضعونها قرب التلفاز.
 
 هذا المقال معلومات عامة وليس نصيحة طبية. إن كنتم قلقين على طفلكم، تحدّثوا مع طبيبكم أو مع مختص مؤهَّل.
 
@@ -132,4 +132,4 @@ legacy:
 [^3]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
 [^4]: American Academy of Pediatrics (2026). Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media. https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-aap-digital-media-guidelines/
 [^5]: University of Washington News (2016). "Two-minute warnings" make kids' screen time tantrums worse. https://www.washington.edu/news/2016/05/05/two-minute-warnings-make-kids-screen-time-tantrums-worse/
-[^6]: National Health Service (UK). Soothing a crying baby. https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/
+[^6]: National Health Service (المملكة المتحدة). Soothing a crying baby. https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/

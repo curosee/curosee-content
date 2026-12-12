@@ -53,7 +53,7 @@ Según la OMS, unos 90 minutos al día al aire libre, con luz de día, ayudan a 
 
 Sí. Después de mucho rato mirando de cerca, los ojos pueden doler, estar cansados, secos o ver borroso, y a algunos niños les duele la cabeza. Esto no causa un daño permanente.[^6]
 
-Quizá conoces la **regla 20-20-20**: cada 20 minutos, mirar algo a unos 6 metros durante 20 segundos. No hace daño, pero hay poca investigación detrás. En un estudio pequeño con adultos jóvenes, las pausas de 20 segundos no aliviaron el cansancio de los ojos.[^7] En otro estudio pequeño, los avisos para descansar sí ayudaron a personas que usaban el ordenador, pero el efecto había desaparecido una semana después.[^8] Ninguno de los dos estudió a niños.
+Quizá conoces la **regla 20-20-20**: cada 20 minutos, mirar algo a unos 6 metros durante 20 segundos. No hace daño, pero hay poca investigación detrás. En un estudio pequeño con adultos jóvenes, las pausas de 20 segundos no aliviaron el cansancio de los ojos.[^7] En otro estudio pequeño, los avisos para descansar sí ayudaron a personas que usaban la computadora, pero el efecto había desaparecido una semana después.[^8] Ninguno de los dos estudió a niños.
 
 Úsala como recordatorio si a tu hijo le gusta. Nosotros preferimos una pausa de verdad, lejos de la pantalla y al aire libre cuando se pueda.
 
@@ -65,7 +65,7 @@ El sueño es otra cuestión. Nuestro artículo sobre [las pantallas antes de dor
 
 ## ¿Qué puedo hacer en casa?
 
-- **Reserva primero el tiempo al aire libre** y coloca las pantallas alrededor. Nuestra [herramienta de plan de medios](/tools/media-plan) puede ayudarte.
+- **Reserva primero el tiempo al aire libre** y coloca las pantallas alrededor. Nuestra herramienta [Plan familiar de medios](/tools/media-plan) puede ayudarte.
 - **Corta los ratos largos de mirar de cerca,** con los libros y los deberes igual que con las pantallas.
 - **Pide revisiones de la vista.** Pregunta cada cuánto se hacen donde vives. Las revisiones regulares importan aunque no haya síntomas.
 - **Si tu hijo tiene gafas, deja que las use.** Las gafas no empeoran la vista.[^3]
@@ -98,17 +98,17 @@ Imprimible: nuestro [buscador de actividades](/printables/activities) tiene más
 
 Este artículo es información general, no consejo médico. Si te preocupa la vista de tu hijo, habla con tu médico o con un profesional de la visión.
 
-[^1]: National Health Service (UK). Short-sightedness (myopia). https://www.nhs.uk/conditions/short-sightedness/
+[^1]: National Health Service (Reino Unido). Short-sightedness (myopia). https://www.nhs.uk/conditions/short-sightedness/
 [^2]: Ha A, Lee YJ, Lee M, Shim SR, Kim YK (2025). Digital Screen Time and Myopia: A Systematic Review and Dose-Response Meta-Analysis. *JAMA Network Open*, 8(2), e2460026. https://doi.org/10.1001/jamanetworkopen.2024.60026
 [^3]: World Health Organization. Science in 5, episode 108: How can you protect your child's vision? https://www.who.int/activities/raising-awareness-on-eye-care/science-in-5/episode--108---how-can-you-protect-your-child-s-vision
 [^4]: He M, Xiang F, Zeng Y, et al. (2015). Effect of Time Spent Outdoors at School on the Development of Myopia Among Children in China: A Randomized Clinical Trial. *JAMA*, 314(11), 1142-1148. https://doi.org/10.1001/jama.2015.10803
 [^5]: Kido A, Miyake M, Watanabe N (2024). Interventions to increase time spent outdoors for preventing incidence and progression of myopia in children. *Cochrane Database of Systematic Reviews*, CD013549. https://doi.org/10.1002/14651858.CD013549.pub2
-[^6]: Association of Optometrists (UK). Screen time for kids: facts for parents. https://www.aop.org.uk/advice-and-support/for-patients/childrens-eye-health/screen-time-for-kids-facts-for-parents
+[^6]: Association of Optometrists (Reino Unido). Screen time for kids: facts for parents. https://www.aop.org.uk/advice-and-support/for-patients/childrens-eye-health/screen-time-for-kids-facts-for-parents
 [^7]: Johnson S, Rosenfield M (2023). 20-20-20 Rule: Are These Numbers Justified? *Optometry and Vision Science*, 100(1), 52-56. https://doi.org/10.1097/OPX.0000000000001971
 [^8]: Talens-Estarelles C, Cerviño A, García-Lázaro S, et al. (2023). The effects of breaks on digital eye strain, dry eye and binocular vision: Testing the 20-20-20 rule. *Contact Lens and Anterior Eye*, 46(2), 101744. https://doi.org/10.1016/j.clae.2022.101744
 [^9]: Singh S, Keller PR, Busija L, et al. (2023). Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults. *Cochrane Database of Systematic Reviews*, CD013244. https://doi.org/10.1002/14651858.CD013244.pub2
-[^10]: National Health Service (UK). Symptoms of retinoblastoma. https://www.nhs.uk/conditions/retinoblastoma/symptoms/
-[^11]: National Health Service (UK). Double vision. https://www.nhs.uk/conditions/double-vision/
-[^12]: National Health Service (UK). Eye tests in children. https://www.nhs.uk/tests-and-treatments/eye-tests-in-children/
-[^13]: National Health Service (UK). Vision loss. https://www.nhs.uk/conditions/vision-loss/
-[^14]: National Health Service (UK). Eye injuries. https://www.nhs.uk/conditions/eye-injuries/
+[^10]: National Health Service (Reino Unido). Symptoms of retinoblastoma. https://www.nhs.uk/conditions/retinoblastoma/symptoms/
+[^11]: National Health Service (Reino Unido). Double vision. https://www.nhs.uk/conditions/double-vision/
+[^12]: National Health Service (Reino Unido). Eye tests in children. https://www.nhs.uk/tests-and-treatments/eye-tests-in-children/
+[^13]: National Health Service (Reino Unido). Vision loss. https://www.nhs.uk/conditions/vision-loss/
+[^14]: National Health Service (Reino Unido). Eye injuries. https://www.nhs.uk/conditions/eye-injuries/

@@ -110,6 +110,18 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: content tool link text matches 
 
 Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: Google quotes checked against the French help pages (kept); the supervised-account age line, which differed, is now reported speech (rule 7); footnote dates, 'consulté le' and glosses in French.
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
+Editor ar, follow-ups (2026-12-12), editor-ar-B: quotes from Google help pages marked «(ترجمتنا)»; footnotes 1-9: "page read on" dates in Arabic.
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
+Editor es, follow-ups (2026-12-12), editor-es-B: tool link text "Apps, juegos y series según la edad".
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Apps, juegos y series según la edad" matches. The three remaining Google quotes are Google's own Spanish, word for word (support.google.com hl=es, read 2026-12-12): «Sabemos que nuestros sistemas automatizados no son perfectos y cometen errores» and «por lo general, se ajustan a las clasificaciones de contenido para niños a partir de los 9 años» (answer 10315823), «no revisamos manualmente todos los vídeos» (answer 10938174); also «ver los vídeos, los canales y las colecciones que hayas seleccionado manualmente» and «(o la edad estipulada en tu país o territorio)». Kept.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -118,11 +130,11 @@ Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
 | Sources            | pass    | 41bd7397d976c6cb | sources-g       | 2026-12-11 |
 | Quality and safety | pass    | 41bd7397d976c6cb | safety-g        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
-| Language ar        | pass    | dca9c59d26453d56 | language-ar-5   | 2026-12-11 |
+| Language ar        | pass    | 810390b18e2239a2 | language-ar-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
-| Language fr        | pass    | cc5c0290798c6935 | language-fr-7   | 2026-12-11 |
+| Language fr        | pass    | 8896e78109d293a5 | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |
 | Language fa        | pass    | 0b8134a0597372ac | language-fa-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |
-| Language es        | pass    | 26658f0f94b03235 | language-es-8   | 2026-12-11 |
+| Language es        | pass    | d0c6cd3988a0fa8c | language-es-fB  | 2026-12-12 |
 | Advisor            | pass    | 41bd7397d976c6cb | advisor         | 2026-12-11 |

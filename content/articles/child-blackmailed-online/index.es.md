@@ -22,7 +22,7 @@ Pasa de la medianoche. Tu hijo de 15 años está en tu puerta, pálido, con el t
 
 ## Esta noche: quítale el poder al chantajista
 
-3. **Deja de pagar y no envíes nada más.** Pagar o hacer lo que piden «rara vez detiene el chantaje», dice el Centro Nacional para Niños Desaparecidos y Explotados (NCMEC) de Estados Unidos.[^1] No respondas, no negocies ni le devuelvas las amenazas.
+3. **Deja de pagar y no envíes nada más.** Pagar o hacer lo que piden rara vez detiene el chantaje, dice el Centro Nacional para Niños Desaparecidos y Explotados (NCMEC) de Estados Unidos.[^1] No respondas, no negocies ni le devuelvas las amenazas.
 4. **Si ya se enviaron dinero o imágenes,** sigue sin ser culpa de tu hijo, y todavía no es demasiado tarde. El consejo de la NCA es no pagar nada más.[^3]
 5. **Miren juntos las amenazas, con el teléfono en manos de tu hijo, y no abras ninguna imagen.** El teléfono se queda con tu hijo: un niño que lo pierde por contarlo puede no contarlo la próxima vez ([por qué quitar el teléfono sale mal](/articles/taking-away-phone-as-punishment)).
 6. **Guarda las pruebas, nunca la imagen.** Deja el chat y la cuenta como están. Apunta los nombres de usuario, los enlaces a los perfiles, las fechas, las amenazas y los datos de los pagos.[^3] Nunca hagas captura de pantalla, ni copies, reenvíes o enseñes al colegio una imagen sexual, real o hecha con IA, ni siquiera para denunciarla. Guardarla o enviarla es ilegal.[^4] La única excepción es Report Remove (más abajo): tu hijo la envía directamente a la Internet Watch Foundation (IWF) a través de Childline, y tú nunca la tocas. La imagen puede ser falsa: hay apps que crean un desnudo a partir de una foto normal, así que puede llegar una amenaza sin que nunca se haya enviado ninguna imagen.[^2]

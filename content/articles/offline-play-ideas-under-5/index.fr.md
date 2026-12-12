@@ -111,7 +111,7 @@ Montez un parcours d'obstacles en coussins de 15 minutes dans votre salon.
 
 **Durée :** 15 minutes. **Âges :** de 1 à 5 ans (pour un bébé, un seul coussin à franchir suffit, avec vous à côté ; s'il s'endort, remettez-le dans son lit de bébé, sur le dos). **Matériel :** des coussins, une couverture, une table lourde, du ruban de masquage.
 
-Imprimez nos cartes d'activités [0-2 ans](/printables/activity-cards-ages-0-2) et [3-5 ans](/printables/activity-cards-ages-3-5) à garder sur le frigo.
+Imprimez nos cartes d'activités [0 à 2 ans](/printables/activity-cards-ages-0-2) et [3 à 5 ans](/printables/activity-cards-ages-3-5) à garder sur le frigo.
 
 Cet article donne des informations générales et ne remplace pas un avis médical. Si vous êtes inquiet pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 

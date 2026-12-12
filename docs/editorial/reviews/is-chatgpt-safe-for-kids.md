@@ -139,6 +139,13 @@ Diff a6c825b checked: fix 1 applied word for word ("el fiscal general de Oregón
 - Ten footnotes: reader-visible parts in Persian ([^8]'s descriptive title translated), source titles in English. Links and markers identical. Title 53, description 158, status machine. ی/ک, ZWNJ, digits, punctuation correct.
 - Latin share: 5.2% of letters outside footnotes (10.4% with them). Accepted: it is product and feature names (OpenAI 13, Gemini 8, Google 8, ChatGPT 7, Family Link 3, Persona, ChatGPT for Teens, KIDS Act, Find A Helpline) plus one setting name in parentheses after its Persian translation, «(reduce sensitive content)», so a parent can find it on an English screen.
 - Optional: «بعضی چیزها هرگز واردش نمی‌شوند.» reads as a description; «بعضی چیزها هرگز نباید واردش شوند.» matches the key takeaways. Offline step 1: «که اگر نبود، آن را در یک چت‌بات تایپ می‌کرد» is a little opaque; «سؤالی که معمولاً در یک چت‌بات تایپ می‌کرد» is plainer.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: footnotes: dates, access notes and glosses in Arabic.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass. Optional: the setting name "تقليل المحتوى الحسّاس" (twice) could follow the house pattern for UI names: Reduce sensitive content (تقليل المحتوى الحسّاس).
+- Language ar, follow-ups round 2 (2026-12-12), language-ar-fA: pass. Optional applied: Reduce sensitive content (تقليل المحتوى الحسّاس) in the table and the settings paragraph; nothing else changed.
+
+Editor fr, follow-ups (2026-12-12), editor-fr-A: footnote dates, 'consulté le', 'sans date', 'mis à jour le' and glosses in French (footnote 8 description in French).
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Footnotes 1-10: dates, « mis à jour le », « sans date ; consulté le » and footnote 8's description in French; titles and URLs untouched.
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژول».
 
@@ -153,9 +160,9 @@ Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 | Quality and safety | pass    | ab7a3993a48895d0 | safety-f        | 2026-12-11 |
 | Second safety      | pass    | ab7a3993a48895d0 | safety2-f       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-8 | 2026-12-11 |
-| Language ar        | pass    | 00941ac3bcd63455 | language-ar-6   | 2026-12-11 |
+| Language ar        | pass    | 941199ca13b54219 | language-ar-fA  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-8 | 2026-12-11 |
-| Language fr        | pass    | b85432e1d60e7f26 | language-fr-8   | 2026-12-11 |
+| Language fr        | pass    | c6d49af7f7157083 | language-fr-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-9 | 2026-12-11 |
 | Language es        | pass    | ad8ad069edd54221 | language-es-9   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |

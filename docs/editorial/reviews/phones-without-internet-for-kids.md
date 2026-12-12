@@ -100,6 +100,18 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: German watch terms (our transla
 
 Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Accord familial sur les écrans (vierge) »; tool link text = « Plan médias familial »; German notice terms marked « (notre traduction) » (rule 7).
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
+Editor ar, follow-ups (2026-12-12), editor-ar-B: /tools/media-plan link text «خطة الإعلام العائلية»; footnotes 1-3: dates and report note in Arabic.
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
+Editor es, follow-ups (2026-12-12), editor-es-B: tool link text now names the tool "Plan familiar de medios".
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan familiar de medios" matches; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By                | Date       |
@@ -108,11 +120,11 @@ Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
 | Sources            | pass    | 91c6319e947a9249 | sources-ce        | 2026-12-11 |
 | Quality and safety | pass    | 91c6319e947a9249 | safety-ce         | 2026-12-11 |
 | Translator fr      | written |                  | translator-polish | 2026-12-11 |
-| Language fr        | pass    | a597e3db7bb64272 | language-fr-2     | 2026-12-11 |
+| Language fr        | pass    | bd16d7a6552a1274 | language-fr-fB    | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-5   | 2026-12-11 |
-| Language ar        | pass    | 1a09a3d8e0d78c49 | language-ar-4     | 2026-12-11 |
+| Language ar        | pass    | 41d564d910879e98 | language-ar-fB    | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5   | 2026-12-11 |
-| Language es        | pass    | 5bc65dd07ad3ddf2 | language-es-5     | 2026-12-11 |
+| Language es        | pass    | 936f6df6548b2712 | language-es-fB    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4   | 2026-12-11 |
 | Language fa        | pass    | ba5dac9aeacc0875 | language-fa-fB    | 2026-12-12 |
 | Advisor            | pass    | 91c6319e947a9249 | advisor           | 2026-12-11 |

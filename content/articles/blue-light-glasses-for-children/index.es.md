@@ -34,7 +34,7 @@ A los adolescentes quizá les ofrezcan otra cosa: «gafas para dormir» con tint
 
 Con las gafas naranjas, la pantalla nocturna bajó menos su melatonina, la hormona que nos da sueño, que con las transparentes, y se sentían menos despiertos antes de acostarse. Pero su sueño, medido durante la noche, no cambió, y tampoco su rendimiento a la mañana siguiente.[^4]
 
-Si lo que de verdad preocupa es el sueño, para nosotros importa más la hora a la que se apaga la pantalla que su color. Nuestra [prueba de sueño y pantallas](/tools/sleep-risk-calculator) muestra, en unos dos minutos, cuánto tiempo pasa tu hijo entre la última pantalla y el sueño. Para la propia noche, lee [pantallas antes de dormir](/articles/screen-time-before-bed). El modo nocturno del móvil es gratis, así que déjalo activado si quieres, siempre que la pantalla se siga apagando.
+Si lo que de verdad preocupa es el sueño, para nosotros importa más la hora a la que se apaga la pantalla que su color. Nuestra prueba [Sueño y pantallas](/tools/sleep-risk-calculator) muestra, en unos dos minutos, cuánto tiempo pasa tu hijo entre la última pantalla y el sueño. Para la propia noche, lee [pantallas antes de dormir](/articles/screen-time-before-bed). El modo nocturno del móvil es gratis, así que déjalo activado si quieres, siempre que la pantalla se siga apagando.
 
 ## Prueba esto sin pantallas
 

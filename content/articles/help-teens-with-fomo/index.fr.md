@@ -73,7 +73,7 @@ Essayez ces cinq réglages. La plupart ne prennent que quelques minutes :
 
 Réduire peut-il aider ? Une petite étude auprès de 143 étudiants a montré que limiter les réseaux sociaux à environ 10 minutes par appli et par jour pendant trois semaines réduisait la solitude et la déprime par rapport à un groupe qui les utilisait comme d'habitude.[^2] Voyez-y une piste plutôt qu'une preuve. Fait intéressant, les deux groupes ressentaient moins d'anxiété et de FOMO, peut-être simplement parce qu'ils prêtaient attention à leur usage.
 
-Si votre ado veut relever un défi, notre [outil de défi détox](/tools/detox-challenge) aide à planifier une courte pause ensemble.
+Si votre ado veut relever un défi, notre [Défi pause écrans en famille](/tools/detox-challenge) aide à planifier une courte pause ensemble.
 
 ## Comment se mettre d'accord entre amis sur les horaires de réponse ?
 
@@ -121,7 +121,7 @@ Si votre enfant parle de se faire du mal ou de ne plus vouloir vivre, demandez d
 3. Ensuite, partagez une chose que vous avez aimée et une chose que vous pensiez regretter mais pas du tout.
 4. Décidez ensemble d'en faire une habitude chaque semaine ou non.
 
-Imprimez notre [carte de poche pour laisser passer l'envie de regarder son téléphone](/printables/urge-surfing). Gardez-la près du chargeur.
+Imprimez notre carte de poche [Surfer sur l'envie](/printables/urge-surfing), pour laisser passer l'envie de regarder son téléphone. Gardez-la près du chargeur.
 
 Cet article est une information générale, pas un avis médical. Si vous êtes inquiet pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 

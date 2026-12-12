@@ -87,13 +87,13 @@ Si votre enfant parle de se faire du mal ou de ne plus vouloir vivre, demandez d
 
 Cet article donne des informations générales et ne remplace pas un avis médical. Si vous vous inquiétez pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 
-[^1]: OpenAI. Terms of use (updated 16 January 2026; opened 11 December 2026). https://openai.com/policies/terms-of-use/
-[^2]: Google. What you need to sign in to Gemini Apps (no date; opened 11 December 2026). https://support.google.com/gemini/answer/13278668?hl=en-GB
-[^3]: Google. Gemini Apps for children under 13 (no date; opened 11 December 2026). https://support.google.com/gemini/answer/16109150?hl=en-GB
-[^4]: OpenAI Help Center. ChatGPT for Teens (no date; opened 11 December 2026). https://help.openai.com/en/articles/20001421-chatgpt-for-teens
-[^5]: Google (12 March 2026). 6 takeaways from our "Growing Up in the Digital Age" Summit. https://blog.google/innovation-and-ai/technology/safety-security/gsec-summit-2026-recap/
-[^6]: OpenAI Help Center. Parental controls FAQ (no date; opened 11 December 2026). https://help.openai.com/en/articles/12315553-parental-controls-faq
-[^7]: OpenAI Help Center. Does ChatGPT tell the truth? (no date; opened 11 December 2026). https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth
-[^8]: Oregon Department of Justice (17 November 2026). Press release on the lawsuit against OpenAI. https://content.govdelivery.com/accounts/ORDOJ/bulletins/4331a0e
-[^9]: OPB (17 November 2026). Oregon AG sues OpenAI, claims company knowingly endangers teens. https://www.opb.org/article/2026/11/17/oregon-ag-sues-openai-claims-company-knowingly-endangers-teens/
-[^10]: European Commission (17 September 2026). EU KIDS Act: helping children navigate a safer online world. https://commission.europa.eu/news-and-media/news/eu-kids-act-helping-children-navigate-safer-online-world-2026-09-17_en
+[^1]: OpenAI. Terms of use (mis à jour le 16 janvier 2026 ; consulté le 11 décembre 2026). https://openai.com/policies/terms-of-use/
+[^2]: Google. What you need to sign in to Gemini Apps (sans date ; consulté le 11 décembre 2026). https://support.google.com/gemini/answer/13278668?hl=en-GB
+[^3]: Google. Gemini Apps for children under 13 (sans date ; consulté le 11 décembre 2026). https://support.google.com/gemini/answer/16109150?hl=en-GB
+[^4]: OpenAI Help Center. ChatGPT for Teens (sans date ; consulté le 11 décembre 2026). https://help.openai.com/en/articles/20001421-chatgpt-for-teens
+[^5]: Google (12 mars 2026). 6 takeaways from our "Growing Up in the Digital Age" Summit. https://blog.google/innovation-and-ai/technology/safety-security/gsec-summit-2026-recap/
+[^6]: OpenAI Help Center. Parental controls FAQ (sans date ; consulté le 11 décembre 2026). https://help.openai.com/en/articles/12315553-parental-controls-faq
+[^7]: OpenAI Help Center. Does ChatGPT tell the truth? (sans date ; consulté le 11 décembre 2026). https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth
+[^8]: Oregon Department of Justice (17 novembre 2026). Communiqué de presse sur la plainte contre OpenAI. https://content.govdelivery.com/accounts/ORDOJ/bulletins/4331a0e
+[^9]: OPB (17 novembre 2026). Oregon AG sues OpenAI, claims company knowingly endangers teens. https://www.opb.org/article/2026/11/17/oregon-ag-sues-openai-claims-company-knowingly-endangers-teens/
+[^10]: European Commission (17 septembre 2026). EU KIDS Act: helping children navigate a safer online world. https://commission.europa.eu/news-and-media/news/eu-kids-act-helping-children-navigate-safer-online-world-2026-09-17_en

@@ -165,6 +165,18 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: footnotes: years, publisher glo
 
 Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Plan médias familial »; printable link text = « Cartes d'activités hors écran : 0 à 2 ans ».
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
+Editor ar, follow-ups (2026-12-12), editor-ar-B: /tools/media-plan link text «خطة الإعلام العائلية»; footnotes 4 and 7 gloss and joiners in Arabic.
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
+Editor es, follow-ups (2026-12-12), editor-es-B: footnotes 4 and 7: "Government of Victoria" and ", and" written in Spanish.
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. Footnotes 4 and 7: "Gobierno de Victoria" and "y" in Spanish; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -174,11 +186,11 @@ Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
 | Quality and safety | pass    | 3700607a06c81309 | safety-6        | 2026-12-11 |
 | Second safety      | pass    | 3700607a06c81309 | safety-7        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-2 | 2026-12-11 |
-| Language ar        | pass    | 106643ac9fb9a6ed | language-ar-1   | 2026-12-11 |
+| Language ar        | pass    | 556b1b6d884e4311 | language-ar-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-2 | 2026-12-11 |
-| Language es        | pass    | 462139d0cffde6b3 | language-es-1   | 2026-12-11 |
+| Language es        | pass    | 5246455668c80b1f | language-es-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
-| Language fr        | pass    | 8d3bf085491c0d28 | language-fr-1   | 2026-12-11 |
+| Language fr        | pass    | 4dfecd7a9ff7cafc | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
 | Language fa        | pass    | 6c785e8511e3e86e | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | 3700607a06c81309 | advisor         | 2026-12-11 |

@@ -33,7 +33,7 @@ Sobre si los juegos de disparos vuelven agresivos a los niños, los estudios no 
 
 ## Antes de los 13, todavía no; desde los 13, sí, con tres normas
 
-Antes de los 13, dile a tu hijo el verdadero motivo: el juego está clasificado para adolescentes, y los desconocidos pueden hablar con los jugadores. Después, busca otro juego para la escuadra de los primos con el [recomendador de contenidos](/tools/content-recommender).
+Antes de los 13, dile a tu hijo el verdadero motivo: el juego está clasificado para adolescentes, y los desconocidos pueden hablar con los jugadores. Después, busca otro juego para la escuadra de los primos con la herramienta [Apps, juegos y series según la edad](/tools/content-recommender).
 
 Desde los 13, nosotros diríamos que sí, una vez que estén resueltas tres cosas:
 

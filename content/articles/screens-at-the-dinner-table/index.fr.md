@@ -84,7 +84,7 @@ Les ados ont souvent des activités, des devoirs et des amis, et les parents peu
 
 Oui. Dans la méta-analyse de 2018, le type de repas (petit-déjeuner, déjeuner ou dîner) ne changeait pas les liens entre repas en famille et consommation d'aliments sains, consommation d'aliments peu sains ou poids.[^2] Si les soirées sont compliquées, un petit-déjeuner de 10 minutes ensemble et sans écran est un excellent début.
 
-Pour inscrire les repas sans écran dans vos règles familiales, essayez notre [outil de plan média](/tools/media-plan).
+Pour inscrire les repas sans écran dans vos règles familiales, essayez notre outil [Plan médias familial](/tools/media-plan).
 
 ## Quand demander de l'aide
 
@@ -105,7 +105,7 @@ Jouez à « Top, flop, rigolo » à votre prochain repas.
 
 **Durée :** 15 minutes. **Âges :** dès 4 ans. **Matériel :** rien, juste un repas ensemble.
 
-Pour d'autres idées à faire ensemble, imprimez nos [cartes d'activités en famille](/printables/activity-cards-together).
+Pour d'autres idées à faire ensemble, imprimez nos [Cartes d'activités hors écran : tous ensemble](/printables/activity-cards-together).
 
 ## Sources
 

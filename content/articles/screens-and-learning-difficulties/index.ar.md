@@ -118,11 +118,11 @@ legacy:
 
 ## المصادر
 
-[^1]: NHS. Dyslexia in children. Page last reviewed 11 March 2026. https://www.nhs.uk/conditions/dyslexia-in-children/
+[^1]: NHS. Dyslexia in children. آخر مراجعة للصفحة 11 مارس 2026. https://www.nhs.uk/conditions/dyslexia-in-children/
 
-[^2]: NHS. ADHD in children and young people. Page last reviewed 19 March 2025. https://www.nhs.uk/conditions/adhd-children-teenagers/
+[^2]: NHS. ADHD in children and young people. آخر مراجعة للصفحة 19 مارس 2025. https://www.nhs.uk/conditions/adhd-children-teenagers/
 
-[^3]: NHS. What is autism? Page last reviewed 6 May 2026. https://www.nhs.uk/conditions/autism/what-is-autism/
+[^3]: NHS. What is autism? آخر مراجعة للصفحة 6 مايو 2026. https://www.nhs.uk/conditions/autism/what-is-autism/
 
 [^4]: American Academy of Pediatrics (2026). Helping kids thrive in a digital world: AAP policy explained. HealthyChildren.org. https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx
 

@@ -17,9 +17,9 @@ Votre enfant de 12 ans lit le contrat que vous avez imprimé jusqu'à la règle 
 
 ## Partez de la fiche à imprimer
 
-[Imprimez notre accord familial vierge](/print/family-agreement-blank). Il contient déjà des lieux et des moments sans écran, « Nous demandons avant de télécharger une nouvelle appli ou un nouveau jeu », les téléphones qui se rechargent hors des chambres, et « Si quelque chose en ligne nous met mal à l'aise, nous en parlons à un adulte. Personne n'est puni pour en avoir parlé. » Les adultes aussi font des promesses, et il y a une case pour les écarts, une date pour faire le point et de la place pour les signatures.
+Imprimez notre [Accord familial sur les écrans (vierge)](/print/family-agreement-blank). Il contient déjà des lieux et des moments sans écran, « Nous demandons avant de télécharger une nouvelle appli ou un nouveau jeu », les téléphones qui se rechargent hors des chambres, et « Si quelque chose en ligne nous met mal à l'aise, nous en parlons à un adulte. Personne n'est puni pour en avoir parlé. » Les adultes aussi font des promesses, et il y a une case pour les écarts, une date pour faire le point et de la place pour les signatures.
 
-Ajoutez ensuite les lignes sur le téléphone, huit au maximum, écrites avec « nous ». L'institut national de cybersécurité espagnol rédige son pacte familial de la même façon : « nous n'utilisons que ces applis », « nous demandons à la maison quand nous avons un doute ».[^1]
+Ajoutez ensuite les lignes sur le téléphone, huit au maximum, écrites avec « nous ». L'institut national de cybersécurité espagnol rédige son pacte familial de la même façon : « nous n'utilisons que ces applis », « nous demandons à la maison quand nous avons un doute » (notre traduction).[^1]
 
 | Écrivez ceci | Pas cela |
 | --- | --- |
@@ -37,7 +37,7 @@ Nous laissons de côté le partage des mots de passe, la lecture de chaque messa
 
 1. **Lisez la fiche à voix haute** et barrez ce qui ne convient pas à votre famille.
 2. **Ajoutez vos lignes sur le téléphone** à partir du tableau, avec vos propres mots. Votre enfant en ajoute une aussi.
-3. **Signez tous les deux**, et notez une date dans un mois pour en reparler. Notre [outil de plan média](/tools/media-plan) peut accueillir le reste des règles de la famille.
+3. **Signez tous les deux**, et notez une date dans un mois pour en reparler. Notre outil [Plan médias familial](/tools/media-plan) peut accueillir le reste des règles de la famille.
 
 Soyez honnête avec vous-même sur ce qu'un papier peut faire. Une étude de deux universités belges a interrogé 1 217 adolescents, âgés de 13 ans et demi en moyenne, à trois reprises, à un an d'intervalle. Les limites posées par les parents sur le jeu vidéo, et le ton employé pour les poser, n'ont pas fait de différence nette sur l'usage problématique des jeux vidéo ou des jeux d'argent au fil du temps.[^2] Cette étude portait sur le jeu vidéo, pas sur le téléphone. Un contrat vous aide à vous mettre d'accord et à vous en souvenir ; la discussion fait le reste.
 

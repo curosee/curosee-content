@@ -98,6 +98,16 @@ Checked the diff (ab503c2): the three optional fixes applied as written (« Celu
 ### Language fa (language-fa-2, round 2)
 
 - Optional note applied: «آرام‌ترین برنامهٔ دنیا» است. The diff touches nothing else. None.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: UK guidance quote marked (ترجمتنا); content-recommender link text = site title; footnotes: dates, access notes and glosses in Arabic (pages).
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
+
+Editor es, follow-ups (2026-12-12), editor-es-A: translated UK guidance quote as reported speech; tool link text "Apps, juegos y series según la edad".
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass. UK guidance sentence keeps its meaning and attribution in reported speech.
+
+Editor fr, follow-ups (2026-12-12), editor-fr-A: tool link text = « Applis, jeux et programmes adaptés à son âge »; UK guidance 'slow-paced, predictable' now reported speech (rule 7).
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Tool link « Applis, jeux et programmes adaptés à son âge » matches; UK guidance "slow-paced, predictable" now reported speech, same meaning and attribution.
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = tool title «برنامه، بازی و سریال مناسب سن»; UK guidance's words (محتوای آرام و قابل‌پیش‌بینی) now reported speech; footnote years and dates in Persian, pages in Persian.
 
@@ -111,11 +121,11 @@ Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 | Sources            | pass    | 4228adb3d97fd1d9 | sources-3a      | 2026-12-11 |
 | Quality and safety | pass    | 4228adb3d97fd1d9 | safety-3a       | 2026-12-11 |
 | Translator es      | written |                  | translator-es-3 | 2026-12-11 |
-| Language es        | pass    | 221a3dd3f665d5ff | language-es-3   | 2026-12-11 |
+| Language es        | pass    | 0461e852f8a2afd6 | language-es-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
-| Language ar        | pass    | 421617fa162b5f6e | language-ar-2   | 2026-12-11 |
+| Language ar        | pass    | e63c650431fd9e39 | language-ar-fA  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-3 | 2026-12-11 |
-| Language fr        | pass    | afc5b9b6e85b7c4f | language-fr-3   | 2026-12-11 |
+| Language fr        | pass    | 761bc068b4ce7a27 | language-fr-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
 | Language fa        | pass    | b69705e9db16f7cb | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | 4228adb3d97fd1d9 | advisor         | 2026-12-11 |

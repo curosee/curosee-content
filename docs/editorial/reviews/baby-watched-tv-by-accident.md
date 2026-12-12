@@ -106,6 +106,8 @@ Checked the diff (1e6b9b3): description "Éteignez sans culpabiliser, regardez l
 ### Language fa (language-fa-1, round 2)
 
 - Fixed: "۷۲٪ مقداری زمان صفحه‌نمایش داشتند" and the course link "[خانواده‌های هوشمند در استفاده از صفحه‌نمایش](/courses/screen-smart-families)". The diff touches nothing else. Optional "محتوای پرشتاب" not taken; it stays optional. None.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: footnotes: dates, access notes and glosses in Arabic (pages, news release).
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: «پودمان» → «ماژول»; footnote years and dates in Persian, pages and news-release note in Persian.
 
@@ -120,7 +122,7 @@ Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 | Quality and safety | pass    | d125a2c2a1917161 | safety-3a       | 2026-12-11 |
 | Second safety      | pass    | d125a2c2a1917161 | safety2-a       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-2 | 2026-12-11 |
-| Language ar        | pass    | 208ee3ffa76c1ff6 | language-ar-1   | 2026-12-11 |
+| Language ar        | pass    | 25e30e1733c0919f | language-ar-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-2 | 2026-12-11 |
 | Language es        | pass    | c7b04c0352487a34 | language-es-1   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |

@@ -67,8 +67,8 @@ draft: false
 
 [^2]: Takahashi I, Obara T, Ishikuro M, et al. (2023). Screen time at age 1 year and communication and problem-solving developmental delay at 2 and 4 years. *JAMA Pediatrics*, 177(10), 1039-1046. https://doi.org/10.1001/jamapediatrics.2023.3057
 
-[^3]: Early Years Screen Time Advisory Group (2026). Screen use by children aged under 5: independent report. Department for Education and Department of Health and Social Care, pp. 5 and 30. https://www.gov.uk/government/publications/screen-use-by-children-aged-under-5
+[^3]: Early Years Screen Time Advisory Group (2026). Screen use by children aged under 5: independent report. Department for Education and Department of Health and Social Care، ص 5 و30. https://www.gov.uk/government/publications/screen-use-by-children-aged-under-5
 
-[^4]: World Health Organization (2019). To grow up healthy, children need to sit less and play more (news release, 24 April 2019). https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
+[^4]: World Health Organization (2019). To grow up healthy, children need to sit less and play more (بيان صحفي، 24 أبريل 2019). https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more
 
 [^5]: Centers for Disease Control and Prevention (2026). Milestones by 9 months. *Learn the Signs. Act Early.* https://www.cdc.gov/act-early/milestones/9-months.html

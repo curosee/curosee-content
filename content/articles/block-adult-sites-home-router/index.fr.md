@@ -64,7 +64,7 @@ Si votre enfant parle de se faire du mal ou de ne plus vouloir vivre, demandez d
 
 [^1]: UK Safer Internet Centre. Parental controls offered by your home internet provider. https://saferinternet.org.uk/guide-and-resource/parental-controls-offered-by-your-home-internet-provider
 
-[^2]: Cloudflare. 1.1.1.1 for Families, in Set up 1.1.1.1. https://developers.cloudflare.com/1.1.1.1/setup/#1111-for-families
+[^2]: Cloudflare. 1.1.1.1 for Families, dans Set up 1.1.1.1. https://developers.cloudflare.com/1.1.1.1/setup/#1111-for-families
 
 [^3]: Par exemple, ASUS (21 mai 2026). How to enable the Website History feature in ASUS Router? https://www.asus.com/uk/support/faq/1010937/
 

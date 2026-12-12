@@ -13,7 +13,7 @@ translation:
 draft: false
 ---
 
-Il est 19 h 50 et voici le troisième « juste encore un verre d'eau ». Imprimez notre [tableau du coucher vierge](/print/bedtime-chart-blank) et laissez-le négocier à votre place. Six étapes en images, le même ordre chaque soir, une case à cocher pour chacune. Votre enfant avance sur le tableau, et vous n'avez qu'à le montrer du doigt.
+Il est 19 h 50 et voici le troisième « juste encore un verre d'eau ». Imprimez notre [Tableau de routine du coucher (vierge)](/print/bedtime-chart-blank) et laissez-le négocier à votre place. Six étapes en images, le même ordre chaque soir, une case à cocher pour chacune. Votre enfant avance sur le tableau, et vous n'avez qu'à le montrer du doigt.
 
 ## Ce qu'il y a sur la page
 
@@ -44,7 +44,7 @@ Une coche est une carte de la soirée, pas un prix : s'endormir ne figure donc 
 
 1. Votre enfant choisit un livre pour chaque soir de la semaine et les met dans le panier.
 2. Chaque soir, « Histoire », c'est le livre suivant.
-3. Le dimanche suivant, votre enfant écrit ou dessine son préféré sur la ligne « histoire préférée » du tableau.
+3. Le dimanche suivant, votre enfant écrit ou dessine son préféré sur la ligne « Notre histoire du soir préférée cette semaine » du tableau.
 
 ## Quand demander de l'aide
 

@@ -100,6 +100,14 @@ Language fa, follow-ups (2026-12-12), language-fa-fB: fail. The study's words ar
 
 Language fa, follow-ups round 2 (2026-12-12), language-fa-fB: pass. The study phrase is now unquoted («از صفحه‌نمایش به‌عنوان پاداش یا تنبیه استفاده می‌کردند»), as written; nothing else changed.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Tableau d'autocollants : 14 jours »; study wording now reported speech (rule 7).
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
+Editor es, follow-ups (2026-12-12), editor-es-B: study wording «como premio o castigo» (translated) no longer in quotation marks.
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. "como premio o castigo" now without quotation marks, same meaning; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -110,9 +118,9 @@ Language fa, follow-ups round 2 (2026-12-12), language-fa-fB: pass. The study ph
 | Translator ar      | written |                  | translator-ar-2 | 2026-12-11 |
 | Language ar        | pass    | 596b2ccb12ba05b0 | language-ar-1   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-2 | 2026-12-11 |
-| Language es        | pass    | b3f0271f96006a29 | language-es-1   | 2026-12-11 |
+| Language es        | pass    | 037d234ebe3297c3 | language-es-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
-| Language fr        | pass    | 61e7c0d8db414390 | language-fr-1   | 2026-12-11 |
+| Language fr        | pass    | a0d93024905c937a | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
 | Language fa        | pass    | 9f4e38cfb1bbcf03 | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | eec619d802525301 | advisor         | 2026-12-11 |

@@ -97,6 +97,14 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: footnote year in Persian digits
 
 Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: footnote dates, 'consulté le' and glosses in French.
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
+Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 2-4 dates in Arabic.
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -107,9 +115,9 @@ Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
 | Translator es      | written |                  | translator-es-8 | 2026-12-11 |
 | Language es        | pass    | f7281589b66aaa71 | language-es-7   | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-7 | 2026-12-11 |
-| Language ar        | pass    | e006b2e93ef0c80c | language-ar-7   | 2026-12-11 |
+| Language ar        | pass    | 3cd95e44f9d67a58 | language-ar-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
-| Language fr        | pass    | 265d8dea3dbf8e77 | language-fr-7   | 2026-12-11 |
+| Language fr        | pass    | 6a64be030da8b542 | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-7 | 2026-12-11 |
 | Language fa        | pass    | 18b14eb55c403923 | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | d1a1e15ce409b7d0 | advisor         | 2026-12-11 |

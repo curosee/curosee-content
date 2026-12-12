@@ -13,11 +13,11 @@ translation:
 draft: false
 ---
 
-Todos hemos dicho «menos móvil», en Año Nuevo, en Nouruz o anoche en la cena, cada uno con el suyo en la mano. Un año es mucho prometer. Nosotros probaríamos un detox digital en familia de siete horas: una al día durante una semana, los padres primero. [Nuestro reto gratuito](/tools/detox-challenge) te deja marcar cada día.
+Todos hemos dicho «menos móvil», en Año Nuevo, en Nouruz o anoche en la cena, cada uno con el suyo en la mano. Un año es mucho prometer. Nosotros probaríamos un detox digital en familia de siete horas: una al día durante una semana, los padres primero. Nuestro [Reto familiar de descanso de pantallas](/tools/detox-challenge), gratuito, te deja marcar cada día.
 
 ## Prepáralo en cinco minutos
 
-En [el reto](/tools/detox-challenge), pulsa «Empezar un reto». Elige «Nuestra propia regla», luego «Tiempo sin móvil» y 7 días. Dos pantallas más adelante, en «Momentos sin pantallas», borra las dos horas que te sugiere, porque tu hora irá cambiando. Si prefieres el papel, usa nuestra [tabla de la semana sin pantallas](/printables/screen-free-week) y marca «Jugar o crear algo sin pantallas» por cada hora.
+En [el reto](/tools/detox-challenge), pulsa «Empezar un reto». Elige «Nuestra propia regla», luego «Tiempo sin móvil» y 7 días. Dos pantallas más adelante, en «Momentos sin pantallas», borra las dos horas que te sugiere, porque tu hora irá cambiando. Si prefieres el papel, usa nuestra tabla [Nuestra semana sin pantallas](/printables/screen-free-week) y marca «Jugar o crear algo sin pantallas» por cada hora.
 
 Las pantallas del colegio y del trabajo se quedan. Los adolescentes escriben su propia regla, y cuenta aunque sea más pequeña que la tuya. Para un adolescente que no está bien, el móvil puede ser su forma de llegar a un amigo que le ayuda, así que pregúntale antes de quitárselo.
 
@@ -28,7 +28,7 @@ Para familias con un niño de 6 años o más. Con los más pequeños, usa en su 
 | Día | La hora | Haz esto en su lugar |
 | --- | --- | --- |
 | 1 | Solo se guardan los móviles de los padres. Deja que los niños lo disfruten | [El bol de preguntas de la cena](/printables/activities/dinner-table-questions) |
-| 2 | Los de todos, después de cenar | [Un juego de cartas](/printables/activities/learn-a-card-game) |
+| 2 | Los de todos, después de cenar | [Aprender un juego de cartas](/printables/activities/learn-a-card-game) |
 | 3 | Fuera de casa, con los móviles en silencio en el bolsillo | [Explorar una calle nueva](/printables/activities/explore-a-new-street) |
 | 4 | Antes de cenar, también con la tele apagada | [Cocinar una receta familiar](/printables/activities/cook-a-family-recipe), con un adulto en los fogones |
 | 5 | La última hora antes de dormir | [Tres cosas antes de apagar la luz](/printables/activities/pillow-talk) |

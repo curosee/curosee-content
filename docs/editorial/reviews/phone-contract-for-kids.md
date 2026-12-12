@@ -109,6 +109,18 @@ Language fa, follow-ups (2026-12-12), language-fa-fB: pass. INCIBE lines as repo
 
 Language fa, follow-ups round 2 (2026-12-12), language-fa-fB: pass. The optional step 3 link now reads «ابزار برنامهٔ رسانه‌ای خانواده»; nothing else changed.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: printable link text = « Accord familial sur les écrans (vierge) »; tool link text = « Plan médias familial »; INCIBE pact lines marked « (notre traduction) » (rule 7).
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
+Editor ar, follow-ups (2026-12-12), editor-ar-B: INCIBE quotes (translated from Spanish) marked «(ترجمتنا)»; /tools/media-plan link text «خطة الإعلام العائلية».
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
+Editor es, follow-ups (2026-12-12), editor-es-B: tool link text now names the tool "Plan familiar de medios".
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan familiar de medios" matches messages/es.json; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -117,11 +129,11 @@ Language fa, follow-ups round 2 (2026-12-12), language-fa-fB: pass. The optional
 | Sources            | pass    | 3a8a1339fdfa5930 | sources-f       | 2026-12-11 |
 | Quality and safety | pass    | 3a8a1339fdfa5930 | safety-f        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
-| Language ar        | pass    | 5ae896f07c23f097 | language-ar-4   | 2026-12-11 |
+| Language ar        | pass    | d113d318f8a3cdc0 | language-ar-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
-| Language es        | pass    | 640df72d847ea511 | language-es-5   | 2026-12-11 |
+| Language es        | pass    | e4f391eaed935976 | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
 | Language fa        | pass    | c6946886fb7ee005 | language-fa-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
-| Language fr        | pass    | babb8b933b380775 | language-fr-5   | 2026-12-11 |
+| Language fr        | pass    | 3a84b8eff6ff8ace | language-fr-fB  | 2026-12-12 |
 | Advisor            | pass    | 3a8a1339fdfa5930 | advisor         | 2026-12-11 |

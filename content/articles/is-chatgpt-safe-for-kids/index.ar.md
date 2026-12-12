@@ -37,7 +37,7 @@ draft: false
 | الحدّ الأدنى للعمر | 13 عامًا، أو العمر الذي يحدّده بلدكم إن كان أعلى؛ ودون 18 بإذن أحد الوالدين[^1] | 13 عامًا للحساب الشخصي، أو العمر الذي يحدّده بلدكم[^2] |
 | دون 13 عامًا | لا يوفّر أي طريقة | فقط إن فعّله أحد الوالدين في Family Link؛ وليس في المنطقة الاقتصادية الأوروبية ولا سويسرا ولا المملكة المتحدة[^3] |
 | وضع المراهقين | يعمل من تلقاء نفسه حين يدلّ العمر المُدخَل، أو العمر المُتحقَّق منه، أو تقدير OpenAI للعمر، على أن المستخدم دون 18[^4] | تقول Google إن من هم دون 18 يحصلون على وسائل حماية إضافية للمحتوى لا يمكن إطفاؤها، وإن Gemini يتجنّب التصرّف كأنه رفيق[^5] |
-| ما يستطيع أحد الوالدين تغييره | بعد الربط: ساعات الهدوء، والذاكرة، وصنع الصور، والصوت؛ و"تقليل المحتوى الحسّاس" مفعّل افتراضيًا[^6] | تشغيل الوصول أو إيقافه في Family Link، كما هو موصوف لمن هم دون 13[^3] |
+| ما يستطيع أحد الوالدين تغييره | بعد الربط: ساعات الهدوء، والذاكرة، وصنع الصور، والصوت؛ وReduce sensitive content (تقليل المحتوى الحسّاس) مفعّل افتراضيًا[^6] | تشغيل الوصول أو إيقافه في Family Link، كما هو موصوف لمن هم دون 13[^3] |
 | ما لا يستطيع أحد الوالدين رؤيته | المحادثات، وسجلّ الدردشة، وما يجري في اللحظة نفسها[^6] | صفحة Google للعائلات لا تقول إن أحد الوالدين يستطيع رؤية المحادثات[^3] |
 | متى يُنبَّه أحد الوالدين | بعد أن يرى مراجعون مدرَّبون قلقًا جدّيًا من إيذاء النفس، أو علامات على اضطراب في الأكل، أو حسابًا أُغلق بسبب العنف؛ و"ليست مراقبة في الوقت الفعلي" (ترجمتنا). ويُبلَّغ الوالد إن فكّ المراهق الربط[^6] | رسالة بريد إلكتروني حين يفتحه طفل دون 13 لأول مرة.[^3] لم نجد أي تنبيه آخر |
 
@@ -45,7 +45,7 @@ draft: false
 
 يستطيع أيّ منكما، أنتم أو ابنكم المراهق، أن يرسل الدعوة، ويقبلها الآخر.[^6] افعلوا ذلك جنبًا إلى جنب، وقولوا ما الذي ستستطيعون رؤيته وما الذي لن تستطيعوا. الربط الذي وافق عليه ابنكم المراهق أنفع من ربط يكتشفه لاحقًا: ورأينا في المراقبة والثقة تجدونه في [أدوات الرقابة الأبوية والثقة](/articles/parental-controls-and-trust).
 
-بعد الربط، أبقوا "تقليل المحتوى الحسّاس" مفعّلًا. وساعات الهدوء تحجب ChatGPT في الأوقات التي تختارونها:[^6] اجعلوها من موعد النوم إلى الفطور. ثم اتفقوا على قاعدة واحدة بصوت مسموع: "إن قال شيئًا غريبًا أو مزعجًا، فأرني إياه على الشاشة. وإن كان شيئًا جنسيًا، فلا تلتقط له صورة شاشة ولا ترسله، فقط أخبرني. لن تقع في أي مشكلة."
+بعد الربط، أبقوا Reduce sensitive content (تقليل المحتوى الحسّاس) مفعّلًا. وساعات الهدوء تحجب ChatGPT في الأوقات التي تختارونها:[^6] اجعلوها من موعد النوم إلى الفطور. ثم اتفقوا على قاعدة واحدة بصوت مسموع: "إن قال شيئًا غريبًا أو مزعجًا، فأرني إياه على الشاشة. وإن كان شيئًا جنسيًا، فلا تلتقط له صورة شاشة ولا ترسله، فقط أخبرني. لن تقع في أي مشكلة."
 
 ويمكن لـOpenAI أيضًا أن تنقل حسابًا إلى وضع المراهقين بناءً على تقديرها وحده. والشخص البالغ الذي وُضع فيه خطأً يستطيع إثبات عمره عن طريق شركة أخرى، هي Persona.[^4] وما الذي تأخذه هذه الفحوص: [مسح الوجه والتحقق بالهوية](/articles/age-checks-and-face-scans).
 
@@ -87,13 +87,13 @@ draft: false
 
 هذا المقال معلومات عامة وليس نصيحة طبية. إن كنتم قلقين على طفلكم، تحدّثوا إلى طبيبكم أو إلى مختصّ مؤهّل.
 
-[^1]: OpenAI. Terms of use (updated 16 January 2026; opened 11 December 2026). https://openai.com/policies/terms-of-use/
-[^2]: Google. What you need to sign in to Gemini Apps (no date; opened 11 December 2026). https://support.google.com/gemini/answer/13278668?hl=en-GB
-[^3]: Google. Gemini Apps for children under 13 (no date; opened 11 December 2026). https://support.google.com/gemini/answer/16109150?hl=en-GB
-[^4]: OpenAI Help Center. ChatGPT for Teens (no date; opened 11 December 2026). https://help.openai.com/en/articles/20001421-chatgpt-for-teens
-[^5]: Google (12 March 2026). 6 takeaways from our "Growing Up in the Digital Age" Summit. https://blog.google/innovation-and-ai/technology/safety-security/gsec-summit-2026-recap/
-[^6]: OpenAI Help Center. Parental controls FAQ (no date; opened 11 December 2026). https://help.openai.com/en/articles/12315553-parental-controls-faq
-[^7]: OpenAI Help Center. Does ChatGPT tell the truth? (no date; opened 11 December 2026). https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth
-[^8]: Oregon Department of Justice (17 November 2026). Press release on the lawsuit against OpenAI. https://content.govdelivery.com/accounts/ORDOJ/bulletins/4331a0e
-[^9]: OPB (17 November 2026). Oregon AG sues OpenAI, claims company knowingly endangers teens. https://www.opb.org/article/2026/11/17/oregon-ag-sues-openai-claims-company-knowingly-endangers-teens/
-[^10]: European Commission (17 September 2026). EU KIDS Act: helping children navigate a safer online world. https://commission.europa.eu/news-and-media/news/eu-kids-act-helping-children-navigate-safer-online-world-2026-09-17_en
+[^1]: OpenAI. Terms of use (حُدّث في 16 يناير 2026؛ اطّلعنا عليه في 11 ديسمبر 2026). https://openai.com/policies/terms-of-use/
+[^2]: Google. What you need to sign in to Gemini Apps (بلا تاريخ؛ اطّلعنا عليه في 11 ديسمبر 2026). https://support.google.com/gemini/answer/13278668?hl=en-GB
+[^3]: Google. Gemini Apps for children under 13 (بلا تاريخ؛ اطّلعنا عليه في 11 ديسمبر 2026). https://support.google.com/gemini/answer/16109150?hl=en-GB
+[^4]: OpenAI Help Center. ChatGPT for Teens (بلا تاريخ؛ اطّلعنا عليه في 11 ديسمبر 2026). https://help.openai.com/en/articles/20001421-chatgpt-for-teens
+[^5]: Google (12 مارس 2026). 6 takeaways from our "Growing Up in the Digital Age" Summit. https://blog.google/innovation-and-ai/technology/safety-security/gsec-summit-2026-recap/
+[^6]: OpenAI Help Center. Parental controls FAQ (بلا تاريخ؛ اطّلعنا عليه في 11 ديسمبر 2026). https://help.openai.com/en/articles/12315553-parental-controls-faq
+[^7]: OpenAI Help Center. Does ChatGPT tell the truth? (بلا تاريخ؛ اطّلعنا عليه في 11 ديسمبر 2026). https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth
+[^8]: Oregon Department of Justice (17 نوفمبر 2026). بيان صحفي عن الدعوى ضد OpenAI. https://content.govdelivery.com/accounts/ORDOJ/bulletins/4331a0e
+[^9]: OPB (17 نوفمبر 2026). Oregon AG sues OpenAI, claims company knowingly endangers teens. https://www.opb.org/article/2026/11/17/oregon-ag-sues-openai-claims-company-knowingly-endangers-teens/
+[^10]: European Commission (17 سبتمبر 2026). EU KIDS Act: helping children navigate a safer online world. https://commission.europa.eu/news-and-media/news/eu-kids-act-helping-children-navigate-safer-online-world-2026-09-17_en

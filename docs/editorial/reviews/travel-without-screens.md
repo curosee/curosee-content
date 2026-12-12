@@ -102,6 +102,16 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: footnote 2: English 'rule 98' n
 
 Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: optional notes applied: « une façon de l'occuper »; body « préparez le sac dans l'ordre du voyage » (description kept: the change would pass 160 characters).
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: the body now says « préparez le sac dans l'ordre du voyage » but the description still says « comme une frise ». Replace the description with: "Préparez le sac dans l'ordre du voyage : une chose douce et nouvelle pour chaque étape, donnée l'une après l'autre. Si l'écran sort, ce sera en dernier." (152 characters, non-breaking space before « : »).
+
+Language fr, follow-ups (2026-12-12), language-fr-fB, round 2: pass. 8a1891e sets the description to the exact wording (152 characters, non-breaking space before « : »); it now agrees with the body. Nothing else changed.
+
+Editor es, follow-ups (2026-12-12), editor-es-B: footnote 2 "rule 98" → "norma 98".
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. Footnote 2 "norma 98"; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -110,11 +120,11 @@ Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
 | Sources            | pass    | 67dc63fd567b5d42 | sources-m        | 2026-12-11 |
 | Quality and safety | pass    | 67dc63fd567b5d42 | safety-m         | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-11 | 2026-12-11 |
-| Language fr        | pass    | b83c61631c2d19af | language-fr-11   | 2026-12-11 |
+| Language fr        | pass    | 3cbb6bcababf800d | language-fr-fB   | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
 | Language ar        | pass    | 732b05eec1c86d25 | language-ar-10   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |
-| Language es        | pass    | 0e3190381c18591b | language-es-12   | 2026-12-11 |
+| Language es        | pass    | 1a1c9ac26acfcc55 | language-es-fB   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-11 | 2026-12-11 |
 | Language fa        | pass    | 002ce73d4553f984 | language-fa-fB   | 2026-12-12 |
 | Advisor            | pass    | 67dc63fd567b5d42 | advisor          | 2026-12-11 |

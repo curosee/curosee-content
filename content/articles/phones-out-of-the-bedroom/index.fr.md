@@ -33,7 +33,7 @@ Une étude néerlandaise a suivi les téléphones de 155 adolescents de 13 à 16
    | Calmer les soucis | La page des soucis ci-dessous, et quelqu'un à qui parler | Gratuit |
 
    Ce dernier rôle est fréquent. Dans une enquête auprès de 684 adolescents d'Australie-Méridionale, environ six sur dix utilisaient la technologie au coucher pour se distraire de pensées négatives, au moins de temps en temps. Ceux qui répondaient un oui franc étaient plus nombreux à signaler un problème de sommeil.[^4] Un ado qui fait défiler son écran pour faire taire ses soucis a besoin d'un autre endroit où les déposer.
-3. **Choisissez un seul endroit de recharge** hors des chambres, pour tous les téléphones de la maison. Décidez ensemble à quelle heure ils y vont. La Société canadienne de pédiatrie conseille d'éteindre les écrans au moins une heure avant le coucher.[^5] Notez-le dans notre [plan média familial](/tools/media-plan) et imprimez-le.
+3. **Choisissez un seul endroit de recharge** hors des chambres, pour tous les téléphones de la maison. Décidez ensemble à quelle heure ils y vont. La Société canadienne de pédiatrie conseille d'éteindre les écrans au moins une heure avant le coucher.[^5] Notez-le dans notre [Plan médias familial](/tools/media-plan) et imprimez-le.
 4. **Commencez le même soir, tout le monde.** Si le téléphone d'un parent dort encore à l'étage, la règle ne semblera pas juste. L'endroit de recharge est une règle de la maison, pas une punition : on ne le supprime pas et on ne le rétablit pas selon le comportement.
 5. **Faites le point ensemble sur les soirées** après la première semaine, avec notre outil [Sommeil et écrans](/tools/sleep-risk-calculator).
 

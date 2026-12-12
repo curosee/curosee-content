@@ -62,7 +62,7 @@ draft: false
 3. ضعوا معًا دائرة حول من لا يُوصَل إليهم إلا عبر تطبيقات يُتوقَّع شمولها.
 4. اختاروا اسمًا واحدًا من الأسماء المحاطة بدائرة ليلتقيه طفلكم وجهًا لوجه أو يتصل به هذا الأسبوع.
 
-[^1]: Department for Culture, Media and Sport (7 December 2026). Childhood first: government raises social media age to 16 from May 2027. GOV.UK press release (opened 11 December 2026). https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027
-[^2]: legislation.gov.uk. The Online Safety (Restriction on Access to Services by Children Under 16) Regulations 2027, draft (status checked 11 December 2026). https://www.legislation.gov.uk/ukdsi/2027/9780348289893/contents
-[^3]: Department for Culture, Media and Sport (December 2026). Explanatory memorandum to the draft Online Safety (Restriction on Access to Services by Children Under 16) Regulations 2027, paragraphs 4.1, 5.3-5.19, 6.5 and 11.4-11.6 (opened 11 December 2026). https://assets.publishing.service.gov.uk/media/6b182a5b5eec5a27d8a8f9b1/_SI_2027-XX__Explanatory_memorandum_ukdsiem_9780348289893_en_001.pdf
-[^4]: NSPCC Learning (updated 10 December 2026). The social media ban (opened 11 December 2026). https://learning.nspcc.org.uk/news/2026/december/social-media-ban
+[^1]: Department for Culture, Media and Sport (7 ديسمبر 2026). Childhood first: government raises social media age to 16 from May 2027. بيان صحفي على GOV.UK (اطّلعنا عليه في 11 ديسمبر 2026). https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027
+[^2]: legislation.gov.uk. The Online Safety (Restriction on Access to Services by Children Under 16) Regulations 2027، مسودة (تحقّقنا من حالتها في 11 ديسمبر 2026). https://www.legislation.gov.uk/ukdsi/2027/9780348289893/contents
+[^3]: Department for Culture, Media and Sport (ديسمبر 2026). Explanatory memorandum to the draft Online Safety (Restriction on Access to Services by Children Under 16) Regulations 2027، الفقرات 4.1 و5.3-5.19 و6.5 و11.4-11.6 (اطّلعنا عليه في 11 ديسمبر 2026). https://assets.publishing.service.gov.uk/media/6b182a5b5eec5a27d8a8f9b1/_SI_2027-XX__Explanatory_memorandum_ukdsiem_9780348289893_en_001.pdf
+[^4]: NSPCC Learning (حُدّثت في 10 ديسمبر 2026). The social media ban (اطّلعنا عليها في 11 ديسمبر 2026). https://learning.nspcc.org.uk/news/2026/december/social-media-ban

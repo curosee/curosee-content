@@ -41,7 +41,7 @@ Nadie lo ha medido en un niño que desliza vídeos, así que tómalo como una fo
 
 ## ¿Se puede hacer un detox de dopamina?
 
-No. Los neurocientíficos entrevistados por *The Scientist* explican que un descanso no "reinicia" la dopamina. Durante un descanso, un hábito simplemente no recibe recompensa. No se ha desaprendido, y cambiarlo exige aprender algo nuevo, lo que lleva tiempo.[^2] Un descanso puede hacer que las cosas de siempre vuelvan a parecer nuevas, pero eso tampoco es un reinicio.[^2]
+No. Los neurocientíficos entrevistados por *The Scientist* explican que un descanso no reinicia la dopamina. Durante un descanso, un hábito simplemente no recibe recompensa. No se ha desaprendido, y cambiarlo exige aprender algo nuevo, lo que lleva tiempo.[^2] Un descanso puede hacer que las cosas de siempre vuelvan a parecer nuevas, pero eso tampoco es un reinicio.[^2]
 
 Lo que sí puede hacer un descanso es mostrarte qué estaba haciendo la pantalla: cuándo la buscaba tu hijo y qué ocupó su lugar. Olvídate de los "ayunos de dopamina" extremos, sin música, sin amigos y sin diversión. Los productos que se venden para "aumentar" o "equilibrar" la dopamina tampoco son la solución: consulta a tu médico antes de darle a un niño cualquier suplemento. Si tu hijo toma un medicamento, no lo suspendas ni lo cambies sin hablar con su médico.
 
@@ -55,7 +55,7 @@ Lo que sí puede hacer un descanso es mostrarte qué estaba haciendo la pantalla
 | "El cerebro de los que juegan es distinto" | Una foto fija de 154 adolescentes. Causa desconocida, y quizá adaptación[^5] | Vigila el sueño, la escuela y los amigos, no los escáneres cerebrales |
 | "Las apps se basan en recompensas" | En monos, las células de dopamina aumentaban más su actividad cuando la recompensa era 50-50[^6] | Desactiva las notificaciones y la reproducción automática |
 
-Por eso nosotros dejaríamos de lado la "inundación" y el "detox", y miraríamos las señales: la vibración, la reproducción automática, el "a lo mejor" del siguiente vídeo. Creemos que menos señales, y más cosas que valga la pena desear fuera de la pantalla, sirven más que un ayuno. El primer módulo de nuestro curso [¿Por qué mi hijo no se despega de la pantalla?](/courses/why-is-my-kid-glued) explica esa atracción, y es gratuito.
+Por eso nosotros dejaríamos de lado la "inundación" y el "detox", y miraríamos las señales: la vibración, la reproducción automática, el "a lo mejor" del siguiente vídeo. Creemos que menos señales, y más cosas que valga la pena desear fuera de la pantalla, sirven más que un ayuno. El primer módulo de nuestro curso [¿Por qué mi hijo está pegado a esa pantalla?](/courses/why-is-my-kid-glued) explica esa atracción, y es gratuito.
 
 ## Prueba esto sin pantallas
 

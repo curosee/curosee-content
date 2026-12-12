@@ -128,6 +128,14 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = title «کارت‌
 
 Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: deck link text = « Cartes d'activités hors écran : tous ensemble ».
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link text « Cartes d'activités hors écran : tous ensemble » matches messages/fr.json.
+
+Editor es, follow-ups (2026-12-12), editor-es-A: printable link text "Tarjetas de actividades sin pantallas: todos juntos" (no vosotros forms found).
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -136,11 +144,11 @@ Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 | Sources            | pass    | 59f2130b87cb9693 | sources-l        | 2026-12-11 |
 | Quality and safety | pass    | 59f2130b87cb9693 | safety-l         | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
-| Language fr        | pass    | 5db3c974bf899efc | language-fr-10   | 2026-12-11 |
+| Language fr        | pass    | 85efa71d5c056044 | language-fr-fA   | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |
 | Language ar        | pass    | c08628ca9cef2c3e | language-ar-9    | 2026-12-11 |
 | Translator es      | written |                  | translator-es-11 | 2026-12-11 |
-| Language es        | pass    | ed64c79e06e1a17c | language-es-11   | 2026-12-11 |
+| Language es        | pass    | b4f3f9e1658e4932 | language-es-fA   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
 | Language fa        | pass    | 1ab9b83f0c036834 | language-fa-fA   | 2026-12-12 |
 | Advisor            | pass    | 59f2130b87cb9693 | advisor          | 2026-12-11 |

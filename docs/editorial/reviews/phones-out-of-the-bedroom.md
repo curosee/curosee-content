@@ -129,6 +129,18 @@ Editor fa, follow-ups (2026-12-12), editor-fa-B: sleep tool link text matches it
 
 Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-B: tool link text = « Plan médias familial ».
+
+Language fr, follow-ups (2026-12-12), language-fr-fB: pass
+
+Editor ar, follow-ups (2026-12-12), editor-ar-B: footnotes 1, 2, 4, 5: notes, gloss and dates in Arabic.
+
+Language ar, follow-ups (2026-12-12), language-ar-fB: pass
+
+Editor es, follow-ups (2026-12-12), editor-es-B: tool link text now "Sueño y pantallas" (title in messages/es.json).
+
+Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Sueño y pantallas" matches the tool title; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -138,11 +150,11 @@ Language fa, follow-ups (2026-12-12), language-fa-fB: pass.
 | Quality and safety | pass    | deb0deb133e3adbe | safety-df       | 2026-12-11 |
 | Second safety      | pass    | deb0deb133e3adbe | safety2-d       | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-4 | 2026-12-11 |
-| Language fr        | pass    | bd3804eaddce1c5f | language-fr-4   | 2026-12-11 |
+| Language fr        | pass    | 88a30061ae99cb3c | language-fr-fB  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
-| Language ar        | pass    | 839eb79ac317174f | language-ar-3   | 2026-12-11 |
+| Language ar        | pass    | 90e38550ce9f892c | language-ar-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
-| Language es        | pass    | 497404fbae88d29f | language-es-5   | 2026-12-11 |
+| Language es        | pass    | b60fb3bf2d96095a | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
 | Language fa        | pass    | 594bc08c99ce8bf9 | language-fa-fB  | 2026-12-12 |
 | Advisor            | pass    | deb0deb133e3adbe | advisor         | 2026-12-11 |

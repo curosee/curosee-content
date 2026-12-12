@@ -75,7 +75,7 @@ Cet article donne des informations générales et ne remplace pas un avis médic
 2. Entraînez-vous une fois à la maison : votre enfant dit le mot ou l'envoie par message, et vous donnez la réponse convenue.
 3. Promettez d'en reparler plus tard, calmement, et de ne jamais le punir de l'avoir utilisé.
 
-[^1]: CEOP Education (UK National Crime Agency). Online grooming (opened 11 December 2026). https://www.ceopeducation.co.uk/parents/articles/online-grooming/
-[^2]: INHOPE (3 January 2023). The stages of grooming. https://inhope.org/articles/the-stages-of-grooming
-[^3]: Internet Watch Foundation. Annual Data and Insights Report 2025: "self-generated" imagery (opened 11 December 2026). https://www.iwf.org.uk/annual-data-insights-report-2025/hashing-insights/self-generated-imagery/
+[^1]: CEOP Education (National Crime Agency, Royaume-Uni). Online grooming (consulté le 11 décembre 2026). https://www.ceopeducation.co.uk/parents/articles/online-grooming/
+[^2]: INHOPE (3 janvier 2023). The stages of grooming. https://inhope.org/articles/the-stages-of-grooming
+[^3]: Internet Watch Foundation. Annual Data and Insights Report 2025: "self-generated" imagery (consulté le 11 décembre 2026). https://www.iwf.org.uk/annual-data-insights-report-2025/hashing-insights/self-generated-imagery/
 [^4]: UNICEF Innocenti, ECPAT and INTERPOL (2022). Who perpetrates online child sexual exploitation and abuse? Disrupting Harm, Data Insight 8. https://www.unicef.org/innocenti/media/13961/file/UNICEF-Innocenti-Disrupting-Harm-data-insights-8-2022.pdf

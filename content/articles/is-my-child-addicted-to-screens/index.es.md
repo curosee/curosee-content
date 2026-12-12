@@ -86,13 +86,13 @@ Háblalo abiertamente. A un niño puede aliviarle saber que esa atracción viene
 
 ## ¿Qué puedo hacer esta semana?
 
-1. **Habla en un momento tranquilo.** Pregúntale qué le gusta del juego o la app y qué le aporta. Escucha antes de proponer cambios. No le digas que es un adicto: habla del sueño, los estudios o los amigos. Nuestro curso [Words That Open Doors](/courses/words-that-open-doors) tiene ideas para hablar sin pelear.
+1. **Habla en un momento tranquilo.** Pregúntale qué le gusta del juego o la app y qué le aporta. Escucha antes de proponer cambios. No le digas que es un adicto: habla del sueño, los estudios o los amigos. Nuestro curso [Palabras que abren puertas](/courses/words-that-open-doors) tiene ideas para hablar sin pelear.
 2. **Acuerda con tu hijo unos pocos límites claros.** Empieza por las noches y las comidas: los dispositivos se cargan fuera del dormitorio y las comidas son sin pantallas.[^4]
 3. **Añade, no solo quites.** Planea tiempo sin pantallas que a tu hijo le guste de verdad, contigo o con amigos.
-4. **Prueba un reto corto.** Nuestro [reto de descanso de pantallas](/tools/detox-challenge) convierte unos días de cambio en un juego para toda la familia.
+4. **Prueba un reto corto.** Nuestro [reto familiar de descanso de pantallas](/tools/detox-challenge) convierte unos días de cambio en un juego para toda la familia.
 5. **Mira tus propios hábitos.** Los niños copian lo que hacemos más que lo que decimos.
 
-Si el tema principal son los videojuegos, nuestra [guía sobre videojuegos y equilibrio con las pantallas](/articles/when-gaming-becomes-a-problem) va más allá. Para padres de adolescentes que parecen perdidos en las pantallas, el curso [Someone I Love Is Lost in Screens](/courses/someone-i-love-lost-in-screens) ofrece apoyo paso a paso.
+Si el tema principal son los videojuegos, nuestra [guía sobre videojuegos y equilibrio con las pantallas](/articles/when-gaming-becomes-a-problem) va más allá. Para padres de adolescentes que parecen perdidos en las pantallas, el curso [Alguien a quien quiero está perdido entre las pantallas](/courses/someone-i-love-lost-in-screens) ofrece apoyo paso a paso.
 
 ## Cuándo pedir ayuda
 
@@ -127,14 +127,14 @@ Imprimible: con nuestra [tabla de pegatinas de 7 días](/print/sticker-chart-7),
 
 Este artículo ofrece información general y no sustituye el consejo médico. Si te preocupa tu hijo, habla con tu médico o con un profesional cualificado.
 
-[^1]: World Health Organization (2020). Addictive behaviours: Gaming disorder (questions and answers). https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder
+[^1]: World Health Organization (2020). Addictive behaviours: Gaming disorder (preguntas y respuestas). https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder
 [^2]: Stevens MW, Dorstyn D, Delfabbro PH, King DL (2021). Global prevalence of gaming disorder: A systematic review and meta-analysis. *Australian & New Zealand Journal of Psychiatry*, 55(6), 553-568. https://doi.org/10.1177/0004867420962851
 [^3]: Vasconcellos RP, et al. (2025). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
 [^4]: Munzer T, et al.; AAP Council on Communications and Media (2026). Digital Ecosystems, Children, and Adolescents: Policy Statement. *Pediatrics*, 157(2), e2025075320. https://doi.org/10.1542/peds.2025-075320
 [^5]: Cleveland Clinic. Child Abuse. https://my.clevelandclinic.org/health/articles/4018-child-abuse
 [^6]: UNICEF Parenting. What is sextortion? https://www.unicef.org/parenting/child-care/digital-parenting/what-is-sextortion
-[^7]: National Institute of Mental Health (US). 5 Action Steps to Help Someone Having Thoughts of Suicide. https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide
-[^8]: National Health Service (UK). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ and Poisoning. https://www.nhs.uk/conditions/poisoning/
+[^7]: National Institute of Mental Health (Estados Unidos). 5 Action Steps to Help Someone Having Thoughts of Suicide. https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide
+[^8]: National Health Service (Reino Unido). Help for suicidal thoughts. https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/ y Poisoning. https://www.nhs.uk/conditions/poisoning/
 [^9]: Kids Helpline (Australia). Responding to disclosures of child abuse. https://kidshelpline.com.au/parents/issues/responding-disclosures-child-abuse
 [^10]: National Center for Missing & Exploited Children (NCMEC). Sextortion. https://www.missingkids.org/theissues/sextortion
 [^11]: UK Government. Sharing nudes and semi-nudes: how to respond to an incident. https://www.gov.uk/government/publications/sharing-nudes-and-semi-nudes-advice-for-education-settings-working-with-children-and-young-people/sharing-nudes-and-semi-nudes-how-to-respond-to-an-incident-overview

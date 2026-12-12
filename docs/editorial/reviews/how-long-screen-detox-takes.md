@@ -118,6 +118,16 @@ Pass. "Nada de fuego, cocina encendida, horno ni cuchillos afilados" keeps every
 ### Language fa (language-fa-3, round 2)
 
 - Fixed: «پاپ‌کورن» in the choking list; the question is now the house form «داری به خودکشی فکر می‌کنی؟», still direct and naming suicide; optional notes applied (title «استراحت کودک از صفحه‌نمایش ...», 56 characters; «بازتنظیم مغز»). The diff touches nothing else. None.
+- Editor ar, follow-ups (2026-12-12), editor-ar-A: detox-challenge link text = site title; footnotes: dates, access notes and glosses in Arabic.
+- Language ar, follow-ups (2026-12-12), language-ar-fA: pass.
+
+Editor es, follow-ups (2026-12-12), editor-es-A: link text "reto familiar de descanso de pantallas" and "Nuestra semana sin pantallas".
+
+Language es, follow-ups (2026-12-12), language-es-fA: pass.
+
+Editor fr, follow-ups (2026-12-12), editor-fr-A: link text = « Défi pause écrans en famille » and « Notre semaine sans écrans ».
+
+Language fr, follow-ups (2026-12-12), language-fr-fA: pass. Link texts « Défi pause écrans en famille » and « Notre semaine sans écrans » match messages/fr.json.
 
 Editor fa, follow-ups (2026-12-12), editor-fa-A: link text = titles «چالش استراحت از صفحه برای خانواده» and «هفتهٔ بدون صفحه‌نمایش ما»; footnote years and dates in Persian; "by" and "United Kingdom" in Persian.
 
@@ -132,11 +142,11 @@ Language fa, follow-ups (2026-12-12), language-fa-fA: pass.
 | Quality and safety | pass    | 7a10234df2e44620 | safety-ce       | 2026-12-11 |
 | Second safety      | pass    | 7a10234df2e44620 | safety2-a       | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-4 | 2026-12-11 |
-| Language fr        | pass    | 9343e451d379ec0d | language-fr-4   | 2026-12-11 |
+| Language fr        | pass    | e18dd0f7aec05d97 | language-fr-fA  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-4 | 2026-12-11 |
-| Language ar        | pass    | 0383ab039db98475 | language-ar-3   | 2026-12-11 |
+| Language ar        | pass    | fbec72d2a67c9285 | language-ar-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-4 | 2026-12-11 |
-| Language es        | pass    | 33c9876e500bdcec | language-es-4   | 2026-12-11 |
+| Language es        | pass    | 6cd0f67cf8fbddaa | language-es-fA  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-3 | 2026-12-11 |
 | Language fa        | pass    | 9e5e8dd6ba6043ea | language-fa-fA  | 2026-12-12 |
 | Advisor            | pass    | 7a10234df2e44620 | advisor         | 2026-12-11 |

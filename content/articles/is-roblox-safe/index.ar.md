@@ -17,7 +17,7 @@ draft: false
 
 ## ملايين الألعاب، فلا تصنيف عمري واحد
 
-في عام 2022، استبدلت PEGI، الهيئة الأوروبية لتصنيف الألعاب حسب العمر، تصنيف PEGI 7 لـRoblox بعبارة "يُنصح بإشراف الوالدين": فـRoblox "منصّة ذات محتوى متنوّع لا منتج لعبة واحدة".[^1] المهم هو أي ألعاب يستطيع طفلكم فتحها، ومن يستطيع التحدّث إليه.
+في عام 2022، استبدلت PEGI، الهيئة الأوروبية لتصنيف الألعاب حسب العمر، تصنيف PEGI 7 لـRoblox بعبارة "يُنصح بإشراف الوالدين" (ترجمتنا): فـRoblox "منصّة ذات محتوى متنوّع لا منتج لعبة واحدة" (ترجمتنا).[^1] المهم هو أي ألعاب يستطيع طفلكم فتحها، ومن يستطيع التحدّث إليه.
 
 ومنذ يونيو 2026، تقول Roblox إن الحساب يحدّد الأمرين معًا حسب العمر، لذلك أدخلوا تاريخ ميلاد طفلكم الحقيقي.[^2]
 
@@ -29,7 +29,7 @@ draft: false
 | **Roblox Select**، من 9 إلى 15 سنة | حتى Moderate (متوسط) | تُفتح خطوة بخطوة بعد التحقق من العمر. ومطفأة إن اكتُفي بكتابة العمر | الأمور نفسها |
 | **Roblox**، من 16 سنة فما فوق | كل شيء ما عدا Restricted (مقيّد، 18+) | مفعّلة، بعد التحقق من العمر | من 16 إلى 18، تنبيهات الإنفاق، والاطّلاع على وقت الشاشة والأصدقاء |
 
-هذه أوصاف Roblox نفسها، وهي تقول إن الأعمار والإعدادات "قد تختلف بحسب المنطقة" (راجعنا الصفحات في 11 ديسمبر 2026).[^2][^3] وفي كل الأعمار، كما تقول، لا يدردش أحد قبل أن يجتاز التحقق من العمر، بتقدير العمر من الوجه أو بوثيقة هوية.[^3]
+هذه أوصاف Roblox نفسها، وهي تقول إن الأعمار والإعدادات "قد تختلف بحسب المنطقة" (ترجمتنا؛ راجعنا الصفحات في 11 ديسمبر 2026).[^2][^3] وفي كل الأعمار، كما تقول، لا يدردش أحد قبل أن يجتاز التحقق من العمر، بتقدير العمر من الوجه أو بوثيقة هوية.[^3]
 
 ## ربط حسابكم، من 5 إلى 8 ومن 9 إلى 12
 
@@ -68,8 +68,8 @@ draft: false
 
 هذا المقال معلومات عامة وليس نصيحة طبية أو قانونية. إن كنتم قلقين على طفلكم، تحدّثوا إلى طبيبكم أو إلى المدرسة أو إلى مختصّ مؤهّل.
 
-[^1]: PEGI (2022). PEGI changes rating advice for Roblox (30 September 2022). https://pegi.info/index.php/cs/node/76
-[^2]: Roblox (2026). Age-based Roblox Kids and Select accounts now globally available (16 June 2026). https://about.roblox.com/newsroom/2026/06/age-based-roblox-kids-and-select-accounts-now-globally-available
-[^3]: Roblox (2026). What families should know about Roblox Kids and Select (20 May 2026). https://about.roblox.com/newsroom/2026/05/what-families-should-know-roblox-kids-select
-[^4]: Roblox. Parental controls (page read on 11 December 2026). https://about.roblox.com/parental-controls
-[^5]: Oklahoma Office of the Attorney General (2026). Drummond files lawsuit against Roblox for endangering children and deceiving parents (14 May 2026). https://oklahoma.gov/oag/news/newsroom/2026/may/drummond-files-lawsuit-against-roblox-for-endangering-children-and-deceiving-parents.html
+[^1]: PEGI (2022). PEGI changes rating advice for Roblox (30 سبتمبر 2022). https://pegi.info/index.php/cs/node/76
+[^2]: Roblox (2026). Age-based Roblox Kids and Select accounts now globally available (16 يونيو 2026). https://about.roblox.com/newsroom/2026/06/age-based-roblox-kids-and-select-accounts-now-globally-available
+[^3]: Roblox (2026). What families should know about Roblox Kids and Select (20 مايو 2026). https://about.roblox.com/newsroom/2026/05/what-families-should-know-roblox-kids-select
+[^4]: Roblox. Parental controls (اطّلعنا عليه في 11 ديسمبر 2026). https://about.roblox.com/parental-controls
+[^5]: Oklahoma Office of the Attorney General (2026). Drummond files lawsuit against Roblox for endangering children and deceiving parents (14 مايو 2026). https://oklahoma.gov/oag/news/newsroom/2026/may/drummond-files-lawsuit-against-roblox-for-endangering-children-and-deceiving-parents.html

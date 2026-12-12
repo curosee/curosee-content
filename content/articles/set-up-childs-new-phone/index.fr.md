@@ -38,7 +38,7 @@ Lancez les mises à jour pendant le dîner, elles sont lentes. Où appuyer : c'
 4. **Appels et messages.** Ajoutez la famille, des amis, l'école, un adulte de confiance qui ne vit pas avec vous, et une ligne d'écoute gratuite pour les enfants ([Find A Helpline](https://findahelpline.com) les recense par pays). Sinon, ces réglages peuvent bloquer cet appel. Ils ne s'appliquent ni à WhatsApp, ni à Snapchat, ni aux jeux. Là, ce qui aide le plus, c'est la promesse de l'étape 1.
 5. **Numéros inconnus.** Leurs appels peuvent aller sur la messagerie, que vous écoutez ensemble.
 6. **Limites d'applis.** Choisissez-les avec votre enfant.
-7. **L'accord.** Notre [accord familial vierge](/print/family-agreement-blank) dit déjà que les téléphones se rechargent hors des chambres, et que personne n'est puni pour en avoir parlé. Les adultes signent aussi. Pour d'autres règles, essayez l'[outil de plan média](/tools/media-plan).
+7. **L'accord.** Notre [Accord familial sur les écrans (vierge)](/print/family-agreement-blank) dit déjà que les téléphones se rechargent hors des chambres, et que personne n'est puni pour en avoir parlé. Les adultes signent aussi. Pour d'autres règles, essayez l'outil [Plan médias familial](/tools/media-plan).
 8. **La recharge.** Allez coucher le téléphone ensemble.
 
 ## Où appuyer

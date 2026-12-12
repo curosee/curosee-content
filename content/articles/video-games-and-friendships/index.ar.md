@@ -43,7 +43,7 @@ legacy:
 
 بالنسبة إلى كثير من الأطفال، نعم. يلتقي الأصدقاء في لعبة بعد المدرسة كما كانت الأجيال السابقة تلتقي في الحديقة. وتمنح الألعاب الأطفال أيضًا موضوعًا للحديث في المدرسة.
 
-رأت مراجعة كثيرة الاستشهاد لغرانيك وزملائها (2014) أن الأبحاث ركّزت في الغالب على الأضرار، وأن هناك حاجة إلى نظرة أكثر توازنًا. ولاحظ الباحثون أن الألعاب أصبحت "أكثر تعقيدًا وتنوّعًا وواقعية واجتماعية"، ولخّصوا الأدلة الأولى على فوائدها، ومنها الفوائد الاجتماعية.[^1] وقالوا أيضًا إن هناك حاجة إلى مزيد من الأبحاث.
+رأت مراجعة كثيرة الاستشهاد لغرانيك وزملائها (2014) أن الأبحاث ركّزت في الغالب على الأضرار، وأن هناك حاجة إلى نظرة أكثر توازنًا. ولاحظ الباحثون أن الألعاب أصبحت "أكثر تعقيدًا وتنوّعًا وواقعية واجتماعية" (ترجمتنا)، ولخّصوا الأدلة الأولى على فوائدها، ومنها الفوائد الاجتماعية.[^1] وقالوا أيضًا إن هناك حاجة إلى مزيد من الأبحاث.
 
 أما الأبحاث الأحدث فتدعو إلى قلق أكبر. جمعت مراجعة عام 2025 دراسات طويلة الأمد شملت نحو 300 ألف طفل. فالأطفال الذين لعبوا أكثر مالوا إلى أن تظهر لديهم لاحقًا مشكلات عاطفية وسلوكية أكثر، ومن كانت لديهم هذه المشكلات أصلًا مالوا إلى اللعب أكثر لاحقًا. وكان الارتباطان أقوى في ألعاب الفيديو منهما في الاستخدامات الأخرى للشاشات.[^2] لم تكن المراجعة عن الصداقات تحديدًا، ولا تستطيع دراسات كهذه أن تحسم تمامًا أيّهما يسبّب الآخر.
 
@@ -83,7 +83,7 @@ legacy:
 - **حماية بعض الأوقات.** أبقوا الوجبات والساعة التي تسبق النوم بلا ألعاب.
 - **دعوة الأصدقاء إلى البيت.** ادعوا صديقًا يعرفه طفلكم أصلًا وجهًا لوجه، مثل زميل في المدرسة، ليلعبا معًا، ثم يفعلا شيئًا آخر.
 
-هل تبحثون عن ألعاب جيدة لتجرّبوها معًا؟ يمكن أن تقترح [أداة اقتراح المحتوى](/tools/content-recommender) أفكارًا بحسب العمر والاهتمامات.
+هل تبحثون عن ألعاب جيدة لتجرّبوها معًا؟ يمكن أن تقترح أداة [تطبيقات وألعاب وبرامج مناسبة للعمر](/tools/content-recommender) أفكارًا بحسب العمر والاهتمامات.
 
 ## متى تطلبون المساعدة
 
@@ -119,6 +119,6 @@ legacy:
 
 [^2]: Vasconcellos RP, Sanders T, Lonsdale C, Parker P, et al. (2025). Electronic screen use and children's socioemotional problems: A systematic review and meta-analysis of longitudinal studies. *Psychological Bulletin*, 151(5), 513-543. https://doi.org/10.1037/bul0000468
 
-[^3]: CEOP Education (UK National Crime Agency). Online grooming. https://www.ceopeducation.co.uk/parents/articles/online-grooming/ and Kids Helpline (Australia). Understanding online grooming. https://kidshelpline.com.au/parents/issues/understanding-online-grooming
+[^3]: CEOP Education (الوكالة الوطنية لمكافحة الجريمة في المملكة المتحدة). Online grooming. https://www.ceopeducation.co.uk/parents/articles/online-grooming/ و Kids Helpline (أستراليا). Understanding online grooming. https://kidshelpline.com.au/parents/issues/understanding-online-grooming
 
-[^4]: The Cyber Helpline. Dealing with online grooming (why not to block or delete straight away). https://thecyberhelpline.com/guides/online-grooming-usa
+[^4]: The Cyber Helpline. Dealing with online grooming (لماذا لا تحظرون ولا تحذفون فورًا). https://thecyberhelpline.com/guides/online-grooming-usa

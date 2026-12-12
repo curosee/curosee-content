@@ -15,7 +15,7 @@ translation:
 draft: false
 ---
 
-« C'est tout ce que j'ai ? » Imprimez [un tableau de 7 jours](/print/sticker-chart-7) et repartez de zéro. Lundi, c'était magique ; jeudi, votre enfant veut déjà un meilleur prix. Cette fois, choisissez une habitude à sa portée, dites à voix haute ce que vous l'avez vu faire, et gardez une toute petite récompense. Au bout d'une semaine, laissez le tableau s'effacer peu à peu.
+« C'est tout ce que j'ai ? » Imprimez notre [Tableau d'autocollants : 7 jours](/print/sticker-chart-7) et repartez de zéro. Lundi, c'était magique ; jeudi, votre enfant veut déjà une meilleure récompense. Cette fois, choisissez une habitude à sa portée, dites à voix haute ce que vous l'avez vu faire, et gardez une toute petite récompense. Au bout d'une semaine, laissez le tableau s'effacer peu à peu.
 
 ## Jour 1 : une seule chose, assez petite pour se voir
 
@@ -27,7 +27,7 @@ draft: false
 | Une dispute quand la tablette s'éteint | Appuyer soi-même sur le bouton d'arrêt (4 à 9 ans) | [14 jours](/print/sticker-chart-14) |
 | Les téléphones au dîner | Un [repas sans téléphones](/articles/screens-at-the-dinner-table) (toute la famille) | [30 jours](/print/sticker-chart-30) |
 
-Les âges et les durées sont nos suggestions. De 10 à 12 ans, c'est l'enfant qui choisit l'habitude. Les adolescents ont besoin d'[un accord](/print/family-agreement-blank). Avant 3 ans, oubliez le tableau : les gommettes finissent à la bouche. Avec un plus petit à la maison, gardez-les en hauteur et dessinez des étoiles.
+Les âges et les durées sont nos suggestions. De 10 à 12 ans, c'est l'enfant qui choisit l'habitude. Les adolescents ont besoin d'un [Accord familial sur les écrans (vierge)](/print/family-agreement-blank). Avant 3 ans, oubliez le tableau : les gommettes finissent à la bouche. Avec un plus petit à la maison, gardez-les en hauteur et dessinez des étoiles.
 
 Nos feuilles ont été conçues pour un défi sans écrans : repliez le titre et ignorez les étiquettes. Notre [planche d'autocollants](/print/sticker-sheet) ne convient qu'à la feuille de 7 jours ; pour les autres, dessinez des étoiles.
 
@@ -43,7 +43,7 @@ Ne reprenez jamais une gommette et, ajoute le gouvernement gallois, ne menacez j
 
 ## Jour 4 : « C'est tout ce que j'ai ? »
 
-Essayez : « La gommette nous aide à nous en souvenir. Ce qui me plaît, c'est que tu l'as fait. » Puis regardez le tableau ensemble. Trop difficile ? Rendez la tâche plus petite. Du temps de tablette comme prix ? Cela relève de vos [règles d'écran](/articles/family-screen-rules).
+Essayez : « La gommette nous aide à nous en souvenir. Ce qui me plaît, c'est que tu l'as fait. » Puis regardez le tableau ensemble. Trop difficile ? Rendez la tâche plus petite. Du temps de tablette comme récompense ? Cela relève de vos [règles d'écran](/articles/family-screen-rules).
 
 Faire monter les enchères peut se retourner contre vous. Une revue de 1999 portant sur 128 études en laboratoire a montré que les récompenses promises rendaient les gens, et surtout les enfants, moins enclins à faire ce qu'ils aimaient déjà faire pour le plaisir. Pour les tâches ennuyeuses, elle n'a pas trouvé cette perte.[^3] Des chercheurs en désaccord ont jugé les récompenses le plus souvent sans effet néfaste, mais ont observé la même perte quand un prix était promis pour une chose que les gens aimaient déjà.[^4] Mettez donc les chaussures sur le tableau, pas le dessin que votre enfant adore.
 

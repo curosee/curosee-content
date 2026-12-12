@@ -23,7 +23,7 @@ Para este niño importa todavía más. Una revisión sueca encontró que los ni�
 
 ## Cinco pasos hacia un plan que tu hijo pueda ver
 
-1. **Hazlo con tu hijo, en papel.** En nuestro [planificador familiar de tiempo de pantalla](/tools/family-scheduler), marca la semana en bloques de media hora o de una hora: «Pantallas sí», «Limitado» o «Sin pantallas». Tú decides cuánto duran las franjas; nosotros no damos horas. Deja que tu hijo elija dónde va una franja. Imprímelo y ponlo donde tu hijo lo vea. El NHS (el servicio de salud británico) propone poner una lista de tareas en un sitio bien visible.[^3]
+1. **Hazlo con tu hijo, en papel.** En nuestro [planificador familiar de pantallas](/tools/family-scheduler), marca la semana en bloques de media hora o de una hora: «Con pantallas», «Limitado» o «Sin pantallas». Tú decides cuánto duran las franjas; nosotros no damos horas. Deja que tu hijo elija dónde va una franja. Imprímelo y ponlo donde tu hijo lo vea. El NHS (el servicio de salud británico) propone poner una lista de tareas en un sitio bien visible.[^3]
    _«¿Dónde quieres tu rato de juego el sábado: después del desayuno o después de comer?»_
 2. **Las mismas horas cada día.** Nosotros elegiríamos dos o tres franjas cortas a horas fijas antes que una cantidad diaria que tu hijo tenga que ir controlando. El Royal College of Psychiatrists (el colegio británico de psiquiatras) aconseja un día constante y estructurado, que ayuda a los niños con TDAH a sentirse seguros.[^4]
 3. **Termina en un punto natural**, acordado antes de que empiece la franja ([más sobre apagar sin rabietas](/articles/screen-time-tantrums)).

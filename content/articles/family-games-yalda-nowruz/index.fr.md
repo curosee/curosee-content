@@ -38,7 +38,7 @@ Les jeux font partie de cette nuit : la description de Yalda, ou Chella, par l'
 | **Nom, famille, à voix haute** (esm-famil, notre « petit bac ») | Dès 8 ans, 3 joueurs ou plus, 10 minutes | Choisissez une lettre. Chacun a cinq secondes pour dire un prénom, une ville, un fruit |
 | **La chaîne de poèmes** (mosha'ereh) | Dès 9 ans, 2 joueurs ou plus, 15 minutes | Commencez votre vers par la dernière lettre du précédent.[^3] Les enfants peuvent répondre par une chanson |
 
-Pour d'autres idées, découpez nos [cartes d'activités tous ensemble](/printables/activity-cards-together).
+Pour d'autres idées, découpez nos [Cartes d'activités hors écran : tous ensemble](/printables/activity-cards-together).
 
 Si votre famille lit Hafez, laissez le plus jeune ouvrir le livre et le plus âgé lire. Puis demandez à chacun : « Quel vers garderiez-vous ? »
 

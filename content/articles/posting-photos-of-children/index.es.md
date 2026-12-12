@@ -17,7 +17,7 @@ Primer día de colegio: uniforme nuevo, el nombre del colegio en el suéter, una
 
 ## El problema es lo público, no la foto
 
-La autoridad francesa de protección de datos, la CNIL, «desaconseja encarecidamente» publicar fotos de niños, sobre todo en un perfil público.[^1] Los riesgos que enumera: fotos copiadas en redes de abuso sexual infantil, herramientas de IA que pueden «desnudar» a un niño a partir de una foto normal, el acoso, los datos de ubicación que muestran dónde y cuándo se tomó una foto, y una identidad en internet construida antes de que el niño pueda dar su consentimiento.[^1]
+La autoridad francesa de protección de datos, la CNIL, desaconseja encarecidamente publicar fotos de niños, sobre todo en un perfil público.[^1] Los riesgos que enumera: fotos copiadas en redes de abuso sexual infantil, herramientas de IA que pueden «desnudar» a un niño a partir de una foto normal, el acoso, los datos de ubicación que muestran dónde y cuándo se tomó una foto, y una identidad en internet construida antes de que el niño pueda dar su consentimiento.[^1]
 
 La CNIL cita también un informe de 2024 de la organización francesa Fondation pour l'Enfance: la mitad de las imágenes de niños que se intercambiaban en foros pedófilos las habían publicado primero sus padres en redes sociales.[^1] Es una proporción de lo que hay en esos foros, no la probabilidad de que una foto familiar concreta acabe allí.
 
@@ -62,5 +62,5 @@ Si tu hijo habla de hacerse daño o de no querer vivir, busca ayuda hoy y quéda
 Este artículo es información general, no consejo jurídico.
 
 [^1]: CNIL (28 de noviembre de 2025). Partage de photos et vidéos de votre enfant sur les réseaux sociaux : quels sont les risques ? (consultado el 11 de diciembre de 2026). https://www.cnil.fr/fr/partage-de-photos-et-videos-de-votre-enfant-sur-les-reseaux-sociaux-quels-sont-les-risques
-[^2]: Motevalli S, Razak RA, Bailey RP, Madihie AB, Mehdinezhadnouri K, Pan Y (2025). Parents' Sharenting Behaviours: A Systematic Review of Motivations, Attitudes, Perceptions, and Impression Management Perspectives. *F1000Research*, 14:448 (version 2). https://f1000research.com/articles/14-448/v2
+[^2]: Motevalli S, Razak RA, Bailey RP, Madihie AB, Mehdinezhadnouri K, Pan Y (2025). Parents' Sharenting Behaviours: A Systematic Review of Motivations, Attitudes, Perceptions, and Impression Management Perspectives. *F1000Research*, 14:448 (versión 2). https://f1000research.com/articles/14-448/v2
 [^3]: Service-Public.fr (Gobierno de Francia). Right to the image of the child: what are the parents' obligations? (verificado el 27 de abril de 2026; consultado el 11 de diciembre de 2026). https://www.service-public.gouv.fr/particuliers/vosdroits/F38464?lang=en

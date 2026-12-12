@@ -69,7 +69,7 @@ Chaque vibration détourne l'attention, et il faut du temps pour se remettre au 
 - Votre enfant consulte ses messages lors de pauses prévues, par exemple toutes les 30 minutes.
 - Si les devoirs se font sur écran, fermez d'abord les autres applis et onglets.
 
-Notre [planificateur familial](/tools/family-scheduler) peut vous aider à organiser les devoirs, les activités et les moments sans écran de toute la semaine.
+Notre [Planning familial du temps d'écran](/tools/family-scheduler) peut vous aider à organiser les devoirs, les activités et les moments sans écran de toute la semaine.
 
 ## Où le téléphone doit-il dormir ?
 
@@ -107,7 +107,7 @@ Si votre enfant parle de se faire du mal ou de ne plus vouloir vivre, demandez d
 3. Aidez-le pour l'aspect pratique : un message aux parents de l'ami, une heure, un trajet.
 4. Ensuite, demandez-lui ce qui lui a plu. Faites-en une habitude.
 
-Fiche à imprimer : écrivez vos règles de groupe sur notre [accord familial vierge](/print/family-agreement-blank). Une liste écrite à la main sur le frigo fait aussi très bien l'affaire.
+Fiche à imprimer : écrivez vos règles de groupe sur notre [Accord familial sur les écrans (vierge)](/print/family-agreement-blank). Une liste écrite à la main sur le frigo fait aussi très bien l'affaire.
 
 Cet article donne des informations générales et ne remplace pas un avis médical. Si vous vous inquiétez pour votre enfant, parlez-en à votre médecin ou à un professionnel qualifié.
 

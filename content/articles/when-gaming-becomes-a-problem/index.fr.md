@@ -90,7 +90,7 @@ S'arrêter au milieu d'une partie paraît injuste à un enfant et peut pénalise
 - **Gardez consoles et appareils hors des chambres la nuit,** et éteignez une heure avant le coucher.
 - **Prévoyez le temps de jeu** dans le calendrier, par exemple des sessions plus longues le week-end.
 
-Ajoutez ces règles à votre plan familial avec notre [outil de plan média](/tools/media-plan). Si la colère après une défaite revient souvent, lisez notre article sur [les écrans et l'agressivité](/articles/violent-games-and-aggression).
+Ajoutez ces règles à votre plan familial avec notre outil [Plan médias familial](/tools/media-plan). Si la colère après une défaite revient souvent, lisez notre article sur [les écrans et l'agressivité](/articles/violent-games-and-aggression).
 
 ## Quand demander de l'aide
 
@@ -135,6 +135,6 @@ Cet article donne des informations générales et ne remplace pas un avis médic
 
 [^5]: PEGI (2026). PEGI expands age rating criteria with interactive risk categories. https://pegi.info/news/pegi-expands-age-rating-criteria-interactive-risk-categories
 
-[^6]: Internet Watch Foundation. Sextortion (warning signs for parents). https://www.iwf.org.uk/resources/sextortion
+[^6]: Internet Watch Foundation. Sextortion (signes d'alerte pour les parents). https://www.iwf.org.uk/resources/sextortion
 
 [^7]: American Academy of Pediatrics (HealthyChildren.org). Where we stand: spanking. https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Where-We-Stand-Spanking.aspx
