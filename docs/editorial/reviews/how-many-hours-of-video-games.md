@@ -134,6 +134,8 @@ Language fa, follow-ups round 2 (2026-12-12), language-fa-fA: pass. «؛» → �
 
 Editor es, round 2 (2026-12-12), editor-es-r2: footnote 4, "Government of Canada" to «Gobierno de Canadá», as in the other es footnotes.
 
+Language es, round 2 (2026-12-12), language-es-r2: pass. Footnote 4 «Gobierno de Canadá (2016)»; source titles and URLs unchanged; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -148,5 +150,5 @@ Editor es, round 2 (2026-12-12), editor-es-r2: footnote 4, "Government of Canada
 | Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |
 | Language fa        | pass    | c775ff2aea16ac1a | language-fa-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |
-| Language es        | pass    | 7e30854938b9a84d | language-es-fA  | 2026-12-12 |
+| Language es        | pass    | 8dddc97a054a51aa | language-es-r2  | 2026-12-12 |
 | Advisor            | pass    | 5930d0b1142ef793 | advisor         | 2026-12-11 |

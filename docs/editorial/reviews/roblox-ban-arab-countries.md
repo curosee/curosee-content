@@ -191,6 +191,8 @@ Language fr, round 2 (2026-12-12), language-fr-r2: pass. Step 2 « pas ceux qu'i
 
 Language fa, round 2 (2026-12-12), language-fa-r2: pass. Offline step 2 «نه کسانی را که فقط از بازی می‌شناسد» means "not people the child knows only from the game", as the ar source now says («لا مَن لا يعرفه إلا من اللعبة»); only sourceHash changed, to 6292683a8833547a, which is right.
 
+Language es, round 2 (2026-12-12), language-es-r2: pass. Only sourceHash changed, and it is right (6292683a8833547a); step 2 «no a los que solo conoce por el juego» already says not people the child knows only from the game, as the ar source now does.
+
 ## Verdicts
 
 | Check              | Verdict              | Text             | By              | Date       |
@@ -206,5 +208,5 @@ Language fa, round 2 (2026-12-12), language-fa-r2: pass. Offline step 2 «نه �
 | Translator fa      | written              |                  | translator-fa-6 | 2026-12-11 |
 | Language fa        | pass                 | 6401cffb4f9e04a9 | language-fa-r2  | 2026-12-12 |
 | Translator es      | written              |                  | translator-es-7 | 2026-12-11 |
-| Language es        | pass                 | 6ca431a573c943f2 | language-es-8   | 2026-12-11 |
+| Language es        | pass                 | 6ca431a573c943f2 | language-es-r2  | 2026-12-12 |
 | Advisor            | pass                 | 4d3cb4dec79cce85 | safety-ar-f     | 2026-12-12 |

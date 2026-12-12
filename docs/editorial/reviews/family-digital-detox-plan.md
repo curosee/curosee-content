@@ -117,6 +117,8 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass. Optional: the age-de
 
 Editor es, round 2 (2026-12-12), editor-es-r2: deck link text is now the printable's title in the app, «Tarjetas de actividades sin pantallas: de 3 a 5 años».
 
+Language es, round 2 (2026-12-12), language-es-r2: pass. Link text «Tarjetas de actividades sin pantallas: de 3 a 5 años» equals the deck title in messages/es.json (activityDeck.deckTitle + decks.ages); nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -125,7 +127,7 @@ Editor es, round 2 (2026-12-12), editor-es-r2: deck link text is now the printab
 | Sources            | pass    | 6e19dbf5f4733bb6 | sources-3        | 2026-12-11 |
 | Quality and safety | pass    | 6e19dbf5f4733bb6 | safety-6         | 2026-12-11 |
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
-| Language es        | pass    | a3727085a77adf5e | language-es-fA   | 2026-12-12 |
+| Language es        | pass    | d5824449cff49b5f | language-es-r2   | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
 | Language fr        | pass    | 50ced35153e9ef98 | language-fr-fA   | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |

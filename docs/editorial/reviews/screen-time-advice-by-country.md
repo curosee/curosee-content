@@ -140,6 +140,8 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. All seven former quo
 
 Editor es, round 2 (2026-12-12), editor-es-r2: footnote 8, "Government of Canada" to «Gobierno de Canadá», as in footnotes 4-5.
 
+Language es, round 2 (2026-12-12), language-es-r2: pass. Footnote 8 «Gobierno de Canadá» matches footnotes 4-5; source title and URLs unchanged; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -150,7 +152,7 @@ Editor es, round 2 (2026-12-12), editor-es-r2: footnote 8, "Government of Canada
 | Translator ar      | written |                  | translator-ar-2 | 2026-12-11 |
 | Language ar        | pass    | c67d39cdd30604a7 | language-ar-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-2 | 2026-12-11 |
-| Language es        | pass    | 444b34d247cd1343 | language-es-fB  | 2026-12-12 |
+| Language es        | pass    | 47e199848cc99631 | language-es-r2  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
 | Language fr        | pass    | 4d09e929f305c2a3 | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |

@@ -150,6 +150,8 @@ Language fr, round 2 (2026-12-12), language-fr-r2: pass. The fr text already had
 
 Language fa, round 2 (2026-12-12), language-fa-r2: pass. «نتفلیکس هست. در YouTube» splits the sentence as the source now does ("Netflix. On YouTube"); [^6] kept; sourceHash 1e3a52b034d6c973 right; nothing else changed.
 
+Language es, round 2 (2026-12-12), language-es-r2: pass. Only sourceHash changed, and it is right (1e3a52b034d6c973); the es text already had «Netflix. En YouTube», as the source now does; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -161,7 +163,7 @@ Language fa, round 2 (2026-12-12), language-fa-r2: pass. «نتفلیکس هست
 | Translator fr      | written |                  | translator-fr-2 | 2026-12-11 |
 | Language fr        | pass    | f3badd6a835f4c87 | language-fr-r2  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-3 | 2026-12-11 |
-| Language es        | pass    | 0fce7549111289d0 | language-es-fA  | 2026-12-12 |
+| Language es        | pass    | 0fce7549111289d0 | language-es-r2  | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-3 | 2026-12-11 |
 | Language ar        | pass    | 8506464c829ecfc4 | language-ar-r2  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |

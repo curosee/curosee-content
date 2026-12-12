@@ -146,6 +146,8 @@ Language fr, round 2 (2026-12-12), language-fr-r2: pass. « le disait à sa faç
 
 Language fa, round 2 (2026-12-12), language-fa-r2: fail. Marker [^2] and footnote 2 are right (SPF PDF, «صفحهٔ ۳۴», Persian glosses, URL unchanged) and sourceHash 3e8112b8af743388 is right, but the sentence adds what the source does not say. Source: "A 10-year-old in the French challenge said something similar.[^2]" The fa «یک پسر ۱۰ ساله در چالش فرانسوی هم حرفی نزدیک به همین زد: گاهی نمی‌دانست چه کار کند.[^2]» adds the child's sex («پسر») and what the child said («گاهی نمی‌دانست چه کار کند»). Correction: «یک کودک ۱۰ ساله در چالش فرانسوی هم چیزی شبیه همین گفت.[^2]»
 
+Language es, round 2 (2026-12-12), language-es-r2: pass. «dijo algo parecido.[^2]» matches "said something similar.[^2]"; new footnote 2 (Santé publique France PDF) identical to the source, [^1] and [^2] both resolve; sourceHash right; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By               | Date       |
@@ -154,7 +156,7 @@ Language fa, round 2 (2026-12-12), language-fa-r2: fail. Marker [^2] and footnot
 | Sources            | pass    | c076f2b10aa40ab9 | sources-f2       | 2026-12-12 |
 | Quality and safety | pass    | c076f2b10aa40ab9 | safety-f2        | 2026-12-12 |
 | Translator es      | written |                  | translator-es-10 | 2026-12-11 |
-| Language es        | pass    | dc18c27ef7065d82 | language-es-10   | 2026-12-11 |
+| Language es        | pass    | 655962bd444c4d1c | language-es-r2   | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-10 | 2026-12-12 |
 | Language fr        | pass    | a0abdb788b7ade68 | language-fr-r2   | 2026-12-12 |
 | Translator ar      | written |                  | translator-ar-10 | 2026-12-12 |

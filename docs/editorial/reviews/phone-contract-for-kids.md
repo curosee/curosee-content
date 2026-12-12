@@ -135,6 +135,8 @@ Language fr, round 2 (2026-12-12), language-fr-r2: pass. Heading « Quand le con
 
 Language fa, round 2 (2026-12-12), language-fa-r2: pass. Heading «وقتی قرارداد شکسته می‌شود» matches "When the contract gets broken"; sourceHash 3a5b8563604e77b8 right; nothing else changed.
 
+Language es, round 2 (2026-12-12), language-es-r2: pass. Heading «Cuando no se cumple el contrato» matches the source's "When the contract gets broken" and reads naturally; sourceHash right; nothing else changed.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -145,7 +147,7 @@ Language fa, round 2 (2026-12-12), language-fa-r2: pass. Heading «وقتی قر
 | Translator ar      | written |                  | translator-ar-5 | 2026-12-11 |
 | Language ar        | pass    | 209c015a5b0c8be3 | language-ar-r2  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-5 | 2026-12-11 |
-| Language es        | pass    | e4f391eaed935976 | language-es-fB  | 2026-12-12 |
+| Language es        | pass    | 2d650d54509fbd59 | language-es-r2  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
 | Language fa        | pass    | bd88ae72731c08c3 | language-fa-r2  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
