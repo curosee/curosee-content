@@ -141,6 +141,8 @@ Pass. New title "¿A qué hora debe acostarse mi hijo? Horas de sueño y tabla" 
 
 - Optional notes applied: heading «از زنگ ساعت شروع کنید» (no anchor links to it), «پیشنهاد ما این است که ...» in both places, and the comma in «با وجود خواب کافی، در طول روز». The diff touches nothing else. None.
 
+Editor fr, follow-ups (2026-12-12), editor-fr-A: printable link text = « Tableau de routine du coucher (vierge) ».
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
