@@ -78,6 +78,20 @@ Checked and fine: the sexual-image paragraph keeps the order (stay with your chi
 
 None. Fixed (518873d): the media-plan link now reads «خطة الإعلام العائلية». Nothing else changed in the diff.
 
+### Language fr (language-fr-7, round 1)
+
+Fail, on fr Text 8d269d028f72542a. Sensitive: every safety sentence compared word by word with the English.
+
+1. Quote not Snapchat's French, My AI row: « peuvent être « biaisées, incorrectes, nuisibles ou trompeuses » ». Snapchat's French help page (help.snapchat.com/hc/fr-fr/articles/13266788358932, read 2026-12-11) says « il est possible que les réponses de My IA comprennent un contenu biaisé, incorrect, nuisible ou trompeur ». Write: « Un chatbot dont les réponses, selon Snapchat, peuvent comprendre un contenu « biaisé, incorrect, nuisible ou trompeur »[^5] ».
+
+Checked and fine. Image found on the phone: stay first, « Ce n'est pas ta faute », how they are coping, help today if they mention hurting themselves, then don't screenshot, copy, forward or show the school; keep the chat, note usernames, dates and threats, « ne payez pas et n'envoyez rien », police or child protection. Promise: « Tu ne perdras pas l'appli pour m'en avoir parlé ». Live location: « Un adulte dont votre enfant doit être protégé ne doit pas figurer sur cette liste ». Adult asking for pictures: police or child protection, keep the messages, « Ne lui répondez pas et ne l'affrontez pas vous-même, même si vous savez qui c'est ». Both help-wording sentences word for word, in order. Snapchat names match its French: « Qui peut me voir dans Trouver des amis » and the 72 hours (fr-fr help page), Carte Snap, Snapflammes, Ajout rapide; « Centre parental » is used by Snap's French newsroom. Links: « Plan médias familial » and « Ouvrir le dialogue » = the fr titles. Facts: 13, 13 to 17, 18, 72 hours, November 2026, UK, Ofcom, 20 minutes, 12 and up, footnotes 1-6 unchanged. sourceHash 5e634c27573cb703 = source, status machine, title 52, description 147, U+00A0 throughout.
+
+Optional: « c'est le moment pour une vraie personne » reads translated: « c'est le moment qu'une vraie personne prenne le relais ».
+
+### Language fr (language-fr-7, round 2)
+
+Checked the diff (24d05b4): « peuvent comprendre un contenu « biaisé, incorrect, nuisible ou trompeur »[^5] » now matches Snapchat's French help page; optional « c'est le moment qu'une vraie personne prenne le relais » taken. Nothing else changed. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -88,4 +102,6 @@ None. Fixed (518873d): the media-plan link now reads «خطة الإعلام ا�
 | Second safety      | pass    | cf412c81baf69a9c | safety2-d       | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
 | Language ar        | pass    | a72f4bd108e0e729 | language-ar-5   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
+| Language fr        | pass    | 2d9144d7fa4259bf | language-fr-7   | 2026-12-11 |
 | Advisor            | pass    | cf412c81baf69a9c | advisor         | 2026-12-11 |

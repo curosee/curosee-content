@@ -62,6 +62,22 @@ None.
 
 Checked: every table row and age (under 2, 2 to 4, 5 to 8, 9 to 12, 13 and up; Preschool 4 and under, Younger 5 to 8, Older kids 9+, Teens 13+); "Neither app is safe on its own" both times; Google's quotes translated faithfully; four-digit passcode never seen typed; "under 13 (or the applicable age...)"; 13 to 17 teen account needs both to agree, either can switch it off; Australia 10 December 2025, under-16s, "YouTube Kids لا يتأثّر"; 10 minutes, 3 to 8, six items, under 3. Footnotes 1 to 9 and link targets unchanged; the content-recommender link uses the tool's title. English menu labels with Arabic glosses are fine. sourceHash f4191459a928528c; title 53 characters.
 
+### Language fr (language-fr-7, round 1)
+
+Fail, on fr Text 5f5976f33aaa0cc6. Every quoted Google sentence checked against Google's French help pages (hl=fr) on 2026-12-11.
+
+1. Translated quotes, Australia: « Google a indiqué que « les parents perdront la possibilité de superviser ». Il a ajouté que « YouTube Kids n'est pas concerné ». » Both come from Google Australia's English blog ([^8]); the French help page [^7] says neither. They are our translations shown as Google's words. Drop the quotation marks: « …et Google a indiqué que les parents perdraient la possibilité de superviser leur enfant, mais que YouTube Kids n'était pas concerné.[^7][^8] »
+2. Translated quote, under 13: « aux enfants « de moins de 13 ans (ou de l'âge applicable dans votre pays ou région) » » is not Google's French. Google's own wording (support.google.com/youtubekids/answer/10495678?hl=fr): « de moins de 13 ans (ou n'ayant pas encore atteint l'âge autorisé dans votre pays ou région) ». Use it: « Google propose les comptes supervisés aux enfants « de moins de 13 ans (ou n'ayant pas encore atteint l'âge autorisé dans votre pays ou région) ». »
+3. Quote not word for word, « Enfants plus âgés »: « généralement adapté aux spectateurs âgés de 9 ans et plus ». Google: « un large éventail de contenus généralement adaptés aux spectateurs âgés de 9 ans et plus ». Write: « Google le décrit comme proposant des contenus « généralement adaptés aux spectateurs âgés de 9 ans et plus ». »
+
+Checked and fine. Google's own French, word for word: « Nous savons que nos systèmes automatisés ne sont pas parfaits et qu'ils commettent des erreurs », « ne pourra regarder que les vidéos, les chaînes et les collections que vous avez personnellement sélectionnées », « ne pourra pas rechercher de vidéos », « validées par YouTube Kids », « les vidéos ne sont pas toutes examinées manuellement ». UI names match Google FR: « Les contenus de votre choix », « Les tout-petits », « Les petits », « Enfants plus âgés », « Adolescents », « Paramètres », « Créer un code secret », « Modifier les paramètres », « Centre pour la famille », « Ajouter un compte enfant ». Family Link: the source says "Controls, then YouTube"; Google's French page says « Paramètres », then « YouTube », so « Paramètres » is right for fr. Tool link text « Applis, jeux et programmes adaptés à son âge » = the tool's fr title. Facts: ages in every table row, 11 December 2026, 10 December 2025, under 16, four digits, 13 to 17, footnotes 1-9 unchanged. Offline step keeps « Si un enfant de moins de 3 ans peut l'atteindre, n'y mettez pas de petits jouets ». sourceHash f4191459a928528c = source, status machine, title 58, description 159, U+00A0 throughout.
+
+Optional: the title « lequel choisir et le verrouiller » is awkward; « YouTube Kids ou YouTube : lequel choisir, comment verrouiller » (61) is just over, so for example « YouTube Kids ou YouTube : choisir et verrouiller ».
+
+### Language fr (language-fr-7, round 2)
+
+Checked the diff (c94ae4d): the Australian sentences are now reported speech with no quotation marks (« les parents perdraient la possibilité de superviser leur enfant, mais que YouTube Kids n'était pas concerné.[^7][^8] »); the under-13 quote is Google FR's own wording, « de moins de 13 ans (ou n'ayant pas encore atteint l'âge autorisé dans votre pays ou région) »; « proposant des contenus « généralement adaptés aux spectateurs âgés de 9 ans et plus » » matches Google FR. Optional title taken: « YouTube Kids ou YouTube : choisir et verrouiller » (48). Nothing else changed. None.
+
 ## Verdicts
 
 | Check              | Verdict | Text             | By              | Date       |
@@ -71,4 +87,6 @@ Checked: every table row and age (under 2, 2 to 4, 5 to 8, 9 to 12, 13 and up; P
 | Quality and safety | pass    | 41bd7397d976c6cb | safety-g        | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-6 | 2026-12-11 |
 | Language ar        | pass    | dca9c59d26453d56 | language-ar-5   | 2026-12-11 |
+| Translator fr      | written |                  | translator-fr-7 | 2026-12-11 |
+| Language fr        | pass    | cc5c0290798c6935 | language-fr-7   | 2026-12-11 |
 | Advisor            | pass    | 41bd7397d976c6cb | advisor         | 2026-12-11 |
