@@ -32,6 +32,7 @@ const SCHEMA_FILES = {
   authors: ['author.frontmatter'],
   'pocket-aids': ['pocket-aid-set', 'pocket-aid.frontmatter', 'pocket-aid'],
   activities: ['activity.frontmatter', 'activity'],
+  classroom: ['classroom'],
 };
 
 const errors = [];

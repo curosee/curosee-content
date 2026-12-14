@@ -41,6 +41,16 @@ export function unknownKeys(fields, data, prefix = '') {
         if (isPlainObject(item)) out.push(...unknownKeys(field.fields, item, `${p}[${i}]`));
       });
     }
+    // A list with types: each item is checked against the fields of its type; an unknown type is itself unknown.
+    if (field.widget === 'list' && field.types && Array.isArray(value)) {
+      const typeKey = field.typeKey ?? 'type';
+      value.forEach((item, i) => {
+        if (!isPlainObject(item)) return;
+        const type = field.types.find((t) => t.name === item[typeKey]);
+        if (!type) out.push(`${p}[${i}].${typeKey}`);
+        else out.push(...unknownKeys([{ name: typeKey }, ...(type.fields ?? [])], item, `${p}[${i}]`));
+      });
+    }
   }
   return out;
 }
@@ -121,7 +131,11 @@ export async function checkCollectionContent({ root, collection, locales }) {
   const ext = collection.extension ?? 'md';
   const pathTemplate = collection.path ?? '{{slug}}';
   if (pathTemplate !== '{{slug}}/index') errors.push(`${collection.name}: path must be '{{slug}}/index' (leaf bundles)`);
-  if (!existsSync(dir)) return { errors: [...errors, `${collection.name}: folder ${collection.folder} does not exist`], warnings, samples, entries: 0 };
+  if (!existsSync(dir)) {
+    // A collection the CMS cannot add to (create: false) may have no entries yet: its files arrive by pull request.
+    if (collection.create === false) return { errors, warnings: [...warnings, `${collection.name}: folder ${collection.folder} does not exist yet (no entries)`], samples, entries: 0 };
+    return { errors: [...errors, `${collection.name}: folder ${collection.folder} does not exist`], warnings, samples, entries: 0 };
+  }
 
   const fileRe = new RegExp(`^index\\.(${locales.join('|')})\\.${ext.replace('.', '\\.')}$`);
   let entries = 0;

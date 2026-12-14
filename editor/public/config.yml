@@ -518,6 +518,311 @@ collections:
           - { name: back, label: Back (one concrete action), widget: text, i18n: true, maxlength: 120, pattern: *line_pattern }
 
   # ------------------------------------------------------------------------------------------------------------------
+  # Classroom kits for primary teachers (docs/classroom/format.md). Mirrors schema/classroom.schema.json
+  # (scripts/lib/classroom.mjs). Kits are written and checked by pull request (docs/classroom/standard.md); the editor
+  # corrects text in existing kits. French is the source. Which parts a kit has depends on its kind (session,
+  # challenge, meeting), and content:check enforces it: leave a part empty when the kind has none.
+  - name: classroom
+    label: Classroom kits
+    label_singular: Classroom kit
+    icon: school
+    description: >-
+      Print-and-go kits for teachers of pupils aged 6 to 12: teacher steps, pupil sheets at two levels, poster, class
+      tracker and family sheet. French first. Plain text only. A health figure reaches a pupil or a family only through
+      a claim id from content/guidelines/classroom.yml.
+    folder: content/classroom
+    path: '{{slug}}/index'
+    extension: yml
+    format: yaml
+    slug: *key_slug
+    i18n: true
+    create: false
+    delete: false
+    duplicate: false
+    publish: false
+    identifier_field: title
+    summary: '{{order}}. {{title}} ({{kind}})'
+    sortable_fields:
+      fields: [order, title, updated]
+      default: { field: order, direction: ascending }
+    fields:
+      - { name: translationKey, label: Kit key, widget: string, i18n: duplicate, readonly: true, pattern: *key_pattern }
+      - name: kind
+        label: Kind
+        widget: select
+        i18n: true
+        readonly: true
+        options:
+          - { value: session, label: Session }
+          - { value: challenge, label: Class challenge }
+          - { value: meeting, label: Parents’ meeting }
+      - { name: order, label: Order on the teachers’ page, widget: number, value_type: int, min: 1, max: 99, i18n: true }
+      - name: status
+        label: Status
+        widget: select
+        i18n: true
+        options:
+          - { value: pilot, label: Pilot (prints “trial version”) }
+          - { value: published, label: Published }
+        hint: Both are public. Published only once a teacher’s feedback has been applied.
+      - *draft
+      - { name: minutes, label: Minutes, widget: number, value_type: int, min: 20, max: 60, i18n: true }
+      - { name: updated, label: Last reviewed, widget: datetime, type: date, format: YYYY-MM-DD, i18n: true }
+      - name: sourceLocale
+        label: Original language
+        widget: select
+        i18n: true
+        readonly: true
+        options:
+          - { value: fr, label: Français }
+      - *translation
+      - { name: icon, label: Icon, widget: select, i18n: true, options: *icon_options }
+      - { name: title, label: Title, widget: string, i18n: true, maxlength: 50, pattern: *line_pattern }
+      - { name: bigIdea, label: Big idea (one sentence), widget: text, i18n: true, maxlength: 120, pattern: *line_pattern }
+      - { name: skill, label: Skill, widget: text, i18n: true, maxlength: 120, pattern: *line_pattern }
+      - { name: description, label: Description (search and cards), widget: text, i18n: true, minlength: 120, maxlength: 160, pattern: *line_pattern }
+      - name: claims
+        label: Claims used (ids in classroom.yml)
+        label_singular: claim
+        widget: list
+        i18n: true
+        required: false
+        field: &claim_id { name: claim, label: Claim id, widget: string, i18n: true, pattern: *key_pattern }
+      - name: programme
+        label: Programme lines
+        label_singular: programme line
+        widget: list
+        i18n: true
+        required: false
+        max: 6
+        hint: Write “supports”, never “aligned with”.
+        fields:
+          - { name: place, label: 'Country, class and subject', widget: string, i18n: true, maxlength: 80, pattern: *line_pattern }
+          - { name: text, label: Wording quoted from the programme, widget: text, i18n: true, maxlength: 300, pattern: *line_pattern }
+          - &https_url { name: url, label: Link, widget: string, i18n: true, required: false, maxlength: 2048, pattern: ['^https://(?![^/?#]*@)[^\s\\]+$', 'A link that starts with https://'] }
+      - name: teacher
+        label: Teacher sheet
+        widget: object
+        i18n: true
+        fields:
+          - { name: goal, label: Goal, widget: text, i18n: true, maxlength: 160, pattern: *line_pattern }
+          - name: materials
+            label: Materials
+            label_singular: item
+            widget: list
+            i18n: true
+            required: false
+            max: 6
+            field: { name: item, label: Item, widget: string, i18n: true, maxlength: 80, pattern: *line_pattern }
+          - name: parts
+            label: Parts (session and meeting 1; challenge 3)
+            label_singular: part
+            widget: list
+            i18n: true
+            min: 1
+            max: 3
+            fields:
+              - { name: title, label: Part title, widget: string, i18n: true, required: false, maxlength: 50, pattern: *line_pattern }
+              - name: steps
+                label: Steps
+                label_singular: step
+                widget: list
+                i18n: true
+                min: 3
+                max: 7
+                summary: '{{minutes}} min · {{title}}'
+                fields:
+                  - { name: minutes, label: Minutes, widget: number, value_type: int, min: 1, max: 30, i18n: true }
+                  - { name: title, label: Title, widget: string, i18n: true, maxlength: 50, pattern: *line_pattern }
+                  - { name: do, label: What to do, widget: text, i18n: true, maxlength: 320, pattern: *line_pattern }
+                  - name: ask
+                    label: Questions to ask
+                    label_singular: question
+                    widget: list
+                    i18n: true
+                    required: false
+                    max: 3
+                    field: &short_line { name: line, label: Text, widget: string, i18n: true, maxlength: 120, pattern: *line_pattern }
+                  - { name: listenFor, label: Answers to listen for, label_singular: answer, widget: list, i18n: true, required: false, max: 3, field: *short_line }
+                  - { name: keep, label: Must not be dropped, widget: boolean, i18n: true, required: false }
+                  - { name: move, label: Movement break, widget: boolean, i18n: true, required: false }
+          - name: levels
+            label: Levels (sessions and challenge)
+            widget: object
+            i18n: true
+            required: false
+            fields:
+              - { name: a, label: Ages 6 to 8, widget: text, i18n: true, maxlength: 240, pattern: *line_pattern }
+              - { name: b, label: Ages 9 to 12, widget: text, i18n: true, maxlength: 240, pattern: *line_pattern }
+          - name: watchFor
+            label: Watch for
+            label_singular: line
+            widget: list
+            i18n: true
+            min: 1
+            max: 4
+            field: &line_160 { name: line, label: Text, widget: text, i18n: true, maxlength: 160, pattern: *line_pattern }
+          - name: why
+            label: Why (second page)
+            label_singular: paragraph
+            widget: list
+            i18n: true
+            required: false
+            max: 5
+            fields:
+              - { name: text, label: Text, widget: text, i18n: true, maxlength: 320, pattern: *line_pattern }
+              - { name: claim, label: Claim id, widget: string, i18n: true, required: false, pattern: *key_pattern }
+      - name: pupil
+        label: Pupil sheets (sessions and challenge)
+        widget: object
+        i18n: true
+        required: false
+        hint: At most 70 words at level a and 200 at level b, fact statements included. No gaps to fill in.
+        fields:
+          - name: a
+            label: Level a (ages 6 to 8)
+            widget: object
+            i18n: true
+            fields:
+              - &pupil_title { name: title, label: Title, widget: string, i18n: true, maxlength: 50, pattern: *line_pattern }
+              - &pupil_blocks
+                name: blocks
+                label: Blocks
+                label_singular: block
+                widget: list
+                i18n: true
+                min: 2
+                max: 6
+                typeKey: type
+                types:
+                  - name: say
+                    label: Text to read
+                    widget: object
+                    fields:
+                      - &block_id { name: id, label: Block id (same in every language), widget: string, i18n: true, maxlength: 30, pattern: *key_pattern }
+                      - { name: text, label: Text, widget: text, i18n: true, maxlength: 300, pattern: *line_pattern }
+                  - name: fact
+                    label: Fact (a claim from classroom.yml)
+                    widget: object
+                    fields:
+                      - *block_id
+                      - *claim_id
+                  - name: draw
+                    label: Drawing frame
+                    widget: object
+                    fields:
+                      - *block_id
+                      - &block_prompt { name: prompt, label: Prompt, widget: text, i18n: true, maxlength: 160, pattern: *line_pattern }
+                      - name: size
+                        label: Size
+                        widget: select
+                        i18n: true
+                        options:
+                          - { value: s, label: Small }
+                          - { value: m, label: Medium }
+                          - { value: l, label: Large }
+                  - name: write
+                    label: Writing lines
+                    widget: object
+                    fields:
+                      - *block_id
+                      - *block_prompt
+                      - &block_lines { name: lines, label: Lines, widget: number, value_type: int, min: 1, max: 6, i18n: true }
+                  - name: choose
+                    label: Choices to tick or circle
+                    widget: object
+                    fields:
+                      - *block_id
+                      - *block_prompt
+                      - name: options
+                        label: Options
+                        label_singular: option
+                        widget: list
+                        i18n: true
+                        min: 2
+                        max: 6
+                        fields: &option_fields
+                          - { name: label, label: Label, widget: string, i18n: true, maxlength: 60, pattern: *line_pattern }
+                          - { name: icon, label: Icon, widget: select, i18n: true, required: false, options: *icon_options }
+                      - { name: many, label: Several may be ticked, widget: boolean, i18n: true, required: false }
+                  - name: goal
+                    label: My goal
+                    widget: object
+                    fields:
+                      - *block_id
+                      - *block_prompt
+                      - { name: options, label: Options, label_singular: option, widget: list, i18n: true, required: false, max: 4, fields: *option_fields }
+                      - *block_lines
+                  - name: track
+                    label: Tracker boxes (one per tracker day)
+                    widget: object
+                    fields:
+                      - *block_id
+                      - *block_prompt
+          - name: b
+            label: Level b (ages 9 to 12)
+            widget: object
+            i18n: true
+            fields:
+              - *pupil_title
+              - *pupil_blocks
+      - name: poster
+        label: Class poster (sessions and challenge)
+        widget: object
+        i18n: true
+        required: false
+        fields:
+          - { name: headline, label: Headline, widget: string, i18n: true, maxlength: 80, pattern: *line_pattern }
+          - name: lines
+            label: Lines
+            label_singular: line
+            widget: list
+            i18n: true
+            required: false
+            max: 3
+            field: { name: line, label: Text, widget: string, i18n: true, maxlength: 80, pattern: *line_pattern }
+          - { name: writeIn, label: Blank lines for the class goal, widget: number, value_type: int, min: 0, max: 6, i18n: true, required: false }
+          - { name: claim, label: Claim id, widget: string, i18n: true, required: false, pattern: *key_pattern }
+      - name: tracker
+        label: Class tracker (a class total, never a row per pupil)
+        widget: object
+        i18n: true
+        required: false
+        fields:
+          - { name: title, label: Title, widget: string, i18n: true, maxlength: 50, pattern: *line_pattern }
+          - { name: unit, label: Unit, widget: string, i18n: true, maxlength: 30, pattern: *line_pattern }
+          - { name: how, label: How the class counts, widget: text, i18n: true, maxlength: 160, pattern: *line_pattern }
+          - { name: days, label: 'Days (5, 7 or 10; challenge 10)', widget: number, value_type: int, min: 5, max: 10, i18n: true }
+      - name: family
+        label: Family sheet
+        widget: object
+        i18n: true
+        fields:
+          - { name: title, label: Title, widget: string, i18n: true, maxlength: 50, pattern: *line_pattern }
+          - { name: message, label: Message (one), widget: text, i18n: true, maxlength: 240, pattern: *line_pattern }
+          - { name: claim, label: Claim id, widget: string, i18n: true, required: false, pattern: *key_pattern }
+          - name: together
+            label: To do together (the child leads)
+            widget: object
+            i18n: true
+            fields:
+              - { name: title, label: Title, widget: string, i18n: true, maxlength: 50, pattern: *line_pattern }
+              - { name: steps, label: Steps, label_singular: step, widget: list, i18n: true, min: 2, max: 4, field: *line_160 }
+          - { name: choices, label: Family choices (challenge 3), label_singular: choice, widget: list, i18n: true, required: false, min: 2, max: 3, field: *line_160 }
+          - { name: slip, label: Return slip sentence, widget: text, i18n: true, required: false, maxlength: 160, pattern: *line_pattern, hint: 'Never asks for hours, devices or rules.' }
+          - { name: related, label: Related printable (library slug), widget: string, i18n: true, required: false, pattern: *key_pattern }
+      - name: show
+        label: Pages to show (optional, for a projector)
+        label_singular: page
+        widget: list
+        i18n: true
+        required: false
+        max: 8
+        fields:
+          - { name: title, label: Title, widget: string, i18n: true, maxlength: 50, pattern: *line_pattern }
+          - { name: text, label: Text, widget: text, i18n: true, maxlength: 320, pattern: *line_pattern }
+
+  # ------------------------------------------------------------------------------------------------------------------
   # Offline activity catalog (TASK-023): frontmatter only, no body. Mirrors schema/activity.frontmatter.schema.json
   # (scripts/lib/activities-schema.mjs). Shared fields are identical in every language file (i18n: sync); translated:
   # title, summary, steps, offlineNudge, safetyNote. Material options are the keys of content/taxonomies/materials.yml.

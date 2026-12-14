@@ -92,9 +92,56 @@ test('a multiple select without schema enum is compared with its option source (
   assert.match(compareCollection({ schema: s, fields: f, collection: 'x', hasBody: true }).join('\n'), /no option source/);
 });
 
+test('a list with types is compared with a schema union, one object per type', () => {
+  const variant = (type, props, required) => ({
+    type: 'object',
+    properties: { id: { type: 'string', pattern: KEY }, type: { type: 'string', const: type }, ...props },
+    required: ['id', 'type', ...required],
+    additionalProperties: false,
+  });
+  const s = {
+    type: 'object',
+    properties: {
+      blocks: {
+        type: 'array',
+        minItems: 2,
+        items: { oneOf: [variant('say', { text: { type: 'string', minLength: 1, maxLength: 300 } }, ['text']), variant('draw', { size: { type: 'string', enum: ['s', 'm'] } }, ['size'])] },
+      },
+    },
+    required: ['blocks'],
+  };
+  const id = { name: 'id', widget: 'string', pattern: [KEY, 'key'] };
+  const f = () => [
+    {
+      name: 'blocks',
+      widget: 'list',
+      min: 2,
+      types: [
+        { name: 'say', widget: 'object', fields: [id, { name: 'text', widget: 'text', maxlength: 300 }] },
+        { name: 'draw', widget: 'object', fields: [id, { name: 'size', widget: 'select', options: ['s', 'm'] }] },
+      ],
+    },
+  ];
+  const run = (fl) => compareCollection({ schema: s, fields: fl, collection: 'x', hasBody: false }).join('\n');
+  assert.equal(run(f()), '');
+  const broken = f();
+  broken[0].types[0].fields[1].maxlength = 200;
+  broken[0].types.pop();
+  broken[0].types.push({ name: 'gap', widget: 'object', fields: [id] });
+  const errors = run(broken);
+  assert.match(errors, /blocks\[say\]\.text: maxLength 300 in the schema, maxlength 200/);
+  assert.match(errors, /blocks\[draw\]: in the schema but not a type in the CMS/);
+  assert.match(errors, /blocks\[gap\]: a CMS type the schema does not allow/);
+  const notUnion = f();
+  assert.match(compareCollection({ schema: { ...s, properties: { blocks: { type: 'array', minItems: 2, items: { type: 'string' } } } }, fields: notUnion, collection: 'x', hasBody: false }).join('\n'), /blocks: CMS list with types, but the schema items are not a union of objects/);
+});
+
 test('content keys unknown to the CMS are found, nested ones included', () => {
   const data = { title: 't', legacy: { wpId: 1 }, faq: [{ q: 'a', x: 1 }] };
   assert.deepEqual(unknownKeys(fields(), data), ['legacy', 'faq[0].x']);
+  const typed = [{ name: 'blocks', widget: 'list', types: [{ name: 'say', widget: 'object', fields: [{ name: 'text', widget: 'text' }] }] }];
+  const blocks = [{ type: 'say', text: 'a' }, { type: 'say', text: 'b', size: 'm' }, { type: 'gap', text: 'c' }];
+  assert.deepEqual(unknownKeys(typed, { blocks }), ['blocks[1].size', 'blocks[2].type']);
 });
 
 test('shared projection keeps duplicate/sync values, also inside translated lists', () => {
@@ -129,6 +176,20 @@ test('content scan: layout, unknown keys and diverging duplicated values', async
     assert.match(errors.join('\n'), /i18n: duplicate differ between languages/);
     assert.match(warnings.join('\n'), /notes\.txt/);
     assert.deepEqual(samples.date, ['2024-01-01']);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test('a missing folder is an error, unless the CMS cannot create entries (no entries yet)', async () => {
+  const root = mkdtempSync(path.join(tmpdir(), 'editor-check-'));
+  try {
+    const collection = { name: 'kits', folder: 'content/kits', path: '{{slug}}/index', extension: 'yml', format: 'yaml', fields: fields() };
+    const open = await checkCollectionContent({ root, collection, locales: ['en', 'fr'] });
+    assert.match(open.errors.join('\n'), /kits: folder content\/kits does not exist/);
+    const closed = await checkCollectionContent({ root, collection: { ...collection, create: false }, locales: ['en', 'fr'] });
+    assert.deepEqual(closed.errors, []);
+    assert.match(closed.warnings.join('\n'), /kits: folder content\/kits does not exist yet \(no entries\)/);
   } finally {
     rmSync(root, { recursive: true, force: true });
   }
