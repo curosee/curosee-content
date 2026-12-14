@@ -1,0 +1,127 @@
+translationKey: parents-meeting
+kind: meeting
+order: 8
+status: pilot
+draft: false
+minutes: 30
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "7142e1ef5b341aa1"
+icon: glyph-talk
+title: "Screens: a meeting for families"
+bigIdea: "Beyond a number of hours, we can look at sleep, screens at night, time outdoors and rules made together."
+skill: "Present the class’s work and talk about screen hours with no made-up number and without judging families."
+description: "A 30-minute meeting for families, no projector needed: what the class does, the question of hours, sleep, time outdoors and a handout to take home."
+claims:
+  - no-daily-number
+  - sleep-need
+  - screens-in-bedroom
+  - daylight-eyes
+  - family-rules-together
+  - goal-and-tracking
+programme:
+  - place: "United States · Grades 1–5 · National Health Education Standards (2024)"
+    text: "Supports the class work on Standard 6, goal-setting (indicators 6.2.2, 6.2.5, 6.5.1, 6.5.5: choose a health goal, act on it, track progress), and Standard 7, health-promoting practices (7.2.1, 7.5.2), by explaining it to families."
+    url: "https://education.vermont.gov/sites/aoe/files/documents/2024_National_Health_Education_Standards_Educator_Kit.pdf"
+teacher:
+  goal: "Parents know what the class does, hear an honest answer about screen hours and leave with a handout, without feeling judged."
+  materials:
+    - "The family handout, one per family, in the family’s language if there is one"
+    - "Absent families’ copies go home in take-home folders; a second copy on request"
+    - "Blank student sheets and one lesson’s family sheet (“My sleep”), to put up"
+    - "The board or chart paper, a marker and magnets"
+    - "Names of school contacts: principal, school nurse, counselor or psychologist"
+  parts:
+    - steps:
+        - minutes: 3
+          title: "Welcome, without judging"
+          board: "Every home is different. No one is judged here."
+          do: "Say: “I’ll tell you what the class does, not what each family should do. I can’t give health advice. We talk about children in general, not by name.”"
+          keep: true
+        - minutes: 5
+          title: "What the class does"
+          do: "Put up blank sheets: one idea per lesson, a habit the child chooses, a sheet in the take-home folder. No grades, and no questions about hours. A device a child needs for talking, hearing, seeing, learning or health is never counted as screen time. Do not promise fewer screens."
+        - minutes: 5
+          title: "The question of hours"
+          read:
+            - no-daily-number
+            - sleep-need
+          do: "Say: “Here is what we read to the children.” Read the first sentence; add nothing. Say: “For sleep, there is a guideline, not a score,” then read the second. Partner talk; a few answer; then write the board line."
+          board: "What to look at: sleep, screens at night, time outdoors, rules made together."
+          ask:
+            - "Beyond hours, what can we notice in a child?"
+          listenFor:
+            - "Tiredness, mood, playing outside, what they watch."
+          keep: true
+        - minutes: 6
+          title: "Night, and outdoors"
+          read:
+            - screens-in-bedroom
+            - daylight-eyes
+          do: "Read both sentences. Say: “Guidelines, not orders. A screen can stay away from the bed, even without a bedroom. A device a child needs can stay close.” Pairs share one general idea; a few go on the board, without times."
+          ask:
+            - "What helps a child sleep? Or play outside?"
+          listenFor:
+            - "A story; the phone charging elsewhere; the park."
+        - minutes: 7
+          title: "What already works"
+          read:
+            - family-rules-together
+          do: "Read the sentence. Say: “In pairs, in your own language, share one thing that works, at home or elsewhere. Not what goes wrong. You can just listen. No one repeats a partner’s words.” Then a few ideas, no names or times."
+          board: "Ideas that work:"
+          listenFor:
+            - "Reading at night. Deciding with the child when the tablet stops."
+        - minutes: 4
+          title: "The handout, and worries"
+          do: "Give out the handout; read it aloud: nothing to sign or return. Name the school contacts. Offer a private talk or another read-through to anyone who wants it."
+          board: "A worry? Teacher, principal, school nurse or counselor, your doctor."
+          keep: true
+  levels:
+    a: "Parents of children aged 6 to 8 (grades 1–2): show the picture sheet. The child circles and draws. Say: “Your child will tell you their choice; go over the sheet together.” Example habits: a story, in the home language; a game outside."
+    b: "Parents of children aged 9 to 12 (grades 3–6): show the written sheet; the child explains their choice. Phones, social media: no age, no figure. Both age groups: both sheets. Parent group meeting: marked steps only, no pair talk."
+  watchFor:
+    - "“How much?”: “WHO and US children’s doctors give no set number; Canada and Australia do.” Don’t give those figures. No diagnosis or home rule: their own doctor."
+    - "A parent lectures, singles out another or feels ashamed: cut in politely, repeat “every home is different,” move on. A child’s first name comes up: stop gently."
+    - "“The school uses too many screens”: say what the class uses, never a particular student’s tool, or note the question for the principal or the parent group."
+    - "A parent confides a danger (violence, a worrying adult online): listen privately, do not investigate or promise secrecy; follow the safeguarding box that day."
+  why:
+    - text: "WHO (2020) advises limiting recreational screen time, with no number, for lack of dose-response evidence. The AAP (2026) advises moving beyond simple time limits. France’s 2024 screens commission says any threshold would be arbitrary. Canada and Australia do give a number: never say that no one does."
+      claim: no-daily-number
+    - text: "Sleep: 9 to 12 hours a day for ages 6 to 12 (American Academy of Sleep Medicine, 2016, endorsed by the AAP); the National Sleep Foundation: 9 to 11 for ages 6 to 13. Bedroom: a 2016 meta-analysis, mostly of teenagers, links a device used at bedtime, or kept in the bedroom unused, with less sleep. A link, not proof."
+      claim: screens-in-bedroom
+    - text: "Cochrane review 2024: 5 trials, mostly schoolchildren aged 6 to 9, all in East Asia. After two years (3 trials), slightly fewer children became nearsighted with more time outdoors (moderate certainty). Say “helps protect,” never “prevents.” No trial was run in the US."
+      claim: daylight-eyes
+    - text: "Expert advice, not a trial result: the AAP (2026) says to listen to children to find limits that will stick; France’s 2024 commission backs parent-child dialogue to set the rules of use together. A child is never responsible for the family’s rules."
+      claim: family-rules-together
+    - text: "Why a chosen habit: across 204 studies (ages 0 to 18), programs using goals, feedback and planning techniques had a slightly larger effect. But the effects are small; corrected for publication bias, the overall effect falls close to zero. So the class does not promise fewer screens."
+      claim: goal-and-tracking
+family:
+  title: "Screens: what the class does"
+  message: "In class, your child sometimes chooses a small habit to try: sleep, outdoors or screens. It is not a rule for your home: each family keeps its own choices. Nothing to sign or return. A question? Talk to the school."
+  together:
+    title: "The week a sheet comes home, your child is your guide"
+    steps:
+      - "Your child shows you the sheet in their take-home folder."
+      - "Your child explains the habit they chose, and why."
+      - "If you like, ask what will help them remember it. Trying counts, even when it is not easy."
+show:
+  - title: "Screens: a meeting for families"
+    text: "Every home is different. No one is judged here. We talk about children in general."
+  - title: "What the class does"
+    text: "One idea per lesson, a small habit the child chooses, a sheet that goes home in the take-home folder. No grades, and any count the class makes is anonymous."
+  - title: "The question of hours"
+    text: "Beyond hours, we can look at sleep, screens at night, time outdoors and rules made together."
+    claim: no-daily-number
+  - title: "At night"
+    text: "A screen can stay away from the bed, even if a child has no room of their own. A device the child needs can stay close by."
+    claim: screens-in-bedroom
+  - title: "Outdoors"
+    text: "In pairs: what helps a child play outside?"
+    claim: daylight-eyes
+  - title: "In pairs: what already works"
+    text: "One thing that works for a child this age, at home or elsewhere. You can just listen. No one repeats what their partner said."
+    claim: family-rules-together
+  - title: "A question, a worry?"
+    text: "After the meeting, talk to the teacher, the principal, the school nurse or counselor, or your doctor."

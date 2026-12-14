@@ -1,0 +1,213 @@
+translationKey: our-rules
+kind: session
+order: 6
+status: pilot
+draft: false
+minutes: 45
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: source
+icon: glyph-talk
+title: "Nos règles, à l’école et à la maison"
+bigIdea: "Une règle juste vaut pour tous, dit pourquoi et protège : la classe écrit la sienne ; chaque famille, chez elle."
+skill: "J’écris avec ma classe une charte en « nous », chaque phrase avec sa raison, et je prends soin d’une phrase."
+description: "Une séance de 45 minutes pour les 6 à 12 ans : ce qui rend une règle juste, une charte de classe sur les écrans à l’école, et une phrase dont chacun prend soin."
+claims:
+  - family-rules-together
+  - no-daily-number
+  - goal-and-tracking
+programme:
+  - place: "France · CP · Enseignement moral et civique (2024)"
+    text: "Présenter la règle non pas seulement comme une contrainte mais aussi comme une protection"
+    url: "https://canabae.enseigne.ac-lyon.fr/spip/IMG/pdf/1_programme_emc_2024.pdf"
+  - place: "France · CE1 · Français, langage oral (2024)"
+    text: "L’élève exprime et justifie un accord ou un désaccord en utilisant des expressions fournies par le professeur : Je ne suis pas d’accord avec… ; Je ne partage pas l’avis de…"
+    url: "https://education.gouv.fr/sites/default/files/ensel135_annexe3.pdf"
+  - place: "France · CM1 · EMC (2024), notion « Sobriété numérique »"
+    text: "aborder la question du droit à la déconnexion numérique et de son importance pour la santé mentale et physique."
+    url: "https://canabae.enseigne.ac-lyon.fr/spip/IMG/pdf/1_programme_emc_2024.pdf"
+  - place: "France · CM1 · Enseignement moral et civique (2024)"
+    text: "À l’occasion d’un débat réglé, amener l’élève à exprimer ses opinions personnelles tout en tenant compte de la sensibilité des autres"
+    url: "https://canabae.enseigne.ac-lyon.fr/spip/IMG/pdf/1_programme_emc_2024.pdf"
+  - place: "France · CM1 et CM2 · CRCN, compétence 4.3, niveau 2 (2019)"
+    text: "Utiliser des moyens simples pour préserver sa santé en adaptant son espace de travail et en régulant ses pratiques"
+    url: "https://doc.dis.ac-guyane.fr/IMG/pdf/document_accompagnement_crcn_1205570.pdf"
+teacher:
+  goal: "La classe écrit une charte de trois à cinq phrases, chacune avec sa raison : quand les écrans se reposent à l’école. Chacun prend soin d’une phrase."
+  materials:
+    - "Fiche élève, une par élève : 6 à 8 ans ou 9 à 12 ans, selon le lecteur"
+    - "Fiche famille, glissée sans colle dans le cahier ; coupon jamais réclamé"
+    - "Le cahier de liaison, où l’on colle la fiche élève pliée ; de la colle"
+    - "Une bande par groupe, pour sa phrase, à coller sur l’affiche ; crayons"
+    - "Boîte opaque, trou pour la main, pot collé au fond ; un pompon à chacun, en rang"
+    - "L’affiche (la charte, trace écrite) et le tableau de suivi ; sans projecteur"
+  parts:
+    - steps:
+        - minutes: 5
+          title: "Une règle juste, c’est quoi ?"
+          board: "Une règle juste… ; règle, droit, respect"
+          do: "Sans fiche : partez d’un jeu de la cour."
+          ask:
+            - "Pourquoi des règles ? Qu’est-ce qui rend une règle juste ?"
+          listenFor:
+            - "Sinon on triche ; pareil pour tous."
+        - minutes: 7
+          title: "Qui décide, et où ?"
+          read:
+            - family-rules-together
+          board: "Chaque famille décide chez elle. Ici, nous décidons pour l’école."
+          do: "Lisez-la, puis le tableau. Hors débat : le règlement (téléphones compris), qui nous protège ; les écrans choisis pour apprendre. Dites : « Un appareil pour parler, entendre, voir, apprendre ou se soigner peut rester. » Distribuez les fiches. Par deux, puis fiche : 6-8 ans, entourer ; 9-12 ans, une raison."
+          ask:
+            - "Pourquoi ces experts conseillent-ils de décider ensemble ?"
+          listenFor:
+            - "Chacun peut dire ce qu’il pense."
+        - minutes: 2
+          title: "Pause : Jacques a dit"
+          do: "Debout ou assis, sans éliminer personne. Fin en chuchotant."
+          move: true
+        - minutes: 9
+          title: "L’écran se repose"
+          board: "« À la récré, nous jouons ensemble, parce que… »"
+          do: "Deux minutes seul, fiche : 6-8 ans, dessin ; 9-12 ans, une phrase. Puis par quatre, un moment par groupe (récré, cantine, pluie, travail fini) : une phrase en « nous », et sa raison."
+          ask:
+            - "Pour faire quoi ?"
+          listenFor:
+            - "S’il pleut : un jeu, pas un dessin animé."
+        - minutes: 10
+          title: "Notre charte, sans vote"
+          board: "Je ne suis pas d’accord avec…, parce que…"
+          do: "Chaque groupe lit sa phrase. Elle entre si personne ne s’y oppose ; sinon, on la reformule, sans reproche, ou on la laisse. Collez trois à cinq bandes sur l’affiche."
+          ask:
+            - "Tout le monde peut-il dire oui ?"
+          listenFor:
+            - "Tous n’aiment pas le foot : disons « nous jouons ensemble »."
+          keep: true
+        - minutes: 7
+          title: "Je prends soin d’une phrase"
+          do: "Chacun choisit sa phrase. Prendre soin : la suivre, sans surveiller les autres. Fiche : 6-8 ans, entourer son moment ou le dicter ; 9-12 ans, recopier la phrase et sa raison."
+          ask:
+            - "Qu’est-ce qui vous aidera à la suivre ?"
+          keep: true
+        - minutes: 5
+          title: "On compte, on partage"
+          do: "Fiche élève collée dans le cahier de liaison, fiche famille glissée dedans. Dès demain, en fin de journée, qui a suivi sa phrase colorie sa case. En rang, chacun lâche son jeton dans la boîte : dans le pot s’il l’a fait, à côté sinon. Comptez le pot."
+          ask:
+            - "Jour 5, devant les totaux : qu’est-ce qui a aidé ? Que changer ?"
+          keep: true
+  levels:
+    a: "6 à 8 ans (CP-CE1) : lisez tout, en montrant chaque case ; au tableau, un mot et un dessin par idée. Les groupes dictent leur phrase à l’adulte, qui écrit la bande. CP : deux fois, coupure avant l’étape 5 ; collez vous-même."
+    b: "9 à 12 ans (CE2-CM2) : un secrétaire écrit la phrase du groupe ; ajoutez « intérêt général ». Plusieurs niveaux : même déroulé, fiche selon le lecteur, groupes mêlés où un grand écrit ce que dicte un petit."
+  watchFor:
+    - "Maison sans règle, très stricte, ou deux maisons : on ne compare ni ne juge, « chaque famille décide chez elle ». Ne demandez jamais les règles de la maison."
+    - "Un élève garde ses petits frères devant un écran, ou un parent travaille sur écran ? Merci, sans commentaire : la charte parle de l’école, pas de la maison."
+    - "« Chez moi, c’est injuste ! » : ne prenez pas parti. « Autant qu’on veut ? » : « L’OMS dit de limiter, sans nombre ; chaque famille choisit ses moments. »"
+    - "Peur de quelqu’un à la maison, chose vue en ligne, souvent seul : arrêtez l’élève doucement, remerciez-le, reprenez à l’écart et suivez l’encadré de protection."
+  why:
+    - text: "Conseil d’experts, pas résultat d’essai : la commission Écrans (2024) veut promouvoir « le dialogue parents-enfants permettant d’établir ensemble les règles d’usage » ; l’AAP (2026), d’écouter les enfants pour trouver des limites qui tiennent. Ici, l’idée sert à l’école ; l’enfant ne porte pas les règles de sa famille."
+      claim: family-rules-together
+    - text: "L’OMS (2020) demande de limiter les écrans de loisir, sans chiffre faute de preuves ; pour la commission (2024), « tout seuil serait nécessairement arbitraire » ; l’AAP (2026) invite à dépasser les limites de temps. Le Canada et l’Australie donnent un chiffre : ne dites pas qu’aucun organisme n’en donne."
+      claim: no-daily-number
+    - text: "Une revue de 204 études (0 à 18 ans) trouve un effet moyen de 0,145 avec objectifs, suivi et retour, contre 0,001 sans. Ces effets sont petits ; corrigé du biais de publication, l’effet global tombe presque à zéro. D’où une phrase choisie et un compte de classe, sans rien promettre sur le temps d’écran."
+      claim: goal-and-tracking
+    - text: "Le règlement ne se vote pas en classe : selon la circulaire du 10 juillet 2025, l’article L. 511-5 du Code de l’éducation pose le principe de l’interdiction du téléphone portable à l’école, avec des exceptions (handicap, trouble de santé invalidant, usages pédagogiques, dérogations du règlement)."
+    - text: "Pourquoi le consensus plutôt que le vote : un vote laisse des perdants, qui n’ont pas choisi la règle. Ici, une phrase entre dans la charte quand personne n’a d’objection. Le programme d’EMC de CE2 invite à expérimenter la décision à la majorité en conseil d’élèves : gardez-la pour d’autres décisions."
+pupil:
+  a:
+    title: "Nos règles"
+    blocks:
+      - id: regle-juste
+        type: choose
+        prompt: "Entoure ce qui rend une règle juste."
+        options:
+          - label: "La même pour tous"
+          - label: "On sait pourquoi"
+          - label: "Elle protège chacun"
+          - label: "Le plus fort décide"
+        many: true
+      - id: a-la-place
+        type: draw
+        prompt: "Dessine un moment d’école sans écran."
+        size: m
+      - id: ma-phrase
+        type: goal
+        prompt: "Ma phrase de la charte : entoure son moment."
+        options:
+          - label: "À la récréation"
+            icon: glyph-ball
+          - label: "À la cantine"
+            icon: glyph-dinner
+          - label: "Quand il pleut"
+            icon: glyph-board-game
+          - label: "Quand j’ai fini mon travail"
+            icon: glyph-book
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Aujourd’hui, j’ai pris soin de ma phrase ? Je colorie. Essayer compte."
+  b:
+    title: "Notre charte, ma phrase"
+    blocks:
+      - id: fait-ensemble
+        type: fact
+        claim: family-rules-together
+      - id: pourquoi-ensemble
+        type: write
+        prompt: "À ton avis, pourquoi ces experts conseillent-ils de décider ensemble ? Écris une raison."
+        lines: 2
+      - id: a-la-place
+        type: write
+        prompt: "Écris un moment d’école où un écran peut se reposer, et ce que la classe peut faire à la place."
+        lines: 2
+      - id: ma-phrase
+        type: goal
+        prompt: "Coche le moment dont tu prends soin, puis recopie la phrase de la charte et sa raison."
+        options:
+          - label: "À la récréation"
+            icon: glyph-ball
+          - label: "À la cantine"
+            icon: glyph-dinner
+          - label: "Quand il pleut"
+            icon: glyph-board-game
+          - label: "Quand j’ai fini mon travail"
+            icon: glyph-book
+        lines: 3
+      - id: suivi
+        type: track
+        prompt: "Chaque fin de journée de classe, colorie la case si tu as pris soin de ta phrase. Essayer compte."
+poster:
+  headline: "Notre charte : à l’école, quand les écrans se reposent"
+  lines:
+    - "Nous l’avons décidée ensemble, chaque phrase avec sa raison ; chacun de nous prend soin d’une phrase."
+    - "Un appareil dont quelqu’un a besoin reste avec lui."
+    - "À la maison, chaque famille décide chez elle."
+  writeIn: 5
+tracker:
+  title: "Notre charte, jour après jour"
+  unit: "jetons"
+  how: "Chaque fin de journée de classe, en rang, chacun lâche son jeton dans la boîte fermée : dans le pot s’il a pris soin de sa phrase, à côté sinon. Comptez le pot."
+  days: 5
+family:
+  title: "La charte de la classe, présentée par votre enfant"
+  message: "Aujourd’hui, la classe a écrit sa charte : les moments où les écrans se reposent à l’école, et ce que nous faisons à la place. Ce n’est pas une règle pour la maison : chaque famille décide chez elle."
+  together:
+    title: "À faire ensemble, votre enfant vous guide"
+    steps:
+      - "Votre enfant vous montre sa fiche d’élève, collée dans ce cahier, et vous dit la phrase de la charte dont il ou elle prend soin, avec sa raison."
+      - "Demandez-lui comment la classe s’est mise d’accord sur sa charte."
+      - "Si vous le souhaitez, choisissez ensemble un moment où les écrans se reposent chez vous. Notez-le ici pour vous, et gardez cette fiche à la maison."
+  slip: "Coupon facultatif, à découper et à glisser dans le cahier : notre enfant nous a présenté la charte de sa classe."
+show:
+  - title: "Nos règles"
+    text: "Une règle juste vaut pour tous, dit pourquoi et protège. Aujourd’hui, la classe écrit ensemble sa charte pour l’école."
+  - title: "Une règle juste, c’est quoi ?"
+    text: "Pensez à un jeu de la cour. Pourquoi a-t-il des règles ? Qu’est-ce qui rend une règle juste ?"
+  - title: "Qui décide, et où ?"
+    text: "Chaque famille décide chez elle, à sa façon. Ici, nous décidons pour l’école."
+    claim: family-rules-together
+  - title: "Quand l’écran se repose à l’école"
+    text: "Par groupe, une phrase en « nous » : un moment de l’école, ce que nous faisons à la place, et pourquoi."
+  - title: "Notre charte"
+    text: "Une phrase entre dans la charte quand toute la classe peut dire oui. Une objection ? On la reformule ensemble."
+  - title: "Notre compte de classe"
+    text: "Chaque fin de journée de classe, en rang, chacun lâche son jeton dans la boîte fermée : dans le pot s’il a pris soin de sa phrase, à côté sinon."
