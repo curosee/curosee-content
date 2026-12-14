@@ -71,6 +71,16 @@ texts given by the checkers and applied word for word.
   said no once: the same grouping in English, and "minding", a British word. All fixed with the checkers' texts.
   SOURCES, SAFETY and CLASSROOM on the French, and LANGUAGE, SAFETY and SOURCES on the English: yes on the text as it is
   now.
+- Spanish, Arabic and Persian, each from the French: a translator, then a language check and a safety check by other
+  agents, a fix round and a confirmation on the final file. Language: 6 must fix in Spanish, 2 in Arabic, 4 in Persian
+  (among them a word for "on arrival" that could be heard as "on reaching the goal", and a family message that called
+  the child's try "his own exam"). Safety: no blocker; in Persian, the homework notebook that carries the sheet is
+  checked and marked in Iran, so the kit now says not to check or mark those pages; in Arabic and Spanish, the count no
+  longer says "throws" or "beside the box". The Arabic safety check also found the gap in the French lines to watch for
+  (see above). All fixed; language and safety: yes on each final file. No source check was run on these three files:
+  they print the claim statements of their language from classroom.yml, and their programme lines are either none
+  (Arabic, Persian) or the United States lines of the English kit, whose sources were checked there (Spanish). What
+  a person in each country must check, starting with the safeguarding box, is in `docs/classroom/person-checks.md`.
 
 ## Verdicts
 
@@ -84,3 +94,12 @@ texts given by the checkers and applied word for word.
 | Print         | pending |                  |                                                                 |            |
 | Translator en |         | aefe9b19aabaf9fc | agent (translator)                                              | 2026-12-14 |
 | Language en   | pass    | aefe9b19aabaf9fc | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Translator es |         | c051d40e59c690d6 | agent (translator)                                              | 2026-12-14 |
+| Language es   | pass    | c051d40e59c690d6 | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Safety es     | pass    | c051d40e59c690d6 | agent (safety checker, Spanish file)                            | 2026-12-14 |
+| Translator ar |         | d43c7eb485a62c56 | agent (translator)                                              | 2026-12-14 |
+| Language ar   | pass    | d43c7eb485a62c56 | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Safety ar     | pass    | d43c7eb485a62c56 | agent (safety checker, Arabic file)                             | 2026-12-14 |
+| Translator fa |         | c49df9e632522f6c | agent (translator)                                              | 2026-12-14 |
+| Language fa   | pass    | c49df9e632522f6c | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Safety fa     | pass    | c49df9e632522f6c | agent (safety checker, Persian file)                            | 2026-12-14 |

@@ -161,6 +161,8 @@ written; kits are not listed in `missing-locales.yml`. Claims, the safeguarding 
 
 - Format, field by field, with an example: [docs/classroom/format.md](docs/classroom/format.md).
 - Rules for writers and checkers, roles, review records: [docs/classroom/standard.md](docs/classroom/standard.md).
+- What a person must still check, by language (every kit was written and checked by AI agents only):
+  [docs/classroom/person-checks.md](docs/classroom/person-checks.md).
 - `content:check` enforces the parts by kind, word budgets, claims, matching translations and a review record in
   `docs/classroom/reviews/<key>.md`, with passing Sources and Safety rows for the current French text, for every kit
   that is not a draft. It refuses invisible characters, and in what children and families read: hour and minute
