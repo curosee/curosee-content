@@ -7,14 +7,14 @@ description: Where the rules for CuroSee courses live, and what this content rep
 
 Courses are not written in this repo. They live in **curosee/digital-wellbeing-courses**, and their second edition has its own binding rules there. **A course lesson follows the course repo's standard, format and playbook**, not the editorial line or the file model of this repo.
 
-| In the course repo | What it settles |
+| In the course repository | What it settles |
 | --- | --- |
 | `docs/standard.md` | The editorial line and the safety rules: the eight rules, the six lesson formats, evidence labels, voice, the register of each pathway, the bar for publishing |
 | `docs/format.md` | The file format: layout, IDs, `catalog.yml`, `course.yml`, a lesson's front matter and reserved headings, figures, translations, every check of `npm run check` |
 | `docs/playbook.md` | How a course is produced and checked: roles and their prompts, the safety checklist, records, publishing, taking a lesson down |
 | `docs/rubric.md` | The scoring grid |
 
-Start with `agents.md` in that repo. While the second edition is being written, these files are on its branch `edition-2`.
+Start with `agents.md` in the course repository.
 
 The first-edition format (one `.yml` and one `.md` per course, the `**Learning Goal:**`, `**Exercise:**` and `**Key Takeaway:**` labels) is replaced. Do not write to it, and do not copy rules from it. `npm run content:check` here does not read courses, and the skills `content-writing` and `content-translation` are for articles and pages, not lessons. Course translations are files in the course repo (`docs/format.md` → Translations).
 

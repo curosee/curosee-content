@@ -6,7 +6,7 @@ updated: "2026-12-14"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "8152f53dc27a1692"
+  sourceHash: "57efcb29914c6a2e"
 draft: true
 draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)"
 ---
@@ -84,6 +84,7 @@ La ley nos pide indicar una base legal para cada uso de tus datos.
 | --- | --- |
 | Gestionar tu cuenta y guardar tu avance y tus resultados | El contrato que tenemos contigo (los [términos de uso](/terms)) |
 | Responderte con IA o usar datos delicados que decidas escribir | Tu consentimiento, que das al escribirlos y enviarlos |
+| Enviarte recordatorios de cursos, si los activas | Tu consentimiento, que das al activarlos. Puedes retirarlo cuando quieras, desde tu panel o desde el enlace que trae cada recordatorio |
 | Proteger el sitio, limitar abusos y medir visitas sin identificarte | Nuestro interés legítimo en ofrecer un servicio seguro y útil |
 | Responder a tus mensajes | Nuestro interés legítimo en contestarte |
 | Guardar los documentos que exige la ley | Obligación legal |

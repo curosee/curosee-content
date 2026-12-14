@@ -6,7 +6,7 @@ updated: "2026-12-14"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "8152f53dc27a1692"
+  sourceHash: "57efcb29914c6a2e"
 draft: true
 draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)"
 ---
@@ -84,6 +84,7 @@ draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACE
 | --- | --- |
 | تشغيل حسابكم وحفظ تقدّمكم ونتائجكم | تنفيذ العقد بيننا وبينكم ([شروط الاستخدام](/terms)) |
 | الرد عليكم بالذكاء الاصطناعي، أو استخدام تفاصيل حساسة تختارون إدخالها | موافقتكم، التي تمنحونها بإدخال هذه التفاصيل وإرسالها |
+| إرسال تذكيرات الدورات إليكم، إذا فعّلتموها | موافقتكم، التي تمنحونها بتفعيل التذكيرات. يمكنكم سحبها في أي وقت، من لوحة المتابعة أو من الرابط الموجود في كل تذكير |
 | حماية الموقع، والحدّ من الإساءة، وقياس الزيارات دون التعرّف عليكم | مصلحتنا المشروعة في تشغيل خدمة آمنة ومفيدة |
 | الرد على رسائلكم | مصلحتنا المشروعة في الرد عليكم |
 | الاحتفاظ بالسجلات التي يفرضها القانون | التزام قانوني |

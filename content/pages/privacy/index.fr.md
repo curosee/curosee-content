@@ -6,7 +6,7 @@ updated: "2026-12-14"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "8152f53dc27a1692"
+  sourceHash: "57efcb29914c6a2e"
 draft: true
 draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)"
 ---
@@ -84,6 +84,7 @@ La loi nous demande d'indiquer une base légale pour chaque utilisation de vos d
 | --- | --- |
 | Gérer votre compte, enregistrer votre progression et vos résultats | L'exécution du contrat qui nous lie (les [conditions d'utilisation](/terms)) |
 | Vous répondre avec l'IA, ou utiliser des informations sensibles que vous choisissez d'indiquer | Votre consentement, que vous donnez en les saisissant et en les envoyant |
+| Vous envoyer des rappels de cours, si vous les activez | Votre consentement, que vous donnez en les activant. Vous pouvez le retirer à tout moment, depuis votre tableau de bord ou avec le lien présent dans chaque rappel |
 | Protéger le site, limiter les abus, mesurer les visites sans vous identifier | Notre intérêt légitime à proposer un service sûr et utile |
 | Répondre à vos messages | Notre intérêt légitime à vous répondre |
 | Conserver les documents exigés par la loi | Une obligation légale |

@@ -83,6 +83,7 @@ The law asks us to name a legal basis for each use of your data.
 | --- | --- |
 | Run your account, save your progress and results | Performing our contract with you (the [terms of use](/terms)) |
 | Answer you with AI, or use sensitive details you choose to enter | Your consent, which you give by entering and sending them |
+| Send you course reminders, if you switch them on | Your consent, which you give by switching them on. You can withdraw it at any time, from your dashboard or from the link in any reminder |
 | Keep the site secure, limit abuse, measure visits without identifying you | Our legitimate interest in running a safe and useful service |
 | Answer your messages | Our legitimate interest in replying to you |
 | Keep records the law requires | Legal obligation |
