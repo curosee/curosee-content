@@ -8,7 +8,7 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "13d82929d594a305"
+  sourceHash: "bf7fc2985c4eee14"
 icon: glyph-ball
 title: "My day"
 bigIdea: "In my day: sleep, school, moving, playing, other people, screens… and one thing without a screen that I choose."
@@ -40,7 +40,7 @@ teacher:
     - "Family sheet, one each; its return slip is optional, never asked for"
     - "Take-home folders, which go home and come back daily; a stapler"
     - "Crayons; books from the class library to lend; blank paper"
-    - "A box no one can see into; five tokens per child (dry pasta, buttons)"
+    - "A box no one can see into, hand hole, cup glued inside to its bottom; pompoms"
     - "The class poster and the class tracker; no projector needed"
   parts:
     - steps:
@@ -84,10 +84,10 @@ teacher:
           keep: true
         - minutes: 8
           title: "We share, we count"
-          do: "Volunteers show their sheet to a partner. Poster goal, no number: “Five days: everyone tries their thing without a screen.” Staple the sheets for the take-home folder. Each school morning: a closed hand in the box; whoever tried yesterday leaves a token and colors in their box. Write the total."
+          do: "Volunteers show their sheet to a partner. Poster goal, no number: “Five days: everyone tries their thing without a screen.” Staple sheets for the folder. Each morning, a pompom each: into the box’s cup if they tried yesterday, beside it if not: never a failure. Count the cup. At arrival, anyone may color their square."
           ask:
             - "What will help you remember to try?"
-            - "Day 5, with the totals: what helped you remember to try?"
+            - "Day 5, with the totals: what helped?"
           keep: true
   levels:
     a: "Ages 6 to 8 (grades 1–2): read everything aloud; class timeline, in drawings. For the night, say “longer than a school day”. Non-writers whisper to you. Lend books or paper. Age 6: two 20-minute halves, split at step 4; you file the sheets."
@@ -146,7 +146,7 @@ pupil:
         lines: 1
       - id: suivi
         type: track
-        prompt: "Each school morning: did I try yesterday? I color the box."
+        prompt: "Each school morning: did I try yesterday? I color the square."
   b:
     title: "My day, my thing without a screen"
     blocks:
@@ -176,7 +176,7 @@ pupil:
         lines: 2
       - id: suivi
         type: track
-        prompt: "Each school morning, color in the box if you tried the day before. Trying counts, even when it is hard."
+        prompt: "Each school morning, color in the square if you tried the day before. Trying counts, even when it is hard."
 poster:
   headline: "There’s room in our day!"
   lines:
@@ -187,8 +187,8 @@ poster:
   claim: move-60
 tracker:
   title: "Our things to do without a screen"
-  unit: "tokens"
-  how: "Each school morning, at the door, everyone puts a closed hand in the box; whoever tried the day before leaves a token. Write the total. Trying counts."
+  unit: "pompoms"
+  how: "Each school morning, at the door, one pompom each in the box: into the cup if they tried the day before, beside it if not. Count the cup. Trying counts."
   days: 5
 family:
   title: "One thing to do without a screen, chosen by your child"
@@ -214,4 +214,4 @@ show:
   - title: "My thing without a screen"
     text: "I choose one thing I like doing without a screen and try it for five days. Trying counts."
   - title: "Our class count"
-    text: "Each school morning, everyone puts a closed hand in the box; whoever tried the day before leaves a token."
+    text: "Each school morning, everyone gets a pompom and drops it in the box, hand closed: into the cup if they tried the day before, beside it if not."

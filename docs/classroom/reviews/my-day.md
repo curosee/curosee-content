@@ -46,6 +46,14 @@ Two rounds on the French file, two on the English. All were fixed.
 - English, SAFETY: 0 blockers, 2 to fix: "screen-free" on the family sheet and tracker, and `watchFor[0]` presenting a young child who is alone only as a planning fact. Fixed.
 - English, LANGUAGE: 3 must-fix (the step 3 spoken line, "remember" with no object, "moment" in the big idea hinting at timing). Fixed.
 - English, SOURCES: ISTE 1.2.c left out on purpose, since it is about time spent online. One sentence changed in `why[0]`.
+- Count wording, after the checks above: the translators of the first kit into Arabic and Persian found that the count
+  in several kits did not follow the standard's anonymous count (a token only for pupils who had tried, a hard token).
+  The count was rewritten in French and English by a fixing agent and the coordinating agent: a pompom for every pupil,
+  a cup inside an opaque box, beside the cup is not a failure, and colouring one's own square is apart from the box. A
+  few words outside the count were cut to stay within the word budget. SOURCES, SAFETY and CLASSROOM then read the
+  French again, and LANGUAGE, SAFETY and SOURCES the English. CLASSROOM said no once: no teacher text said when a child
+  colours their square. Fixed with its sentence (« À l'accueil, qui veut colorie sa case »). All yes on the text as it
+  is now.
 
 ## Open points
 
@@ -57,13 +65,13 @@ Two rounds on the French file, two on the English. All were fixed.
 
 | Check         | Verdict | Text             | By                                                              | Date       |
 | ------------- | ------- | ---------------- | --------------------------------------------------------------- | ---------- |
-| Writer        |         | 13d82929d594a305 | agent (writer)                                                  | 2026-12-14 |
-| Script        | pass    | 13d82929d594a305 | content:check                                                   | 2026-12-14 |
-| Sources       | pass    | 13d82929d594a305 | agent (source checker)                                          | 2026-12-14 |
-| Safety        | pass    | 13d82929d594a305 | agent (safety checker)                                          | 2026-12-14 |
-| Classroom     | pass    | 13d82929d594a305 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
+| Writer        |         | bf7fc2985c4eee14 | agent (writer)                                                  | 2026-12-14 |
+| Script        | pass    | bf7fc2985c4eee14 | content:check                                                   | 2026-12-14 |
+| Sources       | pass    | bf7fc2985c4eee14 | agent (source checker)                                          | 2026-12-14 |
+| Safety        | pass    | bf7fc2985c4eee14 | agent (safety checker)                                          | 2026-12-14 |
+| Classroom     | pass    | bf7fc2985c4eee14 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
 | Print         | pending |                  |                                                                 |            |
-| Translator en |         | 5d1695c4a57d0e65 | agent (translator)                                              | 2026-12-14 |
-| Language en   | pass    | 5d1695c4a57d0e65 | agent (language checker, a different model from the translator) | 2026-12-14 |
-| Sources en    | pass    | 5d1695c4a57d0e65 | agent (source checker, English file)                            | 2026-12-14 |
-| Safety en     | pass    | 5d1695c4a57d0e65 | agent (safety checker, English file)                            | 2026-12-14 |
+| Translator en |         | 7af94066d14ffcf3 | agent (translator)                                              | 2026-12-14 |
+| Language en   | pass    | 7af94066d14ffcf3 | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Sources en    | pass    | 7af94066d14ffcf3 | agent (source checker, English file)                            | 2026-12-14 |
+| Safety en     | pass    | 7af94066d14ffcf3 | agent (safety checker, English file)                            | 2026-12-14 |

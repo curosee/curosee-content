@@ -54,16 +54,24 @@ texts given by the checkers and applied word for word.
 - Open notes for the trial, not blockers: a deskmate can see whether a pupil colours a box on the sheet (the boxes are
   private and nobody collects them); the gloss "plus longtemps qu'une journée d'école" holds for any school day under
   nine hours; one programme line for CE1 and CE2 sciences was left out because its text could not be opened.
+- Count wording, after the checks above: the translators of the first kit into Arabic and Persian found that the count
+  in several kits did not follow the standard's anonymous count (a token only for pupils who had tried, a hard token).
+  The count was rewritten in French and English by a fixing agent and the coordinating agent: a pompom for every pupil,
+  a cup inside an opaque box, beside the cup is not a failure, and colouring one's own square is apart from the box. A
+  few words outside the count were cut to stay within the word budget. SOURCES, SAFETY and CLASSROOM then read the
+  French again, and LANGUAGE, SAFETY and SOURCES the English. CLASSROOM said no once: no teacher text said when a child
+  colours their square. Fixed with its sentence (« À l'accueil, qui veut colorie sa case »). All yes on the text as it
+  is now.
 
 ## Verdicts
 
 | Check         | Verdict | Text             | By                                                              | Date       |
 | ------------- | ------- | ---------------- | --------------------------------------------------------------- | ---------- |
-| Writer        |         | 58c132e1a036f446 | agent (writer)                                                  | 2026-12-14 |
-| Script        | pass    | 58c132e1a036f446 | content:check                                                   | 2026-12-14 |
-| Sources       | pass    | 58c132e1a036f446 | agent (source checker)                                          | 2026-12-14 |
-| Safety        | pass    | 58c132e1a036f446 | agent (safety checker)                                          | 2026-12-14 |
-| Classroom     | pass    | 58c132e1a036f446 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
+| Writer        |         | da696b44d1381ad8 | agent (writer)                                                  | 2026-12-14 |
+| Script        | pass    | da696b44d1381ad8 | content:check                                                   | 2026-12-14 |
+| Sources       | pass    | da696b44d1381ad8 | agent (source checker)                                          | 2026-12-14 |
+| Safety        | pass    | da696b44d1381ad8 | agent (safety checker)                                          | 2026-12-14 |
+| Classroom     | pass    | da696b44d1381ad8 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
 | Print         | pending |                  |                                                                 |            |
-| Translator en |         | b80ab2dcbff1491c | agent (translator)                                              | 2026-12-14 |
-| Language en   | pass    | b80ab2dcbff1491c | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Translator en |         | ba95140271d6a577 | agent (translator)                                              | 2026-12-14 |
+| Language en   | pass    | ba95140271d6a577 | agent (language checker, a different model from the translator) | 2026-12-14 |

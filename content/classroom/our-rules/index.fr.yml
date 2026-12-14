@@ -91,7 +91,7 @@ teacher:
           keep: true
         - minutes: 5
           title: "On compte, on partage"
-          do: "Fiche élève collée dans le cahier de liaison, fiche famille glissée dedans. Dès demain, en fin de journée, qui a suivi sa phrase colorie sa case. En rang, chacun lâche son jeton dans la boîte : dans le pot s’il l’a fait, à côté sinon. Comptez le pot."
+          do: "Fiche élève collée dans le cahier de liaison, fiche famille glissée dedans. Dès demain, en fin de journée, en rang, chacun lâche son pompon dans la boîte : au pot s’il a suivi sa phrase, à côté sinon. Comptez le pot. Chacun colorie sa case quand il veut."
           ask:
             - "Jour 5, devant les totaux : qu’est-ce qui a aidé ? Que changer ?"
           keep: true
@@ -184,8 +184,8 @@ poster:
   writeIn: 5
 tracker:
   title: "Notre charte, jour après jour"
-  unit: "jetons"
-  how: "Chaque fin de journée de classe, en rang, chacun lâche son jeton dans la boîte fermée : dans le pot s’il a pris soin de sa phrase, à côté sinon. Comptez le pot."
+  unit: "pompons"
+  how: "Chaque fin de journée, en rang, chacun lâche son pompon dans la boîte : dans le pot s’il a pris soin de sa phrase ; à côté, ce n’est pas raté. Comptez le pot."
   days: 5
 family:
   title: "La charte de la classe, présentée par votre enfant"
@@ -210,4 +210,4 @@ show:
   - title: "Notre charte"
     text: "Une phrase entre dans la charte quand toute la classe peut dire oui. Une objection ? On la reformule ensemble."
   - title: "Notre compte de classe"
-    text: "Chaque fin de journée de classe, en rang, chacun lâche son jeton dans la boîte fermée : dans le pot s’il a pris soin de sa phrase, à côté sinon."
+    text: "Chaque fin de journée de classe, en rang, chacun lâche son pompon dans la boîte, main fermée : dans le pot s’il a pris soin de sa phrase, à côté sinon."

@@ -8,7 +8,7 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "58c132e1a036f446"
+  sourceHash: "da696b44d1381ad8"
 icon: glyph-sleep
 title: "My sleep"
 bigIdea: "My body and my brain need sleep. At night, screens can sleep away from my bed."
@@ -36,7 +36,7 @@ teacher:
     - "Family sheet, one each; its return slip is optional, never asked for"
     - "Take-home folders, which go home and come back daily; a stapler"
     - "Crayons; a book from the class library to lend"
-    - "A box no one can see into; five tokens per child (dry pasta, buttons)"
+    - "A box no one can see into, hand hole, cup glued inside to its bottom; pompoms"
     - "The class poster and the class tracker; no projector needed"
   parts:
     - steps:
@@ -83,10 +83,10 @@ teacher:
           keep: true
         - minutes: 7
           title: "We share, we count"
-          do: "Volunteers show their choice to a partner. Poster goal, no number: “Five evenings: everyone tries their own habit.” Staple the sheets together for the take-home folder. Each school morning: a closed hand in the box; whoever tried last night leaves a token and colors in their box. Write the total."
+          do: "Volunteers show their choice to a partner. Poster goal, no number: “Five evenings: everyone tries their own habit.” Staple sheets for the folder. Each morning, a pompom each: into the box’s cup if they tried last night, beside it if not: never a failure. Count the cup. At arrival, anyone may color their square."
           ask:
             - "What will help you remember it tonight?"
-            - "Day 5, with the totals: what helped you remember?"
+            - "Day 5, with the totals: what helped?"
           keep: true
   levels:
     a: "Ages 6 to 8 (grades 1–2): read everything aloud; on the board, a word and a drawing per idea. For hours, say “longer than a school day”. Non-writers whisper theirs to you. Age 6: two 20-minute halves, split at step 4; you file the sheets."
@@ -143,7 +143,7 @@ pupil:
         lines: 1
       - id: suivi
         type: track
-        prompt: "Each school morning: did I try last night? I color the box."
+        prompt: "Each school morning: did I try last night? I color the square."
   b:
     title: "My sleep, my bedtime habit"
     blocks:
@@ -174,7 +174,7 @@ pupil:
         lines: 2
       - id: suivi
         type: track
-        prompt: "Each school morning, color in the box if you tried the evening before. Trying counts, even when it is hard."
+        prompt: "Each school morning, color in the square if you tried the evening before. Trying counts, even when it is hard."
 poster:
   headline: "At night, we sleep… and so do screens!"
   lines:
@@ -185,8 +185,8 @@ poster:
   claim: sleep-need
 tracker:
   title: "Our bedtime habit"
-  unit: "tokens"
-  how: "Each school morning, at the door, everyone puts a closed hand in the box; whoever tried the evening before leaves a token. Write the total. Trying counts."
+  unit: "pompoms"
+  how: "Each school morning, at the door, one pompom each in the box: into the cup if they tried the evening before, beside it if not. Count the cup. Trying counts."
   days: 5
 family:
   title: "Tonight, a habit to try"
@@ -212,4 +212,4 @@ show:
   - title: "My bedtime habit"
     text: "I choose a habit and try it for five days. Trying counts."
   - title: "Our class count"
-    text: "Each school morning, everyone puts a closed hand in the box; whoever tried the evening before leaves a token."
+    text: "Each school morning, everyone gets a pompom and drops it in the box, hand closed: into the cup if they tried the evening before, beside it if not."

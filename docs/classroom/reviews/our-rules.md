@@ -42,6 +42,13 @@ Two rounds and a final read on the French file; two rounds and a final read on t
 - Final: SOURCES, SAFETY and CLASSROOM read the French file as it is now: yes in each role.
 - English, SAFETY: 0 blockers, 2 to fix, 4 notes. The poster's device list was narrower than the French and left some children out (S1); S2 was the second item. Fixed.
 - English, SOURCES: 0 blockers, 1 fix, 2 notes. English LANGUAGE: fixes, then a change to step 5 so a sentence is reworded or left out "without blame". Final reads of all three: yes.
+- Count wording, after the checks above: this kit was read again with the five kits whose count was rewritten to follow
+  the standard's anonymous count. In French, « jeton » became « pompon » in the steps (one word, as in the materials
+  line), and the tracker line now says that beside the cup is not a failure. SOURCES, SAFETY and CLASSROOM read the
+  French again, and LANGUAGE, SAFETY and SOURCES the English. SAFETY said no once, in French and in English: pupils who
+  had followed their sentence coloured their square right before the line to the box. Fixed with its sentence (« Chacun
+  colorie sa case quand il veut »). LANGUAGE said no twice on the English (the tracker line; an added "alone"). Fixed
+  with its texts. All yes on the text as it is now.
 
 ## Open points
 
@@ -54,13 +61,13 @@ Two rounds and a final read on the French file; two rounds and a final read on t
 
 | Check         | Verdict | Text             | By                                                              | Date       |
 | ------------- | ------- | ---------------- | --------------------------------------------------------------- | ---------- |
-| Writer        |         | 7e37f07725de26c2 | agent (writer)                                                  | 2026-12-14 |
-| Script        | pass    | 7e37f07725de26c2 | content:check                                                   | 2026-12-14 |
-| Sources       | pass    | 7e37f07725de26c2 | agent (source checker)                                          | 2026-12-14 |
-| Safety        | pass    | 7e37f07725de26c2 | agent (safety checker)                                          | 2026-12-14 |
-| Classroom     | pass    | 7e37f07725de26c2 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
+| Writer        |         | 86f525b740e25da6 | agent (writer)                                                  | 2026-12-14 |
+| Script        | pass    | 86f525b740e25da6 | content:check                                                   | 2026-12-14 |
+| Sources       | pass    | 86f525b740e25da6 | agent (source checker)                                          | 2026-12-14 |
+| Safety        | pass    | 86f525b740e25da6 | agent (safety checker)                                          | 2026-12-14 |
+| Classroom     | pass    | 86f525b740e25da6 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
 | Print         | pending |                  |                                                                 |            |
-| Translator en |         | f6c6d14d994c9258 | agent (translator)                                              | 2026-12-14 |
-| Language en   | pass    | f6c6d14d994c9258 | agent (language checker, a different model from the translator) | 2026-12-14 |
-| Sources en    | pass    | f6c6d14d994c9258 | agent (source checker, English file)                            | 2026-12-14 |
-| Safety en     | pass    | f6c6d14d994c9258 | agent (safety checker, English file)                            | 2026-12-14 |
+| Translator en |         | 35755ff4c93fbd3d | agent (translator)                                              | 2026-12-14 |
+| Language en   | pass    | 35755ff4c93fbd3d | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Sources en    | pass    | 35755ff4c93fbd3d | agent (source checker, English file)                            | 2026-12-14 |
+| Safety en     | pass    | 35755ff4c93fbd3d | agent (safety checker, English file)                            | 2026-12-14 |

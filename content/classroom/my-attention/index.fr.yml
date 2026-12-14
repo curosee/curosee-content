@@ -41,7 +41,7 @@ teacher:
     - "Fiche famille, une par élève ; coupon facultatif, jamais réclamé"
     - "Le cahier de liaison, où l’on colle les deux fiches pliées ; de la colle"
     - "Crayons de couleur"
-    - "Une boîte fermée et cinq jetons par élève (pâtes, boutons)"
+    - "Une boîte opaque percée pour la main, un pot collé au fond ; des pompons"
     - "L’affiche (trace écrite) et le tableau de suivi ; pas de vidéoprojecteur"
   parts:
     - steps:
@@ -88,7 +88,7 @@ teacher:
           keep: true
         - minutes: 7
           title: "On partage, on compte"
-          do: "Qui veut montre son astuce au voisin. Affiche, sans nombre : « Cinq jours, chacun essaie son astuce. » Collez les deux fiches pliées dans le cahier de liaison. Chaque matin de classe : main fermée dans la boîte ; qui a essayé y laisse un jeton et colorie sa case. Notez le total."
+          do: "Qui veut montre son astuce au voisin. Affiche, sans nombre : « Cinq jours, chacun essaie son astuce. » Collez les deux fiches pliées dans le cahier de liaison. Chaque matin, pompon à chacun : au pot de la boîte s’il a essayé, sinon à côté. Comptez le pot. À l’accueil, qui veut colorie sa case."
           ask:
             - "Jour 5, devant les totaux : qu’est-ce qui vous a aidés ?"
           keep: true
@@ -186,8 +186,8 @@ poster:
   claim: attention-one-thing
 tracker:
   title: "Nos astuces d’attention"
-  unit: "jetons"
-  how: "Chaque matin de classe, à l’entrée, chacun passe la main fermée dans la boîte ; qui a essayé son astuce y laisse un jeton. Notez le total. Essayer compte."
+  unit: "pompons"
+  how: "Chaque matin, à l’entrée, un pompon à chacun dans la boîte : au pot s’il a essayé son astuce ; à côté, ce n’est pas raté. Comptez le pot. Essayer compte."
   days: 5
 family:
   title: "Une astuce pour le moment du travail"
@@ -216,4 +216,4 @@ show:
   - title: "Mon astuce"
     text: "Je choisis une astuce et je l’essaie pendant cinq jours, en classe ou à la maison. Essayer compte."
   - title: "Notre compte de classe"
-    text: "Chaque matin de classe, chacun passe la main fermée dans la boîte ; qui a essayé y laisse un jeton."
+    text: "Chaque matin de classe, chacun reçoit un pompon et le lâche dans la boîte, main fermée : dans le pot s’il a essayé, à côté sinon."

@@ -39,7 +39,7 @@ teacher:
     - "Fiche famille, une par élève ; coupon facultatif, jamais réclamé"
     - "Le cahier de liaison, où l’on colle les deux fiches pliées ; de la colle"
     - "Crayons de couleur"
-    - "Une boîte fermée et cinq jetons par élève (pâtes, boutons)"
+    - "Une boîte opaque percée pour la main, un pot collé au fond ; des pompons"
     - "L’affiche (trace écrite) et le tableau de suivi ; pas de vidéoprojecteur"
   parts:
     - steps:
@@ -82,10 +82,10 @@ teacher:
           keep: true
         - minutes: 8
           title: "On partage, on compte"
-          do: "Qui veut le montre au voisin. Sur l’affiche, sans nombre : « Cinq jours, chacun essaie son signal. » Collez les fiches pliées dans le cahier de liaison. Chaque matin de classe, main fermée dans la boîte ; jeton si l’on a essayé la veille. Chacun colorie sa case quand il veut. Notez le total."
+          do: "Qui veut le montre au voisin. Affiche, sans nombre : « Cinq jours, chacun essaie son signal. » Collez les fiches dans le cahier de liaison. Chaque matin, un pompon à chacun : dans le pot de la boîte si l’on a essayé la veille, sinon à côté. Chacun colorie sa case quand il veut. Comptez le pot."
           ask:
             - "Qu’est-ce qui vous aidera à y penser ?"
-            - "Jour 5, devant les totaux : qu’est-ce qui a aidé à y penser ?"
+            - "Jour 5, devant les totaux : qu’est-ce qui a aidé ?"
           keep: true
   levels:
     a: "6 à 8 ans (CP-CE1) : tout à voix haute ; au tableau, un mot et un dessin par idée. Étape 2 : entourer ; étape 5 : dessiner, entourer, ou dicter son signal tout bas. CP : deux fois 20 minutes (coupure après l’étape 4) ; collez vous-même."
@@ -184,8 +184,8 @@ poster:
   claim: designed-to-keep
 tracker:
   title: "Nos signaux pour arrêter"
-  unit: "jetons"
-  how: "Chaque matin de classe, à l’entrée, chacun passe la main fermée dans la boîte ; qui a essayé son signal la veille y laisse un jeton. Notez le total."
+  unit: "pompons"
+  how: "Chaque matin de classe, à l’entrée, un pompon à chacun dans la boîte : au pot s’il a essayé son signal la veille ; à côté, ce n’est pas raté. Comptez le pot."
   days: 5
 family:
   title: "Nos signaux pour arrêter"
@@ -210,4 +210,4 @@ show:
   - title: "Mon signal pour arrêter"
     text: "Je le choisis avant de commencer et je l’essaie pendant cinq jours. Essayer compte."
   - title: "Notre compte de classe"
-    text: "Chaque matin de classe, chacun passe la main fermée dans la boîte ; qui a essayé son signal la veille y laisse un jeton."
+    text: "Chaque matin de classe, chacun reçoit un pompon et le lâche dans la boîte, main fermée : dans le pot s’il a essayé son signal la veille, à côté sinon."

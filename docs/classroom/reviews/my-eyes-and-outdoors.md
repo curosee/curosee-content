@@ -40,6 +40,13 @@ Two rounds on the French file, two on the English. All were fixed.
 - Round 2, SOURCES, SAFETY and CLASSROOM: yes in each role.
 - English, SAFETY: 0 blockers, 0 to fix, 5 notes (the claim says "your eyes"; US recess variations; `watchFor[3]`). The shared English `daylight-eyes` statement was changed in classroom.yml.
 - English, LANGUAGE: 1 must-fix ("write a sentence" had no object). Fixed. English SOURCES: fixes to the why page figures; fixed.
+- Count wording, after the checks above: the translators of the first kit into Arabic and Persian found that the count
+  in several kits did not follow the standard's anonymous count (a token only for pupils who had tried, a hard token).
+  The count was rewritten in French and English by a fixing agent and the coordinating agent: a pompom for every pupil,
+  a cup inside an opaque box, beside the cup is not a failure, and colouring one's own square is apart from the box. A
+  few words outside the count were cut to stay within the word budget. SOURCES, SAFETY and CLASSROOM then read the
+  French again, and LANGUAGE, SAFETY and SOURCES the English. CLASSROOM said no once: no teacher text said when a child
+  colours their square. Fixed with its sentence (« Assis, qui veut colorie sa case »). All yes on the text as it is now.
 
 ## Open points
 
@@ -50,13 +57,13 @@ Two rounds on the French file, two on the English. All were fixed.
 
 | Check         | Verdict | Text             | By                                                              | Date       |
 | ------------- | ------- | ---------------- | --------------------------------------------------------------- | ---------- |
-| Writer        |         | eecf89460e8bd657 | agent (writer)                                                  | 2026-12-14 |
-| Script        | pass    | eecf89460e8bd657 | content:check                                                   | 2026-12-14 |
-| Sources       | pass    | eecf89460e8bd657 | agent (source checker)                                          | 2026-12-14 |
-| Safety        | pass    | eecf89460e8bd657 | agent (safety checker)                                          | 2026-12-14 |
-| Classroom     | pass    | eecf89460e8bd657 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
+| Writer        |         | 741e3747dd3ad600 | agent (writer)                                                  | 2026-12-14 |
+| Script        | pass    | 741e3747dd3ad600 | content:check                                                   | 2026-12-14 |
+| Sources       | pass    | 741e3747dd3ad600 | agent (source checker)                                          | 2026-12-14 |
+| Safety        | pass    | 741e3747dd3ad600 | agent (safety checker)                                          | 2026-12-14 |
+| Classroom     | pass    | 741e3747dd3ad600 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
 | Print         | pending |                  |                                                                 |            |
-| Translator en |         | 90e48c8863d4434f | agent (translator)                                              | 2026-12-14 |
-| Language en   | pass    | 90e48c8863d4434f | agent (language checker, a different model from the translator) | 2026-12-14 |
-| Sources en    | pass    | 90e48c8863d4434f | agent (source checker, English file)                            | 2026-12-14 |
-| Safety en     | pass    | 90e48c8863d4434f | agent (safety checker, English file)                            | 2026-12-14 |
+| Translator en |         | 06d93c479123176c | agent (translator)                                              | 2026-12-14 |
+| Language en   | pass    | 06d93c479123176c | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Sources en    | pass    | 06d93c479123176c | agent (source checker, English file)                            | 2026-12-14 |
+| Safety en     | pass    | 06d93c479123176c | agent (safety checker, English file)                            | 2026-12-14 |

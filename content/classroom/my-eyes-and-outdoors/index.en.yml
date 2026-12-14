@@ -8,7 +8,7 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "eecf89460e8bd657"
+  sourceHash: "741e3747dd3ad600"
 icon: glyph-walk
 title: "My eyes and the outdoors"
 bigIdea: "Playing outside often, in daylight, helps protect eyes from nearsightedness, and my body needs to move."
@@ -34,7 +34,7 @@ teacher:
     - "Student sheet, one each: ages 6 to 8 or 9 to 12, by reading level"
     - "Family sheet, one each; its return slip is optional, never asked for"
     - "Take-home folders; a stapler for the two sheets; crayons"
-    - "A box no one can see into, by the door; five tokens per child"
+    - "A box no one can see into, by the door, hand hole, cup glued inside; pompoms"
     - "The class poster and the class tracker; no projector needed"
   parts:
     - steps:
@@ -78,13 +78,13 @@ teacher:
           keep: true
         - minutes: 8
           title: "We share, we count"
-          do: "Volunteers show their choice to a partner. Poster goal, no number: “Five school days: everyone tries their moment outside.” Staple the sheets together for the take-home folder. Each school day, after the last recess: a closed hand in the box; whoever tried leaves a token and colors in today’s square. Write the total."
+          do: "Volunteers show their choice to a partner. Poster goal, no number: “Five school days: everyone tries their moment outside.” Staple sheets for the folder. After the last recess, a pompom each: into the box’s cup if they tried, beside it if not: never a failure. Count the cup. Once seated, anyone may color their square."
           ask:
             - "What will help you remember your moment?"
-            - "Day 5, with the totals: what helped you?"
+            - "Day 5, with the totals: what helped?"
           keep: true
   levels:
-    a: "Ages 6 to 8 (grades 1–2): read everything aloud; on the board, a word and drawing per idea. Non-writers whisper theirs to you. Age 6: two 20-minute halves, split at step 4; staple for them; keep the tokens; give each child one at the door."
+    a: "Ages 6 to 8 (grades 1–2): read everything aloud; on the board, a word and drawing per idea. Non-writers whisper theirs to you. Age 6: two 20-minute halves, split at step 4; staple for them; hand each child a pompom at the door."
     b: "Ages 9 to 12 (grades 3–6): written sentences in steps 2 and 3. Mixed-grade class: same steps, sheet by reading level, mixed pairs. Early finishers draw their moment on the back; an older child can teach a younger one a playground game."
   watchFor:
     - "Glasses, “I’m nearsighted”, “He’s nearsighted because…”: there are many reasons, it is nobody’s fault. Nobody comments on anyone else’s eyes."
@@ -173,8 +173,8 @@ poster:
   claim: daylight-eyes
 tracker:
   title: "Our moments outside"
-  unit: "moments outside"
-  how: "Each school day, after the last recess, everyone puts a closed hand in the box; whoever tried leaves a token. Write the total. Trying counts."
+  unit: "pompoms"
+  how: "Each day, after the last recess, one pompom each in the box: into the cup if they tried, beside it if not. Count the cup. Trying counts."
   days: 5
 family:
   title: "Something to do outside, suggested by your child"
@@ -200,4 +200,4 @@ show:
   - title: "My moment outside"
     text: "I choose a moment outside and try it for five school days. Trying counts."
   - title: "Our class count"
-    text: "Each school day, after the last recess, everyone puts a closed hand in the box; whoever tried leaves a token."
+    text: "Each school day, after the last recess, everyone gets a pompom and drops it in the box, hand closed: into the cup if they tried, beside it if not."

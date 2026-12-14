@@ -8,7 +8,7 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "3b0860360dea9fd0"
+  sourceHash: "6dd173f25d3a10e7"
 icon: glyph-board-game
 title: "Why is it hard to stop?"
 bigIdea: "Some games are made to keep you playing longer. Hard to stop? It is not something wrong with you: I choose my signal."
@@ -34,7 +34,7 @@ teacher:
     - "Family sheet, one each; its return slip is optional, never asked for"
     - "Take-home folders, which go home and come back daily; a stapler"
     - "Crayons"
-    - "A box no one can see into; five tokens per child (dry pasta, buttons)"
+    - "A box no one can see into, hand hole, cup glued inside to its bottom; pompoms"
     - "The class poster and the class tracker; no projector needed"
   parts:
     - steps:
@@ -77,10 +77,10 @@ teacher:
           keep: true
         - minutes: 8
           title: "We share, we count"
-          do: "Volunteers show their signal to a partner. Poster goal, no target: “Five days: everyone tries their own signal.” Staple both sheets for the take-home folder. Each school morning: a closed hand in the box; whoever tried the day before leaves a token. Children color in their square when they like. Write the total."
+          do: "Volunteers show their signal to a partner. Poster goal, no target: “Five days: everyone tries their own signal.” Staple both sheets for the take-home folder. Each morning, one pompom each: into the box’s cup if they tried the day before, beside it if not. Children color in their square when they like. Count the cup."
           ask:
             - "What will help you remember it?"
-            - "Day 5, with the totals: what helped you remember?"
+            - "Day 5, with the totals: what helped?"
           keep: true
   levels:
     a: "Ages 6 to 8 (grades 1–2): read everything aloud; on the board, a word and a drawing per idea. Step 2: circle; step 5: draw, circle, or whisper their signal to you. Age 6: two 20-minute halves, split after step 4; you staple the sheets."
@@ -179,8 +179,8 @@ poster:
   claim: designed-to-keep
 tracker:
   title: "Our stop signals"
-  unit: "tokens"
-  how: "Each school morning, at the door, everyone puts a closed hand in the box; whoever tried their signal the day before leaves a token. Write the total."
+  unit: "pompoms"
+  how: "Each morning at the door, one pompom each in the box: into the cup if they tried their signal the day before; beside it, it is not a failure. Count the cup."
   days: 5
 family:
   title: "Our stop signals"
@@ -205,4 +205,4 @@ show:
   - title: "My stop signal"
     text: "I choose it before I start and I try it for five days. Trying counts."
   - title: "Our class count"
-    text: "Each school morning, everyone puts a closed hand in the box; whoever tried their signal the day before leaves a token."
+    text: "Each school morning, everyone gets a pompom and drops it in the box, hand closed: into the cup if they tried their signal the day before, beside it if not."

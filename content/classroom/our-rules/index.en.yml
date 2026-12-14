@@ -8,7 +8,7 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "7e37f07725de26c2"
+  sourceHash: "86f525b740e25da6"
 icon: glyph-talk
 title: "Our rules, at school and at home"
 bigIdea: "A fair rule applies to everyone, says why, and protects. Our class writes its own; each family decides at home."
@@ -86,7 +86,7 @@ teacher:
           keep: true
         - minutes: 5
           title: "Count and share"
-          do: "Staple student sheets into folders; slip family sheets in loose. From tomorrow, at day’s end, children who followed their sentence color their square. In line, give everyone a pompom to drop in the box, hand closed: into the cup if they did, beside the cup if not. Count the cup."
+          do: "Staple student sheets into folders; slip family sheets in loose. From tomorrow, at day’s end, in line, give everyone a pompom to drop in the box, hand closed: into the cup if they followed their sentence, beside the cup if not. Count the cup. Each child colors their square when they like."
           ask:
             - "Day 5, with totals: what helped? What to change?"
           keep: true
@@ -180,7 +180,7 @@ poster:
 tracker:
   title: "Our agreement, day by day"
   unit: "pompoms"
-  how: "At day’s end, in line, everyone drops a pompom in the box, hand closed: into the cup if they looked after their sentence, beside the cup if not. Count the cup."
+  how: "At day’s end, in line, everyone drops a pompom in the box: into the cup if they looked after their sentence; beside it, it is not a failure. Count the cup."
   days: 5
 family:
   title: "The class agreement, presented by your child"

@@ -87,7 +87,7 @@ teacher:
             - "Les familles sont différentes ; on n’a pas les mêmes journées."
         - minutes: 7
           title: "La boîte du matin"
-          do: "Lisez l’affiche. Montrez la boîte et son pot : chaque matin, à la porte, chacun reçoit un jeton et le lâche, main fermée, dans le pot si « hier, j’ai fait une chose de ma liste », sinon à côté. Dites : « Personne ne voit qui ; à côté, ce n’est pas raté. » Collez les fiches dans le cahier de liaison."
+          do: "Lisez l’affiche. Montrez la boîte et son pot : chaque matin, à la porte, chacun reçoit un pompon et le lâche, main fermée, dans le pot si « hier, j’ai fait une chose de ma liste », sinon à côté. Dites : « Personne ne voit qui ; à côté, ce n’est pas raté. » Collez les fiches dans le cahier de liaison."
           ask:
             - "Qu’est-ce qui vous aidera à y penser ce soir ?"
           keep: true
@@ -95,7 +95,7 @@ teacher:
       steps:
         - minutes: 1
           title: "La boîte à la porte"
-          do: "À la porte, un jeton à chacun, lâché main fermée dans la boîte : dans le pot si « hier, j’ai fait une chose de ma liste », sinon à côté. Un élève compte le pot avec vous ; notez le total. Ni nom, ni prix, ni nombre à atteindre ; ne demandez jamais qui. À l’accueil, qui veut colorie sa case."
+          do: "À la porte, un pompon à chacun, lâché main fermée dans la boîte : dans le pot si « hier, j’ai fait une chose de ma liste », sinon à côté. Un élève compte le pot avec vous ; notez le total. Ni nom, ni prix, ni nombre à atteindre ; ne demandez jamais qui. À l’accueil, qui veut colorie sa case."
           keep: true
         - minutes: 2
           title: "L’idée du jour"
@@ -142,17 +142,17 @@ teacher:
             - "L’idée du jour le lundi, lire après la cantine, la liste au mur."
         - minutes: 5
           title: "Quatre semaines plus tard"
-          do: "Notez la date, quatre semaines de classe plus tard, dans l’agenda et sur l’affiche. Ce matin-là, même boîte : jeton dans le pot si « hier, j’ai fait la chose que j’ai gardée ». Écrivez le total sous la dernière case, puis posez la question."
+          do: "Notez la date, quatre semaines de classe plus tard, dans l’agenda et sur l’affiche. Ce matin-là, même boîte : pompon dans le pot si « hier, j’ai fait la chose que j’ai gardée ». Écrivez le total sous la dernière case, puis posez la question."
           ask:
             - "Qu’est-ce qui aide une idée à durer ?"
           listenFor:
             - "Y penser, la faire au même moment, la faire avec quelqu’un."
   levels:
-    a: "6 à 8 ans (CP-CE1) : tout à voix haute ; au tableau, un mot et un dessin par idée. Qui ne sait pas écrire dicte tout bas. CP : lancement en deux fois, coupure avant la pause ; collez vous-même ; donnez un jeton à chacun à la porte."
+    a: "6 à 8 ans (CP-CE1) : tout à voix haute ; au tableau, un mot et un dessin par idée. Qui ne sait pas écrire dicte tout bas. CP : lancement en deux fois, coupure avant la pause ; collez vous-même ; donnez un pompon à chacun à la porte."
     b: "9 à 12 ans (CE2-CM2) : idées écrites, question « bouger », raison de l’idée gardée. Plusieurs niveaux : même déroulé, fiche selon le lecteur, binômes mêlés ; un grand lit les consignes à un petit. Qui a fini ajoute une idée à la liste."
   watchFor:
     - "Un élève dit le choix de sa famille, ses heures ou ses règles ? Merci, sans commentaire. Foyer, deux maisons, seul le soir : ne demandez rien ; sa liste suffit."
-    - "Pour certains, l’écran est le moment calme : le défi ajoute des idées, il ne retire aucun écran. Jeton à côté du pot, on en est ; nul besoin de mentir."
+    - "Pour certains, l’écran est le moment calme : le défi ajoute des idées, il ne retire aucun écran. Pompon à côté du pot, on en est ; nul besoin de mentir."
     - "Mercredis et week-ends : le matin suivant, « hier » veut dire la veille, même sans classe ; les autres jours ne se rattrapent pas."
     - "Peur à la maison, chose vue qui a choqué, souvent seul et inquiet ? Arrêtez doucement, remerciez, reprenez à l’écart et suivez l’encadré de protection."
   why:
@@ -244,8 +244,8 @@ poster:
   writeIn: 3
 tracker:
   title: "Nos idées, jour après jour"
-  unit: "jetons"
-  how: "Chaque matin de classe, chacun lâche un jeton dans la boîte, main fermée : dans le pot si, hier, il a fait une chose de sa liste. On note le total du pot."
+  unit: "pompons"
+  how: "Chaque matin de classe, chacun lâche un pompon dans la boîte, main fermée : dans le pot si, hier, il a fait une chose de sa liste. On note le total du pot."
   days: 10
 family:
   title: "Dix jours pour faire autrement, à votre façon"
@@ -267,6 +267,6 @@ show:
     text: "Seul, avec d’autres, dedans, dehors, sans rien acheter : quelles idées pour nos moments libres ?"
     claim: move-60
   - title: "La boîte du matin"
-    text: "Chaque matin de classe, chacun lâche un jeton dans la boîte, main fermée : dans le pot si, hier, il a fait une chose de sa liste, à côté sinon."
+    text: "Chaque matin de classe, chacun lâche un pompon dans la boîte, main fermée : dans le pot si, hier, il a fait une chose de sa liste, à côté sinon."
   - title: "Ce que l’on garde"
     text: "Chacun garde une idée de sa liste. La classe écrit sa phrase sur l’affiche."

@@ -8,7 +8,7 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "880ef7d12792fb4b"
+  sourceHash: "810b9f0adfbe9656"
 icon: glyph-puzzle
 title: "My attention"
 bigIdea: "My attention works better on one thing at a time. Some things can pull it elsewhere. I can try a trick."
@@ -36,7 +36,7 @@ teacher:
     - "Family sheet, one each; its return slip is optional, never asked for"
     - "Take-home folders, which go home and come back daily; a stapler"
     - "Crayons"
-    - "A box no one can see into; five tokens per child (dry pasta, buttons)"
+    - "A box no one can see into, hand hole, cup glued inside to its bottom; pompoms"
     - "The class poster and the class tracker; no projector needed"
   parts:
     - steps:
@@ -83,7 +83,7 @@ teacher:
           keep: true
         - minutes: 7
           title: "We share, we count"
-          do: "Volunteers show a partner their trick. Poster goal, no number: “Five days: everyone tries their own trick.” Staple both sheets for the take-home folder. Each school morning: a closed hand in the box; whoever tried leaves a token and colors a box on their sheet. Write the total."
+          do: "Volunteers show a partner their trick. Poster goal, no number: “Five days: everyone tries their own trick.” Staple both sheets for the take-home folder. Each morning, one pompom each: into the box’s cup if they tried, beside it if not. Count the cup. At arrival, anyone may color in their square."
           ask:
             - "Day 5, with the totals: what helped you try your trick?"
           keep: true
@@ -138,7 +138,7 @@ pupil:
         lines: 1
       - id: suivi
         type: track
-        prompt: "Each school morning: did I try my trick? I color the box."
+        prompt: "Each school morning: did I try my trick? I color the square."
   b:
     title: "My attention, my trick"
     blocks:
@@ -170,7 +170,7 @@ pupil:
         lines: 2
       - id: suivi
         type: track
-        prompt: "Each school morning, color in the box if you have tried your trick since last time. Trying counts."
+        prompt: "Each school morning, color in the square if you have tried your trick since last time. Trying counts."
 poster:
   headline: "My attention, my trick"
   lines:
@@ -181,8 +181,8 @@ poster:
   claim: attention-one-thing
 tracker:
   title: "Our attention tricks"
-  unit: "tokens"
-  how: "Each school morning, at the door, everyone puts a closed hand in the box; whoever tried their trick leaves a token. Write the total. Trying counts."
+  unit: "pompoms"
+  how: "Each morning, at the door, one pompom each in the box: into the cup if they tried their trick; beside it, it is not a failure. Count the cup. Trying counts."
   days: 5
 family:
   title: "A trick for schoolwork time"
@@ -211,4 +211,4 @@ show:
   - title: "My trick"
     text: "I choose a trick and try it for five days, in class or at home. Trying counts."
   - title: "Our class count"
-    text: "Each school morning, everyone puts a closed hand in the box; whoever tried leaves a token."
+    text: "Each school morning, everyone gets a pompom and drops it in the box, hand closed: into the cup if they tried, beside it if not."

@@ -33,7 +33,7 @@ teacher:
     - "Fiche élève, une par élève : 6 à 8 ans ou 9 à 12 ans, selon le lecteur"
     - "Fiche famille, une par élève ; coupon facultatif, jamais réclamé"
     - "Le cahier de liaison, où l’on colle les deux fiches pliées ; colle, crayons"
-    - "Une boîte fermée, posée près de la porte, et cinq jetons par élève"
+    - "Boîte opaque près de la porte, trou pour la main, pot collé au fond ; pompons"
     - "L’affiche (trace écrite) et le tableau de suivi ; pas de vidéoprojecteur"
   parts:
     - steps:
@@ -77,13 +77,13 @@ teacher:
           keep: true
         - minutes: 8
           title: "On partage, on compte"
-          do: "Qui veut montre son choix au voisin. Sur l’affiche, sans nombre : « Cinq jours de classe, chacun essaie son moment dehors. » Collez les fiches pliées dans le cahier de liaison. Chaque jour de classe, après la dernière récré : main fermée dans la boîte ; qui a essayé laisse un jeton et colorie sa case. Notez le total."
+          do: "Qui veut montre son choix au voisin. Affiche, sans nombre : « Cinq jours de classe, chacun essaie son moment dehors. » Collez les fiches pliées dans le cahier de liaison. Après la dernière récré, un pompon à chacun : au pot s’il a essayé ; à côté, ce n’est pas raté. Comptez le pot. Assis, qui veut colorie sa case."
           ask:
             - "Qu’est-ce qui vous aidera à y penser ?"
-            - "Jour 5, devant les totaux : qu’est-ce qui vous a aidés ?"
+            - "Jour 5, devant les totaux : qu’est-ce qui a aidé ?"
           keep: true
   levels:
-    a: "6 à 8 ans (CP-CE1) : tout à voix haute ; au tableau, mot et dessin par idée. Qui ne sait pas écrire dicte tout bas. CP : deux fois 20 minutes (coupure à l’étape 4) ; collez vous-même ; gardez les jetons et donnez-en un à chacun à la porte."
+    a: "6 à 8 ans (CP-CE1) : tout à voix haute ; au tableau, mot et dessin par idée. Qui ne sait pas écrire dicte tout bas. CP : deux fois 20 minutes (coupure à l’étape 4) ; collez vous-même ; donnez un pompon à chacun à la porte."
     b: "9 à 12 ans (CE2-CM2) : phrases écrites aux étapes 2 et 3. Plusieurs niveaux : même déroulé, fiche selon le lecteur, binômes mêlés. Qui a fini dessine son moment dehors au dos ; un grand peut apprendre un jeu de cour à un petit."
   watchFor:
     - "Lunettes, « je suis myope », « il est myope parce que… » : il y a bien des raisons, ce n’est la faute de personne. On ne commente pas les yeux d’un autre."
@@ -172,8 +172,8 @@ poster:
   claim: daylight-eyes
 tracker:
   title: "Nos moments dehors"
-  unit: "moments dehors"
-  how: "Chaque jour de classe, après la dernière récré, chacun passe la main fermée dans la boîte ; qui a essayé y laisse un jeton. Notez le total. Essayer compte."
+  unit: "pompons"
+  how: "Chaque jour, après la dernière récré, un pompon à chacun, lâché dans la boîte : dans le pot s’il a essayé, à côté sinon. Comptez le pot. Essayer compte."
   days: 5
 family:
   title: "Une chose à faire dehors, votre enfant la propose"
@@ -199,4 +199,4 @@ show:
   - title: "Mon moment dehors"
     text: "Je choisis un moment dehors et je l’essaie pendant cinq jours de classe. Essayer compte."
   - title: "Notre compte de classe"
-    text: "Chaque jour de classe, après la dernière récré, chacun passe la main fermée dans la boîte ; qui a essayé y laisse un jeton."
+    text: "Chaque jour de classe, après la dernière récré, chacun reçoit un pompon et le lâche dans la boîte, main fermée : dans le pot s’il a essayé, à côté sinon."

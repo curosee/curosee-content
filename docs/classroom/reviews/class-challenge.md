@@ -43,6 +43,11 @@ Three rounds on the French file, one on the English. All were fixed.
 - Final: SOURCES, SAFETY and CLASSROOM read the French file as it is now: yes in each role.
 - English, SAFETY: a young child often alone was not sent to the protection box, and US teachers are mandated reporters (1 to fix). Fixed.
 - English, LANGUAGE: must-fix items among 18 findings ("colors" read as a noun, "made up" could mean invented, the box materials could not be built from the text). Fixed in round 2.
+- Count wording, after the checks above: the count in this kit already followed the standard's anonymous count. One word
+  changed, in French only: « jeton » became « pompon » in the steps and the tracker, the word the materials line already
+  used (the standard asks for one word). The English text is unchanged. SOURCES, SAFETY and CLASSROOM read the French
+  again, and LANGUAGE, SAFETY and SOURCES the English, with the five kits whose count was rewritten: yes on the text as
+  it is now.
 
 ## Open points
 
@@ -54,11 +59,11 @@ Three rounds on the French file, one on the English. All were fixed.
 
 | Check         | Verdict | Text             | By                                                              | Date       |
 | ------------- | ------- | ---------------- | --------------------------------------------------------------- | ---------- |
-| Writer        |         | 31e2b38187da3b64 | agent (writer)                                                  | 2026-12-14 |
-| Script        | pass    | 31e2b38187da3b64 | content:check                                                   | 2026-12-14 |
-| Sources       | pass    | 31e2b38187da3b64 | agent (source checker)                                          | 2026-12-14 |
-| Safety        | pass    | 31e2b38187da3b64 | agent (safety checker)                                          | 2026-12-14 |
-| Classroom     | pass    | 31e2b38187da3b64 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
+| Writer        |         | 6ce60196775248b5 | agent (writer)                                                  | 2026-12-14 |
+| Script        | pass    | 6ce60196775248b5 | content:check                                                   | 2026-12-14 |
+| Sources       | pass    | 6ce60196775248b5 | agent (source checker)                                          | 2026-12-14 |
+| Safety        | pass    | 6ce60196775248b5 | agent (safety checker)                                          | 2026-12-14 |
+| Classroom     | pass    | 6ce60196775248b5 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
 | Print         | pending |                  |                                                                 |            |
 | Translator en |         | 2d7e0f388594a8b6 | agent (translator)                                              | 2026-12-14 |
 | Language en   | pass    | 2d7e0f388594a8b6 | agent (language checker, a different model from the translator) | 2026-12-14 |
