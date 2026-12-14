@@ -294,8 +294,8 @@ claims:
       fr: "Dans les études, les programmes où les enfants choisissaient un petit objectif et le suivaient ont un peu mieux marché."
       en: "In studies, programmes where children picked a small goal and kept track of it worked a little better."
     teacherNote:
-      fr: "204 études (0 à 18 ans) : effet moyen 0,145 avec objectifs, suivi et retour, 0,001 sans. Effets petits, plus forts dans les petites études ; corrigé du biais de publication, l’effet global tombe presque à zéro. Temps d’écran surtout déclaré. Ne jamais promettre moins d’heures d’écran."
-      en: "204 studies (ages 0 to 18): average effect 0.145 with goals, tracking and feedback, 0.001 without. Small effects, larger in small studies; corrected for publication bias, the overall effect falls close to zero. Screen time was mostly self-reported. Never promise fewer screen hours."
+      fr: "204 études (0 à 18 ans) : effet moyen 0,145 avec le groupe « objectifs, retour et planification », 0,001 sans. Effets petits, plus forts dans les petites études ; corrigé du biais de publication, l’effet global tombe presque à zéro. Temps d’écran surtout déclaré. Ne jamais promettre moins d’heures d’écran."
+      en: "204 studies (ages 0 to 18): average effect 0.145 with the “Goals, Feedback and Planning” group of techniques, 0.001 without. Small effects, larger in small studies; corrected for publication bias, the overall effect falls close to zero. Screen time was mostly self-reported. Never promise fewer screen hours."
     sources:
       - title: "Identifying effective intervention strategies to reduce children’s screen time: a systematic review and meta-analysis (Jones et al., IJBNPA 2021)"
         url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8447784/"
@@ -312,7 +312,7 @@ claims:
       fr: "Pour ton âge, l’OMS et les experts français ne donnent pas de nombre d’heures d’écran par jour."
       en: "For your age, WHO and US children’s doctors give no set number of screen hours a day."
     teacherNote:
-      fr: "OMS 2020 : limiter les écrans de loisir, sans chiffre, faute de preuves dose-effet. Commission 2024 : « tout seuil serait nécessairement arbitraire ». AAP 2026 : aller au-delà des limites de temps. Le Canada ou l’Australie donnent un chiffre : ne jamais écrire « aucun organisme »."
+      fr: "OMS 2020 : limiter les écrans de loisir, sans chiffre, faute de preuves dose-effet. Commission 2024 : « tout seuil serait nécessairement arbitraire ». AAP 2026 : aller au-delà des limites de temps. Le Canada et l’Australie donnent un chiffre : ne jamais écrire « aucun organisme »."
       en: "WHO 2020: limit recreational screen time, with no number, for lack of dose-response evidence. France’s 2024 commission: any threshold would be arbitrary. AAP 2026: move beyond simple time limits. Canada and Australia do give a number, so never write that no body does."
     sources:
       - title: "2020 WHO guidelines on physical activity and sedentary behaviour for children and adolescents aged 5-17 years: summary of the evidence (Chaput et al., IJBNPA 2020)"
