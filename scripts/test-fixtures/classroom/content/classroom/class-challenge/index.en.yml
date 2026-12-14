@@ -1,0 +1,119 @@
+translationKey: class-challenge
+kind: challenge
+order: 7
+status: pilot
+draft: false
+minutes: 45
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "2d785337488440e8"
+icon: glyph-do
+title: Our class challenge
+bigIdea: Together, each day, we try something we enjoy that needs no screen.
+skill: Choose an activity, keep it up for several days and say what you learned.
+description: A seven or ten day class challenge for ages 6 to 12, with a starting lesson, one minute a day, a review and a family sheet with three choices.
+claims: [move-every-day]
+teacher:
+  goal: The class tries, each day, a screen-free activity that each pupil chose, then reviews it together.
+  parts:
+    - title: Before the challenge
+      steps:
+        - minutes: 10
+          title: What I like doing
+          do: Each pupil draws or writes three screen-free things they enjoy. Collect the ideas on the board.
+          keep: true
+        - minutes: 2
+          title: Movement break
+          do: Standing up, mime an activity from the list. The others guess.
+          move: true
+        - minutes: 15
+          title: My choice
+          do: Each pupil chooses one activity for the challenge and writes it on their sheet. Explain the class tracker.
+          keep: true
+    - title: Each day
+      steps:
+        - minutes: 2
+          title: The token
+          do: Pupils who did their activity the day before put a token in the box, without saying their name.
+        - minutes: 2
+          title: The total
+          do: One pupil counts the tokens and writes the class total on the tracker.
+        - minutes: 1
+          title: One idea
+          do: A volunteer says in one sentence what they did. Nobody has to speak.
+    - title: After the challenge
+      steps:
+        - minutes: 10
+          title: What we learned
+          do: Look at the class tracker together. Ask what was easy and what was hard.
+          ask:
+            - What did you discover during the challenge?
+          listenFor:
+            - A new activity, a moment with the family.
+          keep: true
+        - minutes: 2
+          title: Movement break
+          do: Stand in a circle. Each pupil shows their favourite activity with one gesture.
+          move: true
+        - minutes: 10
+          title: What next
+          do: Each pupil writes or draws the activity they want to keep.
+  levels:
+    a: Read the sheet aloud. Pupils draw their activity and colour one box a day.
+    b: Pupils write their choice and one sentence of review. They may change activity halfway.
+  watchFor:
+    - No ranking and no prizes. Count only the class total.
+    - A pupil who needs a screen to communicate or learn does not count that screen.
+pupil:
+  a:
+    title: My challenge
+    blocks:
+      - id: my-choice
+        type: draw
+        prompt: Draw the activity you choose.
+        size: l
+      - id: days
+        type: track
+        prompt: Colour a box each day you did your activity.
+  b:
+    title: My class challenge
+    blocks:
+      - id: my-choice
+        type: goal
+        prompt: My activity for the challenge
+        lines: 2
+      - id: fact
+        type: fact
+        claim: move-every-day
+      - id: days
+        type: track
+        prompt: Tick a box each day you did your activity.
+      - id: review
+        type: write
+        prompt: At the end of the challenge, write what you discovered.
+        lines: 3
+poster:
+  headline: Our class challenge
+  lines:
+    - Each day, something we enjoy.
+  writeIn: 4
+tracker:
+  title: Our class total
+  unit: tokens
+  how: Each morning, we count the tokens in the box and write the total for the day.
+  days: 10
+family:
+  title: The class challenge
+  message: Your child is taking part in a class challenge. Each day, they try a screen-free activity they chose.
+  together:
+    title: To do together
+    steps:
+      - Your child shows you the activity they chose.
+      - You do this activity together at least once.
+  choices:
+    - We do our child’s activity with them.
+    - We choose an activity for the family too.
+    - We follow the challenge from a distance and talk about it in the evening.
+  slip: We chose a way to follow the challenge.

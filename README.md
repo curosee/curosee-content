@@ -18,6 +18,7 @@ content/
   guidelines/                        # sources of truth (e.g. screen-time.yml) with citations
   activities/<id>/index.<locale>.md  # offline activity catalog (frontmatter only, see below)
   pocket-aids/                       # printable card sets
+  classroom/<key>/index.<locale>.yml # classroom kits for teachers (see below)
   taxonomies/categories.yml          # category key -> label per locale
   taxonomies/materials.yml           # activity materials: labels per locale + safety flags
   missing-locales.yml                # translations known to be missing (per collection and key)
@@ -124,8 +125,8 @@ The app (printables, TASK-038) reads these YAML files directly; there is no gene
 
 ```yaml
 translationKey: calm-limit-setter # == folder name
-code: P1                          # P = parent, S = self, H = supporter (persona); unique across sets
-persona: parent
+code: P1                          # P = parent, S = self, H = supporter, T = teacher (persona); unique across sets
+persona: parent                   # parent | self | supporter | teacher (movement breaks for a class)
 icon: glyph-phone-basket          # cover icon, a glyph/sticker name from the app's illustration set
 title: "Calm limits"              # ≤ 40 characters
 description: "…"                  # set cover text and page description, 120–160 characters (hard limit 160)
@@ -150,18 +151,36 @@ cards:                            # exactly 8 (one A4 or Letter sheet, 2 × 4)
 - After updating a translation to match a changed source, run `npm run pocket-aids:hash -- <key> <locale…>`;
   `content:check` warns while a translation's `sourceHash` is stale.
 
+### Classroom kits
+
+Print-and-go kits for teachers of pupils aged 6 to 12 (a session, a class challenge or a parents' meeting):
+`content/classroom/<key>/index.<locale>.yml`, one YAML file per language, French first. Other languages are added when
+written; kits are not listed in `missing-locales.yml`. Claims, the safeguarding box and the words to avoid are in
+`content/guidelines/classroom.yml`. Schema: `classroomKitSchema` and `classroomGuidelineSchema` in
+`scripts/lib/classroom.mjs` (JSON Schema copies: `schema/classroom.schema.json`, `schema/classroom-guideline.schema.json`).
+
+- Format, field by field, with an example: [docs/classroom/format.md](docs/classroom/format.md).
+- Rules for writers and checkers, roles, review records: [docs/classroom/standard.md](docs/classroom/standard.md).
+- `content:check` enforces the parts by kind, word budgets, claims, matching translations and a review record in
+  `docs/classroom/reviews/<key>.md`, with passing Sources and Safety rows for the current French text, for every kit
+  that is not a draft. It refuses invisible characters, and in what children and families read: hour and minute
+  figures, questions about hours, words to avoid, help-line and phone numbers.
+- After updating a translation to match the French file, run `npm run classroom:hash -- <key> <locale…>`.
+
 ## Commands
 
 ```bash
 npm ci
 npm run content:check     # schema, locales, links, images, media budget, forbidden residue (CI on every PR)
 npm test                  # tooling tests
-npm run schema:build      # regenerate schema/*.schema.json after editing scripts/lib/schema.mjs, crisis.mjs, pocket-aids.mjs or activities-schema.mjs
+npm run schema:build      # regenerate schema/*.schema.json after editing scripts/lib/schema.mjs, crisis.mjs, pocket-aids.mjs, classroom.mjs or activities-schema.mjs
 npm run help:build        # rewrite the "help lines by country" section of content/pages/help/ from crisis-resources.yml
 npm run activities:build  # regenerate data/activities.json after editing content/activities or materials.yml
 npm run content:hash -- <key>   # print the sourceHash for translations and the Text for review records
 npm run activities:hash   # print (or --write) translation sourceHash values for activities
 npm run pocket-aids:hash -- <set> [locale…]   # record the source hash in up-to-date pocket-aid translations
+npm run classroom:hash -- <kit> [locale…]     # record the French hash in up-to-date kit translations; print record hashes
+npm run classroom:doc                         # rewrite the field tables of docs/classroom/format.md from the schemas
 ```
 
 `content:check` errors on: schema violations, missing locale files not listed in `missing-locales.yml`, broken internal

@@ -19,9 +19,9 @@ export const CARD_TITLE_MAX = 30;
 export const CARD_FRONT_MAX = 120;
 export const CARD_BACK_MAX = 120;
 
-/** Who holds the card. The code prefix follows it (P1 parent, S1 self, H1 supporter). */
-export const PERSONAS = /** @type {const} */ (['parent', 'self', 'supporter']);
-const PERSONA_PREFIX = { parent: 'P', self: 'S', supporter: 'H' };
+/** Who holds the card. The code prefix follows it (P1 parent, S1 self, H1 supporter, T1 teacher). */
+export const PERSONAS = /** @type {const} */ (['parent', 'self', 'supporter', 'teacher']);
+const PERSONA_PREFIX = { parent: 'P', self: 'S', supporter: 'H', teacher: 'T' };
 
 /**
  * Age of the person the card is about: the child (parent sets), the holder (self sets) or the loved one (supporter
@@ -62,8 +62,8 @@ export const ICON_KEYS = /** @type {const} */ ([
   'sticker-sun',
 ]);
 
-/** One line of plain text: printed as is, so no line breaks, Markdown, HTML or links. */
-const line = (max) =>
+/** One line of plain text: printed as is, so no line breaks, Markdown, HTML or links. Also used by classroom kits. */
+export const plainLine = (max) =>
   z
     .string()
     .min(1)
@@ -76,24 +76,24 @@ export const pocketCardSchema = z
   .object({
     id: z
       .string()
-      .regex(/^[psh]\d-\d{2}$/, 'must be <set code>-<number>, for example p1-01')
+      .regex(/^[psht]\d-\d{2}$/, 'must be <set code>-<number>, for example p1-01')
       .describe('Stable id: set code in lower case, then the card number (01 to 08)'),
     icon: z.enum(ICON_KEYS).describe("Asset name in the app's illustration set"),
     ageBands: z.array(z.enum(CARD_AGE_BANDS)).min(1).describe('Ages the card suits'),
-    title: line(CARD_TITLE_MAX).describe('1 to 4 words'),
-    front: line(CARD_FRONT_MAX).describe('What to say or notice'),
-    back: line(CARD_BACK_MAX).describe('One concrete action'),
+    title: plainLine(CARD_TITLE_MAX).describe('1 to 4 words'),
+    front: plainLine(CARD_FRONT_MAX).describe('What to say or notice'),
+    back: plainLine(CARD_BACK_MAX).describe('One concrete action'),
   })
   .strict();
 
 export const pocketAidSetSchema = z
   .object({
     translationKey: z.string().regex(KEY_RE, 'must be ASCII kebab-case (a-z, 0-9, -)'),
-    code: z.string().regex(/^[PSH]\d$/, 'must be a set code such as P1, S3 or H1'),
+    code: z.string().regex(/^[PSHT]\d$/, 'must be a set code such as P1, S3, H1 or T1'),
     persona: z.enum(PERSONAS),
     icon: z.enum(ICON_KEYS).describe('Cover icon'),
-    title: line(40),
-    description: line(160).min(50).describe('Cover text of the set, also used as the page description (120 to 160 characters)'),
+    title: plainLine(40),
+    description: plainLine(160).min(50).describe('Cover text of the set, also used as the page description (120 to 160 characters)'),
     updated: z.string().regex(DATE_RE, 'must be a date YYYY-MM-DD'),
     sourceLocale: z.enum(LOCALES),
     translation: translationSchema,
@@ -118,10 +118,10 @@ const AVOID =
   /addict|\baccro\b|adicci|adict[oa]|إدمان|مدمن|اعتیاد|zombie|dopamin|\blazy\b|bad (?:parent|mother|father)|mauvaise? (?:parent|mère|père)|paresseu|perezos/i;
 
 /** Directional formatting characters: the app sets `dir`, so copy must not carry its own marks. */
-const BIDI_MARKS = /[‎‏؜‪-‮⁦-⁩]/;
+export const BIDI_MARKS = /[‎‏؜‪-‮⁦-⁩]/;
 
 /** Script and typography rules per locale: [pattern that must not appear, message]. */
-const LOCALE_RULES = {
+export const LOCALE_RULES = {
   en: [[/["']/, 'use typographic quotes (’ “ ”)']],
   fr: [
     [/["']/, 'use typographic quotes (’ « »)'],

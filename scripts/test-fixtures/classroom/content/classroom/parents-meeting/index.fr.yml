@@ -1,0 +1,49 @@
+translationKey: parents-meeting
+kind: meeting
+order: 8
+status: pilot
+draft: false
+minutes: 30
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: source
+icon: glyph-talk
+title: Réunion de parents
+bigIdea: L’école et les familles parlent des écrans sans juger et choisissent une chose à essayer.
+skill: Présenter ce que la classe fait et proposer une activité simple à la maison.
+description: Le déroulé d’une réunion de parents de 30 minutes sur les écrans et le sommeil, avec une fiche à remettre aux familles et une activité à faire ensemble.
+claims: [screens-in-bedroom]
+teacher:
+  goal: Les familles savent ce que la classe fait et repartent avec une activité simple à faire avec leur enfant.
+  parts:
+    - title: Le déroulé
+      steps:
+        - minutes: 5
+          title: Accueil
+          do: Présentez le projet de la classe en trois phrases. Dites que personne n’aura à parler de ses propres habitudes.
+          keep: true
+        - minutes: 10
+          title: Ce que font les élèves
+          do: Montrez une fiche élève et le suivi de la classe. Expliquez que l’on compte seulement le total de la classe.
+        - minutes: 10
+          title: Une chose à essayer
+          do: Présentez la fiche famille. Les parents choisissent, s’ils le veulent, une activité à faire avec leur enfant.
+          keep: true
+        - minutes: 5
+          title: Questions
+          do: Répondez aux questions. Pour une question sur un enfant en particulier, proposez un rendez-vous à part.
+  levels:
+    a: Avec des parents d’enfants de 6 à 8 ans, montrez la fiche élève de niveau a et l’activité de la fiche famille.
+    b: Avec des parents d’enfants de 9 à 12 ans, montrez la fiche de niveau b et expliquez que l’enfant choisit son objectif.
+  watchFor:
+    - Un parent qui confie une inquiétude pour son enfant. Proposez un rendez-vous et suivez la procédure de l’école.
+family:
+  title: Les écrans et le sommeil à la maison
+  message: En classe, votre enfant parle du sommeil et des écrans. Voici une activité simple à faire ensemble, si vous le souhaitez.
+  claim: screens-in-bedroom
+  together:
+    title: À faire ensemble
+    steps:
+      - Votre enfant vous raconte ce qu’il ou elle a appris en classe.
+      - Vous cherchez ensemble un endroit où les écrans passent la nuit.

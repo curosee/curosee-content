@@ -1,0 +1,118 @@
+translationKey: class-challenge
+kind: challenge
+order: 7
+status: pilot
+draft: false
+minutes: 45
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: source
+icon: glyph-do
+title: Notre défi de classe
+bigIdea: Ensemble, nous essayons chaque jour une activité qui nous plaît, sans écran.
+skill: Choisir une activité, la tenir plusieurs jours et dire ce que l’on a appris.
+description: Un défi de classe de sept ou dix jours pour le CP au CM2, avec une séance de départ, une minute par jour, un bilan et une fiche famille à trois choix.
+claims: [move-every-day]
+teacher:
+  goal: La classe essaie chaque jour une activité sans écran choisie par chacun, puis fait le bilan ensemble.
+  parts:
+    - title: Avant le défi
+      steps:
+        - minutes: 10
+          title: Ce que j’aime faire
+          do: Chaque élève dessine ou écrit trois activités sans écran qu’il aime. Mettez les idées en commun au tableau.
+          keep: true
+        - minutes: 2
+          title: Pause mouvement
+          do: Debout, on mime une activité de la liste. Les autres devinent.
+          move: true
+        - minutes: 15
+          title: Mon choix
+          do: Chaque élève choisit une activité pour le défi et l’écrit sur sa fiche. Expliquez le suivi de la classe.
+          keep: true
+    - title: Chaque jour
+      steps:
+        - minutes: 2
+          title: Le jeton
+          do: Les élèves qui ont fait leur activité la veille mettent un jeton dans la boîte, sans dire leur nom.
+        - minutes: 2
+          title: Le total
+          do: Un élève compte les jetons et écrit le total de la classe sur le suivi.
+        - minutes: 1
+          title: Une idée
+          do: Un volontaire raconte en une phrase ce qu’il a fait. Personne n’est obligé de parler.
+    - title: Après le défi
+      steps:
+        - minutes: 10
+          title: Ce que nous avons appris
+          do: Regardez ensemble le suivi de la classe. Demandez ce qui a été facile et ce qui a été difficile.
+          ask:
+            - Qu’as-tu découvert pendant le défi ?
+          listenFor:
+            - Une activité nouvelle, un moment avec la famille.
+          keep: true
+        - minutes: 2
+          title: Pause mouvement
+          do: On fait une ronde et chacun montre son activité préférée par un geste.
+          move: true
+        - minutes: 10
+          title: Et maintenant
+          do: Chaque élève écrit ou dessine l’activité qu’il veut garder.
+  levels:
+    a: Lisez la fiche à voix haute. Les élèves dessinent leur activité et colorient une case par jour.
+    b: Les élèves écrivent leur choix et une phrase de bilan. Ils peuvent changer d’activité au milieu du défi.
+  watchFor:
+    - Pas de classement ni de récompense. On compte seulement le total de la classe.
+    - Un élève qui a besoin d’un écran pour communiquer ou apprendre ne compte pas cet écran.
+pupil:
+  a:
+    title: Mon défi
+    blocks:
+      - id: my-choice
+        type: draw
+        prompt: Dessine l’activité que tu choisis.
+        size: l
+      - id: days
+        type: track
+        prompt: Colorie une case chaque jour où tu as fait ton activité.
+  b:
+    title: Mon défi de classe
+    blocks:
+      - id: my-choice
+        type: goal
+        prompt: Mon activité pour le défi
+        lines: 2
+      - id: fact
+        type: fact
+        claim: move-every-day
+      - id: days
+        type: track
+        prompt: Coche une case chaque jour où tu as fait ton activité.
+      - id: review
+        type: write
+        prompt: À la fin du défi, écris ce que tu as découvert.
+        lines: 3
+poster:
+  headline: Notre défi de classe
+  lines:
+    - Chaque jour, une activité qui nous plaît.
+  writeIn: 4
+tracker:
+  title: Le total de notre classe
+  unit: jetons
+  how: Chaque matin, on compte les jetons de la boîte et on écrit le total du jour.
+  days: 10
+family:
+  title: Le défi de la classe
+  message: Votre enfant participe à un défi de classe. Chaque jour, il ou elle essaie une activité sans écran qu’il ou elle a choisie.
+  together:
+    title: À faire ensemble
+    steps:
+      - Votre enfant vous présente l’activité choisie.
+      - Vous faites cette activité ensemble au moins une fois.
+  choices:
+    - Nous faisons l’activité de notre enfant avec lui ou avec elle.
+    - Nous choisissons aussi une activité pour la famille.
+    - Nous suivons le défi de loin et nous en parlons le soir.
+  slip: Nous avons choisi une façon de suivre le défi.

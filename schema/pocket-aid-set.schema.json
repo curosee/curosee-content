@@ -10,14 +10,15 @@
     },
     "code": {
       "type": "string",
-      "pattern": "^[PSH]\\d$"
+      "pattern": "^[PSHT]\\d$"
     },
     "persona": {
       "type": "string",
       "enum": [
         "parent",
         "self",
-        "supporter"
+        "supporter",
+        "teacher"
       ]
     },
     "icon": {
@@ -141,7 +142,7 @@
         "properties": {
           "id": {
             "type": "string",
-            "pattern": "^[psh]\\d-\\d{2}$",
+            "pattern": "^[psht]\\d-\\d{2}$",
             "description": "Stable id: set code in lower case, then the card number (01 to 08)"
           },
           "icon": {
