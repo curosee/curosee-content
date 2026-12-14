@@ -65,6 +65,17 @@ Two rounds and a final read on the French file; two rounds and a final read on t
   often alone" (the child who looks after little ones is in line 2), and "something seen" without "online", which is
   wider. SOURCES, SAFETY and CLASSROOM on the French, and LANGUAGE, SAFETY and SOURCES on the English: yes on the text
   as it is now.
+- Third correction from the translations, after the checks above: translators into Arabic, Persian and Spanish listed
+  what they found wrong or unclear in the French of this kit, and a language checker and a safety checker in each
+  language ruled on every finding. Only findings that a checker upheld, and that no safety checker refused, were
+  applied, to the French and to the English where it had the same fault. Here: the title no longer promises rules for
+  home (« Nos règles, à l’école »); the token is for having tried to look after one's sentence; `watchFor[3]` has the
+  series' fear line, without a place; "each family decides" stands beside the expert fact that goes home; a reason for
+  an objection is optional; « Que changer ? » has its object; `why[2]` names the group of studies as the claim note
+  does. After the confirmations the classroom checker replaced a bare « encadré » at the end of `watchFor[3]` (French).
+  SOURCES, SAFETY and CLASSROOM on the French, and LANGUAGE, SAFETY and SOURCES on the English: yes on the text as it is
+  now. From the same round, for every kit: emptying the box after each count and the rule for a latecomer are now in the
+  standard ("Privacy"); the five session kits were not changed.
 
 ## Open points
 
@@ -77,13 +88,13 @@ Two rounds and a final read on the French file; two rounds and a final read on t
 
 | Check         | Verdict | Text             | By                                                              | Date       |
 | ------------- | ------- | ---------------- | --------------------------------------------------------------- | ---------- |
-| Writer        |         | 84dbbceecfb2080c | agent (writer)                                                  | 2026-12-14 |
-| Script        | pass    | 84dbbceecfb2080c | content:check                                                   | 2026-12-14 |
-| Sources       | pass    | 84dbbceecfb2080c | agent (source checker)                                          | 2026-12-14 |
-| Safety        | pass    | 84dbbceecfb2080c | agent (safety checker)                                          | 2026-12-14 |
-| Classroom     | pass    | 84dbbceecfb2080c | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
+| Writer        |         | a460fb0046bc3fe5 | agent (writer)                                                  | 2026-12-14 |
+| Script        | pass    | a460fb0046bc3fe5 | content:check                                                   | 2026-12-14 |
+| Sources       | pass    | a460fb0046bc3fe5 | agent (source checker)                                          | 2026-12-14 |
+| Safety        | pass    | a460fb0046bc3fe5 | agent (safety checker)                                          | 2026-12-14 |
+| Classroom     | pass    | a460fb0046bc3fe5 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
 | Print         | pending |                  |                                                                 |            |
-| Translator en |         | 412c9f940eecf472 | agent (translator)                                              | 2026-12-14 |
-| Language en   | pass    | 412c9f940eecf472 | agent (language checker, a different model from the translator) | 2026-12-14 |
-| Sources en    | pass    | 412c9f940eecf472 | agent (source checker, English file)                            | 2026-12-14 |
-| Safety en     | pass    | 412c9f940eecf472 | agent (safety checker, English file)                            | 2026-12-14 |
+| Translator en |         | 240bebb47df5faca | agent (translator)                                              | 2026-12-14 |
+| Language en   | pass    | 240bebb47df5faca | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Sources en    | pass    | 240bebb47df5faca | agent (source checker, English file)                            | 2026-12-14 |
+| Safety en     | pass    | 240bebb47df5faca | agent (safety checker, English file)                            | 2026-12-14 |

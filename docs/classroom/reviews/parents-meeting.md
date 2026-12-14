@@ -50,6 +50,19 @@ Two rounds and a final read on the French file, two rounds on the English. All w
   group of studies « objectifs, retour et planification », as the claim note and the English do. Required by SOURCES.
   SOURCES, SAFETY and CLASSROOM on the French, and LANGUAGE, SAFETY and SOURCES on the English: yes on the text as it is
   now.
+- Third correction from the translations, after the checks above: translators into Arabic, Persian and Spanish listed
+  what they found wrong or unclear in the French of this kit, and a language checker and a safety checker in each
+  language ruled on every finding. Only findings that a checker upheld, and that no safety checker refused, were
+  applied, to the French and to the English where it had the same fault. Here: `watchFor[3]` is now a line for an adult
+  who discloses violence at home, toward a child or toward the parent, or a worrying adult online; "each family decides
+  its rules" is said beside the claim read aloud in step 5; the teacher gives no age for social media and parents check
+  the rule where they live; `levels.a` says "look at the sheet together"; the two texts are named without counting
+  sentences; pair talk is "preferably with someone from another family", never a condition; `watchFor[0]` has the age
+  its claim states. Not settled, for a person: the shared safeguarding box is written about a child's disclosure, and
+  three safety checkers ask that it gain one sentence for an adult who discloses, before a parents' meeting is held.
+  SOURCES, SAFETY and CLASSROOM on the French, and LANGUAGE, SAFETY and SOURCES on the English: yes on the text as it is
+  now. From the same round, for every kit: emptying the box after each count and the rule for a latecomer are now in the
+  standard ("Privacy"); the five session kits were not changed.
 
 ## Open points
 
@@ -63,13 +76,13 @@ Two rounds and a final read on the French file, two rounds on the English. All w
 
 | Check         | Verdict | Text             | By                                                                                 | Date       |
 | ------------- | ------- | ---------------- | ---------------------------------------------------------------------------------- | ---------- |
-| Writer        |         | 0fc94eef5b35130e | agent (writer)                                                                     | 2026-12-14 |
-| Script        | pass    | 0fc94eef5b35130e | content:check                                                                      | 2026-12-14 |
-| Sources       | pass    | 0fc94eef5b35130e | agent (source checker)                                                             | 2026-12-14 |
-| Safety        | pass    | 0fc94eef5b35130e | agent (safety checker)                                                             | 2026-12-14 |
-| Classroom     | pass    | 0fc94eef5b35130e | agent (classroom checker, as the teacher running the meeting and as the principal) | 2026-12-14 |
+| Writer        |         | 097465a7a79e7b60 | agent (writer)                                                                     | 2026-12-14 |
+| Script        | pass    | 097465a7a79e7b60 | content:check                                                                      | 2026-12-14 |
+| Sources       | pass    | 097465a7a79e7b60 | agent (source checker)                                                             | 2026-12-14 |
+| Safety        | pass    | 097465a7a79e7b60 | agent (safety checker)                                                             | 2026-12-14 |
+| Classroom     | pass    | 097465a7a79e7b60 | agent (classroom checker, as the teacher running the meeting and as the principal) | 2026-12-14 |
 | Print         | pending |                  |                                                                                    |            |
-| Translator en |         | 189f68502f47fe36 | agent (translator)                                                                 | 2026-12-14 |
-| Language en   | pass    | 189f68502f47fe36 | agent (language checker, a different model from the translator)                    | 2026-12-14 |
-| Sources en    | pass    | 189f68502f47fe36 | agent (source checker, English file)                                               | 2026-12-14 |
-| Safety en     | pass    | 189f68502f47fe36 | agent (safety checker, English file)                                               | 2026-12-14 |
+| Translator en |         | fe33468580159f52 | agent (translator)                                                                 | 2026-12-14 |
+| Language en   | pass    | fe33468580159f52 | agent (language checker, a different model from the translator)                    | 2026-12-14 |
+| Sources en    | pass    | fe33468580159f52 | agent (source checker, English file)                                               | 2026-12-14 |
+| Safety en     | pass    | fe33468580159f52 | agent (safety checker, English file)                                               | 2026-12-14 |

@@ -8,7 +8,7 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "a72bbbcc3fe123e8"
+  sourceHash: "88875110d38e7c6f"
 icon: glyph-board-game
 title: "Ten days to try other things"
 bigIdea: "In our free time, we can try things other than screens, then keep what we like."
@@ -97,7 +97,7 @@ teacher:
           do: "A different volunteer each day shares an idea for tonight; added to the large sheet, it joins everyone’s list. If no one volunteers, suggest one."
           ask:
             - "How can you do it alone? And with others?"
-            - "On day 5, ask instead, with the totals: what helps you remember?"
+            - "On day 5, instead of the idea of the day, with the totals, without trying to find out who: what helps you remember?"
           listenFor:
             - "A fort: alone, with a chair; with others, with blankets."
         - minutes: 2
@@ -108,12 +108,12 @@ teacher:
       steps:
         - minutes: 5
           title: "Our totals"
-          do: "After day 10 (or day 7, for a shorter challenge), point to the class tracker. Look at the totals together, without trying to find out who. Remind them that everyone took part with their list."
+          do: "After day 10 (or day 7, for a shorter challenge), point to the class tracker. Look at the totals together, without trying to find out who or comparing with another class. Remind them that everyone took part with their list."
           ask:
             - "What do you notice about our totals?"
             - "What helped the class remember?"
           listenFor:
-            - "Fewer on Mondays; more after a good idea of the day."
+            - "Fewer after the weekend; it goes up and down."
             - "The box, the idea of the day, the sheet in the folder."
         - minutes: 10
           title: "What I keep"
@@ -134,10 +134,10 @@ teacher:
           ask:
             - "What do we want to keep, all together?"
           listenFor:
-            - "The idea of the day on Mondays, reading after lunch, the list on the wall."
+            - "The idea of the day after the weekend, reading after lunch, the list on the wall."
         - minutes: 5
           title: "Four weeks later"
-          do: "Write the date four school weeks after the last day in your planner and on the poster. That morning, same box: pompom into the cup if “yesterday I did the thing I kept”. Write the total under the last square, then ask the question."
+          do: "Write the date four school weeks after the last day in your planner and on the poster. That morning, same box, one pompom each: into the cup if “yesterday I did the thing I kept”, beside it if not. Write the total under the last square, then ask the question."
           ask:
             - "What helps an idea last?"
           listenFor:
@@ -148,8 +148,8 @@ teacher:
   watchFor:
     - "A child mentions their family’s choice, hours or rules? Thank them, no comment. A shelter, two homes, alone in the evening: ask nothing; their list is enough."
     - "For some, a screen is the calm time: the challenge adds ideas, it takes no screen away. A pompom beside the cup still means taking part; no one has to pretend."
-    - "After a weekend or a day off, “yesterday” means the day before, even with no school; you do not go back to earlier days."
-    - "Fear at home, something seen, often alone and worried, or a very young child often alone or looking after little ones? Take them aside, safeguarding box."
+    - "After a day off, “yesterday” means the day before, even with no school; earlier days are not made up. Arrived after the count? No pompom that day, not a word."
+    - "Fear of someone or being left unattended, something seen (stop gently, thank), if very young: often alone or looking after little ones. Aside, safeguarding box."
   why:
     - text: "A 2021 meta-analysis of 204 studies (ages 0 to 18): average effect 0.145 with the “Goals, Feedback and Planning” group of techniques, 0.001 without. The effects are small; corrected for publication bias, the overall effect falls close to zero. So this challenge promises no drop in screen time."
       claim: goal-and-tracking
@@ -240,7 +240,7 @@ poster:
 tracker:
   title: "Our ideas, day by day"
   unit: "pompoms"
-  how: "Each school morning, everyone drops a pompom in the box with a closed hand: into the cup if they did one thing from their list yesterday. Write the cup’s total."
+  how: "Each school morning, one pompom each in the box: into the cup if they did one thing from their list yesterday, beside it if not. Count the cup, empty the box."
   days: 10
 family:
   title: "Ten days to try other things, your way"

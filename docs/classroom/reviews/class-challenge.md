@@ -64,6 +64,21 @@ Three rounds on the French file, one on the English. All were fixed.
   group of studies « objectifs, retour et planification », as the claim note and the English do. Required by SOURCES.
   SOURCES, SAFETY and CLASSROOM on the French, and LANGUAGE, SAFETY and SOURCES on the English: yes on the text as it is
   now.
+- Third correction from the translations, after the checks above: translators into Arabic, Persian and Spanish listed
+  what they found wrong or unclear in the French of this kit, and a language checker and a safety checker in each
+  language ruled on every finding. Only findings that a checker upheld, and that no safety checker refused, were
+  applied, to the French and to the English where it had the same fault. Here: the box is emptied after each morning's
+  count (step and tracker), so that totals do not only rise; day 5 replaces the idea of the day and the teacher leads
+  the movement break; the count four weeks later gives a token to every pupil and says that beside the cup is fine; a
+  pupil who arrives after the count drops nothing that day and nothing is said; the line that sends a child to the
+  safeguarding box has the series' fear line (no place) and "stop gently, thank" again; no expected answer names a
+  weekday or ties a total to one child's idea; the totals are never compared with another class. After the
+  confirmations, three checkers each replaced the end of that line (a bare « encadré » could be read as "supervised"; «
+  à part, l’encadré » as "except the box"; in English "very young and often alone or looking after little ones" could
+  send every older sibling), and their exact texts were applied. SOURCES, SAFETY and CLASSROOM on the French, and
+  LANGUAGE, SAFETY and SOURCES on the English: yes on the text as it is now. From the same round, for every kit:
+  emptying the box after each count and the rule for a latecomer are now in the standard ("Privacy"); the five session
+  kits were not changed.
 
 ## Open points
 
@@ -75,13 +90,13 @@ Three rounds on the French file, one on the English. All were fixed.
 
 | Check         | Verdict | Text             | By                                                              | Date       |
 | ------------- | ------- | ---------------- | --------------------------------------------------------------- | ---------- |
-| Writer        |         | a72bbbcc3fe123e8 | agent (writer)                                                  | 2026-12-14 |
-| Script        | pass    | a72bbbcc3fe123e8 | content:check                                                   | 2026-12-14 |
-| Sources       | pass    | a72bbbcc3fe123e8 | agent (source checker)                                          | 2026-12-14 |
-| Safety        | pass    | a72bbbcc3fe123e8 | agent (safety checker)                                          | 2026-12-14 |
-| Classroom     | pass    | a72bbbcc3fe123e8 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
+| Writer        |         | 88875110d38e7c6f | agent (writer)                                                  | 2026-12-14 |
+| Script        | pass    | 88875110d38e7c6f | content:check                                                   | 2026-12-14 |
+| Sources       | pass    | 88875110d38e7c6f | agent (source checker)                                          | 2026-12-14 |
+| Safety        | pass    | 88875110d38e7c6f | agent (safety checker)                                          | 2026-12-14 |
+| Classroom     | pass    | 88875110d38e7c6f | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
 | Print         | pending |                  |                                                                 |            |
-| Translator en |         | 25e5ffb4f2775dad | agent (translator)                                              | 2026-12-14 |
-| Language en   | pass    | 25e5ffb4f2775dad | agent (language checker, a different model from the translator) | 2026-12-14 |
-| Sources en    | pass    | 25e5ffb4f2775dad | agent (source checker, English file)                            | 2026-12-14 |
-| Safety en     | pass    | 25e5ffb4f2775dad | agent (safety checker, English file)                            | 2026-12-14 |
+| Translator en |         | fae57403a5d21773 | agent (translator)                                              | 2026-12-14 |
+| Language en   | pass    | fae57403a5d21773 | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Sources en    | pass    | fae57403a5d21773 | agent (source checker, English file)                            | 2026-12-14 |
+| Safety en     | pass    | fae57403a5d21773 | agent (safety checker, English file)                            | 2026-12-14 |
