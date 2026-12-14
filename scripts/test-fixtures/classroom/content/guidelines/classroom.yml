@@ -52,8 +52,8 @@ safeguarding:
     - Do not question them and do not promise to keep it secret.
     - Tell your school’s designated person the same day and follow the school’s procedure.
 avoid:
-  fr: [addict, accro, détox, detox, dépendance, dépendant, drogue, zombie]
-  en: [addict, detox, hooked, zombie, junkie]
+  fr: ['addict*', accro, détox, detox, dépendance, dépendant, drogue, zombie]
+  en: ['addict*', detox, hooked, zombie, junkie]
 links:
   fr:
     - name: La main à la pâte

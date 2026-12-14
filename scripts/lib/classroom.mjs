@@ -1,15 +1,15 @@
 // Classroom kits for primary teachers (ages 6 to 12): content/classroom/<key>/index.<locale>.yml, checked against the
 // claims list content/guidelines/classroom.yml. Field reference: docs/classroom/format.md. Rules for writers and
 // checkers: docs/classroom/standard.md. Run by content:check.
-import { existsSync } from 'node:fs';
+import { existsSync, statSync } from 'node:fs';
 import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import yaml from 'js-yaml';
 import { z } from 'zod';
-import { DATE_RE, HTTPS_URL_RE, KEY_RE, LOCALES } from './config.mjs';
+import { ASSET_PAGES, DATE_RE, HTTPS_URL_RE, KEY_RE, LOCALES } from './config.mjs';
 import { bodyHash } from './hash.mjs';
 import { FORBIDDEN_PATTERNS, SUSPICIOUS_PATTERNS, findPatterns } from './patterns.mjs';
-import { BIDI_MARKS, ICON_KEYS, LOCALE_RULES, plainLine as line } from './pocket-aids.mjs';
+import { ICON_KEYS, LOCALE_RULES, plainLine as line } from './pocket-aids.mjs';
 
 export const CLASSROOM_COLLECTION = 'classroom';
 export const CLASSROOM_GUIDELINE = 'content/guidelines/classroom.yml';
@@ -26,6 +26,12 @@ export const TRACKER_DAYS = [5, 7, 10];
 export const PUPIL_WORDS = { a: 70, b: 200 };
 /** Words of a session's teacher steps: what fits on one teacher page. */
 export const SESSION_STEP_WORDS = 330;
+
+/**
+ * Printables a family sheet may name in `family.related`: the /print/<slug> and /printables/<slug> pages of ASSET_PAGES
+ * (scripts/lib/config.mjs). A new printable is added there first.
+ */
+export const PRINTABLE_SLUGS = [...new Set(ASSET_PAGES.filter((p) => /^\/print(?:ables)?\//.test(p)).map((p) => /** @type {string} */ (p.split('/').at(-1))))];
 
 /** Teacher parts, pupil sheets and other parts by kind (design §1, "Parts by kind"). */
 export const PARTS_BY_KIND = {
@@ -72,6 +78,8 @@ const step = z
     minutes: int(1, 60),
     title: line(50),
     do: line(320),
+    read: z.array(key).max(2).optional().describe('Claim ids whose statement the teacher reads aloud, word for word (not counted in the teacher words)'),
+    board: line(120).optional().describe('What the teacher writes on the board (pupils read it)'),
     ask: z.array(line(120)).max(3).optional(),
     listenFor: z.array(line(120)).max(3).optional(),
     keep: z.boolean().optional().describe('This step must not be dropped'),
@@ -84,7 +92,7 @@ const part = z.object({ title: line(50).optional().describe('Needed when there i
 const kitObject = z
   .object({
     translationKey: key,
-    kind: z.enum(KINDS),
+    kind: z.enum(KINDS).describe('Decides the parts (Kinds and parts); same in every language'),
     order: int(0, 999),
     status: z.enum(KIT_STATUSES).describe('pilot and published are both public; pilot prints "trial version"'),
     draft: z.boolean().optional().describe('true in the French file hides the kit in every language; in another file, that language only'),
@@ -125,7 +133,7 @@ const kitObject = z
       .strict(),
     pupil: z.object({ a: pupilLevel, b: pupilLevel }).strict().optional().describe('a: ages 6 to 8, b: ages 9 to 12'),
     poster: z
-      .object({ headline: line(80), lines: z.array(line(120)).max(3).optional(), writeIn: int(0, 6).optional(), claim: key.optional() })
+      .object({ headline: line(80), lines: z.array(line(120)).max(3).optional(), writeIn: int(0, 6).optional().describe('Blank lines for the class goal'), claim: key.optional() })
       .strict()
       .optional(),
     tracker: z
@@ -133,7 +141,7 @@ const kitObject = z
         title: line(50),
         unit: line(40),
         how: line(160),
-        days: int(5, 10).refine((d) => TRACKER_DAYS.includes(d), 'must be 5, 7 or 10'),
+        days: int(5, 10).refine((d) => TRACKER_DAYS.includes(d), 'must be 5, 7 or 10').describe('5, 7 or 10; 10 for a challenge'),
       })
       .strict()
       .optional()
@@ -144,13 +152,13 @@ const kitObject = z
         message: line(240),
         claim: key.optional(),
         together: z.object({ title: line(60), steps: z.array(line(160)).min(2).max(4) }).strict(),
-        choices: z.array(line(120)).min(2).max(3).optional(),
+        choices: z.array(line(120)).min(2).max(3).optional().describe('Challenge only: the family options'),
         slip: line(160).optional().describe('Return-slip sentence; never asks for hours, devices or rules'),
-        related: key.optional().describe('Slug of a library printable'),
+        related: key.optional().describe('Slug of a printable: a /print/ or /printables/ page in ASSET_PAGES (scripts/lib/config.mjs)'),
       })
       .strict(),
     show: z
-      .array(z.object({ title: line(60), text: line(240) }).strict())
+      .array(z.object({ title: line(60), text: line(240), claim: key.optional() }).strict())
       .max(8)
       .optional(),
   })
@@ -180,6 +188,9 @@ export const classroomKitSchema = kitObject
     if (kit.kind === 'challenge') {
       if (kit.tracker && kit.tracker.days !== 10) add(['tracker', 'days'], 'a challenge tracker has 10 days (the sheet says where to stop for a one-week challenge)');
       if (!kit.family.choices) add(['family', 'choices'], 'a challenge family sheet has 2 or 3 choices (the family options)');
+    } else if (kit.family.choices) add(['family', 'choices'], 'only a challenge family sheet has choices');
+    if (kit.family.related && !PRINTABLE_SLUGS.includes(kit.family.related)) {
+      add(['family', 'related'], `"${kit.family.related}" is not a known printable (a /print/ or /printables/ page in ASSET_PAGES, scripts/lib/config.mjs)`);
     }
     if (kit.claims && new Set(kit.claims).size !== kit.claims.length) add(['claims'], 'a claim is listed twice');
     for (const level of /** @type {const} */ (['a', 'b'])) {
@@ -197,7 +208,8 @@ export const classroomKitSchema = kitObject
   .describe(
     'content/classroom/<key>/index.<locale>.yml. Parts by kind: session = 1 teacher part, pupil, poster, family, ' +
       'at least one claim, tracker optional; challenge = 3 named parts, pupil with a track block in each level, poster, ' +
-      'tracker of 10 days, family with 2 or 3 choices; meeting = 1 part, family; no pupil, poster or tracker. ' +
+      'tracker of 10 days, family with 2 or 3 choices (only a challenge has choices); meeting = 1 part, family; no pupil, ' +
+      'poster or tracker. family.related is a /print/ or /printables/ slug of ASSET_PAGES. ' +
       'tracker.days is 5, 7 or 10. Block ids are unique in a level; a track block needs a tracker; a goal needs options or lines.',
   );
 
@@ -229,6 +241,14 @@ export const classroomClaimSchema = z
   })
   .strict();
 
+/** A word or phrase to avoid: plain text; a trailing * makes it match every longer word it starts. */
+const avoidEntry = z
+  .string()
+  .min(1)
+  .max(60)
+  .regex(/^\S(?:.*\S)?$/, 'must be one line without leading or trailing spaces')
+  .regex(/^[^<>*_`[\]{}\\|#]*\*?$/, 'must be plain text; a * goes only at the end (it matches every longer word)');
+
 export const classroomGuidelineSchema = z
   .object({
     schemaVersion: z.literal(1),
@@ -238,7 +258,9 @@ export const classroomGuidelineSchema = z
     status: line(40).optional(),
     claims: z.array(classroomClaimSchema).min(1).max(80),
     safeguarding: perLocale(z.array(line(400)).min(1).max(4)).describe('The box on every teacher sheet, 1 to 4 paragraphs: no phone number'),
-    avoid: perLocale(z.array(line(60)).min(1).max(100)).describe('Words refused in pupil, poster, tracker and family text (a word and any longer word it starts)'),
+    avoid: perLocale(z.array(avoidEntry).min(1).max(100)).describe(
+      'Words refused in pupil, poster, tracker, board and family text: the whole word and its regular forms; end an entry with * to refuse every longer word it starts',
+    ),
     links: perLocaleOptional(z.array(z.object({ name: line(80), url: httpsUrl, text: line(160) }).strict()).max(12)).optional(),
   })
   .strict()
@@ -253,95 +275,278 @@ export function countWords(text) {
     .filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
 }
 
-/** Arabic-Indic and Persian digits as Latin ones, one character for one, so match positions stay the same. */
+/** Arabic-Indic and Persian digits as Latin ones. */
 const latinDigits = (text) => text.replace(/[٠-٩۰-۹]/g, (d) => String((d.charCodeAt(0) - 0x0660) % 0x90));
 
-const SPACE = '[\\s\\u00A0\\u202F-]';
+const FORMAT_NAMES = {
+  '00AD': 'soft hyphen',
+  '061C': 'Arabic letter mark',
+  '200B': 'zero-width space',
+  '200C': 'zero-width non-joiner',
+  '200D': 'zero-width joiner',
+  '200E': 'left-to-right mark',
+  '200F': 'right-to-left mark',
+  '2060': 'word joiner',
+  FEFF: 'byte order mark',
+};
+
+/**
+ * The first invisible format character (Unicode category Cf: zero-width space, soft hyphen, word joiner, byte order
+ * mark, direction controls…), or null. ZWNJ is part of Persian spelling, so it is allowed in `fa` only.
+ * @returns {string | null} "U+200B (zero-width space)"
+ */
+export function findFormatChar(text, locale) {
+  for (const [c] of String(text ?? '').matchAll(/\p{Cf}/gu)) {
+    if (c === '‌' && locale === 'fa') continue;
+    const code = /** @type {number} */ (c.codePointAt(0)).toString(16).toUpperCase().padStart(4, '0');
+    return `U+${code} (${FORMAT_NAMES[/** @type {keyof typeof FORMAT_NAMES} */ (code)] ?? 'invisible format or direction control'})`;
+  }
+  return null;
+}
+
+/** The text with every format character removed, and with each read as a space (ZWNJ included): a match in either counts. */
+const variants = (text) => {
+  const t = String(text ?? '');
+  return [...new Set([t.replace(/\p{Cf}/gu, ''), t.replace(/\p{Cf}/gu, ' ')])];
+};
+
+/**
+ * Letters as the checks compare them: NFKC (full-width digits, ligatures, no-break spaces), Latin digits, no tatweel,
+ * no accents and no tashkeel (so أ إ آ are ا), the Persian forms of yeh and kaf. Case is kept (regex sources go through it).
+ */
+const foldLetters = (t) =>
+  latinDigits(String(t).normalize('NFKC'))
+    .replace(/ـ/g, '')
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .replace(/[يى]/g, 'ی')
+    .replace(/ك/g, 'ک')
+    .replace(/ە/g, 'ه')
+    .normalize('NFC');
+const fold = (t) => foldLetters(t).toLowerCase();
+const escapeRe = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+/** Words as one regex alternation, folded, longest first. */
+const alternation = (list) => [...new Set(list.map(fold))].sort((a, b) => b.length - a.length).map(escapeRe).join('|');
+
+const SPACE = '[\\s\\u00A0\\u202F\\u200C-]';
 const NOT_LETTER_BEFORE = '(?<![\\p{L}\\p{N}])';
 /** After an hour or minute word: no letter (a digit may follow, as in 20h30). */
 const NOT_LETTER_AFTER = '(?!\\p{L})';
 /** Hour and minute words in the five languages (digits may be followed directly by h or min: 20h30, 45min). */
-const TIME_UNITS = [
-  'hours?', 'hrs?', 'minutes?', 'mins?', 'h', 'mn',
-  'heures?',
-  'horas?', 'minutos?',
+const TIME_UNITS = alternation([
+  'hours', 'hour', 'hrs', 'hr', 'minutes', 'minute', 'mins', 'min', 'h', 'mn',
+  'heures', 'heure',
+  'horas', 'hora', 'minutos', 'minuto',
   'ساعة', 'ساعه', 'ساعات', 'ساعتين', 'ساعتان', 'دقيقة', 'دقائق', 'دقيقتين', 'دقيقتان',
-  'ساعت', 'دقیقه',
-].join('|');
-/** Number words that come before an hour or minute word. */
-const NUMBER_WORDS = [
-  'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'fifteen', 'twenty', 'thirty', 'forty', 'forty-five', 'sixty', 'ninety', 'half', 'an',
-  'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix', 'onze', 'douze', 'quinze', 'vingt', 'trente', 'quarante', 'soixante', 'demi', 'demie', 'une',
-  'dos', 'tres', 'cuatro', 'cinco', 'seis', 'siete', 'ocho', 'nueve', 'diez', 'once', 'doce', 'quince', 'veinte', 'treinta', 'cuarenta', 'sesenta', 'media', 'medio', 'una',
-  'ثلاث', 'ثلاثة', 'أربع', 'أربعة', 'خمس', 'خمسة', 'ست', 'ستة', 'سبع', 'سبعة', 'ثماني', 'ثمان', 'ثمانية', 'تسع', 'تسعة', 'عشر', 'عشرة', 'عشرين', 'عشرون', 'ثلاثين', 'ثلاثون', 'ستين', 'ستون', 'نصف', 'ربع',
-  'یک', 'دو', 'سه', 'چهار', 'پنج', 'شش', 'هفت', 'هشت', 'نه', 'ده', 'یازده', 'دوازده', 'پانزده', 'بیست', 'سی', 'چهل', 'شصت', 'نیم',
-].join('|');
+  'ساعت', 'ساعته', 'دقیقه',
+]);
+/** Number words that come before an hour or minute word (a compound such as dix-sept ends in one of them). */
+const NUMBER_WORDS = alternation([
+  'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty', 'thirty', 'forty', 'forty-five', 'fifty', 'sixty', 'ninety', 'half', 'an', 'couple of',
+  'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix', 'onze', 'douze', 'treize', 'quatorze', 'quinze', 'seize', 'vingt', 'trente', 'quarante', 'cinquante', 'soixante', 'demi', 'demie', 'une',
+  'dos', 'tres', 'cuatro', 'cinco', 'seis', 'siete', 'ocho', 'nueve', 'diez', 'once', 'doce', 'trece', 'catorce', 'quince', 'dieciséis', 'diecisiete', 'dieciocho', 'diecinueve', 'veinte', 'treinta', 'cuarenta', 'cincuenta', 'sesenta', 'media', 'medio', 'una',
+  'یک', 'دو', 'سه', 'چهار', 'پنج', 'شش', 'هفت', 'هشت', 'نه', 'ده', 'یازده', 'دوازده', 'سیزده', 'چهارده', 'پانزده', 'شانزده', 'هفده', 'هجده', 'هیجده', 'نوزده', 'بیست', 'سی', 'چهل', 'پنجاه', 'شصت', 'نود', 'نیم', 'ربع',
+]);
+const AR_NUMBER_WORDS = alternation([
+  'اثنتين', 'اثنين', 'اثنتان', 'اثنان', 'ثلاث', 'ثلاثة', 'أربع', 'أربعة', 'خمس', 'خمسة', 'ست', 'ستة', 'سبع', 'سبعة', 'ثماني', 'ثمان', 'ثمانية', 'تسع', 'تسعة', 'عشر', 'عشرة',
+  'عشرين', 'عشرون', 'ثلاثين', 'ثلاثون', 'أربعين', 'أربعون', 'خمسين', 'خمسون', 'ستين', 'ستون', 'تسعين', 'تسعون', 'نصف', 'ربع',
+]);
+/** Arabic words carry و ف ب ل ك ال as prefixes: وساعتين, بثلاث. */
+const AR_PREFIX = foldLetters('(?:[وف]?(?:[بلك]|ال|لل|[بك]ال)?)');
 /** "une minute", "a minute", "una minuta": the article alone counts only before an hour word. */
-const ARTICLE_ONLY = /^(?:an|une|una)$/i;
+const ARTICLE_ONLY = /^(?:an|une|una)$/;
 const TIME_FIGURE_RES = [
-  new RegExp(`${NOT_LETTER_BEFORE}\\d+(?:[.,]\\d+)?${SPACE}*(?:${TIME_UNITS})${NOT_LETTER_AFTER}`, 'iu'),
-  new RegExp(`${NOT_LETTER_BEFORE}(?:${NUMBER_WORDS})${SPACE}+(?:${TIME_UNITS})${NOT_LETTER_AFTER}`, 'giu'),
+  new RegExp(`${NOT_LETTER_BEFORE}\\d+(?:[.,]\\d+)?${SPACE}*(?:${TIME_UNITS})${NOT_LETTER_AFTER}`, 'u'),
+  new RegExp(`${NOT_LETTER_BEFORE}(?:${NUMBER_WORDS})${SPACE}+(?:${TIME_UNITS})${NOT_LETTER_AFTER}`, 'gu'),
+  new RegExp(`${NOT_LETTER_BEFORE}${AR_PREFIX}(?:${AR_NUMBER_WORDS})${SPACE}+(?:${TIME_UNITS})${NOT_LETTER_AFTER}`, 'u'),
   // Arabic: a dual is a number by itself; "one hour" puts the number after the noun.
-  new RegExp(`${NOT_LETTER_BEFORE}(?:ساعتين|ساعتان|دقيقتين|دقيقتان|(?:ساعة|دقيقة)\\s+واحدة)${NOT_LETTER_AFTER}`, 'u'),
+  new RegExp(`${NOT_LETTER_BEFORE}${AR_PREFIX}(?:${alternation(['ساعتين', 'ساعتان', 'دقيقتين', 'دقيقتان'])}|(?:${alternation(['ساعة', 'دقيقة'])})\\s+${fold('واحدة')})${NOT_LETTER_AFTER}`, 'u'),
+  // Quarters: un quart d'heure, un cuarto de hora, a quarter of an hour.
+  new RegExp(`${NOT_LETTER_BEFORE}(?:quarts?\\s+d['’ʼ]\\s*heures?|cuartos?\\s+de\\s+hora|quarter(?:\\s+of\\s+an|\\s+an|\\s*-)?\\s*hours?)${NOT_LETTER_AFTER}`, 'u'),
 ];
+/** Persian "یک ساعت" is also "a clock": "یک ساعت بکش" (draw a clock) is not a duration. */
+const FA_CLOCK = new RegExp(`^\\s+(?:${alternation(['بکش', 'بکشید', 'بساز', 'بسازید', 'نقاشی', 'رسم'])})${NOT_LETTER_AFTER}`, 'u');
 
 /**
- * A number followed by an hour or minute word ("9 heures", "two hours", "۹ ساعت", "20h30"), or null.
+ * A number followed by an hour or minute word ("9 heures", "two hours", "۹ ساعت", "20h30", "ساعتين"), or null.
  * Figures reach pupil, poster, tracker and family text only through a claim.
- * @returns {string | null} the words found
+ * @returns {string | null} the words found, as compared (lower case, no accents)
  */
 export function findTimeFigure(text) {
-  const t = latinDigits(String(text ?? '').normalize('NFC'));
-  for (const re of TIME_FIGURE_RES) {
-    re.lastIndex = 0;
-    for (let m = re.exec(t); m; m = re.global ? re.exec(t) : null) {
-      const [first, ...rest] = m[0].split(/[\s  -]+/);
-      const unit = rest.join(' ');
-      if (re.global && ARTICLE_ONLY.test(first) && !/^(?:hour|heure|hora)$/i.test(unit)) continue;
-      return String(text).slice(m.index, m.index + m[0].length);
+  for (const v of variants(text)) {
+    const t = fold(v);
+    for (const re of TIME_FIGURE_RES) {
+      re.lastIndex = 0;
+      for (let m = re.exec(t); m; m = re.global ? re.exec(t) : null) {
+        const [first, ...rest] = m[0].split(/[\s-]+/);
+        const unit = rest.join(' ');
+        if (re.global && ARTICLE_ONLY.test(first) && !/^(?:hour|heure|hora)$/.test(unit)) continue;
+        if (re.global && first === 'یک' && unit === 'ساعت' && FA_CLOCK.test(t.slice(m.index + m[0].length))) continue;
+        return m[0];
+      }
     }
   }
   return null;
 }
 
-const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
-const YEAR_RANGE_RE = /^(?:19|20)\d\d\s*[-–]\s*(?:19|20)?\d\d$/;
+/** Questions that ask for an amount of hours or minutes, or a clock time. */
+const HOURS_QUESTION_RE = new RegExp(
+  `${NOT_LETTER_BEFORE}(?:${[
+    'how\\s+(?:many|much)\\s+(?:hours?|minutes?|mins?|time)',
+    'how\\s+long',
+    'what\\s+time',
+    "combien\\s+(?:d['’ʼ]\\s*|de\\s+)(?:heures?|minutes?|temps)",
+    'quelle\\s+heure',
+    'cuant[oa]s?\\s+(?:horas?|minutos?|tiempo)',
+    'que\\s+hora',
+    foldLetters('كم\\s+(?:من\\s+)?(?:ال)?(?:ساعة|ساعات|دقيقة|دقائق|وقت)'),
+    foldLetters('(?:أي|اي)\\s+ساعة'),
+    foldLetters('چند\\s+(?:تا\\s+)?(?:ساعت|دقیقه)'),
+    foldLetters('چقدر\\s+(?:وقت|زمان)'),
+    foldLetters('ساعت\\s+چند'),
+    foldLetters('چه\\s+ساعتی'),
+  ].join('|')})${NOT_LETTER_AFTER}`,
+  'u',
+);
 
 /**
- * A digit run that looks like a phone number (7 or more digits in groups, or + and 5 or more), or a number listed in
- * crisis-resources.yml (3 digits or more; a 3-digit one followed by a word is a count), or null. Years, year ranges and dates are not phone numbers.
- * @param {string} text @param {Set<string>} helpNumbers digits of the numbers in crisis-resources.yml
- * @returns {{ match: string, help: boolean } | null}
+ * A question that asks a child or a family for hours, minutes or a clock time ("Combien d’heures…", "How many
+ * hours…", "What time…"), or null. Kits never ask for hours.
  */
-export function findPhoneNumber(text, helpNumbers) {
-  const t = latinDigits(String(text ?? ''));
-  for (const m of t.matchAll(/(?<![\d])\+?\d+(?:[ .\-  ]\d+)*(?![\d])/g)) {
-    const raw = m[0];
-    const digits = raw.replace(/\D/g, '');
-    const original = String(text).slice(m.index, m.index + raw.length);
-    // A 3-digit number followed by a word is a count ("117 études"), not a number to call.
-    const count = digits.length === 3 && /^[\s\u00A0\u202F]*\p{L}/u.test(t.slice(m.index + raw.length));
-    if (digits.length >= 3 && helpNumbers.has(digits) && !count) return { match: original, help: true };
-    if (ISO_DATE_RE.test(raw) || YEAR_RANGE_RE.test(raw)) continue;
-    const groups = raw.replace(/^\+/, '').split(/[ .\-  ]/);
-    const singles = groups.filter((g) => g.length === 1).length;
-    if (singles <= 1 && (digits.length >= 7 || (raw.startsWith('+') && digits.length >= 5))) return { match: original, help: false };
+export function findHoursQuestion(text) {
+  for (const v of variants(text)) {
+    const m = HOURS_QUESTION_RE.exec(fold(v));
+    if (m) return m[0];
   }
   return null;
 }
 
-/** A gap to fill in (___, _ _ _, ....., ……), or null. Pupil sheets ask for full sentences or drawings. */
-export function findGap(text) {
-  return /_{2,}|_(?:\s_){2,}|\.{4,}|…{2,}/.exec(String(text ?? ''))?.[0] ?? null;
+const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+const YEAR_RANGE_RE = /^(?:19|20)\d\d\s*[-‐-―]\s*(?:19|20)?\d\d$/;
+const DMY_RE = /^\d{1,2}\s*[./-]\s*\d{1,2}\s*[./-]\s*(?:19|20)\d\d$/;
+const isDateLike = (raw) => ISO_DATE_RE.test(raw) || YEAR_RANGE_RE.test(raw) || DMY_RE.test(raw) || raw.split(/\D+/).every((g) => /^(?:19|20)\d\d$/.test(g));
+/** Digit groups and the separators between them; child text also joins groups with commas, and up to three separators. */
+const NUMBER_RE = /(?<!\d)\+?\d+(?:[\s.\-/()‐-―−]{1,2}\d+)*(?!\d)/g;
+const CHILD_NUMBER_RE = /(?<!\d)\+?\d+(?:[\s.,\-/()‐-―−]{1,3}\d+)*(?!\d)/g;
+/** Words that link a call word to its number: le, au, the, ال, به… */
+const CALL_LINKS = alternation(['le', 'la', 'au', 'el', 'al', 'the', 'to', 'on', 'number', 'numéro', 'número', 'ال', 'به', 'با', 'ب', 'بال', 'على', 'رقم', 'الرقم', 'بالرقم', 'شماره']);
+const CALL_VERBS = `appel\\p{L}*|compos\\p{L}*|call\\p{L}*|dial\\p{L}*|phone|llam\\p{L}*|marca|marque|marcar|${foldLetters('اتصل')}\\p{L}*|${alternation(['تماس', 'زنگ'])}`;
+/** A call word just before the number: "appelez le", "call", "llama al", "اتصل بالرقم", "تماس با". */
+const CALL_BEFORE_RE = new RegExp(`(?<!\\p{L})(?:${CALL_VERBS})(?:[\\s:]*(?:${CALL_LINKS}))*[\\s:]*$`, 'u');
+/** A link word just before the number ("le 119", "au 3018"): a help number there is never a count. */
+const LINK_BEFORE_RE = new RegExp(`(?<!\\p{L})(?:${CALL_LINKS})[\\s:]*$`, 'u');
+/** A dial phrase after the number (Persian "۱۲۳ را بگیر"). */
+const CALL_AFTER_RE = new RegExp(`^\\s*(?:${fold('را')}\\s+)?(?:${fold('بگیر')}\\p{L}*|${fold('زنگ')}\\s+${fold('بزن')}\\p{L}*|${fold('تماس')}\\s+${fold('بگیر')}\\p{L}*)`, 'u');
+
+/**
+ * A digit run that looks like a phone number, a number from crisis-resources.yml, or a number given after a call
+ * word, or null. In teacher text a 3-digit help number followed by a word is a count ("117 études"), unless a call or
+ * link word comes before it; in child and family text (`child`) there is no such exemption, commas and other
+ * separators join digit groups, and any 7 digits are a phone number. Dates, years and year ranges are not phone numbers.
+ * @param {string} text @param {Set<string>} helpNumbers digits of the numbers in crisis-resources.yml
+ * @param {{ child?: boolean }} [opts]
+ * @returns {{ match: string, help: boolean } | null}
+ */
+export function findPhoneNumber(text, helpNumbers, { child = false } = {}) {
+  for (const v of variants(text)) {
+    const t = fold(v);
+    for (const m of t.matchAll(child ? CHILD_NUMBER_RE : NUMBER_RE)) {
+      const raw = m[0];
+      if (isDateLike(raw)) continue;
+      const digits = raw.replace(/\D/g, '');
+      const before = t.slice(0, m.index);
+      const after = t.slice(/** @type {number} */ (m.index) + raw.length);
+      const wordAfter = /^\s*\p{L}/u.test(after);
+      const callBefore = CALL_BEFORE_RE.test(before);
+      const called = callBefore || CALL_AFTER_RE.test(after);
+      if (helpNumbers.has(digits)) {
+        if (digits.length >= 3) {
+          const count = !child && digits.length === 3 && wordAfter && !called && !LINK_BEFORE_RE.test(before);
+          if (!count) return { match: raw, help: true };
+        } else if (called) return { match: raw, help: true };
+      }
+      // After a call word: any number of 3 digits or more; 2 digits only when no word follows ("appelez 12 élèves").
+      if (called && (digits.length >= 3 || (digits.length === 2 && (!wordAfter || !callBefore)))) return { match: raw, help: false };
+      const plus = raw.startsWith('+') && digits.length >= 5;
+      if (child ? digits.length >= 7 || plus : raw.replace(/^\+/, '').split(/\D+/).filter((g) => g.length === 1).length <= 1 && (digits.length >= 7 || plus)) {
+        return { match: raw, help: false };
+      }
+    }
+  }
+  return null;
 }
 
-/** The first word of `words` (or a longer word it starts) in the text, or null. */
-export function findAvoided(text, words) {
-  const t = String(text ?? '').normalize('NFC');
-  for (const w of words) {
-    const escaped = w.normalize('NFC').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const m = new RegExp(`${NOT_LETTER_BEFORE}${escaped}[\\p{L}\\p{M}]*`, 'iu').exec(t);
+const GAP_LINE = '[_\\u2017\\uFF3F\\uFE4D-\\uFE4F]';
+const GAP_RE = new RegExp(`${GAP_LINE}{2,}|${GAP_LINE}(?:\\s${GAP_LINE}){2,}|(?:[.\\u2026]\\s){3,}[.\\u2026]`, 'u');
+const DOT_WEIGHT = { '…': 3, '‥': 2 };
+
+/** A gap to fill in (___, ‗‗‗, ＿＿＿, _ _ _, ....., ……, …...), or null. Pupil sheets ask for full sentences or drawings. */
+export function findGap(text) {
+  for (const v of variants(text)) {
+    const m = GAP_RE.exec(v);
     if (m) return m[0];
+    for (const [run] of v.matchAll(/[.․‥…．]+/g)) {
+      if ([...run].reduce((n, c) => n + (DOT_WEIGHT[/** @type {keyof typeof DOT_WEIGHT} */ (c)] ?? 1), 0) >= 4) return run;
+    }
+  }
+  return null;
+}
+
+/** Regular endings per language: an avoid entry also refuses these forms of itself. */
+const SUFFIXES = {
+  fr: ['s', 'x', 'e', 'es'],
+  en: ['s', 'es', 'd', 'ed', 'ing', 'er', 'ers'],
+  es: ['s', 'es'],
+  ar: ['ات', 'ين', 'ون', 'ان', 'ة', 'ه', 'ها', 'هم', 'ي'].map(fold),
+  fa: ['ها', 'های', 'هایی', 'ی', 'ان', 'ای'].map(fold),
+};
+/** Arabic prefixes: a conjunction (و ف), then a preposition (ب ل ك), then the article; ل with the article is لل. */
+const AR_PREFIXES = (() => {
+  const out = new Set();
+  for (const c of ['', 'و', 'ف']) {
+    for (const p of ['', 'ب', 'ل', 'ك']) for (const a of ['', 'ال']) out.add(fold(c + p + a));
+    out.add(fold(`${c}لل`));
+  }
+  out.delete('');
+  return [...out].sort((a, b) => b.length - a.length);
+})();
+const tokens = (text) => [...String(text).matchAll(/[\p{L}\p{M}\p{N}]+/gu)].map((m) => m[0]);
+
+/** One word of the text against one word of an entry (folded); `star` on the last word of an entry that ends in *. */
+function sameWord(word, entry, locale, { first, last, star }) {
+  const bases = [word];
+  if (first && locale === 'ar') for (const p of AR_PREFIXES) if (word.startsWith(p) && word.length > p.length + 1) bases.push(word.slice(p.length));
+  return bases.some((b) => {
+    if (star && last) return b.startsWith(entry);
+    if (b === entry) return true;
+    if (!last) return false;
+    if ((SUFFIXES[/** @type {keyof typeof SUFFIXES} */ (locale)] ?? []).some((s) => b === entry + s)) return true;
+    if (locale === 'es' && /[oa]$/.test(entry)) return ['o', 'os', 'a', 'as'].some((s) => b === entry.slice(0, -1) + s);
+    return false;
+  });
+}
+
+/**
+ * The first entry of `words` found in the text, or null. An entry matches a whole word and its regular forms
+ * (plural, feminine, verb endings; after an elision such as l’addiction), whatever the case and accents; in Arabic
+ * also after the prefixes و ف ب ل ك ال, without tashkeel or tatweel. An entry that ends in * matches every word it
+ * starts ("addict*": addiction, addictive). An entry of several words matches them in a row.
+ * @returns {string | null} the words of the text that matched
+ */
+export function findAvoided(text, words, locale) {
+  for (const v of variants(text)) {
+    const original = tokens(v.normalize('NFKC'));
+    const folded = original.map(fold);
+    for (const w of words) {
+      if (typeof w !== 'string') continue;
+      const star = w.trim().endsWith('*');
+      let parts = tokens(fold(w.trim().replace(/\*$/, '')));
+      if (locale === 'ar' && parts.length && parts[0].startsWith('ال') && parts[0].length > 4) parts = [parts[0].slice(2), ...parts.slice(1)];
+      if (!parts.length) continue;
+      for (let i = 0; i + parts.length <= folded.length; i++) {
+        if (parts.every((e, j) => sameWord(folded[i + j], e, locale, { first: j === 0, last: j === parts.length - 1, star }))) return original.slice(i, i + parts.length).join(' ');
+      }
+    }
   }
   return null;
 }
@@ -365,7 +570,7 @@ export function classroomKitHash(kit) {
 
 /**
  * Every text field of a kit: [where, text, read by children or families?].
- * Children and families read the pupil sheets, poster, tracker, family sheet, pages to show, title and big idea.
+ * Children and families read the pupil sheets, poster, tracker, board lines, family sheet, pages to show, title and big idea.
  * @param {any} kit @returns {[string, string, boolean][]}
  */
 export function kitTexts(kit) {
@@ -389,6 +594,7 @@ export function kitTexts(kit) {
       const at = `teacher.parts.${i}.steps.${j}`;
       add(`${at}.title`, s?.title);
       add(`${at}.do`, s?.do);
+      add(`${at}.board`, s?.board, true);
       add(`${at}.ask`, s?.ask ?? []);
       add(`${at}.listenFor`, s?.listenFor ?? []);
     });
@@ -433,12 +639,12 @@ export function pupilWords(sheet, statementOf) {
   return n;
 }
 
-/** Words of the teacher steps: part titles, step titles, what to do, questions and expected answers. */
+/** Words of the teacher steps: step titles, what to do, board lines, questions and expected answers (claims read aloud are not counted). */
 export function teacherStepWords(kit) {
   let n = 0;
   for (const p of kit.teacher?.parts ?? []) {
     n += countWords(p?.title);
-    for (const s of p?.steps ?? []) n += [s?.title, s?.do, ...(s?.ask ?? []), ...(s?.listenFor ?? [])].reduce((sum, x) => sum + countWords(x), 0);
+    for (const s of p?.steps ?? []) n += [s?.title, s?.do, s?.board, ...(s?.ask ?? []), ...(s?.listenFor ?? [])].reduce((sum, x) => sum + countWords(x), 0);
   }
   return n;
 }
@@ -451,8 +657,25 @@ function claimRefs(kit) {
   if (kit.poster?.claim) refs.push(['poster.claim', kit.poster.claim]);
   if (kit.family?.claim) refs.push(['family.claim', kit.family.claim]);
   (kit.teacher?.why ?? []).forEach((w, i) => w?.claim && refs.push([`teacher.why.${i}.claim`, w.claim]));
+  (kit.show ?? []).forEach((s, i) => s?.claim && refs.push([`show.${i}.claim`, s.claim]));
+  (kit.teacher?.parts ?? []).forEach((p, i) =>
+    (p?.steps ?? []).forEach((s, j) => (Array.isArray(s?.read) ? s.read : []).forEach((id, k) => refs.push([`teacher.parts.${i}.steps.${j}.read.${k}`, id]))),
+  );
   return /** @type {[string, string][]} */ (refs.filter(([, id]) => typeof id === 'string'));
 }
+
+/** Claim ids that must be the same in every language: [where, value as text]. */
+const sameAsSource = (kit) => [
+  ['claims', [...(Array.isArray(kit.claims) ? kit.claims : [])].sort().join(', ')],
+  ['poster.claim', kit.poster?.claim ?? 'none'],
+  ['family.claim', kit.family?.claim ?? 'none'],
+  ['teacher.why claims', (kit.teacher?.why ?? []).map((w) => w?.claim).filter(Boolean).join(', ') || 'none'],
+  ['show claims', (kit.show ?? []).map((w) => w?.claim).filter(Boolean).join(', ') || 'none'],
+  [
+    'teacher read claims',
+    (kit.teacher?.parts ?? []).flatMap((p, i) => (p?.steps ?? []).map((s, j) => (s?.read?.length ? `step ${i + 1}.${j + 1}: ${s.read.join(' ')}` : ''))).filter(Boolean).join(', ') || 'none',
+  ],
+];
 
 /** Pupil blocks as "id:type[:claim]" per level, to compare languages. */
 const blockShape = (kit, level) => (kit?.pupil?.[level]?.blocks ?? []).map((b) => [b?.id, b?.type, b?.type === 'fact' ? b?.claim : ''].join(':')).join(' ');
@@ -525,6 +748,15 @@ export async function checkClassroom(root) {
         }
         if (source) {
           if (kit.kind !== source.kind) error(file, `kind "${kit.kind}" differs from index.${CLASSROOM_SOURCE_LOCALE}.yml ("${source.kind}")`);
+          if (kit.status !== source.status) error(file, `status "${kit.status}" differs from index.${CLASSROOM_SOURCE_LOCALE}.yml ("${source.status}")`);
+          if ((kit.tracker || source.tracker) && kit.tracker?.days !== source.tracker?.days) {
+            error(file, `tracker.days ${kit.tracker?.days ?? 'none'} differs from index.${CLASSROOM_SOURCE_LOCALE}.yml (${source.tracker?.days ?? 'none'})`);
+          }
+          const own = sameAsSource(kit);
+          for (const [i, [where, value]] of sameAsSource(source).entries()) {
+            const plural = / claims$|^claims$/.test(where);
+            if (own[i][1] !== value) error(file, `${where} ${plural ? 'differ' : 'differs'} from index.${CLASSROOM_SOURCE_LOCALE}.yml (${value})`);
+          }
           for (const level of ['a', 'b']) {
             if (blockShape(kit, level) !== blockShape(source, level)) {
               error(file, `pupil.${level} blocks differ from index.${CLASSROOM_SOURCE_LOCALE}.yml: same ids, types and fact claims in the same order (${blockShape(source, level) || 'none'})`);
@@ -562,13 +794,21 @@ export async function checkClassroom(root) {
       }
 
       // Text
+      eachString(kit, '', (where, text) => {
+        const invisible = findFormatChar(text, locale);
+        if (invisible) error(file, `${where}: invisible character ${invisible}; delete it`);
+      });
       const avoid = Array.isArray(guideline?.avoid?.[locale]) ? guideline.avoid[locale].filter((w) => typeof w === 'string') : [];
       for (const [where, text, child] of kitTexts(kit)) {
-        checkLine(file, where, text, locale, helpNumbers, error);
+        checkLine(file, where, text, locale, helpNumbers, error, child);
+        if (child || /\.ask\.\d+$/.test(where)) {
+          const question = findHoursQuestion(text);
+          if (question) error(file, `${where}: "${question}": kits never ask children or families for hours or minutes (docs/classroom/standard.md)`);
+        }
         if (!child) continue;
         const figure = findTimeFigure(text);
         if (figure) error(file, `${where}: "${figure}": a number with an hour or minute word; figures reach children and families only through a claim`);
-        const avoided = findAvoided(text, avoid);
+        const avoided = findAvoided(text, avoid, locale);
         if (avoided) error(file, `${where}: "${avoided}" is a word to avoid (classroom.yml avoid.${locale})`);
         if (/^pupil\./.test(where)) {
           const gap = findGap(text);
@@ -578,31 +818,64 @@ export async function checkClassroom(root) {
     }
 
     // Review record. A draft French file hides the kit in every language; a draft translation hides only itself.
+    // It must hold a passing Sources row and a passing Safety row for the French text as it is now.
     const published = source ? source.draft !== true : [...byLocale.values()].some((kit) => kit.draft !== true);
-    if (published && !existsSync(path.join(root, CLASSROOM_REVIEWS_DIR, `${kitKey}.md`))) {
-      error(dir, `no review record ${CLASSROOM_REVIEWS_DIR}/${kitKey}.md (every kit that is not a draft needs one: docs/classroom/standard.md)`);
+    const record = path.join(root, CLASSROOM_REVIEWS_DIR, `${kitKey}.md`);
+    const recordRel = `${CLASSROOM_REVIEWS_DIR}/${kitKey}.md`;
+    if (published && !existsSync(record)) {
+      error(dir, `no review record ${recordRel} (every kit that is not a draft needs one: docs/classroom/standard.md)`);
+    } else if (published && !statSync(record).isFile()) {
+      error(dir, `the review record ${recordRel} is not a file`);
+    } else if (published && sourceHash) {
+      const rows = verdictRows(await readFile(record, 'utf8'));
+      for (const check of REQUIRED_VERDICTS) {
+        if (!rows.some((r) => r.check === check.toLowerCase() && r.verdict === 'pass' && r.text.includes(sourceHash))) {
+          error(record, `no passing ${check} row for the current French text (Text \`${sourceHash}\`; npm run classroom:hash -- ${kitKey}): see docs/classroom/standard.md, Review record`);
+        }
+      }
     }
   }
 
   // Claim statements are read by children: no words to avoid in them.
   for (const [i, c] of (Array.isArray(guideline?.claims) ? guideline.claims : []).entries()) {
     for (const [locale, statement] of Object.entries(c?.statement ?? {})) {
-      const avoided = findAvoided(statement, Array.isArray(guideline?.avoid?.[locale]) ? guideline.avoid[locale] : []);
+      const avoided = findAvoided(statement, Array.isArray(guideline?.avoid?.[locale]) ? guideline.avoid[locale] : [], locale);
       if (avoided) error(guidelineFile, `claims.${i}.statement.${locale}: "${avoided}" is a word to avoid (classroom.yml avoid.${locale})`);
     }
   }
   return issues;
 }
 
-/** Residue, typography, direction marks and phone numbers: every text line of a kit or of classroom.yml. */
-function checkLine(file, where, text, locale, helpNumbers, error) {
+/** Review rows that must pass for the French text as it is now (docs/classroom/standard.md, Review record). */
+const REQUIRED_VERDICTS = ['Sources', 'Safety'];
+
+/** Rows of the Verdicts table of a review record: check, verdict and text, lower case. */
+function verdictRows(markdown) {
+  return markdown
+    .split('\n')
+    .filter((l) => l.trim().startsWith('|'))
+    .map((l) => l.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map((c) => c.trim()))
+    .map(([check = '', verdict = '', text = '']) => ({ check: check.toLowerCase(), verdict: verdict.toLowerCase(), text: text.toLowerCase() }));
+}
+
+/** Calls fn(where, text) for every string in a value, with its path (a.0.b). */
+function eachString(value, at, fn) {
+  if (typeof value === 'string') fn(at || '(root)', value);
+  else if (Array.isArray(value)) value.forEach((v, i) => eachString(v, at ? `${at}.${i}` : `${i}`, fn));
+  else if (value && typeof value === 'object') for (const [k, v] of Object.entries(value)) eachString(v, at ? `${at}.${k}` : k, fn);
+}
+
+/**
+ * Residue, typography and phone numbers: every text line of a kit or of classroom.yml. Invisible characters are
+ * checked on every string by the callers. `child`: text read by children or families (stricter about numbers).
+ */
+function checkLine(file, where, text, locale, helpNumbers, error, child = false) {
   for (const hit of findPatterns(text, FORBIDDEN_PATTERNS)) error(file, `${where}: ${hit.message}`);
   for (const hit of findPatterns(text, SUSPICIOUS_PATTERNS)) error(file, `${where}: ${hit.message}`);
-  if (BIDI_MARKS.test(text)) error(file, `${where}: manual direction mark (the app sets dir)`);
   for (const [re, message] of LOCALE_RULES[/** @type {keyof typeof LOCALE_RULES} */ (locale)] ?? []) {
     if (re.test(text)) error(file, `${where}: ${message}`);
   }
-  const phone = findPhoneNumber(text, helpNumbers);
+  const phone = findPhoneNumber(text, helpNumbers, { child });
   if (phone?.help) error(file, `${where}: "${phone.match}" is a help-line number (${CRISIS_GUIDELINE}); help lines are never typed into classroom material`);
   else if (phone) error(file, `${where}: "${phone.match}" looks like a phone number; help lines are never typed into classroom material`);
 }
@@ -612,14 +885,19 @@ const APP_PHONE_RE = /\p{Nd}(?:[\s.\-/()]*\p{Nd}){7,}/u;
 
 /** Text rules for classroom.yml (links are names and addresses: only phone numbers are checked there). */
 function checkGuidelineText(g, file, helpNumbers, error) {
-  const check = (where, text, locale) => {
-    checkLine(file, where, text, locale, helpNumbers, error);
+  eachString(g, '', (where, text) => {
+    const locale = where.split('.').find((part) => LOCALES.includes(/** @type {any} */ (part)));
+    const invisible = findFormatChar(text, locale);
+    if (invisible) error(file, `${where}: invisible character ${invisible}; delete it`);
+  });
+  const check = (where, text, locale, child = false) => {
+    checkLine(file, where, text, locale, helpNumbers, error, child);
     const m = APP_PHONE_RE.exec(text);
     if (m && !findPhoneNumber(text, helpNumbers)) error(file, `${where}: "${m[0]}" has 8 or more digits in a row, which the app refuses as a phone number`);
   };
   for (const [i, c] of (Array.isArray(g?.claims) ? g.claims : []).entries()) {
     for (const field of ['statement', 'teacherNote']) {
-      for (const [locale, text] of Object.entries(c?.[field] ?? {})) if (typeof text === 'string') check(`claims.${i}.${field}.${locale}`, text, locale);
+      for (const [locale, text] of Object.entries(c?.[field] ?? {})) if (typeof text === 'string') check(`claims.${i}.${field}.${locale}`, text, locale, field === 'statement');
     }
   }
   for (const [locale, lines] of Object.entries(g?.safeguarding ?? {})) {

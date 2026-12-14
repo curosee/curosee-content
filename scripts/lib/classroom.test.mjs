@@ -12,7 +12,10 @@ import {
   classroomKitHash,
   classroomKitSchema,
   countWords,
+  findAvoided,
+  findFormatChar,
   findGap,
+  findHoursQuestion,
   findPhoneNumber,
   findTimeFigure,
 } from './classroom.mjs';
@@ -67,7 +70,11 @@ async function issuesFor(mutate = (_f) => {}, { rehash = true } = {}) {
     writeFileSync(path.join(root, 'content', 'guidelines', 'crisis-resources.yml'), f.crisis);
   }
   mkdirSync(path.join(root, 'docs', 'classroom', 'reviews'), { recursive: true });
-  for (const [key, text] of Object.entries(f.reviews)) writeFileSync(path.join(root, 'docs', 'classroom', 'reviews', `${key}.md`), text);
+  for (const [key, text] of Object.entries(f.reviews)) {
+    const fr = f.kits[key]?.fr;
+    const current = rehash && fr ? text.replace(/`[0-9a-f]{16}`/g, `\`${classroomKitHash(fr)}\``) : text;
+    writeFileSync(path.join(root, 'docs', 'classroom', 'reviews', `${key}.md`), current);
+  }
   for (const [rel, text] of Object.entries(f.extraFiles)) {
     mkdirSync(path.dirname(path.join(root, rel)), { recursive: true });
     writeFileSync(path.join(root, rel), text);
@@ -82,6 +89,7 @@ const sleep = (f) => f.kits['my-sleep'];
 const challenge = (f) => f.kits['class-challenge'];
 const meeting = (f) => f.kits['parents-meeting'];
 const words = (n, word = 'mot') => Array(n).fill(word).join(' ');
+const CRISIS = 'countries:\n  FR:\n    emergency:\n      - { number: "112" }\n      - { number: "15" }\n    helplines:\n      - phone: "119"\n      - phone: "3018"\n  IR:\n    emergency:\n      - { number: "123" }\n';
 const PROGRAMME = { place: 'France · CP · Sciences et technologie (2026)', text: 'Une ligne du programme.', url: 'https://example.org/programme' };
 
 // ---------------------------------------------------------------------------------------------------------------------
@@ -277,6 +285,71 @@ const failures = [
   ['no safeguarding box in a kit language', (f) => delete f.guideline.safeguarding.en, /index\.en\.yml: classroom\.yml has no safeguarding box in en/],
   ['no avoid list in a kit language', (f) => delete f.guideline.avoid.en, /index\.en\.yml: classroom\.yml has no avoid list in en/],
 
+  // Round 2: format alignment with the app
+  ['a show page claim not in the kit claims', (f) => (sleep(f).fr.show = [{ title: 'Le fait', text: 'Lisez-le ensemble.', claim: 'move-every-day' }]), /show\.0\.claim: "move-every-day" is not in the kit’s claims/],
+  ['family choices on a session', (f) => (sleep(f).fr.family.choices = ['Un soir.', 'Deux soirs.']), /my-sleep\/index\.fr\.yml: family\.choices: only a challenge family sheet has choices/],
+  ['family choices on a meeting', (f) => (meeting(f).fr.family.choices = ['Un soir.', 'Deux soirs.']), /parents-meeting\/index\.fr\.yml: family\.choices: only a challenge family sheet has choices/],
+  ['a related printable that does not exist', (f) => (sleep(f).fr.family.related = 'no-such-sheet'), /family\.related: "no-such-sheet" is not a known printable/],
+  ['a teacher step that reads three claims', (f) => (sleep(f).fr.teacher.parts[0].steps[3].read = ['sleep-need', 'screens-in-bedroom', 'sleep-need']), /steps\.3\.read: .*2/],
+  ['a teacher step that reads a claim not in the kit claims', (f) => (sleep(f).fr.teacher.parts[0].steps[3].read = ['move-every-day']), /teacher\.parts\.0\.steps\.3\.read\.0: "move-every-day" is not in the kit’s claims/],
+  ['a board line over 120 characters', (f) => (sleep(f).fr.teacher.parts[0].steps[1].board = 'a'.repeat(121)), /steps\.1\.board: .*120/],
+  ['a board line counted in the teacher budget', (f) => {
+    const steps = sleep(f).fr.teacher.parts[0].steps;
+    steps.forEach((s) => (s.do = `${words(50, 'le')}.`));
+    steps.forEach((s) => (s.board = `${words(10, 'la')}.`));
+  }, /the steps of a session have \d+ words, at most 330/],
+  ['an hour figure on the board (pupils read it)', (f) => (sleep(f).fr.teacher.parts[0].steps[1].board = 'Dormir 10 heures'), /steps\.1\.board: "10 heures"/],
+
+  // Round 2: drift between languages
+  ['a translation with other tracker days', (f) => (sleep(f).en.tracker.days = 7), /index\.en\.yml: tracker\.days 7 differs from index\.fr\.yml \(5\)/],
+  ['a translation with another claims list', (f) => sleep(f).en.claims.pop(), /index\.en\.yml: claims differ from index\.fr\.yml/],
+  ['a translation with another status', (f) => (sleep(f).en.status = 'published'), /index\.en\.yml: status "published" differs from index\.fr\.yml \("pilot"\)/],
+  ['a translation whose poster claim differs', (f) => (sleep(f).en.poster.claim = 'screens-in-bedroom'), /index\.en\.yml: poster\.claim differs from index\.fr\.yml/],
+  ['a translation whose family claim differs', (f) => delete sleep(f).en.family.claim, /index\.en\.yml: family\.claim differs from index\.fr\.yml/],
+  ['a translation whose why claims differ', (f) => delete sleep(f).en.teacher.why[0].claim, /index\.en\.yml: teacher\.why claims differ from index\.fr\.yml/],
+  ['a translation whose show claims differ', (f) => {
+    sleep(f).fr.show = [{ title: 'Le fait', text: 'Lisez-le ensemble.', claim: 'sleep-need' }];
+    sleep(f).en.show = [{ title: 'The fact', text: 'Read it together.' }];
+  }, /index\.en\.yml: show claims differ from index\.fr\.yml/],
+  ['a translation whose read claims differ', (f) => {
+    sleep(f).fr.teacher.parts[0].steps[3].read = ['sleep-need'];
+    sleep(f).en.teacher.parts[0].steps[3].read = ['screens-in-bedroom'];
+  }, /index\.en\.yml: teacher read claims differ from index\.fr\.yml/],
+
+  // Round 2: review records hold passing Safety and Sources rows for the current French text
+  ['a review record that is a folder', (f) => {
+    delete f.reviews['my-sleep'];
+    f.extraFiles['docs/classroom/reviews/my-sleep.md/notes.md'] = 'x';
+  }, /my-sleep: the review record docs\/classroom\/reviews\/my-sleep\.md is not a file/],
+  ['a review record whose Safety row is pending', (f) => (f.reviews['my-sleep'] = f.reviews['my-sleep'].replace(/\| Safety \| pass \|/, '| Safety | pending |')), /reviews\/my-sleep\.md: no passing Safety row for the current French text \(Text `[0-9a-f]{16}`/],
+  ['a review record without a Sources row', (f) => (f.reviews['my-sleep'] = f.reviews['my-sleep'].replace(/^\| Sources \|.*\n/m, '')), /reviews\/my-sleep\.md: no passing Sources row/],
+
+  // Round 2: help numbers, invisible characters, phone shapes, hour figures, questions, gaps, words to avoid
+  ['a help number in a family message, followed by words', (f) => {
+    f.crisis = CRISIS;
+    sleep(f).fr.family.message = 'Si votre enfant a peur, appelez le 119 sans attendre et parlez-en avec lui le soir même.';
+  }, /family\.message: "119" is a help-line number/],
+  ['an emergency number in a pupil text, followed by words', (f) => {
+    f.crisis = CRISIS;
+    sleep(f).fr.pupil.a.blocks[0].text = 'Appelle le 112 tout de suite.';
+  }, /pupil\.a\.blocks\.0\.text: "112" is a help-line number/],
+  ['a help number after "le" in teacher text, even followed by words', (f) => {
+    f.crisis = CRISIS;
+    sleep(f).fr.teacher.watchFor[0] = 'En cas de danger, appelez le 119 sans attendre.';
+  }, /watchFor\.0: "119" is a help-line number/],
+  ['a zero-width space in a pupil text', (f) => (sleep(f).fr.pupil.a.blocks[0].text = 'Je dors 10​heures.'), /pupil\.a\.blocks\.0\.text: invisible character U\+200B/],
+  ['a soft hyphen in teacher text', (f) => (sleep(f).fr.teacher.goal = 'Chaque élève choisit une habi­tude du soir.'), /teacher\.goal: invisible character U\+00AD/],
+  ['a zero-width non-joiner in French', (f) => (sleep(f).fr.title = 'Mon‌sommeil'), /index\.fr\.yml: title: invisible character U\+200C/],
+  ['a byte order mark in a field outside the text list', (f) => (sleep(f).fr.draftReason = '﻿À revoir.'), /draftReason: invisible character U\+FEFF/],
+  ['an invisible character in classroom.yml', (f) => (f.guideline.safeguarding.fr[0] = 'Écoutez⁠calmement.'), /classroom\.yml: safeguarding\.fr\.0: invisible character U\+2060/],
+  ['a phone number with slashes in a family slip', (f) => (sleep(f).fr.family.slip = 'Rappel au 01/23/45/67/89.'), /family\.slip: .*looks like a phone number/],
+  ['a question that asks for hours', (f) => (sleep(f).fr.pupil.b.blocks[3].prompt = 'Combien d’heures dors-tu chaque nuit ?'), /pupil\.b\.blocks\.3\.prompt: "combien d’heures": kits never ask children or families for hours or minutes/],
+  ['a teacher question that asks for a bedtime', (f) => (sleep(f).en.teacher.parts[0].steps[1].ask = ['What time do you go to bed?']), /index\.en\.yml: teacher\.parts\.0\.steps\.1\.ask\.0: "what time": kits never ask/],
+  ['an option list that asks for minutes', (f) => (sleep(f).en.pupil.a.blocks[2].prompt = 'How many minutes do you read?'), /pupil\.a\.blocks\.2\.prompt: "how many minutes"/],
+  ['a gap made of other underscores', (f) => (sleep(f).fr.pupil.a.blocks[0].text = 'Je dors dans ‗‗‗ chambre.'), /pupil\.a\.blocks\.0\.text: fill-in-the-gap/],
+  ['a word to avoid with a capital, an elision and a plural', (f) => (sleep(f).fr.poster.headline = 'Pas d’Accros chez nous'), /poster\.headline: "Accros" is a word to avoid/],
+  ['a prefix entry (addict*) matches longer words', (f) => (sleep(f).fr.family.message = 'Votre enfant a parlé en classe de comportements addictifs et de ce qui aide à dormir le soir.'), /family\.message: "addictifs" is a word to avoid/],
+
   // Layout
   ['a stray file in content/classroom', (f) => (f.extraFiles['content/classroom/notes.md'] = 'x'), /content\/classroom\/notes\.md: unexpected file/],
   ['a file for an unknown language', (f) => (f.extraFiles['content/classroom/my-sleep/index.de.yml'] = 'x: 1'), /index\.de\.yml: unexpected file/],
@@ -421,6 +494,145 @@ test('gaps to fill in are found', () => {
   for (const text of ['Je dors bien.', 'Et après…', 'Attends...']) assert.equal(findGap(text), null, text);
 });
 
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Round 2: what must pass, and the text rules on their own
+
+test('a show page may name a claim of the kit, and a step may read claims and give a board line', async () => {
+  const { errors } = await issuesFor((f) =>
+    both(f, 'my-sleep', (k, l) => {
+      k.show = [{ title: l === 'fr' ? 'Le fait' : 'The fact', text: l === 'fr' ? 'Lisez-le ensemble.' : 'Read it together.', claim: 'sleep-need' }];
+      k.teacher.parts[0].steps[3].read = ['sleep-need', 'screens-in-bedroom'];
+    }),
+  );
+  assert.deepEqual(errors, []);
+});
+
+test('claim statements read aloud are not counted in the teacher budget', async () => {
+  const { errors } = await issuesFor((f) => {
+    f.guideline.claims[0].statement.fr = `${words(65, 'il')}.`;
+    f.guideline.claims[1].statement.fr = `${words(65, 'il')}.`;
+    const steps = sleep(f).fr.teacher.parts[0].steps;
+    steps[0].read = ['sleep-need', 'screens-in-bedroom'];
+    steps[1].read = ['sleep-need', 'screens-in-bedroom'];
+    sleep(f).fr.pupil.a.blocks.splice(1, 1, { id: 'fact', type: 'say', text: 'Le sommeil compte.' });
+    sleep(f).fr.pupil.b.blocks.splice(1, 2, { id: 'fact', type: 'say', text: 'Le sommeil compte.' });
+    delete sleep(f).en;
+  });
+  assert.deepEqual(errors, []);
+});
+
+test('an avoid entry does not block a longer ordinary word', async () => {
+  const { errors } = await issuesFor((f) => {
+    sleep(f).fr.poster.lines = ['Accrochez le suivi au tableau.'];
+    sleep(f).fr.family.together.steps[1] = 'On accroche l’affiche dans la cuisine.';
+    delete sleep(f).en;
+  });
+  assert.deepEqual(errors, []);
+});
+
+test('a count of a help number is fine in teacher text, not in pupil text', async () => {
+  const teacher = await issuesFor((f) => {
+    f.crisis = CRISIS;
+    sleep(f).fr.teacher.why[1].text = 'Une synthèse de 119 études le montre.';
+    delete sleep(f).en;
+  });
+  assert.deepEqual(teacher.errors, []);
+  const pupil = await issuesFor((f) => {
+    f.crisis = CRISIS;
+    sleep(f).fr.pupil.b.blocks[0].text = 'Une synthèse de 119 études le montre.';
+  });
+  assert.match(pupil.errors.join('\n'), /pupil\.b\.blocks\.0\.text: "119" is a help-line number/);
+});
+
+test('help numbers: no count exemption in child text, call words before or after a number', () => {
+  const help = new Set(['119', '112', '123', '15']);
+  for (const text of ['appelez le 119 sans attendre', 'Appelle le 112 tout de suite', '۱۲۳ را بگیر', '117 études']) {
+    assert.ok(findPhoneNumber(text, new Set([...help, '117']), { child: true }), text);
+  }
+  assert.ok(findPhoneNumber('۱۲۳ را بگیر', new Set(), { child: true }), 'a Persian dial phrase after any number');
+  assert.ok(findPhoneNumber('Call 911 now.', new Set()), 'a call verb before a number');
+  assert.ok(findPhoneNumber('Appelez le 15.', help), 'a two-digit emergency number after a call verb');
+  assert.ok(findPhoneNumber('اتصل بالرقم 123', new Set()), 'Arabic call verb');
+  assert.ok(findPhoneNumber('Llama al 024.', new Set()), 'Spanish call verb');
+  assert.ok(findPhoneNumber('appelez le 119 sans attendre', help), 'teacher text: "le" before a help number');
+  assert.equal(findPhoneNumber('117 études suivies dans le temps', new Set(['117'])), null, 'teacher text: a count');
+  assert.equal(findPhoneNumber('Le 15 mars, la classe fête le printemps.', help), null);
+  assert.equal(findPhoneNumber('Appelez 12 élèves au tableau.', new Set()), null);
+});
+
+test('invisible characters are refused, except ZWNJ in Persian', () => {
+  for (const [text, locale] of [['10​heures', 'fr'], ['two⁠hours', 'en'], ['add­iction', 'en'], ['﻿titre', 'fr'], ['a‮b', 'en'], ['می‌خواهم', 'ar'], ['x‍y', 'fa']]) {
+    assert.ok(findFormatChar(text, locale), `${locale}: ${JSON.stringify(text)}`);
+  }
+  assert.equal(findFormatChar('می‌خواهم', 'fa'), null);
+  assert.equal(findFormatChar('Bien dormir !', 'fr'), null, 'a narrow no-break space is a space, not a format character');
+});
+
+test('matching sees through invisible characters, full-width digits and ZWNJ', () => {
+  for (const text of ['Je dors 10​heures', 'two⁠hours', '２ heures', '۲‌ساعت', '۲ ساعته', 'دو ساعته']) assert.ok(findTimeFigure(text), JSON.stringify(text));
+  assert.ok(findAvoided('add­iction', ['addict*'], 'en'));
+  assert.ok(findPhoneNumber('06​12​34​56​78', new Set(), { child: true }));
+});
+
+test('Arabic: tashkeel, tatweel, alef forms and the prefixes و ف ب ل ك ال', () => {
+  for (const text of ['الإدمان', 'بالإدمان', 'لإدمان', 'ادمان', 'إِدْمَان', 'إدمـــان', 'وللإدمان', 'آثار الإدمان']) assert.ok(findAvoided(text, ['إدمان'], 'ar'), text);
+  assert.equal(findAvoided('مدمن', ['إدمان'], 'ar'), null);
+  for (const text of ['ثلاثُ ساعاتٍ', 'ساعَتين', 'وساعتين', 'خمسين دقيقة', 'بعد ثلاث ساعات']) assert.ok(findTimeFigure(text), text);
+});
+
+test('avoid: whole words and their regular forms, a trailing * for longer words', () => {
+  assert.equal(findAvoided('Accrochez le suivi au tableau', ['accro'], 'fr'), null);
+  assert.equal(findAvoided('On accroche l’affiche', ['accro'], 'fr'), null);
+  assert.equal(findAvoided('addiction', ['addict'], 'en'), null);
+  assert.equal(findAvoided('Déposez la dépendance', ['dépendant'], 'fr'), null);
+  for (const [text, list, locale] of [
+    ['Il est accro', ['accro'], 'fr'],
+    ['Des accros', ['accro'], 'fr'],
+    ['ACCRO', ['accro'], 'fr'],
+    ['l’addiction', ['addiction'], 'fr'],
+    ["l'addiction", ['addiction'], 'fr'],
+    ['Une détox', ['detox'], 'fr'],
+    ['Une detox', ['détox'], 'fr'],
+    ['dépendante', ['dépendant'], 'fr'],
+    ['addicted', ['addict'], 'en'],
+    ['zombies', ['zombie'], 'en'],
+    ['addictive', ['addict*'], 'en'],
+    ['adictas', ['adicto'], 'es'],
+    ['اعتیادها', ['اعتیاد'], 'fa'],
+    ['اعتیاد‌ها', ['اعتیاد'], 'fa'],
+    ['temps d’écran', ['temps d’écran'], 'fr'],
+  ]) {
+    assert.ok(findAvoided(text, list, locale), `${locale}: ${text}`);
+  }
+});
+
+test('phone shapes with other separators in child text', () => {
+  for (const text of ['01/23/45/67/89', '01–23–45–67–89', '01 23 45 67 89', '01,23,45,67,89', '0 6 1 2 3 4 5 6 7 8', '０１ ２３ ４５ ６７ ８９']) {
+    assert.ok(findPhoneNumber(text, new Set(), { child: true }), text);
+  }
+  for (const text of ['1, 2, 3', 'Jour 1 à 10', '14/12/2026', '2026-2027']) assert.equal(findPhoneNumber(text, new Set(), { child: true }), null, text);
+});
+
+test('more hour figures: 13 to 19, fifty, quarters, Persian forms; Persian clocks pass', () => {
+  for (const text of ['thirteen hours', 'fifty minutes', 'dix-sept heures', 'cinquante minutes', 'un quart d’heure', 'diecisiete horas', 'cincuenta minutos', 'un cuarto de hora', 'a quarter of an hour', 'سیزده ساعت', 'پنجاه دقیقه', 'ربع ساعت', 'treize heures', 'quatorze minutes', 'nineteen minutes']) {
+    assert.ok(findTimeFigure(text), text);
+  }
+  assert.equal(findTimeFigure('یک ساعت بکش'), null, 'draw a clock');
+  assert.ok(findTimeFigure('یک ساعت بازی کن'), 'play one hour');
+});
+
+test('questions that ask for hours or minutes are found in the five languages', () => {
+  for (const text of ['Combien d’heures dors-tu ?', 'Combien de temps joues-tu ?', 'À quelle heure te couches-tu ?', 'How many hours do you sleep?', 'How long do you play?', 'What time do you go to bed?', '¿Cuántas horas duermes?', '¿A qué hora te acuestas?', 'كم ساعة تنام؟', 'في أي ساعة تنام؟', 'چند ساعت می‌خوابی؟', 'ساعت چند می‌خوابی؟']) {
+    assert.ok(findHoursQuestion(text), text);
+  }
+  for (const text of ['Combien de livres as-tu lus ?', 'How many books?', 'Qu’est-ce qui t’aide à dormir ?', 'چند کتاب خواندی؟']) assert.equal(findHoursQuestion(text), null, text);
+});
+
+test('gaps made of other characters are found', () => {
+  for (const text of ['‗‗‗', '＿＿＿', '…...', '. . . .', '_​_​_']) assert.ok(findGap(text), JSON.stringify(text));
+});
+
 // ---------------------------------------------------------------------------------------------------------------------
 // Scripts
 
@@ -445,6 +657,16 @@ test('content:check reports classroom errors and fails', async () => {
   assert.equal(res.status, 1);
   assert.match(res.stdout, /content\/classroom\/my-sleep\/index\.fr\.yml\n\s+✖ error\s+title: /);
   assert.match(res.stdout, /classroom\s*│\s*3/);
+});
+
+test('the field tables in docs/classroom/format.md are generated from the schemas (npm run classroom:doc)', async () => {
+  const { formatDocTables, replaceGenerated } = await import('./classroom-doc.mjs');
+  const doc = readFileSync(fileURLToPath(new URL('../../docs/classroom/format.md', import.meta.url)), 'utf8');
+  const tables = formatDocTables();
+  assert.match(tables.kit, /\| `teacher\.parts\[\]\.steps\[\]\.read` \| no \| list 0 to 2 of key \|/);
+  assert.match(tables.kit, /\| `pupil\.\{a,b\}\.blocks\[\]\.text` \(say\) \| yes \| text ≤ 200 \|/);
+  assert.match(tables.guideline, /\| `avoid\.fr` \| yes \| list 1 to 100 of text ≤ 60 \|/);
+  assert.equal(replaceGenerated(doc, tables), doc, 'run npm run classroom:doc');
 });
 
 test('the example kit in docs/classroom/format.md is the session fixture, word for word', () => {

@@ -1,6 +1,6 @@
 {
   "$id": "https://github.com/curosee/curosee-content/schema/classroom.schema.json",
-  "description": "content/classroom/<key>/index.<locale>.yml. Parts by kind: session = 1 teacher part, pupil, poster, family, at least one claim, tracker optional; challenge = 3 named parts, pupil with a track block in each level, poster, tracker of 10 days, family with 2 or 3 choices; meeting = 1 part, family; no pupil, poster or tracker. tracker.days is 5, 7 or 10. Block ids are unique in a level; a track block needs a tracker; a goal needs options or lines.",
+  "description": "content/classroom/<key>/index.<locale>.yml. Parts by kind: session = 1 teacher part, pupil, poster, family, at least one claim, tracker optional; challenge = 3 named parts, pupil with a track block in each level, poster, tracker of 10 days, family with 2 or 3 choices (only a challenge has choices); meeting = 1 part, family; no pupil, poster or tracker. family.related is a /print/ or /printables/ slug of ASSET_PAGES. tracker.days is 5, 7 or 10. Block ids are unique in a level; a track block needs a tracker; a goal needs options or lines.",
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
   "properties": {
@@ -14,7 +14,8 @@
         "session",
         "challenge",
         "meeting"
-      ]
+      ],
+      "description": "Decides the parts (Kinds and parts); same in every language"
     },
     "order": {
       "type": "integer",
@@ -338,6 +339,32 @@
                       "type": "string",
                       "minLength": 1,
                       "maxLength": 320,
+                      "allOf": [
+                        {
+                          "pattern": "^\\S(?:.*\\S)?$"
+                        },
+                        {
+                          "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                        },
+                        {
+                          "pattern": "^(?!.*(?:https?:|www\\.))"
+                        }
+                      ]
+                    },
+                    "read": {
+                      "description": "Claim ids whose statement the teacher reads aloud, word for word (not counted in the teacher words)",
+                      "maxItems": 2,
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                      }
+                    },
+                    "board": {
+                      "description": "What the teacher writes on the board (pupils read it)",
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 120,
                       "allOf": [
                         {
                           "pattern": "^\\S(?:.*\\S)?$"
@@ -1407,6 +1434,7 @@
           }
         },
         "writeIn": {
+          "description": "Blank lines for the class goal",
           "type": "integer",
           "minimum": 0,
           "maximum": 6
@@ -1476,7 +1504,8 @@
         "days": {
           "type": "integer",
           "minimum": 5,
-          "maximum": 10
+          "maximum": 10,
+          "description": "5, 7 or 10; 10 for a challenge"
         }
       },
       "required": [
@@ -1574,6 +1603,7 @@
           "additionalProperties": false
         },
         "choices": {
+          "description": "Challenge only: the family options",
           "minItems": 2,
           "maxItems": 3,
           "type": "array",
@@ -1612,7 +1642,7 @@
           ]
         },
         "related": {
-          "description": "Slug of a library printable",
+          "description": "Slug of a printable: a /print/ or /printables/ page in ASSET_PAGES (scripts/lib/config.mjs)",
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
         }
@@ -1661,6 +1691,10 @@
                 "pattern": "^(?!.*(?:https?:|www\\.))"
               }
             ]
+          },
+          "claim": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
           }
         },
         "required": [

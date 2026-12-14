@@ -675,7 +675,9 @@ collections:
                 fields:
                   - { name: minutes, label: Minutes, widget: number, value_type: int, min: 1, max: 60, i18n: true }
                   - { name: title, label: Title, widget: string, i18n: true, maxlength: 50, pattern: *line_pattern }
-                  - { name: do, label: What to do, widget: text, i18n: true, maxlength: 320, pattern: *line_pattern }
+                  - { name: do, label: What to do, widget: text, i18n: true, maxlength: 320, pattern: *line_pattern, hint: 'Never retype a claim’s figure here: put the claim in “Claims to read aloud”.' }
+                  - { name: read, label: Claims to read aloud (their statement prints word for word), label_singular: claim, widget: list, i18n: true, required: false, max: 2, field: *claim_id }
+                  - { name: board, label: On the board (pupils read it), widget: string, i18n: true, required: false, maxlength: 120, pattern: *line_pattern }
                   - name: ask
                     label: Questions to ask
                     label_singular: question
@@ -848,9 +850,9 @@ collections:
             fields:
               - { name: title, label: Title, widget: string, i18n: true, maxlength: 60, pattern: *line_pattern }
               - { name: steps, label: Steps, label_singular: step, widget: list, i18n: true, min: 2, max: 4, field: *line_160 }
-          - { name: choices, label: Family choices (a challenge needs them), label_singular: choice, widget: list, i18n: true, required: false, min: 2, max: 3, field: { name: line, label: Text, widget: text, i18n: true, maxlength: 120, pattern: *line_pattern } }
+          - { name: choices, label: Family choices (a challenge only; it needs them), label_singular: choice, widget: list, i18n: true, required: false, min: 2, max: 3, field: { name: line, label: Text, widget: text, i18n: true, maxlength: 120, pattern: *line_pattern } }
           - { name: slip, label: Return slip sentence, widget: text, i18n: true, required: false, maxlength: 160, pattern: *line_pattern, hint: 'Never asks for hours, devices or rules.' }
-          - { name: related, label: Related printable (library slug), widget: string, i18n: true, required: false, pattern: *key_pattern }
+          - { name: related, label: Related printable (slug), widget: string, i18n: true, required: false, pattern: *key_pattern, hint: 'A /print/ or /printables/ page known to scripts/lib/config.mjs (ASSET_PAGES), such as bedtime-chart-blank.' }
       - name: show
         label: Pages to show (optional, for a projector)
         label_singular: page
@@ -861,6 +863,7 @@ collections:
         fields:
           - { name: title, label: Title, widget: string, i18n: true, maxlength: 60, pattern: *line_pattern }
           - { name: text, label: Text, widget: text, i18n: true, maxlength: 240, pattern: *line_pattern }
+          - { name: claim, label: Claim id, widget: string, i18n: true, required: false, pattern: *key_pattern }
 
   # ------------------------------------------------------------------------------------------------------------------
   # Offline activity catalog (TASK-023): frontmatter only, no body. Mirrors schema/activity.frontmatter.schema.json

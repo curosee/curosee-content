@@ -8,7 +8,7 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "ba154a5928f2e7eb"
+  sourceHash: "95a8dd94e22d322c"
 icon: glyph-sleep
 title: My sleep
 bigIdea: Sleep helps me feel well, and I can choose an evening habit that helps me sleep.
@@ -34,6 +34,7 @@ teacher:
         - minutes: 10
           title: What helps us sleep
           do: Draw two columns on the board, “helps me sleep” and “does not help”. Pupils call out ideas. Write them all down without judging.
+          board: Helps me sleep. Does not help.
           ask:
             - What helps you fall asleep?
             - What wakes you up or keeps you awake?
@@ -46,7 +47,8 @@ teacher:
           move: true
         - minutes: 8
           title: Today’s fact
-          do: Read the fact on the pupil sheet. Ask pupils why the body needs sleep. Go back to the “helps me sleep” column.
+          do: Read the fact aloud. Ask pupils why the body needs sleep. Go back to the “helps me sleep” column.
+          read: [sleep-need]
           ask:
             - What do you think sleep is for?
           listenFor:
@@ -146,4 +148,4 @@ family:
       - Together, look for what can help them in the evening.
       - In the morning, your child tells you how the night went.
   slip: We talked together about the evening habit.
-  related: bedtime-chart
+  related: bedtime-chart-blank

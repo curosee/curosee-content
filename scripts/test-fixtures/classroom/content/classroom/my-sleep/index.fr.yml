@@ -33,6 +33,7 @@ teacher:
         - minutes: 10
           title: Ce qui aide à dormir
           do: Au tableau, faites deux colonnes, « ça m’aide à dormir » et « ça ne m’aide pas ». Les élèves proposent des idées. Notez tout, sans juger.
+          board: Ça m’aide à dormir. Ça ne m’aide pas.
           ask:
             - Qu’est-ce qui t’aide à t’endormir ?
             - Qu’est-ce qui te réveille ou t’empêche de dormir ?
@@ -45,7 +46,8 @@ teacher:
           move: true
         - minutes: 8
           title: Le fait du jour
-          do: Lisez le fait de la fiche élève. Demandez aux élèves pourquoi le corps a besoin de dormir. Revenez à la colonne « ça m’aide ».
+          do: Lisez le fait à voix haute. Demandez aux élèves pourquoi le corps a besoin de dormir. Revenez à la colonne « ça m’aide ».
+          read: [sleep-need]
           ask:
             - À quoi sert le sommeil, à ton avis ?
           listenFor:
@@ -145,4 +147,4 @@ family:
       - Vous cherchez ensemble ce qui peut l’aider le soir.
       - Le matin, votre enfant vous dit comment s’est passée la nuit.
   slip: Nous avons parlé ensemble de l’habitude du soir.
-  related: bedtime-chart
+  related: bedtime-chart-blank
