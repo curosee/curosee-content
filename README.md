@@ -7,6 +7,7 @@ in English, French, Spanish, Arabic and Persian.
 - **Published by** the CuroSee app, which reads this repository at build time. Merging to `main` does not publish; the app's **Deploy to Production** workflow does ([docs/DEPLOY_TRIGGER.md](docs/DEPLOY_TRIGGER.md)).
 - **The article program** (editorial line, roles, the list of 100): [docs/editorial/playbook.md](docs/editorial/playbook.md).
 - **Rules** for everything else: [AGENTS.md](AGENTS.md) and `.claude/skills/`.
+- **Courses are not here.** They live in [curosee/digital-wellbeing-courses](https://github.com/curosee/digital-wellbeing-courses), with their own standard, format and playbook (`docs/` there). This repository links to them (`/courses/<slug>`) and holds the guidelines they share with the articles (`content/guidelines/`).
 
 ## Layout
 

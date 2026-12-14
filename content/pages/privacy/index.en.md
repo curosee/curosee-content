@@ -2,7 +2,7 @@
 translationKey: privacy
 title: Privacy policy
 description: What personal data CuroSee collects, why we use it, who can see it, how long we keep it, and how to download or delete everything yourself.
-updated: "2026-12-10"
+updated: "2026-12-14"
 sourceLocale: en
 translation:
   status: source
@@ -47,6 +47,7 @@ Data protection officer: [PLACEHOLDER: DPO_CONTACT].
 - **A display name**, only if you choose to give one, and your **preferred language**.
 - **Sign-in data**: dates, IP address and browser type, to protect your account.
 - **Your learning progress**: courses started, lessons completed and badges.
+- **Course reminders.** If you switch on course reminders, we store that choice, the language you chose it in, when and where you agreed, and when we last wrote to you. We use this only to send at most one email a week about a course you paused, and one question a month after you finish a module. The emails contain no tracking pixels and no tracked links. You can stop them at any time from your [dashboard](/dashboard) or from the link in any reminder, without signing in. This data is part of your data download and is erased when you delete your account.
 
 ### When you use a tool
 
@@ -94,7 +95,7 @@ Only the people who run CuroSee, and these service providers, for the tasks list
 | --- | --- | --- |
 | [PLACEHOLDER: HOSTING_PROVIDER] | Hosting our servers and database, in [PLACEHOLDER: SERVER_COUNTRY] | All data stored on CuroSee |
 | Cloudflare | Delivering and protecting the site, bot checks (Turnstile) | IP address, technical signals from your browser |
-| [PLACEHOLDER: SMTP_PROVIDER] | Sending sign-in emails | Your email address |
+| [PLACEHOLDER: SMTP_PROVIDER] | Sending sign-in emails and course reminders | Your email address. In a reminder, also the name of your course and of the lesson or challenge |
 | OpenAI | AI answers | What you type in AI features |
 | Google (Gemini) | AI answers, as a backup | What you type in AI features |
 | Telegram | Delivering contact form messages to us | What you send through the contact form |

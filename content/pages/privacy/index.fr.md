@@ -2,11 +2,11 @@
 translationKey: privacy
 title: "Politique de confidentialité"
 description: "Quelles données CuroSee recueille, pourquoi, qui peut les voir, combien de temps nous les gardons et comment les télécharger ou les supprimer."
-updated: "2026-12-10"
+updated: "2026-12-14"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "22567c6aa2351e19"
+  sourceHash: "8152f53dc27a1692"
 draft: true
 draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)"
 ---
@@ -48,6 +48,7 @@ Délégué à la protection des données : [PLACEHOLDER: DPO_CONTACT].
 - **Un nom affiché**, seulement si vous souhaitez en donner un, et votre **langue préférée**.
 - **Des données de connexion** : dates, adresse IP et type de navigateur, pour protéger votre compte.
 - **Votre progression** : cours commencés, leçons terminées et badges.
+- **Rappels de cours.** Si vous activez les rappels de cours, nous enregistrons ce choix, la langue dans laquelle vous l'avez fait, quand et à quel endroit du site vous avez donné votre accord, et la date de notre dernier e-mail. Nous nous en servons uniquement pour vous envoyer au plus un e-mail par semaine au sujet d'un cours que vous avez mis en pause, et une question un mois après la fin d'un module. Ces e-mails ne contiennent aucun pixel de suivi et aucun lien de suivi. Vous pouvez les arrêter à tout moment depuis votre [tableau de bord](/dashboard) ou avec le lien présent dans chaque rappel, sans vous connecter. Ces informations sont incluses quand vous téléchargez vos données, et elles sont effacées quand vous supprimez votre compte.
 
 ### Quand vous utilisez un outil
 
@@ -95,7 +96,7 @@ Seulement les personnes qui gèrent CuroSee, et les prestataires suivants, pour 
 | --- | --- | --- |
 | [PLACEHOLDER: HOSTING_PROVIDER] | Héberger nos serveurs et notre base de données, situés ici : [PLACEHOLDER: SERVER_COUNTRY] | Toutes les données enregistrées sur CuroSee |
 | Cloudflare | Distribuer et protéger le site, filtrer les robots (Turnstile) | Adresse IP, signaux techniques de votre navigateur |
-| [PLACEHOLDER: SMTP_PROVIDER] | Envoyer les e-mails de connexion | Votre adresse e-mail |
+| [PLACEHOLDER: SMTP_PROVIDER] | Envoyer les e-mails de connexion et les rappels de cours | Votre adresse e-mail. Dans un rappel, aussi le nom de votre cours et celui de la leçon ou du défi |
 | OpenAI | Réponses de l'IA | Ce que vous écrivez dans les fonctions d'IA |
 | Google (Gemini) | Réponses de l'IA, en secours | Ce que vous écrivez dans les fonctions d'IA |
 | Telegram | Nous transmettre les messages du formulaire de contact | Ce que vous envoyez par le formulaire de contact |

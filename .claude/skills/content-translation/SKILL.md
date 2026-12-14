@@ -46,7 +46,7 @@ Never mark your own work `reviewed`. Never translate from a translation; always 
 - Brand and product names in `glossary.yml` → `doNotTranslate` (CuroSee, YouTube, TikTok...).
 - Titles of cited English sources, journal names, DOIs and URLs (add a translated gloss in parentheses if the title matters).
 - Code-like tokens: footnote markers `[^1]`, link targets, `{placeholders}`, frontmatter keys and enum values.
-- Course reserved labels `**Learning Goal:**`, `**Key Takeaway:**`, `**Exercise:**` stay as English tokens in course Markdown; the app renders the localized label.
+- Course lessons are translated in the course repo, under its own rules (`docs/format.md` → Translations, in `curosee/digital-wellbeing-courses`): reserved headings and keys stay in English there.
 
 Everything a reader sees otherwise is translated: headings, alt text, FAQ, descriptions, link text, table headers, image captions. Category labels come from `content/taxonomies/`, not from free text.
 
