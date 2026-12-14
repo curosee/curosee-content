@@ -62,6 +62,15 @@ Two rounds on the French file, two on the English. All were fixed.
   SAFETY (French) said no once: « Trop jeune pour ça ? » did not say for what; the line now names the act. LANGUAGE
   (English) said no once ("minds", a British word). All fixed with the checkers' texts. SOURCES, SAFETY and CLASSROOM on
   the French, and LANGUAGE, SAFETY and SOURCES on the English: yes on the text as it is now.
+- Second correction from the translations, after the checks above: translators into Arabic, Persian and Spanish listed
+  what they found wrong or unclear in the French of four kits, and a language checker and a safety checker in each
+  language ruled on every finding. Only findings that a checker upheld, and that no safety checker refused, were
+  applied, to the French and to the English where it had the same fault. Here: `watchFor[3]` says « peur … de rester
+  sans adulte » ("being left unattended") where it said « d’être seul », which also read as an ordinary fear;
+  `watchFor[0]` names the acts (going home alone, looking after a little one); `why[4]` names the group of studies as
+  the claim note does. Left open: two safety checkers differ on whether the day-5 question « qu’est-ce qui a aidé ? »
+  should name what was helped, as in `hard-to-stop`. SOURCES, SAFETY and CLASSROOM on the French, and LANGUAGE, SAFETY
+  and SOURCES on the English: yes on the text as it is now.
 
 ## Open points
 
@@ -73,13 +82,13 @@ Two rounds on the French file, two on the English. All were fixed.
 
 | Check         | Verdict | Text             | By                                                              | Date       |
 | ------------- | ------- | ---------------- | --------------------------------------------------------------- | ---------- |
-| Writer        |         | e0043bd74be3ac12 | agent (writer)                                                  | 2026-12-14 |
-| Script        | pass    | e0043bd74be3ac12 | content:check                                                   | 2026-12-14 |
-| Sources       | pass    | e0043bd74be3ac12 | agent (source checker)                                          | 2026-12-14 |
-| Safety        | pass    | e0043bd74be3ac12 | agent (safety checker)                                          | 2026-12-14 |
-| Classroom     | pass    | e0043bd74be3ac12 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
+| Writer        |         | 3003498c0f0b299f | agent (writer)                                                  | 2026-12-14 |
+| Script        | pass    | 3003498c0f0b299f | content:check                                                   | 2026-12-14 |
+| Sources       | pass    | 3003498c0f0b299f | agent (source checker)                                          | 2026-12-14 |
+| Safety        | pass    | 3003498c0f0b299f | agent (safety checker)                                          | 2026-12-14 |
+| Classroom     | pass    | 3003498c0f0b299f | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
 | Print         | pending |                  |                                                                 |            |
-| Translator en |         | 4b9127c3ad8f6de1 | agent (translator)                                              | 2026-12-14 |
-| Language en   | pass    | 4b9127c3ad8f6de1 | agent (language checker, a different model from the translator) | 2026-12-14 |
-| Sources en    | pass    | 4b9127c3ad8f6de1 | agent (source checker, English file)                            | 2026-12-14 |
-| Safety en     | pass    | 4b9127c3ad8f6de1 | agent (safety checker, English file)                            | 2026-12-14 |
+| Translator en |         | 791e8a4af43cd8ae | agent (translator)                                              | 2026-12-14 |
+| Language en   | pass    | 791e8a4af43cd8ae | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Sources en    | pass    | 791e8a4af43cd8ae | agent (source checker, English file)                            | 2026-12-14 |
+| Safety en     | pass    | 791e8a4af43cd8ae | agent (safety checker, English file)                            | 2026-12-14 |

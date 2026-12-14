@@ -43,6 +43,13 @@ Two rounds and a final read on the French file, two rounds on the English. All w
 - Round 2, SOURCES and CLASSROOM: yes. SAFETY: no, one fix left. The answer to "Combien ?" named the countries that give a number but did not stop the teacher from giving it (`watchFor[0]`). Fixed in the final file with the checker's replacement text, word for word.
 - Final: SOURCES, SAFETY and CLASSROOM read the French file as it is now: yes in each role.
 - English, SAFETY: 0 blockers, 0 to fix, 4 notes. English SOURCES: 1 to fix (the name of the technique group in `why[4]` differed from the English claim note). English LANGUAGE: fixes to 16 fields. Fixed.
+- Second correction from the translations, after the checks above: translators into Arabic, Persian and Spanish listed
+  what they found wrong or unclear in the French of four kits, and a language checker and a safety checker in each
+  language ruled on every finding. Only findings that a checker upheld, and that no safety checker refused, were
+  applied, to the French and to the English where it had the same fault. Here, French only: the `why` text names the
+  group of studies « objectifs, retour et planification », as the claim note and the English do. Required by SOURCES.
+  SOURCES, SAFETY and CLASSROOM on the French, and LANGUAGE, SAFETY and SOURCES on the English: yes on the text as it is
+  now.
 
 ## Open points
 
@@ -56,11 +63,11 @@ Two rounds and a final read on the French file, two rounds on the English. All w
 
 | Check         | Verdict | Text             | By                                                                                 | Date       |
 | ------------- | ------- | ---------------- | ---------------------------------------------------------------------------------- | ---------- |
-| Writer        |         | 7142e1ef5b341aa1 | agent (writer)                                                                     | 2026-12-14 |
-| Script        | pass    | 7142e1ef5b341aa1 | content:check                                                                      | 2026-12-14 |
-| Sources       | pass    | 7142e1ef5b341aa1 | agent (source checker)                                                             | 2026-12-14 |
-| Safety        | pass    | 7142e1ef5b341aa1 | agent (safety checker)                                                             | 2026-12-14 |
-| Classroom     | pass    | 7142e1ef5b341aa1 | agent (classroom checker, as the teacher running the meeting and as the principal) | 2026-12-14 |
+| Writer        |         | 0fc94eef5b35130e | agent (writer)                                                                     | 2026-12-14 |
+| Script        | pass    | 0fc94eef5b35130e | content:check                                                                      | 2026-12-14 |
+| Sources       | pass    | 0fc94eef5b35130e | agent (source checker)                                                             | 2026-12-14 |
+| Safety        | pass    | 0fc94eef5b35130e | agent (safety checker)                                                             | 2026-12-14 |
+| Classroom     | pass    | 0fc94eef5b35130e | agent (classroom checker, as the teacher running the meeting and as the principal) | 2026-12-14 |
 | Print         | pending |                  |                                                                                    |            |
 | Translator en |         | 189f68502f47fe36 | agent (translator)                                                                 | 2026-12-14 |
 | Language en   | pass    | 189f68502f47fe36 | agent (language checker, a different model from the translator)                    | 2026-12-14 |

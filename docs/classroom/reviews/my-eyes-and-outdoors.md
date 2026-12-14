@@ -56,6 +56,16 @@ Two rounds on the French file, two on the English. All were fixed.
   handicap » read as "without health". SAFETY and LANGUAGE (English) said no once (the same grouping, "minding", "or may
   not"). All fixed with the checkers' texts. SOURCES, SAFETY and CLASSROOM on the French, and LANGUAGE, SAFETY and
   SOURCES on the English: yes on the text as it is now.
+- Second correction from the translations, after the checks above: translators into Arabic, Persian and Spanish listed
+  what they found wrong or unclear in the French of four kits, and a language checker and a safety checker in each
+  language ruled on every finding. Only findings that a checker upheld, and that no safety checker refused, were
+  applied, to the French and to the English where it had the same fault. Here: the French family step told the child to
+  look at the sky; it now says the trees or the street, as the English did. `watchFor[2]` covers heat and a recess kept
+  indoors (shade first, no health claim). `watchFor[3]` says « peur … de rester sans adulte » ("being left unattended").
+  Five French steps lost a few words to stay within 330; SAFETY and CLASSROOM confirmed that none was a privacy or
+  safety word (« pliées » stays in the materials line). LANGUAGE (English) said no once: "caring for" for "looking after
+  little ones". SOURCES, SAFETY and CLASSROOM on the French, and LANGUAGE, SAFETY and SOURCES on the English: yes on the
+  text as it is now.
 
 ## Open points
 
@@ -66,13 +76,13 @@ Two rounds on the French file, two on the English. All were fixed.
 
 | Check         | Verdict | Text             | By                                                              | Date       |
 | ------------- | ------- | ---------------- | --------------------------------------------------------------- | ---------- |
-| Writer        |         | ecd19248cc552387 | agent (writer)                                                  | 2026-12-14 |
-| Script        | pass    | ecd19248cc552387 | content:check                                                   | 2026-12-14 |
-| Sources       | pass    | ecd19248cc552387 | agent (source checker)                                          | 2026-12-14 |
-| Safety        | pass    | ecd19248cc552387 | agent (safety checker)                                          | 2026-12-14 |
-| Classroom     | pass    | ecd19248cc552387 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
+| Writer        |         | 07947a19a187c56c | agent (writer)                                                  | 2026-12-14 |
+| Script        | pass    | 07947a19a187c56c | content:check                                                   | 2026-12-14 |
+| Sources       | pass    | 07947a19a187c56c | agent (source checker)                                          | 2026-12-14 |
+| Safety        | pass    | 07947a19a187c56c | agent (safety checker)                                          | 2026-12-14 |
+| Classroom     | pass    | 07947a19a187c56c | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
 | Print         | pending |                  |                                                                 |            |
-| Translator en |         | 7a5b186f949bbc3d | agent (translator)                                              | 2026-12-14 |
-| Language en   | pass    | 7a5b186f949bbc3d | agent (language checker, a different model from the translator) | 2026-12-14 |
-| Sources en    | pass    | 7a5b186f949bbc3d | agent (source checker, English file)                            | 2026-12-14 |
-| Safety en     | pass    | 7a5b186f949bbc3d | agent (safety checker, English file)                            | 2026-12-14 |
+| Translator en |         | 17ff5cfb17fab301 | agent (translator)                                              | 2026-12-14 |
+| Language en   | pass    | 17ff5cfb17fab301 | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Sources en    | pass    | 17ff5cfb17fab301 | agent (source checker, English file)                            | 2026-12-14 |
+| Safety en     | pass    | 17ff5cfb17fab301 | agent (safety checker, English file)                            | 2026-12-14 |

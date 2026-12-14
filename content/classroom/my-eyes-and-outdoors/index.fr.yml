@@ -40,7 +40,7 @@ teacher:
         - minutes: 5
           title: "Ce qu’on peut faire dehors"
           board: "Dehors, de jour, on peut…"
-          do: "Face à la fenêtre, ou en rang en fin de récré : par deux, idées pour un enfant de leur âge ; mise en commun."
+          do: "Face à la fenêtre, ou en rang en fin de récré : par deux, idées générales pour un enfant de leur âge ; mise en commun."
           ask:
             - "Que peut faire dehors un enfant de votre âge ?"
           listenFor:
@@ -49,7 +49,7 @@ teacher:
           title: "La lumière du jour et mes yeux"
           read:
             - daylight-eyes
-          do: "Distribuez les fiches. Lisez la phrase. Dites : « La myopie, c’est voir flou de loin. On porte des lunettes pour bien des raisons : ce n’est la faute de personne. On ne regarde jamais le soleil. » Par deux, puis fiche : 6-8 ans, entourer ; 9-12 ans, une phrase."
+          do: "Distribuez les fiches. Lisez la phrase. Dites : « La myopie, c’est voir flou de loin. On porte des lunettes pour bien des raisons : ce n’est la faute de personne. On ne regarde jamais le soleil. » Par deux, puis fiche : 6-8 ans, entourer ce qu’ils aiment dehors ; 9-12 ans, une phrase."
           ask:
             - "À l’école, quand sommes-nous dehors, à la lumière du jour ?"
           listenFor:
@@ -62,14 +62,14 @@ teacher:
           ask:
             - "Quel jeu de cour fait respirer plus vite ? Pourquoi ?"
           listenFor:
-            - "Le loup, la corde à sauter : on court."
+            - "Le loup : on court ; la corde : on saute."
         - minutes: 2
           title: "Pause active : sortie pour de faux"
-          do: "Debout ou assis, on mime : ouvrir la porte, marcher sur place, sauter une flaque. Chacun bouge comme il peut. On se rassoit en chuchotant."
+          do: "Debout ou assis, on mime : ouvrir la porte, marcher sur place, sauter une flaque. Chacun bouge comme il peut. On se rassoit."
           move: true
         - minutes: 10
           title: "Je choisis mon moment dehors"
-          do: "Lisez les choix. Chacun en choisit un ou écrit le sien, sans le dire à voix haute. Dites : « Un moment de la journée d’école : la récré, le trajet. Pas besoin de sortir seul. À la maison, on pourra proposer une idée du tableau. » Aidez tout bas qui hésite."
+          do: "Lisez les choix. Chacun en choisit un ou écrit le sien, sans le dire à voix haute. Dites : « Un moment de la journée d’école : la récré, le trajet. Pas besoin de sortir seul. À la maison, on pourra proposer une idée du tableau. » Aidez tout bas."
           ask:
             - "Quel moment dehors reste possible quand il pleut ?"
           listenFor:
@@ -77,7 +77,7 @@ teacher:
           keep: true
         - minutes: 8
           title: "On partage, on compte"
-          do: "Qui veut montre son choix au voisin. Affiche, sans nombre : « Cinq jours de classe, chacun essaie son moment dehors. » Collez les fiches pliées dans le cahier de liaison. Après la dernière récré, un pompon à chacun : au pot s’il a essayé ; à côté, ce n’est pas raté. Comptez le pot. Assis, qui veut colorie sa case."
+          do: "Qui veut montre son choix au voisin. Affiche, sans nombre : « Cinq jours de classe, chacun essaie son moment dehors. » Collez les fiches dans le cahier de liaison. Après la dernière récré, un pompon à chacun : au pot s’il a essayé ; à côté, ce n’est pas raté. Comptez le pot. Assis, qui veut colorie sa case."
           ask:
             - "Qu’est-ce qui vous aidera à y penser ?"
             - "Jour 5, devant les totaux : qu’est-ce qui a aidé ?"
@@ -88,8 +88,8 @@ teacher:
   watchFor:
     - "Lunettes, « je suis myope », « il est myope parce que… » : il y a bien des raisons, ce n’est la faute de personne. On ne commente pas les yeux d’un autre."
     - "Santé, handicap, sans parc, ne sort pas seul ou n’en a pas le droit (merci, sans commentaire) : récré, trajet, fenêtre comptent ; chacun bouge à sa façon."
-    - "Pluie, nuit tombée après l’école : le préau, la fenêtre ou le trajet comptent aussi. « Les écrans abîment les yeux » ? Revenez à ce qui aide : le dehors."
-    - "Peur de quelqu’un ou d’être seul, souci à la maison, très jeune, et souvent seul ou gardant des petits : à l’écart, suivez l’encadré de protection."
+    - "Pluie, chaleur, récré en classe, nuit tombée : ombre, préau, fenêtre ou trajet comptent. « Les écrans abîment les yeux » ? Revenez à ce qui aide : le dehors."
+    - "Peur de quelqu’un ou de rester sans adulte, souci à la maison, très jeune, et souvent seul ou gardant des petits : à l’écart, suivez l’encadré de protection."
   why:
     - text: "Revue Cochrane 2024 : 5 essais, 10 733 écoliers surtout de 6 à 9 ans, en Asie de l’Est. Après 2 ans, 22,5 % de nouveaux myopes avec plus de temps dehors, contre 26,7 % sans (certitude modérée). D’où « aide à protéger », jamais « empêche ». L’effet sur une myopie déjà là reste incertain ; aucun essai en France."
       claim: daylight-eyes
@@ -182,7 +182,7 @@ family:
     title: "À faire ensemble, votre enfant vous guide"
     steps:
       - "Votre enfant vous montre sa fiche, collée dans ce cahier, et vous propose une chose à faire dehors ensemble."
-      - "Quand vous le pouvez, de jour : quelques pas près de chez vous, un jeu, le ciel vu d’une fenêtre ou d’un balcon. Rien à acheter, rien à préparer."
+      - "Quand vous le pouvez, de jour : quelques pas près de chez vous, un jeu, les arbres ou la rue vus d’une fenêtre ou d’un balcon. Rien à acheter, rien à préparer."
       - "Ensuite, votre enfant vous raconte ce qu’il ou elle a vu ou aimé. Essayer compte, même par temps gris."
   slip: "Coupon facultatif : notre enfant nous a proposé une chose à faire dehors."
 show:

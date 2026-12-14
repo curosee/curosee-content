@@ -8,7 +8,7 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "da51c22aaea18d10"
+  sourceHash: "9edcedb0ff5558fb"
 icon: glyph-board-game
 title: "Why is it hard to stop?"
 bigIdea: "Some games are made to keep you playing longer. Hard to stop? It is not something wrong with you: I choose my signal."
@@ -77,10 +77,10 @@ teacher:
           keep: true
         - minutes: 8
           title: "We share, we count"
-          do: "Volunteers show their signal to a partner. Poster goal, no target: “Five days: everyone tries their own signal.” Staple both sheets for the take-home folder. Each morning, one pompom each: into the box’s cup if they tried the day before, beside it if not. Children color in their square when they like. Count the cup."
+          do: "Volunteers show their signal to a partner. Poster goal, no target: “Five days: everyone tries their own signal.” Staple sheets for the folder. Each morning, one pompom each: into the box’s cup if they tried their signal the day before, beside the cup if not. Children color their square when they like. Count the cup."
           ask:
             - "What will help you remember it?"
-            - "Day 5, with the totals: what helped?"
+            - "Day 5, with the totals: what helped you remember it?"
           keep: true
   levels:
     a: "Ages 6 to 8 (grades 1–2): read everything aloud; on the board, a word and a drawing per idea. Step 2: circle; step 5: draw, circle, or whisper their signal to you. Age 6: two 20-minute halves, split after step 4; you staple the sheets."
@@ -89,7 +89,7 @@ teacher:
     - "Without games or videos, the signal works for a book or a drawing. Never ask a child about devices or playing time; if one tells you, thank them, no comment."
     - "A child names a game meant for older kids: no blame, no questions; it is not today’s topic. On the board, write the idea without naming a game or app."
     - "“My dad can’t stop either”: thank them, no comment. If a screen is the calm moment in a difficult home, the signal does not take it away."
-    - "Worry at home, a scary thing seen, a very young child often alone or looking after little ones? Stop gently, thank them, take them aside, safeguarding box."
+    - "Worry at home, a scary thing seen (stop gently, thank them), a very young child often alone or looking after little ones: take them aside, safeguarding box."
   why:
     - text: "The AAP (2026) describes digital products that put engagement first and encourage prolonged use; France’s 2024 commission names endless scrolling and random rewards; a 2022 study of children’s apps (ages 3 to 5) found such designs common. Describe the feature (“the feed never ends”), not an intent; name no brand."
       claim: designed-to-keep
@@ -180,7 +180,7 @@ poster:
 tracker:
   title: "Our stop signals"
   unit: "pompoms"
-  how: "Each morning at the door, one pompom each in the box: into the cup if they tried their signal the day before; beside it, it is not a failure. Count the cup."
+  how: "Each morning at the door, a pompom each in the box: in the cup if they tried their signal the day before, if not beside the cup: not a failure. Count the cup."
   days: 5
 family:
   title: "Our stop signals"

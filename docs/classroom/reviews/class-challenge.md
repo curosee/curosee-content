@@ -57,6 +57,13 @@ Three rounds on the French file, one on the English. All were fixed.
   repeats "stop gently, thank them", which the safeguarding box says in full. SAFETY and LANGUAGE (English) said no once
   (the grouping of "very young", "minding"). All fixed with the checkers' texts. SOURCES, SAFETY and CLASSROOM on the
   French, and LANGUAGE, SAFETY and SOURCES on the English: yes on the text as it is now.
+- Second correction from the translations, after the checks above: translators into Arabic, Persian and Spanish listed
+  what they found wrong or unclear in the French of four kits, and a language checker and a safety checker in each
+  language ruled on every finding. Only findings that a checker upheld, and that no safety checker refused, were
+  applied, to the French and to the English where it had the same fault. Here, French only: the `why` text names the
+  group of studies « objectifs, retour et planification », as the claim note and the English do. Required by SOURCES.
+  SOURCES, SAFETY and CLASSROOM on the French, and LANGUAGE, SAFETY and SOURCES on the English: yes on the text as it is
+  now.
 
 ## Open points
 
@@ -68,11 +75,11 @@ Three rounds on the French file, one on the English. All were fixed.
 
 | Check         | Verdict | Text             | By                                                              | Date       |
 | ------------- | ------- | ---------------- | --------------------------------------------------------------- | ---------- |
-| Writer        |         | c3ef3953ba1994e1 | agent (writer)                                                  | 2026-12-14 |
-| Script        | pass    | c3ef3953ba1994e1 | content:check                                                   | 2026-12-14 |
-| Sources       | pass    | c3ef3953ba1994e1 | agent (source checker)                                          | 2026-12-14 |
-| Safety        | pass    | c3ef3953ba1994e1 | agent (safety checker)                                          | 2026-12-14 |
-| Classroom     | pass    | c3ef3953ba1994e1 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
+| Writer        |         | a72bbbcc3fe123e8 | agent (writer)                                                  | 2026-12-14 |
+| Script        | pass    | a72bbbcc3fe123e8 | content:check                                                   | 2026-12-14 |
+| Sources       | pass    | a72bbbcc3fe123e8 | agent (source checker)                                          | 2026-12-14 |
+| Safety        | pass    | a72bbbcc3fe123e8 | agent (safety checker)                                          | 2026-12-14 |
+| Classroom     | pass    | a72bbbcc3fe123e8 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
 | Print         | pending |                  |                                                                 |            |
 | Translator en |         | 25e5ffb4f2775dad | agent (translator)                                              | 2026-12-14 |
 | Language en   | pass    | 25e5ffb4f2775dad | agent (language checker, a different model from the translator) | 2026-12-14 |

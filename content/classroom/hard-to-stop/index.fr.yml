@@ -46,7 +46,7 @@ teacher:
         - minutes: 6
           title: "Chifoumi sans fin"
           board: "Deux colonnes : « envie de continuer » et « aide à arrêter »"
-          do: "Par deux, chifoumi. Vous lancez chaque manche : « Chi-fou-mi ! », puis « Encore une ! » Parfois : « Manche surprise, en chuchotant ! » Après deux minutes, arrêtez net. Notez les idées."
+          do: "Par deux, chifoumi. Lancez chaque manche : « Chi-fou-mi ! », puis « Encore une ! » Parfois : « Manche surprise, en chuchotant ! » Après deux minutes, arrêtez net. Notez les idées."
           ask:
             - "Qu’est-ce qui donnait envie de continuer ?"
             - "Qu’est-ce qui aurait aidé à arrêter ?"
@@ -60,7 +60,7 @@ teacher:
           ask:
             - "Qu’est-ce qui donne envie de continuer un jeu, une vidéo, un livre ?"
           listenFor:
-            - "On veut la suite, gagner, voir la surprise."
+            - "La suite, gagner, voir la surprise."
         - minutes: 2
           title: "Pause active : les statues"
           do: "Debout. Mains frappées : on bouge sur place, comme on peut. Main levée et « stop » : on se fige. Trois fois ; on se rassoit."
@@ -82,10 +82,10 @@ teacher:
           keep: true
         - minutes: 8
           title: "On partage, on compte"
-          do: "Qui veut le montre au voisin. Affiche, sans nombre : « Cinq jours, chacun essaie son signal. » Collez les fiches dans le cahier de liaison. Chaque matin, un pompon à chacun : dans le pot de la boîte si l’on a essayé la veille, sinon à côté. Chacun colorie sa case quand il veut. Comptez le pot."
+          do: "Qui veut le montre au voisin. Affiche, sans nombre : « Cinq jours, chacun essaie son signal. » Collez les fiches dans le cahier de liaison. Chaque matin, un pompon à chacun : dans le pot s’il a essayé son signal la veille, sinon à côté du pot. Chacun colorie sa case quand il veut. Comptez le pot."
           ask:
             - "Qu’est-ce qui vous aidera à y penser ?"
-            - "Jour 5, devant les totaux : qu’est-ce qui a aidé ?"
+            - "Jour 5, devant les totaux : qu’est-ce qui a aidé à y penser ?"
           keep: true
   levels:
     a: "6 à 8 ans (CP-CE1) : tout à voix haute ; au tableau, un mot et un dessin par idée. Étape 2 : entourer ; étape 5 : dessiner, entourer, ou dicter son signal tout bas. CP : deux fois 20 minutes (coupure après l’étape 4) ; collez vous-même."
@@ -94,13 +94,13 @@ teacher:
     - "Sans jeux ni vidéos, le signal vaut pour un livre, un dessin. Ne faites dire ni appareils ni temps de jeu ; un élève le dit ? Merci, sans commentaire."
     - "Un élève cite un jeu « pour les grands » : ni reproche ni question, ce n’est pas le sujet du jour. Au tableau, notez l’idée sans nom de jeu ni d’appli."
     - "« Mon père non plus n’arrive pas à arrêter » : merci, sans commentaire. Si l’écran est le moment calme d’une maison difficile, le signal ne le retire pas."
-    - "Souci à la maison, chose vue qui fait peur, très jeune, et souvent seul ou gardant des petits ? Arrêtez doucement, remerciez, à l’écart, encadré de protection."
+    - "Souci familial, chose vue qui fait peur (arrêtez-le doucement, remerciez), très jeune, et souvent seul ou gardant des petits : à l’écart, encadré de protection."
   why:
     - text: "La commission Écrans (2024) décrit des designs qui « visent à maximiser le temps passé en ligne » (défilement infini, récompense aléatoire) ; l’AAP (2026), des outils qui poussent à un usage prolongé. On décrit la fonction (« le fil ne s’arrête jamais »), pas une intention, et on ne nomme aucune marque."
       claim: designed-to-keep
     - text: "Repérer ces fonctions aide à comprendre. Rien ne montre que cela change ce que font les élèves de primaire, ni que cela réduit le temps d’écran : la séance ne le promet pas. Elle donne un savoir-faire : décider de la fin avant de commencer."
       claim: designed-to-keep
-    - text: "Pourquoi un signal choisi, un suivi et un retour au jour 5 : dans une méta-analyse sur le temps d’écran (Jones, 2021 ; 204 études, 0 à 18 ans), les programmes à objectif, suivi et retour ont un peu mieux marché (0,145 contre 0,001). Effets petits ; corrigé du biais de publication, l’effet global tombe presque à zéro."
+    - text: "Pourquoi un signal choisi et un retour au jour 5 : dans une méta-analyse sur le temps d’écran (Jones, 2021 ; 204 études, 0 à 18 ans), le groupe « objectifs, retour et planification » a un peu mieux marché (0,145 contre 0,001). Effets petits ; corrigé du biais de publication, l’effet global tombe presque à zéro."
       claim: goal-and-tracking
     - text: "Le signal décidé avant de commencer est une idée pratique, pas un résultat d’étude sur les enfants. On l’essaie cinq jours, puis on regarde ensemble ce qui a aidé. Le chifoumi fait vivre la difficulté d’arrêter sans montrer aucun écran ni contenu."
 pupil:
@@ -185,7 +185,7 @@ poster:
 tracker:
   title: "Nos signaux pour arrêter"
   unit: "pompons"
-  how: "Chaque matin de classe, à l’entrée, un pompon à chacun dans la boîte : au pot s’il a essayé son signal la veille ; à côté, ce n’est pas raté. Comptez le pot."
+  how: "Chaque matin de classe, à l’entrée, un pompon à chacun : au pot de la boîte s’il a essayé son signal la veille, sinon à côté du pot : pas raté. Comptez le pot."
   days: 5
 family:
   title: "Nos signaux pour arrêter"

@@ -50,6 +50,15 @@ Three rounds on the French file, one on the English. All were fixed; no blocker 
   few words outside the count were cut to stay within the word budget. SOURCES, SAFETY and CLASSROOM then read the
   French again, and LANGUAGE, SAFETY and SOURCES the English. LANGUAGE said no once on the English tracker line ("you're
   still in" for « ce n'est pas raté »). Fixed with its text. All yes on the text as it is now.
+- Second correction from the translations, after the checks above: translators into Arabic, Persian and Spanish listed
+  what they found wrong or unclear in the French of four kits, and a language checker and a safety checker in each
+  language ruled on every finding. Only findings that a checker upheld, and that no safety checker refused, were
+  applied, to the French and to the English where it had the same fault. Here: `watchFor[3]` sent any child who is
+  "often alone" to the safeguarding box; it now says "very young" and adds the child who looks after little ones, as the
+  standard asks. The day-5 question and « ne compte jamais » have their object. Left as it was: bare « Faim » in that
+  line (two safety checkers differ). LANGUAGE (English) said no once: "babysitting" for "looking after little ones".
+  SOURCES, SAFETY and CLASSROOM on the French, and LANGUAGE, SAFETY and SOURCES on the English: yes on the text as it is
+  now.
 
 ## Open points
 
@@ -62,13 +71,13 @@ Three rounds on the French file, one on the English. All were fixed; no blocker 
 
 | Check         | Verdict | Text             | By                                                              | Date       |
 | ------------- | ------- | ---------------- | --------------------------------------------------------------- | ---------- |
-| Writer        |         | 810b9f0adfbe9656 | agent (writer)                                                  | 2026-12-14 |
-| Script        | pass    | 810b9f0adfbe9656 | content:check                                                   | 2026-12-14 |
-| Sources       | pass    | 810b9f0adfbe9656 | agent (source checker)                                          | 2026-12-14 |
-| Safety        | pass    | 810b9f0adfbe9656 | agent (safety checker)                                          | 2026-12-14 |
-| Classroom     | pass    | 810b9f0adfbe9656 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
+| Writer        |         | 08ca50490bbbe94a | agent (writer)                                                  | 2026-12-14 |
+| Script        | pass    | 08ca50490bbbe94a | content:check                                                   | 2026-12-14 |
+| Sources       | pass    | 08ca50490bbbe94a | agent (source checker)                                          | 2026-12-14 |
+| Safety        | pass    | 08ca50490bbbe94a | agent (safety checker)                                          | 2026-12-14 |
+| Classroom     | pass    | 08ca50490bbbe94a | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
 | Print         | pending |                  |                                                                 |            |
-| Translator en |         | 9799550d1aedc9c2 | agent (translator)                                              | 2026-12-14 |
-| Language en   | pass    | 9799550d1aedc9c2 | agent (language checker, a different model from the translator) | 2026-12-14 |
-| Sources en    | pass    | 9799550d1aedc9c2 | agent (source checker, English file)                            | 2026-12-14 |
-| Safety en     | pass    | 9799550d1aedc9c2 | agent (safety checker, English file)                            | 2026-12-14 |
+| Translator en |         | 0557e35ae1f80f13 | agent (translator)                                              | 2026-12-14 |
+| Language en   | pass    | 0557e35ae1f80f13 | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Sources en    | pass    | 0557e35ae1f80f13 | agent (source checker, English file)                            | 2026-12-14 |
+| Safety en     | pass    | 0557e35ae1f80f13 | agent (safety checker, English file)                            | 2026-12-14 |
