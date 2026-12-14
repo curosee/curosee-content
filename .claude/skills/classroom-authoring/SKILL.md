@@ -28,14 +28,18 @@ language checker. Never check a kit you wrote or translated.
    `translation: { status: source }`, today's `updated`.
 3. One big idea, one skill. Steps: a story or picture, then a thinking task; a two-minute movement break
    (`move: true`); the goal the child chooses; the class tracker. Mark with `keep: true` what must not be dropped.
-4. Health facts only as claim ids from `classroom.yml` (`fact`, `poster.claim`, `family.claim`). No number with hours
-   or minutes in child or family text. A claim you need is missing? Ask the claims editor; do not write it yourself.
+4. Health facts only as claim ids from `classroom.yml` (`fact`, `poster.claim`, `family.claim`, `show[].claim`, a
+   step's `read`). When the teacher reads a fact aloud, put the claim in `read`; never retype its figure in `do`. No
+   number with hours or minutes in child or family text, and no question that asks for hours, minutes or a bedtime. A
+   claim you need is missing? Ask the claims editor; do not write it yourself.
 5. Level a (6 to 8): read aloud, pictures, at most 70 words. Level b (9 to 12): at most 200 words, choices and reasons.
    No gap to fill in. No "you must".
-6. Teacher sheet: what to do and say, questions with expected answers, `levels` (for a meeting: with parents of each
-   age band), `watchFor` (a disclosure: listen, then
-   the school's procedure). Session steps at most 330 words.
+6. Teacher sheet: what to do and say, an optional `board` line (pupils read it: child-text rules), questions with
+   expected answers, `levels` (how to run both sheets in one room; for a meeting: with parents of each age band),
+   `watchFor` (a disclosure: listen, then the school's procedure). Session steps at most 330 words. Ages first, class
+   names in brackets: "6 à 8 ans (CP-CE1)".
 7. Family sheet: one message, one activity the child leads, an optional slip that asks for no hours, devices or rules.
+   `choices` only in a challenge. `related` only with a printable slug listed in `ASSET_PAGES`.
 8. Programme lines: quoted wording and the address of the page it was read on, "supports", never "aligned with".
    Leave out any you could not open.
 9. Never: fear, ranking, prizes, a pupil's hours or devices said aloud, the child made responsible for the family, an
@@ -51,13 +55,14 @@ language checker. Never check a kit you wrote or translated.
   `watchFor`. A "no" on safety is final after two rounds.
 - **Classroom checker:** read as a CP and as a CM2 teacher. Can I run this tomorrow with 22 pupils, paper and a board,
   in the minutes given? Is each level readable by its age?
-- Write your verdict in the record with the hash from `npm run classroom:hash -- <key>`. Problems go under Problems,
+- Write your verdict in the record with the hash from `npm run classroom:hash -- <key>`. `content:check` needs a `pass`
+  Sources row and a `pass` Safety row with the current French hash before a kit can leave draft. Problems go under Problems,
   one entry per point: the sentence, why, what to write instead.
 
 ## Checklist: translator and language checker
 
-- Copy the French file to `index.<locale>.yml`. Keep `kind`, block ids, block types and order, and the claim of each
-  `fact`. Translate and adapt: local examples, the reader's country first, "Day 1…" not week days, programme lines of
+- Copy the French file to `index.<locale>.yml`. Keep `kind`, `status`, `tracker.days`, the `claims` list, block ids,
+  block types and order, and every claim id (`fact`, `read`, poster, family, show, why). Translate and adapt: local examples, the reader's country first, "Day 1…" not week days, programme lines of
   that country (or none).
 - Every claim used needs a `statement` and a `teacherNote` in your language in `classroom.yml`, and the language needs a
   `safeguarding` box and an `avoid` list there. Missing? Ask the claims editor.
@@ -75,4 +80,5 @@ language checker. Never check a kit you wrote or translated.
   tell children; never an hour limit.
 - `safeguarding` per language: the school's procedure and designated person, listen, do not question, do not promise
   secrecy. No phone number.
-- `avoid` per language: at least the words of `standard.md` → Words to avoid.
+- `avoid` per language: at least the words of `standard.md` → Words to avoid. An entry matches the whole word and its
+  regular forms; end it with `*` (quoted in YAML) only when every longer word it starts is one to avoid.

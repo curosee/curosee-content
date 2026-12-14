@@ -48,9 +48,12 @@ the child chooses, a simple tracker and feedback, with the family doing a task t
 
 A sentence about health in pupil, poster or family text must be a claim from `content/guidelines/classroom.yml`.
 
-- A figure reaches a child or a family **only through a claim id**: a `fact` block, `poster.claim` or `family.claim`.
-  The template prints the claim's `statement` word for word. `content:check` refuses a number followed by an hour or
-  minute word anywhere else in that text, in all five languages.
+- A figure reaches a child or a family **only through a claim id**: a `fact` block, `poster.claim`, `family.claim`,
+  `show[].claim`, or a step's `read`. The template prints the claim's `statement` word for word. `content:check` refuses
+  a number followed by an hour or minute word anywhere else in that text, in all five languages.
+- **A teacher never retypes a claim's figure in `do`.** When the teacher reads a fact aloud, the claim goes in the
+  step's `read` (at most two) and the sheet prints its statement. `do` says what to do with it ("Read the fact aloud.
+  Ask why the body needs sleep."). The statements in `read` do not count in the 330 words.
 - Every claim a kit uses is in its `claims` list; the kit page shows them with their sources.
 - `verdict: careful` means the wording is the only safe one ("one to two hours outdoors" is attributed to its source,
   screens and mood are a small link that runs both ways). Do not paraphrase it.
@@ -67,10 +70,17 @@ No daily limit for ages 6 to 12 is given by WHO, by the 2026 US paediatric polic
 no limit, suggests none and asks no child to count hours. There is no single legal age for social media either: write
 "check the rule where you live".
 
+**Kits never ask for hours.** No prompt, option list, return slip or question to the class asks for an amount of hours
+or minutes, or for a clock time ("Combien d'heures dors-tu ?", "What time do you go to bed?"). `content:check` refuses
+these questions in child and family text and in the teacher's `ask` lines, in the five languages.
+
 ## Words to avoid
 
-The list per language is `avoid` in `classroom.yml`; `content:check` refuses those words, and every longer word they
-start, in pupil, poster, tracker and family text.
+The list per language is `avoid` in `classroom.yml`; `content:check` refuses those words in pupil, poster, tracker,
+board and family text. An entry matches the whole word and its regular forms, whatever the case and accents ("accro"
+refuses "accros", not "accrocher"); an entry that ends in `*` also refuses every longer word it starts (`addict*`
+refuses "addiction"). Write a stem with `*` only when every word it starts is one to avoid. Details:
+[format.md](format.md#how-avoid-entries-match).
 
 - **French:** the programmes never use "addiction", "détox" or "dépendance" for primary pupils, so the class material
   does not either. Use the programme's own words: "usage responsable du numérique", "usage raisonné", "règles d'hygiène
@@ -91,7 +101,16 @@ does not help", with the reason. A first-grade reader manages about 30 to 60 wor
 compare options and argue. Offer choices and ask for their reasons; avoid orders.
 
 **Both.** Speak to the child ("tu", "you"). Plain, concrete words, short sentences. One idea per block. Black and white,
-large type and wide spacing are the template's job: do not ask for colour or for a special font.
+large type and wide spacing are the template's job: do not ask for colour or for a special font. A `board` line is
+read by the pupils: the same rules apply to it. No invisible characters (zero-width spaces, soft hyphens): they hide a
+word from the checks, and `content:check` refuses them.
+
+**Ages and class names.** In French teacher text, write the ages first and add the class names in brackets where they
+help: "6 à 8 ans (CP-CE1)". Pupil, poster and family text uses neither ages nor class names. Outside the teacher text,
+class names appear only in each country's programme lines.
+
+**Classes of several levels.** `teacher.levels` says how to run both sheets in one room, for example who works alone
+while the teacher reads aloud to the younger pupils.
 
 **No fill-in-the-gap.** The 2026 French back-to-school circular says "Les « textes à trous » sont à proscrire". Pupil
 sheets ask for full sentences or drawings: a `write` block gives full lines under a prompt. `content:check` refuses
@@ -108,8 +127,9 @@ anonymous tokens or slips. A track block is the child's own boxes; nobody collec
 ## Help lines and the safeguarding box
 
 - **No help-line or emergency number** in a kit or in `classroom.yml`. Numbers change and differ by country; they live in
-  `content/guidelines/crisis-resources.yml` only. `content:check` refuses phone-like digit runs and any number from that
-  file.
+  `content/guidelines/crisis-resources.yml` only. `content:check` refuses phone-like digit runs, any number from that
+  file and any number after a call word ("appelez le", "call"). In text children or families read there is no
+  exception: "119 études" is refused there too, so write the figure another way or leave it to the teacher text.
 - **The safeguarding box** is `safeguarding.<locale>` in `classroom.yml`, printed on every teacher sheet. It names the
   school's own procedure and the designated person, says to listen and note the child's words, not to question the
   child and not to promise secrecy. It holds no phone number. One text per language; a person checks it for each
@@ -121,7 +141,8 @@ anonymous tokens or slips. A track block is the child's own boxes; nobody collec
 - Quote the programme's own wording in `programme.text`, with the class and subject in `place` and the address of the
   page you read it on in `url`.
 - Say the kit **supports** a programme line, never that it is "aligned with" one.
-- Class names (CP, CM2, grade 4) appear only inside each country's programme lines. Elsewhere, write ages.
+- Class names (CP, CM2, grade 4) appear in each country's programme lines and, in brackets after the ages, in French
+  teacher text (see [Ages and class names](#text-that-children-read)). Elsewhere, write ages.
 - Do not print wording you could not open.
 
 ## Status
@@ -161,8 +182,10 @@ the language checker runs on a different model from the translator.
 
 ## Review record
 
-One page per kit: `docs/classroom/reviews/<key>.md`. `content:check` refuses a kit that is not a draft without one. It
-follows the article record (`docs/editorial/playbook.md` → Record), with the kit's own checks.
+One page per kit: `docs/classroom/reviews/<key>.md`. It follows the article record (`docs/editorial/playbook.md` →
+Record), with the kit's own checks. `content:check` refuses a kit that is not a draft unless its record is a file with a
+**Sources** row and a **Safety** row whose verdict is `pass` and whose Text is the current hash of the French file. The
+error prints the hash it expects. Change a word of the French file and both checkers read it again.
 
 ```markdown
 # <key>

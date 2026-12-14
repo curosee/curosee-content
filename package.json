@@ -13,6 +13,7 @@
     "content:hash": "node scripts/content-hash.mjs",
     "pocket-aids:hash": "node scripts/pocket-aids-hash.mjs",
     "classroom:hash": "node scripts/classroom-hash.mjs",
+    "classroom:doc": "node scripts/classroom-doc.mjs",
     "schema:build": "node scripts/build-json-schema.mjs",
     "help:build": "node scripts/build-help.mjs",
     "activities:build": "node scripts/build-activities.mjs",

@@ -30,105 +30,185 @@ The kind decides which parts a kit has. A part the kind does not have is refused
 
 | Kind | `teacher.parts` | `pupil` | `teacher.levels` | `poster` | `tracker` | `family` | `show` |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `session` | 1 | a and b | required | required | optional (5, 7 or 10 days) | required | optional |
+| `session` | 1 | a and b | required | required | optional (5, 7 or 10 days) | required, no `choices` | optional |
 | `challenge` | 3, each with a title (before, each day, after) | a and b, each with a `track` block | required | required | required, 10 days | required, with 2 or 3 `choices` | optional |
-| `meeting` | 1 (the outline) | none | required (for parents of each age band) | none | none | required (the handout) | optional |
+| `meeting` | 1 (the outline) | none | required (for parents of each age band) | none | none | required (the handout), no `choices` | optional |
 
 A session also names at least one claim. A `track` block needs a tracker: it prints one box per tracker day. The
 challenge sheet itself says where to stop for a one-week challenge; there is no field for it.
 
 ## Fields
 
-Limits are in characters unless they say words. "List 0 to 6" means the field may be left out.
+The tables below are generated from the schemas by `npm run classroom:doc`; a test fails when they are out of date, so
+they always match the schema. Limits are in characters unless they say words. "Required: no" means the field may be
+left out. `{a,b}` is one row for two fields with the same rules. A pupil block's fields carry the block type in
+brackets.
 
-| Field | Type and limit | Notes |
-| --- | --- | --- |
-| `translationKey` | key | Equals the folder name |
-| `kind` | `session`, `challenge` or `meeting` | Same in every language |
-| `order` | whole number 0 to 999 | Order on the teachers' page |
-| `status` | `pilot` or `published` | Both are public. `pilot` prints "trial version" on every sheet ([standard](standard.md#status)) |
-| `draft` | true or false, optional | `true` in the French file hides the kit in every language; in another file, that language only. Nothing else hides it |
-| `draftReason` | ≤ 200, optional | Why it is a draft |
-| `minutes` | 20 to 60 | Length of the session, or of the challenge's first session |
-| `updated` | date `YYYY-MM-DD` | Printed as month and year in every sheet's footer |
-| `sourceLocale` | `fr` | Kits are written in French first |
-| `translation` | `{ status: source }` in French; `{ status: machine, sourceHash }` in a translation | Only a person sets `reviewed` (with `reviewedBy`, ≤ 120) |
-| `icon` | a glyph key | The `glyph-*` icons of pocket aids, no stickers (`CLASSROOM_GLYPHS` in `scripts/lib/classroom.mjs`) |
-| `title` | ≤ 50 | |
-| `bigIdea` | ≤ 120, one sentence | Printed on the poster: children read it |
-| `skill` | ≤ 120 | |
-| `description` | 120 to 160 | For search and cards |
-| `claims` | list of 0 to 12 claim ids | Ids in `classroom.yml`. At least one for a session |
-| `programme` | list 0 to 6 of `{ place ≤ 80, text ≤ 240, url }` | Programme lines for this language's countries. `text` quotes the programme; `url` (https) is the page it was read on |
-| `teacher` | object | Below |
-| `pupil` | `{ a, b }` | Below. `a`: ages 6 to 8, `b`: ages 9 to 12 |
-| `poster` | `{ headline ≤ 80, lines?, writeIn?, claim? }` | `lines`: 0 to 3, each ≤ 120. `writeIn`: 0 to 6 blank lines for the class goal |
-| `tracker` | `{ title ≤ 50, unit ≤ 40, how ≤ 160, days }` | `days`: 5, 7 or 10. A class total only, never a row per pupil |
-| `family` | object | Below |
-| `show` | list 0 to 8 of `{ title ≤ 60, text ≤ 240 }` | Pages for a class with a projector |
+<!-- classroom:doc kit -->
+
+| Field | Required | Type and limit | Notes |
+| --- | --- | --- | --- |
+| `translationKey` | yes | key |  |
+| `kind` | yes | `session`, `challenge`, `meeting` | Decides the parts (Kinds and parts); same in every language |
+| `order` | yes | whole number 0 to 999 |  |
+| `status` | yes | `pilot`, `published` | pilot and published are both public; pilot prints "trial version" |
+| `draft` | no | true or false | true in the French file hides the kit in every language; in another file, that language only |
+| `draftReason` | no | text ≤ 200 |  |
+| `minutes` | yes | whole number 20 to 60 |  |
+| `updated` | yes | date YYYY-MM-DD |  |
+| `sourceLocale` | yes | `fr` |  |
+| `translation` | yes | object |  |
+| `translation.status` | yes | `source`, `machine`, `reviewed` | Only a person sets reviewed |
+| `translation.sourceHash` | no | 16 hex digits | Hash of the French file this translation was made from (npm run classroom:hash) |
+| `translation.reviewedBy` | no | string ≤ 120 |  |
+| `icon` | yes | a glyph key |  |
+| `title` | yes | text ≤ 50 |  |
+| `{bigIdea,skill}` | yes | text ≤ 120 |  |
+| `description` | yes | text 120 to 160 | 120 to 160 characters, for search and cards |
+| `claims` | no | list 0 to 12 of key | Claim ids in classroom.yml; at least one for a session |
+| `programme` | no | list 0 to 6 of objects (below) | Programme lines for this language's countries |
+| `programme[].place` | yes | text ≤ 80 |  |
+| `programme[].text` | yes | text ≤ 240 |  |
+| `programme[].url` | yes | https URL |  |
+| `teacher` | yes | object |  |
+| `teacher.goal` | yes | text ≤ 160 |  |
+| `teacher.materials` | no | list 0 to 6 of text ≤ 80 |  |
+| `teacher.parts` | yes | list 1 to 3 of objects (below) |  |
+| `teacher.parts[].title` | no | text ≤ 50 | Needed when there is more than one part |
+| `teacher.parts[].steps` | yes | list 3 to 7 of objects (below) |  |
+| `teacher.parts[].steps[].minutes` | yes | whole number 1 to 60 |  |
+| `teacher.parts[].steps[].title` | yes | text ≤ 50 |  |
+| `teacher.parts[].steps[].do` | yes | text ≤ 320 |  |
+| `teacher.parts[].steps[].read` | no | list 0 to 2 of key | Claim ids whose statement the teacher reads aloud, word for word (not counted in the teacher words) |
+| `teacher.parts[].steps[].board` | no | text ≤ 120 | What the teacher writes on the board (pupils read it) |
+| `teacher.parts[].steps[].{ask,listenFor}` | no | list 0 to 3 of text ≤ 120 |  |
+| `teacher.parts[].steps[].keep` | no | true or false | This step must not be dropped |
+| `teacher.parts[].steps[].move` | no | true or false | This step is the movement break |
+| `teacher.levels` | yes | object | How to run it with ages 6 to 8 (a) and 9 to 12 (b); for a meeting, with their parents |
+| `teacher.levels.{a,b}` | yes | text ≤ 240 |  |
+| `teacher.watchFor` | yes | list 1 to 4 of text ≤ 160 |  |
+| `teacher.why` | no | list 0 to 5 of objects (below) |  |
+| `teacher.why[].text` | yes | text ≤ 320 |  |
+| `teacher.why[].claim` | no | key |  |
+| `pupil` | no | object | a: ages 6 to 8, b: ages 9 to 12 |
+| `pupil.{a,b}` | yes | object |  |
+| `pupil.{a,b}.title` | yes | text ≤ 50 |  |
+| `pupil.{a,b}.blocks` | yes | list 2 to 6 of blocks (below) |  |
+| `pupil.{a,b}.blocks[].id` (say) | yes | key, ≤ 40 | Same in every language |
+| `pupil.{a,b}.blocks[].text` (say) | yes | text ≤ 200 | A short text or question to read |
+| `pupil.{a,b}.blocks[].id` (fact) | yes | key, ≤ 40 | Same in every language |
+| `pupil.{a,b}.blocks[].claim` (fact) | yes | key | Claim id in classroom.yml; its statement prints word for word |
+| `pupil.{a,b}.blocks[].id` (draw) | yes | key, ≤ 40 | Same in every language |
+| `pupil.{a,b}.blocks[].prompt` (draw) | yes | text ≤ 120 |  |
+| `pupil.{a,b}.blocks[].size` (draw) | yes | `s`, `m`, `l` |  |
+| `pupil.{a,b}.blocks[].id` (write) | yes | key, ≤ 40 | Same in every language |
+| `pupil.{a,b}.blocks[].prompt` (write) | yes | text ≤ 120 |  |
+| `pupil.{a,b}.blocks[].lines` (write) | yes | whole number 1 to 6 |  |
+| `pupil.{a,b}.blocks[].id` (choose) | yes | key, ≤ 40 | Same in every language |
+| `pupil.{a,b}.blocks[].prompt` (choose) | yes | text ≤ 120 |  |
+| `pupil.{a,b}.blocks[].options` (choose) | yes | list 2 to 6 of objects (below) |  |
+| `pupil.{a,b}.blocks[].options[].label` (choose) | yes | text ≤ 40 |  |
+| `pupil.{a,b}.blocks[].options[].icon` (choose) | no | a glyph key |  |
+| `pupil.{a,b}.blocks[].many` (choose) | no | true or false | Tick several (default: one) |
+| `pupil.{a,b}.blocks[].id` (goal) | yes | key, ≤ 40 | Same in every language |
+| `pupil.{a,b}.blocks[].prompt` (goal) | yes | text ≤ 120 |  |
+| `pupil.{a,b}.blocks[].options` (goal) | no | list 0 to 4 of objects (below) |  |
+| `pupil.{a,b}.blocks[].options[].label` (goal) | yes | text ≤ 40 |  |
+| `pupil.{a,b}.blocks[].options[].icon` (goal) | no | a glyph key |  |
+| `pupil.{a,b}.blocks[].lines` (goal) | yes | whole number 0 to 6 | 0 when the child only picks an option |
+| `pupil.{a,b}.blocks[].id` (track) | yes | key, ≤ 40 | Same in every language |
+| `pupil.{a,b}.blocks[].prompt` (track) | yes | text ≤ 120 |  |
+| `poster` | no | object |  |
+| `poster.headline` | yes | text ≤ 80 |  |
+| `poster.lines` | no | list 0 to 3 of text ≤ 120 |  |
+| `poster.writeIn` | no | whole number 0 to 6 | Blank lines for the class goal |
+| `poster.claim` | no | key |  |
+| `tracker` | no | object | A class total only, never a row per pupil |
+| `tracker.title` | yes | text ≤ 50 |  |
+| `tracker.unit` | yes | text ≤ 40 |  |
+| `tracker.how` | yes | text ≤ 160 |  |
+| `tracker.days` | yes | whole number 5 to 10 | 5, 7 or 10; 10 for a challenge |
+| `family` | yes | object |  |
+| `family.title` | yes | text ≤ 60 |  |
+| `family.message` | yes | text ≤ 240 |  |
+| `family.claim` | no | key |  |
+| `family.together` | yes | object |  |
+| `family.together.title` | yes | text ≤ 60 |  |
+| `family.together.steps` | yes | list 2 to 4 of text ≤ 160 |  |
+| `family.choices` | no | list 2 to 3 of text ≤ 120 | Challenge only: the family options |
+| `family.slip` | no | text ≤ 160 | Return-slip sentence; never asks for hours, devices or rules |
+| `family.related` | no | key | Slug of a printable: a /print/ or /printables/ page in ASSET_PAGES (scripts/lib/config.mjs) |
+| `show` | no | list 0 to 8 of objects (below) |  |
+| `show[].title` | yes | text ≤ 60 |  |
+| `show[].text` | yes | text ≤ 240 |  |
+| `show[].claim` | no | key |  |
+
+<!-- /classroom:doc kit -->
 
 ### Teacher sheet
 
-| Field | Type and limit | Notes |
-| --- | --- | --- |
-| `teacher.goal` | ≤ 160 | |
-| `teacher.materials` | list 0 to 6, each ≤ 80 | |
-| `teacher.parts` | list, by kind | Each part: `title` (≤ 50, needed when there is more than one part) and `steps` (3 to 7) |
-| step `minutes` | 1 to 60 | |
-| step `title` | ≤ 50 | |
-| step `do` | ≤ 320 | What the teacher does and says |
-| step `ask` | list 0 to 3, each ≤ 120 | Questions to ask |
-| step `listenFor` | list 0 to 3, each ≤ 120 | Answers to expect |
-| step `keep` | true, optional | This step must not be dropped (marked on the sheet) |
-| step `move` | true, optional | This step is the movement break |
-| `teacher.levels` | `{ a ≤ 240, b ≤ 240 }` | How to run it with ages 6 to 8 and 9 to 12 (for a meeting: with their parents). Required for every kind |
-| `teacher.watchFor` | list 1 to 4, each ≤ 160 | |
-| `teacher.why` | list 0 to 5 of `{ text ≤ 320, claim? }` | The optional second page |
+- `teacher.parts`: one part for a session or a meeting, three named parts for a challenge (before, each day, after).
+  Each part has 3 to 7 steps.
+- A step's `do` says what the teacher does and says. A step marked `keep` must not be dropped (the sheet marks it); the
+  step marked `move` is the movement break.
+- `read`: claims whose `statement` the teacher reads aloud. The sheet prints each statement word for word. A teacher
+  never retypes a claim's figure in `do`: the claim goes in `read`. Each id must be in the kit's `claims`.
+- `board`: one line the teacher writes on the board. Pupils read it, so it follows the rules of child text.
+- `ask`: questions to ask; `listenFor`: answers to expect.
+- `teacher.levels`: how to run the kit with ages 6 to 8 (`a`) and 9 to 12 (`b`); for a meeting, with their parents.
+  In a class of several levels, say how to run both sheets in one room.
+- `teacher.why`: the optional second page; a paragraph may name the claim it explains.
 
-The steps of a session fit one page: at most 330 words for part titles, step titles, `do`, `ask` and `listenFor`
-together. The safeguarding box is not a field: it comes from `classroom.yml` and is printed on every teacher sheet.
+The steps of a session fit one page: at most **330 words** for step titles, `do`, `board`, `ask` and `listenFor`
+together. Part titles and the statements in `read` are not counted. The safeguarding box is not a field: it comes from
+`classroom.yml` and is printed on every teacher sheet.
 
 ### Pupil sheets
 
-`pupil.a` and `pupil.b` each have a `title` (≤ 50) and 2 to 6 `blocks`. Each block has an `id` (kebab-case, ≤ 40, the
-same in every language) and a `type`:
+`pupil.a` is for ages 6 to 8 and `pupil.b` for ages 9 to 12. Each block has an `id`, the same in every language, and a
+`type`:
 
-| Type | Fields | Prints as |
-| --- | --- | --- |
-| `say` | `text` ≤ 200 | A short text or question to read |
-| `fact` | `claim` | The claim's `statement` from `classroom.yml`, word for word. The only way a health figure reaches a pupil sheet |
-| `draw` | `prompt` ≤ 120, `size` (`s`, `m`, `l`) | A frame to draw in |
-| `write` | `prompt`, `lines` (1 to 6) | Full writing lines under the prompt |
-| `choose` | `prompt`, `options` (2 to 6: `label` ≤ 40, optional glyph `icon`), `many` (optional, true: tick several) | Boxes to tick or pictures to circle |
-| `goal` | `prompt`, `options` (0 to 4, as above), `lines` (0 to 6); options or lines, or both | "My goal": pick one or write my own |
-| `track` | `prompt` | One box per tracker day, numbered "Day 1…" (no week days) |
+| Type | Prints as |
+| --- | --- |
+| `say` | A short text or question to read |
+| `fact` | The claim's `statement` from `classroom.yml`, word for word. With `poster.claim`, `family.claim`, `show[].claim` and `read`, the only way a health figure reaches a child or a family |
+| `draw` | A frame to draw in, of size `s`, `m` or `l` |
+| `write` | Full writing lines under the prompt |
+| `choose` | Boxes to tick or pictures to circle; `many: true` lets the child tick several |
+| `goal` | "My goal": pick an option or write my own on the lines. It needs options or lines, or both |
+| `track` | One box per tracker day, numbered "Day 1…" (no week days). It needs a tracker |
+
+An option `icon` is a glyph key (`CLASSROOM_GLYPHS` in `scripts/lib/classroom.mjs`); stickers are refused.
 
 Word budgets, counted by `content:check`: level a at most **70 words**, level b at most **200 words**, title and every
 block included. A `fact` counts the words of its statement in that language. Words are split on spaces, so a Persian
 word joined by a zero-width non-joiner counts once, and punctuation alone is not a word.
 
-### Family sheet
+### Poster, tracker, family sheet and pages to show
 
-| Field | Type and limit | Notes |
-| --- | --- | --- |
-| `family.title` | ≤ 60 | |
-| `family.message` | ≤ 240 | One message |
-| `family.claim` | claim id, optional | Prints that claim's statement under the message |
-| `family.together` | `{ title ≤ 60, steps }` | 2 to 4 steps, each ≤ 160, that the child leads |
-| `family.choices` | list 2 to 3, each ≤ 120 | Required for a challenge: the family options |
-| `family.slip` | ≤ 160, optional | Return-slip sentence. Never asks for hours, devices or rules |
-| `family.related` | key, optional | Slug of a library printable |
+- `poster.writeIn`: blank lines on which the class writes its goal.
+- `tracker`: one class total, never a row per pupil. `days` is 5, 7 or 10; a challenge has 10, and its sheet says where
+  to stop for a one-week challenge.
+- `family.together`: steps the child leads. `family.choices` exists only on a challenge, which needs 2 or 3 of them.
+- `family.slip`: the return-slip sentence. It never asks for hours, devices or rules.
+- `family.related`: a printable the family can use, by slug: a `/print/<slug>` or `/printables/<slug>` page listed in
+  `ASSET_PAGES` in `scripts/lib/config.mjs` (for example `bedtime-chart-blank`). A new printable is added to that list
+  first, in the same pull request as the app page.
+- `show`: pages for a class with a projector. A page may print a claim, like the poster.
 
 ## Languages
 
 - `index.fr.yml` has `translation: { status: source }`.
-- Every other file has the same `kind`, the same pupil block ids and types in the same order (and the same claim in
-  each `fact`), and `translation: { status: machine, sourceHash: "…" }`.
+- Every other file has `translation: { status: machine, sourceHash: "…" }` and the same as the French file: `kind`,
+  `status`, `tracker.days`, the `claims` list, the pupil block ids and types in the same order, and the claim of every
+  `fact`, `read`, `poster`, `family`, `show` and `why` entry that names one.
 - `sourceHash` is the French file's hash. After you bring a translation up to date with the French text, run
   `npm run classroom:hash -- <key> <locale>`. A translation whose `sourceHash` no longer matches is an error: change the
   translations in the same pull request as the French file.
 - The hash covers every field but `translationKey`, `order`, `status`, `draft`, `updated`, `sourceLocale`,
   `translation` and `programme` (programme lines differ by country).
+- A kit language needs `safeguarding` and `avoid` text in that language in `classroom.yml`, and a statement and a
+  teacher note for each of its claims.
 - Translation adapts, it does not transpose: local examples, programme lines of the reader's own country.
 
 ## `classroom.yml`
@@ -137,54 +217,116 @@ One file, with text per language inside. French is required in `statement`, `tea
 each other language is needed as soon as a kit exists in it. A claim counts in a language only when it has both a
 `statement` and a `teacherNote` there.
 
+<!-- classroom:doc guideline -->
+
+| Field | Required | Type and limit | Notes |
+| --- | --- | --- | --- |
+| `schemaVersion` | yes | `1` |  |
+| `id` | yes | `classroom` |  |
+| `lastVerified` | no | date YYYY-MM-DD |  |
+| `{reviewEvery,status}` | no | text ≤ 40 |  |
+| `claims` | yes | list 1 to 80 of objects (below) |  |
+| `claims[].id` | yes | key |  |
+| `claims[].verdict` | yes | `solid`, `careful` | careful: print only the wording given here |
+| `claims[].statement` | yes | object | The wording a child may read, word for word |
+| `claims[].statement.{en,es,ar,fa}` | no | text ≤ 200 |  |
+| `claims[].statement.fr` | yes | text ≤ 200 |  |
+| `claims[].teacherNote` | yes | object |  |
+| `claims[].teacherNote.{en,es,ar,fa}` | no | text ≤ 400 |  |
+| `claims[].teacherNote.fr` | yes | text ≤ 400 |  |
+| `claims[].sources` | yes | list 1 to 8 of objects (below) |  |
+| `claims[].sources[].title` | yes | text ≤ 240 |  |
+| `claims[].sources[].url` | yes | https URL |  |
+| `claims[].sources[].opened` | yes | date YYYY-MM-DD | The day the source was opened again |
+| `claims[].sources[].read` | yes | `full`, `abstract` |  |
+| `safeguarding` | yes | object | The box on every teacher sheet, 1 to 4 paragraphs: no phone number |
+| `safeguarding.{en,es,ar,fa}` | no | list 1 to 4 of text ≤ 400 |  |
+| `safeguarding.fr` | yes | list 1 to 4 of text ≤ 400 |  |
+| `avoid` | yes | object | Words refused in pupil, poster, tracker, board and family text: the whole word and its regular forms; end an entry with * to refuse every longer word it starts |
+| `avoid.{en,es,ar,fa}` | no | list 1 to 100 of text ≤ 60 |  |
+| `avoid.fr` | yes | list 1 to 100 of text ≤ 60 |  |
+| `links` | no | object |  |
+| `links.{en,fr,es,ar,fa}` | no | list 0 to 12 of objects (below) |  |
+| `links.{en,fr,es,ar,fa}[].name` | yes | text ≤ 80 |  |
+| `links.{en,fr,es,ar,fa}[].url` | yes | https URL |  |
+| `links.{en,fr,es,ar,fa}[].text` | yes | text ≤ 160 |  |
+
+<!-- /classroom:doc guideline -->
+
 ```yaml
 schemaVersion: 1
 id: classroom
-lastVerified: "2026-12-14"        # optional, like reviewEvery and status (each ≤ 40)
-claims:                             # 1 to 80
-  - id: sleep-need                  # kebab-case, used by kits
-    verdict: solid                  # solid | careful (careful: print only this wording)
-    statement:                      # the wording a child may read, ≤ 200, per language
+lastVerified: "2026-12-14"
+claims:
+  - id: sleep-need                  # used by kits
+    verdict: solid                  # careful: print only this wording
+    statement:                      # the wording a child may read, per language
       fr: Les enfants de 6 à 12 ans ont besoin d’environ 9 à 12 heures de sommeil.
       en: Children aged 6 to 12 need about 9 to 12 hours of sleep.
-    teacherNote:                    # ≤ 400, per language, shown to teachers with the sources
+    teacherNote:                    # shown to teachers with the sources
       fr: …
       en: …
-    sources:                        # 1 to 8; title ≤ 240
+    sources:
       - title: Paruthi et al. 2016, AASM consensus statement
         url: https://doi.org/10.5664/jcsm.5866
         opened: "2026-12-14"        # the day it was opened again
-        read: full                  # full | abstract
-safeguarding:                       # the box on every teacher sheet: 1 to 4 paragraphs ≤ 400, no phone number
+        read: full                  # full or abstract
+safeguarding:                       # the box on every teacher sheet, no phone number
   fr: [ … ]
-avoid:                              # words refused in child and family text: 1 to 100, each ≤ 60
-  fr: [addict, détox, dépendance]
-links:                              # optional: good material by others, on the teachers' page; 0 to 12
+avoid:                              # words refused in child and family text
+  fr: ['addict*', détox, dépendance]
+links:                              # optional: good material by others, on the teachers' page
   fr:
     - { name: …, url: https://…, text: … }
 ```
 
-A word in `avoid` also refuses every longer word it starts: `addict` refuses "addiction" and "addictif". Case does not
-matter.
+### How `avoid` entries match
+
+- An entry matches a whole word and its regular forms: plural, feminine and verb endings ("accro" refuses "accros"),
+  after an elision ("addiction" refuses "l'addiction"), whatever the case and the accents ("detox" refuses "Détox").
+- It does not match a longer ordinary word: "accro" lets "Accrochez le suivi au tableau" pass.
+- An entry that ends in `*` matches every word it starts: `addict*` refuses "addiction", "addictif" and "addictive".
+  Quote it in YAML (`'addict*'`). A `*` anywhere else is refused.
+- An entry of several words matches them in a row ("temps d'écran").
+- In Arabic, the match ignores tashkeel and tatweel, reads أ إ آ as ا, and allows the prefixes و ف ب ل ك ال and their
+  combinations: `إدمان` refuses "الإدمان", "بالإدمان" and "لإدمان". In Persian, a zero-width non-joiner before an
+  ending does not hide the word ("اعتیاد‌ها").
 
 ## What `content:check` refuses
 
 - Anything the schema refuses, and a part the kind does not have.
-- A kit without `index.fr.yml`; a translation of another kind, with other blocks, or with a missing or old `sourceHash`.
+- `family.choices` on a session or a meeting; a `family.related` slug that is not a known printable.
+- A kit without `index.fr.yml`; a translation that differs from the French file in a way listed under
+  [Languages](#languages), or with a missing or old `sourceHash`.
+- A kit language without a safeguarding box or an avoid list in `classroom.yml`.
 - A pupil sheet over its word budget; session steps over 330 words.
-- A claim id that is not in `classroom.yml`, or has no statement in the kit's language; a `fact`, `poster.claim`,
-  `family.claim` or `why` claim that is not in the kit's `claims`.
-- In text children or families read (title, big idea, pupil sheets, poster, tracker, family sheet, pages to show): a
-  number followed by an hour or minute word ("10 heures", "two hours", "۹ ساعت", "20h30"), in any of the five languages
-  and with Latin, Arabic-Indic or Persian digits; a word from `avoid`.
-- Anywhere in a kit or in `classroom.yml`: a digit run that looks like a phone number, or any number listed in
-  `content/guidelines/crisis-resources.yml` (a 3-digit one followed by a word, as in "117 studies", is a count). In
-  claims and the safeguarding box, also 8 or more digits in a row with any separators, as the app refuses them.
-- A goal block with neither options nor lines.
-- On a pupil sheet: a gap to fill in (`___`, `.....`).
+- A claim id that is not in `classroom.yml`, or has no statement and teacher note in the kit's language; a `fact`,
+  `read`, `poster.claim`, `family.claim`, `show[].claim` or `why` claim that is not in the kit's `claims`.
+- Anywhere in a kit or in `classroom.yml`: an invisible format character (zero-width space, soft hyphen, word joiner,
+  byte order mark, direction marks and controls). A zero-width non-joiner is allowed in Persian only.
+- In text children or families read (title, big idea, board lines, pupil sheets, poster, tracker, family sheet, pages
+  to show):
+  - a number followed by an hour or minute word, in any of the five languages, in digits (Latin, Arabic-Indic,
+    Persian or full-width) or in words: "10 heures", "two hours", "dix-sept heures", "un quart d'heure", "۹ ساعت",
+    "دو ساعته", "ثلاث ساعات", "ساعتين", "20h30";
+  - a question that asks for hours, minutes or a clock time: "Combien d'heures…", "How many hours…", "What time…",
+    "¿Cuántas horas…", "كم ساعة", "چند ساعت". The teacher's `ask` lines are checked for this too;
+  - a word from `avoid`;
+  - any number from `content/guidelines/crisis-resources.yml`, and any run of 7 digits or more, whatever separates them
+    (spaces, dots, dashes, slashes, commas).
+- Anywhere else: a digit run that looks like a phone number; a number from `crisis-resources.yml` (in teacher text a
+  3-digit one followed by a word, as in "117 études", is a count, unless "le", "au", "call" or another call word comes
+  before it); a number after a call word ("appelez", "call", "llama", "اتصل", "تماس") or before a Persian dial phrase
+  ("را بگیر"). In claims and the safeguarding box, also 8 or more digits in a row with any separators, as the app
+  refuses them.
+- On a pupil sheet: a gap to fill in (`___`, `‗‗‗`, `＿＿＿`, `_ _ _`, `.....`, `……`, `…...`).
 - Typography by language, as for pocket aids (typographic quotes, French non-breaking spaces, Arabic and Persian
-  punctuation and digits, no direction marks).
-- A kit whose French file is not a draft, without `docs/classroom/reviews/<key>.md`.
+  punctuation and digits).
+- Matching first applies NFKC, so full-width digits and letters count, and reads each invisible character both as
+  nothing and as a space.
+- A kit whose French file is not a draft without a review record `docs/classroom/reviews/<key>.md` that is a file and
+  holds a passing Sources row and a passing Safety row whose Text is the French file's current hash
+  ([standard.md](standard.md#review-record)). The error prints the hash expected.
 
 ## Example: a session in French
 
@@ -228,6 +370,7 @@ teacher:
         - minutes: 10
           title: Ce qui aide à dormir
           do: Au tableau, faites deux colonnes, « ça m’aide à dormir » et « ça ne m’aide pas ». Les élèves proposent des idées. Notez tout, sans juger.
+          board: Ça m’aide à dormir. Ça ne m’aide pas.
           ask:
             - Qu’est-ce qui t’aide à t’endormir ?
             - Qu’est-ce qui te réveille ou t’empêche de dormir ?
@@ -240,7 +383,8 @@ teacher:
           move: true
         - minutes: 8
           title: Le fait du jour
-          do: Lisez le fait de la fiche élève. Demandez aux élèves pourquoi le corps a besoin de dormir. Revenez à la colonne « ça m’aide ».
+          do: Lisez le fait à voix haute. Demandez aux élèves pourquoi le corps a besoin de dormir. Revenez à la colonne « ça m’aide ».
+          read: [sleep-need]
           ask:
             - À quoi sert le sommeil, à ton avis ?
           listenFor:
@@ -340,5 +484,5 @@ family:
       - Vous cherchez ensemble ce qui peut l’aider le soir.
       - Le matin, votre enfant vous dit comment s’est passée la nuit.
   slip: Nous avons parlé ensemble de l’habitude du soir.
-  related: bedtime-chart
+  related: bedtime-chart-blank
 ```
