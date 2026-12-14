@@ -112,6 +112,20 @@ for (const [name, mutate, expected] of failures) {
   });
 }
 
+test('a teacher set (persona teacher, code T1, cards t1-01…) is valid', async () => {
+  const teacher = makeSet('movement-breaks', 'T1');
+  for (const set of Object.values(teacher)) set.persona = 'teacher';
+  const { errors } = await issuesFor(undefined, teacher);
+  assert.deepEqual(errors, []);
+});
+
+test('a teacher set needs a T code', async () => {
+  const teacher = makeSet('movement-breaks', 'H2');
+  for (const set of Object.values(teacher)) set.persona = 'teacher';
+  const { errors } = await issuesFor(undefined, teacher);
+  assert.match(errors.join('\n'), /code H2: teacher sets start with T/);
+});
+
 test('two sets cannot share a code', async () => {
   const { errors } = await issuesFor(undefined, makeSet('second-set', 'P1'));
   assert.match(errors.join('\n'), /set code P1 is already used/);

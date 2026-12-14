@@ -124,8 +124,8 @@ The app (printables, TASK-038) reads these YAML files directly; there is no gene
 
 ```yaml
 translationKey: calm-limit-setter # == folder name
-code: P1                          # P = parent, S = self, H = supporter (persona); unique across sets
-persona: parent
+code: P1                          # P = parent, S = self, H = supporter, T = teacher (persona); unique across sets
+persona: parent                   # parent | self | supporter | teacher (movement breaks for a class)
 icon: glyph-phone-basket          # cover icon, a glyph/sticker name from the app's illustration set
 title: "Calm limits"              # ≤ 40 characters
 description: "…"                  # set cover text and page description, 120–160 characters (hard limit 160)

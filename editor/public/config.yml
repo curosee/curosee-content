@@ -428,7 +428,7 @@ collections:
       default: { field: code, direction: ascending }
     fields:
       - { name: translationKey, label: Set key, widget: string, i18n: duplicate, readonly: true, pattern: *key_pattern }
-      - { name: code, label: Set code, widget: string, i18n: duplicate, readonly: true, pattern: ['^[PSH]\d$', 'P1 to P9 (parents), S1 to S9 (self), H1 to H9 (supporters)'] }
+      - { name: code, label: Set code, widget: string, i18n: duplicate, readonly: true, pattern: ['^[PSHT]\d$', 'P1 to P9 (parents), S1 to S9 (self), H1 to H9 (supporters), T1 to T9 (teachers)'] }
       - name: persona
         label: Who holds the cards
         widget: select
@@ -438,6 +438,7 @@ collections:
           - { value: parent, label: Parent }
           - { value: self, label: Self }
           - { value: supporter, label: Supporter }
+          - { value: teacher, label: Teacher }
       - name: icon
         label: Cover icon
         widget: select
@@ -498,7 +499,7 @@ collections:
         collapsed: true
         summary: '{{id}} {{title}}'
         fields:
-          - { name: id, label: Card id, widget: string, i18n: duplicate, readonly: true, pattern: ['^[psh]\d-\d{2}$', 'Set code and number, for example p1-01'] }
+          - { name: id, label: Card id, widget: string, i18n: duplicate, readonly: true, pattern: ['^[psht]\d-\d{2}$', 'Set code and number, for example p1-01'] }
           - { name: icon, label: Icon, widget: select, i18n: duplicate, options: *icon_options }
           - name: ageBands
             label: Ages
