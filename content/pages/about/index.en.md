@@ -48,7 +48,7 @@ Everything is free, in English, French, Spanish, Arabic and Persian.
 - **We know our limits.** CuroSee gives general information. It does not replace a doctor or a therapist. If someone is in immediate danger, call your local emergency number now. Look for a free helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go to a doctor, a hospital or an adult you trust.
 - **We respect your privacy.** No ads, and we don't sell your data. An account is optional and only needs an email address. Read our [privacy policy](/privacy).
 
-## How our courses are written
+## How our courses are written {#how-courses-are-written}
 
 Our courses are written by AI agents, not by people. The agents work from sources they opened and read. Each source is recorded on a card that says whether the agent read the full text or only the abstract, the short summary at the top of a study. The cards are public in the [course repository](https://github.com/curosee/digital-wellbeing-courses).
 

@@ -6,7 +6,7 @@ updated: "2026-12-14"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "cf255847b8ae684b"
+  sourceHash: "7d67e3ab4124cf81"
 draft: false
 ---
 
@@ -46,7 +46,7 @@ Todo es gratis, en español, inglés, francés, árabe y persa.
 - **Conocemos nuestros límites.** CuroSee da información general. No sustituye a un médico ni a un terapeuta. Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país. Busca una línea de ayuda gratuita en [Find A Helpline](https://findahelpline.com). Si no hay ninguna para tu país, acude a un médico, a un hospital o a un adulto de confianza.
 - **Respetamos tu privacidad.** Sin publicidad, y no vendemos tus datos. La cuenta es opcional y solo pide un correo. Lee nuestra [política de privacidad](/privacy).
 
-## Cómo se escriben nuestros cursos
+## Cómo se escriben nuestros cursos {#how-courses-are-written}
 
 Nuestros cursos los escriben agentes de IA, no personas. Los agentes trabajan a partir de fuentes que han abierto y leído. Cada fuente queda registrada en una ficha que indica si el agente leyó el texto completo o solo el resumen que encabeza el estudio. Las fichas son públicas en el [repositorio de los cursos](https://github.com/curosee/digital-wellbeing-courses).
 
