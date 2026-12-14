@@ -13,7 +13,7 @@ The app reads this repo when it is built, so **merging does not publish: a produ
 | write or edit any text | `docs/editorial/editorial-line.md`, then `.claude/skills/content-writing/SKILL.md` |
 | translate or update a locale file | `.claude/skills/content-translation/SKILL.md` |
 | set titles, descriptions, slugs, links | `.claude/skills/seo-geo/SKILL.md` |
-| work on a course (repo curosee/digital-wellbeing-courses) | `.claude/skills/course-authoring/SKILL.md` |
+| work on a course | the course repo `curosee/digital-wellbeing-courses`: its `docs/standard.md`, `docs/format.md`, `docs/playbook.md` and `docs/rubric.md`. What this repo adds: `.claude/skills/course-authoring/SKILL.md` |
 | write, check or translate a classroom kit (`content/classroom/`) | `docs/classroom/standard.md`, then `.claude/skills/classroom-authoring/SKILL.md` |
 | state any age-based screen guidance | `content/guidelines/screen-time.yml` |
 | mention help lines or emergencies | `content/guidelines/crisis-resources.yml` |
@@ -56,6 +56,8 @@ materials from `content/taxonomies/materials.yml`, hazards, pictogram). All 5 lo
 `content:check` (README → "Offline activities"); treat them as a floor, not a substitute for judgment.
 
 The body of an article takes one of five formats: `docs/editorial/editorial-line.md`.
+
+**Courses are not in this repo.** They live in `curosee/digital-wellbeing-courses` and follow that repo's own standard, format and playbook. This repo links to them (`/courses/<slug>`) and holds the guidelines they must agree with: `screen-time.yml`, `crisis-resources.yml` and the help wording.
 
 ## Workflow for agents
 
@@ -100,7 +102,7 @@ A piece is public when `draft` is not `true`; then every language file present i
 
 ```
 AGENTS.md / CLAUDE.md        agent rules (CLAUDE.md imports this file)
-.claude/skills/              content-writing, content-translation, seo-geo, course-authoring, classroom-authoring
+.claude/skills/              content-writing, content-translation, seo-geo, course-authoring (a pointer to the course repo), classroom-authoring
 content/articles|pages|authors|activities|pocket-aids|taxonomies/
 content/guidelines/          screen-time.yml, crisis-resources.yml, glossary.yml (sources of truth)
 media/                       images (WebP, ≤ 1 MB)

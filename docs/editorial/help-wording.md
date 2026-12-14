@@ -2,6 +2,8 @@
 
 Copy these sentences as they are into `## When to get help`. Never type a help-line or emergency number: they change, and differ by country.
 
+Course lessons (repo `curosee/digital-wellbeing-courses`) use the heading `## Get help`, with the same wording.
+
 Both, in this order, when the subject touches danger, abuse, blackmail or distress.
 
 | | If someone is in danger | If a child talks of hurting themselves |

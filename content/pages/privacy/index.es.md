@@ -2,11 +2,11 @@
 translationKey: privacy
 title: "Política de privacidad"
 description: "Qué datos recoge CuroSee, para qué los usamos, quién puede verlos, cuánto tiempo los guardamos y cómo puedes descargarlos o borrarlos."
-updated: "2026-12-10"
+updated: "2026-12-14"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "22567c6aa2351e19"
+  sourceHash: "57efcb29914c6a2e"
 draft: true
 draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)"
 ---
@@ -48,6 +48,7 @@ Delegado de protección de datos: [PLACEHOLDER: DPO_CONTACT].
 - **Un nombre visible**, solo si quieres dar uno, y tu **idioma preferido**.
 - **Datos de acceso**: fechas, dirección IP y tipo de navegador, para proteger tu cuenta.
 - **Tu avance**: cursos empezados, lecciones terminadas e insignias.
+- **Recordatorios de cursos.** Si activas los recordatorios de cursos, guardamos esa decisión, el idioma en el que la tomaste, cuándo y en qué parte del sitio aceptaste, y cuándo te escribimos por última vez. Solo usamos estos datos para enviarte como máximo un correo a la semana sobre un curso que has dejado en pausa, y una pregunta un mes después de terminar un módulo. Los correos no contienen píxeles ni enlaces de seguimiento. Puedes detenerlos cuando quieras desde tu [panel](/dashboard) o desde el enlace que trae cada recordatorio, sin iniciar sesión. Esta información se incluye cuando descargas tus datos y se borra cuando eliminas tu cuenta.
 
 ### Cuando usas una herramienta
 
@@ -83,6 +84,7 @@ La ley nos pide indicar una base legal para cada uso de tus datos.
 | --- | --- |
 | Gestionar tu cuenta y guardar tu avance y tus resultados | El contrato que tenemos contigo (los [términos de uso](/terms)) |
 | Responderte con IA o usar datos delicados que decidas escribir | Tu consentimiento, que das al escribirlos y enviarlos |
+| Enviarte recordatorios de cursos, si los activas | Tu consentimiento, que das al activarlos. Puedes retirarlo cuando quieras, desde tu panel o desde el enlace que trae cada recordatorio |
 | Proteger el sitio, limitar abusos y medir visitas sin identificarte | Nuestro interés legítimo en ofrecer un servicio seguro y útil |
 | Responder a tus mensajes | Nuestro interés legítimo en contestarte |
 | Guardar los documentos que exige la ley | Obligación legal |
@@ -95,7 +97,7 @@ Solo las personas que gestionan CuroSee y estos proveedores, para las tareas ind
 | --- | --- | --- |
 | [PLACEHOLDER: HOSTING_PROVIDER] | Alojar nuestros servidores y nuestra base de datos, situados en [PLACEHOLDER: SERVER_COUNTRY] | Todos los datos guardados en CuroSee |
 | Cloudflare | Distribuir y proteger el sitio, filtrar robots (Turnstile) | Dirección IP, señales técnicas de tu navegador |
-| [PLACEHOLDER: SMTP_PROVIDER] | Enviar los correos de acceso | Tu correo electrónico |
+| [PLACEHOLDER: SMTP_PROVIDER] | Enviar los correos de acceso y los recordatorios de cursos | Tu correo electrónico. En un recordatorio, también el nombre de tu curso y el de la lección o el reto |
 | OpenAI | Respuestas de la IA | Lo que escribes en las funciones de IA |
 | Google (Gemini) | Respuestas de la IA, como respaldo | Lo que escribes en las funciones de IA |
 | Telegram | Hacernos llegar los mensajes de contacto | Lo que envías por el formulario de contacto |
