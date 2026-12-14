@@ -44,13 +44,13 @@ teacher:
           keep: true
         - minutes: 5
           title: "Ce que fait la classe"
-          do: "Affichez des fiches vierges : une idée par séance, une habitude que l’enfant choisit, une fiche dans le cahier de liaison. Rien n’est noté ni demandé sur les heures. Un appareil dont un enfant a besoin pour parler, entendre, voir, apprendre ou se soigner n’est jamais compté. Ne promettez pas moins d’écrans."
+          do: "Affichez des fiches vierges : une idée par séance, une habitude que l’enfant choisit, une fiche dans le cahier. Rien n’est noté ni demandé sur les heures. Un appareil dont un enfant a besoin pour parler, entendre, voir, apprendre ou se soigner n’est jamais compté. Ne promettez pas moins d’écrans."
         - minutes: 5
           title: "La question des heures"
           read:
             - no-daily-number
             - sleep-need
-          do: "Dites : « Voici ce que nous lisons aux élèves. » Lisez la première phrase, sans rien ajouter. Dites : « Pour le sommeil, il y a un repère, pas une note », puis lisez la seconde. Par deux, quelques réponses, puis le tableau."
+          do: "Dites : « Voici ce que nous lisons aux élèves. » Lisez le premier texte, sans rien ajouter. Dites : « Pour le sommeil, il y a un repère, pas une note », puis le second. Par deux, quelques réponses, puis le tableau."
           board: "À regarder : le sommeil, l’écran la nuit, le dehors, les règles faites ensemble."
           ask:
             - "Au-delà des heures, que regarder chez un enfant ?"
@@ -62,7 +62,7 @@ teacher:
           read:
             - screens-in-bedroom
             - daylight-eyes
-          do: "Lisez les deux phrases. Dites : « Des repères, pas des ordres. Un écran peut dormir loin du lit, même sans chambre à soi. Un appareil nécessaire peut rester. » Par deux, une idée générale ; quelques-unes au tableau, sans heure."
+          do: "Lisez les deux textes. Dites : « Des repères, pas des ordres. Un écran peut dormir loin du lit, même sans chambre à soi. Un appareil nécessaire peut rester. » Par deux, une idée générale ; quelques-unes au tableau, sans heure."
           ask:
             - "Qu’est-ce qui aide un enfant à dormir ? À jouer dehors ?"
           listenFor:
@@ -71,23 +71,23 @@ teacher:
           title: "Ce qui marche déjà"
           read:
             - family-rules-together
-          do: "Lisez la phrase. Par deux, dans sa langue, une chose qui marche, chez soi ou ailleurs, jamais ce qui va mal ; on peut juste écouter. Personne ne rapporte ce que l’autre a dit. Puis quelques idées, notées sans nom ni heure."
+          do: "Lisez la phrase. Dites : « Chaque famille décide. » Par deux, entre familles si possible, dans sa langue, une chose qui marche, chez soi ou ailleurs, jamais ce qui va mal ; on peut juste écouter. Personne ne rapporte ce que l’autre a dit. Puis quelques idées, sans nom ni heure."
           board: "Idées qui marchent :"
           listenFor:
-            - "Lire le soir. Décider avec l’enfant quand la tablette s’arrête."
+            - "Lire le soir. Décider ensemble quand la tablette s’arrête."
         - minutes: 4
           title: "La fiche, et si l’on s’inquiète"
-          do: "Distribuez le document et lisez-le : rien à signer ni à renvoyer. Nommez les contacts de l’école. À qui veut : reparler à part, ou relire le document."
+          do: "Distribuez le document et lisez-le : rien à signer ni à renvoyer. Nommez les contacts. À qui veut : reparler à part, ou le relire."
           board: "Un souci : l’enseignant, la direction, la santé scolaire, votre médecin."
           keep: true
   levels:
-    a: "Parents d’enfants de 6 à 8 ans (CP-CE1) : montrez la fiche à images. L’enfant entoure et dessine. Dites : « Il vous racontera son choix ; lisez la fiche avec lui. » Exemples : une histoire, dans la langue de la maison, un jeu dehors."
-    b: "Parents d’enfants de 9 à 12 ans (CE2-CM2) : montrez la fiche écrite ; l’enfant explique son choix. Téléphone, réseaux : ni âge ni chiffre. Plusieurs niveaux : les deux fiches. Conseil d’école : étapes marquées, sans échange par deux."
+    a: "Parents d’enfants de 6 à 8 ans (CP-CE1) : montrez la fiche à images. L’enfant entoure et dessine. Dites : « Il vous racontera son choix ; regardez la fiche avec lui. » Exemples : une histoire, dans la langue de la maison, un jeu dehors."
+    b: "Parents d’enfants de 9 à 12 ans (CE2-CM2) : montrez la fiche écrite ; l’enfant explique son choix. Téléphone, réseaux : « Vérifiez la règle là où vous vivez », sans âge ni chiffre. Conseil d’école : étapes marquées, sans échange par deux."
   watchFor:
-    - "« Combien ? » : « L’OMS et les experts français n’en donnent pas ; le Canada ou l’Australie, si. » Sans leur chiffre. Ni diagnostic ni règle : leur médecin."
+    - "« Combien ? » : « À cet âge, l’OMS et les experts français n’en donnent pas ; le Canada, l’Australie, si. » Sans chiffre. Ni diagnostic ni règle : leur médecin."
     - "Un parent fait la leçon, en vise un autre ou a honte : coupez poliment, redites « chaque maison est différente », reprenez. Prénom cité : arrêtez doucement."
     - "« L’école donne trop d’écrans » : dites ce que la classe utilise, jamais l’outil d’un élève, ou notez la question pour la direction ou le conseil d’école."
-    - "Un parent confie un danger (violence, adulte inquiétant en ligne) : écoutez à part, sans enquêter ni promettre le secret ; suivez l’encadré le jour même."
+    - "Violence contre un parent ou un enfant, adulte inquiétant en ligne : à part, sans enquêter, promettre le secret ni avertir la famille ; encadré le jour même."
   why:
     - text: "L’OMS (2020) demande de limiter les écrans de loisir sans chiffre, faute de preuves dose-effet. La commission Écrans (2024) : « tout seuil serait nécessairement arbitraire ». L’AAP (2026) invite à aller au-delà des limites de temps. Le Canada ou l’Australie donnent un chiffre : ne dites pas que personne n’en donne."
       claim: no-daily-number

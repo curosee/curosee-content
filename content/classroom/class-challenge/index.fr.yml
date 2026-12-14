@@ -95,30 +95,30 @@ teacher:
       steps:
         - minutes: 1
           title: "La boîte à la porte"
-          do: "À la porte, un pompon à chacun, lâché main fermée dans la boîte : dans le pot si « hier, j’ai fait une chose de ma liste », sinon à côté. Un élève compte le pot avec vous ; notez le total. Ni nom, ni prix, ni nombre à atteindre ; ne demandez jamais qui. À l’accueil, qui veut colorie sa case."
+          do: "À la porte, un pompon à chacun, lâché main fermée dans la boîte : dans le pot si « hier, j’ai fait une chose de ma liste », sinon à côté. Un élève compte le pot avec vous ; notez le total, videz la boîte. Ni nom, ni prix, ni nombre à atteindre ; ne demandez jamais qui. À l’accueil, qui veut colorie sa case."
           keep: true
         - minutes: 2
           title: "L’idée du jour"
           do: "Un volontaire, chaque jour un autre, présente une idée pour ce soir ; ajoutée à la grande feuille, elle entre dans la liste de chacun. Sans volontaire, proposez-en une."
           ask:
             - "Comment la faire seul ? et à plusieurs ?"
-            - "Jour 5, à la place, devant les totaux : qu’est-ce qui vous aide à y penser ?"
+            - "Jour 5, à la place de l’idée du jour, devant les totaux, sans chercher qui : qu’est-ce qui vous aide à y penser ?"
           listenFor:
             - "Une cabane : seul avec une chaise, à plusieurs avec des draps."
         - minutes: 2
           title: "Pause active : le geste du jour"
-          do: "Debout. L’élève de l’idée du jour la mime d’un geste, la classe le refait cinq fois, puis on s’étire. Chacun bouge comme il peut."
+          do: "Debout. L’élève de l’idée du jour (jour 5 : vous) la mime d’un geste, la classe le refait cinq fois, puis on s’étire. Chacun bouge comme il peut."
           move: true
     - title: "Après : ce qu’on garde"
       steps:
         - minutes: 5
           title: "Nos totaux"
-          do: "Après le jour 10 (ou le jour 7 pour un défi plus court), montrez le tableau de suivi. Regardez les totaux ensemble, sans chercher qui. Rappelez que chacun a pris part avec sa liste."
+          do: "Après le jour 10 (ou le jour 7 pour un défi plus court), montrez le tableau de suivi. Regardez les totaux ensemble, sans chercher qui ni comparer avec une autre classe. Rappelez que chacun a pris part avec sa liste."
           ask:
             - "Qu’est-ce que vous remarquez sur nos totaux ?"
             - "Qu’est-ce qui a aidé la classe à y penser ?"
           listenFor:
-            - "Moins le lundi ; plus après une bonne idée du jour."
+            - "Moins après le week-end ; ça monte et ça descend."
             - "La boîte, l’idée du jour, la fiche dans le cahier."
         - minutes: 10
           title: "Ce que je garde"
@@ -139,10 +139,10 @@ teacher:
           ask:
             - "Que voulons-nous garder, tous ensemble ?"
           listenFor:
-            - "L’idée du jour le lundi, lire après la cantine, la liste au mur."
+            - "L’idée du jour après le week-end, lire après la cantine, la liste au mur."
         - minutes: 5
           title: "Quatre semaines plus tard"
-          do: "Notez la date, quatre semaines de classe plus tard, dans l’agenda et sur l’affiche. Ce matin-là, même boîte : pompon dans le pot si « hier, j’ai fait la chose que j’ai gardée ». Écrivez le total sous la dernière case, puis posez la question."
+          do: "Notez la date, quatre semaines de classe plus tard, dans l’agenda et sur l’affiche. Ce matin-là, même boîte, un pompon à chacun : dans le pot si « hier, j’ai fait la chose que j’ai gardée », sinon à côté. Écrivez le total sous la dernière case, puis posez la question."
           ask:
             - "Qu’est-ce qui aide une idée à durer ?"
           listenFor:
@@ -153,8 +153,8 @@ teacher:
   watchFor:
     - "Un élève dit le choix de sa famille, ses heures ou ses règles ? Merci, sans commentaire. Foyer, deux maisons, seul le soir : ne demandez rien ; sa liste suffit."
     - "Pour certains, l’écran est le moment calme : le défi ajoute des idées, il ne retire aucun écran. Pompon à côté du pot, on en est ; nul besoin de mentir."
-    - "Mercredis et week-ends : le matin suivant, « hier » veut dire la veille, même sans classe ; les autres jours ne se rattrapent pas."
-    - "Peur à la maison, chose vue, souvent seul et inquiet, ou très jeune, et souvent seul ou gardant des petits ? À l’écart, suivez l’encadré de protection."
+    - "Mercredis et week-ends : « hier » veut dire la veille, même sans classe ; rien ne se rattrape. Arrivé après le compte ? Ce jour-là, pas de pompon, sans un mot."
+    - "Peur de quelqu’un, de rester sans adulte, chose vue (arrêtez-le doucement, remerciez), très jeune, et souvent seul ou gardant des petits : à l’écart, l’encadré."
   why:
     - text: "Une méta-analyse de 204 études (0 à 18 ans, 2021) trouve un effet un peu plus grand avec le groupe « objectifs, retour et planification » (0,145, contre 0,001 sans). Les effets sont petits ; corrigé du biais de publication, l’effet global tombe presque à zéro. Ce défi ne promet donc aucune baisse du temps d’écran."
       claim: goal-and-tracking
@@ -245,11 +245,11 @@ poster:
 tracker:
   title: "Nos idées, jour après jour"
   unit: "pompons"
-  how: "Chaque matin de classe, chacun lâche un pompon dans la boîte, main fermée : dans le pot si, hier, il a fait une chose de sa liste. On note le total du pot."
+  how: "Chaque matin de classe, un pompon à chacun dans la boîte : dans le pot s’il a fait hier une chose de sa liste, à côté sinon. Comptez le pot, videz la boîte."
   days: 10
 family:
   title: "Dix jours pour faire autrement, à votre façon"
-  message: "En classe, votre enfant a choisi des idées pour ses moments libres, à essayer dix jours d’école. Vous pouvez cocher une case, ou aucune : rien ne revient à l’école. Les devoirs et un appareil dont l’enfant a besoin ne comptent pas."
+  message: "En classe, votre enfant a choisi des idées pour ses moments libres, à essayer dix jours d’école. Vous pouvez cocher une case, ou aucune : rien ne revient à l’école. Les devoirs et un appareil dont l’enfant a besoin ne sont pas concernés."
   together:
     title: "Le premier soir, votre enfant vous guide"
     steps:

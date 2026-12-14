@@ -8,7 +8,7 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "0fc94eef5b35130e"
+  sourceHash: "097465a7a79e7b60"
 icon: glyph-talk
 title: "Screens: a meeting for families"
 bigIdea: "Beyond a number of hours, we can look at sleep, screens at night, time outdoors and rules made together."
@@ -48,7 +48,7 @@ teacher:
           read:
             - no-daily-number
             - sleep-need
-          do: "Say: “Here is what we read to the children.” Read the first sentence; add nothing. Say: “For sleep, there is a guideline, not a score,” then read the second. Partner talk; a few answer; then write the board line."
+          do: "Say: “Here is what we read to the children.” Read the first statement; add nothing. Say: “For sleep, there is a guideline, not a score,” then read the second. Partner talk; a few answer; then write the board line."
           board: "What to look at: sleep, screens at night, time outdoors, rules made together."
           ask:
             - "Beyond hours, what can we notice in a child?"
@@ -60,7 +60,7 @@ teacher:
           read:
             - screens-in-bedroom
             - daylight-eyes
-          do: "Read both sentences. Say: “Guidelines, not orders. A screen can stay away from the bed, even without a bedroom. A device a child needs can stay close.” Pairs share one general idea; a few go on the board, without times."
+          do: "Read both statements. Say: “Guidelines, not orders. A screen can stay away from the bed, even without a bedroom. A device a child needs can stay close.” Pairs share one general idea; a few go on the board, without times."
           ask:
             - "What helps a child sleep? Or play outside?"
           listenFor:
@@ -69,10 +69,10 @@ teacher:
           title: "What already works"
           read:
             - family-rules-together
-          do: "Read the sentence. Say: “In pairs, in your own language, share one thing that works, at home or elsewhere. Not what goes wrong. You can just listen. No one repeats a partner’s words.” Then a few ideas, no names or times."
+          do: "Read the sentence. Say: “Each family decides. In pairs, ideally with another family, in your own language, share one thing that works, at home or elsewhere. Not what goes wrong. You can just listen. No one repeats a partner’s words.” Then a few ideas, no names or times."
           board: "Ideas that work:"
           listenFor:
-            - "Reading at night. Deciding with the child when the tablet stops."
+            - "Reading at night. Deciding together when the tablet stops."
         - minutes: 4
           title: "The handout, and worries"
           do: "Give out the handout; read it aloud: nothing to sign or return. Name the school contacts. Offer a private talk or another read-through to anyone who wants it."
@@ -80,12 +80,12 @@ teacher:
           keep: true
   levels:
     a: "Parents of children aged 6 to 8 (grades 1–2): show the picture sheet. The child circles and draws. Say: “Your child will tell you their choice; go over the sheet together.” Example habits: a story, in the home language; a game outside."
-    b: "Parents of children aged 9 to 12 (grades 3–6): show the written sheet; the child explains their choice. Phones, social media: no age, no figure. Both age groups: both sheets. Parent group meeting: marked steps only, no pair talk."
+    b: "Parents of children aged 9 to 12 (grades 3–6): show the written sheet; the child explains their choice. Phones, social media: “Check the rule where you live,” with no age or figure. Parent group meeting: marked steps only, no pair talk."
   watchFor:
-    - "“How much?”: “WHO and US children’s doctors give no set number; Canada and Australia do.” Don’t give those figures. No diagnosis or home rule: their own doctor."
+    - "“How much?”: “For this age, WHO and US children’s doctors give no set number; Canada and Australia do.” No figures. No diagnosis or home rule: their own doctor."
     - "A parent lectures, singles out another or feels ashamed: cut in politely, repeat “every home is different,” move on. A child’s first name comes up: stop gently."
     - "“The school uses too many screens”: say what the class uses, never a particular student’s tool, or note the question for the principal or the parent group."
-    - "A parent confides a danger (violence, a worrying adult online): listen privately, do not investigate or promise secrecy; follow the safeguarding box that day."
+    - "Violence against a parent or child, a worrying adult online: listen privately; don’t investigate, promise secrecy or tell the family; safeguarding box that day."
   why:
     - text: "WHO (2020) advises limiting recreational screen time, with no number, for lack of dose-response evidence. The AAP (2026) advises moving beyond simple time limits. France’s 2024 screens commission says any threshold would be arbitrary. Canada and Australia do give a number: never say that no one does."
       claim: no-daily-number

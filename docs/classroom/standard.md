@@ -153,6 +153,12 @@ and a token beside the cup is never a failure. The materials line and the steps 
 pupil must ask for becomes a show of hands, and one that clicks into a pot gives a child away (records: class-challenge,
 our-rules).
 
+After each count the teacher writes the total and empties the box, so that one day's tokens are not counted again the
+next day and the totals do not only rise. A pupil who arrives after the count drops no token that day, and nothing is
+said: a lone late token, or a box opened again for one token, would show what that pupil did. A class total is never
+compared with another class. The kit that counts over many days says all three; in a five-day session they are part of
+how the count is run (record: class-challenge).
+
 **A question that could make a child give a private reason** (why they did not, what happens at home) is never
 required; the class can always leave a sentence out, without blame. A required answer makes a private reason public
 (record: our-rules).

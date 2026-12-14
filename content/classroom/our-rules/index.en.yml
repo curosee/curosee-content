@@ -8,9 +8,9 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "84dbbceecfb2080c"
+  sourceHash: "a460fb0046bc3fe5"
 icon: glyph-talk
-title: "Our rules, at school and at home"
+title: "Our rules, at school"
 bigIdea: "A fair rule applies to everyone, says why, and protects. Our class writes its own; each family decides at home."
 skill: "With my class, I write an agreement in “we” sentences, each with its reason, and I look after one sentence."
 description: "A 45-minute lesson for ages 6 to 12: what makes a rule fair, a class agreement on screens at school, and one sentence each child looks after."
@@ -72,23 +72,23 @@ teacher:
         - minutes: 10
           title: "Our agreement, without a vote"
           board: "I don’t agree with…, because…"
-          do: "Groups read sentences. It goes in if nobody objects; if someone does, we reword it, without blame, or we leave it out. Glue three to five strips on the poster."
+          do: "Groups read sentences. It goes in if nobody objects; if someone does, without asking why, we reword it, without blame, or we leave it out. Three to five strips on the poster."
           ask:
             - "Can everyone say yes?"
           listenFor:
-            - "Not everyone likes tag: say “we play together”."
+            - "Not everyone likes tag: “we play together”."
           keep: true
         - minutes: 7
           title: "I look after one sentence"
-          do: "Each child picks one sentence. Looking after it means following it, not watching others. Ages 6–8 circle its time or dictate it; 9–12 copy the sentence and its reason."
+          do: "Each child picks one sentence. Looking after it means trying to follow it, not watching others. Ages 6–8 circle its time or dictate it; 9–12 copy it with its reason."
           ask:
             - "What will help you follow it?"
           keep: true
         - minutes: 5
           title: "Count and share"
-          do: "Staple student sheets into folders; slip family sheets in loose. From tomorrow, at day’s end, in line, give everyone a pompom to drop in the box, hand closed: into the cup if they followed their sentence, beside the cup if not. Count the cup. Each child colors their square when they like."
+          do: "Staple student sheets in folders, family sheets loose. From tomorrow, at day’s end, in line, give everyone a pompom to drop in the box, hand closed: into the cup if they looked after their sentence, beside the cup if not. Count the cup. Each child colors their square when they like."
           ask:
-            - "Day 5, with totals: what helped? What to change?"
+            - "Day 5, with totals: what helped us? What to change in our agreement?"
           keep: true
   levels:
     a: "Ages 6 to 8 (grades 1–2): read everything aloud, pointing to each choice; on the board, a word and a drawing per idea. Groups dictate their sentence; an adult writes the strip. Age 6: two parts, pause before step 5; you staple the sheets."
@@ -97,7 +97,7 @@ teacher:
     - "A home with no rules, very strict ones, or two homes: no comparing, no judging; “each family decides at home”. Never ask about home rules."
     - "Looks after little ones by a screen, a parent works on one? Thank them, no comment: the agreement is about school. Too young to be in charge? Safeguarding box."
     - "“At home it’s not fair!”: don’t take sides. “As much as we want?”: “The World Health Organization says to limit screens, with no number; each family chooses.”"
-    - "Fear of someone at home, something seen, a very young child often alone? Stop them gently, thank them, take them aside afterward, follow the safeguarding box."
+    - "Fear of someone or being left unattended, worry at home, something seen, a very young child often alone? Stop gently, thank, take them aside, safeguarding box."
   why:
     - text: "Expert advice, not a trial result: France’s 2024 screens commission backs parent-child dialogue to set the rules of use together; the AAP (2026) says to listen to children to find limits that will stick. Here the idea serves the school; a child is never responsible for their family’s rules."
       claim: family-rules-together
@@ -148,7 +148,7 @@ pupil:
         claim: family-rules-together
       - id: pourquoi-ensemble
         type: write
-        prompt: "Why do you think these experts advise deciding together? Write one reason."
+        prompt: "Each family decides at home. Why do you think these experts advise deciding together? Write one reason."
         lines: 2
       - id: a-la-place
         type: write
@@ -203,6 +203,6 @@ show:
   - title: "When the screen rests at school"
     text: "In groups, one “we” sentence: a time at school, what we do instead, and why."
   - title: "Our agreement"
-    text: "A sentence goes into our agreement when the whole class can say yes. Someone disagrees? We reword it together."
+    text: "A sentence goes into our agreement when the whole class can say yes. Someone disagrees, even without a reason? We reword it together, or leave it out."
   - title: "Our class count"
     text: "At the end of each school day, in line, everyone gets a pompom and drops it in the box, hand closed: into the cup if they looked after their sentence, beside the cup if not."
