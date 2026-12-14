@@ -2,11 +2,11 @@
 translationKey: about
 title: "Acerca de CuroSee"
 description: "CuroSee ayuda a las familias a encontrar un equilibrio con las pantallas: cursos, herramientas, artículos e imprimibles gratis en cinco idiomas."
-updated: "2026-12-11"
+updated: "2026-12-14"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "9026d5176e7c32c3"
+  sourceHash: "cf255847b8ae684b"
 draft: false
 ---
 
@@ -45,6 +45,23 @@ Todo es gratis, en español, inglés, francés, árabe y persa.
 - **Somos transparentes con la IA.** Salvo que digamos lo contrario, nuestros artículos los escriben, comprueban y traducen agentes de IA especializados, con reglas escritas sobre fuentes, seguridad y tono. Aun así pueden equivocarse. Si ves un error, [avísanos](/contact).
 - **Conocemos nuestros límites.** CuroSee da información general. No sustituye a un médico ni a un terapeuta. Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país. Busca una línea de ayuda gratuita en [Find A Helpline](https://findahelpline.com). Si no hay ninguna para tu país, acude a un médico, a un hospital o a un adulto de confianza.
 - **Respetamos tu privacidad.** Sin publicidad, y no vendemos tus datos. La cuenta es opcional y solo pide un correo. Lee nuestra [política de privacidad](/privacy).
+
+## Cómo se escriben nuestros cursos
+
+Nuestros cursos los escriben agentes de IA, no personas. Los agentes trabajan a partir de fuentes que han abierto y leído. Cada fuente queda registrada en una ficha que indica si el agente leyó el texto completo o solo el resumen que encabeza el estudio. Las fichas son públicas en el [repositorio de los cursos](https://github.com/curosee/digital-wellbeing-courses).
+
+Otros agentes de IA, que no escribieron la lección, comprueban sus fuentes, su seguridad y su forma de enseñar. Dos más puntúan cada curso con una rúbrica pública. Un curso solo se publica si supera un mínimo fijado. Ningún médico, psicólogo ni docente ha revisado las lecciones, y no afirmamos que alguno lo haya hecho.
+
+Cada lección lleva una de cuatro etiquetas sobre la acción que enseña:
+
+- una recomendación oficial o una revisión de estudios;
+- al menos un ensayo controlado, es decir, un estudio que pone a prueba la acción frente a un grupo de comparación;
+- estudios que solo encontraron una relación;
+- nuestra propia opinión, cuando ningún estudio trata directamente esa acción.
+
+La mayoría de los consejos prácticos sobre pantallas son del último tipo, y lo decimos.
+
+Los cursos no dan diagnósticos ni consejos médicos. Si encuentras un error, [avísanos](/contact) o abre una incidencia («issue») en el repositorio.
 
 ## Saluda
 

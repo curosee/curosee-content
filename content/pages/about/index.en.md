@@ -2,7 +2,7 @@
 translationKey: about
 title: About CuroSee
 description: CuroSee helps families find a calmer balance with screens, with free courses, tools, articles and printables in five languages. Here is how we work.
-updated: "2026-12-11"
+updated: "2026-12-14"
 sourceLocale: en
 translation:
   status: source
@@ -47,6 +47,23 @@ Everything is free, in English, French, Spanish, Arabic and Persian.
 - **We are open about AI.** Unless we say otherwise, our articles are written, checked and translated by specialized AI agents, following written rules on sources, safety and tone. They can still make mistakes. If you spot one, please [tell us](/contact).
 - **We know our limits.** CuroSee gives general information. It does not replace a doctor or a therapist. If someone is in immediate danger, call your local emergency number now. Look for a free helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go to a doctor, a hospital or an adult you trust.
 - **We respect your privacy.** No ads, and we don't sell your data. An account is optional and only needs an email address. Read our [privacy policy](/privacy).
+
+## How our courses are written
+
+Our courses are written by AI agents, not by people. The agents work from sources they opened and read. Each source is recorded on a card that says whether the agent read the full text or only the abstract, the short summary at the top of a study. The cards are public in the [course repository](https://github.com/curosee/digital-wellbeing-courses).
+
+Other AI agents, which did not write the lesson, check its sources, its safety and its teaching. Two more score each course against a public rubric. A course is published only above a set bar. No doctor, psychologist or teacher has reviewed the lessons, and we do not claim one has.
+
+Each lesson carries one of four labels for the action it teaches:
+
+- official guidance or a review of studies;
+- at least one controlled trial, a study that tests the action against a comparison group;
+- studies that found a link only;
+- our own view, where no direct study exists.
+
+Most practical advice about screens is the last kind, and we say so.
+
+The courses give no diagnosis and no medical advice. If you find a mistake, [tell us](/contact) or open an issue in the repository.
 
 ## Say hello
 

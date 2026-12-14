@@ -2,11 +2,11 @@
 translationKey: about
 title: "À propos de CuroSee"
 description: "CuroSee aide les familles à vivre plus sereinement avec les écrans : cours, outils, articles et fiches à imprimer, gratuits et en cinq langues."
-updated: "2026-12-11"
+updated: "2026-12-14"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "9026d5176e7c32c3"
+  sourceHash: "cf255847b8ae684b"
 draft: false
 ---
 
@@ -45,6 +45,23 @@ Tout est gratuit, en français, anglais, espagnol, arabe et persan.
 - **Nous sommes transparents sur l'IA.** Sauf mention contraire, nos articles sont rédigés, vérifiés et traduits par des agents d'IA spécialisés, qui suivent des règles écrites sur les sources, la sécurité et le ton. Ils peuvent encore se tromper. Si vous voyez une erreur, [dites-le-nous](/contact).
 - **Nous connaissons nos limites.** CuroSee donne des informations générales. Il ne remplace ni un médecin ni un thérapeute. Si quelqu'un est en danger immédiat, appelez tout de suite le numéro d'urgence local. Cherchez une ligne d'écoute gratuite sur [Find A Helpline](https://findahelpline.com). S'il n'y en a pas pour votre pays, adressez-vous à un médecin, à un hôpital ou à un adulte de confiance.
 - **Nous respectons votre vie privée.** Pas de publicité, et nous ne vendons pas vos données. Le compte est facultatif et ne demande qu'une adresse e-mail. Lisez notre [politique de confidentialité](/privacy).
+
+## Comment nos cours sont écrits
+
+Nos cours sont écrits par des agents d'IA, pas par des personnes. Les agents travaillent à partir de sources qu'ils ont ouvertes et lues. Chaque source est consignée sur une fiche qui indique si l'agent a lu le texte intégral ou seulement le résumé placé en tête de l'étude. Les fiches sont publiques dans le [dépôt des cours](https://github.com/curosee/digital-wellbeing-courses).
+
+D'autres agents d'IA, qui n'ont pas écrit la leçon, vérifient ses sources, sa sécurité et sa pédagogie. Deux autres notent chaque cours à l'aide d'une grille publique. Un cours n'est publié qu'au-dessus d'un seuil fixé. Aucun médecin, psychologue ou enseignant n'a relu les leçons, et nous ne prétendons pas le contraire.
+
+Chaque leçon porte l'une de quatre mentions pour l'action qu'elle enseigne :
+
+- une recommandation officielle ou une synthèse d'études ;
+- au moins un essai contrôlé, c'est-à-dire une étude qui teste l'action face à un groupe de comparaison ;
+- des études qui ont seulement trouvé un lien ;
+- notre propre avis, quand aucune étude ne porte directement sur l'action.
+
+La plupart des conseils pratiques sur les écrans relèvent de la dernière catégorie, et nous le disons.
+
+Les cours ne posent aucun diagnostic et ne donnent aucun avis médical. Si vous trouvez une erreur, [dites-le-nous](/contact) ou ouvrez un signalement (« issue ») dans le dépôt.
 
 ## Faisons connaissance
 
