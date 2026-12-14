@@ -162,8 +162,9 @@ written; kits are not listed in `missing-locales.yml`. Claims, the safeguarding 
 - Format, field by field, with an example: [docs/classroom/format.md](docs/classroom/format.md).
 - Rules for writers and checkers, roles, review records: [docs/classroom/standard.md](docs/classroom/standard.md).
 - `content:check` enforces the parts by kind, word budgets, claims, matching translations and a review record in
-  `docs/classroom/reviews/<key>.md` for every kit that is not a draft. It refuses hour and minute figures, words to
-  avoid and phone numbers in what children and families read.
+  `docs/classroom/reviews/<key>.md`, with passing Sources and Safety rows for the current French text, for every kit
+  that is not a draft. It refuses invisible characters, and in what children and families read: hour and minute
+  figures, questions about hours, words to avoid, help-line and phone numbers.
 - After updating a translation to match the French file, run `npm run classroom:hash -- <key> <locale…>`.
 
 ## Commands
@@ -179,6 +180,7 @@ npm run content:hash -- <key>   # print the sourceHash for translations and the 
 npm run activities:hash   # print (or --write) translation sourceHash values for activities
 npm run pocket-aids:hash -- <set> [locale…]   # record the source hash in up-to-date pocket-aid translations
 npm run classroom:hash -- <kit> [locale…]     # record the French hash in up-to-date kit translations; print record hashes
+npm run classroom:doc                         # rewrite the field tables of docs/classroom/format.md from the schemas
 ```
 
 `content:check` errors on: schema violations, missing locale files not listed in `missing-locales.yml`, broken internal
