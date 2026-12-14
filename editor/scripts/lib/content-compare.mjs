@@ -132,8 +132,10 @@ export async function checkCollectionContent({ root, collection, locales }) {
   const pathTemplate = collection.path ?? '{{slug}}';
   if (pathTemplate !== '{{slug}}/index') errors.push(`${collection.name}: path must be '{{slug}}/index' (leaf bundles)`);
   if (!existsSync(dir)) {
-    // A collection the CMS cannot add to (create: false) may have no entries yet: its files arrive by pull request.
-    if (collection.create === false) return { errors, warnings: [...warnings, `${collection.name}: folder ${collection.folder} does not exist yet (no entries)`], samples, entries: 0 };
+    // Classroom kits arrive by pull request, and the first ones may not exist yet. Every other collection needs its folder.
+    if (collection.name === 'classroom' && collection.create === false) {
+      return { errors, warnings: [...warnings, `${collection.name}: folder ${collection.folder} does not exist yet (no kits)`], samples, entries: 0 };
+    }
     return { errors: [...errors, `${collection.name}: folder ${collection.folder} does not exist`], warnings, samples, entries: 0 };
   }
 

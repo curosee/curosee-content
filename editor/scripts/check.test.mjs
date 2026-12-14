@@ -181,15 +181,17 @@ test('content scan: layout, unknown keys and diverging duplicated values', async
   }
 });
 
-test('a missing folder is an error, unless the CMS cannot create entries (no entries yet)', async () => {
+test('a missing folder is an error, except for the classroom collection (no kits yet)', async () => {
   const root = mkdtempSync(path.join(tmpdir(), 'editor-check-'));
   try {
     const collection = { name: 'kits', folder: 'content/kits', path: '{{slug}}/index', extension: 'yml', format: 'yaml', fields: fields() };
     const open = await checkCollectionContent({ root, collection, locales: ['en', 'fr'] });
     assert.match(open.errors.join('\n'), /kits: folder content\/kits does not exist/);
-    const closed = await checkCollectionContent({ root, collection: { ...collection, create: false }, locales: ['en', 'fr'] });
-    assert.deepEqual(closed.errors, []);
-    assert.match(closed.warnings.join('\n'), /kits: folder content\/kits does not exist yet \(no entries\)/);
+    const closedOther = await checkCollectionContent({ root, collection: { ...collection, create: false }, locales: ['en', 'fr'] });
+    assert.match(closedOther.errors.join('\n'), /kits: folder content\/kits does not exist/, 'create: false alone does not excuse a missing folder');
+    const classroom = await checkCollectionContent({ root, collection: { ...collection, name: 'classroom', folder: 'content/classroom', create: false }, locales: ['en', 'fr'] });
+    assert.deepEqual(classroom.errors, []);
+    assert.match(classroom.warnings.join('\n'), /classroom: folder content\/classroom does not exist yet \(no kits\)/);
   } finally {
     rmSync(root, { recursive: true, force: true });
   }
