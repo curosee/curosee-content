@@ -1,0 +1,59 @@
+translationKey: break-wake-up
+code: T4
+persona: teacher
+icon: glyph-walk
+title: "Wake-up breaks for the class"
+description: "Eight movement breaks for the whole class, one to two minutes each, behind the chair or seated. For teachers: no equipment, every child joins their own way."
+updated: "2026-12-14"
+sourceLocale: en
+translation:
+  status: source
+cards:
+  - id: t4-01
+    icon: sticker-sun
+    ageBands: ["6-9", "10-12"]
+    title: "Reach and shake"
+    front: "Standing or sitting, reach up high. Now shake your hands, your shoulders, your feet. Everyone shakes their own way."
+    back: "1 minute, behind chairs or seated. Shake gently, not hard. To stop, raise your hand and say softly: hands down, all sit."
+  - id: t4-02
+    icon: glyph-do
+    ageBands: ["6-9", "10-12"]
+    title: "Copy me"
+    front: "Standing or sitting, copy me slowly: tap your knees, touch your nose, wave, roll your shoulders. Copy the parts you can."
+    back: "2 minutes, behind chairs or seated. Slow, quiet moves; say each one as you do it. Nobody is ever out. To end: all sit."
+  - id: t4-03
+    icon: glyph-walk
+    ageBands: ["6-9", "10-12"]
+    title: "March in place"
+    front: "Standing or sitting, let’s march in place: knees up, arms swing. Now softer and slower, quiet as a cat."
+    back: "1 to 2 minutes, behind chairs or seated; a hand on the chair is fine. To stop, count five to one softly on your fingers."
+  - id: t4-04
+    icon: glyph-ball
+    ageBands: ["6-9", "10-12"]
+    title: "Cross over"
+    front: "Standing or sitting, one hand crosses over to touch the other knee. Now the other hand. Slowly! Shoulders work too."
+    back: "1 minute, behind chairs or seated. No left or right needed; feet stay down. Ages 6 to 7: touch the same-side knee first."
+  - id: t4-05
+    icon: sticker-rainbow
+    ageBands: ["6-9", "10-12"]
+    title: "Snow, mud, sand"
+    front: "Standing or sitting, walk in place through deep snow… sticky mud… hot sand… tall grass. Feet or hands can walk."
+    back: "2 minutes, behind chairs or seated. Calmly, a new place every few seconds. Soft feet, no jumping. End still, then sit."
+  - id: t4-06
+    icon: glyph-plant
+    ageBands: ["6-9"]
+    title: "Seed to tree"
+    front: "Your hands are a little seed. Grow slowly up, up, into a tall tree. Now sway gently in the wind, standing or sitting."
+    back: "1 minute. Arms only is fine. Soft wind, a bit more wind, then calm. Feet still, arms close. End with hands on the desk."
+  - id: t4-07
+    icon: sticker-star
+    ageBands: ["6-9", "10-12"]
+    title: "Robot and noodle"
+    front: "Standing or sitting, be a stiff robot: slow, straight arms. Now a soft noodle: wiggly arms! Robot again. Then noodle."
+    back: "1 to 2 minutes, each in their own space. Feet stay put: no flopping or spinning. Change often. End still, then sit."
+  - id: t4-08
+    icon: sticker-heart
+    ageBands: ["6-9", "10-12"]
+    title: "Five to one"
+    front: "Five arm circles, four shoulder lifts, three knee taps, two slow breaths, one still moment. Sit or stand. Dizzy? Rest."
+    back: "2 minutes, behind chairs or seated. Say each number softly and show it on your fingers. Small circles, elbows in."

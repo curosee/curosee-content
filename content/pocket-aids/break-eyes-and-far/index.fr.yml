@@ -1,0 +1,60 @@
+translationKey: break-eyes-and-far
+code: T6
+persona: teacher
+icon: sticker-rainbow
+title: "Pauses pour les yeux, en classe"
+description: "Huit pauses pour la classe après un travail de près : loin, près et loin, yeux et cou en douceur, lumière du jour. Pour les enseignants : assis, sans matériel."
+updated: "2026-12-14"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "0364cfdb68e92fba"
+cards:
+  - id: t6-01
+    icon: sticker-rainbow
+    ageBands: ["6-9", "10-12"]
+    title: "Regarder au loin"
+    front: "Posez vos crayons. Par la fenêtre, regardez la chose la plus lointaine que vous voyez. On ne regarde jamais le soleil."
+    back: "1 min, assis. Pas de fenêtre ? Mur du fond. Chaque enfant nomme la chose dans sa tête, puis ramène le regard lentement."
+  - id: t6-02
+    icon: glyph-do
+    ageBands: ["6-9", "10-12"]
+    title: "De près, de loin"
+    front: "Bras tendu, pouce levé : regardez votre pouce. Puis une chose loin, au fond de la classe. Pouce… loin… pouce… loin."
+    back: "1 min, assis, cinq fois de chaque. Un pouce, un crayon ou le bord de la table, à bout de bras. Lentement."
+  - id: t6-03
+    icon: sticker-star
+    ageBands: ["6-9", "10-12"]
+    title: "Yeux en haut, en bas"
+    front: "La tête ne bouge pas. Regardez tout en haut, tout en bas, d’un côté, de l’autre côté. Lentement, comme un escargot."
+    back: "1 min, assis, 3 tours. Petits gestes, ça va. Yeux fatigués ou tête qui tourne ? Stop, on cligne. Fin : regard au loin."
+  - id: t6-04
+    icon: glyph-walk
+    ageBands: ["6-9", "10-12"]
+    title: "Par-dessus l’épaule"
+    front: "Tournez lentement la tête : regardez par-dessus une épaule, puis l’autre. Faites oui de la tête, lentement. Sans forcer."
+    back: "1 min, assis. Jamais de tour complet de la tête. Épaules basses et détendues. Juste les yeux, c’est bien aussi."
+  - id: t6-05
+    icon: sticker-moon
+    ageBands: ["6-9", "10-12"]
+    title: "Cligner et se reposer"
+    front: "Clignez lentement des yeux, comme un chat qui s’endort. Repos : regardez la table, ou fermez les yeux si vous voulez."
+    back: "1 min, assis seulement. Yeux baissés ou fermés : au choix. Lunettes gardées. Fin, dites doucement : on lève les yeux."
+  - id: t6-06
+    icon: glyph-plant
+    ageBands: ["6-9", "10-12"]
+    title: "Formes dans le ciel"
+    front: "Regardez le ciel ou les arbres par la fenêtre. Quelles formes et couleurs voyez-vous ? On ne regarde jamais le soleil."
+    back: "1 à 2 min, chaque enfant à sa place. Pas de vue ? Le mur le plus éloigné. Pas besoin de dire à voix haute ce qu’on a vu."
+  - id: t6-07
+    icon: sticker-leaf
+    ageBands: ["6-9", "10-12"]
+    title: "La lumière du jour"
+    front: "Tournez la tête, ou tout le corps, vers la fenêtre. On ne regarde jamais le soleil. Il fait clair ou gris, aujourd’hui ?"
+    back: "1 à 2 min, assis. Pas de fenêtre ? Passez cette carte. Plein soleil ? Laissez les stores tels quels. Revenez lentement."
+  - id: t6-08
+    icon: sticker-star
+    ageBands: ["6-9", "10-12"]
+    title: "En haut et au loin"
+    front: "Loin, en haut : trouvez un coin du plafond. Puis le haut de la porte. Puis le coin du fond. Montrez-les, sans bruit."
+    back: "1 min, assis. Seulement des choses en hauteur, jamais de personnes. Du doigt, de la tête ou des yeux. Personne n’a tort."

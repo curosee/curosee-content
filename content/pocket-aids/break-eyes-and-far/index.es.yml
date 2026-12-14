@@ -1,0 +1,60 @@
+translationKey: break-eyes-and-far
+code: T6
+persona: teacher
+icon: sticker-rainbow
+title: "Pausas para los ojos en clase"
+description: "Ocho pausas para toda la clase tras trabajar de cerca: mirar lejos, cerca y lejos, mover suave ojos y cuello, luz del día. Docentes: en la silla, sin material."
+updated: "2026-12-14"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "0364cfdb68e92fba"
+cards:
+  - id: t6-01
+    icon: sticker-rainbow
+    ageBands: ["6-9", "10-12"]
+    title: "Mirar lejos"
+    front: "Dejamos el trabajo. Miramos por la ventana lo más lejano que se vea. Nunca miramos al sol."
+    back: "1 min, en la silla. ¿Sin ventana? La pared más lejana. Cada cual dice en su cabeza qué es y vuelve a mirar despacio."
+  - id: t6-02
+    icon: glyph-do
+    ageBands: ["6-9", "10-12"]
+    title: "Cerca y lejos"
+    front: "Brazo estirado, pulgar arriba: lo miramos. Ahora algo lejos, al otro lado de la clase. Pulgar… lejos… pulgar… lejos."
+    back: "1 min, en la silla, 5 veces. Un pulgar, un lápiz o el borde de la mesa, con el brazo estirado. Despacio."
+  - id: t6-03
+    icon: sticker-star
+    ageBands: ["6-9", "10-12"]
+    title: "Ojos arriba, ojos abajo"
+    front: "La cabeza quieta. Miramos arriba, abajo, a un lado, al otro lado. Despacio, como un caracol."
+    back: "1 min, en la silla, 3 veces. Vale moverlos poco. ¿Ojos cansados o mareo? Para y parpadea. Final: mirar lejos."
+  - id: t6-04
+    icon: glyph-walk
+    ageBands: ["6-9", "10-12"]
+    title: "Mirar hacia el hombro"
+    front: "Giramos despacio la cabeza hacia un hombro y el otro. Decimos que sí con la cabeza, despacio. Hasta donde sea fácil."
+    back: "1 min, en la silla. Nada de círculos completos con la cabeza. Hombros bajos y sueltos. Vale mover solo los ojos."
+  - id: t6-05
+    icon: sticker-moon
+    ageBands: ["6-9", "10-12"]
+    title: "Parpadear y descansar"
+    front: "Parpadeamos despacio, como un gato dormilón. Ahora a descansar: miramos la mesa, o quien quiera cierra los ojos."
+    back: "1 min, solo en la silla. Mirar abajo o cerrar los ojos: cada cual elige. Gafas puestas. Di bajito al final: ojos arriba."
+  - id: t6-06
+    icon: glyph-plant
+    ageBands: ["6-9", "10-12"]
+    title: "Formas en el cielo"
+    front: "Miramos por la ventana el cielo o los árboles. ¿Qué formas y colores encontramos? Nunca miramos al sol."
+    back: "1 a 2 min, cada cual desde su asiento. ¿No se ve el cielo? La pared más lejana. No hace falta contar lo que se vio."
+  - id: t6-07
+    icon: sticker-leaf
+    ageBands: ["6-9", "10-12"]
+    title: "Buscar la luz del día"
+    front: "Giramos la cabeza, o todo el cuerpo, hacia la ventana. Nunca miramos al sol. ¿Cómo está hoy el día: claro o gris?"
+    back: "1 a 2 min, en la silla. ¿Sin ventana? Usa otra tarjeta. ¿Sol directo? Deja las persianas como están. Volver despacio."
+  - id: t6-08
+    icon: sticker-star
+    ageBands: ["6-9", "10-12"]
+    title: "Arriba y lejos"
+    front: "Miramos lejos, arriba: una esquina del techo. Luego lo alto de la puerta. Luego la esquina lejana. Señalamos sin hablar."
+    back: "1 min, en la silla. Solo cosas en lo alto, nunca personas. Vale un dedo, la cabeza o los ojos. No hace falta acertar."

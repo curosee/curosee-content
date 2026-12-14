@@ -1,0 +1,60 @@
+translationKey: break-wake-up
+code: T4
+persona: teacher
+icon: glyph-walk
+title: "Pauses actives pour la classe"
+description: "Huit pauses actives pour toute la classe, d’une à deux minutes, derrière la chaise ou assis. Pour les enseignants : sans matériel, chaque enfant à sa façon."
+updated: "2026-12-14"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "45fe8bec03d21fe5"
+cards:
+  - id: t4-01
+    icon: sticker-sun
+    ageBands: ["6-9", "10-12"]
+    title: "Bras en l’air, on secoue"
+    front: "Debout ou assis, levez les bras très haut. Secouez les mains, les épaules, les pieds. Tout le monde à sa façon."
+    back: "1 min, derrière sa chaise ou assis. Secouer sans forcer. Pour finir, main levée, dites doucement : mains en bas, assis."
+  - id: t4-02
+    icon: glyph-do
+    ageBands: ["6-9", "10-12"]
+    title: "Faites comme moi"
+    front: "Debout ou assis, lentement : tapez les genoux, touchez le nez, faites coucou, roulez les épaules. Imitez au mieux."
+    back: "2 min, derrière sa chaise ou assis. Gestes lents et calmes, nommés à voix haute. Personne n’est éliminé. Fin : assis."
+  - id: t4-03
+    icon: glyph-walk
+    ageBands: ["6-9", "10-12"]
+    title: "Marcher sur place"
+    front: "Debout ou assis, on marche sur place : genoux levés, bras qui balancent. Puis plus doux, plus lent, sans bruit."
+    back: "1 à 2 min, derrière sa chaise ou assis ; une main sur la chaise, c’est permis. Fin : de 5 à 1 aux doigts, tout bas."
+  - id: t4-04
+    icon: glyph-ball
+    ageBands: ["6-9", "10-12"]
+    title: "Main au genou d’en face"
+    front: "Debout ou assis, une main va toucher l’autre genou. Puis l’autre main. Lentement ! Les épaules, ça marche aussi."
+    back: "1 min, derrière sa chaise ou assis. Sans droite ni gauche ; pieds au sol. À 6-7 ans : d’abord le genou du même côté."
+  - id: t4-05
+    icon: sticker-rainbow
+    ageBands: ["6-9", "10-12"]
+    title: "Neige, boue, sable"
+    front: "Debout ou assis, marchez sur place : neige épaisse… boue qui colle… sable chaud… herbe haute. Pieds ou mains, au choix."
+    back: "2 min, derrière sa chaise ou assis. Calme, un nouveau sol souvent. Pas légers, sans sauter. Fin : immobiles, puis assis."
+  - id: t4-06
+    icon: glyph-plant
+    ageBands: ["6-9"]
+    title: "De la graine à l’arbre"
+    front: "Vos mains sont une graine. Elles poussent lentement : un grand arbre ! Balancez-vous doucement au vent, debout ou assis."
+    back: "1 min. Les bras suffisent. Vent doux, un peu plus fort, calme. Pieds fixes, bras près de soi. Fin : mains sur la table."
+  - id: t4-07
+    icon: sticker-star
+    ageBands: ["6-9", "10-12"]
+    title: "Robot et spaghetti cuit"
+    front: "Debout ou assis, soyez un robot raide : bras droits, lents. Puis un spaghetti cuit : bras mous ! Robot, puis spaghetti."
+    back: "1 à 2 min, à sa place. Pieds fixes : ni s’affaler ni tourner sur soi. Changez souvent. Fin : immobiles, puis assis."
+  - id: t4-08
+    icon: sticker-heart
+    ageBands: ["6-9", "10-12"]
+    title: "De cinq à un"
+    front: "Assis ou debout : 5 moulinets, 4 épaules levées, 3 tapes aux genoux, 2 souffles lents, 1 pause. La tête tourne ? Repos."
+    back: "2 min, derrière sa chaise ou assis. Nombres dits tout bas, montrés aux doigts. Petits moulinets, coudes au corps."
