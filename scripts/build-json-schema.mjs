@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Generates schema/*.schema.json (JSON Schema draft 2020-12) from the zod schemas in scripts/lib/schema.mjs,
+// Generates schema/*.schema.json (JSON Schema draft 2020-12) from the zod schemas in scripts/lib/,
 // for editors, the app loader and other tools. `--check` fails when the committed files are out of date.
 import { existsSync } from 'node:fs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
@@ -8,6 +8,7 @@ import { z } from 'zod';
 import { ROOT } from './lib/config.mjs';
 import { crisisSchema } from './lib/crisis.mjs';
 import { pocketAidSetSchema } from './lib/pocket-aids.mjs';
+import { classroomGuidelineSchema, classroomKitSchema } from './lib/classroom.mjs';
 import { articleSchema, authorSchema, categoriesSchema, missingLocalesSchema, pageSchema, redirectsSchema } from './lib/schema.mjs';
 import { activitiesDataSchema, activitySchema, materialsSchema } from './lib/activities-schema.mjs';
 
@@ -17,6 +18,8 @@ const outputs = {
   'page.frontmatter': [pageSchema, 'Frontmatter of content/pages/<key>/index.<locale>.md'],
   'author.frontmatter': [authorSchema, 'Frontmatter of content/authors/<key>/index.<locale>.md'],
   'pocket-aid-set': [pocketAidSetSchema, 'content/pocket-aids/<key>/index.<locale>.yml'],
+  classroom: [classroomKitSchema, 'content/classroom/<key>/index.<locale>.yml (parts by kind and cross-file rules are in scripts/lib/classroom.mjs)'],
+  'classroom-guideline': [classroomGuidelineSchema, 'content/guidelines/classroom.yml (claims, safeguarding box, words to avoid, outside links)'],
   categories: [categoriesSchema, 'content/taxonomies/categories.yml'],
   'missing-locales': [missingLocalesSchema, 'content/missing-locales.yml'],
   redirects: [redirectsSchema, 'content/redirects.generated.json'],

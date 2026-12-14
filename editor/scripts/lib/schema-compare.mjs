@@ -257,6 +257,10 @@ export function compareCollection({ schema, fields, collection, hasBody, samples
       err(path, `array in the schema, widget ${widget} in the CMS`);
       return;
     }
+    if (field.types) {
+      compareTypes(items, field, path);
+      return;
+    }
     if (field.fields) {
       compareObject(items, field.fields, `${path}[]`, false);
       return;
@@ -274,6 +278,33 @@ export function compareCollection({ schema, fields, collection, hasBody, samples
       const diff = patternDisagreements(patterns, cmsPattern, samples[`${path}[]`] ?? []);
       if (diff.length) err(path, `CMS pattern and schema disagree on ${diff.map((d) => JSON.stringify(d)).join(', ')}`);
     }
+  };
+
+  /**
+   * A list with `types` (Sveltia variable types) against a schema union (zod discriminatedUnion → oneOf): each union
+   * member is an object whose type key is a const, compared with the CMS type of that name (the CMS writes the type
+   * key itself, so it is not a field).
+   */
+  const compareTypes = (items, field, path) => {
+    const typeKey = field.typeKey ?? 'type';
+    const variants = items.oneOf ?? items.anyOf;
+    if (!Array.isArray(variants) || !variants.every((v) => v.type === 'object' && typeof v.properties?.[typeKey]?.const === 'string')) {
+      err(path, 'CMS list with types, but the schema items are not a union of objects with a constant type key');
+      return;
+    }
+    const byName = new Map(field.types.map((t) => [t.name, t]));
+    for (const v of variants) {
+      const name = v.properties[typeKey].const;
+      const type = byName.get(name);
+      if (!type) {
+        err(`${path}[${name}]`, 'in the schema but not a type in the CMS');
+        continue;
+      }
+      const { [typeKey]: _, ...properties } = v.properties;
+      compareObject({ ...v, properties, required: (v.required ?? []).filter((r) => r !== typeKey) }, type.fields ?? [], `${path}[${name}]`, false);
+    }
+    const names = new Set(variants.map((v) => v.properties[typeKey].const));
+    for (const t of field.types) if (!names.has(t.name)) err(`${path}[${t.name}]`, 'a CMS type the schema does not allow');
   };
 
   compareObject(schema, fields, '', true);

@@ -1,0 +1,150 @@
+translationKey: my-sleep
+kind: session
+order: 1
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: source
+icon: glyph-sleep
+title: Mon sommeil
+bigIdea: Le sommeil m’aide à être en forme, et je peux choisir une habitude du soir qui m’aide à dormir.
+skill: Repérer ce qui aide à s’endormir et choisir une habitude du soir à essayer.
+description: Une séance de 40 minutes pour le CP au CM2 sur le sommeil, avec une fiche élève à deux niveaux, une affiche, un suivi de classe et une fiche famille.
+claims: [sleep-need, screens-in-bedroom]
+teacher:
+  goal: Chaque élève repère ce qui l’aide à s’endormir et choisit une habitude du soir à essayer pendant cinq jours.
+  materials:
+    - La fiche élève, une par élève, au niveau choisi
+    - Une boîte et des jetons pour le suivi de la classe
+  parts:
+    - steps:
+        - minutes: 5
+          title: La nuit de Léo
+          do: Racontez l’histoire de Léo, qui a du mal à se lever ce matin. Il a regardé une vidéo dans son lit et s’est endormi tard. Demandez ce qui s’est passé.
+          ask:
+            - Pourquoi Léo est-il si fatigué ce matin ?
+          listenFor:
+            - Il s’est couché tard.
+            - Il avait un écran dans son lit.
+          keep: true
+        - minutes: 10
+          title: Ce qui aide à dormir
+          do: Au tableau, faites deux colonnes, « ça m’aide à dormir » et « ça ne m’aide pas ». Les élèves proposent des idées. Notez tout, sans juger.
+          board: Ça m’aide à dormir. Ça ne m’aide pas.
+          ask:
+            - Qu’est-ce qui t’aide à t’endormir ?
+            - Qu’est-ce qui te réveille ou t’empêche de dormir ?
+          listenFor:
+            - Une histoire, un câlin, le noir, le calme.
+            - Le bruit, la lumière, un écran, la peur.
+        - minutes: 2
+          title: Pause mouvement
+          do: Tout le monde se lève. On s’étire comme au réveil, puis on bâille comme le soir. Deux fois, lentement.
+          move: true
+        - minutes: 8
+          title: Le fait du jour
+          do: Lisez le fait à voix haute. Demandez aux élèves pourquoi le corps a besoin de dormir. Revenez à la colonne « ça m’aide ».
+          read: [sleep-need]
+          ask:
+            - À quoi sert le sommeil, à ton avis ?
+          listenFor:
+            - À se reposer, à grandir, à bien apprendre.
+        - minutes: 10
+          title: Mon objectif
+          do: Chaque élève choisit une habitude du soir et la dessine ou l’écrit sur sa fiche. Personne ne dit ses heures ou ses écrans à voix haute.
+          keep: true
+        - minutes: 5
+          title: Le suivi de la classe
+          do: Montrez la boîte. Chaque matin, un élève qui a tenu son objectif peut y mettre un jeton, sans dire son nom. On compte seulement le total de la classe.
+  levels:
+    a: Lisez tout à voix haute. Les élèves entourent et dessinent. Le suivi se fait avec des jetons, en classe entière.
+    b: Les élèves lisent seuls la fiche et écrivent deux idées. Ils peuvent comparer leurs idées par deux avant de choisir.
+  watchFor:
+    - Un élève qui parle de nuits difficiles ou de peurs. Écoutez, puis suivez la procédure de l’école.
+    - Ne demandez jamais à un élève ses heures de coucher ou ses écrans devant la classe.
+  why:
+    - text: Les enfants de cet âge ont besoin de beaucoup de sommeil. Le fait du jour vient de la liste des faits vérifiés.
+      claim: sleep-need
+    - text: Choisir soi-même un objectif et le suivre aide plus que d’apprendre des dangers. C’est pour cela que la séance finit par un choix.
+pupil:
+  a:
+    title: Mon sommeil
+    blocks:
+      - id: question
+        type: say
+        text: Qu’est-ce qui m’aide à bien dormir ?
+      - id: fact
+        type: fact
+        claim: sleep-need
+      - id: helps
+        type: choose
+        prompt: Entoure ce qui t’aide à dormir.
+        options:
+          - { label: Une histoire, icon: glyph-book }
+          - { label: Un câlin }
+          - { label: Le noir et le calme, icon: glyph-sleep }
+        many: true
+      - id: my-goal
+        type: goal
+        prompt: Mon objectif pour le soir
+        options:
+          - { label: Je lis une histoire, icon: glyph-book }
+          - { label: L’écran dort hors de ma chambre, icon: glyph-phone-basket }
+        lines: 1
+      - id: draw
+        type: draw
+        prompt: Dessine ta chambre prête pour la nuit.
+        size: m
+  b:
+    title: Mon sommeil, mon choix
+    blocks:
+      - id: question
+        type: say
+        text: Le soir, certaines choses nous aident à nous endormir et d’autres nous gardent éveillés. Lesquelles ?
+      - id: fact
+        type: fact
+        claim: sleep-need
+      - id: fact-bedroom
+        type: fact
+        claim: screens-in-bedroom
+      - id: ideas
+        type: write
+        prompt: Écris deux choses qui t’aident à t’endormir.
+        lines: 3
+      - id: my-goal
+        type: goal
+        prompt: Choisis une habitude du soir à essayer.
+        options:
+          - { label: Je lis avant de dormir }
+          - { label: L’écran dort hors de ma chambre }
+          - { label: Je prépare mes affaires avant le coucher }
+        lines: 2
+      - id: track
+        type: track
+        prompt: Chaque matin, coche la case si tu as tenu ton objectif.
+poster:
+  headline: Bien dormir, ça se choisit
+  lines:
+    - Notre classe choisit une habitude du soir.
+  writeIn: 3
+  claim: sleep-need
+tracker:
+  title: Notre habitude du soir
+  unit: jetons
+  how: Chaque matin, les élèves qui ont tenu leur objectif mettent un jeton dans la boîte. On écrit le total de la classe.
+  days: 5
+family:
+  title: Un soir pour bien dormir
+  message: Aujourd’hui, votre enfant a choisi en classe une habitude du soir pour bien dormir. Demandez-lui de vous la présenter.
+  claim: sleep-need
+  together:
+    title: À faire ensemble
+    steps:
+      - Votre enfant vous montre l’habitude qu’il ou elle a choisie.
+      - Vous cherchez ensemble ce qui peut l’aider le soir.
+      - Le matin, votre enfant vous dit comment s’est passée la nuit.
+  slip: Nous avons parlé ensemble de l’habitude du soir.
+  related: bedtime-chart-blank

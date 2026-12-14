@@ -1,0 +1,50 @@
+translationKey: parents-meeting
+kind: meeting
+order: 8
+status: pilot
+draft: false
+minutes: 30
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "3a053a199f654be8"
+icon: glyph-talk
+title: Parents’ meeting
+bigIdea: School and families talk about screens without judging and choose one thing to try.
+skill: Present what the class does and suggest one simple activity to do at home.
+description: The outline of a 30-minute parents’ meeting on screens and sleep, with a handout for families and one activity to do together at home with their child.
+claims: [screens-in-bedroom]
+teacher:
+  goal: Families know what the class is doing and leave with one simple activity to do with their child.
+  parts:
+    - title: The outline
+      steps:
+        - minutes: 5
+          title: Welcome
+          do: Present the class project in three sentences. Say that nobody will have to talk about their own habits.
+          keep: true
+        - minutes: 10
+          title: What the pupils do
+          do: Show a pupil sheet and the class tracker. Explain that only the class total is counted.
+        - minutes: 10
+          title: One thing to try
+          do: Present the family sheet. Parents choose, if they wish, one activity to do with their child.
+          keep: true
+        - minutes: 5
+          title: Questions
+          do: Answer questions. For a question about one child, offer a separate meeting.
+  levels:
+    a: With parents of children aged 6 to 8, show the level a pupil sheet and the activity on the family sheet.
+    b: With parents of children aged 9 to 12, show the level b sheet and explain that the child chooses their own goal.
+  watchFor:
+    - A parent who shares a worry about their child. Offer a meeting and follow your school’s procedure.
+family:
+  title: Screens and sleep at home
+  message: At school, your child is talking about sleep and screens. Here is a simple activity to do together, if you wish.
+  claim: screens-in-bedroom
+  together:
+    title: To do together
+    steps:
+      - Your child tells you what they learned at school.
+      - Together, look for a place where screens spend the night.

@@ -1,0 +1,800 @@
+{
+  "$id": "https://github.com/curosee/curosee-content/schema/classroom-guideline.schema.json",
+  "description": "content/guidelines/classroom.yml: claims, safeguarding box, words to avoid and outside links for classroom kits",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "number",
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "const": "classroom"
+    },
+    "lastVerified": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "reviewEvery": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40,
+      "allOf": [
+        {
+          "pattern": "^\\S(?:.*\\S)?$"
+        },
+        {
+          "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+        },
+        {
+          "pattern": "^(?!.*(?:https?:|www\\.))"
+        }
+      ]
+    },
+    "status": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40,
+      "allOf": [
+        {
+          "pattern": "^\\S(?:.*\\S)?$"
+        },
+        {
+          "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+        },
+        {
+          "pattern": "^(?!.*(?:https?:|www\\.))"
+        }
+      ]
+    },
+    "claims": {
+      "minItems": 1,
+      "maxItems": 80,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "solid",
+              "careful"
+            ],
+            "description": "careful: print only the wording given here"
+          },
+          "statement": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              },
+              "fr": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              },
+              "es": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              },
+              "fa": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "fr"
+            ],
+            "additionalProperties": false,
+            "description": "The wording a child may read, word for word"
+          },
+          "teacherNote": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              },
+              "fr": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              },
+              "es": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              },
+              "fa": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "fr"
+            ],
+            "additionalProperties": false
+          },
+          "sources": {
+            "minItems": 1,
+            "maxItems": 8,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 240,
+                  "allOf": [
+                    {
+                      "pattern": "^\\S(?:.*\\S)?$"
+                    },
+                    {
+                      "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                    },
+                    {
+                      "pattern": "^(?!.*(?:https?:|www\\.))"
+                    }
+                  ]
+                },
+                "url": {
+                  "type": "string",
+                  "maxLength": 2048,
+                  "pattern": "^https:\\/\\/(?![^/?#]*@)[^\\s\\\\]+$"
+                },
+                "opened": {
+                  "type": "string",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                  "description": "The day the source was opened again"
+                },
+                "read": {
+                  "type": "string",
+                  "enum": [
+                    "full",
+                    "abstract"
+                  ]
+                }
+              },
+              "required": [
+                "title",
+                "url",
+                "opened",
+                "read"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "id",
+          "verdict",
+          "statement",
+          "teacherNote",
+          "sources"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "safeguarding": {
+      "type": "object",
+      "properties": {
+        "en": {
+          "minItems": 1,
+          "maxItems": 4,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 400,
+            "allOf": [
+              {
+                "pattern": "^\\S(?:.*\\S)?$"
+              },
+              {
+                "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+              },
+              {
+                "pattern": "^(?!.*(?:https?:|www\\.))"
+              }
+            ]
+          }
+        },
+        "fr": {
+          "minItems": 1,
+          "maxItems": 4,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 400,
+            "allOf": [
+              {
+                "pattern": "^\\S(?:.*\\S)?$"
+              },
+              {
+                "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+              },
+              {
+                "pattern": "^(?!.*(?:https?:|www\\.))"
+              }
+            ]
+          }
+        },
+        "es": {
+          "minItems": 1,
+          "maxItems": 4,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 400,
+            "allOf": [
+              {
+                "pattern": "^\\S(?:.*\\S)?$"
+              },
+              {
+                "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+              },
+              {
+                "pattern": "^(?!.*(?:https?:|www\\.))"
+              }
+            ]
+          }
+        },
+        "ar": {
+          "minItems": 1,
+          "maxItems": 4,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 400,
+            "allOf": [
+              {
+                "pattern": "^\\S(?:.*\\S)?$"
+              },
+              {
+                "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+              },
+              {
+                "pattern": "^(?!.*(?:https?:|www\\.))"
+              }
+            ]
+          }
+        },
+        "fa": {
+          "minItems": 1,
+          "maxItems": 4,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 400,
+            "allOf": [
+              {
+                "pattern": "^\\S(?:.*\\S)?$"
+              },
+              {
+                "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+              },
+              {
+                "pattern": "^(?!.*(?:https?:|www\\.))"
+              }
+            ]
+          }
+        }
+      },
+      "required": [
+        "fr"
+      ],
+      "additionalProperties": false,
+      "description": "The box on every teacher sheet, 1 to 4 paragraphs: no phone number"
+    },
+    "avoid": {
+      "type": "object",
+      "properties": {
+        "en": {
+          "minItems": 1,
+          "maxItems": 100,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60,
+            "allOf": [
+              {
+                "pattern": "^\\S(?:.*\\S)?$"
+              },
+              {
+                "pattern": "^[^<>*_`[\\]{}\\\\|#]*\\*?$"
+              }
+            ]
+          }
+        },
+        "fr": {
+          "minItems": 1,
+          "maxItems": 100,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60,
+            "allOf": [
+              {
+                "pattern": "^\\S(?:.*\\S)?$"
+              },
+              {
+                "pattern": "^[^<>*_`[\\]{}\\\\|#]*\\*?$"
+              }
+            ]
+          }
+        },
+        "es": {
+          "minItems": 1,
+          "maxItems": 100,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60,
+            "allOf": [
+              {
+                "pattern": "^\\S(?:.*\\S)?$"
+              },
+              {
+                "pattern": "^[^<>*_`[\\]{}\\\\|#]*\\*?$"
+              }
+            ]
+          }
+        },
+        "ar": {
+          "minItems": 1,
+          "maxItems": 100,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60,
+            "allOf": [
+              {
+                "pattern": "^\\S(?:.*\\S)?$"
+              },
+              {
+                "pattern": "^[^<>*_`[\\]{}\\\\|#]*\\*?$"
+              }
+            ]
+          }
+        },
+        "fa": {
+          "minItems": 1,
+          "maxItems": 100,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60,
+            "allOf": [
+              {
+                "pattern": "^\\S(?:.*\\S)?$"
+              },
+              {
+                "pattern": "^[^<>*_`[\\]{}\\\\|#]*\\*?$"
+              }
+            ]
+          }
+        }
+      },
+      "required": [
+        "fr"
+      ],
+      "additionalProperties": false,
+      "description": "Words refused in pupil, poster, tracker, board and family text: the whole word and its regular forms; end an entry with * to refuse every longer word it starts"
+    },
+    "links": {
+      "type": "object",
+      "properties": {
+        "en": {
+          "maxItems": 12,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              },
+              "url": {
+                "type": "string",
+                "maxLength": 2048,
+                "pattern": "^https:\\/\\/(?![^/?#]*@)[^\\s\\\\]+$"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 160,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "name",
+              "url",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "fr": {
+          "maxItems": 12,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              },
+              "url": {
+                "type": "string",
+                "maxLength": 2048,
+                "pattern": "^https:\\/\\/(?![^/?#]*@)[^\\s\\\\]+$"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 160,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "name",
+              "url",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "es": {
+          "maxItems": 12,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              },
+              "url": {
+                "type": "string",
+                "maxLength": 2048,
+                "pattern": "^https:\\/\\/(?![^/?#]*@)[^\\s\\\\]+$"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 160,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "name",
+              "url",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "ar": {
+          "maxItems": 12,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              },
+              "url": {
+                "type": "string",
+                "maxLength": 2048,
+                "pattern": "^https:\\/\\/(?![^/?#]*@)[^\\s\\\\]+$"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 160,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "name",
+              "url",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "fa": {
+          "maxItems": 12,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              },
+              "url": {
+                "type": "string",
+                "maxLength": 2048,
+                "pattern": "^https:\\/\\/(?![^/?#]*@)[^\\s\\\\]+$"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 160,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "name",
+              "url",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "id",
+    "claims",
+    "safeguarding",
+    "avoid"
+  ],
+  "additionalProperties": false
+}
