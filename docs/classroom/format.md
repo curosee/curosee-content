@@ -363,7 +363,7 @@ teacher:
   goal: Chaque élève repère ce qui l’aide à s’endormir et choisit une habitude du soir à essayer pendant cinq jours.
   materials:
     - La fiche élève, une par élève, au niveau choisi
-    - Une boîte et des jetons pour le suivi de la classe
+    - Une boîte opaque percée pour la main, un pot collé au fond, des pompons
   parts:
     - steps:
         - minutes: 5
@@ -403,9 +403,9 @@ teacher:
           keep: true
         - minutes: 5
           title: Le suivi de la classe
-          do: Montrez la boîte. Chaque matin, un élève qui a tenu son objectif peut y mettre un jeton, sans dire son nom. On compte seulement le total de la classe.
+          do: Montrez la boîte. Chaque matin, un pompon à chacun, lâché dans la boîte, main fermée. Dans le pot si l’on a essayé la veille, à côté sinon, et ce n’est pas raté. On compte seulement le pot.
   levels:
-    a: Lisez tout à voix haute. Les élèves entourent et dessinent. Le suivi se fait avec des jetons, en classe entière.
+    a: Lisez tout à voix haute. Les élèves entourent et dessinent. Le suivi se fait avec des pompons, en classe entière.
     b: Les élèves lisent seuls la fiche et écrivent deux idées. Ils peuvent comparer leurs idées par deux avant de choisir.
   watchFor:
     - Un élève qui parle de nuits difficiles ou de peurs. Écoutez, puis suivez la procédure de l’école.
@@ -478,8 +478,8 @@ poster:
   claim: sleep-need
 tracker:
   title: Notre habitude du soir
-  unit: jetons
-  how: Chaque matin, les élèves qui ont tenu leur objectif mettent un jeton dans la boîte. On écrit le total de la classe.
+  unit: pompons
+  how: Chaque matin, un pompon à chacun, lâché dans la boîte. Dans le pot si l’on a essayé la veille, à côté sinon. On écrit le total du pot.
   days: 5
 family:
   title: Un soir pour bien dormir
