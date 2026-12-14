@@ -14,6 +14,7 @@ The app reads this repo when it is built, so **merging does not publish: a produ
 | translate or update a locale file | `.claude/skills/content-translation/SKILL.md` |
 | set titles, descriptions, slugs, links | `.claude/skills/seo-geo/SKILL.md` |
 | work on a course (repo curosee/digital-wellbeing-courses) | `.claude/skills/course-authoring/SKILL.md` |
+| write, check or translate a classroom kit (`content/classroom/`) | `docs/classroom/standard.md`, then `.claude/skills/classroom-authoring/SKILL.md` |
 | state any age-based screen guidance | `content/guidelines/screen-time.yml` |
 | mention help lines or emergencies | `content/guidelines/crisis-resources.yml` |
 | choose a term in any locale | `content/guidelines/glossary.yml` |
@@ -99,7 +100,7 @@ A piece is public when `draft` is not `true`; then every language file present i
 
 ```
 AGENTS.md / CLAUDE.md        agent rules (CLAUDE.md imports this file)
-.claude/skills/              content-writing, content-translation, seo-geo, course-authoring
+.claude/skills/              content-writing, content-translation, seo-geo, course-authoring, classroom-authoring
 content/articles|pages|authors|activities|pocket-aids|taxonomies/
 content/guidelines/          screen-time.yml, crisis-resources.yml, glossary.yml (sources of truth)
 media/                       images (WebP, ≤ 1 MB)
