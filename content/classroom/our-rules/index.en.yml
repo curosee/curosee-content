@@ -8,7 +8,7 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "748e09d070a29884"
+  sourceHash: "84dbbceecfb2080c"
 icon: glyph-talk
 title: "Our rules, at school and at home"
 bigIdea: "A fair rule applies to everyone, says why, and protects. Our class writes its own; each family decides at home."
@@ -97,7 +97,7 @@ teacher:
     - "A home with no rules, very strict ones, or two homes: no comparing, no judging; “each family decides at home”. Never ask about home rules."
     - "Looks after little ones by a screen, a parent works on one? Thank them, no comment: the agreement is about school. Too young to be in charge? Safeguarding box."
     - "“At home it’s not fair!”: don’t take sides. “As much as we want?”: “The World Health Organization says to limit screens, with no number; each family chooses.”"
-    - "Fear of someone at home, something seen online, often alone? Stop the child gently, thank them, take them aside afterward and follow the safeguarding box."
+    - "Fear of someone at home, something seen, a very young child often alone? Stop them gently, thank them, take them aside afterward, follow the safeguarding box."
   why:
     - text: "Expert advice, not a trial result: France’s 2024 screens commission backs parent-child dialogue to set the rules of use together; the AAP (2026) says to listen to children to find limits that will stick. Here the idea serves the school; a child is never responsible for their family’s rules."
       claim: family-rules-together

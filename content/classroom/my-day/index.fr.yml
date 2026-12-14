@@ -95,10 +95,10 @@ teacher:
     a: "6 à 8 ans (CP-CE1) : tout à voix haute ; frise en classe entière, en dessins. La nuit : « plus longue qu’une journée d’école ». Dictée à l’adulte tout bas. Prêtez livre ou feuille. CP : deux fois 20 min (coupure étape 4) ; collez vous-même."
     b: "9 à 12 ans (CE2-CM2) : phrases écrites aux étapes 2 et 5. Étape 1 : faites justifier l’ordre. Plusieurs niveaux : même déroulé, fiche selon le lecteur, binômes mêlés. Prêtez livre ou feuille. Qui a fini dessine son moment au dos."
   watchFor:
-    - "Deux maisons, une pièce, rentre seul ou garde un petit : chaque choix se fait seul, la récré compte. Trop jeune pour rentrer ou garder ? Encadré de protection."
+    - "Deux maisons, une pièce : chaque choix se fait seul, la récré compte. Trop jeune pour rentrer seul ou garder un petit ? Suivez l’encadré de protection."
     - "Ne faites jamais dire l’heure du coucher, les écrans, les appareils ou les règles de la maison. Un élève en parle, ou n’a aucun écran ? Merci, sans commentaire."
     - "Un élève raconte sa propre journée ? Revenez doucement à Noa. « Je m’ennuie », « papa est sur son téléphone » : merci, sans commentaire."
-    - "Peur de quelqu’un, d’une vidéo vue ou d’être seul, souci à la maison : arrêtez-le doucement, remerciez-le, reprenez à l’écart, suivez l’encadré de protection."
+    - "Peur de quelqu’un, de rester sans adulte, vidéo vue, souci à la maison : arrêtez-le doucement, remerciez-le, reprenez à l’écart, suivez l’encadré de protection."
   why:
     - text: "Le repère de 9 à 11 heures par 24 heures, de 6 à 13 ans, vient d’une table de la National Sleep Foundation reprise par la commission Écrans (2024) ; l’AASM (2016) dit 9 à 12 heures. Sur la frise de Noa, c’est le plus long moment. C’est un repère de santé, pas une note : on ne compare pas les élèves."
       claim: sleep-need
@@ -108,7 +108,7 @@ teacher:
       claim: no-daily-number
     - text: "Conseil d’experts, pas un résultat d’essai : à propos des jeux vidéo, la commission Écrans (2024) veut promouvoir le dialogue parents-enfants pour établir ensemble les règles d’usage ; l’AAP (2026) conseille d’écouter les enfants. La fiche famille ne fixe donc ni règle ni horaire, et n’en charge jamais l’enfant."
       claim: family-rules-together
-    - text: "Une revue de 204 études (0 à 18 ans) : les programmes avec objectif, suivi et retour ont un peu mieux marché (effet 0,145, contre 0,001 sans) ; corrigé du biais de publication, l’effet global tombe presque à zéro. On ne promet donc pas moins d’écran : on essaie, on compte ensemble, on en parle."
+    - text: "Une revue de 204 études (0 à 18 ans) : les programmes du groupe « objectifs, retour et planification » ont un peu mieux marché (effet 0,145, contre 0,001 sans) ; corrigé du biais de publication, l’effet global tombe presque à zéro. On ne promet donc pas moins d’écran : on essaie, on compte ensemble, on en parle."
       claim: goal-and-tracking
 pupil:
   a:

@@ -58,6 +58,13 @@ Two rounds and a final read on the French file; two rounds and a final read on t
   what; the line now names the act. LANGUAGE (English) said no once ("for that"). All fixed with the checkers' texts.
   SOURCES, SAFETY and CLASSROOM on the French, and LANGUAGE, SAFETY and SOURCES on the English: yes on the text as it is
   now.
+- Second correction from the translations, after the checks above: translators into Arabic, Persian and Spanish listed
+  what they found wrong or unclear in the French of four kits, and a language checker and a safety checker in each
+  language ruled on every finding. Only findings that a checker upheld, and that no safety checker refused, were
+  applied, to the French and to the English where it had the same fault. Here: `watchFor[3]` now says "very young and
+  often alone" (the child who looks after little ones is in line 2), and "something seen" without "online", which is
+  wider. SOURCES, SAFETY and CLASSROOM on the French, and LANGUAGE, SAFETY and SOURCES on the English: yes on the text
+  as it is now.
 
 ## Open points
 
@@ -70,13 +77,13 @@ Two rounds and a final read on the French file; two rounds and a final read on t
 
 | Check         | Verdict | Text             | By                                                              | Date       |
 | ------------- | ------- | ---------------- | --------------------------------------------------------------- | ---------- |
-| Writer        |         | 748e09d070a29884 | agent (writer)                                                  | 2026-12-14 |
-| Script        | pass    | 748e09d070a29884 | content:check                                                   | 2026-12-14 |
-| Sources       | pass    | 748e09d070a29884 | agent (source checker)                                          | 2026-12-14 |
-| Safety        | pass    | 748e09d070a29884 | agent (safety checker)                                          | 2026-12-14 |
-| Classroom     | pass    | 748e09d070a29884 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
+| Writer        |         | 84dbbceecfb2080c | agent (writer)                                                  | 2026-12-14 |
+| Script        | pass    | 84dbbceecfb2080c | content:check                                                   | 2026-12-14 |
+| Sources       | pass    | 84dbbceecfb2080c | agent (source checker)                                          | 2026-12-14 |
+| Safety        | pass    | 84dbbceecfb2080c | agent (safety checker)                                          | 2026-12-14 |
+| Classroom     | pass    | 84dbbceecfb2080c | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
 | Print         | pending |                  |                                                                 |            |
-| Translator en |         | 8583ec9277054954 | agent (translator)                                              | 2026-12-14 |
-| Language en   | pass    | 8583ec9277054954 | agent (language checker, a different model from the translator) | 2026-12-14 |
-| Sources en    | pass    | 8583ec9277054954 | agent (source checker, English file)                            | 2026-12-14 |
-| Safety en     | pass    | 8583ec9277054954 | agent (safety checker, English file)                            | 2026-12-14 |
+| Translator en |         | 412c9f940eecf472 | agent (translator)                                              | 2026-12-14 |
+| Language en   | pass    | 412c9f940eecf472 | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Sources en    | pass    | 412c9f940eecf472 | agent (source checker, English file)                            | 2026-12-14 |
+| Safety en     | pass    | 412c9f940eecf472 | agent (safety checker, English file)                            | 2026-12-14 |

@@ -71,16 +71,24 @@ texts given by the checkers and applied word for word.
   said no once: the same grouping in English, and "minding", a British word. All fixed with the checkers' texts.
   SOURCES, SAFETY and CLASSROOM on the French, and LANGUAGE, SAFETY and SOURCES on the English: yes on the text as it is
   now.
+- Second correction from the translations, after the checks above: translators into Arabic, Persian and Spanish listed
+  what they found wrong or unclear in the French of four kits, and a language checker and a safety checker in each
+  language ruled on every finding. Only findings that a checker upheld, and that no safety checker refused, were
+  applied, to the French and to the English where it had the same fault. Here: `watchFor[3]` said « peur … d’être seul
+  la nuit », which also reads as the ordinary fear of sleeping alone; it now says « peur … de rester sans adulte »
+  ("being left unattended"), by day or by night. Left open: two safety checkers differ on whether the day-5 question «
+  qu’est-ce qui a aidé ? » should name what was helped, as in `hard-to-stop`. SOURCES, SAFETY and CLASSROOM on the
+  French, and LANGUAGE, SAFETY and SOURCES on the English: yes on the text as it is now.
 
 ## Verdicts
 
 | Check         | Verdict | Text             | By                                                              | Date       |
 | ------------- | ------- | ---------------- | --------------------------------------------------------------- | ---------- |
-| Writer        |         | fa6dac841b2fb2b3 | agent (writer)                                                  | 2026-12-14 |
-| Script        | pass    | fa6dac841b2fb2b3 | content:check                                                   | 2026-12-14 |
-| Sources       | pass    | fa6dac841b2fb2b3 | agent (source checker)                                          | 2026-12-14 |
-| Safety        | pass    | fa6dac841b2fb2b3 | agent (safety checker)                                          | 2026-12-14 |
-| Classroom     | pass    | fa6dac841b2fb2b3 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
+| Writer        |         | e509c9572553a6e6 | agent (writer)                                                  | 2026-12-14 |
+| Script        | pass    | e509c9572553a6e6 | content:check                                                   | 2026-12-14 |
+| Sources       | pass    | e509c9572553a6e6 | agent (source checker)                                          | 2026-12-14 |
+| Safety        | pass    | e509c9572553a6e6 | agent (safety checker)                                          | 2026-12-14 |
+| Classroom     | pass    | e509c9572553a6e6 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
 | Print         | pending |                  |                                                                 |            |
-| Translator en |         | aefe9b19aabaf9fc | agent (translator)                                              | 2026-12-14 |
-| Language en   | pass    | aefe9b19aabaf9fc | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Translator en |         | 612f58f1defadbe1 | agent (translator)                                              | 2026-12-14 |
+| Language en   | pass    | 612f58f1defadbe1 | agent (language checker, a different model from the translator) | 2026-12-14 |

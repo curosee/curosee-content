@@ -8,7 +8,7 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "810b9f0adfbe9656"
+  sourceHash: "08ca50490bbbe94a"
 icon: glyph-puzzle
 title: "My attention"
 bigIdea: "My attention works better on one thing at a time. Some things can pull it elsewhere. I can try a trick."
@@ -91,10 +91,10 @@ teacher:
     a: "Ages 6 to 8 (grades 1–2): read everything aloud; on the board, a drawing per idea. Game: 1 to 5 and A to E. Act out the tricks. Non-writers whisper theirs to you. Age 6: two 20-minute halves, split before step 4; you staple the sheets."
     b: "Ages 9 to 12 (grades 3–6): written sentences in steps 2 and 3. Mixed-grade class: same steps, sheet by reading level, mixed pairs. Each child colors their own sheet; you do not look at it. Early finishers draw their trick on the back."
   watchFor:
-    - "A child who finds it hard to focus, with or without a diagnosis: never use them as an example, and never link it to screens or to willpower."
+    - "A child who finds it hard to focus, with or without a diagnosis: never an example; never link it to screens or willpower. TV on at home: thanks, no more."
     - "Schoolwork in after-school care, with no quiet spot or near a TV they cannot turn off: every trick can be done alone. Say “where you work”, not “your desk”."
-    - "A tablet, computer or phone for school, a disability or health care is a tool: it stays and is never counted. A child with no phone: the other tricks."
-    - "Don’t have children name screens or home rules. TV on at home: thanks, no more. Hunger, fights, fear, often alone: off the board; follow the safeguarding box."
+    - "A tablet, computer or phone for school, a disability or health care is a tool that stays, never a screen to put away. A child with no phone: the other tricks."
+    - "Home: ask nothing. Fights at home, hunger, fear, a very young child often alone or looking after little ones: off the board; take them aside, safeguarding box."
   why:
     - text: "The task-switch cost is well established in the lab (Monsell review, 2003): after a switch, people respond more slowly, often with more mistakes. It is larger in young children and shrinks with practice (2001, 152 people aged 7 to 82). The game proves nothing; it lets children feel the idea."
       claim: attention-one-thing

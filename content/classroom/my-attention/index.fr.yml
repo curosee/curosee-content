@@ -57,7 +57,7 @@ teacher:
           title: "Une chose à la fois"
           read:
             - attention-one-thing
-          do: "Distribuez les fiches. Par deux, puis lisez la phrase. Fiche : 6-8 ans, dessin ; 9-12 ans, un exemple."
+          do: "Distribuez les fiches. Par deux, parlez-en, puis lisez la phrase. Fiche : 6-8 ans, dessin ; 9-12 ans, un exemple."
           ask:
             - "Pourquoi le tour 3 était-il plus difficile ?"
           listenFor:
@@ -76,7 +76,7 @@ teacher:
           title: "Pause active : statue !"
           read:
             - movement-break-attention
-          do: "Lisez la phrase, puis : « Observez-vous après. » Marche sur place ; à « statue ! », on se fige, trois fois ; qui reste assis bouge les bras. On se rassoit en silence."
+          do: "Lisez la phrase, puis : « Observez-vous après. » Marche sur place ; à « statue ! », on se fige, trois fois ; qui reste assis bouge les bras. On se rassoit."
           ask:
             - "Après la pause, qu’avez-vous remarqué ?"
           listenFor:
@@ -84,22 +84,22 @@ teacher:
           move: true
         - minutes: 8
           title: "Je choisis mon astuce"
-          do: "Lisez et mimez les astuces de la fiche. Chacun en choisit une, faisable seul, en classe ou à la maison, ou écrit la sienne, sans la dire à voix haute. Aidez tout bas qui hésite. Chaque jour, avant un travail seul, à tous : « Pensez à votre astuce. »"
+          do: "Lisez et mimez les astuces de la fiche. Chacun en choisit une, faisable seul, en classe ou à la maison, ou écrit la sienne, sans la dire à voix haute. Aidez tout bas. Chaque jour, avant un travail seul, à tous : « Pensez à votre astuce. »"
           keep: true
         - minutes: 7
           title: "On partage, on compte"
-          do: "Qui veut montre son astuce au voisin. Affiche, sans nombre : « Cinq jours, chacun essaie son astuce. » Collez les deux fiches pliées dans le cahier de liaison. Chaque matin, pompon à chacun : au pot de la boîte s’il a essayé, sinon à côté. Comptez le pot. À l’accueil, qui veut colorie sa case."
+          do: "Qui veut montre son astuce au voisin. Affiche, sans nombre : « Cinq jours, chacun essaie son astuce. » Collez les deux fiches dans le cahier de liaison. Chaque matin, pompon à chacun : au pot de la boîte s’il a essayé, sinon à côté. Comptez le pot. À l’accueil, qui veut colorie sa case."
           ask:
-            - "Jour 5, devant les totaux : qu’est-ce qui vous a aidés ?"
+            - "Jour 5, devant les totaux : qu’est-ce qui vous a aidés à essayer votre astuce ?"
           keep: true
   levels:
     a: "6 à 8 ans (CP-CE1) : tout à voix haute ; au tableau, dessin par idée. Jeu : de 1 à 5 et de A à E. Mimez les astuces. Qui ne sait pas écrire dicte tout bas. CP : deux fois 20 minutes (coupure avant l’étape 4) ; collez vous-même."
     b: "9 à 12 ans (CE2-CM2) : phrases écrites aux étapes 2 et 3. Plusieurs niveaux : même déroulé, fiche selon le lecteur, binômes mêlés. Chacun colorie sa case pour soi ; vous ne la regardez pas. Qui a fini dessine son astuce au dos."
   watchFor:
-    - "Élève qui a du mal à se concentrer, avec ou sans diagnostic : ne le citez jamais en exemple, ne reliez jamais cela aux écrans ni à la volonté."
+    - "Élève qui a du mal à se concentrer, avec ou sans diagnostic : jamais en exemple ; ne reliez cela ni aux écrans ni à la volonté. Télé allumée : merci, sans plus."
     - "Leçons à la garderie, sans coin calme ou près d’une télé qu’il ne peut éteindre : chaque astuce se fait seul. Dites « là où tu travailles », pas « ton bureau »."
-    - "Tablette, ordinateur ou téléphone pour l’école, un handicap ou un soin : un outil, il reste et ne compte jamais. Élève sans téléphone : les autres astuces."
-    - "Ne faites pas dire écrans ou règles de la maison. Télé allumée : merci, sans plus. Faim, disputes, peur, souvent seul : rien au tableau, encadré de protection."
+    - "Tablette, ordinateur ou téléphone pour l’école, un handicap ou un soin : un outil qui reste, jamais un écran à éloigner. Sans téléphone : les autres astuces."
+    - "Maison : ne demandez rien. Disputes chez lui, faim, peur, très jeune, et souvent seul ou gardant des petits : rien au tableau, à l’écart, encadré de protection."
   why:
     - text: "Le « coût du changement de tâche » est établi en laboratoire (revue Monsell 2003) : après un changement, on répond plus lentement, souvent avec plus d’erreurs. Il est plus grand chez les jeunes enfants et baisse avec l’entraînement (2001, 152 personnes de 7 à 82 ans). Le jeu ne prouve rien ; il donne à sentir l’idée."
       claim: attention-one-thing
