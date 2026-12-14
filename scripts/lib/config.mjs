@@ -88,6 +88,8 @@ export const KNOWN_APP_ROUTES = [
   '/login',
   '/register',
   '/dashboard',
+  '/classroom',
   ...ASSET_PAGES,
 ];
-export const KNOWN_APP_ROUTE_PREFIXES = ['/courses/', '/tools/', '/printables/activities/'];
+/** `/classroom/<kit>` and `/classroom/<kit>/family` are the kit pages of content/classroom. */
+export const KNOWN_APP_ROUTE_PREFIXES = ['/courses/', '/tools/', '/printables/activities/', '/classroom/'];

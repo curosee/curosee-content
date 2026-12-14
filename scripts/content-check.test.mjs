@@ -412,3 +412,9 @@ test('printables and print pages are known routes', () => {
   const { out } = run(fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', {}, body))));
   assert.deepEqual(out.match(/unknown app route \S+/g), ['unknown app route /nowhere', 'unknown app route /print/bingo']);
 });
+
+test('the teachers’ page and the kit pages are known routes', () => {
+  const body = '[a](/classroom) [b](/classroom/my-sleep) [c](/classroom/my-sleep/family) [d](/classrooms)';
+  const { out } = run(fixture((root) => write(root, 'content/articles/sample/index.fr.md', article('fr', {}, body))));
+  assert.deepEqual(out.match(/unknown app route \S+/g), ['unknown app route /classrooms']);
+});
