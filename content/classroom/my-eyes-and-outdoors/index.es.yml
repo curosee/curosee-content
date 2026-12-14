@@ -1,0 +1,203 @@
+translationKey: my-eyes-and-outdoors
+kind: session
+order: 3
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "07947a19a187c56c"
+icon: glyph-walk
+title: "Mis ojos y el aire libre"
+bigIdea: "Jugar a menudo al aire libre, con la luz del día, ayuda a proteger los ojos de la miopía, y mi cuerpo necesita moverse."
+skill: "Elijo un momento al aire libre, con la luz del día, y lo pruebo durante cinco días de clase."
+description: "Sesión de 40 minutos para estudiantes de 6 a 12 años: la luz del día, los ojos y el cuerpo, y un momento al aire libre para probar cinco días de clase."
+claims:
+  - daylight-eyes
+  - outdoor-time
+  - move-60
+programme:
+  - place: "Estados Unidos · Grados 1 a 5 · National Health Education Standards (2024)"
+    text: "Apoya el estándar 1, conductas que favorecen la salud (1.2.4, 1.5.2); el 6, fijar metas (6.2.2, 6.2.5, 6.5.1, 6.5.5: elegir una meta de salud, actuar, seguir el progreso), y el 7, prácticas que favorecen la salud (7.2.1, 7.5.2)."
+    url: "https://education.vermont.gov/sites/aoe/files/documents/2024_National_Health_Education_Standards_Educator_Kit.pdf"
+  - place: "Estados Unidos · Grado 3 · Common Core ELA, Speaking and Listening"
+    text: "Apoya SL.3.1, en su texto original: “Engage effectively in a range of collaborative discussions (one-on-one, in groups, and teacher-led) with diverse partners on grade 3 topics and texts…”"
+    url: "https://www.thecorestandards.org/ELA-Literacy/SL/3/"
+  - place: "Estados Unidos · Marco de CASEL · Autogestión (self-management)"
+    text: "Desarrolla la autogestión, que CASEL describe con ejemplos como “Setting personal and collective goals” (fijar metas personales y colectivas)."
+    url: "https://casel.org/fundamentals-of-sel/what-is-the-casel-framework/"
+teacher:
+  goal: "Cada estudiante relaciona la luz del día con sus ojos y el movimiento con su cuerpo, y elige un momento al aire libre para probar cinco días de clase."
+  materials:
+    - "Una ficha por estudiante: la de 6 a 8 años o la de 9 a 12, según su lectura"
+    - "Ficha para la familia, una por estudiante; desprendible opcional, nunca se pide"
+    - "La carpeta que va y viene de casa, para las dos fichas; lápices de colores"
+    - "Caja opaca en la puerta, agujero para la mano, vaso de plástico dentro; pompones"
+    - "El póster y el registro de la clase; no hace falta proyector"
+  parts:
+    - steps:
+        - minutes: 5
+          title: "Ideas para el aire libre"
+          board: "Al aire libre, de día, podemos…"
+          do: "Frente a la ventana, o en fila tras el recreo: en parejas, ideas para alguien de su edad; puesta en común. Anótalas con palabras generales."
+          ask:
+            - "¿Qué se puede hacer al aire libre a esta edad?"
+          listenFor:
+            - "Al fútbol, a perseguirse."
+        - minutes: 9
+          title: "La luz del día y mis ojos"
+          read:
+            - daylight-eyes
+          do: "Reparte fichas; lee la frase. Di: “La miopía es ver borroso de lejos. Hay muchas razones para usar lentes. Necesitar lentes no es culpa de nadie. Nunca miramos el sol.” En parejas; luego, ficha: 6-8, marcar lo que les gusta al aire libre; 9-12, escribir cuándo están al aire libre."
+          ask:
+            - "En la escuela, ¿cuándo estamos al aire libre, de día?"
+          listenFor:
+            - "En el recreo, al mediodía, en gimnasia."
+        - minutes: 6
+          title: "Movernos, respirar más rápido"
+          read:
+            - move-60
+          do: "No cuentes los minutos de nadie. En parejas; luego, ficha: 6-8, dibujo; 9-12, un juego y por qué."
+          ask:
+            - "¿Qué juego de patio hace respirar más rápido? ¿Por qué?"
+          listenFor:
+            - "Perseguirse: corremos; la cuerda: saltamos."
+        - minutes: 2
+          title: "Pausa activa: una salida imaginaria"
+          do: "De pie o sentados, imitamos: abrir la puerta, caminar sin avanzar, saltar un charco. Cada quien se mueve como puede. Nos sentamos."
+          move: true
+        - minutes: 10
+          title: "Elijo mi momento al aire libre"
+          do: "Lee las opciones. Cada quien elige una o escribe la suya, sin decirla en voz alta. Di: “Un momento del día escolar: el recreo, el camino a la escuela. No hace falta salir sin compañía. En casa, se puede proponer una idea de la pizarra.” Ayuda bajito."
+          ask:
+            - "¿Qué momento al aire libre sirve si llueve?"
+          listenFor:
+            - "Bajo techo; miramos la lluvia."
+          keep: true
+        - minutes: 8
+          title: "Compartimos y contamos"
+          do: "Quien quiera muestra su elección al de al lado. En el póster, sin número: “Cinco días, cada quien prueba su momento.” Fichas a la carpeta. Tras el último recreo, pompón para cada quien, en la caja: al vaso si probó su momento; si no, junto al vaso: está bien. Cuenta el vaso. Sentados, quien quiera colorea su casilla."
+          ask:
+            - "¿Qué nos ayudará a recordar nuestro momento?"
+            - "Día 5, ante los totales: ¿qué nos ayudó?"
+          keep: true
+  levels:
+    a: "De 6 a 8 años: todo en voz alta; en la pizarra, palabra y dibujo por idea. Quien no escribe te lo dicta bajito. A los 6 años: dos partes de 20 min (corta en el 4); guarda tú las fichas; da un pompón a cada quien en la puerta."
+    b: "De 9 a 12 años: frases escritas en los pasos 2 y 3. Clase de varios niveles: mismos pasos, ficha según su lectura, parejas mezcladas. Quien termine dibuja su momento al reverso; alguien mayor puede enseñar un juego de patio a alguien menor."
+  watchFor:
+    - "Lentes, gafas, “soy miope”, “es miope porque…”: hay muchas razones, no es culpa de nadie. Nadie comenta los ojos de otra persona."
+    - "Salud, discapacidad, sin parque, no sale sin compañía o no le dejan (gracias, sin comentarios): cuentan recreo, camino, ventana; cada quien se mueve a su modo."
+    - "¿Lluvia, calor, recreo en el aula, anochece pronto? Cuentan la sombra, un techo, la ventana o el camino. ¿“Las pantallas dañan los ojos”? Vuelve a lo que ayuda."
+    - "¿Miedo a alguien, a estar sin adultos, problemas en casa? ¿Muy pocos años y a menudo solo o cuidando niños? Lejos del grupo, sigue el recuadro de protección."
+  why:
+    - text: "Revisión Cochrane de 2024: 5 ensayos, 10 733 escolares, sobre todo de 6 a 9 años, en Asia oriental. Tras 2 años, el 22.5 % se volvió miope con más tiempo al aire libre, frente al 26.7 % sin él (certeza moderada). De ahí “ayuda a proteger”, nunca “evita”. El efecto sobre una miopía que ya existe es incierto."
+      claim: daylight-eyes
+    - text: "Un ensayo en Cantón, China (2015; 1 903 niños, edad media 6.6 años) añadió una clase de 40 min al aire libre cada día escolar: en 3 años, el 30.4 % se volvió miope, frente al 39.5 % sin ella. Para la comisión francesa (2024), la actividad regular al aire libre, con luz natural, es eficaz contra el desarrollo de miopía."
+      claim: daylight-eyes
+    - text: "Las National Academies de Estados Unidos (2024) aconsejan de una a dos horas al aire libre al día; el International Myopia Institute (2025), al menos dos. Es un consejo atribuido, no una norma: la clase cuenta momentos, nunca minutos, y nadie cronometra a nadie."
+      claim: outdoor-time
+    - text: "OMS 2020, de 5 a 17 años: un promedio de al menos 60 minutos al día de actividad moderada a intensa a lo largo de la semana (recomendación fuerte, certeza moderada). “Respirar más rápido” lo dice con palabras de niño. Es una referencia de salud, no una calificación: nunca se compara a los estudiantes."
+      claim: move-60
+pupil:
+  a:
+    title: "Mis ojos y el aire libre"
+    blocks:
+      - id: dehors
+        type: choose
+        prompt: "Marca qué te gusta hacer al aire libre."
+        options:
+          - label: "Caminar"
+            icon: glyph-walk
+          - label: "Jugar a la pelota"
+            icon: glyph-ball
+          - label: "Mirar las plantas"
+            icon: glyph-plant
+          - label: "Ir en bici"
+            icon: glyph-bike
+        many: true
+      - id: jeu
+        type: draw
+        prompt: "Dibuja un juego que hace respirar más rápido."
+        size: m
+      - id: objectif
+        type: goal
+        prompt: "Mi momento al aire libre"
+        options:
+          - label: "En el recreo, juego a algo."
+            icon: glyph-ball
+          - label: "Busco un pájaro o un árbol."
+            icon: glyph-plant
+          - label: "Le muestro un juego a alguien."
+            icon: glyph-talk
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Después del último recreo: ¿hoy probé mi momento? Coloreo la casilla."
+  b:
+    title: "Mi momento al aire libre"
+    blocks:
+      - id: fait-lumiere
+        type: fact
+        claim: daylight-eyes
+      - id: moment
+        type: write
+        prompt: "¿En qué momento de tu día de escuela estás al aire libre, con la luz del día? ¿Qué haces entonces?"
+        lines: 2
+      - id: jeu
+        type: write
+        prompt: "Elige un juego de patio que te haga respirar más rápido. Explica en una frase por qué."
+        lines: 2
+      - id: objectif
+        type: goal
+        prompt: "Elige un momento al aire libre de tu día de escuela, o escribe el tuyo. Pruébalo durante cinco días de clase."
+        options:
+          - label: "En el recreo, juego a mi juego de patio."
+            icon: glyph-ball
+          - label: "Miro los árboles y los pájaros."
+            icon: glyph-plant
+          - label: "Le enseño un juego de patio a alguien."
+            icon: glyph-talk
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Después del último recreo, colorea la casilla del día si probaste tu momento. Probarlo cuenta, aunque llueva."
+poster:
+  headline: "¡Al aire libre, con la luz del día, jugamos y nos movemos!"
+  lines:
+    - "Cada quien elige un momento al aire libre, con la luz del día."
+    - "Lo probamos durante cinco días de clase y contamos juntos los pompones."
+    - "Nuestra meta de clase:"
+  writeIn: 3
+  claim: daylight-eyes
+tracker:
+  title: "Nuestros momentos al aire libre"
+  unit: "pompones"
+  how: "Cada día, después del último recreo, cada quien suelta un pompón en la caja: al vaso si probó su momento; si no, junto a él. Cuenta el vaso. Probarlo cuenta."
+  days: 5
+family:
+  title: "Al aire libre: una idea que propone la niña o el niño"
+  message: "Hoy en clase hablamos de la luz del día, los ojos y el cuerpo. Cada estudiante eligió un momento al aire libre en la escuela. No es una regla para la casa: la niña o el niño trae también una idea. Esta ficha es una invitación, no una tarea."
+  together:
+    title: "Una invitación para hacer juntos"
+    steps:
+      - "La niña o el niño guía: muestra la ficha que hizo en clase, guardada en esta carpeta, y propone algo para hacer juntos al aire libre."
+      - "Cuando se pueda, de día: dar unos pasos cerca de casa, jugar a algo, o mirar los árboles o la calle desde una ventana o un balcón. Nada que comprar ni preparar."
+      - "Después, la niña o el niño cuenta qué vio o qué le gustó. Probarlo cuenta, aunque el día esté nublado."
+  slip: "Desprendible opcional: el niño o la niña nos propuso algo para hacer al aire libre."
+show:
+  - title: "Mis ojos y el aire libre"
+    text: "Jugar a menudo al aire libre, con la luz del día, ayuda a proteger los ojos de la miopía, y mi cuerpo necesita moverse. Hoy, cada quien elige un momento al aire libre."
+  - title: "Qué se puede hacer al aire libre"
+    text: "¿Qué se puede hacer al aire libre, con la luz del día, a esta edad?"
+  - title: "La luz del día y mis ojos"
+    text: "En la escuela, ¿en qué momentos estamos al aire libre, con la luz del día?"
+    claim: daylight-eyes
+  - title: "Movernos, respirar más rápido"
+    text: "¿Qué juego de patio hace respirar más rápido? ¿Por qué?"
+    claim: move-60
+  - title: "Mi momento al aire libre"
+    text: "Elijo un momento al aire libre y lo pruebo durante cinco días de clase. Probarlo cuenta."
+  - title: "Nuestra cuenta de la clase"
+    text: "Cada día de clase, después del último recreo, cada quien recibe un pompón y lo suelta en la caja, con la mano cerrada: en el vaso si probó su momento, junto al vaso si no."

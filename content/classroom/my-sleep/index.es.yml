@@ -8,7 +8,7 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "fa6dac841b2fb2b3"
+  sourceHash: "e509c9572553a6e6"
 icon: glyph-sleep
 title: "Dormir y descansar"
 bigIdea: "Mi cuerpo y mi cerebro necesitan dormir; por la noche, las pantallas pueden dormir lejos de mi cama."
@@ -95,7 +95,7 @@ teacher:
     - "Si alguien no tiene cama propia, duerme junto a una tele o vive entre dos casas, di “lejos de la cama”, nunca “tu cuarto”. Cada hábito se hace sin ayuda."
     - "Nunca pidas a nadie su hora de acostarse, sus pantallas o sus reglas de casa. ¿Alguien lo cuenta o dice “duermo con la tele”? Gracias, sin comentarios."
     - "Miedo a la oscuridad, pesadillas: escucha sin dramatizar. Si tiene muy pocos años y a menudo está solo o cuida de otros niños, sigue el recuadro de protección."
-    - "¿Miedo a alguien, noches sin adultos, algo visto, problemas en casa? Interrumpe con tacto y agradece; luego, lejos del grupo, sigue el recuadro de protección."
+    - "¿Miedo a alguien o a estar sin adultos, algo visto, problemas en casa? Interrumpe con tacto y agradece; luego, lejos del grupo, sigue el recuadro de protección."
   why:
     - text: "La cifra de 9 a 12 horas cada 24 horas, de los 6 a los 12 años, viene del consenso de la Academia Estadounidense de Medicina del Sueño (AASM, 2016), avalado por la AAP. La National Sleep Foundation da de 9 a 11 horas de los 6 a los 13 años. Es un rango de salud, no una calificación: nunca se compara a los estudiantes."
       claim: sleep-need

@@ -1,0 +1,214 @@
+translationKey: my-attention
+kind: session
+order: 4
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "08ca50490bbbe94a"
+icon: glyph-puzzle
+title: "Mi atención"
+bigIdea: "Mi atención funciona mejor con una cosa a la vez; algunas cosas pueden distraerla; puedo probar un truco."
+skill: "Elijo un truco para probar cuando trabajo, durante cinco días."
+description: "Sesión de 40 minutos para estudiantes de 6 a 12 años: un juego para sentir la atención, lo que la distrae y un truco de trabajo para probar cinco días."
+claims:
+  - attention-one-thing
+  - phone-nearby-homework
+  - movement-break-attention
+  - sleep-attention
+programme:
+  - place: "Estados Unidos · Grados 1 a 5 · National Health Education Standards (2024)"
+    text: "Apoya el estándar 2, influencias (indicadores 2.2.1, 2.5.4: identificar influencias, usar estrategias para manejarlas), y el estándar 6, fijar metas (6.2.2, 6.2.5, 6.5.1, 6.5.5: elegir una meta, actuar, seguir el progreso)."
+    url: "https://education.vermont.gov/sites/aoe/files/documents/2024_National_Health_Education_Standards_Educator_Kit.pdf"
+  - place: "Estados Unidos · Grado 3 · Common Core ELA, Speaking and Listening"
+    text: "Apoya SL.3.1, en su texto original: “Engage effectively in a range of collaborative discussions (one-on-one, in groups, and teacher-led) with diverse partners on grade 3 topics and texts…”"
+    url: "https://www.thecorestandards.org/ELA-Literacy/SL/3/"
+  - place: "Estados Unidos · Marco de CASEL · Autogestión (self-management)"
+    text: "Desarrolla la autogestión, que CASEL describe con ejemplos como “Setting personal and collective goals” (fijar metas personales y colectivas)."
+    url: "https://casel.org/fundamentals-of-sel/what-is-the-casel-framework/"
+teacher:
+  goal: "Cada estudiante siente que una cosa a la vez es más fácil, nota lo que distrae la atención y elige un truco de trabajo para cinco días."
+  materials:
+    - "Una ficha por estudiante: la de 6 a 8 años o la de 9 a 12, según su lectura"
+    - "Ficha para la familia, una por estudiante; desprendible opcional, nunca se pide"
+    - "La carpeta que va y viene de casa cada día, para guardar las dos fichas"
+    - "Lápices de colores"
+    - "Caja opaca con agujero para la mano y vaso de plástico pegado al fondo; pompones"
+    - "El póster y el registro de la clase; no hace falta proyector"
+  parts:
+    - steps:
+        - minutes: 7
+          title: "El juego del 1, A, 2, B"
+          board: "1, 2, 3… A, B, C… 1, A, 2, B…"
+          do: "Tres rondas de veinte segundos para todos, sin levantar la mano. Cada quien, bajito o mentalmente: hasta 10, hasta la J y luego mezclados. Nadie escucha al de al lado ni cuenta errores."
+          ask:
+            - "¿Qué ronda fue la más difícil?"
+          listenFor:
+            - "La última: confunde."
+        - minutes: 7
+          title: "Una cosa a la vez"
+          read:
+            - attention-one-thing
+          do: "Reparte fichas. En parejas, lo comentan; luego, lee la frase. Ficha: 6-8, dibujo; 9-12, un ejemplo."
+          ask:
+            - "¿Por qué la ronda 3 fue más difícil?"
+          listenFor:
+            - "Hay que cambiar sin parar."
+        - minutes: 8
+          title: "Lo que distrae"
+          board: "“Distrae” y “ayuda a la atención”"
+          read:
+            - phone-nearby-homework
+          do: "En parejas, ideas para alguien que estudia; puesta en común en términos generales: solo ideas, sin agregar nada. Lee la frase. Di: “Un aparato que alguien necesita para aprender, hablar, oír, ver o cuidarse puede quedarse: es una herramienta.” Ficha: 6-8, marcar lo que distrae; 9-12, una razón."
+          ask:
+            - "¿Por qué un teléfono muy cerca podría distraer, aunque nadie lo use?"
+          listenFor:
+            - "Dan ganas de mirarlo; suena."
+        - minutes: 3
+          title: "Pausa activa: ¡estatua!"
+          read:
+            - movement-break-attention
+          do: "Lee la frase y di: “Después, vemos cómo nos sentimos.” Marchamos en el lugar; a la señal “¡estatua!”, inmóviles, tres veces; quien siga sentado mueve los brazos. Nos sentamos."
+          ask:
+            - "¿Qué notamos después?"
+          listenFor:
+            - "Más energía; calor; nada especial."
+          move: true
+        - minutes: 8
+          title: "Elijo mi truco"
+          do: "Lee y representa los trucos de la ficha. Cada quien elige uno que pueda hacer sin ayuda, en clase o en casa, o escribe el suyo, sin decirlo en voz alta. Ayuda bajito. Cada día, antes del trabajo individual, a toda la clase: “A pensar en su truco.”"
+          keep: true
+        - minutes: 7
+          title: "Compartimos y contamos"
+          do: "Quien quiera muestra su truco al de al lado. En el póster, sin número: “Cinco días, cada quien prueba su truco.” Fichas a la carpeta. Cada mañana, pompón para cada quien, en la caja: al vaso si probó su truco; si no, junto al vaso: está bien. Cuenta el vaso. Al llegar, quien quiera colorea su casilla."
+          ask:
+            - "Día 5, ante los totales: ¿qué nos ayudó a probar nuestros trucos?"
+          keep: true
+  levels:
+    a: "De 6 a 8 años: todo en voz alta; en la pizarra, dibujo por idea. Juego: del 1 al 5 y de la A a la E. Representa los trucos. Quien no escribe te lo dicta bajito. A los 6 años: dos partes de 20 min (corta antes del 4); guarda tú las fichas."
+    b: "De 9 a 12 años: frases escritas en los pasos 2 y 3. Clase de varios niveles: mismos pasos, ficha según cómo lea cada quien, parejas mezcladas. Cada quien colorea su casilla para sí; tú no la miras. Quien termine dibuja su truco al reverso."
+  watchFor:
+    - "A quien le cuesta concentrarse, con o sin diagnóstico: nunca de ejemplo; ni pantallas ni voluntad como causa. Casa: no preguntes. Tele puesta: solo gracias."
+    - "Si alguien estudia fuera de casa, con ruido o junto a una tele que no puede apagar, cada truco se hace sin ayuda. Di “donde trabajas”, no “tu escritorio”."
+    - "Un aparato (tableta, teléfono…) para la escuela, una discapacidad o la salud: herramienta que se queda, nunca pantalla que alejar. Sin teléfono: otros trucos."
+    - "Peleas en casa, hambre, miedo; si tiene muy pocos años y a menudo está solo o cuida de otros niños: nada en la pizarra; lejos del grupo, recuadro de protección."
+  why:
+    - text: "El “costo del cambio de tarea” está bien establecido en el laboratorio (revisión de Monsell, 2003): tras un cambio se responde más despacio, a menudo con más errores. Es mayor en niños pequeños y disminuye con la práctica (2001, 152 personas de 7 a 82 años). El juego no prueba nada; sirve para sentir la idea."
+      claim: attention-one-thing
+    - text: "Frase prudente. Un metaanálisis de 2023 (22 estudios) halló un efecto negativo global de usar un teléfono inteligente, o solo tenerlo cerca, sobre la atención, la memoria y el rendimiento, muy variable según el estudio. No da edades; sobre todo personas adultas. Habla de teléfonos: nada verificado sobre la tele."
+      claim: phone-nearby-homework
+    - text: "Metaanálisis de 2017 (39 estudios en primaria): tras una actividad física en el aula, el alumnado pasa más tiempo dedicado a la tarea (efecto 0.60), sin efecto claro en pruebas de memoria o de atención; una revisión de 2020 (22 estudios) coincide. Por eso la pausa: se observa, no se promete nada."
+      claim: movement-break-attention
+    - text: "El consenso de la AASM (2016) asocia dormir de forma habitual menos de lo recomendado con problemas de atención y de aprendizaje. Si “dormir bien” sale en la columna “ayuda”, anótalo: el vínculo es muy constante, pero es una asociación; quien se distrae no tiene por qué dormir mal. Ver la sesión “Dormir y descansar”."
+      claim: sleep-attention
+pupil:
+  a:
+    title: "Mi atención"
+    blocks:
+      - id: une-chose
+        type: draw
+        prompt: "Dibújate haciendo una sola cosa."
+        size: m
+      - id: tire
+        type: choose
+        prompt: "Marca lo que a veces te distrae."
+        options:
+          - label: "Alguien que habla"
+            icon: glyph-talk
+          - label: "Música"
+            icon: glyph-music
+          - label: "Pensar en comer"
+            icon: glyph-dinner
+          - label: "Un teléfono muy cerca"
+        many: true
+      - id: objectif
+        type: goal
+        prompt: "Mi truco cuando trabajo"
+        options:
+          - label: "Primero, me muevo en mi asiento."
+            icon: glyph-walk
+          - label: "Empiezo por un pedacito."
+            icon: glyph-puzzle
+          - label: "Delante de mí, solo mi trabajo."
+            icon: glyph-book
+          - label: "Doy la espalda a la pantalla."
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Cada mañana de clase: ¿probé mi truco? Coloreo la casilla."
+  b:
+    title: "Mi atención, mi truco"
+    blocks:
+      - id: fait-une-chose
+        type: fact
+        claim: attention-one-thing
+      - id: jeu
+        type: write
+        prompt: "En la escuela, ¿cuándo te toca hacer dos cosas a la vez? Escribe qué pasa."
+        lines: 2
+      - id: fait-telephone
+        type: fact
+        claim: phone-nearby-homework
+      - id: pourquoi
+        type: write
+        prompt: "¿Por qué crees que un teléfono muy cerca puede distraer, aunque nadie lo use? Escribe una razón."
+        lines: 2
+      - id: objectif
+        type: goal
+        prompt: "Elige un truco para probar cuando trabajas, en clase o en casa, o escribe el tuyo."
+        options:
+          - label: "Dejo lejos la pantalla que no necesito."
+            icon: glyph-phone-basket
+          - label: "Doy la espalda a la pantalla encendida."
+          - label: "Empiezo por un paso pequeño."
+            icon: glyph-puzzle
+          - label: "Me muevo en mi asiento antes de empezar."
+            icon: glyph-walk
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Cada mañana de clase, colorea la casilla si probaste tu truco desde la última vez. Probarlo cuenta."
+poster:
+  headline: "Mi atención, mi truco"
+  lines:
+    - "Cuando trabajamos, cada quien elige un truco para probar."
+    - "Lo probamos durante cinco días y contamos juntos los pompones."
+    - "Nuestra meta de clase:"
+  writeIn: 3
+  claim: attention-one-thing
+tracker:
+  title: "Nuestros trucos para la atención"
+  unit: "pompones"
+  how: "Cada mañana, al entrar, cada quien suelta un pompón en la caja: al vaso si probó su truco; si no, junto al vaso: está bien. Cuenta el vaso. Probarlo cuenta."
+  days: 5
+family:
+  title: "Un truco para el trabajo escolar"
+  message: "Hoy en clase hablamos de la atención. Cada estudiante eligió un truco para su trabajo escolar, en clase o en casa, y lo probará cinco días. No es una regla para la casa: es algo que eligió probar. Esta ficha es una invitación, no una tarea."
+  together:
+    title: "Una invitación para hacer juntos"
+    steps:
+      - "La niña o el niño guía: muestra la ficha que hizo en clase, guardada en esta carpeta, y explica el truco que eligió."
+      - "Cuando se pueda, buscar juntos dónde probarlo: un lado de la mesa, una esquina, aquí o en otro lugar. Un espacio compartido también sirve."
+      - "Al día siguiente, la niña o el niño cuenta cómo le fue. Probarlo cuenta, aunque no haya sido fácil."
+  slip: "Desprendible opcional: el niño o la niña nos mostró su truco."
+show:
+  - title: "Mi atención"
+    text: "Un juego, unas ideas y luego cada quien elige un truco para cuando trabaja."
+  - title: "El juego del 1, A, 2, B"
+    text: "Ronda 1: contamos. Ronda 2: el abecedario. Ronda 3: alternamos, 1, A, 2, B… Cada quien por su cuenta, en voz muy baja."
+  - title: "¿Por qué la ronda 3 es más difícil?"
+    text: "Lo hablamos en parejas; luego, dibujamos o escribimos en la ficha."
+    claim: attention-one-thing
+  - title: "Lo que distrae la atención"
+    text: "Dos columnas: lo que distrae la atención y lo que la ayuda, cuando trabajamos."
+    claim: phone-nearby-homework
+  - title: "Pausa activa: ¡estatua!"
+    text: "Marchamos en el lugar; a la señal, ¡estatua! Luego, fíjate: ¿cómo te sientes para trabajar?"
+    claim: movement-break-attention
+  - title: "Mi truco"
+    text: "Elijo un truco y lo pruebo durante cinco días, en clase o en casa. Probarlo cuenta."
+  - title: "Nuestra cuenta de la clase"
+    text: "Cada mañana de clase, cada quien recibe un pompón y lo suelta en la caja, con la mano cerrada: en el vaso si probó su truco, junto al vaso si no."
