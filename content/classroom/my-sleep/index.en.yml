@@ -1,0 +1,215 @@
+translationKey: my-sleep
+kind: session
+order: 1
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "58c132e1a036f446"
+icon: glyph-sleep
+title: "My sleep"
+bigIdea: "My body and my brain need sleep. At night, screens can sleep away from my bed."
+skill: "I choose a bedtime habit and try it for five days."
+description: "A 40-minute lesson for ages 6 to 12: what sleep is for, where a screen can sleep at night, and one bedtime habit each child tries for five days."
+claims:
+  - sleep-need
+  - sleep-attention
+  - screens-in-bedroom
+  - screens-before-bed
+programme:
+  - place: "United States · Grades 1–5 · National Health Education Standards (2024)"
+    text: "Supports Standard 6, goal-setting (indicators 6.2.2, 6.2.5, 6.5.1, 6.5.5: choose a health goal, act on it, track progress), and Standard 7, health-promoting practices (7.2.1, 7.5.2)."
+    url: "https://education.vermont.gov/sites/aoe/files/documents/2024_National_Health_Education_Standards_Educator_Kit.pdf"
+  - place: "United States · Grade 3 · Common Core ELA, Speaking and Listening"
+    text: "Supports SL.3.1: “Engage effectively in a range of collaborative discussions (one-on-one, in groups, and teacher-led) with diverse partners on grade 3 topics and texts…”"
+    url: "https://www.thecorestandards.org/ELA-Literacy/SL/3/"
+  - place: "United States · CASEL framework · Self-management"
+    text: "Builds self-management, which CASEL describes with examples such as “Setting personal and collective goals”."
+    url: "https://casel.org/fundamentals-of-sel/what-is-the-casel-framework/"
+teacher:
+  goal: "Each child links sleep to their body and brain, finds where a screen can sleep at night, and chooses a bedtime habit to try for five days."
+  materials:
+    - "Student sheet, one each: ages 6 to 8 or 9 to 12, by reading level"
+    - "Family sheet, one each; its return slip is optional, never asked for"
+    - "Take-home folders, which go home and come back daily; a stapler"
+    - "Crayons; a book from the class library to lend"
+    - "A box no one can see into; five tokens per child (dry pasta, buttons)"
+    - "The class poster and the class tracker; no projector needed"
+  parts:
+    - steps:
+        - minutes: 5
+          title: "Falling asleep"
+          board: "Two columns: “helps a child fall asleep” and “keeps a child awake”"
+          do: "Think-pair-share: ideas for a child their age. Write them up without judging, in general terms. Don’t add screens yourself."
+          ask:
+            - "What helps a child fall asleep, or keeps them awake?"
+          listenFor:
+            - "A stuffed animal, a story; noise, being scared, the tablet."
+        - minutes: 8
+          title: "What is sleep for?"
+          read:
+            - sleep-need
+            - sleep-attention
+          do: "Hand out sheets. Read both sentences. Never compare sleep hours. Partner talk. Then ages 6–8 circle what calms them; ages 9–12 write a sentence."
+          ask:
+            - "When in the school day do we need good sleep? Why?"
+          listenFor:
+            - "In reading, in PE; otherwise you yawn, you forget."
+        - minutes: 8
+          title: "Where do screens sleep?"
+          read:
+            - screens-in-bedroom
+          do: "Read it. Say: “A screen by the bed and less sleep go together; scientists wonder why. A device you need for talking, hearing, seeing, learning or health can stay by the bed.” Partner talk, then sheets: ages 6–8 draw; 9–12, a reason and a place."
+          ask:
+            - "Why do you think?"
+            - "Where could it sleep, away from the bed?"
+          listenFor:
+            - "Finishing a game; the phone buzzes."
+            - "In the living room, in a basket."
+        - minutes: 2
+          title: "Movement break: evening to morning"
+          do: "Stand and mime in silence: getting ready for bed, brushing teeth, sleeping curled up. Then wake up: stretch, jump or swing arms. Sit back down, whispering."
+          move: true
+        - minutes: 10
+          title: "I choose my habit"
+          do: "Read the sheet’s choices. Each child picks one they can do alone tonight, or writes their own, without saying it aloud. Quietly help anyone unsure."
+          ask:
+            - "What makes a habit easy to do tonight?"
+          listenFor:
+            - "I have it at home, it’s short, I don’t need help."
+          keep: true
+        - minutes: 7
+          title: "We share, we count"
+          do: "Volunteers show their choice to a partner. Poster goal, no number: “Five evenings: everyone tries their own habit.” Staple the sheets together for the take-home folder. Each school morning: a closed hand in the box; whoever tried last night leaves a token and colors in their box. Write the total."
+          ask:
+            - "What will help you remember it tonight?"
+            - "Day 5, with the totals: what helped you remember?"
+          keep: true
+  levels:
+    a: "Ages 6 to 8 (grades 1–2): read everything aloud; on the board, a word and a drawing per idea. For hours, say “longer than a school day”. Non-writers whisper theirs to you. Age 6: two 20-minute halves, split at step 4; you file the sheets."
+    b: "Ages 9 to 12 (grades 3–6): written sentences in steps 2 and 3. Mixed-grade class: same steps, sheet by reading level, mixed pairs. Lend a book to anyone who picks reading. Early finishers draw their habit on the back."
+  watchFor:
+    - "A child with no bed of their own, who sleeps near a TV or lives between two homes: say “away from the bed”, never “your bedroom”. Every habit can be done alone."
+    - "Never have a child say their bedtime, screens or home rules. If one does, or says “I sleep with the TV on”, thank them and make no comment."
+    - "Fear of the dark, nightmares: listen without making a fuss. Fear of someone, of something they saw or of being alone at night: follow the safeguarding box."
+    - "A child talks about a scary video or a worry at home? Stop them gently, thank them, talk with them privately afterward and follow the safeguarding box."
+  why:
+    - text: "The 9 to 12 hours per 24 hours for ages 6 to 12 come from the American Academy of Sleep Medicine (2016), endorsed by the American Academy of Pediatrics (AAP). The National Sleep Foundation gives 9 to 11 hours for ages 6 to 13. A range for health, not a score: never compare children."
+      claim: sleep-need
+    - text: "The American Academy of Sleep Medicine consensus (2016, 864 papers) links regularly sleeping less than recommended with problems of attention, behavior and learning. The link is very consistent, but it is an association: a distracted child is not necessarily sleeping badly."
+      claim: sleep-attention
+    - text: "A 2016 meta-analysis (20 studies, young people aged 6 to 19, mean age 14.5) links a device used at bedtime, and even a device kept in the bedroom without being used, with too little sleep. These studies look at a single moment: a link, not proof of cause."
+      claim: screens-in-bedroom
+    - text: "The Canadian Paediatric Society (2019, reaffirmed 2025) and the AAP parent site (2026) advise no screens in the hour before bed. Moderate evidence: a 2024 camera study (79 children aged 11 to 14) found almost no effect from screens in the 2 hours before bed, but less sleep with screens in bed. So: away from the bed."
+      claim: screens-before-bed
+pupil:
+  a:
+    title: "My sleep"
+    blocks:
+      - id: calme
+        type: choose
+        prompt: "Circle what calms you in the evening."
+        options:
+          - label: "Reading"
+            icon: glyph-book
+          - label: "Singing"
+            icon: glyph-music
+          - label: "Drawing"
+            icon: glyph-paint
+          - label: "Talking"
+            icon: glyph-talk
+          - label: "Doing a puzzle"
+            icon: glyph-puzzle
+        many: true
+      - id: ecran-dort
+        type: draw
+        prompt: "Draw a screen sleeping, away from the bed."
+        size: m
+      - id: objectif
+        type: goal
+        prompt: "My bedtime habit"
+        options:
+          - label: "I read or look at a book."
+            icon: glyph-book
+          - label: "I draw a little picture."
+            icon: glyph-paint
+          - label: "I sing my bedtime song softly."
+            icon: glyph-music
+          - label: "My screen sleeps away from the bed."
+            icon: glyph-phone-basket
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Each school morning: did I try last night? I color the box."
+  b:
+    title: "My sleep, my bedtime habit"
+    blocks:
+      - id: fait-sommeil
+        type: fact
+        claim: sleep-attention
+      - id: repose
+        type: write
+        prompt: "When in your school day do you most need a good night’s sleep? Explain in one sentence."
+        lines: 2
+      - id: fait-ecran
+        type: fact
+        claim: screens-in-bedroom
+      - id: pourquoi
+        type: write
+        prompt: "Why do you think that is? Write one possible reason, then a place where a screen could sleep at night."
+        lines: 3
+      - id: objectif
+        type: goal
+        prompt: "Choose a habit to try for five evenings, or write your own."
+        options:
+          - label: "I read a few pages before sleeping."
+            icon: glyph-book
+          - label: "I get my things ready for tomorrow."
+          - label: "I breathe slowly, eyes closed."
+          - label: "I put my screen away from the bed."
+            icon: glyph-phone-basket
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Each school morning, color in the box if you tried the evening before. Trying counts, even when it is hard."
+poster:
+  headline: "At night, we sleep… and so do screens!"
+  lines:
+    - "In the evening, each of us chooses a habit that helps us fall asleep."
+    - "We try it for five days, and we count together."
+    - "Our class goal:"
+  writeIn: 3
+  claim: sleep-need
+tracker:
+  title: "Our bedtime habit"
+  unit: "tokens"
+  how: "Each school morning, at the door, everyone puts a closed hand in the box; whoever tried the evening before leaves a token. Write the total. Trying counts."
+  days: 5
+family:
+  title: "Tonight, a habit to try"
+  message: "Today in class we talked about sleep. Your child chose a small bedtime habit to try for five days. It is not a rule for your home: it is something your child chose to try, and they will show it to you."
+  together:
+    title: "Together, with your child leading"
+    steps:
+      - "Your child shows you their sheet, in this folder, and explains the habit they chose."
+      - "When you can, find a good moment in the evening together to try it."
+      - "The next day, your child tells you how it went. Trying counts, even if it was not easy."
+  slip: "Optional slip: our child showed us their bedtime habit."
+show:
+  - title: "My sleep"
+    text: "My body and my brain need sleep. Today, each of us chooses a bedtime habit."
+  - title: "What helps a child fall asleep?"
+    text: "Two columns: what helps a child fall asleep, and what keeps a child awake."
+  - title: "What is sleep for?"
+    text: "When in the school day do we need a good night’s sleep?"
+    claim: sleep-attention
+  - title: "Where do screens sleep?"
+    text: "Find a reason, then a place away from the bed where a screen can sleep at night."
+    claim: screens-in-bedroom
+  - title: "My bedtime habit"
+    text: "I choose a habit and try it for five days. Trying counts."
+  - title: "Our class count"
+    text: "Each school morning, everyone puts a closed hand in the box; whoever tried the evening before leaves a token."

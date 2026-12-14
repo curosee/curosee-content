@@ -1,0 +1,220 @@
+translationKey: my-sleep
+kind: session
+order: 1
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: source
+icon: glyph-sleep
+title: "Mon sommeil"
+bigIdea: "Mon corps et mon cerveau ont besoin de sommeil ; la nuit, les écrans peuvent dormir loin de mon lit."
+skill: "Je choisis une habitude du soir et je l’essaie pendant cinq jours."
+description: "Une séance de 40 minutes pour les 6 à 12 ans : à quoi sert le sommeil, où un écran peut dormir la nuit, et une habitude du soir à essayer cinq jours."
+claims:
+  - sleep-need
+  - sleep-attention
+  - screens-in-bedroom
+  - screens-before-bed
+programme:
+  - place: "France · CP · Sciences et technologie (2026)"
+    text: "Identifier quelques règles d’hygiène de vie au quotidien et les relier à sa santé (sommeil, variété alimentaire, activité physique régulière, repos, lavage des mains et du corps, brossage des dents, limitation des temps d’écran)."
+    url: "https://www.education.gouv.fr/sites/default/files/document/annexe-1-programme-de-sciences-et-technologie-du-cycle-2-519020.pdf"
+  - place: "France · CP à CE2 · Français, langage oral (2024)"
+    text: "Le professeur intègre les séances consacrées à la pratique de l’oral (écouter, raconter, décrire, expliquer, prendre part à des échanges) dans les séquences constitutives des divers enseignements…"
+    url: "https://education.gouv.fr/sites/default/files/ensel135_annexe3.pdf"
+  - place: "France · CM1 · Enseignement moral et civique (2024)"
+    text: "aborder la question du droit à la déconnexion numérique et de son importance pour la santé mentale et physique."
+    url: "https://canabae.enseigne.ac-lyon.fr/spip/IMG/pdf/1_programme_emc_2024.pdf"
+  - place: "France · CM1 et CM2 · CRCN, compétence 4.3, niveau 2 (2019)"
+    text: "Utiliser des moyens simples pour préserver sa santé en adaptant son espace de travail et en régulant ses pratiques"
+    url: "https://doc.dis.ac-guyane.fr/IMG/pdf/document_accompagnement_crcn_1205570.pdf"
+  - place: "France · CP à CM2 · 30 min d’APQ, fiche DSDEN 54 citant la note de 2022"
+    text: "Elles peuvent être fractionnées et combinées sur les différents temps scolaires (par exemple sous forme de pauses actives), en articulation ou en lien avec les temps d’enseignement."
+    url: "https://sites.ac-nancy-metz.fr/dsden54-circo/ienvandoeuvre/sites/ienvandoeuvre/IMG/pdf/apq_explications_et_informations.pdf"
+teacher:
+  goal: "Chaque élève relie le sommeil à son corps et à son cerveau, trouve où un écran peut dormir la nuit et choisit une habitude du soir pour cinq jours."
+  materials:
+    - "Fiche élève, une par élève : 6 à 8 ans ou 9 à 12 ans, selon le lecteur"
+    - "Fiche famille, une par élève ; coupon facultatif, jamais réclamé"
+    - "Le cahier de liaison, où l’on colle les deux fiches pliées ; de la colle"
+    - "Crayons de couleur ; un livre de la classe à prêter"
+    - "Une boîte fermée et cinq jetons par élève (pâtes, boutons)"
+    - "L’affiche (trace écrite) et le tableau de suivi ; pas de vidéoprojecteur"
+  parts:
+    - steps:
+        - minutes: 5
+          title: "Ce qui aide à s’endormir"
+          board: "Deux colonnes : « aide à s’endormir » et « empêche de dormir »"
+          do: "Par deux, idées pour un enfant de leur âge, puis mise en commun. Notez sans juger, en termes généraux. N’ajoutez pas les écrans."
+          ask:
+            - "Qu’est-ce qui aide un enfant à s’endormir, ou l’en empêche ?"
+          listenFor:
+            - "Le doudou, une histoire ; le bruit, avoir peur, la tablette."
+        - minutes: 8
+          title: "À quoi sert le sommeil ?"
+          read:
+            - sleep-need
+            - sleep-attention
+          do: "Distribuez les fiches. Lisez les deux phrases. Ne comparez jamais les heures de sommeil. Par deux, puis fiche : 6-8 ans, entourer ; 9-12 ans, une phrase."
+          ask:
+            - "À quel moment de la classe a-t-on besoin d’avoir bien dormi ? Pourquoi ?"
+          listenFor:
+            - "En lecture, en sport ; sinon on bâille, on oublie."
+        - minutes: 8
+          title: "Où dorment les écrans ?"
+          read:
+            - screens-in-bedroom
+          do: "Lisez la phrase. Dites : « Les deux vont ensemble ; on cherche encore pourquoi. Un appareil pour parler, entendre, voir, apprendre ou se soigner peut rester près du lit. » Par deux, puis fiche : dessin (6-8 ans), ou raison et endroit."
+          ask:
+            - "Pourquoi, à votre avis ?"
+            - "Où peut-il dormir, loin du lit ?"
+          listenFor:
+            - "On veut finir le jeu, ça sonne."
+            - "Au salon, dans un panier."
+        - minutes: 2
+          title: "Pause active : du soir au matin"
+          do: "Debout, on mime en silence : pyjama, dents, dormir en boule. Puis le réveil : s’étirer, sauter ou bouger les bras. On se rassoit en chuchotant."
+          move: true
+        - minutes: 10
+          title: "Je choisis mon habitude"
+          do: "Lisez les choix de la fiche. Chacun en choisit un, faisable seul ce soir, ou écrit le sien, sans le dire à voix haute. Aidez tout bas ceux qui hésitent."
+          ask:
+            - "Qu’est-ce qui rend une habitude facile ce soir ?"
+          listenFor:
+            - "Je l’ai chez moi, c’est court, sans aide."
+          keep: true
+        - minutes: 7
+          title: "On partage, on compte"
+          do: "Qui veut montre son choix au voisin. Sur l’affiche, sans nombre : « Cinq soirs, chacun essaie son habitude. » Collez les deux fiches pliées dans le cahier de liaison. Chaque matin de classe : main fermée dans la boîte ; qui a essayé la veille y laisse un jeton et colorie sa case. Notez le total."
+          ask:
+            - "Qu’est-ce qui vous aidera à y penser ce soir ?"
+            - "Jour 5, devant les totaux : qu’est-ce qui vous a aidés à y penser ?"
+          keep: true
+  levels:
+    a: "6 à 8 ans (CP-CE1) : tout à voix haute ; au tableau, mot et dessin par idée. Les heures : « plus longtemps qu’une journée d’école ». Qui ne sait pas écrire dicte tout bas. CP : deux fois 20 minutes (coupure à l’étape 4) ; collez vous-même."
+    b: "9 à 12 ans (CE2-CM2) : phrases écrites aux étapes 2 et 3. Plusieurs niveaux : même déroulé, fiche selon le lecteur, binômes mêlés. Prêtez un livre à qui choisit la lecture. Qui a fini dessine son habitude au dos."
+  watchFor:
+    - "Élève sans lit à lui, qui dort près d’une télé ou vit entre deux maisons : dites « loin du lit », jamais « ta chambre ». Chaque habitude se fait seul."
+    - "Ne faites jamais dire l’heure du coucher, les écrans ou les règles de la maison. Un élève en parle, ou dit « je dors avec la télé » ? Merci, sans commentaire."
+    - "Peur du noir, cauchemars : écoutez, sans en faire une affaire. Peur de quelqu’un, d’une chose vue ou d’être seul la nuit : suivez l’encadré de protection."
+    - "Un élève raconte une vidéo qui fait peur ou un souci à la maison ? Arrêtez-le doucement, remerciez-le, reprenez à l’écart et suivez l’encadré de protection."
+  why:
+    - text: "Le repère de 9 à 11 heures par 24 heures, de 6 à 13 ans, vient d’une table de la National Sleep Foundation reprise par la commission Écrans (2024) ; l’AASM (2016) dit 9 à 12 heures. C’est un repère de santé, pas une note : on ne compare pas les élèves."
+      claim: sleep-need
+    - text: "Le consensus de l’AASM (2016, 864 articles) associe le fait de dormir régulièrement moins que recommandé à des problèmes d’attention, de comportement et d’apprentissage. Le lien est très constant, mais c’est une association : un élève distrait ne dort pas forcément mal."
+      claim: sleep-attention
+    - text: "Une méta-analyse de 2016 (20 études, jeunes de 6 à 19 ans, âge moyen 14,5 ans) relie un appareil utilisé au coucher, et même un appareil présent dans la chambre sans servir, à un sommeil trop court. Ce sont des études à un seul moment : un lien, pas une preuve de cause."
+      claim: screens-in-bedroom
+    - text: "Le carnet de santé (2025) conseille d’éteindre les écrans une heure avant le coucher. Preuve modérée : une étude par caméras (79 jeunes de 11 à 14 ans, 2024) voit très peu d’effet des écrans dans les 2 h avant le coucher ; le sommeil baisse surtout avec l’écran une fois au lit. D’où l’idée : l’écran dort loin du lit."
+      claim: screens-before-bed
+pupil:
+  a:
+    title: "Mon sommeil"
+    blocks:
+      - id: calme
+        type: choose
+        prompt: "Entoure ce qui te calme le soir."
+        options:
+          - label: "Lire"
+            icon: glyph-book
+          - label: "Chanter"
+            icon: glyph-music
+          - label: "Dessiner"
+            icon: glyph-paint
+          - label: "Parler"
+            icon: glyph-talk
+          - label: "Faire un puzzle"
+            icon: glyph-puzzle
+        many: true
+      - id: ecran-dort
+        type: draw
+        prompt: "Dessine un écran qui dort, loin du lit."
+        size: m
+      - id: objectif
+        type: goal
+        prompt: "Mon habitude du soir"
+        options:
+          - label: "Je lis ou je regarde un livre."
+            icon: glyph-book
+          - label: "Je fais un petit dessin."
+            icon: glyph-paint
+          - label: "Je chante tout bas ma chanson du soir."
+            icon: glyph-music
+          - label: "Mon écran dort loin du lit."
+            icon: glyph-phone-basket
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Chaque matin de classe : hier soir, j’ai essayé ? Je colorie."
+  b:
+    title: "Mon sommeil, mon habitude du soir"
+    blocks:
+      - id: fait-sommeil
+        type: fact
+        claim: sleep-attention
+      - id: repose
+        type: write
+        prompt: "À quel moment de ta journée d’école as-tu le plus besoin d’avoir bien dormi ? Explique en une phrase."
+        lines: 2
+      - id: fait-ecran
+        type: fact
+        claim: screens-in-bedroom
+      - id: pourquoi
+        type: write
+        prompt: "Pourquoi, à ton avis ? Écris une raison possible, puis un endroit où un écran peut dormir la nuit."
+        lines: 3
+      - id: objectif
+        type: goal
+        prompt: "Choisis une habitude à essayer pendant cinq soirs, ou écris la tienne."
+        options:
+          - label: "Je lis quelques pages avant de dormir."
+            icon: glyph-book
+          - label: "Je prépare mes affaires pour demain."
+          - label: "Je respire lentement, les yeux fermés."
+          - label: "Je pose mon écran loin du lit."
+            icon: glyph-phone-basket
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Chaque matin de classe, colorie la case si tu as essayé la veille au soir. Essayer compte, même quand c’est difficile."
+poster:
+  headline: "La nuit, on dort… et les écrans aussi !"
+  lines:
+    - "Le soir, chacun choisit une habitude qui l’aide à s’endormir."
+    - "On l’essaie pendant cinq jours, et on compte ensemble."
+    - "Notre objectif de classe :"
+  writeIn: 3
+  claim: sleep-need
+tracker:
+  title: "Notre habitude du soir"
+  unit: "jetons"
+  how: "Chaque matin de classe, à l’entrée, chacun passe la main fermée dans la boîte ; qui a essayé la veille y laisse un jeton. Notez le total. Essayer compte."
+  days: 5
+family:
+  title: "Ce soir, une habitude à essayer"
+  message: "Aujourd’hui en classe, nous avons parlé du sommeil. Votre enfant a choisi une petite habitude du soir, à essayer cinq jours. Ce n’est pas une règle pour la maison : c’est son essai, qu’il ou elle va vous présenter."
+  together:
+    title: "À faire ensemble, votre enfant vous guide"
+    steps:
+      - "Votre enfant vous montre sa fiche, collée dans ce cahier, et vous explique l’habitude choisie."
+      - "Quand vous le pouvez, cherchez ensemble le bon moment du soir pour l’essayer."
+      - "Le lendemain, votre enfant vous raconte comment ça s’est passé. Essayer compte, même si ce n’était pas facile."
+  slip: "Coupon facultatif : notre enfant nous a présenté son habitude du soir."
+show:
+  - title: "Mon sommeil"
+    text: "Mon corps et mon cerveau ont besoin de sommeil. Aujourd’hui, chacun choisit une habitude du soir."
+  - title: "Qu’est-ce qui aide à s’endormir ?"
+    text: "Deux colonnes : ce qui aide à s’endormir, ce qui empêche de dormir."
+  - title: "Le sommeil, à quoi ça sert ?"
+    text: "À quel moment de la journée de classe a-t-on besoin d’avoir bien dormi ?"
+    claim: sleep-attention
+  - title: "Où dorment les écrans ?"
+    text: "Cherchez une raison, puis un endroit loin du lit où un écran peut dormir la nuit."
+    claim: screens-in-bedroom
+  - title: "Mon habitude du soir"
+    text: "Je choisis une habitude et je l’essaie pendant cinq jours. Essayer compte."
+  - title: "Notre compte de classe"
+    text: "Chaque matin de classe, chacun passe la main fermée dans la boîte ; qui a essayé la veille y laisse un jeton."
