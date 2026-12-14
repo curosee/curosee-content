@@ -1,0 +1,214 @@
+translationKey: my-attention
+kind: session
+order: 4
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "880ef7d12792fb4b"
+icon: glyph-puzzle
+title: "My attention"
+bigIdea: "My attention works better on one thing at a time. Some things can pull it elsewhere. I can try a trick."
+skill: "I choose a trick to try when I work, for five days."
+description: "A 40-minute lesson for ages 6 to 12: a game to notice attention, what pulls it elsewhere, and a work trick each child tries for five days."
+claims:
+  - attention-one-thing
+  - phone-nearby-homework
+  - movement-break-attention
+  - sleep-attention
+programme:
+  - place: "United States · Grades 1–5 · National Health Education Standards (2024)"
+    text: "Supports Standard 2, influences (indicators 2.2.1, 2.5.4: identify influences, use strategies to manage them), and Standard 6, goal-setting (6.2.2, 6.2.5, 6.5.1, 6.5.5: choose a goal, act on it, track progress)."
+    url: "https://education.vermont.gov/sites/aoe/files/documents/2024_National_Health_Education_Standards_Educator_Kit.pdf"
+  - place: "United States · Grade 3 · Common Core ELA, Speaking and Listening"
+    text: "Supports SL.3.1: “Engage effectively in a range of collaborative discussions (one-on-one, in groups, and teacher-led) with diverse partners on grade 3 topics and texts…”"
+    url: "https://www.thecorestandards.org/ELA-Literacy/SL/3/"
+  - place: "United States · CASEL framework · Self-management"
+    text: "Builds self-management, which CASEL describes with examples such as “Setting personal and collective goals”."
+    url: "https://casel.org/fundamentals-of-sel/what-is-the-casel-framework/"
+teacher:
+  goal: "Each child feels that one thing at a time is easier, spots what pulls attention elsewhere, and chooses a work trick to try for five days."
+  materials:
+    - "Student sheet, one each: ages 6 to 8 or 9 to 12, by reading level"
+    - "Family sheet, one each; its return slip is optional, never asked for"
+    - "Take-home folders, which go home and come back daily; a stapler"
+    - "Crayons"
+    - "A box no one can see into; five tokens per child (dry pasta, buttons)"
+    - "The class poster and the class tracker; no projector needed"
+  parts:
+    - steps:
+        - minutes: 7
+          title: "The 1, A, 2, B game"
+          board: "1, 2, 3… A, B, C… 1, A, 2, B…"
+          do: "Three 20-second rounds for everyone, no hands up. Each child alone, whispering or in their head: count to 10, say the alphabet to J, then alternate 1, A, 2, B. No one listens to others or counts mistakes."
+          ask:
+            - "Which round was hardest?"
+          listenFor:
+            - "The last one: it’s confusing."
+        - minutes: 7
+          title: "One thing at a time"
+          read:
+            - attention-one-thing
+          do: "Hand out sheets. Partner talk, then read the sentence. Sheets: ages 6–8 draw themselves; 9–12 write a school example."
+          ask:
+            - "Why was round 3 harder?"
+          listenFor:
+            - "You have to keep switching."
+        - minutes: 8
+          title: "What pulls attention away"
+          board: "“Pulls attention away” and “helps attention”"
+          read:
+            - phone-nearby-homework
+          do: "Partner talk: ideas for a child doing schoolwork; write only theirs, in general terms. Read the sentence. Say: “A device you need for talking, hearing, seeing, learning or health can stay: it is a tool.” Ages 6–8 circle what pulls them away; 9–12, a reason."
+          ask:
+            - "Why might a phone nearby pull at attention when no one uses it?"
+          listenFor:
+            - "You want to look; it buzzes."
+        - minutes: 3
+          title: "Movement break: freeze!"
+          read:
+            - movement-break-attention
+          do: "Read the sentence, then: “Notice how you feel afterward.” March in place; call “Freeze!” or clap: all freeze. Three times. Anyone seated moves their arms. Sit down in silence."
+          ask:
+            - "What did you notice?"
+          listenFor:
+            - "More awake; I’m hot; nothing much."
+          move: true
+        - minutes: 8
+          title: "I choose my trick"
+          do: "Read and act out the sheet’s tricks. Each child picks one they can do alone, in class or at home, or writes their own, without saying it aloud. Quietly help anyone unsure. Each day, before independent work, say to the whole class: “Think of your trick.”"
+          keep: true
+        - minutes: 7
+          title: "We share, we count"
+          do: "Volunteers show a partner their trick. Poster goal, no number: “Five days: everyone tries their own trick.” Staple both sheets for the take-home folder. Each school morning: a closed hand in the box; whoever tried leaves a token and colors a box on their sheet. Write the total."
+          ask:
+            - "Day 5, with the totals: what helped you try your trick?"
+          keep: true
+  levels:
+    a: "Ages 6 to 8 (grades 1–2): read everything aloud; on the board, a drawing per idea. Game: 1 to 5 and A to E. Act out the tricks. Non-writers whisper theirs to you. Age 6: two 20-minute halves, split before step 4; you staple the sheets."
+    b: "Ages 9 to 12 (grades 3–6): written sentences in steps 2 and 3. Mixed-grade class: same steps, sheet by reading level, mixed pairs. Each child colors their own sheet; you do not look at it. Early finishers draw their trick on the back."
+  watchFor:
+    - "A child who finds it hard to focus, with or without a diagnosis: never use them as an example, and never link it to screens or to willpower."
+    - "Schoolwork in after-school care, with no quiet spot or near a TV they cannot turn off: every trick can be done alone. Say “where you work”, not “your desk”."
+    - "A tablet, computer or phone for school, a disability or health care is a tool: it stays and is never counted. A child with no phone: the other tricks."
+    - "Don’t have children name screens or home rules. TV on at home: thanks, no more. Hunger, fights, fear, often alone: off the board; follow the safeguarding box."
+  why:
+    - text: "The task-switch cost is well established in the lab (Monsell review, 2003): after a switch, people respond more slowly, often with more mistakes. It is larger in young children and shrinks with practice (2001, 152 people aged 7 to 82). The game proves nothing; it lets children feel the idea."
+      claim: attention-one-thing
+    - text: "A careful sentence. A 2023 meta-analysis (22 studies) found an overall negative effect of using, or just having, a smartphone nearby on attention, memory and performance, varying widely by study. Ages not given; mostly adults. It is about a phone: nothing verified on TV."
+      claim: phone-nearby-homework
+    - text: "A 2017 meta-analysis (39 elementary-school studies): after classroom physical activity, students spent more time on task (effect 0.60), with no clear effect on tests of memory or attention; a 2020 review (22 studies) agrees. Hence the break: children notice, nothing is promised."
+      claim: movement-break-attention
+    - text: "The American Academy of Sleep Medicine consensus (2016) links regularly sleeping too little with attention and learning problems. If “sleeping well” comes up under “helps”, write it: the link is very consistent, but it is an association; a distracted child is not necessarily sleeping badly. See “My sleep”."
+      claim: sleep-attention
+pupil:
+  a:
+    title: "My attention"
+    blocks:
+      - id: une-chose
+        type: draw
+        prompt: "Draw yourself doing just one thing."
+        size: m
+      - id: tire
+        type: choose
+        prompt: "Circle what sometimes pulls your attention away."
+        options:
+          - label: "Someone talking"
+            icon: glyph-talk
+          - label: "Music"
+            icon: glyph-music
+          - label: "Thinking about a snack"
+            icon: glyph-dinner
+          - label: "A phone close by"
+        many: true
+      - id: objectif
+        type: goal
+        prompt: "My trick when I work"
+        options:
+          - label: "I move in my seat first."
+            icon: glyph-walk
+          - label: "I start with one small part."
+            icon: glyph-puzzle
+          - label: "Just my work in front of me."
+            icon: glyph-book
+          - label: "I turn my back to the screen."
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Each school morning: did I try my trick? I color the box."
+  b:
+    title: "My attention, my trick"
+    blocks:
+      - id: fait-une-chose
+        type: fact
+        claim: attention-one-thing
+      - id: jeu
+        type: write
+        prompt: "At school, when do you have to do two things at once? Write what happens."
+        lines: 2
+      - id: fait-telephone
+        type: fact
+        claim: phone-nearby-homework
+      - id: pourquoi
+        type: write
+        prompt: "Why do you think a phone close by can get in the way, even if no one is using it? Write one reason."
+        lines: 2
+      - id: objectif
+        type: goal
+        prompt: "Choose a trick to try when you work, in class or at home, or write your own."
+        options:
+          - label: "I put away a screen I don’t need."
+            icon: glyph-phone-basket
+          - label: "I turn my back to a screen that is on."
+          - label: "I start with a small task."
+            icon: glyph-puzzle
+          - label: "I move in my seat before I start."
+            icon: glyph-walk
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Each school morning, color in the box if you have tried your trick since last time. Trying counts."
+poster:
+  headline: "My attention, my trick"
+  lines:
+    - "When we work, each of us chooses a trick to try."
+    - "We try it for five days, and we count together."
+    - "Our class goal:"
+  writeIn: 3
+  claim: attention-one-thing
+tracker:
+  title: "Our attention tricks"
+  unit: "tokens"
+  how: "Each school morning, at the door, everyone puts a closed hand in the box; whoever tried their trick leaves a token. Write the total. Trying counts."
+  days: 5
+family:
+  title: "A trick for schoolwork time"
+  message: "Today in class we talked about attention. Your child chose a trick to try for five days when they work, in class or at home. It is not a rule for your home: it is something your child chose to try."
+  together:
+    title: "Together, with your child leading"
+    steps:
+      - "Your child shows you their sheet, in this folder, and the trick they chose."
+      - "When you can, look together for a place to try it: a spot at a table, a corner, here or elsewhere. A shared room works too."
+      - "The next day, your child tells you how it went. Trying counts, even if it was not easy."
+  slip: "Optional slip: our child showed us their trick."
+show:
+  - title: "My attention"
+    text: "A game, some ideas, then each of us chooses a trick for when we work."
+  - title: "The 1, A, 2, B game"
+    text: "Round 1: count. Round 2: the alphabet. Round 3: switch back and forth, 1, A, 2, B… Each on your own, in a whisper."
+  - title: "Why is round 3 harder?"
+    text: "Talk with a partner, then draw or write on your sheet."
+    claim: attention-one-thing
+  - title: "What pulls attention away"
+    text: "Two columns: what pulls attention away when we work, and what helps it."
+    claim: phone-nearby-homework
+  - title: "Movement break: freeze!"
+    text: "March in place; at the signal, freeze. Then notice how you feel as you get back to work."
+    claim: movement-break-attention
+  - title: "My trick"
+    text: "I choose a trick and try it for five days, in class or at home. Trying counts."
+  - title: "Our class count"
+    text: "Each school morning, everyone puts a closed hand in the box; whoever tried leaves a token."

@@ -1,0 +1,272 @@
+translationKey: class-challenge
+kind: challenge
+order: 7
+status: pilot
+draft: false
+minutes: 45
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: source
+icon: glyph-board-game
+title: "Dix jours pour faire autrement"
+bigIdea: "Dans nos moments libres, on peut essayer autre chose que les écrans, puis garder ce qu’on aime."
+skill: "Je prépare ma liste d’idées, je les essaie pendant dix jours d’école et je choisis ce que je garde."
+description: "Un défi de classe pour les 6 à 12 ans : une séance de 45 minutes pour préparer, un rituel chaque matin pendant dix jours d’école, puis ce qu’on garde."
+claims:
+  - goal-and-tracking
+  - no-daily-number
+  - move-60
+  - family-rules-together
+programme:
+  - place: "France · CP · Sciences et technologie (2026)"
+    text: "Identifier quelques règles d’hygiène de vie au quotidien et les relier à sa santé (sommeil, variété alimentaire, activité physique régulière, repos, lavage des mains et du corps, brossage des dents, limitation des temps d’écran)."
+    url: "https://www.education.gouv.fr/sites/default/files/document/annexe-1-programme-de-sciences-et-technologie-du-cycle-2-519020.pdf"
+  - place: "France · CP à CE2 · Français, langage oral (2024)"
+    text: "Le professeur intègre les séances consacrées à la pratique de l’oral (…) dans les séquences constitutives des divers enseignements ou dans les moments de régulation de la vie de la classe."
+    url: "https://education.gouv.fr/sites/default/files/ensel135_annexe3.pdf"
+  - place: "France · CM1 · Enseignement moral et civique (2024)"
+    text: "aborder la question du droit à la déconnexion numérique et de son importance pour la santé mentale et physique."
+    url: "https://canabae.enseigne.ac-lyon.fr/spip/IMG/pdf/1_programme_emc_2024.pdf"
+  - place: "France · CM1 et CM2 · CRCN, compétence 4.3, niveau 2 (2019)"
+    text: "Utiliser des moyens simples pour préserver sa santé en adaptant son espace de travail et en régulant ses pratiques"
+    url: "https://doc.dis.ac-guyane.fr/IMG/pdf/document_accompagnement_crcn_1205570.pdf"
+  - place: "France · CP à CM2 · 30 min d’APQ, fiche DSDEN 54 citant la note de 2022"
+    text: "Elles peuvent être fractionnées et combinées sur les différents temps scolaires (par exemple sous forme de pauses actives), en articulation ou en lien avec les temps d’enseignement."
+    url: "https://sites.ac-nancy-metz.fr/dsden54-circo/ienvandoeuvre/sites/ienvandoeuvre/IMG/pdf/apq_explications_et_informations.pdf"
+teacher:
+  goal: "La classe prépare ses moments libres ; chacun essaie deux ou trois idées pendant dix jours d’école, puis garde celle qu’il aime."
+  materials:
+    - "Fiche élève, une par élève : 6 à 8 ans ou 9 à 12 ans, selon le lecteur"
+    - "Fiche famille par élève, dates du défi notées sur l’original ; rien ne revient"
+    - "Le cahier de liaison, où l’on colle les deux fiches pliées ; de la colle"
+    - "Une boîte opaque percée pour la main, un pot collé au fond ; des pompons"
+    - "L’affiche, le tableau de suivi à dix cases et une grande feuille pour la liste"
+    - "Pas besoin de vidéoprojecteur ; votre agenda, pour le retour à quatre semaines"
+  parts:
+    - title: "Avant : la séance de lancement"
+      steps:
+        - minutes: 6
+          title: "Nos moments libres"
+          board: "Moments libres : matin, après l’école, soir, mercredi, week-end"
+          do: "Classe entière. Notez sous chaque moment, sans juger ; les écrans comme le reste."
+          ask:
+            - "Que fait un enfant de votre âge dans ces moments libres ?"
+          listenFor:
+            - "La télé, la console, s’ennuyer, jouer dehors, lire."
+        - minutes: 12
+          title: "Notre liste d’idées"
+          read:
+            - move-60
+          board: "Seul · Avec d’autres · Dedans · Dehors · Rien à acheter"
+          do: "Par deux, une idée par mot du tableau, avec ce qu’on a déjà. Mise en commun au tableau, mot et dessin ; grande feuille après la séance. Lisez la phrase."
+          ask:
+            - "Lesquelles font bouger ?"
+          listenFor:
+            - "Le foot, le vélo, danser, cache-cache ; dessiner, non."
+        - minutes: 2
+          title: "Pause active : on mime nos idées"
+          do: "Debout : trois idées de la liste, mimées en silence. Chacun bouge comme il peut. On se rassoit en chuchotant."
+          move: true
+        - minutes: 10
+          title: "Je choisis mes idées"
+          do: "Distribuez les fiches. Chacun choisit deux ou trois idées faisables seul, ce soir, où qu’il soit, sans le dire à voix haute. 6-8 ans : entourer ; une idée à soi, si on veut, dictée tout bas. 9-12 ans : cocher, écrire, question « bouger »."
+          ask:
+            - "Qu’est-ce qui rend une idée facile à faire ce soir ?"
+          listenFor:
+            - "J’ai ce qu’il faut, c’est court, je peux le faire seul."
+          keep: true
+        - minutes: 8
+          title: "Le choix de la famille"
+          read:
+            - no-daily-number
+          do: "Fiche famille : la famille y coche une case, ou aucune ; rien ne revient. Lisez la phrase. Dites : « Votre défi, c’est votre liste, quel que soit le choix de la maison. Un appareil pour parler, entendre, voir, apprendre ou se soigner peut rester, comme le travail d’école. »"
+          ask:
+            - "Pourquoi n’y a-t-il pas un même nombre pour tous ?"
+          listenFor:
+            - "Les familles sont différentes ; on n’a pas les mêmes journées."
+        - minutes: 7
+          title: "La boîte du matin"
+          do: "Lisez l’affiche. Montrez la boîte et son pot : chaque matin, à la porte, chacun reçoit un jeton et le lâche, main fermée, dans le pot si « hier, j’ai fait une chose de ma liste », sinon à côté. Dites : « Personne ne voit qui ; à côté, ce n’est pas raté. » Collez les fiches dans le cahier de liaison."
+          ask:
+            - "Qu’est-ce qui vous aidera à y penser ce soir ?"
+          keep: true
+    - title: "Chaque matin : le rituel de cinq minutes"
+      steps:
+        - minutes: 1
+          title: "La boîte à la porte"
+          do: "À la porte, un jeton à chacun, lâché main fermée dans la boîte : dans le pot si « hier, j’ai fait une chose de ma liste », sinon à côté. Un élève compte le pot avec vous ; notez le total. Ni nom, ni prix, ni nombre à atteindre ; ne demandez jamais qui. À l’accueil, qui veut colorie sa case."
+          keep: true
+        - minutes: 2
+          title: "L’idée du jour"
+          do: "Un volontaire, chaque jour un autre, présente une idée pour ce soir ; ajoutée à la grande feuille, elle entre dans la liste de chacun. Sans volontaire, proposez-en une."
+          ask:
+            - "Comment la faire seul ? et à plusieurs ?"
+            - "Jour 5, à la place, devant les totaux : qu’est-ce qui vous aide à y penser ?"
+          listenFor:
+            - "Une cabane : seul avec une chaise, à plusieurs avec des draps."
+        - minutes: 2
+          title: "Pause active : le geste du jour"
+          do: "Debout. L’élève de l’idée du jour la mime d’un geste, la classe le refait cinq fois, puis on s’étire. Chacun bouge comme il peut."
+          move: true
+    - title: "Après : ce qu’on garde"
+      steps:
+        - minutes: 5
+          title: "Nos totaux"
+          do: "Après le jour 10 (ou le jour 7 pour un défi plus court), montrez le tableau de suivi. Regardez les totaux ensemble, sans chercher qui. Rappelez que chacun a pris part avec sa liste."
+          ask:
+            - "Qu’est-ce que vous remarquez sur nos totaux ?"
+            - "Qu’est-ce qui a aidé la classe à y penser ?"
+          listenFor:
+            - "Moins le lundi ; plus après une bonne idée du jour."
+            - "La boîte, l’idée du jour, la fiche dans le cahier."
+        - minutes: 10
+          title: "Ce que je garde"
+          do: "Ouvrez les cahiers de liaison. Chacun choisit sur sa fiche une idée à garder, faisable seul : 6-8 ans, un dessin ; 9-12 ans, l’idée et une raison. Sans le dire à voix haute ; qui veut montre au voisin."
+          ask:
+            - "Qu’est-ce qui donne envie de garder une idée ?"
+          listenFor:
+            - "C’était drôle, c’est facile, je l’ai fait avec ma sœur."
+          keep: true
+        - minutes: 2
+          title: "Pause active : les statues"
+          do: "Debout : trois idées de la liste, mimées puis figées en statue au signal. Chacun bouge comme il peut."
+          move: true
+        - minutes: 8
+          title: "La phrase de la classe"
+          board: "Ce que notre classe garde :"
+          do: "Par deux, une phrase sur ce que la classe garde, sans nom : à l’oral (6-8 ans), sur l’ardoise (9-12 ans). Mise en commun ; la classe choisit une phrase, écrite sur l’affiche."
+          ask:
+            - "Que voulons-nous garder, tous ensemble ?"
+          listenFor:
+            - "L’idée du jour le lundi, lire après la cantine, la liste au mur."
+        - minutes: 5
+          title: "Quatre semaines plus tard"
+          do: "Notez la date, quatre semaines de classe plus tard, dans l’agenda et sur l’affiche. Ce matin-là, même boîte : jeton dans le pot si « hier, j’ai fait la chose que j’ai gardée ». Écrivez le total sous la dernière case, puis posez la question."
+          ask:
+            - "Qu’est-ce qui aide une idée à durer ?"
+          listenFor:
+            - "Y penser, la faire au même moment, la faire avec quelqu’un."
+  levels:
+    a: "6 à 8 ans (CP-CE1) : tout à voix haute ; au tableau, un mot et un dessin par idée. Qui ne sait pas écrire dicte tout bas. CP : lancement en deux fois, coupure avant la pause ; collez vous-même ; donnez un jeton à chacun à la porte."
+    b: "9 à 12 ans (CE2-CM2) : idées écrites, question « bouger », raison de l’idée gardée. Plusieurs niveaux : même déroulé, fiche selon le lecteur, binômes mêlés ; un grand lit les consignes à un petit. Qui a fini ajoute une idée à la liste."
+  watchFor:
+    - "Un élève dit le choix de sa famille, ses heures ou ses règles ? Merci, sans commentaire. Foyer, deux maisons, seul le soir : ne demandez rien ; sa liste suffit."
+    - "Pour certains, l’écran est le moment calme : le défi ajoute des idées, il ne retire aucun écran. Jeton à côté du pot, on en est ; nul besoin de mentir."
+    - "Mercredis et week-ends : le matin suivant, « hier » veut dire la veille, même sans classe ; les autres jours ne se rattrapent pas."
+    - "Peur à la maison, chose vue qui a choqué, souvent seul et inquiet ? Arrêtez doucement, remerciez, reprenez à l’écart et suivez l’encadré de protection."
+  why:
+    - text: "Une méta-analyse de 204 études (0 à 18 ans, 2021) trouve un effet un peu plus grand quand il y a objectif, suivi et retour (0,145, contre 0,001 sans). Les effets sont petits ; corrigé du biais de publication, l’effet global tombe presque à zéro. Ce défi ne promet donc aucune baisse du temps d’écran."
+      claim: goal-and-tracking
+    - text: "Ce kit ne s’appuie sur aucune mesure de ce qui reste après un défi si court : la troisième partie fait donc choisir ce qu’on garde, puis revient voir un mois plus tard. Rien n’est promis sur la suite."
+    - text: "Ni l’OMS (2020) ni la commission Écrans (2024) ne donnent de nombre d’heures d’écran par jour à cet âge ; pour la commission, « tout seuil serait nécessairement arbitraire ». D’où trois choix de famille, aucun meilleur qu’un autre, et aucun compte d’heures en classe."
+      claim: no-daily-number
+    - text: "La commission Écrans (2024) veut promouvoir « le dialogue parents-enfants permettant d’établir ensemble les règles d’usage » : un conseil d’experts, pas un résultat d’essai. L’enfant n’est jamais responsable des règles de sa famille ; il participe par sa liste, quel que soit le choix de la maison."
+      claim: family-rules-together
+    - text: "L’OMS (2020) conseille aux 5 à 17 ans au moins 60 minutes par jour en moyenne d’activité modérée à soutenue. Beaucoup d’idées de la liste font bouger, et les 30 minutes d’activité physique quotidienne peuvent se fractionner en pauses actives. Ce n’est ni un but du défi ni une mesure."
+      claim: move-60
+pupil:
+  a:
+    title: "Mes idées pour faire autrement"
+    blocks:
+      - id: mes-idees
+        type: choose
+        prompt: "Entoure deux ou trois idées."
+        options:
+          - label: "Lire"
+            icon: glyph-book
+          - label: "Dessiner"
+            icon: glyph-paint
+          - label: "Chanter"
+            icon: glyph-music
+          - label: "Inventer une histoire"
+            icon: glyph-talk
+          - label: "Inventer un jeu"
+            icon: glyph-board-game
+          - label: "Bouger, danser"
+            icon: glyph-walk
+        many: true
+      - id: mon-idee
+        type: goal
+        prompt: "Une idée à moi"
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Chaque matin de classe, je pense à hier. J’ai fait une chose de ma liste ? Je colorie."
+      - id: je-garde
+        type: draw
+        prompt: "À la fin, dessine l’idée que tu gardes."
+        size: m
+  b:
+    title: "Mes idées pour faire autrement"
+    blocks:
+      - id: mes-idees
+        type: choose
+        prompt: "Coche deux ou trois idées à essayer dans tes moments libres."
+        options:
+          - label: "Lire un livre ou une BD"
+            icon: glyph-book
+          - label: "Dessiner ou colorier"
+            icon: glyph-paint
+          - label: "Inventer une histoire, une devinette"
+            icon: glyph-talk
+          - label: "Chanter, inventer une chanson"
+            icon: glyph-music
+          - label: "Inventer un jeu"
+            icon: glyph-board-game
+          - label: "Bouger : danser, s’étirer, mimer"
+            icon: glyph-walk
+        many: true
+      - id: mes-idees-a-moi
+        type: write
+        prompt: "Écris une ou deux idées à toi, prises dans la liste de la classe ou inventées."
+        lines: 2
+      - id: fait-bouger
+        type: fact
+        claim: move-60
+      - id: bouger
+        type: write
+        prompt: "Laquelle de tes idées te fait bouger, à ta façon ? Si aucune, laquelle pourrais-tu ajouter ?"
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Chaque matin de classe, colorie la case si, la veille, tu as fait une chose de ta liste. Essayer compte."
+      - id: je-garde
+        type: write
+        prompt: "À la fin du défi : quelle idée de ta liste veux-tu garder ? Explique pourquoi en une phrase."
+        lines: 2
+poster:
+  headline: "Dix jours pour faire autrement"
+  lines:
+    - "Dans nos moments libres, chacun essaie les idées de sa liste."
+    - "Chaque matin, un seul total pour toute la classe, sans nom."
+    - "Ce que notre classe garde :"
+  writeIn: 3
+tracker:
+  title: "Nos idées, jour après jour"
+  unit: "jetons"
+  how: "Chaque matin de classe, chacun lâche un jeton dans la boîte, main fermée : dans le pot si, hier, il a fait une chose de sa liste. On note le total du pot."
+  days: 10
+family:
+  title: "Dix jours pour faire autrement, à votre façon"
+  message: "En classe, votre enfant a choisi des idées pour ses moments libres, à essayer dix jours d’école. Vous pouvez cocher une case, ou aucune : rien ne revient à l’école. Les devoirs et un appareil dont l’enfant a besoin ne comptent pas."
+  together:
+    title: "Le premier soir, votre enfant vous guide"
+    steps:
+      - "Votre enfant vous présente sa liste, collée dans ce cahier, et les deux ou trois idées qu’il ou elle a choisies."
+      - "Quand vous le pouvez, cherchez ensemble à quel moment chaque idée peut se faire chez vous, avec ce que vous avez déjà."
+      - "Les jours suivants, votre enfant peut vous raconter une idée essayée. Essayer compte, même un peu, que vous ayez coché une case ou non."
+  choices:
+    - "Pas d’écrans de loisirs pendant tout le défi."
+    - "Notre propre règle, que nous choisissons ensemble."
+    - "Un peu moins d’écrans de loisirs que d’habitude."
+show:
+  - title: "Dix jours pour faire autrement"
+    text: "Dans nos moments libres, on essaie autre chose que les écrans, puis on garde ce qu’on aime."
+  - title: "Notre liste d’idées"
+    text: "Seul, avec d’autres, dedans, dehors, sans rien acheter : quelles idées pour nos moments libres ?"
+    claim: move-60
+  - title: "La boîte du matin"
+    text: "Chaque matin de classe, chacun lâche un jeton dans la boîte, main fermée : dans le pot si, hier, il a fait une chose de sa liste, à côté sinon."
+  - title: "Ce que l’on garde"
+    text: "Chacun garde une idée de sa liste. La classe écrit sa phrase sur l’affiche."

@@ -1,0 +1,213 @@
+translationKey: hard-to-stop
+kind: session
+order: 5
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: source
+icon: glyph-board-game
+title: "Pourquoi c’est dur d’arrêter ?"
+bigIdea: "Certains jeux sont faits pour qu’on y reste. Dur d’arrêter ? Ce n’est pas un défaut : je choisis mon signal."
+skill: "Je choisis mon signal pour arrêter, avant de commencer, et je l’essaie pendant cinq jours."
+description: "Une séance de 40 minutes pour les 6 à 12 ans : un chifoumi sans fin, ce qui rend un jeu dur à arrêter, et un signal pour arrêter choisi avant de commencer."
+claims:
+  - designed-to-keep
+  - goal-and-tracking
+programme:
+  - place: "France · CE1 · Enseignement moral et civique (2024)"
+    text: "Entreprendre une première approche critique des médias."
+    url: "https://canabae.enseigne.ac-lyon.fr/spip/IMG/pdf/1_programme_emc_2024.pdf"
+  - place: "France · CM1 · Enseignement moral et civique (2024)"
+    text: "aborder la question du droit à la déconnexion numérique et de son importance pour la santé mentale et physique."
+    url: "https://canabae.enseigne.ac-lyon.fr/spip/IMG/pdf/1_programme_emc_2024.pdf"
+  - place: "France · CM1 et CM2 · CRCN, compétence 4.3, niveau 2 (2019)"
+    text: "Utiliser des moyens simples pour préserver sa santé en adaptant son espace de travail et en régulant ses pratiques"
+    url: "https://doc.dis.ac-guyane.fr/IMG/pdf/document_accompagnement_crcn_1205570.pdf"
+  - place: "France · CP à CE2 · Français, langage oral (2024)"
+    text: "Le professeur intègre les séances consacrées à la pratique de l’oral (écouter, raconter, décrire, expliquer, prendre part à des échanges) dans les séquences constitutives des divers enseignements…"
+    url: "https://education.gouv.fr/sites/default/files/ensel135_annexe3.pdf"
+  - place: "France · CP à CM2 · 30 min d’APQ, fiche DSDEN 54 citant la note de 2022"
+    text: "Elles peuvent être fractionnées et combinées sur les différents temps scolaires (par exemple sous forme de pauses actives), en articulation ou en lien avec les temps d’enseignement."
+    url: "https://sites.ac-nancy-metz.fr/dsden54-circo/ienvandoeuvre/sites/ienvandoeuvre/IMG/pdf/apq_explications_et_informations.pdf"
+teacher:
+  goal: "Chaque élève vit sans écran la difficulté d’arrêter, repère ce qui donne envie de continuer et choisit son signal pour arrêter, à essayer cinq jours."
+  materials:
+    - "Fiche élève, une par élève : 6 à 8 ans ou 9 à 12 ans, selon le lecteur"
+    - "Fiche famille, une par élève ; coupon facultatif, jamais réclamé"
+    - "Le cahier de liaison, où l’on colle les deux fiches pliées ; de la colle"
+    - "Crayons de couleur"
+    - "Une boîte fermée et cinq jetons par élève (pâtes, boutons)"
+    - "L’affiche (trace écrite) et le tableau de suivi ; pas de vidéoprojecteur"
+  parts:
+    - steps:
+        - minutes: 6
+          title: "Chifoumi sans fin"
+          board: "Deux colonnes : « envie de continuer » et « aide à arrêter »"
+          do: "Par deux, chifoumi. Vous lancez chaque manche : « Chi-fou-mi ! », puis « Encore une ! » Parfois : « Manche surprise, en chuchotant ! » Après deux minutes, arrêtez net. Notez les idées."
+          ask:
+            - "Qu’est-ce qui donnait envie de continuer ?"
+            - "Qu’est-ce qui aurait aidé à arrêter ?"
+          listenFor:
+            - "Je voulais ma revanche ; la surprise."
+        - minutes: 8
+          title: "Ce qui fait continuer"
+          read:
+            - designed-to-keep
+          do: "Distribuez les fiches, lisez la phrase. Dites : « Un fil, c’est une liste qu’on fait défiler du doigt, sans bout. Avoir du mal à arrêter n’est pas un défaut. » Par deux, puis fiche : entourer (6-8 ans), deux choses (9-12 ans)."
+          ask:
+            - "Qu’est-ce qui donne envie de continuer un jeu, une vidéo, un livre ?"
+          listenFor:
+            - "On veut la suite, gagner, voir la surprise."
+        - minutes: 2
+          title: "Pause active : les statues"
+          do: "Debout. Mains frappées : on bouge sur place, comme on peut. Main levée et « stop » : on se fige. Trois fois ; on se rassoit."
+          move: true
+        - minutes: 6
+          title: "On rejoue, avec un signal"
+          do: "Chaque binôme décide avant quand il s’arrêtera : trois manches… Relancez (« Encore une ! ») : chacun s’arrête à son signal. Complétez la deuxième colonne. Fiche (9-12 ans) : une phrase."
+          ask:
+            - "Qu’est-ce qui a changé ?"
+          listenFor:
+            - "On savait la fin ; c’était dur quand même."
+        - minutes: 10
+          title: "Je choisis mon signal"
+          do: "Dites : « Un signal se décide avant de commencer, pour un écran, un livre, un jeu. C’est un moment, pas une durée : fin d’un épisode, d’une chanson. Un appareil pour parler, entendre, voir, apprendre ou se soigner peut rester allumé. » Chacun choisit ou écrit le sien, sans le dire à voix haute."
+          ask:
+            - "Qu’est-ce qui rend un signal facile à suivre ?"
+          listenFor:
+            - "On le sait avant ; je l’ai choisi."
+          keep: true
+        - minutes: 8
+          title: "On partage, on compte"
+          do: "Qui veut le montre au voisin. Sur l’affiche, sans nombre : « Cinq jours, chacun essaie son signal. » Collez les fiches pliées dans le cahier de liaison. Chaque matin de classe, main fermée dans la boîte ; jeton si l’on a essayé la veille. Chacun colorie sa case quand il veut. Notez le total."
+          ask:
+            - "Qu’est-ce qui vous aidera à y penser ?"
+            - "Jour 5, devant les totaux : qu’est-ce qui a aidé à y penser ?"
+          keep: true
+  levels:
+    a: "6 à 8 ans (CP-CE1) : tout à voix haute ; au tableau, un mot et un dessin par idée. Étape 2 : entourer ; étape 5 : dessiner, entourer, ou dicter son signal tout bas. CP : deux fois 20 minutes (coupure après l’étape 4) ; collez vous-même."
+    b: "9 à 12 ans (CE2-CM2) : écrit aux étapes 2 et 4, signal à l’étape 5 ; un signal est un moment, pas une durée. Plusieurs niveaux : même déroulé, fiche selon le lecteur, binômes mêlés. Qui a fini dessine son signal au dos."
+  watchFor:
+    - "Sans jeux ni vidéos, le signal vaut pour un livre, un dessin. Ne faites dire ni appareils ni temps de jeu ; un élève le dit ? Merci, sans commentaire."
+    - "Un élève cite un jeu « pour les grands » : ni reproche ni question, ce n’est pas le sujet du jour. Au tableau, notez l’idée sans nom de jeu ni d’appli."
+    - "« Mon père non plus n’arrive pas à arrêter » : merci, sans commentaire. Si l’écran est le moment calme d’une maison difficile, le signal ne le retire pas."
+    - "Un élève évoque un souci à la maison, une chose vue qui fait peur ? Arrêtez-le doucement, remerciez-le, reprenez à l’écart, suivez l’encadré de protection."
+  why:
+    - text: "La commission Écrans (2024) décrit des designs qui « visent à maximiser le temps passé en ligne » (défilement infini, récompense aléatoire) ; l’AAP (2026), des outils qui poussent à un usage prolongé. On décrit la fonction (« le fil ne s’arrête jamais »), pas une intention, et on ne nomme aucune marque."
+      claim: designed-to-keep
+    - text: "Repérer ces fonctions aide à comprendre. Rien ne montre que cela change ce que font les élèves de primaire, ni que cela réduit le temps d’écran : la séance ne le promet pas. Elle donne un savoir-faire : décider de la fin avant de commencer."
+      claim: designed-to-keep
+    - text: "Pourquoi un signal choisi, un suivi et un retour au jour 5 : dans une méta-analyse sur le temps d’écran (Jones, 2021 ; 204 études, 0 à 18 ans), les programmes à objectif, suivi et retour ont un peu mieux marché (0,145 contre 0,001). Effets petits ; corrigé du biais de publication, l’effet global tombe presque à zéro."
+      claim: goal-and-tracking
+    - text: "Le signal décidé avant de commencer est une idée pratique, pas un résultat d’étude sur les enfants. On l’essaie cinq jours, puis on regarde ensemble ce qui a aidé. Le chifoumi fait vivre la difficulté d’arrêter sans montrer aucun écran ni contenu."
+pupil:
+  a:
+    title: "Mon signal pour arrêter"
+    blocks:
+      - id: dur-a-arreter
+        type: choose
+        prompt: "Entoure ce qui est dur à arrêter."
+        options:
+          - label: "Lire"
+            icon: glyph-book
+          - label: "Dessiner"
+            icon: glyph-paint
+          - label: "Jouer dehors"
+            icon: glyph-ball
+          - label: "Jouer à un jeu de société"
+            icon: glyph-board-game
+          - label: "Regarder un dessin animé"
+        many: true
+      - id: objectif
+        type: goal
+        prompt: "Mon signal, choisi avant de commencer"
+        options:
+          - label: "Fin de l’histoire : j’arrête."
+            icon: glyph-book
+          - label: "Fin de la partie : je range."
+            icon: glyph-board-game
+          - label: "Fin du dessin : je pose le crayon."
+            icon: glyph-paint
+          - label: "Je chante tout bas, puis j’arrête."
+            icon: glyph-music
+        lines: 1
+      - id: mon-signal
+        type: draw
+        prompt: "Dessine ton signal pour arrêter."
+        size: m
+      - id: suivi
+        type: track
+        prompt: "Chaque matin de classe : hier, j’ai essayé ? Je colorie."
+  b:
+    title: "Pourquoi c’est dur d’arrêter ?"
+    blocks:
+      - id: fait-continuer
+        type: fact
+        claim: designed-to-keep
+      - id: pas-un-defaut
+        type: say
+        text: "Avoir du mal à arrêter n’est pas un défaut. Un signal choisi avant de commencer, c’est une idée à essayer : pour un écran, un livre ou un jeu dehors."
+      - id: envie
+        type: write
+        prompt: "Écris deux choses qui donnent envie de continuer, dans un jeu, une vidéo ou un livre."
+        lines: 3
+      - id: aide
+        type: write
+        prompt: "Au deuxième chifoumi, le signal était décidé avant. Qu’est-ce qui a changé ? Explique en une phrase."
+        lines: 2
+      - id: objectif
+        type: goal
+        prompt: "Choisis ton signal pour arrêter, ou écris le tien. Tu l’essaies pendant cinq jours."
+        options:
+          - label: "Fin d’épisode ou de chapitre : j’arrête."
+            icon: glyph-book
+          - label: "À la fin de la partie, je range."
+            icon: glyph-board-game
+          - label: "Fin du dessin : je pose le crayon."
+            icon: glyph-paint
+          - label: "Avant de jouer, je décide de la fin."
+            icon: glyph-talk
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Chaque matin de classe, colorie la case si tu as essayé ton signal la veille. Essayer compte, même si c’est dur."
+poster:
+  headline: "Avant de commencer, je choisis mon signal pour arrêter."
+  lines:
+    - "Avoir du mal à arrêter n’est pas un défaut."
+    - "Essayer compte, même quand c’est dur."
+    - "Notre objectif de classe :"
+  writeIn: 3
+  claim: designed-to-keep
+tracker:
+  title: "Nos signaux pour arrêter"
+  unit: "jetons"
+  how: "Chaque matin de classe, à l’entrée, chacun passe la main fermée dans la boîte ; qui a essayé son signal la veille y laisse un jeton. Notez le total."
+  days: 5
+family:
+  title: "Nos signaux pour arrêter"
+  message: "Aujourd’hui en classe, votre enfant a choisi son signal pour arrêter une activité qui lui plaît, avec ou sans écran, à essayer cinq jours. Ce n’est pas une règle pour la maison : c’est son essai, qu’il ou elle va vous présenter."
+  together:
+    title: "À faire ensemble, votre enfant vous guide"
+    steps:
+      - "Votre enfant vous montre sa fiche, collée dans ce cahier, et vous explique son signal pour arrêter."
+      - "Si vous le souhaitez, votre enfant propose un mot ou un geste qui veut dire « bientôt la fin » ; choisissez-le ensemble, à l’avance."
+      - "Le lendemain, votre enfant vous raconte comment ça s’est passé. Essayer compte, même quand ce n’était pas facile."
+  slip: "Coupon facultatif : notre enfant nous a présenté son signal pour arrêter."
+show:
+  - title: "Pourquoi c’est dur d’arrêter ?"
+    text: "Aujourd’hui, on cherche ce qui donne envie de continuer, et chacun choisit son signal pour arrêter."
+  - title: "Chifoumi sans fin"
+    text: "Qu’est-ce qui donnait envie de continuer ? Qu’est-ce qui aurait aidé à arrêter ?"
+  - title: "Ce qui fait continuer"
+    text: "Dans un jeu, une vidéo ou un livre, qu’est-ce qui donne envie de continuer ?"
+    claim: designed-to-keep
+  - title: "On rejoue, avec un signal"
+    text: "Décidez avant de jouer quand vous vous arrêterez. Qu’est-ce qui a changé ?"
+  - title: "Mon signal pour arrêter"
+    text: "Je le choisis avant de commencer et je l’essaie pendant cinq jours. Essayer compte."
+  - title: "Notre compte de classe"
+    text: "Chaque matin de classe, chacun passe la main fermée dans la boîte ; qui a essayé son signal la veille y laisse un jeton."

@@ -1,0 +1,202 @@
+translationKey: my-eyes-and-outdoors
+kind: session
+order: 3
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: source
+icon: glyph-walk
+title: "Mes yeux et le dehors"
+bigIdea: "Jouer souvent dehors, à la lumière du jour, aide à protéger les yeux de la myopie, et mon corps a besoin de bouger."
+skill: "Je choisis un moment dehors, à la lumière du jour, et je l’essaie pendant cinq jours de classe."
+description: "Une séance de 40 minutes pour les 6 à 12 ans : la lumière du jour, les yeux et le corps, et un moment dehors à essayer cinq jours de classe."
+claims:
+  - daylight-eyes
+  - outdoor-time
+  - move-60
+programme:
+  - place: "France · CP · Sciences et technologie (2026)"
+    text: "Identifier quelques règles d’hygiène de vie au quotidien et les relier à sa santé (sommeil, variété alimentaire, activité physique régulière, repos, lavage des mains et du corps, brossage des dents, limitation des temps d’écran)."
+    url: "https://www.education.gouv.fr/sites/default/files/document/annexe-1-programme-de-sciences-et-technologie-du-cycle-2-519020.pdf"
+  - place: "France · CP et CM1 · Éducation physique et sportive (2026)"
+    text: "renforcer son « capital santé » en favorisant une activité physique quotidienne et développer un mode de vie sain et équilibré"
+    url: "https://www.education.gouv.fr/sites/default/files/document/boenjs22pdf-516809.pdf"
+  - place: "France · CP à CM2 · 30 min d’APQ, fiche DSDEN 54 citant la note de 2022"
+    text: "Elles peuvent être fractionnées et combinées sur les différents temps scolaires (par exemple sous forme de pauses actives), en articulation ou en lien avec les temps d’enseignement."
+    url: "https://sites.ac-nancy-metz.fr/dsden54-circo/ienvandoeuvre/sites/ienvandoeuvre/IMG/pdf/apq_explications_et_informations.pdf"
+teacher:
+  goal: "Chaque élève relie la lumière du jour à ses yeux et le mouvement à son corps, puis choisit un moment dehors à essayer cinq jours de classe."
+  materials:
+    - "Fiche élève, une par élève : 6 à 8 ans ou 9 à 12 ans, selon le lecteur"
+    - "Fiche famille, une par élève ; coupon facultatif, jamais réclamé"
+    - "Le cahier de liaison, où l’on colle les deux fiches pliées ; colle, crayons"
+    - "Une boîte fermée, posée près de la porte, et cinq jetons par élève"
+    - "L’affiche (trace écrite) et le tableau de suivi ; pas de vidéoprojecteur"
+  parts:
+    - steps:
+        - minutes: 5
+          title: "Ce qu’on peut faire dehors"
+          board: "Dehors, de jour, on peut…"
+          do: "Face à la fenêtre, ou en rang en fin de récré : par deux, idées pour un enfant de leur âge ; mise en commun."
+          ask:
+            - "Que peut faire dehors un enfant de votre âge ?"
+          listenFor:
+            - "Jouer à chat, au foot."
+        - minutes: 9
+          title: "La lumière du jour et mes yeux"
+          read:
+            - daylight-eyes
+          do: "Distribuez les fiches. Lisez la phrase. Dites : « La myopie, c’est voir flou de loin. On porte des lunettes pour bien des raisons : ce n’est la faute de personne. On ne regarde jamais le soleil. » Par deux, puis fiche : 6-8 ans, entourer ; 9-12 ans, une phrase."
+          ask:
+            - "À l’école, quand sommes-nous dehors, à la lumière du jour ?"
+          listenFor:
+            - "À la récré, à midi, en sport."
+        - minutes: 6
+          title: "Bouger, respirer plus vite"
+          read:
+            - move-60
+          do: "Ne comptez les minutes de personne. Par deux, puis fiche : 6-8 ans, dessin ; 9-12 ans, un jeu et pourquoi."
+          ask:
+            - "Quel jeu de cour fait respirer plus vite ? Pourquoi ?"
+          listenFor:
+            - "Le loup, la corde à sauter : on court."
+        - minutes: 2
+          title: "Pause active : sortie pour de faux"
+          do: "Debout ou assis, on mime : ouvrir la porte, marcher sur place, sauter une flaque. Chacun bouge comme il peut. On se rassoit en chuchotant."
+          move: true
+        - minutes: 10
+          title: "Je choisis mon moment dehors"
+          do: "Lisez les choix. Chacun en choisit un ou écrit le sien, sans le dire à voix haute. Dites : « Un moment de la journée d’école : la récré, le trajet. Pas besoin de sortir seul. À la maison, on pourra proposer une idée du tableau. » Aidez tout bas qui hésite."
+          ask:
+            - "Quel moment dehors reste possible quand il pleut ?"
+          listenFor:
+            - "Sous le préau ; on regarde la pluie."
+          keep: true
+        - minutes: 8
+          title: "On partage, on compte"
+          do: "Qui veut montre son choix au voisin. Sur l’affiche, sans nombre : « Cinq jours de classe, chacun essaie son moment dehors. » Collez les fiches pliées dans le cahier de liaison. Chaque jour de classe, après la dernière récré : main fermée dans la boîte ; qui a essayé laisse un jeton et colorie sa case. Notez le total."
+          ask:
+            - "Qu’est-ce qui vous aidera à y penser ?"
+            - "Jour 5, devant les totaux : qu’est-ce qui vous a aidés ?"
+          keep: true
+  levels:
+    a: "6 à 8 ans (CP-CE1) : tout à voix haute ; au tableau, mot et dessin par idée. Qui ne sait pas écrire dicte tout bas. CP : deux fois 20 minutes (coupure à l’étape 4) ; collez vous-même ; gardez les jetons et donnez-en un à chacun à la porte."
+    b: "9 à 12 ans (CE2-CM2) : phrases écrites aux étapes 2 et 3. Plusieurs niveaux : même déroulé, fiche selon le lecteur, binômes mêlés. Qui a fini dessine son moment dehors au dos ; un grand peut apprendre un jeu de cour à un petit."
+  watchFor:
+    - "Lunettes, « je suis myope », « il est myope parce que… » : il y a bien des raisons, ce n’est la faute de personne. On ne commente pas les yeux d’un autre."
+    - "Élève qui ne sort pas seul, sans parc près de chez lui, ou que sa santé ou un handicap limite : récré, trajet, fenêtre comptent ; chacun bouge à sa façon."
+    - "Pluie, nuit tombée après l’école : le préau, la fenêtre ou le trajet comptent aussi. « Les écrans abîment les yeux » ? Revenez à ce qui aide : le dehors."
+    - "« Je n’ai pas le droit de sortir » : merci, sans commentaire. Peur de quelqu’un ou d’être seul, souci à la maison : à l’écart, suivez l’encadré de protection."
+  why:
+    - text: "Revue Cochrane 2024 : 5 essais, 10 733 écoliers surtout de 6 à 9 ans, en Asie de l’Est. Après 2 ans, 22,5 % de nouveaux myopes avec plus de temps dehors, contre 26,7 % sans (certitude modérée). D’où « aide à protéger », jamais « empêche ». L’effet sur une myopie déjà là reste incertain ; aucun essai en France."
+      claim: daylight-eyes
+    - text: "L’essai de Canton (2015 ; 1 903 élèves de 6 ans et demi en moyenne) ajoutait un cours de 40 min dehors chaque jour d’école : 30,4 % de nouveaux myopes en 3 ans, contre 39,5 %. La commission Écrans (2024) juge les activités régulières de plein air « une mesure efficace pour contrer le développement de la myopie »."
+      claim: daylight-eyes
+    - text: "Les National Academies (États-Unis, 2024) conseillent 1 à 2 h dehors par jour ; l’International Myopia Institute (2025), au moins 2 h. Aucun chiffre officiel français n’a été vérifié. C’est un conseil attribué, pas une règle : la classe compte des moments, jamais des minutes, et personne ne chronomètre un enfant."
+      claim: outdoor-time
+    - text: "OMS 2020, 5 à 17 ans : en moyenne au moins 60 min par jour d’activité modérée à soutenue, cumulées sur la semaine (recommandation forte, certitude modérée). « Assez pour respirer plus vite » le dit avec des mots d’enfant. C’est un repère de santé, pas une note : on ne compare pas les élèves."
+      claim: move-60
+pupil:
+  a:
+    title: "Mes yeux et le dehors"
+    blocks:
+      - id: dehors
+        type: choose
+        prompt: "Entoure ce que tu aimes faire dehors."
+        options:
+          - label: "Marcher"
+            icon: glyph-walk
+          - label: "Jouer au ballon"
+            icon: glyph-ball
+          - label: "Regarder les plantes"
+            icon: glyph-plant
+          - label: "Faire du vélo"
+            icon: glyph-bike
+        many: true
+      - id: jeu
+        type: draw
+        prompt: "Dessine un jeu qui fait respirer plus vite."
+        size: m
+      - id: objectif
+        type: goal
+        prompt: "Mon moment dehors"
+        options:
+          - label: "À la récré, je joue à un jeu."
+            icon: glyph-ball
+          - label: "Je cherche un oiseau ou un arbre."
+            icon: glyph-plant
+          - label: "Je montre un jeu à quelqu’un."
+            icon: glyph-talk
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Après la dernière récré : aujourd’hui, j’ai essayé ? Je colorie."
+  b:
+    title: "Mon moment dehors"
+    blocks:
+      - id: fait-lumiere
+        type: fact
+        claim: daylight-eyes
+      - id: moment
+        type: write
+        prompt: "À quel moment de ta journée d’école es-tu dehors, à la lumière du jour ? Qu’y fais-tu ?"
+        lines: 2
+      - id: jeu
+        type: write
+        prompt: "Choisis un jeu de cour qui fait respirer plus vite. Explique en une phrase pourquoi."
+        lines: 2
+      - id: objectif
+        type: goal
+        prompt: "Choisis un moment dehors de ta journée d’école, ou écris le tien. Essaie-le pendant cinq jours de classe."
+        options:
+          - label: "À la récré, je joue à mon jeu de cour."
+            icon: glyph-ball
+          - label: "Je regarde les arbres et les oiseaux."
+            icon: glyph-plant
+          - label: "J’apprends un jeu de cour à quelqu’un."
+            icon: glyph-talk
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Après la dernière récré, colorie la case du jour si tu as essayé. Essayer compte, même quand il pleut."
+poster:
+  headline: "Dehors, à la lumière du jour, on joue et on bouge !"
+  lines:
+    - "Chacun choisit un moment dehors, à la lumière du jour."
+    - "On l’essaie pendant cinq jours de classe, et on compte ensemble."
+    - "Notre objectif de classe :"
+  writeIn: 3
+  claim: daylight-eyes
+tracker:
+  title: "Nos moments dehors"
+  unit: "moments dehors"
+  how: "Chaque jour de classe, après la dernière récré, chacun passe la main fermée dans la boîte ; qui a essayé y laisse un jeton. Notez le total. Essayer compte."
+  days: 5
+family:
+  title: "Une chose à faire dehors, votre enfant la propose"
+  message: "Aujourd’hui en classe, nous avons parlé de la lumière du jour, des yeux et du corps. Votre enfant a choisi un moment dehors à l’école. Ce n’est pas une règle pour la maison : il ou elle vous propose aussi une idée."
+  together:
+    title: "À faire ensemble, votre enfant vous guide"
+    steps:
+      - "Votre enfant vous montre sa fiche, collée dans ce cahier, et vous propose une chose à faire dehors ensemble."
+      - "Quand vous le pouvez, de jour : quelques pas près de chez vous, un jeu, le ciel vu d’une fenêtre ou d’un balcon. Rien à acheter, rien à préparer."
+      - "Ensuite, votre enfant vous raconte ce qu’il ou elle a vu ou aimé. Essayer compte, même par temps gris."
+  slip: "Coupon facultatif : notre enfant nous a proposé une chose à faire dehors."
+show:
+  - title: "Mes yeux et le dehors"
+    text: "Jouer souvent dehors, à la lumière du jour, aide à protéger les yeux de la myopie, et mon corps a besoin de bouger. Aujourd’hui, chacun choisit un moment dehors."
+  - title: "Ce qu’on peut faire dehors"
+    text: "Qu’est-ce qu’un enfant de votre âge peut faire dehors, à la lumière du jour ?"
+  - title: "La lumière du jour et mes yeux"
+    text: "À l’école, à quels moments sommes-nous dehors, à la lumière du jour ?"
+    claim: daylight-eyes
+  - title: "Bouger, respirer plus vite"
+    text: "Quel jeu de cour fait respirer plus vite ? Pourquoi ?"
+    claim: move-60
+  - title: "Mon moment dehors"
+    text: "Je choisis un moment dehors et je l’essaie pendant cinq jours de classe. Essayer compte."
+  - title: "Notre compte de classe"
+    text: "Chaque jour de classe, après la dernière récré, chacun passe la main fermée dans la boîte ; qui a essayé y laisse un jeton."
