@@ -17,6 +17,9 @@
 //   ALLOWED_HTML_TAGS is an error in published files. Frontmatter text fields (FAQ, credits) get the same checks.
 // - pocket aids: strict schema, 8 cards per set, every locale, card text limits, script/typography rules
 //   (scripts/lib/pocket-aids.mjs)
+// - classroom kits: content/classroom/<key>/index.<locale>.yml and content/guidelines/classroom.yml: strict schema,
+//   parts by kind, French source and matching translations, word budgets, claims, no hour or minute figures, words to
+//   avoid, phone numbers or gaps to fill in, a review record per kit that is not a draft (scripts/lib/classroom.mjs)
 // - media: files under media/ within the budget (warn > 400 KB, fail > 1 MB), allowed extensions, no SVG
 //   (by extension or by content)
 // - activities: content/activities/<id>/index.<locale>.md strict schema, shared fields identical across locales, all
@@ -65,6 +68,7 @@ import { autolinkSwallowedChar, duplicateParagraphs, footnotes } from './lib/lin
 import { FORBIDDEN_PATTERNS, SUSPICIOUS_PATTERNS, findPatterns } from './lib/patterns.mjs';
 import { CRISIS_FILE, loadCrisis, withNumbersSection } from './lib/crisis.mjs';
 import { POCKET_AIDS_COLLECTION, checkPocketAids } from './lib/pocket-aids.mjs';
+import { CLASSROOM_COLLECTION, checkClassroom } from './lib/classroom.mjs';
 import { classifyHtml, unsafeUrlReason, urlScheme } from './lib/safety.mjs';
 import { SCHEMAS, categoriesSchema, missingLocalesSchema, redirectsSchema } from './lib/schema.mjs';
 import { catalogStats, loadActivities, loadMaterials, validateActivities } from './lib/activities.mjs';
@@ -210,6 +214,11 @@ for (const [collection, byKey] of entries) {
 // ---------------------------------------------------------------------------------------------
 // Pocket aids (printable card sets).
 const pocketAids = await checkPocketAids(CONTENT_DIR, { error, warn });
+
+// ---------------------------------------------------------------------------------------------
+// Classroom kits and their claims list: scripts/lib/classroom.mjs.
+for (const i of await checkClassroom(ROOT)) (i.level === 'error' ? error : warn)(i.file, i.message);
+const classroomKits = await listClassroomKits();
 
 // ---------------------------------------------------------------------------------------------
 // Media files.
@@ -381,6 +390,15 @@ if (pocketAids.size) {
     row[locale] = `${sets.length - drafts}/${drafts}`;
   }
   table[POCKET_AIDS_COLLECTION] = row;
+}
+if (classroomKits.size) {
+  const row = { keys: classroomKits.size };
+  for (const locale of LOCALES) {
+    const kits = [...classroomKits.values()].flatMap((byLocale) => byLocale.get(locale) ?? []);
+    const drafts = kits.filter((kit) => kit.draft === true).length;
+    row[locale] = `${kits.length - drafts}/${drafts}`;
+  }
+  table[CLASSROOM_COLLECTION] = row;
 }
 console.log('published/draft per locale:');
 console.table(table);
@@ -591,6 +609,31 @@ async function loadYaml(file, schema, fallback) {
     return fallback;
   }
   return result.data;
+}
+
+/** Classroom kits for the summary: key → locale → { draft }. */
+async function listClassroomKits() {
+  const dir = path.join(CONTENT_DIR, CLASSROOM_COLLECTION);
+  /** @type {Map<string, Map<string, { draft: boolean }>>} */
+  const kits = new Map();
+  if (!existsSync(dir)) return kits;
+  for (const d of await readdir(dir, { withFileTypes: true })) {
+    if (!d.isDirectory() || d.name.startsWith('.')) continue;
+    const byLocale = new Map();
+    for (const f of await readdir(path.join(dir, d.name))) {
+      const m = /^index\.([a-z]{2})\.yml$/.exec(f);
+      if (!m) continue;
+      let data = null;
+      try {
+        data = yaml.load(await readFile(path.join(dir, d.name, f), 'utf8'), { schema: yaml.CORE_SCHEMA });
+      } catch {
+        // reported by checkClassroom
+      }
+      byLocale.set(m[1], { draft: data?.draft === true });
+    }
+    kits.set(d.name, byLocale);
+  }
+  return kits;
 }
 
 async function walk(dir) {

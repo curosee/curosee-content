@@ -1,0 +1,59 @@
+# Test fixture for scripts/lib/classroom.test.mjs. Not content: nothing under scripts/ is published.
+# The real file is content/guidelines/classroom.yml, written by the claims editor (docs/classroom/standard.md).
+claims:
+  - id: sleep-need
+    verdict: solid
+    statement:
+      fr: Les enfants de 6 à 12 ans ont besoin d’environ 9 à 12 heures de sommeil.
+      en: Children aged 6 to 12 need about 9 to 12 hours of sleep.
+    teacherNote:
+      fr: Repère de l’American Academy of Sleep Medicine. Les sources françaises disent 9 à 11 heures.
+      en: Guidance of the American Academy of Sleep Medicine. French sources say 9 to 11 hours.
+    sources:
+      - title: Paruthi et al. 2016, AASM consensus statement
+        url: https://doi.org/10.5664/jcsm.5866
+        opened: "2026-12-14"
+        read: full
+  - id: screens-in-bedroom
+    verdict: solid
+    statement:
+      fr: Un écran dans le lit ou dans la chambre va souvent avec moins de sommeil.
+      en: A screen in bed or in the bedroom often goes with less sleep.
+    teacherNote:
+      fr: C’est un lien, pas une preuve de cause. Toutes les autorités de santé consultées le conseillent.
+      en: This is a link, not proof of cause. Every health body we read advises it.
+    sources:
+      - title: HCSP, Effets de l’exposition des enfants et des jeunes aux écrans (2019)
+        url: https://www.vie-publique.fr/files/rapport/pdf/273315.pdf
+        opened: "2026-12-14"
+        read: full
+  - id: move-every-day
+    verdict: solid
+    statement:
+      fr: Les enfants ont besoin de bouger au moins 60 minutes par jour.
+      en: Children need at least 60 minutes of movement a day.
+    teacherNote:
+      fr: Recommandation de l’OMS (2020), en moyenne sur la semaine, d’intensité modérée à soutenue.
+      en: WHO recommendation (2020), as an average over the week, at moderate to vigorous intensity.
+    sources:
+      - title: WHO guidelines on physical activity and sedentary behaviour (2020)
+        url: https://www.who.int/publications/i/item/9789240015128
+        opened: "2026-12-14"
+        read: abstract
+safeguarding:
+  fr:
+    - Si un élève confie quelque chose d’inquiétant, écoutez-le calmement et notez ses mots.
+    - Ne lui posez pas de questions et ne lui promettez pas le secret.
+    - Prévenez le jour même la personne désignée de votre école et suivez la procédure de l’école.
+  en:
+    - If a pupil tells you something worrying, listen calmly and write down their words.
+    - Do not question them and do not promise to keep it secret.
+    - Tell your school’s designated person the same day and follow the school’s procedure.
+avoid:
+  fr: [addict, accro, détox, detox, dépendance, dépendant, drogue, zombie]
+  en: [addict, detox, hooked, zombie, junkie]
+links:
+  fr:
+    - name: La main à la pâte
+      url: https://fondation-lamap.org/projet/les-ecrans-le-cerveau-et-l-enfant
+      text: Des séquences pour comprendre les écrans et le cerveau, à partir du CE2.

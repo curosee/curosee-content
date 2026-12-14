@@ -1,0 +1,149 @@
+translationKey: my-sleep
+kind: session
+order: 1
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "98adc8941759fc2f"
+icon: glyph-sleep
+title: My sleep
+bigIdea: Sleep helps me feel well, and I can choose an evening habit that helps me sleep.
+skill: Notice what helps you fall asleep and choose one evening habit to try.
+description: A 40-minute lesson on sleep for ages 6 to 12, with a pupil sheet at two levels, a class poster, a class tracker and a sheet to take home.
+claims: [sleep-need, screens-in-bedroom]
+teacher:
+  goal: Each pupil notices what helps them fall asleep and chooses one evening habit to try for five days.
+  materials:
+    - The pupil sheet, one per pupil, at the level you choose
+    - A box and some tokens for the class tracker
+  parts:
+    - steps:
+        - minutes: 5
+          title: Leo’s night
+          do: Tell the story of Leo, who finds it hard to get up this morning. He watched a video in bed and fell asleep late. Ask what happened.
+          ask:
+            - Why is Leo so tired this morning?
+          listenFor:
+            - He went to bed late.
+            - He had a screen in bed.
+          keep: true
+        - minutes: 10
+          title: What helps us sleep
+          do: Draw two columns on the board, “helps me sleep” and “does not help”. Pupils call out ideas. Write them all down without judging.
+          ask:
+            - What helps you fall asleep?
+            - What wakes you up or keeps you awake?
+          listenFor:
+            - A story, a hug, the dark, quiet.
+            - Noise, light, a screen, being scared.
+        - minutes: 2
+          title: Movement break
+          do: Everyone stands up. Stretch as if waking up, then yawn as if it were evening. Twice, slowly.
+          move: true
+        - minutes: 8
+          title: Today’s fact
+          do: Read the fact on the pupil sheet. Ask pupils why the body needs sleep. Go back to the “helps me sleep” column.
+          ask:
+            - What do you think sleep is for?
+          listenFor:
+            - To rest, to grow, to learn well.
+        - minutes: 10
+          title: My goal
+          do: Each pupil chooses an evening habit and draws or writes it on their sheet. Nobody says their bedtime or their screens out loud.
+          keep: true
+        - minutes: 5
+          title: The class tracker
+          do: Show the box. Each morning, a pupil who kept their goal may put in a token, without saying their name. Count only the class total.
+  levels:
+    a: Read everything aloud. Pupils circle and draw. The class tracks with tokens, as a whole class.
+    b: Pupils read the sheet on their own and write two ideas. They may compare ideas in pairs before they choose.
+  watchFor:
+    - A pupil who talks about hard nights or fears. Listen, then follow your school’s procedure.
+    - Never ask a pupil about their bedtime or their screens in front of the class.
+  why:
+    - text: Children of this age need a lot of sleep. Today’s fact comes from the list of checked facts.
+      claim: sleep-need
+    - text: Choosing your own goal and tracking it helps more than learning about harms. That is why the lesson ends with a choice.
+pupil:
+  a:
+    title: My sleep
+    blocks:
+      - id: question
+        type: say
+        text: What helps me sleep well?
+      - id: fact
+        type: fact
+        claim: sleep-need
+      - id: helps
+        type: choose
+        prompt: Circle what helps you sleep.
+        options:
+          - { label: A story, icon: glyph-book }
+          - { label: A hug, icon: sticker-heart }
+          - { label: Dark and quiet, icon: sticker-moon }
+        many: true
+      - id: my-goal
+        type: goal
+        prompt: My goal for the evening
+        options:
+          - { label: I read a story, icon: glyph-book }
+          - { label: The screen sleeps outside my room, icon: glyph-phone-basket }
+        lines: 1
+      - id: draw
+        type: draw
+        prompt: Draw your room ready for the night.
+        size: m
+  b:
+    title: My sleep, my choice
+    blocks:
+      - id: question
+        type: say
+        text: In the evening, some things help us fall asleep and others keep us awake. Which ones?
+      - id: fact
+        type: fact
+        claim: sleep-need
+      - id: fact-bedroom
+        type: fact
+        claim: screens-in-bedroom
+      - id: ideas
+        type: write
+        prompt: Write two things that help you fall asleep.
+        lines: 3
+      - id: my-goal
+        type: goal
+        prompt: Choose an evening habit to try.
+        options:
+          - { label: I read before I sleep }
+          - { label: The screen sleeps outside my room }
+          - { label: I get my things ready before bed }
+        lines: 2
+      - id: track
+        type: track
+        prompt: Each morning, tick the box if you kept your goal.
+poster:
+  headline: Sleeping well is something we choose
+  lines:
+    - Our class chooses an evening habit.
+  writeIn: 3
+  claim: sleep-need
+tracker:
+  title: Our evening habit
+  unit: tokens
+  how: Each morning, pupils who kept their goal put a token in the box. We write down the class total.
+  days: 5
+family:
+  title: An evening for good sleep
+  message: Today your child chose an evening habit at school to help them sleep well. Ask them to show it to you.
+  claim: sleep-need
+  together:
+    title: To do together
+    steps:
+      - Your child shows you the habit they chose.
+      - Together, look for what can help them in the evening.
+      - In the morning, your child tells you how the night went.
+  slip: We talked together about the evening habit.
+  related: bedtime-chart

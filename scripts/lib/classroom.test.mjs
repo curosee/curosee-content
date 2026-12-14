@@ -1,0 +1,404 @@
+import { after, test } from 'node:test';
+import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import yaml from 'js-yaml';
+import {
+  checkClassroom,
+  classroomGuidelineSchema,
+  classroomKitHash,
+  classroomKitSchema,
+  countWords,
+  findGap,
+  findPhoneNumber,
+  findTimeFigure,
+} from './classroom.mjs';
+
+const FIXTURES = fileURLToPath(new URL('../test-fixtures/classroom/', import.meta.url));
+const SCRIPTS = fileURLToPath(new URL('../', import.meta.url));
+const KIT_DIR = path.join(FIXTURES, 'content', 'classroom');
+const GUIDELINE = path.join(FIXTURES, 'content', 'guidelines', 'classroom.yml');
+const REVIEWS = path.join(FIXTURES, 'docs', 'classroom', 'reviews');
+const load = (file) => yaml.load(readFileSync(file, 'utf8'), { schema: yaml.CORE_SCHEMA });
+
+const roots = [];
+after(() => roots.forEach((r) => rmSync(r, { recursive: true, force: true })));
+
+/** The fixtures as data: kits[key][locale], guideline, reviews[key], crisis (raw YAML or null). */
+function fixtures() {
+  /** @type {Record<string, Record<string, any>>} */
+  const kits = {};
+  for (const key of readdirSync(KIT_DIR)) {
+    kits[key] = {};
+    for (const f of readdirSync(path.join(KIT_DIR, key))) kits[key][/^index\.(\w+)\.yml$/.exec(f)[1]] = load(path.join(KIT_DIR, key, f));
+  }
+  /** @type {Record<string, string>} */
+  const reviews = {};
+  for (const f of readdirSync(REVIEWS)) reviews[f.replace(/\.md$/, '')] = readFileSync(path.join(REVIEWS, f), 'utf8');
+  return { kits, guideline: load(GUIDELINE), reviews, crisis: /** @type {string | null} */ (null), extraFiles: /** @type {Record<string, string>} */ ({}) };
+}
+
+/**
+ * Writes the (mutated) fixtures to a temporary repository and returns what checkClassroom reports.
+ * Translations that carry a sourceHash get the current one unless `rehash` is false.
+ */
+async function issuesFor(mutate = (_f) => {}, { rehash = true } = {}) {
+  const f = fixtures();
+  mutate(f);
+  const root = mkdtempSync(path.join(tmpdir(), 'classroom-'));
+  roots.push(root);
+  for (const [key, byLocale] of Object.entries(f.kits)) {
+    const dir = path.join(root, 'content', 'classroom', key);
+    mkdirSync(dir, { recursive: true });
+    for (const [locale, kit] of Object.entries(byLocale)) {
+      if (rehash && byLocale.fr && kit?.translation?.sourceHash) kit.translation.sourceHash = classroomKitHash(byLocale.fr);
+      writeFileSync(path.join(dir, `index.${locale}.yml`), yaml.dump(kit));
+    }
+  }
+  if (f.guideline) {
+    mkdirSync(path.join(root, 'content', 'guidelines'), { recursive: true });
+    writeFileSync(path.join(root, 'content', 'guidelines', 'classroom.yml'), yaml.dump(f.guideline));
+  }
+  if (f.crisis) {
+    mkdirSync(path.join(root, 'content', 'guidelines'), { recursive: true });
+    writeFileSync(path.join(root, 'content', 'guidelines', 'crisis-resources.yml'), f.crisis);
+  }
+  mkdirSync(path.join(root, 'docs', 'classroom', 'reviews'), { recursive: true });
+  for (const [key, text] of Object.entries(f.reviews)) writeFileSync(path.join(root, 'docs', 'classroom', 'reviews', `${key}.md`), text);
+  for (const [rel, text] of Object.entries(f.extraFiles)) {
+    mkdirSync(path.dirname(path.join(root, rel)), { recursive: true });
+    writeFileSync(path.join(root, rel), text);
+  }
+  const issues = await checkClassroom(root);
+  const show = (i) => `${path.relative(root, i.file)}: ${i.message}`;
+  return { errors: issues.filter((i) => i.level === 'error').map(show), warnings: issues.filter((i) => i.level === 'warning').map(show), root };
+}
+
+const both = (f, key, fn) => ['fr', 'en'].forEach((l) => fn(f.kits[key][l], l));
+const sleep = (f) => f.kits['my-sleep'];
+const challenge = (f) => f.kits['class-challenge'];
+const meeting = (f) => f.kits['parents-meeting'];
+const words = (n, word = 'mot') => Array(n).fill(word).join(' ');
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Good fixtures and empty repositories
+
+test('the fixture kits (one per kind, in fr and en) and classroom.yml pass with no errors or warnings', async () => {
+  const { errors, warnings } = await issuesFor();
+  assert.deepEqual(errors, []);
+  assert.deepEqual(warnings, []);
+});
+
+test('every fixture file matches the schemas on its own', () => {
+  const f = fixtures();
+  for (const byLocale of Object.values(f.kits)) {
+    for (const kit of Object.values(byLocale)) assert.deepEqual(classroomKitSchema.safeParse(kit).error?.issues ?? [], []);
+  }
+  assert.deepEqual(classroomGuidelineSchema.safeParse(f.guideline).error?.issues ?? [], []);
+});
+
+test('a repository without content/classroom and classroom.yml passes silently', async () => {
+  assert.deepEqual(await checkClassroom('/nonexistent'), []);
+  const { errors, warnings } = await issuesFor((f) => {
+    f.kits = {};
+    f.guideline = null;
+    f.reviews = {};
+  });
+  assert.deepEqual([...errors, ...warnings], []);
+});
+
+test('classroom.yml without any kit is still checked', async () => {
+  const { errors } = await issuesFor((f) => {
+    f.kits = {};
+    f.guideline.claims[0].verdict = 'maybe';
+  });
+  assert.match(errors.join('\n'), /classroom\.yml: claims\.0\.verdict/);
+});
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Each rule fails on a broken fixture. [name, mutate, expected error]
+
+/** @type {[string, (f: ReturnType<typeof fixtures>) => void, RegExp][]} */
+const failures = [
+  // Strict schema and limits
+  ['an unknown key', (f) => (sleep(f).fr.note = 'x'), /index\.fr\.yml: \(root\): Unrecognized key/],
+  ['an unknown key in a pupil block', (f) => (sleep(f).fr.pupil.a.blocks[0].colour = 'red'), /pupil\.a\.blocks\.0: Unrecognized key/],
+  ['an unknown block type', (f) => (sleep(f).fr.pupil.a.blocks[0].type = 'gap'), /pupil\.a\.blocks\.0/],
+  ['a title over 50 characters', (f) => (sleep(f).fr.title = 'a'.repeat(51)), /index\.fr\.yml: title: .*50/],
+  ['a bigIdea over 120 characters', (f) => (sleep(f).fr.bigIdea = 'a'.repeat(121)), /bigIdea: .*120/],
+  ['a description under 120 characters', (f) => (sleep(f).fr.description = 'a'.repeat(119)), /description: .*120/],
+  ['a description over 160 characters', (f) => (sleep(f).fr.description = 'a'.repeat(161)), /description: .*160/],
+  ['minutes under 20', (f) => both(f, 'my-sleep', (k) => (k.minutes = 15)), /minutes: .*20/],
+  ['minutes over 60', (f) => both(f, 'my-sleep', (k) => (k.minutes = 61)), /minutes: .*60/],
+  ['a teacher goal over 160 characters', (f) => (sleep(f).fr.teacher.goal = 'a'.repeat(161)), /teacher\.goal: .*160/],
+  ['seven materials', (f) => (sleep(f).fr.teacher.materials = Array(7).fill('Une feuille')), /teacher\.materials: .*6/],
+  ['a step title over 50 characters', (f) => (sleep(f).fr.teacher.parts[0].steps[0].title = 'a'.repeat(51)), /steps\.0\.title: .*50/],
+  ['a step over 320 characters', (f) => (sleep(f).fr.teacher.parts[0].steps[0].do = 'a'.repeat(321)), /steps\.0\.do: .*320/],
+  ['four questions in a step', (f) => (sleep(f).fr.teacher.parts[0].steps[0].ask = ['Un ?', 'Deux ?', 'Trois ?', 'Quatre ?']), /steps\.0\.ask: .*3/],
+  ['a question over 120 characters', (f) => (sleep(f).fr.teacher.parts[0].steps[0].ask = ['a'.repeat(121)]), /steps\.0\.ask\.0: .*120/],
+  ['two steps in a part', (f) => sleep(f).fr.teacher.parts[0].steps.splice(2), /parts\.0\.steps: .*3/],
+  ['eight steps in a part', (f) => sleep(f).fr.teacher.parts[0].steps.push(...sleep(f).fr.teacher.parts[0].steps.slice(0, 2)), /parts\.0\.steps: .*7/],
+  ['a level note over 240 characters', (f) => (sleep(f).fr.teacher.levels.a = 'a'.repeat(241)), /teacher\.levels\.a: .*240/],
+  ['no watch-for line', (f) => (sleep(f).fr.teacher.watchFor = []), /teacher\.watchFor: .*1/],
+  ['five watch-for lines', (f) => (sleep(f).fr.teacher.watchFor = Array(5).fill('Une chose')), /teacher\.watchFor: .*4/],
+  ['six why paragraphs', (f) => (sleep(f).fr.teacher.why = Array(6).fill({ text: 'Une raison.' })), /teacher\.why: .*5/],
+  ['a why paragraph over 320 characters', (f) => (sleep(f).fr.teacher.why[0].text = 'a'.repeat(321)), /why\.0\.text: .*320/],
+  ['seven programme lines', (f) => (sleep(f).fr.programme = Array(7).fill(sleep(f).fr.programme[0])), /programme: .*6/],
+  ['a programme link that is not https', (f) => (sleep(f).fr.programme[0].url = 'http://example.org/'), /programme\.0\.url/],
+  ['one pupil block', (f) => sleep(f).fr.pupil.a.blocks.splice(1), /pupil\.a\.blocks: .*2/],
+  ['seven pupil blocks', (f) => sleep(f).fr.pupil.b.blocks.push({ id: 'more', type: 'say', text: 'Encore.' }), /pupil\.b\.blocks: .*6/],
+  ['a write block with seven lines', (f) => (sleep(f).fr.pupil.b.blocks[3].lines = 7), /blocks\.3\.lines: .*6/],
+  ['a choose block with one option', (f) => sleep(f).fr.pupil.a.blocks[2].options.splice(1), /blocks\.2\.options: .*2/],
+  ['a goal block with five options', (f) => (sleep(f).fr.pupil.b.blocks[4].options = Array(5).fill({ label: 'Lire' })), /blocks\.4\.options: .*4/],
+  ['a draw block with an unknown size', (f) => (sleep(f).fr.pupil.a.blocks[4].size = 'xl'), /blocks\.4\.size/],
+  ['an unknown icon', (f) => (sleep(f).fr.pupil.a.blocks[2].options[0].icon = 'glyph-dragon'), /options\.0\.icon/],
+  ['four poster lines', (f) => (sleep(f).fr.poster.lines = ['Un.', 'Deux.', 'Trois.', 'Quatre.']), /poster\.lines: .*3/],
+  ['seven write-in lines on the poster', (f) => (sleep(f).fr.poster.writeIn = 7), /poster\.writeIn: .*6/],
+  ['a tracker of six days', (f) => both(f, 'my-sleep', (k) => (k.tracker.days = 6)), /tracker\.days: .*5, 7 or 10/],
+  ['a family message over 240 characters', (f) => (sleep(f).fr.family.message = 'a'.repeat(241)), /family\.message: .*240/],
+  ['one together step', (f) => sleep(f).fr.family.together.steps.splice(1), /family\.together\.steps: .*2/],
+  ['five together steps', (f) => (sleep(f).fr.family.together.steps = Array(5).fill('Une étape.')), /family\.together\.steps: .*4/],
+  ['four family choices', (f) => (challenge(f).fr.family.choices = ['Un.', 'Deux.', 'Trois.', 'Quatre.']), /family\.choices: .*3/],
+  ['nine pages to show', (f) => (sleep(f).fr.show = Array(9).fill({ title: 'Page', text: 'Texte.' })), /show: .*8/],
+  ['Markdown in a say block', (f) => (sleep(f).fr.pupil.a.blocks[0].text = 'Dors **bien**.'), /blocks\.0\.text: must be plain text/],
+  ['a link in a family message', (f) => (sleep(f).fr.family.message = 'Voir https://example.org pour la suite.'), /family\.message: must not contain a link/],
+  ['a line break in a step', (f) => (sleep(f).fr.teacher.parts[0].steps[0].do = 'Un.\nDeux.'), /steps\.0\.do: must be one line/],
+  ['a duplicate block id in a level', (f) => (sleep(f).fr.pupil.a.blocks[1].id = 'question'), /pupil\.a\.blocks: block id "question" is used twice/],
+  ['a status other than pilot or published', (f) => (sleep(f).fr.status = 'reviewed'), /status/],
+  ['a kit that is not written in French first', (f) => (sleep(f).fr.sourceLocale = 'en'), /sourceLocale/],
+
+  // Parts by kind
+  ['a session with two parts', (f) => sleep(f).fr.teacher.parts.push({ title: 'Deux', steps: sleep(f).fr.teacher.parts[0].steps }), /teacher\.parts: a session has 1 part/],
+  ['a session without a poster', (f) => delete sleep(f).fr.poster, /poster: a session needs a poster/],
+  ['a session without a pupil sheet', (f) => delete sleep(f).fr.pupil, /pupil: a session needs a pupil sheet/],
+  ['a session without a family sheet', (f) => delete sleep(f).fr.family, /family: /],
+  ['a session without claims', (f) => (sleep(f).fr.claims = []), /claims: a session names at least one claim/],
+  ['a session without level notes', (f) => delete sleep(f).fr.teacher.levels, /teacher\.levels: a session needs/],
+  ['a track block without a tracker', (f) => delete sleep(f).fr.tracker, /pupil\.b\.blocks\.5: a track block needs a tracker/],
+  ['a meeting with a pupil sheet', (f) => (meeting(f).fr.pupil = sleep(f).fr.pupil), /pupil: a meeting has no pupil sheet/],
+  ['a meeting with a poster', (f) => (meeting(f).fr.poster = sleep(f).fr.poster), /poster: a meeting has no poster/],
+  ['a meeting with a tracker', (f) => (meeting(f).fr.tracker = sleep(f).fr.tracker), /tracker: a meeting has no tracker/],
+  ['a meeting with level notes', (f) => (meeting(f).fr.teacher.levels = sleep(f).fr.teacher.levels), /teacher\.levels: a meeting has no/],
+  ['a meeting with two parts', (f) => meeting(f).fr.teacher.parts.push(meeting(f).fr.teacher.parts[0]), /teacher\.parts: a meeting has 1 part/],
+  ['a challenge with one part', (f) => challenge(f).fr.teacher.parts.splice(1), /teacher\.parts: a challenge has 3 parts/],
+  ['a challenge part without a title', (f) => delete challenge(f).fr.teacher.parts[1].title, /teacher\.parts\.1\.title: needed when there is more than one part/],
+  ['a challenge without a tracker', (f) => delete challenge(f).fr.tracker, /tracker: a challenge needs a tracker/],
+  ['a challenge tracker of seven days', (f) => (challenge(f).fr.tracker.days = 7), /tracker\.days: a challenge tracker has 10 days/],
+  ['a challenge level without a track block', (f) => challenge(f).fr.pupil.a.blocks.splice(1, 1, { id: 'say', type: 'say', text: 'Bravo.' }), /pupil\.a\.blocks: a challenge needs a track block/],
+  ['a challenge family sheet without choices', (f) => delete challenge(f).fr.family.choices, /family\.choices: a challenge family sheet has 3 choices/],
+  ['a challenge family sheet with two choices', (f) => challenge(f).fr.family.choices.pop(), /family\.choices: a challenge family sheet has 3 choices/],
+
+  // Languages
+  ['a kit without a French file', (f) => delete sleep(f).fr, /my-sleep: index\.fr\.yml is missing/],
+  ['a translation of another kind', (f) => (sleep(f).en.kind = 'meeting'), /index\.en\.yml: kind "meeting" differs from index\.fr\.yml/],
+  ['a translation with other block ids', (f) => (sleep(f).en.pupil.a.blocks[0].id = 'ask'), /index\.en\.yml: pupil\.a blocks differ from index\.fr\.yml/],
+  ['a translation with blocks in another order', (f) => sleep(f).en.pupil.b.blocks.reverse(), /index\.en\.yml: pupil\.b blocks differ/],
+  ['a translation with another block type', (f) => {
+    const block = sleep(f).en.pupil.a.blocks[0];
+    delete block.text;
+    Object.assign(block, { type: 'track', prompt: 'Tick.' });
+  }, /pupil\.a blocks differ/],
+  ['a translation with a block dropped', (f) => sleep(f).en.pupil.a.blocks.pop(), /pupil\.a blocks differ/],
+  ['a translation whose fact names another claim', (f) => (sleep(f).en.pupil.b.blocks[1].claim = 'screens-in-bedroom'), /pupil\.b blocks differ/],
+  ['a translation without a sourceHash', (f) => (sleep(f).en.translation = { status: 'machine' }), /index\.en\.yml: translation\.sourceHash is missing \(npm run classroom:hash/],
+  ['a translation marked as the source', (f) => (sleep(f).en.translation = { status: 'source' }), /index\.en\.yml: translation\.status is "source" but the source is index\.fr\.yml/],
+  ['a French file that is not the source', (f) => (sleep(f).fr.translation = { status: 'machine', sourceHash: '0123456789abcdef' }), /index\.fr\.yml: the French file must have translation\.status: source/],
+  ['a translationKey that is not the folder name', (f) => (sleep(f).en.translationKey = 'my-night'), /translationKey "my-night" must equal the folder name "my-sleep"/],
+
+  // Word budgets
+  ['a level a sheet over 70 words', (f) => (sleep(f).fr.pupil.a.blocks[0].text = `${words(30)}.`), /pupil\.a: \d+ words, at most 70/],
+  ['a level b sheet over 200 words', (f) => (sleep(f).fr.pupil.b.blocks[0].text = `${words(60)}.`) && (sleep(f).fr.pupil.b.blocks[3].prompt = `${words(30)}.`) && (sleep(f).fr.pupil.b.blocks[4].prompt = `${words(30)}.`) && (sleep(f).fr.pupil.b.blocks[5].prompt = `${words(30)}.`) && (sleep(f).fr.pupil.b.title = words(10)), /pupil\.b: \d+ words, at most 200/],
+  ['a fact that pushes a sheet over its budget (the statement counts)', (f) => (f.guideline.claims[0].statement.fr = `${words(38, 'il')}.`), /index\.fr\.yml: pupil\.a: \d+ words, at most 70/],
+  ['session steps over 330 words', (f) => sleep(f).fr.teacher.parts[0].steps.forEach((s) => (s.do = `${words(60, 'le')}.`)), /teacher\.parts: the steps of a session have \d+ words, at most 330 \(one page\)/],
+
+  // Claims
+  ['an unknown claim id', (f) => both(f, 'my-sleep', (k) => k.claims.push('dopamine')), /claims: unknown claim "dopamine"/],
+  ['a fact whose claim is not in the kit claims', (f) => both(f, 'my-sleep', (k) => (k.pupil.a.blocks[1].claim = 'move-every-day')), /pupil\.a\.blocks\.1\.claim: "move-every-day" is not in the kit’s claims/],
+  ['a poster claim not in the kit claims', (f) => (sleep(f).fr.poster.claim = 'move-every-day'), /poster\.claim: "move-every-day" is not in the kit’s claims/],
+  ['a family claim not in the kit claims', (f) => (sleep(f).fr.family.claim = 'move-every-day'), /family\.claim: "move-every-day" is not in the kit’s claims/],
+  ['a why claim not in the kit claims', (f) => (sleep(f).fr.teacher.why[0].claim = 'move-every-day'), /teacher\.why\.0\.claim: "move-every-day" is not in the kit’s claims/],
+  ['a claim with no statement in the kit language', (f) => delete f.guideline.claims[0].statement.en, /index\.en\.yml: claim "sleep-need" has no statement in en/],
+  ['kits but no classroom.yml', (f) => (f.guideline = null), /content\/guidelines\/classroom\.yml is missing/],
+
+  // Figures, words to avoid, phone numbers, gaps
+  ['an hour figure in a family message', (f) => (sleep(f).fr.family.message = 'Votre enfant a besoin de 10 heures de sommeil chaque nuit, et nous en avons parlé.'), /family\.message: "10 heures"/],
+  ['an hour figure in words on the poster', (f) => (sleep(f).en.poster.lines = ['Screens off two hours before bed.']), /index\.en\.yml: poster\.lines\.0: "two hours"/],
+  ['a minute figure in a pupil prompt', (f) => (sleep(f).fr.pupil.b.blocks[3].prompt = 'Écris ce que tu fais 30 minutes avant de dormir.'), /pupil\.b\.blocks\.3\.prompt: "30 minutes"/],
+  ['a clock time on the tracker', (f) => (sleep(f).fr.tracker.how = 'Chaque soir à 20h30, on éteint.'), /tracker\.how: "20h"/],
+  ['one hour in a together step', (f) => (sleep(f).en.family.together.steps[0] = 'Screens off an hour before bed.'), /family\.together\.steps\.0: "an hour"/],
+  ['a word to avoid in a family message', (f) => (sleep(f).fr.family.message = 'Votre enfant a parlé en classe de l’addiction aux écrans, et de ce qui aide à dormir le soir.'), /family\.message: "addiction" is a word to avoid \(classroom\.yml avoid\.fr\)/],
+  ['a word to avoid on the poster', (f) => (sleep(f).en.poster.headline = 'Our detox week'), /poster\.headline: "detox" is a word to avoid/],
+  ['a word to avoid in a pupil option', (f) => (sleep(f).fr.pupil.a.blocks[2].options[0].label = 'Pas accro'), /options\.0\.label: "accro" is a word to avoid/],
+  ['a word to avoid in the tracker', (f) => (sleep(f).fr.tracker.title = 'Notre détox'), /tracker\.title: "détox" is a word to avoid/],
+  ['a word to avoid in a claim statement', (f) => (f.guideline.claims[0].statement.fr = 'Les enfants accros dorment moins.'), /classroom\.yml: claims\.0\.statement\.fr: "accros" is a word to avoid/],
+  ['a phone number in a step', (f) => (sleep(f).fr.teacher.parts[0].steps[0].do = 'Si besoin, appelez le 01 23 45 67 89.'), /steps\.0\.do: "01 23 45 67 89" looks like a phone number/],
+  ['an international phone number in a watch-for line', (f) => (sleep(f).en.teacher.watchFor[0] = 'Call +1 800 555 0100 if worried.'), /watchFor\.0: "\+1 800 555 0100" looks like a phone number/],
+  ['a help-line number from crisis-resources.yml', (f) => {
+    f.crisis = 'countries:\n  FR:\n    helplines:\n      - phone: "3018"\n';
+    sleep(f).fr.teacher.watchFor[0] = 'En cas de harcèlement en ligne, appelez le 3018.';
+  }, /watchFor\.0: "3018" is a help-line number/],
+  ['a phone number in the safeguarding box', (f) => f.guideline.safeguarding.fr.push('Appelez le 06 12 34 56 78.'), /classroom\.yml: safeguarding\.fr\.3: "06 12 34 56 78" looks like a phone number/],
+  ['a gap to fill in a say block', (f) => (sleep(f).fr.pupil.a.blocks[0].text = 'Je dors dans ___ chambre.'), /pupil\.a\.blocks\.0\.text: fill-in-the-gap/],
+  ['dots to fill in a prompt', (f) => (sleep(f).fr.pupil.b.blocks[3].prompt = 'Je m’endors quand ..........'), /pupil\.b\.blocks\.3\.prompt: fill-in-the-gap/],
+
+  // Review records
+  ['a published kit without a review record', (f) => delete f.reviews['my-sleep'], /my-sleep: no review record docs\/classroom\/reviews\/my-sleep\.md/],
+
+  // classroom.yml
+  ['a claim without sources', (f) => (f.guideline.claims[0].sources = []), /classroom\.yml: claims\.0\.sources/],
+  ['a claim source that is not https', (f) => (f.guideline.claims[0].sources[0].url = 'http://doi.org/x'), /claims\.0\.sources\.0\.url/],
+  ['a claim source read in an unknown way', (f) => (f.guideline.claims[0].sources[0].read = 'skimmed'), /claims\.0\.sources\.0\.read/],
+  ['a claim without a French statement', (f) => delete f.guideline.claims[2].statement.fr, /claims\.2\.statement\.fr/],
+  ['two claims with the same id', (f) => (f.guideline.claims[1].id = 'sleep-need'), /classroom\.yml: claim id "sleep-need" is used twice/],
+  ['an unknown key in classroom.yml', (f) => (f.guideline.prizes = []), /classroom\.yml: \(root\): Unrecognized key/],
+  ['no safeguarding box in a kit language', (f) => delete f.guideline.safeguarding.en, /index\.en\.yml: classroom\.yml has no safeguarding box in en/],
+  ['no avoid list in a kit language', (f) => delete f.guideline.avoid.en, /index\.en\.yml: classroom\.yml has no avoid list in en/],
+
+  // Layout
+  ['a stray file in content/classroom', (f) => (f.extraFiles['content/classroom/notes.md'] = 'x'), /content\/classroom\/notes\.md: unexpected file/],
+  ['a file for an unknown language', (f) => (f.extraFiles['content/classroom/my-sleep/index.de.yml'] = 'x: 1'), /index\.de\.yml: unexpected file/],
+  ['a kit folder that is not kebab-case', (f) => (f.kits.My_Sleep = f.kits['my-sleep']), /My_Sleep: the kit key must be ASCII kebab-case/],
+];
+
+for (const [name, mutate, expected] of failures) {
+  test(`fails on: ${name}`, async () => {
+    const { errors } = await issuesFor(mutate);
+    assert.match(errors.join('\n'), expected);
+  });
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
+// What must pass
+
+test('a stale translation fails, naming both hashes', async () => {
+  const { errors } = await issuesFor(
+    (f) => {
+      sleep(f).en.translation.sourceHash = classroomKitHash(sleep(f).fr);
+      sleep(f).fr.title = 'Mon sommeil à moi';
+    },
+    { rehash: false },
+  );
+  assert.match(errors.join('\n'), /index\.en\.yml: translation is stale: the French file changed since \(sourceHash [0-9a-f]{16}, now [0-9a-f]{16}; npm run classroom:hash/);
+});
+
+test('teacher text may hold figures and the words to avoid (the source checker reads it)', async () => {
+  const { errors } = await issuesFor((f) => {
+    sleep(f).fr.teacher.parts[0].steps[3].do = 'Lisez le fait\u202F: à cet âge, 9 à 12 heures de sommeil. Personne ne parle d’addiction.';
+    sleep(f).fr.teacher.watchFor[1] = 'Le mot «\u202Fdétox\u202F» n’est pas employé avec les élèves.';
+  });
+  assert.deepEqual(errors, []);
+});
+
+test('a year range or a date is not a phone number', async () => {
+  const { errors } = await issuesFor((f) => (sleep(f).fr.teacher.parts[0].steps[0].do = 'Programme de 2026-2027, mis à jour le 2026-12-14.'));
+  assert.deepEqual(errors, []);
+});
+
+test('a draft kit needs no review record, and other languages need not exist', async () => {
+  const { errors } = await issuesFor((f) => {
+    sleep(f).fr.draft = true;
+    delete sleep(f).en;
+    delete f.reviews['my-sleep'];
+  });
+  assert.deepEqual(errors, []);
+});
+
+test('a kit in French only is fine: kits are exempt from missing-locales.yml', async () => {
+  const { errors } = await issuesFor((f) => {
+    delete sleep(f).en;
+    delete challenge(f).en;
+    delete meeting(f).en;
+  });
+  assert.deepEqual(errors, []);
+});
+
+test('a session without a tracker or pages to show is fine', async () => {
+  const { errors } = await issuesFor((f) =>
+    both(f, 'my-sleep', (k) => {
+      delete k.tracker;
+      k.pupil.b.blocks.pop();
+    }),
+  );
+  assert.deepEqual(errors, []);
+});
+
+test('the hash ignores status, dates, order, draft and programme lines, not the text', () => {
+  const kit = fixtures().kits['my-sleep'].fr;
+  const hash = classroomKitHash(kit);
+  assert.match(hash, /^[0-9a-f]{16}$/);
+  assert.equal(classroomKitHash({ ...kit, status: 'published', updated: '2027-01-01', order: 3, draft: true, programme: [] }), hash);
+  assert.notEqual(classroomKitHash({ ...kit, bigIdea: 'Autre idée.' }), hash);
+  assert.notEqual(classroomKitHash({ ...kit, pupil: { ...kit.pupil, a: { ...kit.pupil.a, title: 'Autre' } } }), hash);
+});
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Text rules on their own
+
+test('words are counted in fr, en, es, ar and fa; ZWNJ does not split a word, punctuation alone is not a word', () => {
+  assert.equal(countWords('What helps me sleep well?'), 5);
+  assert.equal(countWords('Qu’est-ce qui m’aide à bien dormir ?'), 6);
+  assert.equal(countWords('¿Qué te ayuda a dormir bien?'), 6);
+  assert.equal(countWords('ما الذي يساعدني على النوم؟'), 5);
+  assert.equal(countWords('می‌خواهم زود بخوابم'), 3);
+  assert.equal(countWords('می‌خواهم'), 1);
+  assert.equal(countWords('کتاب‌ها را بخوان'), 3);
+  assert.equal(countWords('Les enfants de 6 à 12 ans'), 7);
+  assert.equal(countWords('  plusieurs   espaces\tet\nlignes '), 4);
+  assert.equal(countWords(' — « » ? !'), 0);
+});
+
+test('a number followed by an hour or minute word is found in every language and digit set', () => {
+  const found = {
+    en: ['Sleep 10 hours.', 'Off 1 hr before bed.', 'Wait 30 minutes.', 'two hours of play', 'an hour before bed', 'half an hour', 'Bed at 8 h.'],
+    fr: ['Dormir 10 heures.', 'à 20h30', 'deux heures', 'une heure avant le coucher', 'une demi-heure', 'quinze minutes', '45 min'],
+    es: ['Dormir 10 horas.', 'dos horas', 'una hora antes', 'media hora', '30 minutos'],
+    ar: ['٩ ساعات من النوم', '10 ساعات', 'ساعتين قبل النوم', 'ساعة واحدة', 'ثلاث ساعات', 'خمس دقائق', 'نصف ساعة'],
+    fa: ['۹ ساعت خواب', '۳۰ دقیقه', 'دو ساعت', 'یک ساعت قبل از خواب', 'نیم ساعت', 'ده دقیقه'],
+  };
+  for (const [locale, texts] of Object.entries(found)) {
+    for (const text of texts) assert.ok(findTimeFigure(text), `${locale}: ${text}`);
+  }
+  const notFound = ['Jour 1', 'Day 10', 'cinq soirs', 'Les enfants de 6 à 12 ans', 'une minute pour respirer', 'take a minute', 'روز ۱', 'ساعت خواب', 'the hour of the story', 'Chapter 2: the night'];
+  for (const text of notFound) assert.equal(findTimeFigure(text), null, text);
+});
+
+test('phone numbers are found, years and small numbers are not', () => {
+  for (const text of ['01 23 45 67 89', '+33 6 12 34 56 78', '1-800-555-0100', '۰۹۱۲ ۳۴۵ ۶۷۸۹', '0800.123.456']) assert.ok(findPhoneNumber(text, new Set()), text);
+  for (const text of ['2026-2027', 'le 2026-12-14', '9 à 12', 'Jour 10', 'CP, CE1, CM2', '1, 2, 3']) assert.equal(findPhoneNumber(text, new Set()), null, text);
+  assert.ok(findPhoneNumber('Appelez le 119.', new Set(['119'])));
+  assert.equal(findPhoneNumber('Le jour 119 du projet', new Set(['3018'])), null);
+});
+
+test('gaps to fill in are found', () => {
+  for (const text of ['Je dors dans ___ chambre.', 'Je m’endors quand .....', 'Mon objectif\u202F: _ _ _', 'Je …… le soir']) assert.ok(findGap(text), text);
+  for (const text of ['Je dors bien.', 'Et après…', 'Attends...']) assert.equal(findGap(text), null, text);
+});
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Scripts
+
+test('classroom:hash records the French hash in the translations', async () => {
+  const root = mkdtempSync(path.join(tmpdir(), 'classroom-hash-'));
+  roots.push(root);
+  cpSync(FIXTURES, root, { recursive: true });
+  const en = path.join(root, 'content', 'classroom', 'my-sleep', 'index.en.yml');
+  writeFileSync(en, readFileSync(en, 'utf8').replace(/sourceHash: .*/, 'sourceHash: "0000000000000000"'));
+  const res = spawnSync(process.execPath, [path.join(SCRIPTS, 'classroom-hash.mjs'), 'my-sleep'], { env: { ...process.env, CONTENT_ROOT: root }, encoding: 'utf8' });
+  assert.equal(res.status, 0, res.stderr);
+  const expected = classroomKitHash(load(path.join(root, 'content', 'classroom', 'my-sleep', 'index.fr.yml')));
+  assert.equal(load(en).translation.sourceHash, expected);
+  assert.match(res.stdout, new RegExp(`index\\.en\\.yml: sourceHash ${expected}`));
+  assert.match(res.stdout, /fr [0-9a-f]{16}/);
+  assert.deepEqual((await checkClassroom(root)).filter((i) => i.level === 'error' && /my-sleep/.test(i.file)), []);
+});
+
+test('content:check reports classroom errors and fails', async () => {
+  const { root } = await issuesFor((f) => (sleep(f).fr.title = 'a'.repeat(51)));
+  const res = spawnSync(process.execPath, [path.join(SCRIPTS, 'content-check.mjs')], { env: { ...process.env, CONTENT_ROOT: root, GITHUB_ACTIONS: '' }, encoding: 'utf8' });
+  assert.equal(res.status, 1);
+  assert.match(res.stdout, /content\/classroom\/my-sleep\/index\.fr\.yml\n\s+✖ error\s+title: /);
+  assert.match(res.stdout, /classroom\s*│\s*3/);
+});
