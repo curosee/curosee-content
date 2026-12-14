@@ -16,33 +16,35 @@ the child chooses, a simple tracker and feedback, with the family doing a task t
 
 ## Always
 
-| # | Rule | Why, in a few words |
-| --- | --- | --- |
-| 1 | One big idea and one skill per session | More topics per session lower the effect; more sessions raise it (Jeong 2012) |
-| 2 | A goal the child chooses, a tracker and a moment of feedback | The cluster that works: effect 0.145 with it, 0.001 without (Jones 2021) |
-| 3 | The order "notice, try, choose, share" across sessions | The order of the trials that worked (Robinson 1999) |
-| 4 | A thinking task after every story, picture or fact | A media lesson with no task raised aggression in grades 4 and 5 (Byrne 2009) |
-| 5 | Something the child can do alone today next to every risk | Fear helps only when the person can act, and least for habits (Peters 2013) |
-| 6 | Choices and reasons, not "you must" | Choice-giving wording improved learning at 11 to 12 (Vansteenkiste 2005) |
-| 7 | Offline alternatives named and tried in class | In every programme that worked (Salmon 2005) |
-| 8 | A family sheet that is an activity the child leads | Child and parent together about double the effect (Jones 2021); a task gets done, a leaflet does not (Van Voorhis 2011) |
-| 9 | A two-minute movement break (`move: true`) | On-task behaviour improves, effect 0.60 (Watson 2017) |
-| 10 | A safeguarding box and an anonymous class measure on every teacher sheet | Lessons on online life prompt disclosures; self-reported hours are not valid evidence (DfE 2023, Lubans 2011) |
+| #   | Rule                                                                                                       | Why, in a few words                                                                                                     |
+| --- | ---------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| 1   | One big idea and one skill per session                                                                     | More topics per session lower the effect; more sessions raise it (Jeong 2012)                                           |
+| 2   | A goal the child chooses, a tracker and a moment of feedback                                               | The cluster that works: effect 0.145 with it, 0.001 without (Jones 2021)                                                |
+| 3   | The order "notice, try, choose, share" across sessions                                                     | The order of the trials that worked (Robinson 1999)                                                                     |
+| 4   | A thinking task after every story, picture or fact                                                         | A media lesson with no task raised aggression in grades 4 and 5 (Byrne 2009)                                            |
+| 5   | Something the child can do alone today next to every risk                                                  | Fear helps only when the person can act, and least for habits (Peters 2013)                                             |
+| 6   | Choices and reasons, not "you must"                                                                        | Choice-giving wording improved learning at 11 to 12 (Vansteenkiste 2005)                                                |
+| 7   | Offline alternatives named and tried in class                                                              | In every programme that worked (Salmon 2005)                                                                            |
+| 8   | A family sheet that is an activity the child leads                                                         | Child and parent together about double the effect (Jones 2021); a task gets done, a leaflet does not (Van Voorhis 2011) |
+| 9   | A two-minute movement break (`move: true`)                                                                 | On-task behaviour improves, effect 0.60 (Watson 2017)                                                                   |
+| 10  | A safeguarding box and an anonymous class measure on every teacher sheet                                   | Lessons on online life prompt disclosures; self-reported hours are not valid evidence (DfE 2023, Lubans 2011)           |
+| 11  | A lesson that sends children to look far away or outdoors says aloud, in full: "We never look at the sun." | "Daylight helps my eyes" said alone could send a child to look at the sun (record: my-eyes-and-outdoors)                |
 
 ## Never
 
-| # | Rule | Why, in a few words |
-| --- | --- | --- |
-| 1 | Fear, shock images or worst-case stories | Scare programmes increased the behaviour they target (Petrosino 2013) |
-| 2 | Asking a pupil to say their screen hours, devices or family rules in front of others | Home completion is uneven and depends on adults; saying it aloud exposes the child (Robinson 1999) |
-| 3 | Ranking pupils or classes, or showing individual scores | Use one class total fed by anonymous tokens (Turner 2024, by analogy) |
-| 4 | Prizes for screen-free days | Rewards lower children's own motivation, d = −0.40 (Deci 1999) |
-| 5 | Making the child responsible for the family's habits | It "may create anxiety, family division and expect too much of children" (Burrows 2017) |
-| 6 | Counting a device a child needs to communicate, learn, see or hear as "screen time" | Say so in `watchFor` when it matters (Communication Matters 2026) |
-| 7 | Showing harmful content to make a point, or ending on bare facts | Facts alone left some children more vulnerable (Nathanson 2004) |
-| 8 | Relying on a leaflet to reach parents | Newsletters alone failed (Vik 2015, Hingle 2010) |
-| 9 | Promising a child secrecy, or questioning them, after they disclose something | Listen, note their words, pass it on the same day (Éduscol) |
-| 10 | Claiming that a session reduces screen time or prevents harm | The evidence shows small, uncertain effects (Lai 2025) |
+| #   | Rule                                                                                 | Why, in a few words                                                                                                     |
+| --- | ------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------- |
+| 1   | Fear, shock images or worst-case stories                                             | Scare programmes increased the behaviour they target (Petrosino 2013)                                                   |
+| 2   | Asking a pupil to say their screen hours, devices or family rules in front of others | Home completion is uneven and depends on adults; saying it aloud exposes the child (Robinson 1999)                      |
+| 3   | Ranking pupils or classes, or showing individual scores                              | Use one class total fed by anonymous tokens (Turner 2024, by analogy)                                                   |
+| 4   | Prizes for screen-free days                                                          | Rewards lower children's own motivation, d = −0.40 (Deci 1999)                                                          |
+| 5   | Making the child responsible for the family's habits                                 | It "may create anxiety, family division and expect too much of children" (Burrows 2017)                                 |
+| 6   | Counting a device a child needs to communicate, learn, see or hear as "screen time"  | Say so in `watchFor` when it matters (Communication Matters 2026)                                                       |
+| 7   | Showing harmful content to make a point, or ending on bare facts                     | Facts alone left some children more vulnerable (Nathanson 2004)                                                         |
+| 8   | Relying on a leaflet to reach parents                                                | Newsletters alone failed (Vik 2015, Hingle 2010)                                                                        |
+| 9   | Promising a child secrecy, or questioning them, after they disclose something        | Listen, note their words, pass it on the same day (Éduscol)                                                             |
+| 10  | Claiming that a session reduces screen time or prevents harm                         | The evidence shows small, uncertain effects (Lai 2025)                                                                  |
+| 11  | A timer, a shout or a sudden noise as a signal                                       | A timer turns a signal into an amount of time (record: hard-to-stop); a shout or a sudden noise frightens some children |
 
 ## Claims
 
@@ -60,6 +62,12 @@ A sentence about health in pupil, poster or family text must be a claim from `co
 - The claims editor opens every source again before listing it, and writes `opened` and `read` (`full` or `abstract`).
   A fact whose source could not be opened is not printed.
 - Teacher text may explain a claim in more words; the source checker reads it against the claim's sources.
+- **Name a study as the claim's `teacherNote` names it.** The technique group of the 204-study review is the "Goals,
+  Feedback and Planning" group in English and « objectifs, retour et planification » in French, in every field. Another
+  name reads as another finding (record: parents-meeting).
+- **A `why` paragraph keeps the scope of its source:** which children, which country, which activity ("a trial in
+  Guangzhou, China, added a 40-minute outdoor class each school day"). Without it, one study reads as true of every
+  class, and one country's school rule as a fact in another (record: my-eyes-and-outdoors).
 - Not on the list, so never printed: any daily hour limit for ages 6 to 12; dopamine "detox"; screens cause ADHD or
   autism; "digital dementia"; blue-light glasses; 20-20-20 as proven; a single figure for under-13 social media use; a
   "first smartphone" age.
@@ -75,6 +83,12 @@ time ("Combien d'heures dors-tu ?", "What time do you go to bed?") or how much t
 asleep ("How much screen time do you have?"). `content:check` refuses these questions in child and family text and in
 the teacher's `ask` lines, in the five languages. A question about time in a game ("How long can you stand like a
 tree?") is fine.
+
+**What the teacher says about hours.** When a lesson touches hours, the spoken line says three things: at home, each
+family decides; in class, no hours are counted; a device someone needs for talking, hearing, seeing, learning or health
+is never counted as a screen. "Pas d'heures à compter" said alone could go home as "no limit" (record: my-day). A poster
+line about needed devices keeps the wide wording, "a device someone needs stays with them", never a list of devices: a
+list leaves children out and lets classmates police it (record: our-rules).
 
 ## Words to avoid
 
@@ -107,6 +121,12 @@ large type and wide spacing are the template's job: do not ask for colour or for
 read by the pupils: the same rules apply to it. No invisible characters (zero-width spaces, soft hyphens): they hide a
 word from the checks, and `content:check` refuses them.
 
+**A goal has an object.** A child's goal, and every question about it, says what to try every time: "try my trick",
+"did I try my trick?", never a bare "try". A bare "try" is heard as "try harder" (record: my-attention).
+
+**A fair rule** is defined by what it does: it applies to everyone, it says why, and it protects. Never by who decided
+it: "decided together" let a child take home a verdict of "unfair" on the family's rules (record: our-rules).
+
 **Ages and class names.** In French teacher text, write the ages first and add the class names in brackets where they
 help: "6 à 8 ans (CP-CE1)". Pupil, poster and family text uses neither ages nor class names. Outside the teacher text,
 class names appear only in each country's programme lines.
@@ -126,6 +146,17 @@ sheets ask for full sentences or drawings: a `write` block gives full lines unde
 No pupil names, no class lists, no screen hours written or typed anywhere. The tracker is one class total, fed by
 anonymous tokens or slips. A track block is the child's own boxes; nobody collects them.
 
+**The anonymous count.** The teacher hands every pupil a token without being asked, and every pupil makes the same
+gesture: a hand through the hole of an opaque box, the token dropped into a cup glued inside it or beside the cup. The
+token is soft (a pompom) so that nobody hears where it falls; the teacher counts the cup. There is no number to reach,
+and a token beside the cup is never a failure. The materials line and the steps use one word for the token. A token a
+pupil must ask for becomes a show of hands, and one that clicks into a pot gives a child away (records: class-challenge,
+our-rules).
+
+**A question that could make a child give a private reason** (why they did not, what happens at home) is never
+required; the class can always leave a sentence out, without blame. A required answer makes a private reason public
+(record: our-rules).
+
 ## Help lines and the safeguarding box
 
 - **No help-line or emergency number** in a kit or in `classroom.yml`. Numbers change and differ by country; they live in
@@ -137,12 +168,17 @@ anonymous tokens or slips. A track block is the child's own boxes; nobody collec
   child and not to promise secrecy. It holds no phone number. One text per language; a person checks it for each
   country before it is relied on.
 - `watchFor` says what to do when a pupil discloses something: listen, then the school's procedure.
+- **A very young child who is often alone, or who looks after younger children,** goes to the safeguarding box in
+  `watchFor`, in every language. "Thank them, no comment" is for what families choose, not for that. Three English
+  checks found this case left as a planning fact (records: class-challenge, hard-to-stop, my-day).
 
 ## Programme lines
 
 - Quote the programme's own wording in `programme.text`, with the class and subject in `place` and the address of the
   page you read it on in `url`.
-- Say the kit **supports** a programme line, never that it is "aligned with" one.
+- Say the kit **supports** or **builds** a programme line, never that it is "aligned with" one.
+- Name only standards that the research notes mark as opened, quoted or not. A kit that counts no time carries no line
+  about time spent online: such a line presents the kit as limiting time online (records: hard-to-stop, my-day).
 - Class names (CP, CM2, grade 4) appear in each country's programme lines and, in brackets after the ages, in French
   teacher text (see [Ages and class names](#text-that-children-read)). Elsewhere, write ages.
 - Do not print wording you could not open.
@@ -163,21 +199,35 @@ anonymous tokens or slips. A track block is the child's own boxes; nobody collec
 Roles are separate agents; nobody checks their own work. Writers and checkers run on Opus, fixed checks on Haiku, and
 the language checker runs on a different model from the translator.
 
-| Step | Who | Output |
-| --- | --- | --- |
-| 1 | Claims editor | `classroom.yml`: each claim with its sources opened again, child wording in French and English |
-| 2 | Writer, per kit, in French | The kit file, from this standard, the claims list and the research notes |
-| 3 | The script | `npm run content:check`: schema, limits, words, claims |
-| 4 | Source checker, safety checker, classroom checker | A verdict each. The classroom checker reads as a CP and a CM2 teacher: can I run this tomorrow with 22 pupils, paper and a board? |
-| 5 | Writer | Fixes. A changed sentence goes back to the checkers |
-| 6 | Print check | Every sheet rendered; one page each; read as a picture |
-| 7 | Translator, then a language checker, per language | The language file and a verdict |
+| Step | Who                                               | Output                                                                                                                            |
+| ---- | ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| 1    | Claims editor                                     | `classroom.yml`: each claim with its sources opened again, child wording in French and English                                    |
+| 2    | Writer, per kit, in French                        | The kit file, from this standard, the claims list and the research notes                                                          |
+| 3    | The script                                        | `npm run content:check`: schema, limits, words, claims                                                                            |
+| 4    | Source checker, safety checker, classroom checker | A verdict each. The classroom checker reads as a CP and a CM2 teacher: can I run this tomorrow with 22 pupils, paper and a board? |
+| 5    | Writer                                            | Fixes. A changed sentence goes back to the checkers                                                                               |
+| 6    | Print check                                       | Every sheet rendered; one page each; read as a picture                                                                            |
+| 7    | Translator, then a language checker, per language | The language file and a verdict                                                                                                   |
 
 - **Two rounds of fixes at most.** A "no" on sources or safety is final after two rounds. A kit that still fails is held
   back (`draft: true`) and reported.
+- **A fix round** keeps a copy of the earlier version beside the new one, so the checkers can see what changed. When
+  two checkers' fixes cannot both hold, safety decides over classroom and language, and sources decides on any sentence
+  of fact.
 - **Order of languages:** French, English, Persian, then Spanish and Arabic. English kits carry US programme lines,
   Persian kits the grade 6 lessons.
 - **Translation adapts:** local examples, the reader's own country first, "Day 1…" instead of week days.
+- **Into English,** the English checks of the eight kits found the same slips. A line is heard once and cannot be read
+  again:
+  - "without a screen", not "screen-free", which names a day without screens as the goal (record: my-day);
+  - one word for one thing through a kit: "the box" is the token box, a cell on a sheet is a "square", the pot is a
+    "cup"; two words read as two things (records: class-challenge, my-attention);
+  - a spoken line never leaves a verb without its object ("circle what you like", not "circle"; "stop the game", not
+    "stop") (records: my-sleep, hard-to-stop, my-eyes-and-outdoors);
+  - "the World Health Organization", not "WHO", in a line read aloud: heard, "WHO" is "who";
+  - the printed claim wording first, then the spoken bridge ("Nearsighted, or short-sighted, means…"), so the teacher
+    says the word the sheet prints;
+  - nothing the French does not have: the checkers passed the French file, and the translation is tied to its hash.
 - **Research** requests never carry the project's or the owner's name. A site that refuses automated reading is left
   alone. A fact that could not be opened is not printed.
 - What the checks of the first kit find becomes a rule on this page.
@@ -201,9 +251,9 @@ error prints the hash it expects. Change a word of the French file and both chec
 
 ## Sources
 
-| Source | What was read | Supports |
-| --- | --- | --- |
-| [Programme, class, year](https://...) | page | The wording quoted in `programme` |
+| Source                                | What was read | Supports                          |
+| ------------------------------------- | ------------- | --------------------------------- |
+| [Programme, class, year](https://...) | page          | The wording quoted in `programme` |
 
 (Claims are sourced in classroom.yml; list here only what the kit adds, such as programme pages.)
 
@@ -211,23 +261,33 @@ error prints the hash it expects. Change a word of the French file and both chec
 
 (round 1, SAFETY: "the sentence". Why. What to write instead. Fixed or not.)
 
+## Open points
+
+(Notes left without a change, and questions for the volunteer teachers who try the kit.)
+
 ## Verdicts
 
-| Check | Verdict | Text | By | Date |
-| --- | --- | --- | --- | --- |
-| Writer | | | | |
-| Script | pending | | | |
-| Sources | pending | | | |
-| Safety | pending | | | |
-| Classroom | pending | | | |
-| Print | pending | | | |
-| Translator en | | | | |
-| Language en | pending | | | |
+| Check         | Verdict | Text | By  | Date |
+| ------------- | ------- | ---- | --- | ---- |
+| Writer        |         |      |     |      |
+| Script        | pending |      |     |      |
+| Sources       | pending |      |     |      |
+| Safety        | pending |      |     |      |
+| Classroom     | pending |      |     |      |
+| Print         | pending |      |     |      |
+| Translator en |         |      |     |      |
+| Language en   | pending |      |     |      |
 ```
 
 - **Text:** the hash of the file that was checked, from `npm run classroom:hash -- <key>` (it prints one per language).
   A "Language" row takes its own language's, every other row the French file's. Change a word and the verdict no longer
   counts.
+- **A verdict names the hash of the file it was given,** not a later one. Any edit after a verdict, even a checker's own
+  replacement applied word for word, needs a confirmation on the new hash by the same three roles: sources, safety and
+  classroom for the French file; sources, safety and language for a translation. A verdict on an earlier text says
+  nothing about the words that changed.
+- **Open points:** questions to put to the teachers who try the kit go here, never in the kit. Kit text is printed for
+  the class, and a word changed there changes the hash.
 - **By:** the writer and each checker differ; so do the translator and the language checker.
 - **Verdict:** `pass`, `fail` or `pending`. One row per check; old rounds go under Problems.
 
