@@ -1,6 +1,6 @@
 {
   "$id": "https://github.com/curosee/curosee-content/schema/classroom.schema.json",
-  "description": "content/classroom/<key>/index.<locale>.yml. Parts by kind: session = 1 teacher part, pupil, poster, family, levels, at least one claim, tracker optional; challenge = 3 named parts, pupil with a track block in each level, poster, tracker of 10 days, family with 3 choices, levels; meeting = 1 part, family; no pupil, poster, tracker or levels. tracker.days is 5, 7 or 10. Block ids are unique in a level; a track block needs a tracker.",
+  "description": "content/classroom/<key>/index.<locale>.yml. Parts by kind: session = 1 teacher part, pupil, poster, family, at least one claim, tracker optional; challenge = 3 named parts, pupil with a track block in each level, poster, tracker of 10 days, family with 2 or 3 choices; meeting = 1 part, family; no pupil, poster or tracker. tracker.days is 5, 7 or 10. Block ids are unique in a level; a track block needs a tracker; a goal needs options or lines.",
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
   "properties": {
@@ -18,8 +18,8 @@
     },
     "order": {
       "type": "integer",
-      "minimum": 1,
-      "maximum": 99
+      "minimum": 0,
+      "maximum": 999
     },
     "status": {
       "type": "string",
@@ -30,8 +30,24 @@
       "description": "pilot and published are both public; pilot prints \"trial version\""
     },
     "draft": {
-      "description": "true hides the kit in this language; nothing else hides it",
+      "description": "true in the French file hides the kit in every language; in another file, that language only",
       "type": "boolean"
+    },
+    "draftReason": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "allOf": [
+        {
+          "pattern": "^\\S(?:.*\\S)?$"
+        },
+        {
+          "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+        },
+        {
+          "pattern": "^(?!.*(?:https?:|www\\.))"
+        }
+      ]
     },
     "minutes": {
       "type": "integer",
@@ -57,16 +73,18 @@
             "source",
             "machine",
             "reviewed"
-          ]
+          ],
+          "description": "Only a person sets reviewed"
         },
         "sourceHash": {
-          "description": "Hash of the source-locale body this translation was made from (scripts/lib/hash.mjs)",
+          "description": "Hash of the French file this translation was made from (npm run classroom:hash)",
           "type": "string",
           "pattern": "^[0-9a-f]{16}$"
         },
         "reviewedBy": {
           "type": "string",
-          "minLength": 1
+          "minLength": 1,
+          "maxLength": 120
         }
       },
       "required": [
@@ -95,14 +113,7 @@
         "glyph-stick",
         "glyph-talk",
         "glyph-tent",
-        "glyph-walk",
-        "sticker-book",
-        "sticker-heart",
-        "sticker-leaf",
-        "sticker-moon",
-        "sticker-rainbow",
-        "sticker-star",
-        "sticker-sun"
+        "glyph-walk"
       ]
     },
     "title": {
@@ -172,6 +183,7 @@
     },
     "claims": {
       "description": "Claim ids in classroom.yml; at least one for a session",
+      "maxItems": 12,
       "type": "array",
       "items": {
         "type": "string",
@@ -204,7 +216,7 @@
           "text": {
             "type": "string",
             "minLength": 1,
-            "maxLength": 300,
+            "maxLength": 240,
             "allOf": [
               {
                 "pattern": "^\\S(?:.*\\S)?$"
@@ -225,7 +237,8 @@
         },
         "required": [
           "place",
-          "text"
+          "text",
+          "url"
         ],
         "additionalProperties": false
       }
@@ -303,7 +316,7 @@
                     "minutes": {
                       "type": "integer",
                       "minimum": 1,
-                      "maximum": 30
+                      "maximum": 60
                     },
                     "title": {
                       "type": "string",
@@ -402,7 +415,6 @@
           }
         },
         "levels": {
-          "description": "How to run it with ages 6 to 8 (a) and 9 to 12 (b)",
           "type": "object",
           "properties": {
             "a": {
@@ -442,7 +454,8 @@
             "a",
             "b"
           ],
-          "additionalProperties": false
+          "additionalProperties": false,
+          "description": "How to run it with ages 6 to 8 (a) and 9 to 12 (b); for a meeting, with their parents"
         },
         "watchFor": {
           "minItems": 1,
@@ -502,6 +515,7 @@
       "required": [
         "goal",
         "parts",
+        "levels",
         "watchFor"
       ],
       "additionalProperties": false
@@ -540,7 +554,7 @@
                     "properties": {
                       "id": {
                         "type": "string",
-                        "maxLength": 30,
+                        "maxLength": 40,
                         "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
                         "description": "Same in every language"
                       },
@@ -551,7 +565,7 @@
                       "text": {
                         "type": "string",
                         "minLength": 1,
-                        "maxLength": 300,
+                        "maxLength": 200,
                         "allOf": [
                           {
                             "pattern": "^\\S(?:.*\\S)?$"
@@ -578,7 +592,7 @@
                     "properties": {
                       "id": {
                         "type": "string",
-                        "maxLength": 30,
+                        "maxLength": 40,
                         "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
                         "description": "Same in every language"
                       },
@@ -604,7 +618,7 @@
                     "properties": {
                       "id": {
                         "type": "string",
-                        "maxLength": 30,
+                        "maxLength": 40,
                         "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
                         "description": "Same in every language"
                       },
@@ -615,7 +629,7 @@
                       "prompt": {
                         "type": "string",
                         "minLength": 1,
-                        "maxLength": 160,
+                        "maxLength": 120,
                         "allOf": [
                           {
                             "pattern": "^\\S(?:.*\\S)?$"
@@ -650,7 +664,7 @@
                     "properties": {
                       "id": {
                         "type": "string",
-                        "maxLength": 30,
+                        "maxLength": 40,
                         "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
                         "description": "Same in every language"
                       },
@@ -661,7 +675,7 @@
                       "prompt": {
                         "type": "string",
                         "minLength": 1,
-                        "maxLength": 160,
+                        "maxLength": 120,
                         "allOf": [
                           {
                             "pattern": "^\\S(?:.*\\S)?$"
@@ -693,7 +707,7 @@
                     "properties": {
                       "id": {
                         "type": "string",
-                        "maxLength": 30,
+                        "maxLength": 40,
                         "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
                         "description": "Same in every language"
                       },
@@ -704,7 +718,7 @@
                       "prompt": {
                         "type": "string",
                         "minLength": 1,
-                        "maxLength": 160,
+                        "maxLength": 120,
                         "allOf": [
                           {
                             "pattern": "^\\S(?:.*\\S)?$"
@@ -727,7 +741,7 @@
                             "label": {
                               "type": "string",
                               "minLength": 1,
-                              "maxLength": 60,
+                              "maxLength": 40,
                               "allOf": [
                                 {
                                   "pattern": "^\\S(?:.*\\S)?$"
@@ -761,14 +775,7 @@
                                 "glyph-stick",
                                 "glyph-talk",
                                 "glyph-tent",
-                                "glyph-walk",
-                                "sticker-book",
-                                "sticker-heart",
-                                "sticker-leaf",
-                                "sticker-moon",
-                                "sticker-rainbow",
-                                "sticker-star",
-                                "sticker-sun"
+                                "glyph-walk"
                               ]
                             }
                           },
@@ -796,7 +803,7 @@
                     "properties": {
                       "id": {
                         "type": "string",
-                        "maxLength": 30,
+                        "maxLength": 40,
                         "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
                         "description": "Same in every language"
                       },
@@ -807,7 +814,7 @@
                       "prompt": {
                         "type": "string",
                         "minLength": 1,
-                        "maxLength": 160,
+                        "maxLength": 120,
                         "allOf": [
                           {
                             "pattern": "^\\S(?:.*\\S)?$"
@@ -829,7 +836,7 @@
                             "label": {
                               "type": "string",
                               "minLength": 1,
-                              "maxLength": 60,
+                              "maxLength": 40,
                               "allOf": [
                                 {
                                   "pattern": "^\\S(?:.*\\S)?$"
@@ -863,14 +870,7 @@
                                 "glyph-stick",
                                 "glyph-talk",
                                 "glyph-tent",
-                                "glyph-walk",
-                                "sticker-book",
-                                "sticker-heart",
-                                "sticker-leaf",
-                                "sticker-moon",
-                                "sticker-rainbow",
-                                "sticker-star",
-                                "sticker-sun"
+                                "glyph-walk"
                               ]
                             }
                           },
@@ -882,8 +882,9 @@
                       },
                       "lines": {
                         "type": "integer",
-                        "minimum": 1,
-                        "maximum": 6
+                        "minimum": 0,
+                        "maximum": 6,
+                        "description": "0 when the child only picks an option"
                       }
                     },
                     "required": [
@@ -899,7 +900,7 @@
                     "properties": {
                       "id": {
                         "type": "string",
-                        "maxLength": 30,
+                        "maxLength": 40,
                         "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
                         "description": "Same in every language"
                       },
@@ -910,7 +911,7 @@
                       "prompt": {
                         "type": "string",
                         "minLength": 1,
-                        "maxLength": 160,
+                        "maxLength": 120,
                         "allOf": [
                           {
                             "pattern": "^\\S(?:.*\\S)?$"
@@ -971,7 +972,7 @@
                     "properties": {
                       "id": {
                         "type": "string",
-                        "maxLength": 30,
+                        "maxLength": 40,
                         "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
                         "description": "Same in every language"
                       },
@@ -982,7 +983,7 @@
                       "text": {
                         "type": "string",
                         "minLength": 1,
-                        "maxLength": 300,
+                        "maxLength": 200,
                         "allOf": [
                           {
                             "pattern": "^\\S(?:.*\\S)?$"
@@ -1009,7 +1010,7 @@
                     "properties": {
                       "id": {
                         "type": "string",
-                        "maxLength": 30,
+                        "maxLength": 40,
                         "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
                         "description": "Same in every language"
                       },
@@ -1035,7 +1036,7 @@
                     "properties": {
                       "id": {
                         "type": "string",
-                        "maxLength": 30,
+                        "maxLength": 40,
                         "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
                         "description": "Same in every language"
                       },
@@ -1046,7 +1047,7 @@
                       "prompt": {
                         "type": "string",
                         "minLength": 1,
-                        "maxLength": 160,
+                        "maxLength": 120,
                         "allOf": [
                           {
                             "pattern": "^\\S(?:.*\\S)?$"
@@ -1081,7 +1082,7 @@
                     "properties": {
                       "id": {
                         "type": "string",
-                        "maxLength": 30,
+                        "maxLength": 40,
                         "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
                         "description": "Same in every language"
                       },
@@ -1092,7 +1093,7 @@
                       "prompt": {
                         "type": "string",
                         "minLength": 1,
-                        "maxLength": 160,
+                        "maxLength": 120,
                         "allOf": [
                           {
                             "pattern": "^\\S(?:.*\\S)?$"
@@ -1124,7 +1125,7 @@
                     "properties": {
                       "id": {
                         "type": "string",
-                        "maxLength": 30,
+                        "maxLength": 40,
                         "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
                         "description": "Same in every language"
                       },
@@ -1135,7 +1136,7 @@
                       "prompt": {
                         "type": "string",
                         "minLength": 1,
-                        "maxLength": 160,
+                        "maxLength": 120,
                         "allOf": [
                           {
                             "pattern": "^\\S(?:.*\\S)?$"
@@ -1158,7 +1159,7 @@
                             "label": {
                               "type": "string",
                               "minLength": 1,
-                              "maxLength": 60,
+                              "maxLength": 40,
                               "allOf": [
                                 {
                                   "pattern": "^\\S(?:.*\\S)?$"
@@ -1192,14 +1193,7 @@
                                 "glyph-stick",
                                 "glyph-talk",
                                 "glyph-tent",
-                                "glyph-walk",
-                                "sticker-book",
-                                "sticker-heart",
-                                "sticker-leaf",
-                                "sticker-moon",
-                                "sticker-rainbow",
-                                "sticker-star",
-                                "sticker-sun"
+                                "glyph-walk"
                               ]
                             }
                           },
@@ -1227,7 +1221,7 @@
                     "properties": {
                       "id": {
                         "type": "string",
-                        "maxLength": 30,
+                        "maxLength": 40,
                         "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
                         "description": "Same in every language"
                       },
@@ -1238,7 +1232,7 @@
                       "prompt": {
                         "type": "string",
                         "minLength": 1,
-                        "maxLength": 160,
+                        "maxLength": 120,
                         "allOf": [
                           {
                             "pattern": "^\\S(?:.*\\S)?$"
@@ -1260,7 +1254,7 @@
                             "label": {
                               "type": "string",
                               "minLength": 1,
-                              "maxLength": 60,
+                              "maxLength": 40,
                               "allOf": [
                                 {
                                   "pattern": "^\\S(?:.*\\S)?$"
@@ -1294,14 +1288,7 @@
                                 "glyph-stick",
                                 "glyph-talk",
                                 "glyph-tent",
-                                "glyph-walk",
-                                "sticker-book",
-                                "sticker-heart",
-                                "sticker-leaf",
-                                "sticker-moon",
-                                "sticker-rainbow",
-                                "sticker-star",
-                                "sticker-sun"
+                                "glyph-walk"
                               ]
                             }
                           },
@@ -1313,8 +1300,9 @@
                       },
                       "lines": {
                         "type": "integer",
-                        "minimum": 1,
-                        "maximum": 6
+                        "minimum": 0,
+                        "maximum": 6,
+                        "description": "0 when the child only picks an option"
                       }
                     },
                     "required": [
@@ -1330,7 +1318,7 @@
                     "properties": {
                       "id": {
                         "type": "string",
-                        "maxLength": 30,
+                        "maxLength": 40,
                         "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
                         "description": "Same in every language"
                       },
@@ -1341,7 +1329,7 @@
                       "prompt": {
                         "type": "string",
                         "minLength": 1,
-                        "maxLength": 160,
+                        "maxLength": 120,
                         "allOf": [
                           {
                             "pattern": "^\\S(?:.*\\S)?$"
@@ -1404,7 +1392,7 @@
           "items": {
             "type": "string",
             "minLength": 1,
-            "maxLength": 80,
+            "maxLength": 120,
             "allOf": [
               {
                 "pattern": "^\\S(?:.*\\S)?$"
@@ -1456,7 +1444,7 @@
         "unit": {
           "type": "string",
           "minLength": 1,
-          "maxLength": 30,
+          "maxLength": 40,
           "allOf": [
             {
               "pattern": "^\\S(?:.*\\S)?$"
@@ -1505,7 +1493,7 @@
         "title": {
           "type": "string",
           "minLength": 1,
-          "maxLength": 50,
+          "maxLength": 60,
           "allOf": [
             {
               "pattern": "^\\S(?:.*\\S)?$"
@@ -1544,7 +1532,7 @@
             "title": {
               "type": "string",
               "minLength": 1,
-              "maxLength": 50,
+              "maxLength": 60,
               "allOf": [
                 {
                   "pattern": "^\\S(?:.*\\S)?$"
@@ -1592,7 +1580,7 @@
           "items": {
             "type": "string",
             "minLength": 1,
-            "maxLength": 160,
+            "maxLength": 120,
             "allOf": [
               {
                 "pattern": "^\\S(?:.*\\S)?$"
@@ -1645,7 +1633,7 @@
           "title": {
             "type": "string",
             "minLength": 1,
-            "maxLength": 50,
+            "maxLength": 60,
             "allOf": [
               {
                 "pattern": "^\\S(?:.*\\S)?$"
@@ -1661,7 +1649,7 @@
           "text": {
             "type": "string",
             "minLength": 1,
-            "maxLength": 320,
+            "maxLength": 240,
             "allOf": [
               {
                 "pattern": "^\\S(?:.*\\S)?$"

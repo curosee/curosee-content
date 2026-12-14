@@ -10,7 +10,6 @@ import { DATE_RE, HTTPS_URL_RE, KEY_RE, LOCALES } from './config.mjs';
 import { bodyHash } from './hash.mjs';
 import { FORBIDDEN_PATTERNS, SUSPICIOUS_PATTERNS, findPatterns } from './patterns.mjs';
 import { BIDI_MARKS, ICON_KEYS, LOCALE_RULES, plainLine as line } from './pocket-aids.mjs';
-import { translationSchema } from './schema.mjs';
 
 export const CLASSROOM_COLLECTION = 'classroom';
 export const CLASSROOM_GUIDELINE = 'content/guidelines/classroom.yml';
@@ -36,26 +35,31 @@ export const PARTS_BY_KIND = {
 };
 
 const key = z.string().regex(KEY_RE, 'must be ASCII kebab-case (a-z, 0-9, -)');
-const isoDate = z.string().regex(DATE_RE, 'must be a date YYYY-MM-DD');
+const isoDate = z
+  .string()
+  .regex(DATE_RE, 'must be a date YYYY-MM-DD')
+  .refine((d) => !Number.isNaN(Date.parse(`${d}T00:00:00Z`)) && new Date(`${d}T00:00:00Z`).toISOString().startsWith(d), 'must be a real date');
 const httpsUrl = z.string().regex(HTTPS_URL_RE, 'must be an https:// URL (no credentials, spaces or backslashes)').max(2048);
-const icon = z.enum(ICON_KEYS);
-const blockId = z.string().regex(KEY_RE, 'must be ASCII kebab-case (a-z, 0-9, -)').max(30).describe('Same in every language');
+/** Icons of kits and pupil options: the glyph pictograms only (the app's CLASSROOM_GLYPHS), no stickers. */
+export const CLASSROOM_GLYPHS = ICON_KEYS.filter((k) => k.startsWith('glyph-'));
+const icon = z.enum(/** @type {[string, ...string[]]} */ (CLASSROOM_GLYPHS));
+const blockId = z.string().regex(KEY_RE, 'must be ASCII kebab-case (a-z, 0-9, -)').max(40).describe('Same in every language');
 const int = (min, max) => z.number().int().min(min).max(max);
 
 // Pupil blocks -------------------------------------------------------------------------------------------------------
 
-const option = z.object({ label: line(60), icon: icon.optional() }).strict();
-const prompt = line(160);
+const option = z.object({ label: line(40), icon: icon.optional() }).strict();
+const prompt = line(120);
 
 export const pupilBlockSchema = z.discriminatedUnion('type', [
-  z.object({ id: blockId, type: z.literal('say'), text: line(300).describe('A short text or question to read') }).strict(),
+  z.object({ id: blockId, type: z.literal('say'), text: line(200).describe('A short text or question to read') }).strict(),
   z.object({ id: blockId, type: z.literal('fact'), claim: key.describe('Claim id in classroom.yml; its statement prints word for word') }).strict(),
   z.object({ id: blockId, type: z.literal('draw'), prompt, size: z.enum(['s', 'm', 'l']) }).strict(),
   z.object({ id: blockId, type: z.literal('write'), prompt, lines: int(1, 6) }).strict(),
   z
     .object({ id: blockId, type: z.literal('choose'), prompt, options: z.array(option).min(2).max(6), many: z.boolean().optional().describe('Tick several (default: one)') })
     .strict(),
-  z.object({ id: blockId, type: z.literal('goal'), prompt, options: z.array(option).max(4).optional(), lines: int(1, 6) }).strict(),
+  z.object({ id: blockId, type: z.literal('goal'), prompt, options: z.array(option).max(4).optional(), lines: int(0, 6).describe('0 when the child only picks an option') }).strict(),
   z.object({ id: blockId, type: z.literal('track'), prompt }).strict(),
 ]);
 
@@ -65,7 +69,7 @@ const pupilLevel = z.object({ title: line(50), blocks: z.array(pupilBlockSchema)
 
 const step = z
   .object({
-    minutes: int(1, 30),
+    minutes: int(1, 60),
     title: line(50),
     do: line(320),
     ask: z.array(line(120)).max(3).optional(),
@@ -81,21 +85,28 @@ const kitObject = z
   .object({
     translationKey: key,
     kind: z.enum(KINDS),
-    order: int(1, 99),
+    order: int(0, 999),
     status: z.enum(KIT_STATUSES).describe('pilot and published are both public; pilot prints "trial version"'),
-    draft: z.boolean().optional().describe('true hides the kit in this language; nothing else hides it'),
+    draft: z.boolean().optional().describe('true in the French file hides the kit in every language; in another file, that language only'),
+    draftReason: line(200).optional(),
     minutes: int(20, 60),
     updated: isoDate,
     sourceLocale: z.enum([CLASSROOM_SOURCE_LOCALE]),
-    translation: translationSchema,
+    translation: z
+      .object({
+        status: z.enum(['source', 'machine', 'reviewed']).describe('Only a person sets reviewed'),
+        sourceHash: z.string().regex(/^[0-9a-f]{16}$/).optional().describe('Hash of the French file this translation was made from (npm run classroom:hash)'),
+        reviewedBy: z.string().trim().min(1).max(120).optional(),
+      })
+      .strict(),
     icon,
     title: line(50),
     bigIdea: line(120),
     skill: line(120),
     description: line(160).min(120).describe('120 to 160 characters, for search and cards'),
-    claims: z.array(key).optional().describe('Claim ids in classroom.yml; at least one for a session'),
+    claims: z.array(key).max(12).optional().describe('Claim ids in classroom.yml; at least one for a session'),
     programme: z
-      .array(z.object({ place: line(80), text: line(300), url: httpsUrl.optional() }).strict())
+      .array(z.object({ place: line(80), text: line(240), url: httpsUrl }).strict())
       .max(6)
       .optional()
       .describe("Programme lines for this language's countries"),
@@ -104,7 +115,7 @@ const kitObject = z
         goal: line(160),
         materials: z.array(line(80)).max(6).optional(),
         parts: z.array(part).min(1).max(3),
-        levels: z.object({ a: line(240), b: line(240) }).strict().optional().describe('How to run it with ages 6 to 8 (a) and 9 to 12 (b)'),
+        levels: z.object({ a: line(240), b: line(240) }).strict().describe('How to run it with ages 6 to 8 (a) and 9 to 12 (b); for a meeting, with their parents'),
         watchFor: z.array(line(160)).min(1).max(4),
         why: z
           .array(z.object({ text: line(320), claim: key.optional() }).strict())
@@ -114,13 +125,13 @@ const kitObject = z
       .strict(),
     pupil: z.object({ a: pupilLevel, b: pupilLevel }).strict().optional().describe('a: ages 6 to 8, b: ages 9 to 12'),
     poster: z
-      .object({ headline: line(80), lines: z.array(line(80)).max(3).optional(), writeIn: int(0, 6).optional(), claim: key.optional() })
+      .object({ headline: line(80), lines: z.array(line(120)).max(3).optional(), writeIn: int(0, 6).optional(), claim: key.optional() })
       .strict()
       .optional(),
     tracker: z
       .object({
         title: line(50),
-        unit: line(30),
+        unit: line(40),
         how: line(160),
         days: int(5, 10).refine((d) => TRACKER_DAYS.includes(d), 'must be 5, 7 or 10'),
       })
@@ -129,17 +140,17 @@ const kitObject = z
       .describe('A class total only, never a row per pupil'),
     family: z
       .object({
-        title: line(50),
+        title: line(60),
         message: line(240),
         claim: key.optional(),
-        together: z.object({ title: line(50), steps: z.array(line(160)).min(2).max(4) }).strict(),
-        choices: z.array(line(160)).min(2).max(3).optional(),
+        together: z.object({ title: line(60), steps: z.array(line(160)).min(2).max(4) }).strict(),
+        choices: z.array(line(120)).min(2).max(3).optional(),
         slip: line(160).optional().describe('Return-slip sentence; never asks for hours, devices or rules'),
         related: key.optional().describe('Slug of a library printable'),
       })
       .strict(),
     show: z
-      .array(z.object({ title: line(50), text: line(320) }).strict())
+      .array(z.object({ title: line(60), text: line(240) }).strict())
       .max(8)
       .optional(),
   })
@@ -159,13 +170,8 @@ export const classroomKitSchema = kitObject
       add(['teacher', 'parts'], kit.kind === 'challenge' ? 'a challenge has 3 parts (before, each day, after)' : `${label} has 1 part`);
     }
     if (parts.length > 1) parts.forEach((p, i) => p.title || add(['teacher', 'parts', i, 'title'], 'needed when there is more than one part'));
-    if (rule.pupil) {
-      if (!kit.pupil) add(['pupil'], `${label} needs a pupil sheet (levels a and b)`);
-      if (!kit.teacher.levels) add(['teacher', 'levels'], `${label} needs level notes (a and b)`);
-    } else {
-      if (kit.pupil) add(['pupil'], `${label} has no pupil sheet`);
-      if (kit.teacher.levels) add(['teacher', 'levels'], `${label} has no level notes (there is no pupil sheet)`);
-    }
+    if (rule.pupil && !kit.pupil) add(['pupil'], `${label} needs a pupil sheet (levels a and b)`);
+    if (!rule.pupil && kit.pupil) add(['pupil'], `${label} has no pupil sheet`);
     if (rule.poster && !kit.poster) add(['poster'], `${label} needs a poster`);
     if (!rule.poster && kit.poster) add(['poster'], `${label} has no poster`);
     if (rule.tracker === true && !kit.tracker) add(['tracker'], `${label} needs a tracker`);
@@ -173,7 +179,7 @@ export const classroomKitSchema = kitObject
     if (kit.kind === 'session' && !kit.claims?.length) add(['claims'], 'a session names at least one claim');
     if (kit.kind === 'challenge') {
       if (kit.tracker && kit.tracker.days !== 10) add(['tracker', 'days'], 'a challenge tracker has 10 days (the sheet says where to stop for a one-week challenge)');
-      if (kit.family.choices?.length !== 3) add(['family', 'choices'], 'a challenge family sheet has 3 choices (the three family options)');
+      if (!kit.family.choices) add(['family', 'choices'], 'a challenge family sheet has 2 or 3 choices (the family options)');
     }
     if (kit.claims && new Set(kit.claims).size !== kit.claims.length) add(['claims'], 'a claim is listed twice');
     for (const level of /** @type {const} */ (['a', 'b'])) {
@@ -183,15 +189,16 @@ export const classroomKitSchema = kitObject
         if (seen.has(b.id)) add(['pupil', level, 'blocks'], `block id "${b.id}" is used twice`);
         seen.add(b.id);
       }
+      blocks.forEach((b, i) => b.type === 'goal' && !b.options?.length && !b.lines && add(['pupil', level, 'blocks', i, 'lines'], 'a goal needs options or lines to write my own'));
       blocks.forEach((b, i) => b.type === 'track' && !kit.tracker && add(['pupil', level, 'blocks', i], 'a track block needs a tracker (its boxes are the tracker days)'));
       if (kit.kind === 'challenge' && kit.pupil && !blocks.some((b) => b.type === 'track')) add(['pupil', level, 'blocks'], 'a challenge needs a track block in each level');
     }
   })
   .describe(
-    'content/classroom/<key>/index.<locale>.yml. Parts by kind: session = 1 teacher part, pupil, poster, family, levels, ' +
+    'content/classroom/<key>/index.<locale>.yml. Parts by kind: session = 1 teacher part, pupil, poster, family, ' +
       'at least one claim, tracker optional; challenge = 3 named parts, pupil with a track block in each level, poster, ' +
-      'tracker of 10 days, family with 3 choices, levels; meeting = 1 part, family; no pupil, poster, tracker or levels. ' +
-      'tracker.days is 5, 7 or 10. Block ids are unique in a level; a track block needs a tracker.',
+      'tracker of 10 days, family with 2 or 3 choices; meeting = 1 part, family; no pupil, poster or tracker. ' +
+      'tracker.days is 5, 7 or 10. Block ids are unique in a level; a track block needs a tracker; a goal needs options or lines.',
   );
 
 // classroom.yml ------------------------------------------------------------------------------------------------------
@@ -204,28 +211,34 @@ export const classroomClaimSchema = z
   .object({
     id: key,
     verdict: z.enum(['solid', 'careful']).describe('careful: print only the wording given here'),
-    statement: perLocale(line(160)).describe('The wording a child may read, word for word'),
+    statement: perLocale(line(200)).describe('The wording a child may read, word for word'),
     teacherNote: perLocale(line(400)),
     sources: z
       .array(
         z
           .object({
-            title: line(200),
+            title: line(240),
             url: httpsUrl,
             opened: isoDate.describe('The day the source was opened again'),
             read: z.enum(['full', 'abstract']),
           })
           .strict(),
       )
-      .min(1),
+      .min(1)
+      .max(8),
   })
   .strict();
 
 export const classroomGuidelineSchema = z
   .object({
-    claims: z.array(classroomClaimSchema).min(1),
-    safeguarding: perLocale(z.array(line(240)).min(1).max(6)).describe('The box on every teacher sheet: no phone number'),
-    avoid: perLocale(z.array(line(60)).min(1)).describe('Words refused in pupil, poster, tracker and family text (a word and any longer word it starts)'),
+    schemaVersion: z.literal(1),
+    id: z.literal('classroom'),
+    lastVerified: isoDate.optional(),
+    reviewEvery: line(40).optional(),
+    status: line(40).optional(),
+    claims: z.array(classroomClaimSchema).min(1).max(80),
+    safeguarding: perLocale(z.array(line(400)).min(1).max(4)).describe('The box on every teacher sheet, 1 to 4 paragraphs: no phone number'),
+    avoid: perLocale(z.array(line(60)).min(1).max(100)).describe('Words refused in pupil, poster, tracker and family text (a word and any longer word it starts)'),
     links: perLocaleOptional(z.array(z.object({ name: line(80), url: httpsUrl, text: line(160) }).strict()).max(12)).optional(),
   })
   .strict()
@@ -296,7 +309,7 @@ const YEAR_RANGE_RE = /^(?:19|20)\d\d\s*[-–]\s*(?:19|20)?\d\d$/;
 
 /**
  * A digit run that looks like a phone number (7 or more digits in groups, or + and 5 or more), or a number listed in
- * crisis-resources.yml (3 digits or more), or null. Years, year ranges and dates are not phone numbers.
+ * crisis-resources.yml (3 digits or more; a 3-digit one followed by a word is a count), or null. Years, year ranges and dates are not phone numbers.
  * @param {string} text @param {Set<string>} helpNumbers digits of the numbers in crisis-resources.yml
  * @returns {{ match: string, help: boolean } | null}
  */
@@ -306,7 +319,9 @@ export function findPhoneNumber(text, helpNumbers) {
     const raw = m[0];
     const digits = raw.replace(/\D/g, '');
     const original = String(text).slice(m.index, m.index + raw.length);
-    if (digits.length >= 3 && helpNumbers.has(digits)) return { match: original, help: true };
+    // A 3-digit number followed by a word is a count ("117 études"), not a number to call.
+    const count = digits.length === 3 && /^[\s\u00A0\u202F]*\p{L}/u.test(t.slice(m.index + raw.length));
+    if (digits.length >= 3 && helpNumbers.has(digits) && !count) return { match: original, help: true };
     if (ISO_DATE_RE.test(raw) || YEAR_RANGE_RE.test(raw)) continue;
     const groups = raw.replace(/^\+/, '').split(/[ .\-  ]/);
     const singles = groups.filter((g) => g.length === 1).length;
@@ -524,8 +539,9 @@ export async function checkClassroom(root) {
       if (guideline !== undefined) {
         for (const id of own) {
           if (!claims.has(id)) error(file, `claims: unknown claim "${id}" (not in ${CLASSROOM_GUIDELINE})`);
-          else if (!statementOf(id)) error(file, `claim "${id}" has no statement in ${locale} (${CLASSROOM_GUIDELINE})`);
-          else if (!claims.get(id)?.teacherNote?.[locale]) warn(file, `claim "${id}" has no teacherNote in ${locale} (${CLASSROOM_GUIDELINE})`);
+          else if (!statementOf(id) || !claims.get(id)?.teacherNote?.[locale]) {
+            error(file, `claim "${id}" has no statement and teacherNote in ${locale} (${CLASSROOM_GUIDELINE}): a claim counts in a language only with both`);
+          }
         }
         for (const [where, id] of claimRefs(kit)) {
           if (!own.has(id)) error(file, `${where}: "${id}" is not in the kit’s claims`);
@@ -561,8 +577,8 @@ export async function checkClassroom(root) {
       }
     }
 
-    // Review record
-    const published = [...byLocale.values()].some((kit) => kit.draft !== true);
+    // Review record. A draft French file hides the kit in every language; a draft translation hides only itself.
+    const published = source ? source.draft !== true : [...byLocale.values()].some((kit) => kit.draft !== true);
     if (published && !existsSync(path.join(root, CLASSROOM_REVIEWS_DIR, `${kitKey}.md`))) {
       error(dir, `no review record ${CLASSROOM_REVIEWS_DIR}/${kitKey}.md (every kit that is not a draft needs one: docs/classroom/standard.md)`);
     }
@@ -591,15 +607,23 @@ function checkLine(file, where, text, locale, helpNumbers, error) {
   else if (phone) error(file, `${where}: "${phone.match}" looks like a phone number; help lines are never typed into classroom material`);
 }
 
+/** The app's own rule for claims and the safeguarding box: 8 or more digits, with any separators, is a phone number. */
+const APP_PHONE_RE = /\p{Nd}(?:[\s.\-/()]*\p{Nd}){7,}/u;
+
 /** Text rules for classroom.yml (links are names and addresses: only phone numbers are checked there). */
 function checkGuidelineText(g, file, helpNumbers, error) {
+  const check = (where, text, locale) => {
+    checkLine(file, where, text, locale, helpNumbers, error);
+    const m = APP_PHONE_RE.exec(text);
+    if (m && !findPhoneNumber(text, helpNumbers)) error(file, `${where}: "${m[0]}" has 8 or more digits in a row, which the app refuses as a phone number`);
+  };
   for (const [i, c] of (Array.isArray(g?.claims) ? g.claims : []).entries()) {
     for (const field of ['statement', 'teacherNote']) {
-      for (const [locale, text] of Object.entries(c?.[field] ?? {})) if (typeof text === 'string') checkLine(file, `claims.${i}.${field}.${locale}`, text, locale, helpNumbers, error);
+      for (const [locale, text] of Object.entries(c?.[field] ?? {})) if (typeof text === 'string') check(`claims.${i}.${field}.${locale}`, text, locale);
     }
   }
   for (const [locale, lines] of Object.entries(g?.safeguarding ?? {})) {
-    (Array.isArray(lines) ? lines : []).forEach((text, i) => typeof text === 'string' && checkLine(file, `safeguarding.${locale}.${i}`, text, locale, helpNumbers, error));
+    (Array.isArray(lines) ? lines : []).forEach((text, i) => typeof text === 'string' && check(`safeguarding.${locale}.${i}`, text, locale));
   }
   for (const [locale, links] of Object.entries(g?.links ?? {})) {
     (Array.isArray(links) ? links : []).forEach((l, i) => {

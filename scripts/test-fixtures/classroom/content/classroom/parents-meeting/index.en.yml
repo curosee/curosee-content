@@ -8,7 +8,7 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "00b2df083e50fb51"
+  sourceHash: "3a053a199f654be8"
 icon: glyph-talk
 title: Parents’ meeting
 bigIdea: School and families talk about screens without judging and choose one thing to try.
@@ -34,6 +34,9 @@ teacher:
         - minutes: 5
           title: Questions
           do: Answer questions. For a question about one child, offer a separate meeting.
+  levels:
+    a: With parents of children aged 6 to 8, show the level a pupil sheet and the activity on the family sheet.
+    b: With parents of children aged 9 to 12, show the level b sheet and explain that the child chooses their own goal.
   watchFor:
     - A parent who shares a worry about their child. Offer a meeting and follow your school’s procedure.
 family:

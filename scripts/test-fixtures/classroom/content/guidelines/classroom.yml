@@ -1,5 +1,7 @@
 # Test fixture for scripts/lib/classroom.test.mjs. Not content: nothing under scripts/ is published.
 # The real file is content/guidelines/classroom.yml, written by the claims editor (docs/classroom/standard.md).
+schemaVersion: 1
+id: classroom
 claims:
   - id: sleep-need
     verdict: solid

@@ -82,6 +82,7 @@ const sleep = (f) => f.kits['my-sleep'];
 const challenge = (f) => f.kits['class-challenge'];
 const meeting = (f) => f.kits['parents-meeting'];
 const words = (n, word = 'mot') => Array(n).fill(word).join(' ');
+const PROGRAMME = { place: 'France · CP · Sciences et technologie (2026)', text: 'Une ligne du programme.', url: 'https://example.org/programme' };
 
 // ---------------------------------------------------------------------------------------------------------------------
 // Good fixtures and empty repositories
@@ -146,8 +147,17 @@ const failures = [
   ['five watch-for lines', (f) => (sleep(f).fr.teacher.watchFor = Array(5).fill('Une chose')), /teacher\.watchFor: .*4/],
   ['six why paragraphs', (f) => (sleep(f).fr.teacher.why = Array(6).fill({ text: 'Une raison.' })), /teacher\.why: .*5/],
   ['a why paragraph over 320 characters', (f) => (sleep(f).fr.teacher.why[0].text = 'a'.repeat(321)), /why\.0\.text: .*320/],
-  ['seven programme lines', (f) => (sleep(f).fr.programme = Array(7).fill(sleep(f).fr.programme[0])), /programme: .*6/],
-  ['a programme link that is not https', (f) => (sleep(f).fr.programme[0].url = 'http://example.org/'), /programme\.0\.url/],
+  ['seven programme lines', (f) => (sleep(f).fr.programme = Array(7).fill(PROGRAMME)), /programme: .*6/],
+  ['a programme link that is not https', (f) => (sleep(f).fr.programme = [{ ...PROGRAMME, url: 'http://example.org/' }]), /programme\.0\.url/],
+  ['a programme line without a link', (f) => (sleep(f).fr.programme = [{ place: PROGRAMME.place, text: PROGRAMME.text }]), /programme\.0\.url/],
+  ['a programme quote over 240 characters', (f) => (sleep(f).fr.programme = [{ ...PROGRAMME, text: 'a'.repeat(241) }]), /programme\.0\.text: .*240/],
+  ['thirteen claims', (f) => (sleep(f).fr.claims = Array.from({ length: 13 }, (_, i) => `claim-${i}`)), /claims: .*12/],
+  ['a sticker as an icon (glyphs only)', (f) => (sleep(f).fr.icon = 'sticker-moon'), /index\.fr\.yml: icon/],
+  ['a say block over 200 characters', (f) => (sleep(f).fr.pupil.a.blocks[0].text = 'a'.repeat(201)), /blocks\.0\.text: .*200/],
+  ['a prompt over 120 characters', (f) => (sleep(f).fr.pupil.a.blocks[4].prompt = 'a'.repeat(121)), /blocks\.4\.prompt: .*120/],
+  ['an option label over 40 characters', (f) => (sleep(f).fr.pupil.a.blocks[2].options[0].label = 'a'.repeat(41)), /options\.0\.label: .*40/],
+  ['a goal with neither options nor lines', (f) => Object.assign(sleep(f).fr.pupil.b.blocks[4], { options: [], lines: 0 }), /blocks\.4\.lines: a goal needs options or lines/],
+  ['a draftReason over 200 characters', (f) => (sleep(f).fr.draftReason = 'a'.repeat(201)), /draftReason: .*200/],
   ['one pupil block', (f) => sleep(f).fr.pupil.a.blocks.splice(1), /pupil\.a\.blocks: .*2/],
   ['seven pupil blocks', (f) => sleep(f).fr.pupil.b.blocks.push({ id: 'more', type: 'say', text: 'Encore.' }), /pupil\.b\.blocks: .*6/],
   ['a write block with seven lines', (f) => (sleep(f).fr.pupil.b.blocks[3].lines = 7), /blocks\.3\.lines: .*6/],
@@ -176,20 +186,19 @@ const failures = [
   ['a session without a pupil sheet', (f) => delete sleep(f).fr.pupil, /pupil: a session needs a pupil sheet/],
   ['a session without a family sheet', (f) => delete sleep(f).fr.family, /family: /],
   ['a session without claims', (f) => (sleep(f).fr.claims = []), /claims: a session names at least one claim/],
-  ['a session without level notes', (f) => delete sleep(f).fr.teacher.levels, /teacher\.levels: a session needs/],
+  ['a session without level notes', (f) => delete sleep(f).fr.teacher.levels, /index\.fr\.yml: teacher\.levels: /],
   ['a track block without a tracker', (f) => delete sleep(f).fr.tracker, /pupil\.b\.blocks\.5: a track block needs a tracker/],
   ['a meeting with a pupil sheet', (f) => (meeting(f).fr.pupil = sleep(f).fr.pupil), /pupil: a meeting has no pupil sheet/],
   ['a meeting with a poster', (f) => (meeting(f).fr.poster = sleep(f).fr.poster), /poster: a meeting has no poster/],
   ['a meeting with a tracker', (f) => (meeting(f).fr.tracker = sleep(f).fr.tracker), /tracker: a meeting has no tracker/],
-  ['a meeting with level notes', (f) => (meeting(f).fr.teacher.levels = sleep(f).fr.teacher.levels), /teacher\.levels: a meeting has no/],
+  ['a meeting without level notes (the app needs them for every kind)', (f) => delete meeting(f).fr.teacher.levels, /parents-meeting\/index\.fr\.yml: teacher\.levels: /],
   ['a meeting with two parts', (f) => meeting(f).fr.teacher.parts.push(meeting(f).fr.teacher.parts[0]), /teacher\.parts: a meeting has 1 part/],
   ['a challenge with one part', (f) => challenge(f).fr.teacher.parts.splice(1), /teacher\.parts: a challenge has 3 parts/],
   ['a challenge part without a title', (f) => delete challenge(f).fr.teacher.parts[1].title, /teacher\.parts\.1\.title: needed when there is more than one part/],
   ['a challenge without a tracker', (f) => delete challenge(f).fr.tracker, /tracker: a challenge needs a tracker/],
   ['a challenge tracker of seven days', (f) => (challenge(f).fr.tracker.days = 7), /tracker\.days: a challenge tracker has 10 days/],
   ['a challenge level without a track block', (f) => challenge(f).fr.pupil.a.blocks.splice(1, 1, { id: 'say', type: 'say', text: 'Bravo.' }), /pupil\.a\.blocks: a challenge needs a track block/],
-  ['a challenge family sheet without choices', (f) => delete challenge(f).fr.family.choices, /family\.choices: a challenge family sheet has 3 choices/],
-  ['a challenge family sheet with two choices', (f) => challenge(f).fr.family.choices.pop(), /family\.choices: a challenge family sheet has 3 choices/],
+  ['a challenge family sheet without choices', (f) => delete challenge(f).fr.family.choices, /family\.choices: a challenge family sheet has 2 or 3 choices/],
 
   // Languages
   ['a kit without a French file', (f) => delete sleep(f).fr, /my-sleep: index\.fr\.yml is missing/],
@@ -210,7 +219,13 @@ const failures = [
 
   // Word budgets
   ['a level a sheet over 70 words', (f) => (sleep(f).fr.pupil.a.blocks[0].text = `${words(30)}.`), /pupil\.a: \d+ words, at most 70/],
-  ['a level b sheet over 200 words', (f) => (sleep(f).fr.pupil.b.blocks[0].text = `${words(60)}.`) && (sleep(f).fr.pupil.b.blocks[3].prompt = `${words(30)}.`) && (sleep(f).fr.pupil.b.blocks[4].prompt = `${words(30)}.`) && (sleep(f).fr.pupil.b.blocks[5].prompt = `${words(30)}.`) && (sleep(f).fr.pupil.b.title = words(10)), /pupil\.b: \d+ words, at most 200/],
+  ['a level b sheet over 200 words', (f) => {
+    const b = sleep(f).fr.pupil.b;
+    b.title = words(10);
+    b.blocks[0].text = `${words(49)}.`;
+    for (const i of [3, 4, 5]) b.blocks[i].prompt = `${words(29)}.`;
+    b.blocks[4].options = Array(4).fill({ label: words(10) });
+  }, /pupil\.b: \d+ words, at most 200/],
   ['a fact that pushes a sheet over its budget (the statement counts)', (f) => (f.guideline.claims[0].statement.fr = `${words(38, 'il')}.`), /index\.fr\.yml: pupil\.a: \d+ words, at most 70/],
   ['session steps over 330 words', (f) => sleep(f).fr.teacher.parts[0].steps.forEach((s) => (s.do = `${words(60, 'le')}.`)), /teacher\.parts: the steps of a session have \d+ words, at most 330 \(one page\)/],
 
@@ -220,7 +235,8 @@ const failures = [
   ['a poster claim not in the kit claims', (f) => (sleep(f).fr.poster.claim = 'move-every-day'), /poster\.claim: "move-every-day" is not in the kit’s claims/],
   ['a family claim not in the kit claims', (f) => (sleep(f).fr.family.claim = 'move-every-day'), /family\.claim: "move-every-day" is not in the kit’s claims/],
   ['a why claim not in the kit claims', (f) => (sleep(f).fr.teacher.why[0].claim = 'move-every-day'), /teacher\.why\.0\.claim: "move-every-day" is not in the kit’s claims/],
-  ['a claim with no statement in the kit language', (f) => delete f.guideline.claims[0].statement.en, /index\.en\.yml: claim "sleep-need" has no statement in en/],
+  ['a claim with no statement in the kit language', (f) => delete f.guideline.claims[0].statement.en, /index\.en\.yml: claim "sleep-need" has no statement and teacherNote in en/],
+  ['a claim with no teacherNote in the kit language', (f) => delete f.guideline.claims[0].teacherNote.en, /index\.en\.yml: claim "sleep-need" has no statement and teacherNote in en/],
   ['kits but no classroom.yml', (f) => (f.guideline = null), /content\/guidelines\/classroom\.yml is missing/],
 
   // Figures, words to avoid, phone numbers, gaps
@@ -254,6 +270,10 @@ const failures = [
   ['a claim without a French statement', (f) => delete f.guideline.claims[2].statement.fr, /claims\.2\.statement\.fr/],
   ['two claims with the same id', (f) => (f.guideline.claims[1].id = 'sleep-need'), /classroom\.yml: claim id "sleep-need" is used twice/],
   ['an unknown key in classroom.yml', (f) => (f.guideline.prizes = []), /classroom\.yml: \(root\): Unrecognized key/],
+  ['classroom.yml without schemaVersion and id', (f) => (delete f.guideline.schemaVersion, delete f.guideline.id), /classroom\.yml: schemaVersion: [\s\S]*classroom\.yml: id: /],
+  ['five safeguarding paragraphs', (f) => (f.guideline.safeguarding.fr = Array(5).fill('Écoutez.')), /safeguarding\.fr: .*4/],
+  ['nine sources for a claim', (f) => (f.guideline.claims[0].sources = Array(9).fill(f.guideline.claims[0].sources[0])), /claims\.0\.sources: .*8/],
+  ['a year range in a teacher note (the app refuses 8 digits in a row as a phone number)', (f) => (f.guideline.claims[0].teacherNote.en = 'The 2026-2027 programme says so.'), /claims\.0\.teacherNote\.en: .*8 or more digits/],
   ['no safeguarding box in a kit language', (f) => delete f.guideline.safeguarding.en, /index\.en\.yml: classroom\.yml has no safeguarding box in en/],
   ['no avoid list in a kit language', (f) => delete f.guideline.avoid.en, /index\.en\.yml: classroom\.yml has no avoid list in en/],
 
@@ -304,6 +324,27 @@ test('a draft kit needs no review record, and other languages need not exist', a
     delete f.reviews['my-sleep'];
   });
   assert.deepEqual(errors, []);
+});
+
+test('a challenge family sheet may have 2 choices', async () => {
+  const { errors } = await issuesFor((f) => both(f, 'class-challenge', (k) => k.family.choices.pop()));
+  assert.deepEqual(errors, []);
+});
+
+test('a French draft hides the kit in every language: no review record needed', async () => {
+  const { errors } = await issuesFor((f) => {
+    sleep(f).fr.draft = true;
+    delete f.reviews['my-sleep'];
+  });
+  assert.deepEqual(errors, []);
+});
+
+test('a draft translation alone does not hide the kit: the record is still needed', async () => {
+  const { errors } = await issuesFor((f) => {
+    sleep(f).en.draft = true;
+    delete f.reviews['my-sleep'];
+  });
+  assert.match(errors.join('\n'), /my-sleep: no review record/);
 });
 
 test('a kit in French only is fine: kits are exempt from missing-locales.yml', async () => {
@@ -370,6 +411,9 @@ test('phone numbers are found, years and small numbers are not', () => {
   for (const text of ['2026-2027', 'le 2026-12-14', '9 à 12', 'Jour 10', 'CP, CE1, CM2', '1, 2, 3']) assert.equal(findPhoneNumber(text, new Set()), null, text);
   assert.ok(findPhoneNumber('Appelez le 119.', new Set(['119'])));
   assert.equal(findPhoneNumber('Le jour 119 du projet', new Set(['3018'])), null);
+  assert.equal(findPhoneNumber('117 études suivies dans le temps', new Set(['117'])), null);
+  assert.ok(findPhoneNumber('Appelez le 117 (police).', new Set(['117'])));
+  assert.ok(findPhoneNumber('Appelez le 3018 pour signaler.', new Set(['3018'])));
 });
 
 test('gaps to fill in are found', () => {
@@ -401,4 +445,10 @@ test('content:check reports classroom errors and fails', async () => {
   assert.equal(res.status, 1);
   assert.match(res.stdout, /content\/classroom\/my-sleep\/index\.fr\.yml\n\s+✖ error\s+title: /);
   assert.match(res.stdout, /classroom\s*│\s*3/);
+});
+
+test('the example kit in docs/classroom/format.md is the session fixture, word for word', () => {
+  const doc = readFileSync(fileURLToPath(new URL('../../docs/classroom/format.md', import.meta.url)), 'utf8');
+  const example = /## Example: a session in French[\s\S]*?```yaml\n([\s\S]*?)```/.exec(doc)?.[1];
+  assert.equal(example, readFileSync(path.join(KIT_DIR, 'my-sleep', 'index.fr.yml'), 'utf8'));
 });

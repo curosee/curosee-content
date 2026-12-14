@@ -14,9 +14,6 @@ bigIdea: Le sommeil m’aide à être en forme, et je peux choisir une habitude 
 skill: Repérer ce qui aide à s’endormir et choisir une habitude du soir à essayer.
 description: Une séance de 40 minutes pour le CP au CM2 sur le sommeil, avec une fiche élève à deux niveaux, une affiche, un suivi de classe et une fiche famille.
 claims: [sleep-need, screens-in-bedroom]
-programme:
-  - place: France · CP · Sciences et technologie (2026)
-    text: Identifier quelques règles d’hygiène de vie au quotidien… (sommeil, … activité physique régulière, … limitation des temps d’écran)
 teacher:
   goal: Chaque élève repère ce qui l’aide à s’endormir et choisit une habitude du soir à essayer pendant cinq jours.
   materials:
@@ -85,8 +82,8 @@ pupil:
         prompt: Entoure ce qui t’aide à dormir.
         options:
           - { label: Une histoire, icon: glyph-book }
-          - { label: Un câlin, icon: sticker-heart }
-          - { label: Le noir et le calme, icon: sticker-moon }
+          - { label: Un câlin }
+          - { label: Le noir et le calme, icon: glyph-sleep }
         many: true
       - id: my-goal
         type: goal

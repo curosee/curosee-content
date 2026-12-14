@@ -33,6 +33,9 @@ teacher:
         - minutes: 5
           title: Questions
           do: Répondez aux questions. Pour une question sur un enfant en particulier, proposez un rendez-vous à part.
+  levels:
+    a: Avec des parents d’enfants de 6 à 8 ans, montrez la fiche élève de niveau a et l’activité de la fiche famille.
+    b: Avec des parents d’enfants de 9 à 12 ans, montrez la fiche de niveau b et expliquez que l’enfant choisit son objectif.
   watchFor:
     - Un parent qui confie une inquiétude pour son enfant. Proposez un rendez-vous et suivez la procédure de l’école.
 family:
