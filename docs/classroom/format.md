@@ -303,17 +303,25 @@ links:                              # optional: good material by others, on the 
 - A claim id that is not in `classroom.yml`, or has no statement and teacher note in the kit's language; a `fact`,
   `read`, `poster.claim`, `family.claim`, `show[].claim` or `why` claim that is not in the kit's `claims`.
 - Anywhere in a kit or in `classroom.yml`: an invisible format character (zero-width space, soft hyphen, word joiner,
-  byte order mark, direction marks and controls). A zero-width non-joiner is allowed in Persian only.
+  byte order mark, direction marks and controls) or a blank-looking letter (Hangul fillers, blank Braille). A zero-width
+  non-joiner is allowed in Persian only. Also a word that mixes Latin letters with Cyrillic or Greek ones.
 - In text children or families read (title, big idea, board lines, pupil sheets, poster, tracker, family sheet, pages
   to show):
   - a number followed by an hour or minute word, in any of the five languages, in digits (Latin, Arabic-Indic,
-    Persian or full-width) or in words: "10 heures", "two hours", "dix-sept heures", "un quart d'heure", "۹ ساعت",
-    "دو ساعته", "ثلاث ساعات", "ساعتين", "20h30";
-  - a question that asks for hours, minutes or a clock time: "Combien d'heures…", "How many hours…", "What time…",
-    "¿Cuántas horas…", "كم ساعة", "چند ساعت". The teacher's `ask` lines are checked for this too;
+    Persian or full-width) or in words, with spaces or hyphens and at most one word between: "10 heures", "two hours",
+    "two-hour", "deux bonnes heures", "dix-sept heures", "un quart d'heure", "۹ ساعت", "۲ تا ساعت", "دو ساعته",
+    "ثلاث ساعات", "ساعتين", "20h30";
+  - a question that asks for hours or a clock time: "Combien d'heures…", "How many hours…", "What time…",
+    "¿Cuántas horas…", "كم ساعة", "چند ساعت"; and a question that asks for an amount of time or minutes ("How long…",
+    "Combien de temps…", "How much screen time…") when the same sentence is about screens, devices, sleep or bedtime.
+    "How long can you stand like a tree?" passes. The teacher's `ask` lines are checked for this too;
   - a word from `avoid`;
   - any number from `content/guidelines/crisis-resources.yml`, and any run of 7 digits or more, whatever separates them
-    (spaces, dots, dashes, slashes, commas).
+    (spaces, dots, dashes, slashes, commas);
+  - a number of 2 to 6 digits within two words after a call word ("Appelle le 15 tout de suite", "call 911",
+    "téléphone au 17", "اتصل بالرقم ١٥") or before a Persian dial phrase ("زنگ بزن", "را بگیر").
+  - Single digits in a row are a count, not a number ("Jouez à 1, 2, 3, soleil"), unless there are 7 or more or a
+    call word comes with them.
 - Anywhere else: a digit run that looks like a phone number; a number from `crisis-resources.yml` (in teacher text a
   3-digit one followed by a word, as in "117 études", is a count, unless "le", "au", "call" or another call word comes
   before it); a number after a call word ("appelez", "call", "llama", "اتصل", "تماس") or before a Persian dial phrase

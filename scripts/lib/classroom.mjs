@@ -288,15 +288,22 @@ const FORMAT_NAMES = {
   '200F': 'right-to-left mark',
   '2060': 'word joiner',
   FEFF: 'byte order mark',
+  '115F': 'Hangul filler',
+  '1160': 'Hangul filler',
+  '3164': 'Hangul filler',
+  FFA0: 'Hangul filler',
+  '2800': 'blank Braille pattern',
 };
+/** Format characters (Cf) and letters or symbols that print as a blank. */
+const INVISIBLE_RE = /[\p{Cf}\u115F\u1160\u3164\uFFA0\u2800]/gu;
 
 /**
  * The first invisible format character (Unicode category Cf: zero-width space, soft hyphen, word joiner, byte order
- * mark, direction controls…), or null. ZWNJ is part of Persian spelling, so it is allowed in `fa` only.
+ * mark, direction controls…) or blank-looking letter (Hangul fillers, blank Braille), or null. ZWNJ is part of Persian spelling, so it is allowed in `fa` only.
  * @returns {string | null} "U+200B (zero-width space)"
  */
 export function findFormatChar(text, locale) {
-  for (const [c] of String(text ?? '').matchAll(/\p{Cf}/gu)) {
+  for (const [c] of String(text ?? '').matchAll(INVISIBLE_RE)) {
     if (c === '‌' && locale === 'fa') continue;
     const code = /** @type {number} */ (c.codePointAt(0)).toString(16).toUpperCase().padStart(4, '0');
     return `U+${code} (${FORMAT_NAMES[/** @type {keyof typeof FORMAT_NAMES} */ (code)] ?? 'invisible format or direction control'})`;
@@ -307,8 +314,19 @@ export function findFormatChar(text, locale) {
 /** The text with every format character removed, and with each read as a space (ZWNJ included): a match in either counts. */
 const variants = (text) => {
   const t = String(text ?? '');
-  return [...new Set([t.replace(/\p{Cf}/gu, ''), t.replace(/\p{Cf}/gu, ' ')])];
+  return [...new Set([t.replace(INVISIBLE_RE, ''), t.replace(INVISIBLE_RE, ' ')])];
 };
+
+/**
+ * The first word that mixes Latin letters with Cyrillic or Greek ones ("аddiction" with a Cyrillic а), or null.
+ * Such a word looks normal and hides from every word check.
+ */
+export function findMixedScript(text) {
+  for (const [word] of String(text ?? '').matchAll(/[\p{L}\p{M}]+/gu)) {
+    if (/\p{Script=Latin}/u.test(word) && /[\p{Script=Cyrillic}\p{Script=Greek}]/u.test(word)) return word;
+  }
+  return null;
+}
 
 /**
  * Letters as the checks compare them: NFKC (full-width digits, ligatures, no-break spaces), Latin digits, no tatweel,
@@ -328,7 +346,10 @@ const escapeRe = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 /** Words as one regex alternation, folded, longest first. */
 const alternation = (list) => [...new Set(list.map(fold))].sort((a, b) => b.length - a.length).map(escapeRe).join('|');
 
-const SPACE = '[\\s\\u00A0\\u202F\\u200C-]';
+/** Between a number and its unit: spaces, ZWNJ and every hyphen or dash (two-hour, 2‑h). */
+const SPACE = '[\\s\\u00A0\\u202F\\u200C\\u2010-\\u2015-]';
+/** At most one word between a number and its unit: "deux bonnes heures", "two whole hours", "۲ تا ساعت". */
+const ONE_WORD = `(?:${SPACE}+\\p{L}+)?`;
 const NOT_LETTER_BEFORE = '(?<![\\p{L}\\p{N}])';
 /** After an hour or minute word: no letter (a digit may follow, as in 20h30). */
 const NOT_LETTER_AFTER = '(?!\\p{L})';
@@ -356,16 +377,20 @@ const AR_PREFIX = foldLetters('(?:[وف]?(?:[بلك]|ال|لل|[بك]ال)?)');
 /** "une minute", "a minute", "una minuta": the article alone counts only before an hour word. */
 const ARTICLE_ONLY = /^(?:an|une|una)$/;
 const TIME_FIGURE_RES = [
-  new RegExp(`${NOT_LETTER_BEFORE}\\d+(?:[.,]\\d+)?${SPACE}*(?:${TIME_UNITS})${NOT_LETTER_AFTER}`, 'u'),
-  new RegExp(`${NOT_LETTER_BEFORE}(?:${NUMBER_WORDS})${SPACE}+(?:${TIME_UNITS})${NOT_LETTER_AFTER}`, 'gu'),
-  new RegExp(`${NOT_LETTER_BEFORE}${AR_PREFIX}(?:${AR_NUMBER_WORDS})${SPACE}+(?:${TIME_UNITS})${NOT_LETTER_AFTER}`, 'u'),
+  new RegExp(`${NOT_LETTER_BEFORE}\\d+(?:[.,]\\d+)?${ONE_WORD}${SPACE}*(?:${TIME_UNITS})${NOT_LETTER_AFTER}`, 'gu'),
+  new RegExp(`${NOT_LETTER_BEFORE}(?:${NUMBER_WORDS})${ONE_WORD}${SPACE}+(?:${TIME_UNITS})${NOT_LETTER_AFTER}`, 'gu'),
+  new RegExp(`${NOT_LETTER_BEFORE}${AR_PREFIX}(?:${AR_NUMBER_WORDS})${ONE_WORD}${SPACE}+(?:${TIME_UNITS})${NOT_LETTER_AFTER}`, 'gu'),
   // Arabic: a dual is a number by itself; "one hour" puts the number after the noun.
-  new RegExp(`${NOT_LETTER_BEFORE}${AR_PREFIX}(?:${alternation(['ساعتين', 'ساعتان', 'دقيقتين', 'دقيقتان'])}|(?:${alternation(['ساعة', 'دقيقة'])})\\s+${fold('واحدة')})${NOT_LETTER_AFTER}`, 'u'),
+  new RegExp(`${NOT_LETTER_BEFORE}${AR_PREFIX}(?:${alternation(['ساعتين', 'ساعتان', 'دقيقتين', 'دقيقتان'])}|(?:${alternation(['ساعة', 'دقيقة'])})\\s+${fold('واحدة')})${NOT_LETTER_AFTER}`, 'gu'),
   // Quarters: un quart d'heure, un cuarto de hora, a quarter of an hour.
-  new RegExp(`${NOT_LETTER_BEFORE}(?:quarts?\\s+d['’ʼ]\\s*heures?|cuartos?\\s+de\\s+hora|quarter(?:\\s+of\\s+an|\\s+an|\\s*-)?\\s*hours?)${NOT_LETTER_AFTER}`, 'u'),
+  new RegExp(`${NOT_LETTER_BEFORE}(?:quarts?\\s+d['’ʼ]\\s*heures?|cuartos?\\s+de\\s+hora|quarter(?:\\s+of\\s+an|\\s+an|\\s*-)?\\s*hours?)${NOT_LETTER_AFTER}`, 'gu'),
 ];
-/** Persian "یک ساعت" is also "a clock": "یک ساعت بکش" (draw a clock) is not a duration. */
-const FA_CLOCK = new RegExp(`^\\s+(?:${alternation(['بکش', 'بکشید', 'بساز', 'بسازید', 'نقاشی', 'رسم'])})${NOT_LETTER_AFTER}`, 'u');
+/**
+ * Persian "یک ساعت" is also "a clock": "یک ساعت روی دیوار بکش" (draw a clock on the wall) is not a duration. A verb that
+ * draws or makes, within the next four words of the same clause, marks the clock; "یک ساعت بازی کن" stays a duration.
+ */
+const FA_CLOCK_VERBS = new Set(['بکش', 'بکشید', 'بکشیم', 'بساز', 'بسازید', 'بسازیم'].map(fold));
+const faClock = (rest) => tokens(rest.split(/[.،,!?؟;:]/)[0]).slice(0, 4).some((w) => FA_CLOCK_VERBS.has(w));
 
 /**
  * A number followed by an hour or minute word ("9 heures", "two hours", "۹ ساعت", "20h30", "ساعتين"), or null.
@@ -377,11 +402,13 @@ export function findTimeFigure(text) {
     const t = fold(v);
     for (const re of TIME_FIGURE_RES) {
       re.lastIndex = 0;
-      for (let m = re.exec(t); m; m = re.global ? re.exec(t) : null) {
-        const [first, ...rest] = m[0].split(/[\s-]+/);
-        const unit = rest.join(' ');
-        if (re.global && ARTICLE_ONLY.test(first) && !/^(?:hour|heure|hora)$/.test(unit)) continue;
-        if (re.global && first === 'یک' && unit === 'ساعت' && FA_CLOCK.test(t.slice(m.index + m[0].length))) continue;
+      for (let m = re.exec(t); m; m = re.exec(t)) {
+        const words = m[0].split(/[\s\u200C\u2010-\u2015-]+/);
+        const [first] = words;
+        const unit = /** @type {string} */ (words.at(-1));
+        if (ARTICLE_ONLY.test(first) && !/^(?:hour|heure|hora)$/.test(unit)) continue;
+        if (words.length > 2 && /^\d/.test(first) && unit === 'h') continue; // "2 fois h" is not 2 hours
+        if (first === 'یک' && unit === 'ساعت' && faClock(t.slice(m.index + m[0].length))) continue;
         return m[0];
       }
     }
@@ -389,34 +416,66 @@ export function findTimeFigure(text) {
   return null;
 }
 
-/** Questions that ask for an amount of hours or minutes, or a clock time. */
+/** Questions that ask for hours or a clock time: always refused. */
 const HOURS_QUESTION_RE = new RegExp(
   `${NOT_LETTER_BEFORE}(?:${[
-    'how\\s+(?:many|much)\\s+(?:hours?|minutes?|mins?|time)',
-    'how\\s+long',
+    'how\\s+many\\s+hours?',
     'what\\s+time',
-    "combien\\s+(?:d['’ʼ]\\s*|de\\s+)(?:heures?|minutes?|temps)",
+    "combien\\s+(?:d['’ʼ]\\s*|de\\s+)heures?",
     'quelle\\s+heure',
-    'cuant[oa]s?\\s+(?:horas?|minutos?|tiempo)',
+    'cuant[oa]s?\\s+horas?',
     'que\\s+hora',
-    foldLetters('كم\\s+(?:من\\s+)?(?:ال)?(?:ساعة|ساعات|دقيقة|دقائق|وقت)'),
+    foldLetters('كم\\s+(?:من\\s+)?(?:ال)?(?:ساعة|ساعات)'),
     foldLetters('(?:أي|اي)\\s+ساعة'),
-    foldLetters('چند\\s+(?:تا\\s+)?(?:ساعت|دقیقه)'),
-    foldLetters('چقدر\\s+(?:وقت|زمان)'),
+    foldLetters('چند\\s+(?:تا\\s+)?ساعت'),
     foldLetters('ساعت\\s+چند'),
     foldLetters('چه\\s+ساعتی'),
   ].join('|')})${NOT_LETTER_AFTER}`,
   'u',
 );
+/** Questions that ask for an amount of time or minutes: refused when the same sentence is about screens, devices or sleep. */
+const AMOUNT_QUESTION_RE = new RegExp(
+  `${NOT_LETTER_BEFORE}(?:${[
+    'how\\s+(?:many|much)\\s+(?:\\p{L}+\\s+)?(?:minutes?|mins?|time)',
+    'how\\s+long',
+    "combien\\s+(?:d['’ʼ]\\s*|de\\s+)(?:minutes?|temps)",
+    'cuant[oa]s?\\s+(?:minutos?|tiempo)',
+    foldLetters('كم\\s+(?:من\\s+)?(?:ال)?(?:دقيقة|دقائق|وقت)'),
+    foldLetters('چند\\s+(?:تا\\s+)?دقیقه'),
+    foldLetters('چقدر\\s+(?:وقت|زمان)'),
+    foldLetters('چه\\s+مدت'),
+  ].join('|')})${NOT_LETTER_AFTER}`,
+  'u',
+);
+/** Words about screens, devices, sleep or bedtime, per language (* = and longer words); Arabic-script stems match inside a word. */
+const SCREEN_OR_SLEEP = [
+  // en
+  'screen*', 'phone*', 'smartphone*', 'tablet*', 'tv', 'tvs', 'television*', 'computer*', 'console*', 'device*', 'video*', 'internet', 'online', 'sleep*', 'slept', 'bed', 'beds', 'bedtime*', 'bedroom*',
+  // fr
+  'écran*', 'téléphone*', 'portable*', 'tablette*', 'télé', 'télés', 'télévision*', 'ordinateur*', 'vidéo*', 'dormir', 'dors', 'dort', 'dorment', 'dormez', 'sommeil*', 'couche', 'couches', 'coucher', 'couchez', 'lit', 'lits',
+  // es
+  'pantalla*', 'móvil*', 'celular*', 'teléfono*', 'tableta*', 'tele', 'televisión*', 'ordenador*', 'computadora*', 'consola*', 'videojuego*', 'dorm*', 'duerm*', 'sueño*', 'cama*', 'acuest*',
+  // ar
+  'شاش', 'هاتف', 'جوال', 'تلفاز', 'تلفزيون', 'لوحي', 'حاسوب', 'كمبيوتر', 'فيديو', 'نوم', 'تنام', 'ينام', 'سرير',
+  // fa
+  'صفحه', 'گوشی', 'موبایل', 'تلفن', 'تبلت', 'تلویزیون', 'کامپیوتر', 'رایانه', 'خواب', 'تخت',
+].map((w) => [fold(w.replace(/\*$/, '')), w.endsWith('*')]);
+const aboutScreensOrSleep = (sentence) =>
+  tokens(sentence).some((t) => SCREEN_OR_SLEEP.some(([w, star]) => (/\p{Script=Arabic}/u.test(w) ? t.includes(w) : star ? t.startsWith(w) : t === w)));
 
 /**
- * A question that asks a child or a family for hours, minutes or a clock time ("Combien d’heures…", "How many
- * hours…", "What time…"), or null. Kits never ask for hours.
+ * A question that asks a child or a family for hours or a clock time ("Combien d’heures…", "How many hours…",
+ * "What time…"), or for an amount of time in a sentence about screens, devices or sleep ("How much screen time…",
+ * "Combien de temps passes-tu sur les écrans ?"), or null. "How long can you stand like a tree?" passes.
  */
 export function findHoursQuestion(text) {
   for (const v of variants(text)) {
-    const m = HOURS_QUESTION_RE.exec(fold(v));
-    if (m) return m[0];
+    for (const sentence of fold(v).split(/[.!?؟;…\n]+/)) {
+      const hours = HOURS_QUESTION_RE.exec(sentence);
+      if (hours) return hours[0];
+      const amount = AMOUNT_QUESTION_RE.exec(sentence);
+      if (amount && aboutScreensOrSleep(sentence)) return amount[0];
+    }
   }
   return null;
 }
@@ -430,9 +489,11 @@ const NUMBER_RE = /(?<!\d)\+?\d+(?:[\s.\-/()‐-―−]{1,2}\d+)*(?!\d)/g;
 const CHILD_NUMBER_RE = /(?<!\d)\+?\d+(?:[\s.,\-/()‐-―−]{1,3}\d+)*(?!\d)/g;
 /** Words that link a call word to its number: le, au, the, ال, به… */
 const CALL_LINKS = alternation(['le', 'la', 'au', 'el', 'al', 'the', 'to', 'on', 'number', 'numéro', 'número', 'ال', 'به', 'با', 'ب', 'بال', 'على', 'رقم', 'الرقم', 'بالرقم', 'شماره']);
-const CALL_VERBS = `appel\\p{L}*|compos\\p{L}*|call\\p{L}*|dial\\p{L}*|phone|llam\\p{L}*|marca|marque|marcar|${foldLetters('اتصل')}\\p{L}*|${alternation(['تماس', 'زنگ'])}`;
+const CALL_VERBS = `appel\\p{L}*|compos\\p{L}*|telephon\\p{L}*|call\\p{L}*|dial\\p{L}*|phone|llam\\p{L}*|marca|marque|marcar|${foldLetters('اتصل')}\\p{L}*|${alternation(['تماس', 'زنگ'])}`;
 /** A call word just before the number: "appelez le", "call", "llama al", "اتصل بالرقم", "تماس با". */
 const CALL_BEFORE_RE = new RegExp(`(?<!\\p{L})(?:${CALL_VERBS})(?:[\\s:]*(?:${CALL_LINKS}))*[\\s:]*$`, 'u');
+/** In child text: a call word, then at most two words, then the number ("Appelle vite le 15", "زنگ بزن به ۱۱۵"). */
+const CALL_NEAR_RE = new RegExp(`(?<!\\p{L})(?:${CALL_VERBS})(?:[\\s:,]+[\\p{L}\\p{M}'’]+){0,2}[\\s:]*$`, 'u');
 /** A link word just before the number ("le 119", "au 3018"): a help number there is never a count. */
 const LINK_BEFORE_RE = new RegExp(`(?<!\\p{L})(?:${CALL_LINKS})[\\s:]*$`, 'u');
 /** A dial phrase after the number (Persian "۱۲۳ را بگیر"). */
@@ -459,6 +520,14 @@ export function findPhoneNumber(text, helpNumbers, { child = false } = {}) {
       const wordAfter = /^\s*\p{L}/u.test(after);
       const callBefore = CALL_BEFORE_RE.test(before);
       const called = callBefore || CALL_AFTER_RE.test(after);
+      // Child text: a call word within two words before a number of 2 to 6 digits ("Appelle le 15 tout de suite").
+      if (child && digits.length >= 2 && digits.length <= 6 && (CALL_NEAR_RE.test(before) || CALL_AFTER_RE.test(after))) return { match: raw, help: helpNumbers.has(digits) };
+      // Single digits in a row ("1, 2, 3, soleil") are a count, unless there are 7 or more or a call word is near.
+      const groups = raw.replace(/^\+/, '').split(/\D+/);
+      if (groups.length > 1 && groups.every((g) => g.length === 1) && !called) {
+        if (digits.length >= 7) return { match: raw, help: false };
+        continue;
+      }
       if (helpNumbers.has(digits)) {
         if (digits.length >= 3) {
           const count = !child && digits.length === 3 && wordAfter && !called && !LINK_BEFORE_RE.test(before);
@@ -797,6 +866,8 @@ export async function checkClassroom(root) {
       eachString(kit, '', (where, text) => {
         const invisible = findFormatChar(text, locale);
         if (invisible) error(file, `${where}: invisible character ${invisible}; delete it`);
+        const mixed = findMixedScript(text);
+        if (mixed) error(file, `${where}: "${mixed}" mixes Latin with Cyrillic or Greek letters; retype it`);
       });
       const avoid = Array.isArray(guideline?.avoid?.[locale]) ? guideline.avoid[locale].filter((w) => typeof w === 'string') : [];
       for (const [where, text, child] of kitTexts(kit)) {
@@ -889,6 +960,8 @@ function checkGuidelineText(g, file, helpNumbers, error) {
     const locale = where.split('.').find((part) => LOCALES.includes(/** @type {any} */ (part)));
     const invisible = findFormatChar(text, locale);
     if (invisible) error(file, `${where}: invisible character ${invisible}; delete it`);
+    const mixed = findMixedScript(text);
+    if (mixed) error(file, `${where}: "${mixed}" mixes Latin with Cyrillic or Greek letters; retype it`);
   });
   const check = (where, text, locale, child = false) => {
     checkLine(file, where, text, locale, helpNumbers, error, child);

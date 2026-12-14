@@ -70,9 +70,11 @@ No daily limit for ages 6 to 12 is given by WHO, by the 2026 US paediatric polic
 no limit, suggests none and asks no child to count hours. There is no single legal age for social media either: write
 "check the rule where you live".
 
-**Kits never ask for hours.** No prompt, option list, return slip or question to the class asks for an amount of hours
-or minutes, or for a clock time ("Combien d'heures dors-tu ?", "What time do you go to bed?"). `content:check` refuses
-these questions in child and family text and in the teacher's `ask` lines, in the five languages.
+**Kits never ask for hours.** No prompt, option list, return slip or question to the class asks for hours, a clock
+time ("Combien d'heures dors-tu ?", "What time do you go to bed?") or how much time a child spends on screens or
+asleep ("How much screen time do you have?"). `content:check` refuses these questions in child and family text and in
+the teacher's `ask` lines, in the five languages. A question about time in a game ("How long can you stand like a
+tree?") is fine.
 
 ## Words to avoid
 

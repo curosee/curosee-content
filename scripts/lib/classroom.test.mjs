@@ -345,7 +345,17 @@ const failures = [
   ['a phone number with slashes in a family slip', (f) => (sleep(f).fr.family.slip = 'Rappel au 01/23/45/67/89.'), /family\.slip: .*looks like a phone number/],
   ['a question that asks for hours', (f) => (sleep(f).fr.pupil.b.blocks[3].prompt = 'Combien d’heures dors-tu chaque nuit ?'), /pupil\.b\.blocks\.3\.prompt: "combien d’heures": kits never ask children or families for hours or minutes/],
   ['a teacher question that asks for a bedtime', (f) => (sleep(f).en.teacher.parts[0].steps[1].ask = ['What time do you go to bed?']), /index\.en\.yml: teacher\.parts\.0\.steps\.1\.ask\.0: "what time": kits never ask/],
-  ['an option list that asks for minutes', (f) => (sleep(f).en.pupil.a.blocks[2].prompt = 'How many minutes do you read?'), /pupil\.a\.blocks\.2\.prompt: "how many minutes"/],
+  ['an option list that asks for minutes on screens', (f) => (sleep(f).en.pupil.a.blocks[2].prompt = 'How many minutes do you spend on screens?'), /pupil\.a\.blocks\.2\.prompt: "how many minutes"/],
+
+  // Round 3
+  ['a two-digit emergency number after a call word, followed by words', (f) => (sleep(f).fr.pupil.a.blocks[0].text = 'Appelle le 15 tout de suite.'), /pupil\.a\.blocks\.0\.text: "15" .*(help-line|phone)/],
+  ['a two-digit number two words after a call word on the board', (f) => (sleep(f).fr.teacher.parts[0].steps[1].board = 'Téléphone au 17 si tu as peur.'), /steps\.1\.board: "17"/],
+  ['a Hangul filler between a number and an hour word', (f) => (sleep(f).fr.pupil.a.blocks[0].text = 'Je dors 2\u3164heures.'), /pupil\.a\.blocks\.0\.text: invisible character U\+3164/],
+  ['a Cyrillic letter inside a Latin word', (f) => (sleep(f).en.poster.headline = 'No \u0430ddiction here'), /index\.en\.yml: poster\.headline: "\u0430ddiction" mixes Latin with Cyrillic or Greek letters/],
+  ['a mixed-script word in teacher text', (f) => (sleep(f).en.teacher.goal = 'Each pupil chooses an evening h\u0430bit to try for five days.'), /teacher\.goal: ".*" mixes Latin with Cyrillic or Greek/],
+  ['a hyphenated hour figure on the poster', (f) => (sleep(f).en.poster.lines = ['A two\u2011hour break.']), /poster\.lines\.0: "two.hour"/],
+  ['one word between the number and the hour word', (f) => (sleep(f).fr.family.message = 'Éteignez les écrans deux bonnes heures avant le coucher, et parlez ensemble de la journée.'), /family\.message: "deux bonnes heures"/],
+  ['a question about screen time', (f) => (sleep(f).en.pupil.b.blocks[3].prompt = 'How much screen time do you have?'), /pupil\.b\.blocks\.3\.prompt: "how much screen time": kits never ask/],
   ['a gap made of other underscores', (f) => (sleep(f).fr.pupil.a.blocks[0].text = 'Je dors dans ‗‗‗ chambre.'), /pupil\.a\.blocks\.0\.text: fill-in-the-gap/],
   ['a word to avoid with a capital, an elision and a plural', (f) => (sleep(f).fr.poster.headline = 'Pas d’Accros chez nous'), /poster\.headline: "Accros" is a word to avoid/],
   ['a prefix entry (addict*) matches longer words', (f) => (sleep(f).fr.family.message = 'Votre enfant a parlé en classe de comportements addictifs et de ce qui aide à dormir le soir.'), /family\.message: "addictifs" is a word to avoid/],
@@ -623,7 +633,7 @@ test('more hour figures: 13 to 19, fifty, quarters, Persian forms; Persian clock
 });
 
 test('questions that ask for hours or minutes are found in the five languages', () => {
-  for (const text of ['Combien d’heures dors-tu ?', 'Combien de temps joues-tu ?', 'À quelle heure te couches-tu ?', 'How many hours do you sleep?', 'How long do you play?', 'What time do you go to bed?', '¿Cuántas horas duermes?', '¿A qué hora te acuestas?', 'كم ساعة تنام؟', 'في أي ساعة تنام؟', 'چند ساعت می‌خوابی؟', 'ساعت چند می‌خوابی؟']) {
+  for (const text of ['Combien d’heures dors-tu ?', 'Combien de temps joues-tu aux jeux vidéo ?', 'À quelle heure te couches-tu ?', 'How many hours do you sleep?', 'How long do you play on the tablet?', 'What time do you go to bed?', '¿Cuántas horas duermes?', '¿A qué hora te acuestas?', 'كم ساعة تنام؟', 'في أي ساعة تنام؟', 'چند ساعت می‌خوابی؟', 'ساعت چند می‌خوابی؟']) {
     assert.ok(findHoursQuestion(text), text);
   }
   for (const text of ['Combien de livres as-tu lus ?', 'How many books?', 'Qu’est-ce qui t’aide à dormir ?', 'چند کتاب خواندی؟']) assert.equal(findHoursQuestion(text), null, text);
@@ -631,6 +641,60 @@ test('questions that ask for hours or minutes are found in the five languages', 
 
 test('gaps made of other characters are found', () => {
   for (const text of ['‗‗‗', '＿＿＿', '…...', '. . . .', '_​_​_']) assert.ok(findGap(text), JSON.stringify(text));
+});
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Round 3
+
+test('a call word followed within two words by a 2 to 6 digit number fails in child text, in the three digit systems', () => {
+  for (const text of ['Appelle le 15 tout de suite.', 'Appelle le 17 si tu as peur.', 'appelez le 18', 'call 911', 'Compose vite le 15 maintenant.', 'Téléphone au 17 si besoin.', 'Llama al 112 ahora.', 'اتصل بالرقم ١٥ الآن', 'زنگ بزن به ۱۱۵ همین حالا', 'Dial 123456 now.']) {
+    assert.ok(findPhoneNumber(text, new Set(), { child: true }), text);
+  }
+  assert.equal(findPhoneNumber('Appelle 3 amis pour jouer.', new Set(), { child: true }), null, 'one digit is a count');
+});
+
+test('blank-looking characters are refused and seen through', () => {
+  for (const c of ['\u115F', '\u1160', '\u3164', '\uFFA0', '\u2800']) assert.ok(findFormatChar(`a${c}b`, 'fr'), c.codePointAt(0).toString(16));
+  assert.ok(findTimeFigure('2\u3164heures'));
+  assert.ok(findAvoided('add\u3164iction', ['addict*'], 'en'));
+});
+
+test('words that mix Latin with Cyrillic or Greek letters are found', async () => {
+  const { findMixedScript } = await import('./classroom.mjs');
+  assert.equal(findMixedScript('No \u0430ddiction'), '\u0430ddiction');
+  assert.ok(findMixedScript('h\u03BFurs'));
+  for (const text of ['Les écrans', 'Привет мир', 'Καλημέρα', 'μ is a Greek letter', 'خواب خوب']) assert.equal(findMixedScript(text), null, text);
+});
+
+test('hyphens and one word between the number and the hour word', () => {
+  for (const text of ['two\u2011hour', '2\u2011h', '2-hour', 'two\u2013hours', 'deux bonnes heures avant le coucher', 'two whole hours', '۲ تا ساعت', 'trois longues minutes']) assert.ok(findTimeFigure(text), text);
+  for (const text of ['une petite minute pour respirer', 'Jour 2 : on lit une histoire', 'Les enfants de 6 à 12 ans']) assert.equal(findTimeFigure(text), null, text);
+});
+
+test('amount questions fire only about screens, devices or sleep, or when they ask for hours', () => {
+  for (const text of ['How much screen time do you have?', 'Combien de temps passes-tu sur les écrans ?', 'How long do you sleep?', '¿Cuánto tiempo pasas con el móvil?', 'Combien d’heures lis-tu ?', 'How many hours do you read?']) {
+    assert.ok(findHoursQuestion(text), text);
+  }
+  for (const text of ['How long can you stand like a tree?', 'Combien de temps peux-tu tenir sur un pied ?', 'How long is the story? Then turn off the screen.', '¿Cuánto tiempo puedes saltar?']) {
+    assert.equal(findHoursQuestion(text), null, text);
+  }
+});
+
+test('a playground game with single digits is not a number to call', async () => {
+  const help = new Set(['123', '112']);
+  for (const text of ['Jouez à 1, 2, 3, soleil.', 'On compte 1 2 3 et on court.', '1, 1, 2 : on saute.']) assert.equal(findPhoneNumber(text, help, { child: true }), null, text);
+  assert.ok(findPhoneNumber('0 6 1 2 3 4 5 6 7 8', help, { child: true }), 'seven digits or more still look like a phone number');
+  const { errors } = await issuesFor((f) => {
+    f.crisis = CRISIS;
+    sleep(f).fr.pupil.a.blocks[0].text = 'Jouez à 1, 2, 3, soleil.';
+    delete sleep(f).en;
+  });
+  assert.deepEqual(errors, []);
+});
+
+test('Persian: a clock drawn somewhere is not a duration', () => {
+  for (const text of ['یک ساعت روی دیوار بکش', 'یک ساعت بزرگ روی کاغذ بکشید', 'یک ساعت بساز']) assert.equal(findTimeFigure(text), null, text);
+  for (const text of ['یک ساعت بازی کن', 'یک ساعت نقاشی کن', 'یک ساعت طول بکشد', 'یک ساعت بازی کن و بعد یک نقاشی بکش']) assert.ok(findTimeFigure(text), text);
 });
 
 // ---------------------------------------------------------------------------------------------------------------------
