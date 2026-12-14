@@ -87,9 +87,9 @@ teacher:
     b: "9 à 12 ans (CE2-CM2) : phrases écrites aux étapes 2 et 3. Plusieurs niveaux : même déroulé, fiche selon le lecteur, binômes mêlés. Qui a fini dessine son moment dehors au dos ; un grand peut apprendre un jeu de cour à un petit."
   watchFor:
     - "Lunettes, « je suis myope », « il est myope parce que… » : il y a bien des raisons, ce n’est la faute de personne. On ne commente pas les yeux d’un autre."
-    - "Élève qui ne sort pas seul, sans parc près de chez lui, ou que sa santé ou un handicap limite : récré, trajet, fenêtre comptent ; chacun bouge à sa façon."
+    - "Santé, handicap, sans parc, ne sort pas seul ou n’en a pas le droit (merci, sans commentaire) : récré, trajet, fenêtre comptent ; chacun bouge à sa façon."
     - "Pluie, nuit tombée après l’école : le préau, la fenêtre ou le trajet comptent aussi. « Les écrans abîment les yeux » ? Revenez à ce qui aide : le dehors."
-    - "« Je n’ai pas le droit de sortir » : merci, sans commentaire. Peur de quelqu’un ou d’être seul, souci à la maison : à l’écart, suivez l’encadré de protection."
+    - "Peur de quelqu’un ou d’être seul, souci à la maison, très jeune, et souvent seul ou gardant des petits : à l’écart, suivez l’encadré de protection."
   why:
     - text: "Revue Cochrane 2024 : 5 essais, 10 733 écoliers surtout de 6 à 9 ans, en Asie de l’Est. Après 2 ans, 22,5 % de nouveaux myopes avec plus de temps dehors, contre 26,7 % sans (certitude modérée). D’où « aide à protéger », jamais « empêche ». L’effet sur une myopie déjà là reste incertain ; aucun essai en France."
       claim: daylight-eyes

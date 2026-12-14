@@ -8,7 +8,7 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "6dd173f25d3a10e7"
+  sourceHash: "da51c22aaea18d10"
 icon: glyph-board-game
 title: "Why is it hard to stop?"
 bigIdea: "Some games are made to keep you playing longer. Hard to stop? It is not something wrong with you: I choose my signal."
@@ -89,7 +89,7 @@ teacher:
     - "Without games or videos, the signal works for a book or a drawing. Never ask a child about devices or playing time; if one tells you, thank them, no comment."
     - "A child names a game meant for older kids: no blame, no questions; it is not today’s topic. On the board, write the idea without naming a game or app."
     - "“My dad can’t stop either”: thank them, no comment. If a screen is the calm moment in a difficult home, the signal does not take it away."
-    - "A child mentions a worry at home, being alone a lot or a scary thing they saw? Stop them gently, thank them, talk privately later; follow the safeguarding box."
+    - "Worry at home, a scary thing seen, a very young child often alone or looking after little ones? Stop gently, thank them, take them aside, safeguarding box."
   why:
     - text: "The AAP (2026) describes digital products that put engagement first and encourage prolonged use; France’s 2024 commission names endless scrolling and random rewards; a 2022 study of children’s apps (ages 3 to 5) found such designs common. Describe the feature (“the feed never ends”), not an intent; name no brand."
       claim: designed-to-keep

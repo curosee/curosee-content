@@ -54,6 +54,14 @@ Two rounds on the French file, two on the English. All were fixed.
   French again, and LANGUAGE, SAFETY and SOURCES the English. CLASSROOM said no once: no teacher text said when a child
   colours their square. Fixed with its sentence (« À l'accueil, qui veut colorie sa case »). All yes on the text as it
   is now.
+- Lines to watch for, after the checks above: the safety check of the first Arabic translation found that the French
+  source did not send a very young child who is often alone, or who looks after younger children, to the safeguarding
+  box unless the child voiced fear, although the standard asks for it in every language (some English kits said it and
+  their French did not). The `watchFor` lines were rewritten in French, and the English brought into line; "talk
+  privately" became "take them aside" in the English, to fit the safeguarding box (where others can see but not hear).
+  SAFETY (French) said no once: « Trop jeune pour ça ? » did not say for what; the line now names the act. LANGUAGE
+  (English) said no once ("minds", a British word). All fixed with the checkers' texts. SOURCES, SAFETY and CLASSROOM on
+  the French, and LANGUAGE, SAFETY and SOURCES on the English: yes on the text as it is now.
 
 ## Open points
 
@@ -65,13 +73,13 @@ Two rounds on the French file, two on the English. All were fixed.
 
 | Check         | Verdict | Text             | By                                                              | Date       |
 | ------------- | ------- | ---------------- | --------------------------------------------------------------- | ---------- |
-| Writer        |         | bf7fc2985c4eee14 | agent (writer)                                                  | 2026-12-14 |
-| Script        | pass    | bf7fc2985c4eee14 | content:check                                                   | 2026-12-14 |
-| Sources       | pass    | bf7fc2985c4eee14 | agent (source checker)                                          | 2026-12-14 |
-| Safety        | pass    | bf7fc2985c4eee14 | agent (safety checker)                                          | 2026-12-14 |
-| Classroom     | pass    | bf7fc2985c4eee14 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
+| Writer        |         | e0043bd74be3ac12 | agent (writer)                                                  | 2026-12-14 |
+| Script        | pass    | e0043bd74be3ac12 | content:check                                                   | 2026-12-14 |
+| Sources       | pass    | e0043bd74be3ac12 | agent (source checker)                                          | 2026-12-14 |
+| Safety        | pass    | e0043bd74be3ac12 | agent (safety checker)                                          | 2026-12-14 |
+| Classroom     | pass    | e0043bd74be3ac12 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
 | Print         | pending |                  |                                                                 |            |
-| Translator en |         | 7af94066d14ffcf3 | agent (translator)                                              | 2026-12-14 |
-| Language en   | pass    | 7af94066d14ffcf3 | agent (language checker, a different model from the translator) | 2026-12-14 |
-| Sources en    | pass    | 7af94066d14ffcf3 | agent (source checker, English file)                            | 2026-12-14 |
-| Safety en     | pass    | 7af94066d14ffcf3 | agent (safety checker, English file)                            | 2026-12-14 |
+| Translator en |         | 4b9127c3ad8f6de1 | agent (translator)                                              | 2026-12-14 |
+| Language en   | pass    | 4b9127c3ad8f6de1 | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Sources en    | pass    | 4b9127c3ad8f6de1 | agent (source checker, English file)                            | 2026-12-14 |
+| Safety en     | pass    | 4b9127c3ad8f6de1 | agent (safety checker, English file)                            | 2026-12-14 |

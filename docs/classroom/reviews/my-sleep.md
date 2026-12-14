@@ -62,16 +62,25 @@ texts given by the checkers and applied word for word.
   French again, and LANGUAGE, SAFETY and SOURCES the English. CLASSROOM said no once: no teacher text said when a child
   colours their square. Fixed with its sentence (« À l'accueil, qui veut colorie sa case »). All yes on the text as it
   is now.
+- Lines to watch for, after the checks above: the safety check of the first Arabic translation found that the French
+  source did not send a very young child who is often alone, or who looks after younger children, to the safeguarding
+  box unless the child voiced fear, although the standard asks for it in every language (some English kits said it and
+  their French did not). The `watchFor` lines were rewritten in French, and the English brought into line; "talk
+  privately" became "take them aside" in the English, to fit the safeguarding box (where others can see but not hear).
+  SAFETY (French) said no once: a comma let "very young" govern only one of the two cases. SAFETY and LANGUAGE (English)
+  said no once: the same grouping in English, and "minding", a British word. All fixed with the checkers' texts.
+  SOURCES, SAFETY and CLASSROOM on the French, and LANGUAGE, SAFETY and SOURCES on the English: yes on the text as it is
+  now.
 
 ## Verdicts
 
 | Check         | Verdict | Text             | By                                                              | Date       |
 | ------------- | ------- | ---------------- | --------------------------------------------------------------- | ---------- |
-| Writer        |         | da696b44d1381ad8 | agent (writer)                                                  | 2026-12-14 |
-| Script        | pass    | da696b44d1381ad8 | content:check                                                   | 2026-12-14 |
-| Sources       | pass    | da696b44d1381ad8 | agent (source checker)                                          | 2026-12-14 |
-| Safety        | pass    | da696b44d1381ad8 | agent (safety checker)                                          | 2026-12-14 |
-| Classroom     | pass    | da696b44d1381ad8 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
+| Writer        |         | fa6dac841b2fb2b3 | agent (writer)                                                  | 2026-12-14 |
+| Script        | pass    | fa6dac841b2fb2b3 | content:check                                                   | 2026-12-14 |
+| Sources       | pass    | fa6dac841b2fb2b3 | agent (source checker)                                          | 2026-12-14 |
+| Safety        | pass    | fa6dac841b2fb2b3 | agent (safety checker)                                          | 2026-12-14 |
+| Classroom     | pass    | fa6dac841b2fb2b3 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
 | Print         | pending |                  |                                                                 |            |
-| Translator en |         | ba95140271d6a577 | agent (translator)                                              | 2026-12-14 |
-| Language en   | pass    | ba95140271d6a577 | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Translator en |         | aefe9b19aabaf9fc | agent (translator)                                              | 2026-12-14 |
+| Language en   | pass    | aefe9b19aabaf9fc | agent (language checker, a different model from the translator) | 2026-12-14 |

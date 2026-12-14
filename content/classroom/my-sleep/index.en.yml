@@ -8,7 +8,7 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "da696b44d1381ad8"
+  sourceHash: "fa6dac841b2fb2b3"
 icon: glyph-sleep
 title: "My sleep"
 bigIdea: "My body and my brain need sleep. At night, screens can sleep away from my bed."
@@ -94,8 +94,8 @@ teacher:
   watchFor:
     - "A child with no bed of their own, who sleeps near a TV or lives between two homes: say “away from the bed”, never “your bedroom”. Every habit can be done alone."
     - "Never have a child say their bedtime, screens or home rules. If one does, or says “I sleep with the TV on”, thank them and make no comment."
-    - "Fear of the dark, nightmares: listen without making a fuss. Fear of someone, of something they saw or of being alone at night: follow the safeguarding box."
-    - "A child talks about a scary video or a worry at home? Stop them gently, thank them, talk with them privately afterward and follow the safeguarding box."
+    - "Fear of the dark, nightmares: listen without making a fuss. A very young child often alone or looking after little ones: follow the safeguarding box."
+    - "Fear of someone or being alone at night, something seen, a worry at home? Stop them gently, thank them, take them aside afterward, follow the safeguarding box."
   why:
     - text: "The 9 to 12 hours per 24 hours for ages 6 to 12 come from the American Academy of Sleep Medicine (2016), endorsed by the American Academy of Pediatrics (AAP). The National Sleep Foundation gives 9 to 11 hours for ages 6 to 13. A range for health, not a score: never compare children."
       claim: sleep-need

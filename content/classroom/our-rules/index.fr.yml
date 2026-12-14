@@ -100,7 +100,7 @@ teacher:
     b: "9 à 12 ans (CE2-CM2) : un secrétaire écrit la phrase du groupe ; ajoutez « intérêt général ». Plusieurs niveaux : même déroulé, fiche selon le lecteur, groupes mêlés où un grand écrit ce que dicte un petit."
   watchFor:
     - "Maison sans règle, très stricte, ou deux maisons : on ne compare ni ne juge, « chaque famille décide chez elle ». Ne demandez jamais les règles de la maison."
-    - "Un élève garde ses petits frères devant un écran, ou un parent travaille sur écran ? Merci, sans commentaire : la charte parle de l’école, pas de la maison."
+    - "Garde des petits devant l’écran, parent au travail sur écran ? Merci, sans commentaire : la charte vise l’école. Trop jeune pour garder ? Encadré de protection."
     - "« Chez moi, c’est injuste ! » : ne prenez pas parti. « Autant qu’on veut ? » : « L’OMS dit de limiter, sans nombre ; chaque famille choisit ses moments. »"
     - "Peur de quelqu’un à la maison, chose vue en ligne, souvent seul : arrêtez l’élève doucement, remerciez-le, reprenez à l’écart et suivez l’encadré de protection."
   why:

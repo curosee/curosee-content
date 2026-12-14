@@ -48,6 +48,15 @@ Three rounds on the French file, one on the English. All were fixed.
   used (the standard asks for one word). The English text is unchanged. SOURCES, SAFETY and CLASSROOM read the French
   again, and LANGUAGE, SAFETY and SOURCES the English, with the five kits whose count was rewritten: yes on the text as
   it is now.
+- Lines to watch for, after the checks above: the safety check of the first Arabic translation found that the French
+  source did not send a very young child who is often alone, or who looks after younger children, to the safeguarding
+  box unless the child voiced fear, although the standard asks for it in every language (some English kits said it and
+  their French did not). The `watchFor` lines were rewritten in French, and the English brought into line; "talk
+  privately" became "take them aside" in the English, to fit the safeguarding box (where others can see but not hear).
+  SAFETY (French) said no once: the child who looks after younger ones was missing. To make room, the line no longer
+  repeats "stop gently, thank them", which the safeguarding box says in full. SAFETY and LANGUAGE (English) said no once
+  (the grouping of "very young", "minding"). All fixed with the checkers' texts. SOURCES, SAFETY and CLASSROOM on the
+  French, and LANGUAGE, SAFETY and SOURCES on the English: yes on the text as it is now.
 
 ## Open points
 
@@ -59,13 +68,13 @@ Three rounds on the French file, one on the English. All were fixed.
 
 | Check         | Verdict | Text             | By                                                              | Date       |
 | ------------- | ------- | ---------------- | --------------------------------------------------------------- | ---------- |
-| Writer        |         | 6ce60196775248b5 | agent (writer)                                                  | 2026-12-14 |
-| Script        | pass    | 6ce60196775248b5 | content:check                                                   | 2026-12-14 |
-| Sources       | pass    | 6ce60196775248b5 | agent (source checker)                                          | 2026-12-14 |
-| Safety        | pass    | 6ce60196775248b5 | agent (safety checker)                                          | 2026-12-14 |
-| Classroom     | pass    | 6ce60196775248b5 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
+| Writer        |         | c3ef3953ba1994e1 | agent (writer)                                                  | 2026-12-14 |
+| Script        | pass    | c3ef3953ba1994e1 | content:check                                                   | 2026-12-14 |
+| Sources       | pass    | c3ef3953ba1994e1 | agent (source checker)                                          | 2026-12-14 |
+| Safety        | pass    | c3ef3953ba1994e1 | agent (safety checker)                                          | 2026-12-14 |
+| Classroom     | pass    | c3ef3953ba1994e1 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
 | Print         | pending |                  |                                                                 |            |
-| Translator en |         | 2d7e0f388594a8b6 | agent (translator)                                              | 2026-12-14 |
-| Language en   | pass    | 2d7e0f388594a8b6 | agent (language checker, a different model from the translator) | 2026-12-14 |
-| Sources en    | pass    | 2d7e0f388594a8b6 | agent (source checker, English file)                            | 2026-12-14 |
-| Safety en     | pass    | 2d7e0f388594a8b6 | agent (safety checker, English file)                            | 2026-12-14 |
+| Translator en |         | 25e5ffb4f2775dad | agent (translator)                                              | 2026-12-14 |
+| Language en   | pass    | 25e5ffb4f2775dad | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Sources en    | pass    | 25e5ffb4f2775dad | agent (source checker, English file)                            | 2026-12-14 |
+| Safety en     | pass    | 25e5ffb4f2775dad | agent (safety checker, English file)                            | 2026-12-14 |

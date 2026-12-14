@@ -95,7 +95,7 @@ teacher:
     a: "6 à 8 ans (CP-CE1) : tout à voix haute ; frise en classe entière, en dessins. La nuit : « plus longue qu’une journée d’école ». Dictée à l’adulte tout bas. Prêtez livre ou feuille. CP : deux fois 20 min (coupure étape 4) ; collez vous-même."
     b: "9 à 12 ans (CE2-CM2) : phrases écrites aux étapes 2 et 5. Étape 1 : faites justifier l’ordre. Plusieurs niveaux : même déroulé, fiche selon le lecteur, binômes mêlés. Prêtez livre ou feuille. Qui a fini dessine son moment au dos."
   watchFor:
-    - "Pour l’élève qui rentre seul, garde un plus petit, vit entre deux maisons ou dans une seule pièce : chaque choix se fait seul, et la récré compte."
+    - "Deux maisons, une pièce, rentre seul ou garde un petit : chaque choix se fait seul, la récré compte. Trop jeune pour rentrer ou garder ? Encadré de protection."
     - "Ne faites jamais dire l’heure du coucher, les écrans, les appareils ou les règles de la maison. Un élève en parle, ou n’a aucun écran ? Merci, sans commentaire."
     - "Un élève raconte sa propre journée ? Revenez doucement à Noa. « Je m’ennuie », « papa est sur son téléphone » : merci, sans commentaire."
     - "Peur de quelqu’un, d’une vidéo vue ou d’être seul, souci à la maison : arrêtez-le doucement, remerciez-le, reprenez à l’écart, suivez l’encadré de protection."

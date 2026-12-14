@@ -8,7 +8,7 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "741e3747dd3ad600"
+  sourceHash: "ecd19248cc552387"
 icon: glyph-walk
 title: "My eyes and the outdoors"
 bigIdea: "Playing outside often, in daylight, helps protect eyes from nearsightedness, and my body needs to move."
@@ -88,9 +88,9 @@ teacher:
     b: "Ages 9 to 12 (grades 3–6): written sentences in steps 2 and 3. Mixed-grade class: same steps, sheet by reading level, mixed pairs. Early finishers draw their moment on the back; an older child can teach a younger one a playground game."
   watchFor:
     - "Glasses, “I’m nearsighted”, “He’s nearsighted because…”: there are many reasons, it is nobody’s fault. Nobody comments on anyone else’s eyes."
-    - "Can’t go out alone, no park nearby, health or a disability limits play: recess, the way to school and a window count; everyone moves their own way."
+    - "Health, a disability, no park, can’t go out alone or isn’t allowed (thank them, no comment): recess, the way to school, a window count; all move their own way."
     - "Rain, or dark soon after school: the covered area, a window or the way to school count too. “Screens hurt your eyes”? Go back to what helps: being outside."
-    - "“I’m not allowed outside”: thank them, no comment. Fear of someone or of being alone, a worry at home: talk privately afterward and follow the safeguarding box."
+    - "Fear of someone or being alone, a worry at home, a very young child often alone or looking after little ones: take them aside, follow the safeguarding box."
   why:
     - text: "Cochrane review 2024: 5 trials, 10,733 children mostly aged 6 to 9, in East Asia. After 2 years, 22.5% became nearsighted with more outdoor time, against 26.7% without (moderate certainty). Hence “helps protect”, never “prevents”. The effect on existing nearsightedness is uncertain."
       claim: daylight-eyes

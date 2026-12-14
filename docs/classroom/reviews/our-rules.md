@@ -49,6 +49,15 @@ Two rounds and a final read on the French file; two rounds and a final read on t
   had followed their sentence coloured their square right before the line to the box. Fixed with its sentence (« Chacun
   colorie sa case quand il veut »). LANGUAGE said no twice on the English (the tracker line; an added "alone"). Fixed
   with its texts. All yes on the text as it is now.
+- Lines to watch for, after the checks above: the safety check of the first Arabic translation found that the French
+  source did not send a very young child who is often alone, or who looks after younger children, to the safeguarding
+  box unless the child voiced fear, although the standard asks for it in every language (some English kits said it and
+  their French did not). The `watchFor` lines were rewritten in French, and the English brought into line; "talk
+  privately" became "take them aside" in the English, to fit the safeguarding box (where others can see but not hear).
+  CLASSROOM (French) said no once: « c’est l’école » had lost its reason and « Trop jeune pour ça ? » did not say for
+  what; the line now names the act. LANGUAGE (English) said no once ("for that"). All fixed with the checkers' texts.
+  SOURCES, SAFETY and CLASSROOM on the French, and LANGUAGE, SAFETY and SOURCES on the English: yes on the text as it is
+  now.
 
 ## Open points
 
@@ -61,13 +70,13 @@ Two rounds and a final read on the French file; two rounds and a final read on t
 
 | Check         | Verdict | Text             | By                                                              | Date       |
 | ------------- | ------- | ---------------- | --------------------------------------------------------------- | ---------- |
-| Writer        |         | 86f525b740e25da6 | agent (writer)                                                  | 2026-12-14 |
-| Script        | pass    | 86f525b740e25da6 | content:check                                                   | 2026-12-14 |
-| Sources       | pass    | 86f525b740e25da6 | agent (source checker)                                          | 2026-12-14 |
-| Safety        | pass    | 86f525b740e25da6 | agent (safety checker)                                          | 2026-12-14 |
-| Classroom     | pass    | 86f525b740e25da6 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
+| Writer        |         | 748e09d070a29884 | agent (writer)                                                  | 2026-12-14 |
+| Script        | pass    | 748e09d070a29884 | content:check                                                   | 2026-12-14 |
+| Sources       | pass    | 748e09d070a29884 | agent (source checker)                                          | 2026-12-14 |
+| Safety        | pass    | 748e09d070a29884 | agent (safety checker)                                          | 2026-12-14 |
+| Classroom     | pass    | 748e09d070a29884 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
 | Print         | pending |                  |                                                                 |            |
-| Translator en |         | 35755ff4c93fbd3d | agent (translator)                                              | 2026-12-14 |
-| Language en   | pass    | 35755ff4c93fbd3d | agent (language checker, a different model from the translator) | 2026-12-14 |
-| Sources en    | pass    | 35755ff4c93fbd3d | agent (source checker, English file)                            | 2026-12-14 |
-| Safety en     | pass    | 35755ff4c93fbd3d | agent (safety checker, English file)                            | 2026-12-14 |
+| Translator en |         | 8583ec9277054954 | agent (translator)                                              | 2026-12-14 |
+| Language en   | pass    | 8583ec9277054954 | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Sources en    | pass    | 8583ec9277054954 | agent (source checker, English file)                            | 2026-12-14 |
+| Safety en     | pass    | 8583ec9277054954 | agent (safety checker, English file)                            | 2026-12-14 |

@@ -48,6 +48,16 @@ Two rounds on the French file, two on the English. All were fixed.
   few words outside the count were cut to stay within the word budget. SOURCES, SAFETY and CLASSROOM then read the
   French again, and LANGUAGE, SAFETY and SOURCES the English. LANGUAGE said no once on the English tracker line ("you're
   still in" for « ce n'est pas raté »). Fixed with its text. All yes on the text as it is now.
+- Lines to watch for, after the checks above: the safety check of the first Arabic translation found that the French
+  source did not send a very young child who is often alone, or who looks after younger children, to the safeguarding
+  box unless the child voiced fear, although the standard asks for it in every language (some English kits said it and
+  their French did not). The `watchFor` lines were rewritten in French, and the English brought into line; "talk
+  privately" became "take them aside" in the English, to fit the safeguarding box (where others can see but not hear).
+  SAFETY (French) said no once: a comma let "very young" govern only one of the two cases. SAFETY and LANGUAGE (English)
+  said no once: the same grouping in English, "minding", and an "afterward" the French did not have. The English no
+  longer says "being alone a lot" for a child of any age, which its French never said: an open note for the trial. All
+  fixed with the checkers' texts. SOURCES, SAFETY and CLASSROOM on the French, and LANGUAGE, SAFETY and SOURCES on the
+  English: yes on the text as it is now.
 
 ## Open points
 
@@ -59,13 +69,13 @@ Two rounds on the French file, two on the English. All were fixed.
 
 | Check         | Verdict | Text             | By                                                              | Date       |
 | ------------- | ------- | ---------------- | --------------------------------------------------------------- | ---------- |
-| Writer        |         | 6dd173f25d3a10e7 | agent (writer)                                                  | 2026-12-14 |
-| Script        | pass    | 6dd173f25d3a10e7 | content:check                                                   | 2026-12-14 |
-| Sources       | pass    | 6dd173f25d3a10e7 | agent (source checker)                                          | 2026-12-14 |
-| Safety        | pass    | 6dd173f25d3a10e7 | agent (safety checker)                                          | 2026-12-14 |
-| Classroom     | pass    | 6dd173f25d3a10e7 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
+| Writer        |         | da51c22aaea18d10 | agent (writer)                                                  | 2026-12-14 |
+| Script        | pass    | da51c22aaea18d10 | content:check                                                   | 2026-12-14 |
+| Sources       | pass    | da51c22aaea18d10 | agent (source checker)                                          | 2026-12-14 |
+| Safety        | pass    | da51c22aaea18d10 | agent (safety checker)                                          | 2026-12-14 |
+| Classroom     | pass    | da51c22aaea18d10 | agent (classroom checker, as a CP-CE1 and a CM1-CM2 teacher)    | 2026-12-14 |
 | Print         | pending |                  |                                                                 |            |
-| Translator en |         | a844915466d5d09a | agent (translator)                                              | 2026-12-14 |
-| Language en   | pass    | a844915466d5d09a | agent (language checker, a different model from the translator) | 2026-12-14 |
-| Sources en    | pass    | a844915466d5d09a | agent (source checker, English file)                            | 2026-12-14 |
-| Safety en     | pass    | a844915466d5d09a | agent (safety checker, English file)                            | 2026-12-14 |
+| Translator en |         | 2dc32e68b403df15 | agent (translator)                                              | 2026-12-14 |
+| Language en   | pass    | 2dc32e68b403df15 | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Sources en    | pass    | 2dc32e68b403df15 | agent (source checker, English file)                            | 2026-12-14 |
+| Safety en     | pass    | 2dc32e68b403df15 | agent (safety checker, English file)                            | 2026-12-14 |

@@ -8,7 +8,7 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "bf7fc2985c4eee14"
+  sourceHash: "e0043bd74be3ac12"
 icon: glyph-ball
 title: "My day"
 bigIdea: "In my day: sleep, school, moving, playing, other people, screens… and one thing without a screen that I choose."
@@ -93,10 +93,10 @@ teacher:
     a: "Ages 6 to 8 (grades 1–2): read everything aloud; class timeline, in drawings. For the night, say “longer than a school day”. Non-writers whisper to you. Lend books or paper. Age 6: two 20-minute halves, split at step 4; you file the sheets."
     b: "Ages 9 to 12 (grades 3–6): written sentences in steps 2 and 5. In step 1, have them explain the order. Mixed-grade class: same steps, sheet by reading level, mixed pairs. Lend a book or paper. Early finishers draw their thing on the back."
   watchFor:
-    - "A child with two homes or one room, who goes home alone or looks after a sibling: every choice works alone; recess counts. Too young for that? Safeguarding box."
+    - "Two homes, one room, goes home alone or looks after a little one: every choice works alone; recess counts. Too young to be alone or in charge? Safeguarding box."
     - "Never have a child say their bedtime, screens, devices or home rules. If one does, or has no screen at all, thank them and make no comment."
     - "A child talks about their own day? Gently go back to Pip. “I’m bored”, “Dad’s on his phone”: thank them and make no comment."
-    - "Fear of someone, of a video they saw or of being alone, a worry at home: stop them gently, thank them, talk privately afterward, follow the safeguarding box."
+    - "Fear of someone, of a video they saw or of being alone, a worry at home: stop them gently, thank them, take them aside afterward, follow the safeguarding box."
   why:
     - text: "The 9 to 12 hours per 24 hours for ages 6 to 12 come from the American Academy of Sleep Medicine (2016), endorsed by the American Academy of Pediatrics (AAP). The National Sleep Foundation says 9 to 11 hours for ages 6 to 13. On Pip’s timeline, sleep is the longest part. For health, not a score: never compare children."
       claim: sleep-need

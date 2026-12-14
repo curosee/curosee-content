@@ -8,7 +8,7 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "6ce60196775248b5"
+  sourceHash: "c3ef3953ba1994e1"
 icon: glyph-board-game
 title: "Ten days to try other things"
 bigIdea: "In our free time, we can try things other than screens, then keep what we like."
@@ -149,7 +149,7 @@ teacher:
     - "A child mentions their family’s choice, hours or rules? Thank them, no comment. A shelter, two homes, alone in the evening: ask nothing; their list is enough."
     - "For some, a screen is the calm time: the challenge adds ideas, it takes no screen away. A pompom beside the cup still means taking part; no one has to pretend."
     - "After a weekend or a day off, “yesterday” means the day before, even with no school; you do not go back to earlier days."
-    - "Fear at home, upset by something seen, often alone and worried, or young and often alone? Stop gently, thank them, talk privately, follow the safeguarding box."
+    - "Fear at home, something seen, often alone and worried, or a very young child often alone or looking after little ones? Take them aside, safeguarding box."
   why:
     - text: "A 2021 meta-analysis of 204 studies (ages 0 to 18): average effect 0.145 with the “Goals, Feedback and Planning” group of techniques, 0.001 without. The effects are small; corrected for publication bias, the overall effect falls close to zero. So this challenge promises no drop in screen time."
       claim: goal-and-tracking
