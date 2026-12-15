@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Rules for AI agents (and humans) working in **curosee/curosee-content**: the articles, pages, guidelines, offline activities and printable card content of [curosee.com](https://curosee.com), in `en`, `fr`, `es`, `ar`, `fa` (RTL: `ar`, `fa`).
+Rules for AI agents (and humans) working in **curosee/curosee-content**: the articles, pages, guidelines, offline activities and printable card content of [curosee.com](https://curosee.com), in `en`, `fr`, `es`, `ar`, `fa`, `pt` (RTL: `ar`, `fa`; `pt` is Brazilian Portuguese).
 
 The app reads this repo when it is built, so **merging does not publish: a production deploy does** (`docs/editorial/playbook.md` → Publishing). Nothing on GitHub protects `main`, so these rules are the protection: follow them even when nothing technically stops you.
 
@@ -51,7 +51,7 @@ Do not add fields in content PRs. Schema changes go through the tooling owner (`
 
 **Offline activities** (`content/activities/<id>/index.<locale>.md`) use their own frontmatter-only model: translated
 `title`, `summary`, `steps`, `offlineNudge`, `safetyNote`; shared facets (age bands, setting, season, occasions,
-materials from `content/taxonomies/materials.yml`, hazards, pictogram). All 5 locales are required. After any change run
+materials from `content/taxonomies/materials.yml`, hazards, pictogram). Every locale is required. After any change run
 `npm run activities:build` and commit `data/activities.json` (the app imports it). Child-safety rules are enforced by
 `content:check` (README → "Offline activities"); treat them as a floor, not a substitute for judgment.
 

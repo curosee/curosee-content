@@ -31,7 +31,7 @@ schema/                              # JSON Schemas generated from scripts/lib/s
 scripts/                             # migration and validation tooling
 ```
 
-Locales: `en`, `fr`, `es`, `ar`, `fa` (RTL: `ar`, `fa`). A missing locale file means "not translated yet"; it must be
+Locales: `en`, `fr`, `es`, `ar`, `fa`, `pt` (RTL: `ar`, `fa`; `pt` is Brazilian Portuguese, style sheet `docs/editorial/pt-style.md`). A missing locale file means "not translated yet"; it must be
 listed in `content/missing-locales.yml` until the translation exists, or `content:check` fails.
 
 ### Frontmatter
@@ -91,7 +91,7 @@ legacy: { wpId: 10, wpUrl: … } # migration provenance
 60 screen-free family activities (visuals.md §4.3, PRN-09) drive the printable card decks, the "offline next step" on
 tool results, lessons and articles, and the activity generator.
 
-- **Files:** `content/activities/<id>/index.<locale>.md`, frontmatter only. All 5 locales are required (no
+- **Files:** `content/activities/<id>/index.<locale>.md`, frontmatter only. Every locale is required (no
   `missing-locales.yml` entries). Schema: `scripts/lib/activities-schema.mjs` (strict zod) →
   `schema/activity.frontmatter.schema.json`.
 - **Translated fields:** `title` (≤ 60), `summary` (30-180), `steps` (3-6, ≤ 220 each), `offlineNudge` (≤ 140; the only
