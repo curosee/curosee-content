@@ -2,13 +2,12 @@
 translationKey: classroom-licence
 title: CuroSee classroom licence
 description: For teachers and school staff. What you may do with CuroSee classroom materials, the credit line to keep, and answers to the questions teachers ask.
-updated: "2026-12-14"
+updated: "2026-12-15"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "63fbdac6b61cd7d3"
-draft: true
-draftReason: "legal draft prepared with AI tools, not reviewed by a lawyer; waits for the owner's approval; fill [PLACEHOLDER: EFFECTIVE_DATE] in every locale, then set draft to false (docs/human-review.md)"
+  sourceHash: "d281d66bda4b4b73"
+draft: false
 ---
 
 Do you teach or support pupils in a school? This licence lets you use our classroom materials, change them and translate them. It is free.
@@ -73,7 +72,7 @@ CuroSee is a personal, non-commercial project, published by one person. The site
 
 The "CuroSee classroom licence" is granted by Amir Moradi, the author and publisher of CuroSee. His details are in the [legal notice](/legal-notice). In this text, "we" means the author and publisher of CuroSee. CuroSee is a personal, non-commercial project, not a company or an association.
 
-This is our own licence, not a Creative Commons licence. Version 1, in force from [PLACEHOLDER: EFFECTIVE_DATE]. Address: curosee.com/pages/classroom-licence.
+This is our own licence, not a Creative Commons licence. Version 1, in force from 15 December 2026. Address: curosee.com/pages/classroom-licence.
 
 ### Article 2. Who it is for
 

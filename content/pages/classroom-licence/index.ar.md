@@ -2,13 +2,12 @@
 translationKey: classroom-licence
 title: "ترخيص CuroSee للفصل الدراسي"
 description: "للمعلمين والعاملين في المدارس: كل ما يمكنكم فعله بمواد CuroSee للفصل الدراسي، وسطر الإسناد الذي يجب أن يبقى على كل نسخة."
-updated: "2026-12-14"
+updated: "2026-12-15"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "63fbdac6b61cd7d3"
-draft: true
-draftReason: "legal draft prepared with AI tools, not reviewed by a lawyer; waits for the owner's approval; fill [PLACEHOLDER: EFFECTIVE_DATE] in every locale, then set draft to false (docs/human-review.md)"
+  sourceHash: "d281d66bda4b4b73"
+draft: false
 ---
 
 هل تعلّمون التلاميذ أو ترافقونهم في مدرسة؟ يسمح لكم هذا الترخيص باستخدام موادنا للفصل الدراسي، وتعديلها وترجمتها. وهو مجاني.
@@ -73,7 +72,7 @@ CuroSee مشروع شخصي غير تجاري، ينشره شخص واحد. ال
 
 يمنح أمير مرادي (Amir Moradi)، مؤلف CuroSee وناشره، «ترخيص CuroSee للفصل الدراسي». بيانات التواصل معه مذكورة في [البيانات القانونية](/legal-notice). في هذا النص، «نحن» تعني مؤلف CuroSee وناشره. CuroSee مشروع شخصي غير تجاري، وليس شركة ولا جمعية.
 
-هذا ترخيصنا الخاص، وليس ترخيص Creative Commons. الإصدار 1، ساري المفعول اعتبارًا من [PLACEHOLDER: EFFECTIVE_DATE]. العنوان: curosee.com/pages/classroom-licence.
+هذا ترخيصنا الخاص، وليس ترخيص Creative Commons. الإصدار 1، ساري المفعول اعتبارًا من 15 ديسمبر 2026. العنوان: curosee.com/pages/classroom-licence.
 
 ### المادة 2. لمن هذا الترخيص
 

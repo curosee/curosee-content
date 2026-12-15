@@ -2,13 +2,12 @@
 translationKey: classroom-licence
 title: "مجوز CuroSee برای کلاس درس"
 description: "برای معلمان و کارکنان مدرسه‌ها: با مطالب کلاسی CuroSee چه کارهایی می‌توانید بکنید و کدام سطر ذکر منبع باید روی هر نسخه بماند."
-updated: "2026-12-14"
+updated: "2026-12-15"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "63fbdac6b61cd7d3"
-draft: true
-draftReason: "legal draft prepared with AI tools, not reviewed by a lawyer; waits for the owner's approval; fill [PLACEHOLDER: EFFECTIVE_DATE] in every locale, then set draft to false (docs/human-review.md)"
+  sourceHash: "d281d66bda4b4b73"
+draft: false
 ---
 
 در مدرسه درس می‌دهید یا در کنار دانش‌آموزان کار می‌کنید؟ این مجوز به شما اجازه می‌دهد از مطالب کلاسی ما استفاده کنید، آن‌ها را تغییر دهید و ترجمه کنید. این مجوز رایگان است.
@@ -73,7 +72,7 @@ CuroSee پروژه‌ای شخصی و غیرتجاری است که یک نفر �
 
 «مجوز CuroSee برای کلاس درس» را امیر مرادی (Amir Moradi)، نویسنده و ناشر CuroSee، می‌دهد. اطلاعات تماس او در [اطلاعات حقوقی](/legal-notice) آمده است. در این متن، «ما» یعنی نویسنده و ناشر CuroSee. CuroSee پروژه‌ای شخصی و غیرتجاری است، نه شرکت و نه انجمن.
 
-این مجوز خود ماست، نه یک مجوز Creative Commons. نسخهٔ ۱، لازم‌الاجرا از [PLACEHOLDER: EFFECTIVE_DATE]. نشانی: curosee.com/pages/classroom-licence.
+این مجوز خود ماست، نه یک مجوز Creative Commons. نسخهٔ ۱، لازم‌الاجرا از ۱۵ دسامبر ۲۰۲۶. نشانی: curosee.com/pages/classroom-licence.
 
 ### مادهٔ ۲. برای چه کسانی
 

@@ -2,12 +2,11 @@
 translationKey: classroom-licence
 title: "Licence CuroSee pour la classe"
 description: "Pour les enseignants et les personnels des écoles : ce que vous pouvez faire des documents CuroSee pour la classe et la ligne de crédit à garder."
-updated: "2026-12-14"
+updated: "2026-12-15"
 sourceLocale: fr
 translation:
   status: source
-draft: true
-draftReason: "legal draft prepared with AI tools, not reviewed by a lawyer; waits for the owner's approval; fill [PLACEHOLDER: EFFECTIVE_DATE] in every locale, then set draft to false (docs/human-review.md)"
+draft: false
 ---
 
 Vous enseignez ou vous accompagnez des élèves dans une école ? Cette licence vous permet d'utiliser nos documents pour la classe, de les modifier et de les traduire. Elle est gratuite.
@@ -72,7 +71,7 @@ CuroSee est un projet personnel et non commercial, publié par une seule personn
 
 La « Licence CuroSee pour la classe » est accordée par Amir Moradi, auteur et éditeur de CuroSee. Ses coordonnées figurent dans les [mentions légales](/legal-notice). Ci-dessous, « nous » désigne l'auteur et éditeur de CuroSee. CuroSee est un projet personnel et non commercial, ni une entreprise ni une association.
 
-C'est notre propre licence, pas une licence Creative Commons. Version 1, en vigueur à partir du [PLACEHOLDER: EFFECTIVE_DATE]. Adresse : curosee.com/pages/classroom-licence.
+C'est notre propre licence, pas une licence Creative Commons. Version 1, en vigueur à partir du 15 décembre 2026. Adresse : curosee.com/pages/classroom-licence.
 
 ### Article 2. Pour qui
 
