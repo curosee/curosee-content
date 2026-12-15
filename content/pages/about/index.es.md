@@ -1,12 +1,12 @@
 ---
 translationKey: about
 title: "Acerca de CuroSee"
-description: "CuroSee ayuda a las familias a encontrar un equilibrio con las pantallas: cursos, herramientas, artículos e imprimibles gratis en cinco idiomas."
+description: "CuroSee ayuda a las familias a encontrar un equilibrio con las pantallas: cursos, herramientas, artículos e imprimibles gratis en seis idiomas."
 updated: "2026-12-11"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "9026d5176e7c32c3"
+  sourceHash: "b30097c2dcc3f582"
 draft: false
 ---
 
@@ -16,7 +16,7 @@ Ayudamos a las familias a encontrar un equilibrio más tranquilo con las pantall
 
 ## Por qué existe CuroSee
 
-> CuroSee nació en casa. Quiero proteger a los niños de la dependencia de las pantallas, empezando por mi propia familia. No estoy en contra de la tecnología: quiero que los niños usen las pantallas de forma equilibrada y consciente, con muchas alternativas reales, desde los juegos de mesa hasta el tiempo al aire libre. Así que creé lo que quería para mi propia familia: respuestas claras basadas en la investigación, pasos pequeños que caben en una tarde cualquiera e ideas que alejan de la pantalla. Después lo hice gratis, en cinco idiomas, para todas las familias.
+> CuroSee nació en casa. Quiero proteger a los niños de la dependencia de las pantallas, empezando por mi propia familia. No estoy en contra de la tecnología: quiero que los niños usen las pantallas de forma equilibrada y consciente, con muchas alternativas reales, desde los juegos de mesa hasta el tiempo al aire libre. Así que creé lo que quería para mi propia familia: respuestas claras basadas en la investigación, pasos pequeños que caben en una tarde cualquiera e ideas que alejan de la pantalla. Después lo hice gratis, en seis idiomas, para todas las familias.
 
 **Amir Moradi**, fundador. Hecho en Francia.
 
@@ -37,7 +37,7 @@ Ayudamos a las familias a encontrar un equilibrio más tranquilo con las pantall
 - **[Artículos](/articles)** que responden a las preguntas de las familias.
 - **Imprimibles**, como acuerdos familiares, tablas y calendarios.
 
-Todo es gratis, en español, inglés, francés, árabe y persa.
+Todo es gratis, en español, inglés, francés, portugués, árabe y persa.
 
 ## Cómo trabajamos
 

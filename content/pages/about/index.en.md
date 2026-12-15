@@ -1,7 +1,7 @@
 ---
 translationKey: about
 title: About CuroSee
-description: CuroSee helps families find a calmer balance with screens, with free courses, tools, articles and printables in five languages. Here is how we work.
+description: CuroSee helps families find a calmer balance with screens, with free courses, tools, articles and printables in six languages. Here is how we work.
 updated: "2026-12-11"
 sourceLocale: en
 translation:
@@ -18,7 +18,7 @@ We help families find a calmer balance with screens, so there is more room for t
 
 ## Why CuroSee exists
 
-> CuroSee started at home. I want to protect children from screen dependence, starting with my own family. I'm not against technology: I want children to use screens in a balanced, conscious way, with plenty of real alternatives, from board games to time outdoors. So I built what I wanted for my own family: clear answers based on research, small steps that fit a real evening, and ideas that lead away from the screen. Then I made it free, in five languages, for every family.
+> CuroSee started at home. I want to protect children from screen dependence, starting with my own family. I'm not against technology: I want children to use screens in a balanced, conscious way, with plenty of real alternatives, from board games to time outdoors. So I built what I wanted for my own family: clear answers based on research, small steps that fit a real evening, and ideas that lead away from the screen. Then I made it free, in six languages, for every family.
 
 **Amir Moradi**, founder. Made in France.
 
@@ -39,7 +39,7 @@ We help families find a calmer balance with screens, so there is more room for t
 - **[Articles](/articles)** that answer the questions parents ask.
 - **Printables** such as family agreements, charts and calendars.
 
-Everything is free, in English, French, Spanish, Arabic and Persian.
+Everything is free, in English, French, Spanish, Portuguese, Arabic and Persian.
 
 ## How we work
 
