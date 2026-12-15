@@ -9,7 +9,7 @@ category: parental-education
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 792af2a44654136e
+  sourceHash: b00c94ac3f2f3a89
 draft: false
 ---
 
@@ -30,8 +30,6 @@ Il est 22 h 40, à sept mois du Konkur (le concours d'entrée à l'université
 3. **Mets les applis sociales de côté jusqu'à l'examen.** Déconnecte-toi, ou retire-les de l'écran d'accueil, pour qu'il faille quelques gestes de plus pour en ouvrir une. Contrairement à un compte supprimé, c'est facile à annuler en juillet. Un téléphone basique sans internet convient aussi, si c'est ton choix.
 4. **Préviens une personne.** À un ami : « Jusqu'en juin, je suis hors ligne tous les soirs jusqu'à 21 h. Appelle-moi si c'est urgent. » À tes parents : « Voici mon plan. Vous pouvez me demander le dimanche comment ça se passe ? » Si ce sont les messages des amis qui sont difficiles : [la peur de manquer quelque chose](/articles/help-teens-with-fomo).
 5. **Protège ton sommeil pendant des semaines, pas une seule nuit.** Chez 88 étudiants américains équipés de capteurs de sommeil, un meilleur sommeil au cours du mois et de la semaine précédant un examen allait de pair avec de meilleures notes. Le sommeil de la veille, non.[^1] En Norvège, chez 7 798 élèves de 16 à 19 ans, un sommeil court allait de pair avec des notes plus basses.[^2] Ce sont deux liens, pas la preuve que le sommeil a fait monter les notes. Pour garder le téléphone hors de ta chambre la nuit : [voici comment](/articles/phones-out-of-the-bedroom).
-
-Notre cours [Reprogrammez votre journée](/courses/rewire-your-day) parle de journées qui ne tournent pas autour d'un écran ; son premier module est gratuit.
 
 ## Un téléphone sur le bureau vide-t-il le cerveau ?
 

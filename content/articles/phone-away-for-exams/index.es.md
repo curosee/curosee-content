@@ -9,7 +9,7 @@ category: parental-education
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 792af2a44654136e
+  sourceHash: b00c94ac3f2f3a89
 draft: false
 ---
 
@@ -30,8 +30,6 @@ Son las 22:40, a siete meses del Konkur iraní, del bac francés o de tus exáme
 3. **Aparta las aplicaciones sociales hasta el examen.** Cierra sesión o quítalas de la pantalla de inicio, para que abrir una cueste unos toques más. A diferencia de borrar la cuenta, es fácil de deshacer en julio. Un móvil básico sin internet también sirve, si lo eliges tú.
 4. **Díselo a una persona.** A un amigo: «Hasta junio no miro el móvil ninguna noche antes de las 9. Si es urgente, llámame». A tu madre o a tu padre: «Este es mi plan. ¿Me preguntas los domingos cómo va?». Si lo difícil son los mensajes de tus amigos: [el miedo a perderse algo](/articles/help-teens-with-fomo).
 5. **Protege tu sueño durante semanas, no una sola noche.** Entre 88 universitarios estadounidenses que llevaban pulseras que medían el sueño, dormir mejor durante el mes y la semana antes de un examen se asoció con mejores notas. Dormir bien la noche anterior, no.[^1] En Noruega, entre 7798 estudiantes de 16 a 19 años, dormir poco iba unido a notas más bajas.[^2] Las dos son asociaciones, no pruebas de que el sueño subiera las notas. Para dejar el móvil fuera de tu cuarto por la noche: [así se hace](/articles/phones-out-of-the-bedroom).
-
-Nuestro curso [Reprograma tu día](/courses/rewire-your-day) trata de días que no giran en torno a una pantalla; su primer módulo es gratuito.
 
 ## ¿Tener el móvil en la mesa te agota el cerebro?
 

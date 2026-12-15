@@ -9,7 +9,7 @@ category: parental-education
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 0130cf604affc7ae
+  sourceHash: ac7390a0ad3da72c
 draft: false
 ---
 
@@ -28,7 +28,7 @@ Votre téléphone devant vos enfants, c'est une autre question : voir [notre ar
 1. **Nommez ce que le scroll vous apporte.** Dites-le-vous : « C'est la seule heure qui est à moi. » Puis demandez-vous ce que vous en attendez : du calme, de la compagnie, un fou rire, ou simplement décrocher. Chaque réponse mène à autre chose qui pourrait vous l'apporter.
 2. **Choisissez votre demi-heure du soir au déjeuner.** Les décisions prises à 23 h le sont par la version la plus fatiguée de vous-même. Au déjeuner, choisissez une seule chose : un bain, un chapitre de livre, un appel à un ami, un thé sur le pas de la porte, ou rien du tout.
 3. **Donnez au scroll une fin visible.** Réglez une alarme à l'heure où vous aimeriez poser le téléphone, et laissez-la décider à la place de votre pouce. Un chargeur hors de la chambre aide ; pour l'installer, voir [sortir les téléphones de la chambre](/articles/phones-out-of-the-bedroom). Si vous vivez en couple, essayez : « Tu peux me le rappeler à 22 h 30 ? Je ferai pareil pour toi. »
-4. **Quand l'envie arrive, laissez passer la vague.** Les [cartes de poche Surfer sur l'envie](/printables/urge-surfing) vous guident : faites une pause, nommez l'envie, laissez-la monter puis redescendre comme une vague, mettez un peu de distance entre vous et le téléphone, puis choisissez délibérément. Notre cours [Reprenez le contrôle de votre attention](/courses/reclaim-your-attention) va plus loin ; le premier module est gratuit.
+4. **Quand l'envie arrive, laissez passer la vague.** Les [cartes de poche Surfer sur l'envie](/printables/urge-surfing) vous guident : faites une pause, nommez l'envie, laissez-la monter puis redescendre comme une vague, mettez un peu de distance entre vous et le téléphone, puis choisissez délibérément.
 5. **Recommencez demain.** Une soirée qui finit tard ne défait pas le plan. Écrivez le mot de demain au déjeuner.
 
 Votre heure de coucher est celle que vous avez choisie. Après une nuit de travail, ou si vous êtes seul avec les enfants, ce peut être 9 h du matin ou minuit.

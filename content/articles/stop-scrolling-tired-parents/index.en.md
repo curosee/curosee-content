@@ -27,7 +27,7 @@ Your phone in front of your children is a different question: see [parents' phon
 1. **Name what the scroll gives you.** Say it to yourself: "This is the only hour that's mine." Then ask what you want from it: quiet, company, a laugh, or switching off. Each one points to something else that could give it.
 2. **Choose tonight's half hour at lunchtime.** Decisions made at 11 p.m. are made by the most tired version of you. At lunch, pick one thing: a bath, a chapter of a book, a call to a friend, tea on the doorstep, or nothing at all.
 3. **Give the scroll an end you can see.** Set an alarm for the time you'd like to put the phone down, and let it decide rather than your thumb. A charger outside the bedroom helps; how to set one up is in [phones out of the bedroom](/articles/phones-out-of-the-bedroom). If you live with a partner, try: "Can you remind me at half ten? I'll do the same for you."
-4. **When the pull comes, ride it out.** The [urge-surfing pocket cards](/printables/urge-surfing) walk you through it: pause, name the urge, let it rise and fall like a wave, put some distance between you and the phone, then choose on purpose. Our course [Reclaim Your Attention](/courses/reclaim-your-attention) goes further; the first module is free.
+4. **When the pull comes, ride it out.** The [urge-surfing pocket cards](/printables/urge-surfing) walk you through it: pause, name the urge, let it rise and fall like a wave, put some distance between you and the phone, then choose on purpose.
 5. **Begin again tomorrow.** One late night doesn't undo the plan. Write tomorrow's note at lunch.
 
 Your bedtime is the one you chose. After a night shift, or on your own with the children, that may be 9 a.m. or midnight.

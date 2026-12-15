@@ -9,7 +9,7 @@ category: parental-education
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: 0130cf604affc7ae
+  sourceHash: ac7390a0ad3da72c
 draft: false
 ---
 
@@ -28,7 +28,7 @@ Tu móvil delante de tus hijos es otra cuestión: consulta [los hábitos de los 
 1. **Ponle nombre a lo que te da el scroll.** Dítelo: «Esta es la única hora que es mía». Luego pregúntate qué quieres de ella: calma, compañía, reírte o desconectar. Cada una apunta a otra cosa que también podría dártela.
 2. **Elige a mediodía la media hora de esta noche.** Las decisiones de las 23:00 las toma tu versión más cansada. A mediodía, elige una cosa: un baño, un capítulo de un libro, llamar a una amistad, un té en la puerta de casa o no hacer nada.
 3. **Ponle al scroll un final que puedas ver.** Pon una alarma a la hora a la que te gustaría dejar el móvil, y que decida ella y no tu pulgar. Un cargador fuera del dormitorio ayuda; cómo organizarlo está en [móviles fuera del dormitorio](/articles/phones-out-of-the-bedroom). Si vives en pareja, prueba: «¿Me avisas a las diez y media? Yo hago lo mismo por ti».
-4. **Cuando llegue el tirón, déjalo pasar como una ola.** Las tarjetas de bolsillo [Surfear las ganas](/printables/urge-surfing) te guían paso a paso: haz una pausa, ponle nombre a las ganas, deja que suban y bajen como una ola, pon algo de distancia entre tú y el móvil, y luego elige a propósito. Nuestro curso [Recupera tu atención](/courses/reclaim-your-attention) va más allá; el primer módulo es gratuito.
+4. **Cuando llegue el tirón, déjalo pasar como una ola.** Las tarjetas de bolsillo [Surfear las ganas](/printables/urge-surfing) te guían paso a paso: haz una pausa, ponle nombre a las ganas, deja que suban y bajen como una ola, pon algo de distancia entre tú y el móvil, y luego elige a propósito.
 5. **Vuelve a empezar mañana.** Una noche hasta tarde no deshace el plan. Escribe a mediodía la nota de mañana.
 
 Tu hora de dormir es la que tú eliges. Después de un turno de noche, o si estás a solas con los niños, puede ser a las 9 de la mañana o a medianoche.
