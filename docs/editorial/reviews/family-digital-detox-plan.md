@@ -134,4 +134,6 @@ Language es, round 2 (2026-12-12), language-es-r2: pass. Link text «Tarjetas de
 | Language ar        | pass    | f26d9b8dd60241b8 | language-ar-9    | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
 | Language fa        | pass    | bd8881247d152a83 | language-fa-fA   | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | e96c68e390d9e224 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | 6e19dbf5f4733bb6 | advisor          | 2026-12-11 |

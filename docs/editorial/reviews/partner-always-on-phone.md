@@ -162,4 +162,6 @@ Both sentences are in word for word (44b9255): «o les ha hecho lo mismo a los n
 | Language fr        | pass    | 9f7ad24ec84b91d7 | language-fr-12   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-11 | 2026-12-11 |
 | Language fa        | pass    | 11d3d6f901068130 | language-fa-11   | 2026-12-11 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | bc52fab3f412a457 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | aee5a304c68198ab | advisor          | 2026-12-11 |

@@ -130,4 +130,6 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. UNICEF advice now re
 | Language fa        | pass    | c2af668f8a1c990e | language-fa-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
 | Language fr        | pass    | 239cb04b22283e03 | language-fr-fB  | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | d440f616764d68b7 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | 8d37e28b63b2c5f8 | advisor         | 2026-12-11 |

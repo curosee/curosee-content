@@ -229,10 +229,10 @@ each other language is needed as soon as a kit exists in it. A claim counts in a
 | `claims[].id` | yes | key |  |
 | `claims[].verdict` | yes | `solid`, `careful` | careful: print only the wording given here |
 | `claims[].statement` | yes | object | The wording a child may read, word for word |
-| `claims[].statement.{en,es,ar,fa}` | no | text ≤ 200 |  |
+| `claims[].statement.{en,es,ar,fa,pt}` | no | text ≤ 200 |  |
 | `claims[].statement.fr` | yes | text ≤ 200 |  |
 | `claims[].teacherNote` | yes | object |  |
-| `claims[].teacherNote.{en,es,ar,fa}` | no | text ≤ 400 |  |
+| `claims[].teacherNote.{en,es,ar,fa,pt}` | no | text ≤ 400 |  |
 | `claims[].teacherNote.fr` | yes | text ≤ 400 |  |
 | `claims[].sources` | yes | list 1 to 8 of objects (below) |  |
 | `claims[].sources[].title` | yes | text ≤ 240 |  |
@@ -240,16 +240,16 @@ each other language is needed as soon as a kit exists in it. A claim counts in a
 | `claims[].sources[].opened` | yes | date YYYY-MM-DD | The day the source was opened again |
 | `claims[].sources[].read` | yes | `full`, `abstract` |  |
 | `safeguarding` | yes | object | The box on every teacher sheet, 1 to 4 paragraphs: no phone number |
-| `safeguarding.{en,es,ar,fa}` | no | list 1 to 4 of text ≤ 400 |  |
+| `safeguarding.{en,es,ar,fa,pt}` | no | list 1 to 4 of text ≤ 400 |  |
 | `safeguarding.fr` | yes | list 1 to 4 of text ≤ 400 |  |
 | `avoid` | yes | object | Words refused in pupil, poster, tracker, board and family text: the whole word and its regular forms; end an entry with * to refuse every longer word it starts |
-| `avoid.{en,es,ar,fa}` | no | list 1 to 100 of text ≤ 60 |  |
+| `avoid.{en,es,ar,fa,pt}` | no | list 1 to 100 of text ≤ 60 |  |
 | `avoid.fr` | yes | list 1 to 100 of text ≤ 60 |  |
 | `links` | no | object |  |
-| `links.{en,fr,es,ar,fa}` | no | list 0 to 12 of objects (below) |  |
-| `links.{en,fr,es,ar,fa}[].name` | yes | text ≤ 80 |  |
-| `links.{en,fr,es,ar,fa}[].url` | yes | https URL |  |
-| `links.{en,fr,es,ar,fa}[].text` | yes | text ≤ 160 |  |
+| `links.{en,fr,es,ar,fa,pt}` | no | list 0 to 12 of objects (below) |  |
+| `links.{en,fr,es,ar,fa,pt}[].name` | yes | text ≤ 80 |  |
+| `links.{en,fr,es,ar,fa,pt}[].url` | yes | https URL |  |
+| `links.{en,fr,es,ar,fa,pt}[].text` | yes | text ≤ 160 |  |
 
 <!-- /classroom:doc guideline -->
 

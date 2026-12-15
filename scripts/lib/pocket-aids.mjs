@@ -115,7 +115,7 @@ export function pocketAidHash(set) {
 
 /** Wording to avoid (content/guidelines/glossary.yml → terms.problematic-screen-use.avoid and avoid). */
 const AVOID =
-  /addict|\baccro\b|adicci|adict[oa]|إدمان|مدمن|اعتیاد|zombie|dopamin|\blazy\b|bad (?:parent|mother|father)|mauvaise? (?:parent|mère|père)|paresseu|perezos/i;
+  /addict|\baccro\b|adicci|adict[oa]|إدمان|مدمن|اعتیاد|\bvici[aáo]|vício|zombie|zumbi|dopamin|\blazy\b|bad (?:parent|mother|father)|mauvaise? (?:parent|mère|père)|paresseu|perezos|preguiços|\bmau pai\b|\bmá mãe\b/i;
 
 /** Directional formatting characters: the app sets `dir`, so copy must not carry its own marks. */
 export const BIDI_MARKS = /[‎‏؜‪-‮⁦-⁩]/;
@@ -128,6 +128,7 @@ export const LOCALE_RULES = {
     [/(?<![  ])[:;?!»]|«(?![  ])/, 'needs a non-breaking space before : ; ? ! » and after «'],
   ],
   es: [[/["']/, 'use typographic quotes (“ ”)']],
+  pt: [[/["']/, 'use typographic quotes (“ ”)']],
   ar: [
     [/[,;?]/, 'use Arabic punctuation (، ؛ ؟)'],
     [/["']/, 'use « » quotes'],

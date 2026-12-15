@@ -1,0 +1,60 @@
+translationKey: micro-alternatives
+code: S3
+persona: self
+icon: glyph-paint
+title: "Em vez de rolar a tela"
+description: "Oito coisinhas para fazer quando a mão vai ao celular. Cada uma leva cinco minutos ou menos, em qualquer lugar, com quase nada."
+updated: "2026-12-10"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "efc79d6b58296e32"
+cards:
+  - id: s3-01
+    icon: sticker-rainbow
+    ageBands: ["13-17", "adults"]
+    title: "Na fila"
+    front: "Esperando? Deixe os olhos passearem, em vez do polegar."
+    back: "Ache cinco coisas da mesma cor ao seu redor. Depois invente uma história curta sobre uma delas."
+  - id: s3-02
+    icon: glyph-paint
+    ageBands: ["13-17", "adults"]
+    title: "Desenho de dois minutos"
+    front: "Tem uma caneta por perto? Desenhe por dois minutos."
+    back: "Desenhe seu copo, sua mão ou a vista sem tirar a caneta do papel. Não precisa ficar bonito."
+  - id: s3-03
+    icon: glyph-book
+    ageBands: ["13-17", "adults"]
+    title: "Só uma página"
+    front: "Leia uma página. Só uma. Depois pare, ou continue."
+    back: "Deixe um livro ou revista onde o celular costuma ficar, como o sofá ou a cabeceira. Pegue-o primeiro."
+  - id: s3-04
+    icon: glyph-music
+    ageBands: ["13-17", "adults"]
+    title: "Pausa com música"
+    front: "Uma música, sem tela. Ouça ou dance."
+    back: "Toque uma música, vire o celular para baixo e siga um instrumento até o fim. Ou cante baixinho e se mexa."
+  - id: s3-05
+    icon: glyph-plant
+    ageBands: ["13-17", "adults"]
+    title: "Minuto verde"
+    front: "Vá dar um oi para algo verde."
+    back: "Regue uma planta, toque numa folha ou olhe uma árvore pela janela por um minuto. Descubra um detalhe novo."
+  - id: s3-06
+    icon: glyph-ball
+    ageBands: ["13-17", "adults"]
+    title: "Alongue e olhe longe"
+    front: "Levante os braços, gire os ombros, olhe para longe."
+    back: "Mantenha cada posição por três respirações lentas. Deixe os olhos descansarem na coisa mais distante que você vê."
+  - id: s3-07
+    icon: glyph-talk
+    ageBands: ["13-17", "adults"]
+    title: "Um oi de verdade"
+    front: "Quer companhia? Dê um oi para alguém que você conhece."
+    back: "Pergunte: “Como está o seu dia?”. Ninguém por perto? Escreva duas linhas num papel para entregar a alguém depois."
+  - id: s3-08
+    icon: glyph-sleep
+    ageBands: ["13-17", "adults"]
+    title: "Feche o dia"
+    front: "O dia acabou. Meu celular pode descansar, e eu também."
+    back: "Ligue o celular na tomada fora do quarto. No papel, escreva a primeira tarefa de amanhã e um bom momento de hoje."

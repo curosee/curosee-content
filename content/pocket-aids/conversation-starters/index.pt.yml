@@ -1,0 +1,60 @@
+translationKey: conversation-starters
+code: H1
+persona: supporter
+icon: glyph-talk
+title: "Abrindo a conversa"
+description: "Oito jeitos gentis de falar sobre telas com alguém de quem você gosta. Faça uma pergunta, escute bem e deixe a porta aberta."
+updated: "2026-12-10"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "df4090acafb784cd"
+cards:
+  - id: h1-01
+    icon: sticker-heart
+    ageBands: ["13-17", "adults"]
+    title: "Comece com carinho"
+    front: "Sinto falta de passar tempo com você. Vamos tomar um café ou um chá esta semana?"
+    back: "Escolha um momento calmo, longe de qualquer discussão. Proponha algo simples e deixe as telas fora da primeira frase."
+  - id: h1-02
+    icon: glyph-talk
+    ageBands: ["13-17", "adults"]
+    title: "Pergunte primeiro"
+    front: "Tem uma coisa que eu gostaria de conversar. Agora é um bom momento?"
+    back: "Se a resposta for não, diga “Agradeço por me dizer” e pergunte quando seria melhor. Esperar mostra respeito."
+  - id: h1-03
+    icon: sticker-leaf
+    ageBands: ["13-17", "adults"]
+    title: "O que eu notei"
+    front: "Você parece com pouca energia ultimamente. Como você está, de verdade?"
+    back: "Cite uma coisa que viu, sem “sempre” nem “nunca”. Depois fique em silêncio e conte até dez, em pensamento."
+  - id: h1-04
+    icon: glyph-board-game
+    ageBands: ["13-17", "adults"]
+    title: "O que isso te dá"
+    front: "Do que você mais gosta nisso? Eu gostaria de entender."
+    back: "Procure a necessidade por trás da tela: descanso, amigos, sentir-se capaz. Depois repita o que ouviu com suas palavras."
+  - id: h1-05
+    icon: sticker-star
+    ageBands: ["13-17", "adults"]
+    title: "De zero a dez"
+    front: "De 0 a 10, quão feliz você está com seu tempo de tela?"
+    back: "Agradeça e pergunte: “O que faria isso subir um ponto?”. Deixe a pessoa achar a resposta, sem dar dicas."
+  - id: h1-06
+    icon: glyph-phone-basket
+    ageBands: ["13-17", "adults"]
+    title: "Eu também"
+    front: "Para mim também é difícil largar o celular. Vamos tentar algo juntos?"
+    back: "Proponha um pequeno plano a dois para esta semana, como uma refeição sem celular ou uma caminhada. Cumpra a sua parte."
+  - id: h1-07
+    icon: sticker-rainbow
+    ageBands: ["13-17", "adults"]
+    title: "Ofereça ajuda"
+    front: "Você não precisa lidar com isso sozinho. Vamos procurar apoio juntos?"
+    back: "Ofereça um passo: médico ou psicólogo. Se alguém estiver em perigo imediato, ligue para o número de emergência local."
+  - id: h1-08
+    icon: sticker-sun
+    ageBands: ["13-17", "adults"]
+    title: "A porta fica aberta"
+    front: "Não precisa responder agora. Eu me importo com você e estou aqui quando quiser conversar."
+    back: "Pare por aqui e façam algo comum juntos. Cuide de você também: conte a um amigo como você se sente."

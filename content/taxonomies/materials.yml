@@ -7,203 +7,203 @@
 # food:  needs hazard "food-allergy" and a safetyNote. Alcohol and pork are never used.
 # nature: found outside, not bought.
 #
-# Labels are shown on activity cards under "What you need". fr/es/ar/fa are AI-drafted (machine) and need a
+# Labels are shown on activity cards under "What you need". fr/es/ar/fa/pt are AI-drafted (machine) and need a
 # native review together with the activities.
 
 ball:
-  labels: { en: a soft ball, fr: un ballon souple, es: una pelota blanda, ar: كرة لينة, fa: یک توپ نرم }
+  labels: { en: a soft ball, fr: un ballon souple, es: una pelota blanda, ar: كرة لينة, fa: یک توپ نرم, pt: uma bola macia }
   under3: true
 basket:
-  labels: { en: a basket, fr: un panier, es: una cesta, ar: سلة, fa: یک سبد }
+  labels: { en: a basket, fr: un panier, es: una cesta, ar: سلة, fa: یک سبد, pt: um cesto }
   under3: true
 bicycles:
-  labels: { en: bicycles, fr: des vélos, es: bicicletas, ar: دراجات هوائية, fa: دوچرخه }
+  labels: { en: bicycles, fr: des vélos, es: bicicletas, ar: دراجات هوائية, fa: دوچرخه, pt: bicicletas }
   under3: false
 blankets:
-  labels: { en: blankets, fr: des couvertures, es: mantas, ar: بطانيات, fa: پتو }
+  labels: { en: blankets, fr: des couvertures, es: mantas, ar: بطانيات, fa: پتو, pt: cobertores }
   under3: true
 board-game:
-  labels: { en: a board game, fr: un jeu de société, es: un juego de mesa, ar: لعبة لوحية, fa: یک بازی رومیزی }
+  labels: { en: a board game, fr: un jeu de société, es: un juego de mesa, ar: لعبة لوحية, fa: یک بازی رومیزی, pt: um jogo de tabuleiro }
   under3: false
 books:
-  labels: { en: books, fr: des livres, es: libros, ar: كتب, fa: کتاب }
+  labels: { en: books, fr: des livres, es: libros, ar: كتب, fa: کتاب, pt: livros }
   under3: true
 bowl:
-  labels: { en: a bowl, fr: un bol, es: un cuenco, ar: وعاء, fa: یک کاسه }
+  labels: { en: a bowl, fr: un bol, es: un cuenco, ar: وعاء, fa: یک کاسه, pt: uma tigela }
   under3: false
 bucket:
-  labels: { en: a bucket, fr: un seau, es: un cubo o balde, ar: دلو, fa: یک سطل }
+  labels: { en: a bucket, fr: un seau, es: un cubo o balde, ar: دلو, fa: یک سطل, pt: um balde }
   under3: true
 cardboard-box:
-  labels: { en: a cardboard box, fr: un carton, es: una caja de cartón, ar: صندوق كرتون, fa: یک جعبهٔ مقوایی }
+  labels: { en: a cardboard box, fr: un carton, es: una caja de cartón, ar: صندوق كرتون, fa: یک جعبهٔ مقوایی, pt: uma caixa de papelão }
   under3: true
 chairs:
-  labels: { en: chairs, fr: des chaises, es: sillas, ar: كراسٍ, fa: صندلی }
+  labels: { en: chairs, fr: des chaises, es: sillas, ar: كراسٍ, fa: صندلی, pt: cadeiras }
   under3: false
 cloth-bag:
-  labels: { en: a cloth bag, fr: un sac en tissu, es: una bolsa de tela, ar: كيس من القماش, fa: یک کیسهٔ پارچه‌ای }
+  labels: { en: a cloth bag, fr: un sac en tissu, es: una bolsa de tela, ar: كيس من القماش, fa: یک کیسهٔ پارچه‌ای, pt: uma sacola de pano }
   under3: false
 clothes-pegs:
-  labels: { en: clothes pegs, fr: des pinces à linge, es: pinzas de la ropa, ar: مشابك غسيل, fa: گیرهٔ لباس }
+  labels: { en: clothes pegs, fr: des pinces à linge, es: pinzas de la ropa, ar: مشابك غسيل, fa: گیرهٔ لباس, pt: prendedores de roupa }
   under3: false
 cooking-pot:
-  labels: { en: a cooking pot, fr: une casserole, es: una olla, ar: قدر طبخ, fa: یک قابلمه }
+  labels: { en: a cooking pot, fr: une casserole, es: una olla, ar: قدر طبخ, fa: یک قابلمه, pt: uma panela }
   under3: false
 cushions:
-  labels: { en: cushions, fr: des coussins, es: cojines, ar: وسائد, fa: کوسن }
+  labels: { en: cushions, fr: des coussins, es: cojines, ar: وسائد, fa: کوسن, pt: almofadas }
   under3: true
 dried-beans:
-  labels: { en: a few dried beans, fr: quelques haricots secs, es: unos frijoles secos, ar: بضع حبات فاصولياء جافة, fa: چند دانه لوبیای خشک }
+  labels: { en: a few dried beans, fr: quelques haricots secs, es: unos frijoles secos, ar: بضع حبات فاصولياء جافة, fa: چند دانه لوبیای خشک, pt: alguns grãos de feijão secos }
   under3: false
 envelopes:
-  labels: { en: envelopes and stamps, fr: des enveloppes et des timbres, es: sobres y sellos, ar: مغلفات وطوابع, fa: پاکت و تمبر }
+  labels: { en: envelopes and stamps, fr: des enveloppes et des timbres, es: sobres y sellos, ar: مغلفات وطوابع, fa: پاکت و تمبر, pt: envelopes e selos }
   under3: false
 flour:
-  labels: { en: flour, fr: de la farine, es: harina, ar: دقيق, fa: آرد }
+  labels: { en: flour, fr: de la farine, es: harina, ar: دقيق, fa: آرد, pt: farinha }
   under3: false
   food: true
 fruit:
-  labels: { en: fruit, fr: des fruits, es: fruta, ar: فاكهة, fa: میوه }
+  labels: { en: fruit, fr: des fruits, es: fruta, ar: فاكهة, fa: میوه, pt: frutas }
   under3: false
   food: true
 glass-jar:
-  labels: { en: a clean glass jar, fr: un bocal en verre propre, es: un tarro de cristal limpio, ar: برطمان زجاجي نظيف, fa: یک شیشهٔ تمیز }
+  labels: { en: a clean glass jar, fr: un bocal en verre propre, es: un tarro de cristal limpio, ar: برطمان زجاجي نظيف, fa: یک شیشهٔ تمیز, pt: um pote de vidro limpo }
   under3: false
 glue-stick:
-  labels: { en: a glue stick, fr: un bâton de colle, es: una barra de pegamento, ar: قلم لاصق, fa: چسب ماتیکی }
+  labels: { en: a glue stick, fr: un bâton de colle, es: una barra de pegamento, ar: قلم لاصق, fa: چسب ماتیکی, pt: uma cola em bastão }
   under3: false
 helmets:
-  labels: { en: helmets, fr: des casques, es: cascos, ar: خوذات, fa: کلاه ایمنی }
+  labels: { en: helmets, fr: des casques, es: cascos, ar: خوذات, fa: کلاه ایمنی, pt: capacetes }
   under3: false
 ingredients:
-  labels: { en: the recipe ingredients, fr: les ingrédients de la recette, es: los ingredientes de la receta, ar: مكونات الوصفة, fa: مواد لازم دستور پخت }
+  labels: { en: the recipe ingredients, fr: les ingrédients de la recette, es: los ingredientes de la receta, ar: مكونات الوصفة, fa: مواد لازم دستور پخت, pt: os ingredientes da receita }
   under3: false
   food: true
 jigsaw-puzzle:
-  labels: { en: a jigsaw puzzle, fr: un puzzle, es: un rompecabezas, ar: أحجية تركيب الصور, fa: یک پازل }
+  labels: { en: a jigsaw puzzle, fr: un puzzle, es: un rompecabezas, ar: أحجية تركيب الصور, fa: یک پازل, pt: um quebra-cabeça }
   under3: false
 kitchen-knife:
-  labels: { en: a kitchen knife (for adults), fr: un couteau de cuisine (pour l'adulte), es: un cuchillo de cocina (para el adulto), ar: سكين مطبخ (للكبار), fa: چاقوی آشپزخانه (برای بزرگ‌ترها) }
+  labels: { en: a kitchen knife (for adults), fr: un couteau de cuisine (pour l'adulte), es: un cuchillo de cocina (para el adulto), ar: سكين مطبخ (للكبار), fa: چاقوی آشپزخانه (برای بزرگ‌ترها), pt: uma faca de cozinha (para adultos) }
   under3: false
   sharp: true
 kitchen-paper:
-  labels: { en: kitchen paper, fr: de l'essuie-tout, es: papel de cocina, ar: مناديل مطبخ ورقية, fa: دستمال کاغذی آشپزخانه }
+  labels: { en: kitchen paper, fr: de l'essuie-tout, es: papel de cocina, ar: مناديل مطبخ ورقية, fa: دستمال کاغذی آشپزخانه, pt: papel-toalha }
   under3: false
 large-lids:
-  labels: { en: large plastic lids, fr: de grands couvercles en plastique, es: tapas grandes de plástico, ar: أغطية بلاستيكية كبيرة, fa: درهای پلاستیکی بزرگ }
+  labels: { en: large plastic lids, fr: de grands couvercles en plastique, es: tapas grandes de plástico, ar: أغطية بلاستيكية كبيرة, fa: درهای پلاستیکی بزرگ, pt: tampas grandes de plástico }
   under3: true
 large-spoons:
-  labels: { en: large plastic spoons or scoops, fr: de grandes cuillères en plastique, es: cucharas grandes de plástico, ar: ملاعق بلاستيكية كبيرة, fa: قاشق‌های پلاستیکی بزرگ }
+  labels: { en: large plastic spoons or scoops, fr: de grandes cuillères en plastique, es: cucharas grandes de plástico, ar: ملاعق بلاستيكية كبيرة, fa: قاشق‌های پلاستیکی بزرگ, pt: colheres grandes ou conchas de plástico }
   under3: true
 large-vegetables:
-  labels: { en: large whole vegetables, fr: de gros légumes entiers, es: verduras grandes enteras, ar: خضار كبيرة كاملة, fa: سبزیجات درشت و کامل }
+  labels: { en: large whole vegetables, fr: de gros légumes entiers, es: verduras grandes enteras, ar: خضار كبيرة كاملة, fa: سبزیجات درشت و کامل, pt: legumes grandes inteiros }
   under3: true
   food: true
 leaves:
-  labels: { en: fallen leaves, fr: des feuilles mortes, es: hojas caídas, ar: أوراق شجر متساقطة, fa: برگ‌های ریخته }
+  labels: { en: fallen leaves, fr: des feuilles mortes, es: hojas caídas, ar: أوراق شجر متساقطة, fa: برگ‌های ریخته, pt: folhas caídas }
   under3: false
   nature: true
 lentils:
-  labels: { en: lentils, fr: des lentilles, es: lentejas, ar: عدس, fa: عدس }
+  labels: { en: lentils, fr: des lentilles, es: lentejas, ar: عدس, fa: عدس, pt: lentilhas }
   under3: false
   food: true
 markers:
-  labels: { en: markers, fr: des feutres, es: marcadores, ar: أقلام تلوين, fa: ماژیک }
+  labels: { en: markers, fr: des feutres, es: marcadores, ar: أقلام تلوين, fa: ماژیک, pt: canetinhas }
   under3: false
 mixing-bowl:
-  labels: { en: a mixing bowl, fr: un saladier, es: un bol grande, ar: وعاء خلط, fa: یک کاسهٔ بزرگ }
+  labels: { en: a mixing bowl, fr: un saladier, es: un bol grande, ar: وعاء خلط, fa: یک کاسهٔ بزرگ, pt: uma tigela grande }
   under3: false
 notebook:
-  labels: { en: a notebook, fr: un carnet, es: una libreta, ar: دفتر, fa: یک دفترچه }
+  labels: { en: a notebook, fr: un carnet, es: una libreta, ar: دفتر, fa: یک دفترچه, pt: um caderno }
   under3: false
 paper:
-  labels: { en: paper, fr: du papier, es: papel, ar: ورق, fa: کاغذ }
+  labels: { en: paper, fr: du papier, es: papel, ar: ورق, fa: کاغذ, pt: papel }
   under3: false
 pencils:
-  labels: { en: pencils, fr: des crayons, es: lápices, ar: أقلام رصاص, fa: مداد }
+  labels: { en: pencils, fr: des crayons, es: lápices, ar: أقلام رصاص, fa: مداد, pt: lápis }
   under3: false
 picnic-food:
-  labels: { en: picnic food, fr: un pique-nique, es: comida para el pícnic, ar: طعام النزهة, fa: خوراکی پیک‌نیک }
+  labels: { en: picnic food, fr: un pique-nique, es: comida para el pícnic, ar: طعام النزهة, fa: خوراکی پیک‌نیک, pt: comida de piquenique }
   under3: true
   food: true
 picture-books:
-  labels: { en: sturdy board books, fr: des livres cartonnés, es: libros de cartón duro, ar: كتب مصورة مقواة, fa: کتاب‌های تصویری مقوایی }
+  labels: { en: sturdy board books, fr: des livres cartonnés, es: libros de cartón duro, ar: كتب مصورة مقواة, fa: کتاب‌های تصویری مقوایی, pt: livros cartonados resistentes }
   under3: true
 plant-pot:
-  labels: { en: a plant pot, fr: un pot de fleurs, es: una maceta, ar: أصيص زرع, fa: یک گلدان }
+  labels: { en: a plant pot, fr: un pot de fleurs, es: una maceta, ar: أصيص زرع, fa: یک گلدان, pt: um vaso de planta }
   under3: false
 plastic-containers:
-  labels: { en: plastic tubs and boxes, fr: des boîtes en plastique, es: recipientes de plástico, ar: علب بلاستيكية, fa: ظرف‌های پلاستیکی }
+  labels: { en: plastic tubs and boxes, fr: des boîtes en plastique, es: recipientes de plástico, ar: علب بلاستيكية, fa: ظرف‌های پلاستیکی, pt: potes e caixas de plástico }
   under3: true
 plastic-cups:
-  labels: { en: plastic cups, fr: des gobelets en plastique, es: vasos de plástico, ar: أكواب بلاستيكية, fa: لیوان‌های پلاستیکی }
+  labels: { en: plastic cups, fr: des gobelets en plastique, es: vasos de plástico, ar: أكواب بلاستيكية, fa: لیوان‌های پلاستیکی, pt: copos de plástico }
   under3: true
 plates:
-  labels: { en: plates, fr: des assiettes, es: platos, ar: أطباق, fa: بشقاب }
+  labels: { en: plates, fr: des assiettes, es: platos, ar: أطباق, fa: بشقاب, pt: pratos }
   under3: false
 playing-cards:
-  labels: { en: a deck of playing cards, fr: un jeu de cartes, es: una baraja de cartas, ar: مجموعة أوراق لعب, fa: یک دست ورق بازی }
+  labels: { en: a deck of playing cards, fr: un jeu de cartes, es: una baraja de cartas, ar: مجموعة أوراق لعب, fa: یک دست ورق بازی, pt: um baralho }
   under3: false
 pots-and-pans:
-  labels: { en: pots and pans, fr: des casseroles, es: ollas y cazos, ar: قدور وأوانٍ, fa: قابلمه و ماهیتابه }
+  labels: { en: pots and pans, fr: des casseroles, es: ollas y cazos, ar: قدور وأوانٍ, fa: قابلمه و ماهیتابه, pt: panelas e frigideiras }
   under3: true
 raincoats-and-boots:
-  labels: { en: raincoats and boots, fr: des imperméables et des bottes, es: impermeables y botas, ar: معاطف مطر وأحذية طويلة, fa: بارانی و چکمه }
+  labels: { en: raincoats and boots, fr: des imperméables et des bottes, es: impermeables y botas, ar: معاطف مطر وأحذية طويلة, fa: بارانی و چکمه, pt: capas de chuva e botas }
   under3: true
 salt:
-  labels: { en: salt, fr: du sel, es: sal, ar: ملح, fa: نمک }
+  labels: { en: salt, fr: du sel, es: sal, ar: ملح, fa: نمک, pt: sal }
   under3: false
   food: true
 scarf:
-  labels: { en: a light scarf, fr: un foulard léger, es: un pañuelo fino, ar: وشاح خفيف, fa: یک روسری یا شال نازک }
+  labels: { en: a light scarf, fr: un foulard léger, es: un pañuelo fino, ar: وشاح خفيف, fa: یک روسری یا شال نازک, pt: um lenço leve }
   under3: true
 scissors:
-  labels: { en: child-safe scissors, fr: des ciseaux à bouts ronds, es: tijeras de punta redonda, ar: مقص آمن للأطفال, fa: قیچی بچه‌گانه }
+  labels: { en: child-safe scissors, fr: des ciseaux à bouts ronds, es: tijeras de punta redonda, ar: مقص آمن للأطفال, fa: قیچی بچه‌گانه, pt: tesoura sem ponta para crianças }
   under3: false
   sharp: true
 seeds:
-  labels: { en: seeds, fr: des graines, es: semillas, ar: بذور, fa: بذر }
+  labels: { en: seeds, fr: des graines, es: semillas, ar: بذور, fa: بذر, pt: sementes }
   under3: false
 socks:
-  labels: { en: socks, fr: des chaussettes, es: calcetines, ar: جوارب, fa: جوراب }
+  labels: { en: socks, fr: des chaussettes, es: calcetines, ar: جوارب, fa: جوراب, pt: meias }
   under3: true
 soft-toy:
-  labels: { en: a soft toy, fr: une peluche, es: un peluche, ar: دمية محشوة, fa: یک عروسک پارچه‌ای }
+  labels: { en: a soft toy, fr: une peluche, es: un peluche, ar: دمية محشوة, fa: یک عروسک پارچه‌ای, pt: um bicho de pelúcia }
   under3: true
 soil:
-  labels: { en: potting soil, fr: du terreau, es: tierra para macetas, ar: تربة زراعية, fa: خاک گلدان }
+  labels: { en: potting soil, fr: du terreau, es: tierra para macetas, ar: تربة زراعية, fa: خاک گلدان, pt: terra para vasos }
   under3: false
 string:
-  labels: { en: string, fr: de la ficelle, es: cordel, ar: خيط, fa: نخ }
+  labels: { en: string, fr: de la ficelle, es: cordel, ar: خيط, fa: نخ, pt: barbante }
   under3: false
 tape:
-  labels: { en: masking tape, fr: du ruban adhésif de masquage, es: cinta adhesiva de papel, ar: شريط لاصق ورقي, fa: چسب کاغذی }
+  labels: { en: masking tape, fr: du ruban adhésif de masquage, es: cinta adhesiva de papel, ar: شريط لاصق ورقي, fa: چسب کاغذی, pt: fita crepe }
   under3: false
 torch:
-  labels: { en: a torch, fr: une lampe de poche, es: una linterna, ar: مصباح يدوي, fa: یک چراغ‌قوه }
+  labels: { en: a torch, fr: une lampe de poche, es: una linterna, ar: مصباح يدوي, fa: یک چراغ‌قوه, pt: uma lanterna }
   under3: false
 towels:
-  labels: { en: towels, fr: des serviettes, es: toallas, ar: مناشف, fa: حوله }
+  labels: { en: towels, fr: des serviettes, es: toallas, ar: مناشف, fa: حوله, pt: toalhas }
   under3: true
 vegetables:
-  labels: { en: vegetables, fr: des légumes, es: verduras, ar: خضار, fa: سبزیجات }
+  labels: { en: vegetables, fr: des légumes, es: verduras, ar: خضار, fa: سبزیجات, pt: legumes }
   under3: false
   food: true
 warm-clothes:
-  labels: { en: warm clothes, fr: des vêtements chauds, es: ropa de abrigo, ar: ملابس دافئة, fa: لباس گرم }
+  labels: { en: warm clothes, fr: des vêtements chauds, es: ropa de abrigo, ar: ملابس دافئة, fa: لباس گرم, pt: roupas quentes }
   under3: true
 washing-up-bowl:
-  labels: { en: a washing-up bowl, fr: une bassine, es: una palangana, ar: طست, fa: یک تشت }
+  labels: { en: a washing-up bowl, fr: une bassine, es: una palangana, ar: طست, fa: یک تشت, pt: uma bacia }
   under3: true
 washing-up-liquid:
-  labels: { en: washing-up liquid, fr: du liquide vaisselle, es: jabón líquido para platos, ar: سائل غسيل الأطباق, fa: مایع ظرف‌شویی }
+  labels: { en: washing-up liquid, fr: du liquide vaisselle, es: jabón líquido para platos, ar: سائل غسيل الأطباق, fa: مایع ظرف‌شویی, pt: detergente de louça }
   under3: false
 water:
-  labels: { en: water, fr: de l'eau, es: agua, ar: ماء, fa: آب }
+  labels: { en: water, fr: de l'eau, es: agua, ar: ماء, fa: آب, pt: água }
   under3: true
 water-bottle:
-  labels: { en: a water bottle, fr: une gourde, es: una botella de agua, ar: زجاجة ماء, fa: یک بطری آب }
+  labels: { en: a water bottle, fr: une gourde, es: una botella de agua, ar: زجاجة ماء, fa: یک بطری آب, pt: uma garrafa de água }
   under3: true
 wooden-spoons:
-  labels: { en: wooden spoons, fr: des cuillères en bois, es: cucharas de madera, ar: ملاعق خشبية, fa: قاشق‌های چوبی }
+  labels: { en: wooden spoons, fr: des cuillères en bois, es: cucharas de madera, ar: ملاعق خشبية, fa: قاشق‌های چوبی, pt: colheres de pau }
   under3: true

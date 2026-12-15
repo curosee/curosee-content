@@ -111,4 +111,6 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Oxford definition no
 | Language es        | pass                                        | da3b894137a34f63 | language-es-fB  | 2026-12-12 |
 | Translator fa      | written                                     |                  | translator-fa-3 | 2026-12-11 |
 | Language fa        | pass                                        | 8851ced7e25ebe58 | language-fa-fB  | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | 95610d72c375d4d5 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass                                        | a5449cb84a9cafaf | advisor         | 2026-12-11 |

@@ -1,0 +1,60 @@
+translationKey: break-calm-down
+code: T5
+persona: teacher
+icon: sticker-moon
+title: "Pausas calmas para a turma"
+description: "Oito pausas calmas para a turma toda depois de um momento agitado: respiração lenta, alongamentos suaves, escuta. Para professores: sentados, sem preparo."
+updated: "2026-12-14"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "f1b381829c4e0aa5"
+cards:
+  - id: t5-01
+    icon: sticker-heart
+    ageBands: ["6-9", "10-12"]
+    title: "Aperte e solte"
+    front: "Aperte as mãos, como se segurasse um limão. Solte. Levante os ombros. Deixe cair. Como estão agora?"
+    back: "1 a 2 minutos, sentados, três vezes cada. Aperto suave, nunca forte; continue respirando. Mãos, ombros ou dedos dos pés."
+  - id: t5-02
+    icon: sticker-leaf
+    ageBands: ["6-9", "10-12"]
+    title: "Chuva fininha"
+    front: "Chuva fininha: esfregue as mãos… bata um dedo na palma… depois dois… bata de leve nos joelhos… e volte ao silêncio."
+    back: "2 minutos, sentados. A turma imita você; tudo suave, sem bater os pés. Vale participar só olhando ou mexendo-se sem som."
+  - id: t5-03
+    icon: sticker-rainbow
+    ageBands: ["6-9", "10-12"]
+    title: "Braços de arco-íris"
+    front: "Coluna reta, desenhe um arco-íris: braços para cima, inspire; para baixo, expire. Só até onde for bom. Tontura? Pare."
+    back: "1 minuto, sentados, três vezes. Devagar, sem balançar. Um braço ou só as mãos podem desenhar. Tontura? Pare e descanse."
+  - id: t5-04
+    icon: sticker-star
+    ageBands: ["6-9", "10-12"]
+    title: "Contorne a mão"
+    front: "Abra uma mão como uma estrela, ou use a mesa. Suba por um dedo: inspire. Desça: expire. Tontura? Pare e descanse."
+    back: "1 minuto, sentados, cada dedo uma vez. No ar, se for mais fácil. Devagar, sem prender o ar. Tosse ou tontura? Pare."
+  - id: t5-05
+    icon: glyph-plant
+    ageBands: ["6-9", "10-12"]
+    title: "Flor e sopa quente"
+    front: "Inspire devagar, como quem cheira uma flor. Expire devagar, como quem esfria uma sopa. De novo. Tontura? Pare."
+    back: "1 minuto, sentados, 4 ou 5 vezes. Respirações pequenas e leves, sem prender. Com tontura, pare e respire normal."
+  - id: t5-06
+    icon: sticker-moon
+    ageBands: ["6-9", "10-12"]
+    title: "Câmera lenta"
+    front: "Vamos nos mover em câmera lenta, como astronautas: levante uma mão… acene… toque o nariz… mãos de volta na mesa."
+    back: "1 minuto, sentados. Muito, muito devagar. Qualquer parte serve: mão, dedo, pé, cabeça. Em silêncio; som baixinho vale."
+  - id: t5-07
+    icon: glyph-paint
+    ageBands: ["6-9", "10-12"]
+    title: "Concha de caracol"
+    front: "Com um dedo, desenhe uma concha de caracol na mesa, girando devagar até o centro. Agora devagar, de volta para fora."
+    back: "1 minuto, sentados, duas vezes. Um dedo, um cotovelo ou só os olhos podem desenhar. Sem papel. Termine de mãos quietas."
+  - id: t5-08
+    icon: sticker-leaf
+    ageBands: ["6-9", "10-12"]
+    title: "Minuto de silêncio"
+    front: "Fique à vontade. Olhe para as mãos ou feche os olhos. O que você ouve? Sente a cadeira? Responda só em pensamento."
+    back: "30 segundos (6 a 8 anos) ou 1 minuto (9 a 12), sentados. Fechar os olhos é opção, nunca pedido. Ao fim: olhos abertos."

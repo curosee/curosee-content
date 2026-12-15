@@ -1,0 +1,205 @@
+translationKey: my-sleep
+kind: session
+order: 1
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-15"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "e509c9572553a6e6"
+icon: glyph-sleep
+title: "Meu sono"
+bigIdea: "Meu corpo e meu cérebro precisam de sono; à noite, as telas podem dormir longe da minha cama."
+skill: "Eu escolho um hábito da noite e experimento durante cinco dias."
+description: "Aula de 40 minutos para crianças de 6 a 12 anos: para que serve o sono, onde uma tela pode dormir à noite e um hábito da noite para experimentar por cinco dias."
+claims:
+  - sleep-need
+  - sleep-attention
+  - screens-in-bedroom
+  - screens-before-bed
+teacher:
+  goal: "Cada aluno liga o sono ao corpo e ao cérebro, descobre onde uma tela pode dormir à noite e escolhe um hábito da noite para cinco dias."
+  materials:
+    - "Ficha do aluno, uma por aluno: 6 a 8 anos ou 9 a 12 anos, conforme o leitor"
+    - "Ficha da família, uma por aluno; canhoto opcional, nunca cobrado"
+    - "O caderno de recados, onde se cola as duas fichas dobradas; cola"
+    - "Lápis de cor; um livro da turma para emprestar"
+    - "Uma caixa opaca com furo para a mão, um pote colado no fundo; pompons"
+    - "O cartaz (registro da turma) e a tabela de acompanhamento; sem projetor"
+  parts:
+    - steps:
+        - minutes: 5
+          title: "O que ajuda a adormecer"
+          board: "Duas colunas: “ajuda a adormecer” e “atrapalha o sono”"
+          do: "Em duplas, ideias para uma criança da idade deles; depois, juntem tudo. Anote sem julgar, em termos gerais. Não acrescente as telas."
+          ask:
+            - "O que ajuda uma criança a adormecer, ou atrapalha?"
+          listenFor:
+            - "O bichinho de pelúcia, uma história; o barulho, o medo, o tablet."
+        - minutes: 8
+          title: "Para que serve o sono?"
+          read:
+            - sleep-need
+            - sleep-attention
+          do: "Distribua as fichas. Leia as duas frases. Nunca compare as horas de sono. Em duplas; ficha: 6 a 8 anos, circular; 9 a 12, uma frase."
+          ask:
+            - "Em que momento da aula precisamos ter dormido bem? Por quê?"
+          listenFor:
+            - "Na leitura, no esporte; senão bocejamos, esquecemos."
+        - minutes: 8
+          title: "Onde dormem as telas?"
+          read:
+            - screens-in-bedroom
+          do: "Leia a frase. Diga: “Os dois andam juntos; ainda se procura o porquê. Um aparelho para falar, ouvir, ver, aprender ou se tratar pode ficar perto da cama.” Em duplas; ficha: desenho (6 a 8 anos), ou motivo e lugar."
+          ask:
+            - "Por que será, na opinião de vocês?"
+            - "Onde ela pode dormir, longe da cama?"
+          listenFor:
+            - "Quero terminar o jogo, ela toca."
+            - "Na sala, dentro de uma cesta."
+        - minutes: 2
+          title: "Pausa ativa: da noite à manhã"
+          do: "De pé, imitar em silêncio: pijama, escovar os dentes, dormir encolhido. Depois, acordar: se espreguiçar, pular ou mexer os braços. Sentar de novo sussurrando."
+          move: true
+        - minutes: 10
+          title: "Eu escolho meu hábito"
+          do: "Leia as opções da ficha. Cada um escolhe uma que possa fazer sozinho hoje à noite, ou escreve a sua, sem dizer em voz alta. Ajude baixinho quem hesita."
+          ask:
+            - "O que torna um hábito fácil hoje à noite?"
+          listenFor:
+            - "Tenho em casa, é rápido, sem ajuda."
+          keep: true
+        - minutes: 7
+          title: "Compartilhamos e contamos"
+          do: "Quem quiser mostra a escolha ao colega. No cartaz, sem número: “Cinco noites, cada um experimenta seu hábito.” Cole as fichas no caderno de recados. Toda manhã, um pompom para cada um: no pote, se experimentou na véspera; ao lado, não é fracasso. Conte o pote. Na chegada, quem quiser pinta a casinha."
+          ask:
+            - "O que vai ajudar vocês a lembrar hoje à noite?"
+            - "No dia 5, diante dos totais: o que ajudou?"
+          keep: true
+  levels:
+    a: "6 a 8 anos (1º ao 3º ano): tudo em voz alta; no quadro, palavra e desenho por ideia. As horas: “mais tempo que um dia de escola”. Quem ainda não escreve dita baixinho. 1º ano: duas vezes 20 min (pausa no passo 4); cole você mesmo."
+    b: "9 a 12 anos (4º ao 7º ano): frases escritas nos passos 2 e 3. Vários níveis: mesmo roteiro, ficha conforme o leitor, duplas mistas. Empreste um livro a quem escolher ler. Quem terminar desenha o hábito no verso."
+  watchFor:
+    - "Aluno sem cama própria, que dorme perto de uma TV ou vive entre duas casas: diga “longe da cama”, nunca “seu quarto”. Cada hábito é feito sozinho."
+    - "Nunca peça que digam a hora de dormir, as telas ou as regras da casa. Um aluno fala disso, ou diz “eu durmo com a TV”? Agradeça, sem comentar."
+    - "Medo do escuro, pesadelos: ouça, sem dramatizar. Muito pequeno e muitas vezes sozinho ou cuidando de menores: siga o quadro de proteção."
+    - "Medo de alguém, ficar sem adulto, algo visto, problema em casa? Interrompa com gentileza, agradeça, retome à parte e siga o quadro de proteção."
+  why:
+    - text: "A referência de 9 a 11 horas por 24 horas, dos 6 aos 13 anos, vem de uma tabela da National Sleep Foundation retomada pela comissão francesa sobre telas (2024); a AASM (2016) diz 9 a 12 horas. Referência de saúde, não nota: não se comparam alunos."
+      claim: sleep-need
+    - text: "O consenso da AASM (2016, 864 artigos) associa dormir regularmente menos do que o recomendado a problemas de atenção, de comportamento e de aprendizagem. A ligação é muito constante, mas é uma associação: aluno distraído não dorme necessariamente mal."
+      claim: sleep-attention
+    - text: "Uma metanálise de 2016 (20 estudos, jovens de 6 a 19 anos, idade média 14,5) associa um aparelho usado na hora de dormir, e mesmo um aparelho no quarto sem uso, a um sono curto demais. São estudos de um só momento: uma associação, não uma prova de causa."
+      claim: screens-in-bedroom
+    - text: "A caderneta de saúde francesa (2025) aconselha desligar as telas uma hora antes de dormir. Prova moderada: um estudo com câmeras (79 jovens de 11 a 14 anos, 2024) vê muito pouco efeito das telas nas 2 h antes de dormir; o sono cai sobretudo com a tela já na cama. Daí a ideia: a tela dorme longe da cama."
+      claim: screens-before-bed
+pupil:
+  a:
+    title: "Meu sono"
+    blocks:
+      - id: calme
+        type: choose
+        prompt: "Circule o que acalma você à noite."
+        options:
+          - label: "Ler"
+            icon: glyph-book
+          - label: "Cantar"
+            icon: glyph-music
+          - label: "Desenhar"
+            icon: glyph-paint
+          - label: "Conversar"
+            icon: glyph-talk
+          - label: "Montar um quebra-cabeça"
+            icon: glyph-puzzle
+        many: true
+      - id: ecran-dort
+        type: draw
+        prompt: "Desenhe uma tela dormindo, longe da cama."
+        size: m
+      - id: objectif
+        type: goal
+        prompt: "Meu hábito da noite"
+        options:
+          - label: "Eu leio ou olho um livro."
+            icon: glyph-book
+          - label: "Eu faço um desenhinho."
+            icon: glyph-paint
+          - label: "Eu canto baixinho minha música da noite."
+            icon: glyph-music
+          - label: "Minha tela dorme longe da cama."
+            icon: glyph-phone-basket
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Toda manhã de aula: ontem à noite eu experimentei? Eu pinto."
+  b:
+    title: "Meu sono, meu hábito da noite"
+    blocks:
+      - id: fait-sommeil
+        type: fact
+        claim: sleep-attention
+      - id: repose
+        type: write
+        prompt: "Em que momento do seu dia na escola você mais precisa ter dormido bem? Explique em uma frase."
+        lines: 2
+      - id: fait-ecran
+        type: fact
+        claim: screens-in-bedroom
+      - id: pourquoi
+        type: write
+        prompt: "Por que será, na sua opinião? Escreva um motivo possível e depois um lugar onde uma tela pode dormir à noite."
+        lines: 3
+      - id: objectif
+        type: goal
+        prompt: "Escolha um hábito para experimentar por cinco noites, ou escreva o seu."
+        options:
+          - label: "Eu leio algumas páginas antes de dormir."
+            icon: glyph-book
+          - label: "Eu preparo minhas coisas para amanhã."
+          - label: "Eu respiro devagar, de olhos fechados."
+          - label: "Eu deixo minha tela longe da cama."
+            icon: glyph-phone-basket
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Toda manhã de aula, pinte a casinha se você experimentou ontem à noite. Experimentar conta, mesmo quando é difícil."
+poster:
+  headline: "À noite, a gente dorme… e as telas também!"
+  lines:
+    - "À noite, cada um escolhe um hábito que ajuda a adormecer."
+    - "Experimentamos por cinco dias e contamos juntos."
+    - "Nosso objetivo da turma:"
+  writeIn: 3
+  claim: sleep-need
+tracker:
+  title: "Nosso hábito da noite"
+  unit: "pompons"
+  how: "Toda manhã de aula, na entrada, um pompom para cada um, solto na caixa: no pote, se experimentou ontem; ao lado, se não. Contem o pote. Experimentar conta."
+  days: 5
+family:
+  title: "Hoje à noite, um hábito para experimentar"
+  message: "Hoje, em aula, conversamos sobre o sono. Seu filho ou sua filha escolheu um pequeno hábito da noite, para experimentar por cinco dias. Não é uma regra para a casa: é a experiência dele ou dela, que vai apresentar a você."
+  together:
+    title: "Para fazer juntos, a criança guia você"
+    steps:
+      - "Seu filho ou sua filha mostra a ficha, colada neste caderno, e explica o hábito escolhido."
+      - "Quando puderem, procurem juntos o melhor momento da noite para experimentar."
+      - "No dia seguinte, ele ou ela conta como foi. Experimentar conta, mesmo que não tenha sido fácil."
+  slip: "Canhoto opcional: nosso filho ou nossa filha nos apresentou o seu hábito da noite."
+show:
+  - title: "Meu sono"
+    text: "Meu corpo e meu cérebro precisam de sono. Hoje, cada um escolhe um hábito da noite."
+  - title: "O que ajuda a adormecer?"
+    text: "Duas colunas: o que ajuda a adormecer, o que atrapalha o sono."
+  - title: "Para que serve o sono?"
+    text: "Em que momento do dia na escola precisamos ter dormido bem?"
+    claim: sleep-attention
+  - title: "Onde dormem as telas?"
+    text: "Procurem um motivo e depois um lugar, longe da cama, onde uma tela pode dormir à noite."
+    claim: screens-in-bedroom
+  - title: "Meu hábito da noite"
+    text: "Eu escolho um hábito e experimento por cinco dias. Experimentar conta."
+  - title: "A contagem da turma"
+    text: "Toda manhã de aula, cada um recebe um pompom e solta na caixa, de mão fechada: no pote, se experimentou ontem; ao lado, se não."

@@ -177,4 +177,6 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Pocket card link tex
 | Language fa        | pass                                        | bb4b248ac3c6ff74 | language-fa-fB  | 2026-12-12 |
 | Translator fr      | written                                     |                  | translator-fr-5 | 2026-12-11 |
 | Language fr        | pass                                        | c094eb6f9fe8c00c | language-fr-5   | 2026-12-11 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | 48307854fa0cacf5 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass                                        | fae6356763164372 | advisor         | 2026-12-11 |

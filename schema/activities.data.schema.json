@@ -20,7 +20,8 @@
           "fr",
           "es",
           "ar",
-          "fa"
+          "fa",
+          "pt"
         ]
       }
     },
@@ -55,7 +56,8 @@
                 "fr",
                 "es",
                 "ar",
-                "fa"
+                "fa",
+                "pt"
               ]
             },
             "additionalProperties": {
@@ -66,7 +68,8 @@
               "fr",
               "es",
               "ar",
-              "fa"
+              "fa",
+              "pt"
             ]
           },
           "under3": {
@@ -302,7 +305,8 @@
               "fr",
               "es",
               "ar",
-              "fa"
+              "fa",
+              "pt"
             ]
           },
           "i18n": {
@@ -314,7 +318,8 @@
                 "fr",
                 "es",
                 "ar",
-                "fa"
+                "fa",
+                "pt"
               ]
             },
             "additionalProperties": {
@@ -361,7 +366,8 @@
               "fr",
               "es",
               "ar",
-              "fa"
+              "fa",
+              "pt"
             ]
           }
         },

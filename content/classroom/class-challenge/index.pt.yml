@@ -1,0 +1,257 @@
+translationKey: class-challenge
+kind: challenge
+order: 7
+status: pilot
+draft: false
+minutes: 45
+updated: "2026-12-15"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "88875110d38e7c6f"
+icon: glyph-board-game
+title: "Dez dias para fazer diferente"
+bigIdea: "Nos nossos momentos livres, podemos experimentar algo além das telas e depois guardar o que gostamos."
+skill: "Eu preparo minha lista de ideias, experimento durante dez dias de aula e escolho o que guardo."
+description: "Um desafio da turma para crianças de 6 a 12 anos: uma aula de 45 minutos para preparar, um ritual toda manhã por dez dias de aula e depois o que guardamos."
+claims:
+  - goal-and-tracking
+  - no-daily-number
+  - move-60
+  - family-rules-together
+teacher:
+  goal: "A turma prepara seus momentos livres; cada um experimenta duas ou três ideias por dez dias de aula e depois guarda a que gosta."
+  materials:
+    - "Ficha do aluno, uma por aluno: 6 a 8 anos ou 9 a 12 anos, conforme o leitor"
+    - "Ficha da família por aluno, datas do desafio anotadas no original; nada volta"
+    - "O caderno de recados, onde se cola as duas fichas dobradas; cola"
+    - "Uma caixa opaca com furo para a mão, um pote colado no fundo; pompons"
+    - "O cartaz, a tabela de dez casas e uma folha grande para a lista"
+    - "Sem projetor; sua agenda, para a volta após quatro semanas"
+  parts:
+    - title: "Antes: a aula de lançamento"
+      steps:
+        - minutes: 6
+          title: "Nossos momentos livres"
+          board: "Momentos livres: manhã, depois da escola, noite, dias sem aula, fim de semana"
+          do: "Turma toda. Anote sob cada momento, sem julgar; as telas como o resto."
+          ask:
+            - "O que uma criança da sua idade faz nesses momentos livres?"
+          listenFor:
+            - "TV, videogame, ficar entediado, brincar lá fora, ler."
+        - minutes: 12
+          title: "Nossa lista de ideias"
+          read:
+            - move-60
+          board: "Sozinho · Com outros · Dentro · Fora · Sem comprar nada"
+          do: "Em duplas, uma ideia por palavra do quadro, com o que já se tem. Todos compartilham no quadro, com palavra e desenho; folha grande depois da aula. Leia a frase."
+          ask:
+            - "Quais fazem se mexer?"
+          listenFor:
+            - "Futebol, bicicleta, dançar, esconde-esconde; desenhar, não."
+        - minutes: 2
+          title: "Pausa ativa: imitamos nossas ideias"
+          do: "De pé: três ideias da lista, imitadas em silêncio. Cada um se mexe como pode. Sentar de novo sussurrando."
+          move: true
+        - minutes: 10
+          title: "Eu escolho minhas ideias"
+          do: "Distribua as fichas. Cada um escolhe duas ou três ideias que possa fazer sozinho, hoje à noite, onde estiver, sem dizer em voz alta. 6 a 8 anos: circular; uma ideia própria, se quiser, ditada baixinho. 9 a 12: marcar, escrever, pergunta “se mexer”."
+          ask:
+            - "O que torna uma ideia fácil de fazer hoje à noite?"
+          listenFor:
+            - "Tenho o que preciso, é rápido, posso fazer sozinho."
+          keep: true
+        - minutes: 8
+          title: "A escolha da família"
+          read:
+            - no-daily-number
+          do: "Ficha da família: a família marca uma opção, ou nenhuma; nada volta. Leia a frase. Diga: “Seu desafio é a sua lista, qualquer que seja a escolha da casa. Um aparelho para falar, ouvir, ver, aprender ou se tratar pode ficar, como o trabalho da escola.”"
+          ask:
+            - "Por que não existe um mesmo número para todos?"
+          listenFor:
+            - "As famílias são diferentes; não temos os mesmos dias."
+        - minutes: 7
+          title: "A caixa da manhã"
+          do: "Leia o cartaz. Mostre a caixa e o pote: toda manhã, na porta, cada um recebe um pompom e solta, de mão fechada, no pote se “ontem eu fiz uma coisa da minha lista”, senão ao lado. Diga: “Ninguém vê quem; ao lado, não é fracasso.” Cole as fichas no caderno de recados."
+          ask:
+            - "O que vai ajudar vocês a lembrar hoje à noite?"
+          keep: true
+    - title: "Toda manhã: o ritual de cinco minutos"
+      steps:
+        - minutes: 1
+          title: "A caixa na porta"
+          do: "Na porta, um pompom para cada um, solto de mão fechada na caixa: no pote se “ontem eu fiz uma coisa da minha lista”, senão ao lado. Um aluno conta o pote com você; anote o total, esvazie a caixa. Sem nome, sem prêmio, sem número a atingir; nunca pergunte quem. Na chegada, quem quiser pinta a casinha."
+          keep: true
+        - minutes: 2
+          title: "A ideia do dia"
+          do: "Um voluntário, a cada dia outro, apresenta uma ideia para hoje à noite; acrescentada à folha grande, entra na lista de cada um. Sem voluntário, proponha uma."
+          ask:
+            - "Como fazer sozinho? E em grupo?"
+            - "Dia 5, no lugar da ideia do dia, diante dos totais, sem procurar quem: o que ajuda vocês a lembrar?"
+          listenFor:
+            - "Uma cabana: sozinho com uma cadeira, em grupo com lençóis."
+        - minutes: 2
+          title: "Pausa ativa: o gesto do dia"
+          do: "De pé. O aluno da ideia do dia (dia 5: você) a imita com um gesto, a turma o repete cinco vezes e depois se espreguiça. Cada um se mexe como pode."
+          move: true
+    - title: "Depois: o que guardamos"
+      steps:
+        - minutes: 5
+          title: "Nossos totais"
+          do: "Depois do dia 10 (ou do dia 7, num desafio mais curto), mostre a tabela. Olhem os totais juntos, sem procurar quem nem comparar com outra turma. Lembre que cada um participou com sua lista."
+          ask:
+            - "O que vocês notam nos nossos totais?"
+            - "O que ajudou a turma a lembrar?"
+          listenFor:
+            - "Menos depois do fim de semana; sobe e desce."
+            - "A caixa, a ideia do dia, a ficha no caderno."
+        - minutes: 10
+          title: "O que eu guardo"
+          do: "Abram os cadernos de recados. Cada um escolhe na ficha uma ideia para guardar, que possa fazer sozinho: 6 a 8 anos, um desenho; 9 a 12, a ideia e um motivo. Sem dizer em voz alta; quem quiser mostra ao colega."
+          ask:
+            - "O que dá vontade de guardar uma ideia?"
+          listenFor:
+            - "Foi divertido, é fácil, fiz com minha irmã."
+          keep: true
+        - minutes: 2
+          title: "Pausa ativa: as estátuas"
+          do: "De pé: três ideias da lista, imitadas e depois congeladas em estátua ao sinal. Cada um se mexe como pode."
+          move: true
+        - minutes: 8
+          title: "A frase da turma"
+          board: "O que nossa turma guarda:"
+          do: "Em duplas, uma frase sobre o que a turma guarda, sem nome: em voz alta (6 a 8 anos), na lousinha (9 a 12). Todos compartilham; a turma escolhe uma frase, escrita no cartaz."
+          ask:
+            - "O que queremos guardar, todos juntos?"
+          listenFor:
+            - "A ideia do dia depois do fim de semana, ler depois do almoço, a lista na parede."
+        - minutes: 5
+          title: "Quatro semanas depois"
+          do: "Anote a data, quatro semanas de aula depois, na agenda e no cartaz. Nessa manhã, mesma caixa, um pompom para cada um: no pote se “ontem eu fiz o que guardei”, senão ao lado. Escreva o total sob a última casa e faça a pergunta."
+          ask:
+            - "O que ajuda uma ideia a durar?"
+          listenFor:
+            - "Lembrar, fazer na mesma hora, fazer com alguém."
+  levels:
+    a: "6 a 8 anos (1º ao 3º ano): tudo em voz alta; no quadro, palavra e desenho por ideia. Quem ainda não escreve dita baixinho. 1º ano: lançamento em duas vezes, corte antes da pausa ativa; cole você mesmo; dê um pompom a cada um na porta."
+    b: "9 a 12 anos (4º ao 7º ano): ideias escritas, pergunta “se mexer”, motivo da ideia guardada. Vários níveis: mesmo roteiro, ficha conforme o leitor, duplas mistas; um maior lê as instruções a um menor. Quem terminar acrescenta uma ideia."
+  watchFor:
+    - "Aluno conta a escolha da família, suas horas ou regras? Agradeça, sem comentar. Abrigo, duas casas, sozinho à noite: não pergunte nada; a lista dele basta."
+    - "Para alguns, a tela é o momento calmo: o desafio acrescenta ideias, não tira nenhuma tela. Pompom ao lado do pote também faz parte; ninguém precisa mentir."
+    - "Dias sem aula e fins de semana: “ontem” é a véspera, mesmo sem aula; nada se compensa. Chegou depois da contagem? Nesse dia, sem pompom, sem dizer nada."
+    - "Medo de alguém, de ficar sem adulto, algo visto (pare-o com calma, agradeça), muito novo, muitas vezes só ou cuidando de menores: à parte, quadro de proteção."
+  why:
+    - text: "Uma metanálise de 204 estudos (0 a 18 anos, 2021) encontra efeito um pouco maior com o grupo “metas, feedback e planejamento” (0,145, contra 0,001 sem). Os efeitos são pequenos; corrigido o viés de publicação, o efeito geral cai para quase zero. O desafio não promete, portanto, nenhuma queda do tempo de tela."
+      claim: goal-and-tracking
+    - text: "Este kit não se apoia em nenhuma medida do que fica depois de um desafio tão curto: a terceira parte faz escolher o que se guarda e volta a ver um mês depois. Nada é prometido sobre o que vem depois."
+    - text: "Nem a OMS (2020) nem a comissão francesa sobre telas (2024) dão um número de horas de tela por dia nessa idade; para a comissão, “qualquer limite seria necessariamente arbitrário”. Daí três escolhas de família, nenhuma melhor que outra, e nenhuma contagem de horas em sala."
+      claim: no-daily-number
+    - text: "A comissão francesa sobre telas (2024) quer promover “o diálogo entre pais e filhos para definir juntos as regras de uso”: conselho de especialistas, não resultado de estudo. A criança nunca é responsável pelas regras da família; participa por sua lista, qualquer que seja a escolha da casa."
+      claim: family-rules-together
+    - text: "A OMS (2020) aconselha, de 5 a 17 anos, pelo menos 60 minutos por dia em média de atividade moderada a intensa. Muitas ideias da lista fazem se mexer, e a atividade física diária pode ser dividida em pausas ativas. Não é meta do desafio nem medida."
+      claim: move-60
+pupil:
+  a:
+    title: "Minhas ideias para fazer diferente"
+    blocks:
+      - id: mes-idees
+        type: choose
+        prompt: "Circule duas ou três ideias."
+        options:
+          - label: "Ler"
+            icon: glyph-book
+          - label: "Desenhar"
+            icon: glyph-paint
+          - label: "Cantar"
+            icon: glyph-music
+          - label: "Inventar uma história"
+            icon: glyph-talk
+          - label: "Inventar um jogo"
+            icon: glyph-board-game
+          - label: "Se mexer, dançar"
+            icon: glyph-walk
+        many: true
+      - id: mon-idee
+        type: goal
+        prompt: "Uma ideia minha"
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Toda manhã de aula, penso em ontem. Fiz uma coisa da minha lista? Eu pinto."
+      - id: je-garde
+        type: draw
+        prompt: "No fim, desenhe a ideia que você guarda."
+        size: m
+  b:
+    title: "Minhas ideias para fazer diferente"
+    blocks:
+      - id: mes-idees
+        type: choose
+        prompt: "Marque duas ou três ideias para experimentar nos seus momentos livres."
+        options:
+          - label: "Ler um livro ou um gibi"
+            icon: glyph-book
+          - label: "Desenhar ou colorir"
+            icon: glyph-paint
+          - label: "Inventar uma história, uma adivinha"
+            icon: glyph-talk
+          - label: "Cantar, inventar uma música"
+            icon: glyph-music
+          - label: "Inventar um jogo"
+            icon: glyph-board-game
+          - label: "Se mexer: dançar, se alongar, imitar"
+            icon: glyph-walk
+        many: true
+      - id: mes-idees-a-moi
+        type: write
+        prompt: "Escreva uma ou duas ideias suas, tiradas da lista da turma ou inventadas."
+        lines: 2
+      - id: fait-bouger
+        type: fact
+        claim: move-60
+      - id: bouger
+        type: write
+        prompt: "Qual das suas ideias faz você se mexer, do seu jeito? Se nenhuma, qual você poderia acrescentar?"
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Toda manhã de aula, pinte a casinha se, ontem, você fez uma coisa da sua lista. Experimentar conta."
+      - id: je-garde
+        type: write
+        prompt: "No fim do desafio: qual ideia da sua lista você quer guardar? Explique por quê em uma frase."
+        lines: 2
+poster:
+  headline: "Dez dias para fazer diferente"
+  lines:
+    - "Nos nossos momentos livres, cada um experimenta as ideias da sua lista."
+    - "Toda manhã, um único total para a turma toda, sem nome."
+    - "O que nossa turma guarda:"
+  writeIn: 3
+tracker:
+  title: "Nossas ideias, dia após dia"
+  unit: "pompons"
+  how: "Toda manhã de aula, um pompom para cada um na caixa: no pote, se ontem fez uma coisa da lista; ao lado, se não. Contem o pote, esvaziem a caixa."
+  days: 10
+family:
+  title: "Dez dias para fazer diferente, do seu jeito"
+  message: "Na escola, seu filho ou sua filha escolheu ideias para os momentos livres, para experimentar por dez dias de aula. Vocês podem marcar uma opção, ou nenhuma: nada volta à escola. Lição de casa e aparelho de que a criança precisa não entram."
+  together:
+    title: "Na primeira noite, a criança guia você"
+    steps:
+      - "Seu filho ou sua filha apresenta a lista, colada neste caderno, e as duas ou três ideias que escolheu."
+      - "Quando puderem, procurem juntos em que momento cada ideia pode ser feita em casa, com o que já têm."
+      - "Nos dias seguintes, ele ou ela pode contar uma ideia experimentada. Experimentar conta, mesmo um pouco, tenham vocês marcado uma opção ou não."
+  choices:
+    - "Sem telas de lazer durante todo o desafio."
+    - "Nossa própria regra, que escolhemos juntos."
+    - "Um pouco menos de telas de lazer do que de costume."
+show:
+  - title: "Dez dias para fazer diferente"
+    text: "Nos nossos momentos livres, experimentamos algo além das telas e depois guardamos o que gostamos."
+  - title: "Nossa lista de ideias"
+    text: "Sozinho, com outros, dentro, fora, sem comprar nada: que ideias para os nossos momentos livres?"
+    claim: move-60
+  - title: "A caixa da manhã"
+    text: "Toda manhã de aula, cada um solta um pompom na caixa, de mão fechada: no pote se, ontem, fez uma coisa da lista; ao lado, se não."
+  - title: "O que guardamos"
+    text: "Cada um guarda uma ideia da sua lista. A turma escreve sua frase no cartaz."

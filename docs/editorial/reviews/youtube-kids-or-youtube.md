@@ -137,4 +137,6 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Apps, jue
 | Language fa        | pass    | 0b8134a0597372ac | language-fa-fB  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |
 | Language es        | pass    | d0c6cd3988a0fa8c | language-es-fB  | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | ce29d9bf0a1d58da | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | 41bd7397d976c6cb | advisor         | 2026-12-11 |

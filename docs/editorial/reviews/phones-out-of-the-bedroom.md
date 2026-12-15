@@ -157,4 +157,6 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Sueño y 
 | Language es        | pass    | b60fb3bf2d96095a | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4 | 2026-12-11 |
 | Language fa        | pass    | 594bc08c99ce8bf9 | language-fa-fB  | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | 7f96097514d34404 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | deb0deb133e3adbe | advisor         | 2026-12-11 |

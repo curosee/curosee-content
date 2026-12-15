@@ -1,0 +1,60 @@
+translationKey: break-eyes-and-far
+code: T6
+persona: teacher
+icon: sticker-rainbow
+title: "Pausas para os olhos da turma"
+description: "Oito pausas curtas para a turma depois de trabalho de perto: olhar longe, perto e longe, olhos e pescoço, luz do dia. Para professores: sentados, sem material."
+updated: "2026-12-14"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "0364cfdb68e92fba"
+cards:
+  - id: t6-01
+    icon: sticker-rainbow
+    ageBands: ["6-9", "10-12"]
+    title: "Olhe bem longe"
+    front: "Largue o trabalho. Olhe pela janela para a coisa mais distante que você vê. Nunca olhamos para o sol."
+    back: "1 minuto, sentados. Sem janela? Use a parede mais distante. Cada criança escolhe a coisa em pensamento e volta devagar."
+  - id: t6-02
+    icon: glyph-do
+    ageBands: ["6-9", "10-12"]
+    title: "Perto e longe"
+    front: "Estenda o polegar com o braço esticado e olhe para ele. Agora para algo longe na sala. Polegar… longe… polegar… longe."
+    back: "1 minuto, sentados, cinco vezes cada. Um polegar, um lápis ou a borda da mesa, com o braço esticado. Vá devagar."
+  - id: t6-03
+    icon: sticker-star
+    ageBands: ["6-9", "10-12"]
+    title: "Olhos para cima e para baixo"
+    front: "Mantenha a cabeça parada. Olhe para cima, para baixo, para um lado, para o outro. Devagar, como um caracol."
+    back: "1 minuto, sentados, três rodadas. Pode ser pequeno. Olhos cansados ou tontura? Pare e pisque. Termine olhando longe."
+  - id: t6-04
+    icon: glyph-walk
+    ageBands: ["6-9", "10-12"]
+    title: "Olhe por cima do ombro"
+    front: "Devagar, olhe por cima de um ombro, depois do outro. Agora faça sim com a cabeça, devagar. Só até onde for fácil."
+    back: "1 minuto, sentados. Sem girar a cabeça toda. Ombros baixos e soltos. Mexer só os olhos também vale."
+  - id: t6-05
+    icon: sticker-moon
+    ageBands: ["6-9", "10-12"]
+    title: "Pisque e descanse"
+    front: "Pisque devagar algumas vezes, como um gato sonolento. Agora descanse: olhe para a mesa ou feche os olhos, se quiser."
+    back: "1 minuto, só sentados. Olhar para baixo ou fechar os olhos: cada um escolhe. Óculos no rosto. Ao fim: olhos para cima."
+  - id: t6-06
+    icon: glyph-plant
+    ageBands: ["6-9", "10-12"]
+    title: "Formas no céu"
+    front: "Olhe pela janela para o céu ou as árvores. Que formas e cores você encontra? Nunca olhamos para o sol."
+    back: "1 a 2 minutos, cada um na sua cadeira. Sem vista? Use a parede mais distante. Ninguém precisa contar o que viu."
+  - id: t6-07
+    icon: sticker-leaf
+    ageBands: ["6-9", "10-12"]
+    title: "Ache a luz do dia"
+    front: "Vire a cabeça, ou o corpo todo, para a janela. Nunca olhamos para o sol. Hoje lá fora está claro ou cinzento?"
+    back: "1 a 2 minutos, sentados. Sem janela? Pule este cartão. Sol direto? Deixe as cortinas como estão. Volte a olhar devagar."
+  - id: t6-08
+    icon: sticker-star
+    ageBands: ["6-9", "10-12"]
+    title: "Alto e longe"
+    front: "Olhe longe e para cima: ache um canto do teto. Agora o alto da porta. Agora o canto do fundo. Aponte cada um, sem falar."
+    back: "1 minuto, sentados. Só coisas no alto, nunca pessoas. Aponte com o dedo, a cabeça ou os olhos. Ninguém precisa acertar."

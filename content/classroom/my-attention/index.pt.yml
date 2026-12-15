@@ -1,0 +1,204 @@
+translationKey: my-attention
+kind: session
+order: 4
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-15"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "08ca50490bbbe94a"
+icon: glyph-puzzle
+title: "Minha atenção"
+bigIdea: "Minha atenção vai melhor com uma coisa de cada vez; algo pode puxá-la para outro lugar; posso experimentar um truque."
+skill: "Eu escolho um truque para experimentar quando faço tarefas, durante cinco dias."
+description: "Aula de 40 minutos para crianças de 6 a 12 anos: um jogo para sentir a atenção, o que a puxa para longe e um truque de estudo para experimentar por cinco dias."
+claims:
+  - attention-one-thing
+  - phone-nearby-homework
+  - movement-break-attention
+  - sleep-attention
+teacher:
+  goal: "Cada aluno sente que uma coisa de cada vez é mais fácil, percebe o que puxa a atenção e escolhe um truque de estudo para cinco dias."
+  materials:
+    - "Ficha do aluno, uma por aluno: 6 a 8 anos ou 9 a 12 anos, conforme o leitor"
+    - "Ficha da família, uma por aluno; canhoto opcional, nunca cobrado"
+    - "O caderno de recados, onde se cola as duas fichas dobradas; cola"
+    - "Lápis de cor"
+    - "Uma caixa opaca com furo para a mão, um pote colado no fundo; pompons"
+    - "O cartaz (registro da turma) e a tabela de acompanhamento; sem projetor"
+  parts:
+    - steps:
+        - minutes: 7
+          title: "O jogo do 1, A, 2, B"
+          board: "1, 2, 3… A, B, C… 1, A, 2, B…"
+          do: "Três rodadas de vinte segundos para todos, sem levantar a mão: cada um por si, baixinho ou de cabeça, até 10, até J, depois as duas misturadas. Ninguém ouve o colega nem conta os erros."
+          ask:
+            - "Qual rodada foi a mais difícil?"
+          listenFor:
+            - "A última: embaralha."
+        - minutes: 7
+          title: "Uma coisa de cada vez"
+          read:
+            - attention-one-thing
+          do: "Distribua as fichas. Em duplas, conversem; depois, leia a frase. Ficha: 6 a 8 anos, desenho; 9 a 12, um exemplo."
+          ask:
+            - "Por que a rodada 3 foi mais difícil?"
+          listenFor:
+            - "Precisa trocar o tempo todo."
+        - minutes: 8
+          title: "O que puxa a atenção"
+          board: "“Puxa a atenção” e “ajuda a atenção”"
+          read:
+            - phone-nearby-homework
+          do: "Em duplas, ideias para uma criança que estuda; juntem tudo em termos gerais: só ideias, sem acrescentar nada. Leia a frase. Diga: “Um aparelho para aprender, falar, ouvir, ver ou se tratar pode ficar: é uma ferramenta.” Ficha: 6 a 8 anos, circular; 9 a 12, um motivo."
+          ask:
+            - "Por que um celular bem perto poderia atrapalhar, mesmo sem usar?"
+          listenFor:
+            - "Dá vontade de olhar, ele toca."
+        - minutes: 3
+          title: "Pausa ativa: estátua!"
+          read:
+            - movement-break-attention
+          do: "Leia a frase e diga: “Observem-se depois.” Marchar no lugar; em “estátua!”, ficar parado, três vezes; quem fica sentado mexe os braços. Sentar de novo."
+          ask:
+            - "Depois da pausa, o que vocês notaram?"
+          listenFor:
+            - "Mais acordado; calor; nada especial."
+          move: true
+        - minutes: 8
+          title: "Eu escolho meu truque"
+          do: "Leia e faça mímica dos truques da ficha. Cada um escolhe um que possa fazer sozinho, na escola ou em casa, ou escreve o seu, sem dizer em voz alta. Ajude baixinho. Todo dia, antes de um trabalho individual: “Pensem no seu truque.”"
+          keep: true
+        - minutes: 7
+          title: "Compartilhamos e contamos"
+          do: "Quem quiser mostra o truque ao colega. No cartaz, sem número: “Cinco dias, cada um experimenta seu truque.” Cole as fichas no caderno de recados. Toda manhã, um pompom para cada um: no pote, se experimentou; senão, ao lado. Conte o pote. Na chegada, quem quiser pinta a casinha."
+          ask:
+            - "No dia 5, diante dos totais: o que ajudou vocês a experimentar o truque?"
+          keep: true
+  levels:
+    a: "6 a 8 anos (1º ao 3º ano): tudo em voz alta; no quadro, um desenho por ideia. Jogo: de 1 a 5 e de A a E. Faça mímica dos truques. Quem ainda não escreve dita baixinho. 1º ano: duas vezes 20 min (pausa antes do passo 4); cole você mesmo."
+    b: "9 a 12 anos (4º ao 7º ano): frases escritas nos passos 2 e 3. Vários níveis: mesmo roteiro, ficha conforme o leitor, duplas mistas. Cada um pinta sua casinha por si; você não olha. Quem terminar desenha o truque no verso."
+  watchFor:
+    - "Aluno com dificuldade de concentração, com ou sem diagnóstico: nunca como exemplo; não ligue isso às telas nem à força de vontade. TV ligada: agradeça, só isso."
+    - "Lição de casa no contraturno, sem canto calmo ou perto de uma TV que não pode desligar: cada truque se faz sozinho. Diga “onde você estuda”, não “sua mesa”."
+    - "Tablet, computador ou celular para a escola, deficiência ou tratamento: ferramenta que fica, nunca tela a afastar. Sem celular: os outros truques."
+    - "Casa: não pergunte nada. Brigas em casa, fome, medo, muito novo, muitas vezes só ou cuidando de menores: nada no quadro, à parte, quadro de proteção."
+  why:
+    - text: "O “custo da troca de tarefa” é estabelecido em laboratório (revisão de Monsell, 2003): depois de uma troca, responde-se mais devagar, muitas vezes com mais erros. É maior em crianças pequenas e diminui com o treino (2001, 152 pessoas de 7 a 82 anos). O jogo não prova nada; faz sentir a ideia."
+      claim: attention-one-thing
+    - text: "Frase prudente. Uma metanálise de 2023 (22 estudos) encontra um efeito negativo geral do uso, e da simples presença, de um smartphone sobre atenção, memória e desempenho, muito variável entre os estudos. Idades não informadas, sobretudo adultos. Fala de um celular: nada verificado sobre a TV."
+      claim: phone-nearby-homework
+    - text: "Uma metanálise de 2017 (39 estudos no ensino fundamental): depois de atividade física na escola, os alunos passam mais tempo “na tarefa” (efeito 0,60), sem efeito claro em testes de memória ou atenção; uma revisão de 2020 (22 estudos) vai no mesmo sentido. Daí a pausa: observa-se, não se promete nada."
+      claim: movement-break-attention
+    - text: "O consenso da AASM (2016) associa dormir regularmente pouco demais a problemas de atenção e de aprendizagem. Se “dormir bem” aparecer na coluna “ajuda”, anote: a ligação é muito constante, mas é uma associação; aluno distraído não dorme necessariamente mal. Veja a aula “Meu sono”."
+      claim: sleep-attention
+pupil:
+  a:
+    title: "Minha atenção"
+    blocks:
+      - id: une-chose
+        type: draw
+        prompt: "Desenhe você fazendo uma coisa só."
+        size: m
+      - id: tire
+        type: choose
+        prompt: "Circule o que às vezes puxa você para outro lugar."
+        options:
+          - label: "Alguém falando"
+            icon: glyph-talk
+          - label: "Música"
+            icon: glyph-music
+          - label: "Pensar no lanche"
+            icon: glyph-dinner
+          - label: "Um celular bem perto"
+        many: true
+      - id: objectif
+        type: goal
+        prompt: "Meu truque quando faço tarefas"
+        options:
+          - label: "Eu me mexo antes, no meu lugar."
+            icon: glyph-walk
+          - label: "Eu começo por um pedacinho."
+            icon: glyph-puzzle
+          - label: "Na minha frente, só a tarefa."
+            icon: glyph-book
+          - label: "Eu viro de costas para a tela."
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Toda manhã de aula: eu experimentei? Eu pinto."
+  b:
+    title: "Minha atenção, meu truque"
+    blocks:
+      - id: fait-une-chose
+        type: fact
+        claim: attention-one-thing
+      - id: jeu
+        type: write
+        prompt: "Na escola, quando você precisa fazer duas coisas ao mesmo tempo? Conte o que acontece."
+        lines: 2
+      - id: fait-telephone
+        type: fact
+        claim: phone-nearby-homework
+      - id: pourquoi
+        type: write
+        prompt: "Por que, na sua opinião, um celular bem perto pode atrapalhar, mesmo sem usar? Escreva um motivo."
+        lines: 2
+      - id: objectif
+        type: goal
+        prompt: "Escolha um truque para experimentar quando você faz tarefas, na escola ou em casa, ou escreva o seu."
+        options:
+          - label: "Eu deixo longe a tela que não uso."
+            icon: glyph-phone-basket
+          - label: "Eu viro de costas para a tela ligada."
+          - label: "Eu começo por uma tarefa pequena."
+            icon: glyph-puzzle
+          - label: "Eu me mexo antes de começar."
+            icon: glyph-walk
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Toda manhã de aula, pinte a casinha se você experimentou seu truque desde a última vez. Experimentar conta."
+poster:
+  headline: "Minha atenção, meu truque"
+  lines:
+    - "Quando estudamos, cada um escolhe um truque para experimentar."
+    - "Experimentamos por cinco dias e contamos juntos."
+    - "Nosso objetivo da turma:"
+  writeIn: 3
+  claim: attention-one-thing
+tracker:
+  title: "Nossos truques de atenção"
+  unit: "pompons"
+  how: "Toda manhã, na entrada, um pompom para cada um na caixa: no pote, se experimentou o truque; ao lado, não é fracasso. Contem o pote. Experimentar conta."
+  days: 5
+family:
+  title: "Um truque para a hora de estudar"
+  message: "Hoje, em aula, conversamos sobre a atenção. Seu filho ou sua filha escolheu um truque para experimentar por cinco dias quando estuda, na escola ou em casa. Não é uma regra para a casa: é a experiência dele ou dela."
+  together:
+    title: "Para fazer juntos, a criança guia você"
+    steps:
+      - "Seu filho ou sua filha mostra a ficha, colada neste caderno, e apresenta o truque escolhido."
+      - "Quando puderem, procurem juntos onde experimentar: um canto da mesa, um cantinho, aqui ou em outro lugar. Um cômodo compartilhado também serve."
+      - "No dia seguinte, ele ou ela conta como foi. Experimentar conta, mesmo que não tenha sido fácil."
+  slip: "Canhoto opcional: nosso filho ou nossa filha nos apresentou o seu truque."
+show:
+  - title: "Minha atenção"
+    text: "Um jogo, ideias e depois cada um escolhe um truque para quando estuda."
+  - title: "O jogo do 1, A, 2, B"
+    text: "Rodada 1: contamos. Rodada 2: o alfabeto. Rodada 3: misturamos, 1, A, 2, B… Cada um por si, baixinho."
+  - title: "Por que a rodada 3 é mais difícil?"
+    text: "Conversem em duplas; depois, desenhem ou escrevam na ficha."
+    claim: attention-one-thing
+  - title: "O que puxa a atenção"
+    text: "Duas colunas: o que puxa a atenção, o que ajuda, quando estudamos."
+    claim: phone-nearby-homework
+  - title: "Pausa ativa: estátua!"
+    text: "Marche no lugar; ao sinal, estátua. Depois observe: como você se sente para estudar?"
+    claim: movement-break-attention
+  - title: "Meu truque"
+    text: "Eu escolho um truque e experimento por cinco dias, na escola ou em casa. Experimentar conta."
+  - title: "A contagem da turma"
+    text: "Toda manhã de aula, cada um recebe um pompom e solta na caixa, de mão fechada: no pote, se experimentou; ao lado, se não."

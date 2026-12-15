@@ -10,7 +10,7 @@ import { LOCALES } from './config.mjs';
 import { checkPocketAids, pocketAidHash } from './pocket-aids.mjs';
 
 const CHECK = fileURLToPath(new URL('../content-check.mjs', import.meta.url));
-const SENTENCE = { en: 'Say one calm sentence', fr: 'Dites une phrase calme', es: 'Di una frase tranquila', ar: 'قولوا جملة هادئة', fa: 'یک جملهٔ آرام بگویید' };
+const SENTENCE = { en: 'Say one calm sentence', fr: 'Dites une phrase calme', es: 'Di una frase tranquila', ar: 'قولوا جملة هادئة', fa: 'یک جملهٔ آرام بگویید', pt: 'Diga uma frase calma' };
 
 const roots = [];
 after(() => roots.forEach((r) => rmSync(r, { recursive: true, force: true })));
