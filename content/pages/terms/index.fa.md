@@ -2,11 +2,11 @@
 translationKey: terms
 title: "شرایط استفاده"
 description: "قواعد ساده برای استفاده از CuroSee: حساب کاربری و حداقل سن، قابلیت‌های هوش مصنوعی، برگه‌های چاپی، آنچه می‌توانیم و نمی‌توانیم قول بدهیم، و حقوق شما."
-updated: "2026-12-10"
+updated: "2026-12-15"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "00d546f06519de80"
+  sourceHash: "c8d97553f228d42b"
 draft: true
 draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)"
 ---
@@ -61,6 +61,8 @@ CuroSee دوره، مقاله، ابزار، برگهٔ چاپی و یک دست�
 متن‌ها، تصویرها، دوره‌ها و برگه‌های چاپی متعلق به ما یا کسانی است که اجازهٔ استفاده‌شان را به ما داده‌اند.
 
 می‌توانید آن‌ها را رایگان بخوانید، چاپ کنید و برای خانواده یا کلاس درستان به اشتراک بگذارید، به شرط آنکه نام CuroSee روی آن‌ها بماند. فروختن آن‌ها یا معرفی‌شان به نام خودتان مجاز نیست.
+
+برای مطالبی که نشان «مجوز CuroSee برای کلاس درس» دارند، معلمان و کارکنان مدرسه‌ها حقوق [مجوز CuroSee برای کلاس درس](/pages/classroom-licence) را هم دارند.
 
 آنچه در ابزارها می‌نویسید متعلق به خودتان است. فقط برای ارائهٔ خدمت به ما اجازه می‌دهید آن را ذخیره و پردازش کنیم.
 
