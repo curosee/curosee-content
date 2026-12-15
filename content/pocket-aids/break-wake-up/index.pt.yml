@@ -1,0 +1,60 @@
+translationKey: break-wake-up
+code: T4
+persona: teacher
+icon: glyph-walk
+title: "Pausas para despertar a turma"
+description: "Oito pausas de movimento para a turma, de 1 a 2 minutos, atrás da cadeira ou sentados. Para professores: sem material, cada criança participa do seu jeito."
+updated: "2026-12-14"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "45fe8bec03d21fe5"
+cards:
+  - id: t4-01
+    icon: sticker-sun
+    ageBands: ["6-9", "10-12"]
+    title: "Estique e sacuda"
+    front: "Em pé ou sentado, estique-se para cima. Agora sacuda as mãos, os ombros, os pés. Cada um sacode do seu jeito."
+    back: "1 minuto, atrás das cadeiras ou sentados. Sacuda de leve. Para parar, levante a mão: mãos para baixo, todos sentam."
+  - id: t4-02
+    icon: glyph-do
+    ageBands: ["6-9", "10-12"]
+    title: "Faça como eu"
+    front: "Em pé ou sentado, me imite devagar: bata nos joelhos, toque o nariz, acene, gire os ombros. Imite o que puder."
+    back: "2 minutos, em pé ou sentados. Movimentos lentos; diga cada um. Ninguém sai da brincadeira. Ao fim, todos sentam."
+  - id: t4-03
+    icon: glyph-walk
+    ageBands: ["6-9", "10-12"]
+    title: "Marcha no lugar"
+    front: "Em pé ou sentado, marche no lugar: joelhos para cima, braços balançando. Agora mais leve e devagar, quieto como um gato."
+    back: "1 a 2 minutos, atrás das cadeiras ou sentados; apoiar a mão na cadeira vale. Para parar, conte de cinco a um nos dedos."
+  - id: t4-04
+    icon: glyph-ball
+    ageBands: ["6-9", "10-12"]
+    title: "Mão cruzada"
+    front: "Em pé ou sentado, uma mão cruza para tocar o joelho oposto. Agora a outra mão. Devagar! Os ombros também servem."
+    back: "1 minuto, em pé ou sentados. Esquerda ou direita não importa; pés no chão. 6-7 anos: comecem pelo joelho do mesmo lado."
+  - id: t4-05
+    icon: sticker-rainbow
+    ageBands: ["6-9", "10-12"]
+    title: "Neve, lama, areia"
+    front: "Em pé ou sentado, ande no lugar pela neve funda… lama grudenta… areia quente… capim alto. Podem andar os pés ou as mãos."
+    back: "2 minutos, em pé ou sentados. Com calma, um lugar novo a cada poucos segundos. Pés leves, sem pular. Termine parado."
+  - id: t4-06
+    icon: glyph-plant
+    ageBands: ["6-9"]
+    title: "De semente a árvore"
+    front: "Suas mãos são uma sementinha. Cresça devagar, até virar uma árvore alta. Agora balance com o vento, em pé ou sentado."
+    back: "1 minuto. Só os braços, se quiser. Vento leve, mais vento, calma. Pés parados, braços perto. Termine de mãos na mesa."
+  - id: t4-07
+    icon: sticker-star
+    ageBands: ["6-9", "10-12"]
+    title: "Robô e macarrão"
+    front: "Em pé ou sentado, seja um robô: braços retos, lentos. Agora, macarrão mole: braço solto! Robô de novo. Depois macarrão."
+    back: "1 a 2 minutos, cada um no seu espaço. Os pés ficam parados: sem se jogar nem girar. Troque sempre. Termine parado."
+  - id: t4-08
+    icon: sticker-heart
+    ageBands: ["6-9", "10-12"]
+    title: "De cinco a um"
+    front: "Cinco giros de braço, quatro ombros para cima, três toques no joelho, duas respirações lentas, uma pausa. Tontura? Pare."
+    back: "2 minutos, em pé ou sentados. Diga cada número baixo e mostre nos dedos. Círculos pequenos, cotovelos junto ao corpo."

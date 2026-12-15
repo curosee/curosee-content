@@ -1,0 +1,60 @@
+translationKey: urge-surfing
+code: S1
+persona: self
+icon: sticker-rainbow
+title: "Surfe a vontade"
+description: "Oito passos curtos para quando o celular puxa você. Perceba a vontade, deixe que ela suba e passe, e depois escolha o que você realmente quer."
+updated: "2026-12-10"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "3070fbf51e3c8600"
+cards:
+  - id: s1-01
+    icon: sticker-leaf
+    ageBands: ["13-17", "adults"]
+    title: "Pause"
+    front: "Meu celular está me puxando. Posso esperar trinta segundos e só observar."
+    back: "Vire o celular para baixo e conte trinta segundos lentos. Você não precisa lutar contra a vontade, só observá-la."
+  - id: s1-02
+    icon: glyph-talk
+    ageBands: ["13-17", "adults"]
+    title: "Dê um nome"
+    front: "O que sinto agora: tédio, cansaço, solidão, estresse ou outra coisa?"
+    back: "Diga a palavra baixinho ou escreva num papel. Depois complete: “O que eu realmente preciso é…”"
+  - id: s1-03
+    icon: sticker-heart
+    ageBands: ["13-17", "adults"]
+    title: "No corpo"
+    front: "Onde sinto essa vontade? Nas mãos, no peito, na barriga?"
+    back: "Apoie a mão nesse ponto e solte o ar devagar, cinco vezes. Note o que muda, mesmo que pouco."
+  - id: s1-04
+    icon: sticker-rainbow
+    ageBands: ["13-17", "adults"]
+    title: "Como uma onda"
+    front: "A vontade é como uma onda: sobe, chega ao topo e passa. Eu posso flutuar."
+    back: "Trace uma onda no ar com o dedo: inspire quando sobe, expire quando desce. Repita até a vontade parecer menor."
+  - id: s1-05
+    icon: glyph-walk
+    ageBands: ["13-17", "adults"]
+    title: "Mexa-se um pouco"
+    front: "Meu corpo todo quer se mexer, não só o polegar."
+    back: "Levante-se, estique os braços para o alto e vá até uma janela. Diga três coisas que você vê lá fora."
+  - id: s1-06
+    icon: glyph-phone-basket
+    ageBands: ["13-17", "adults"]
+    title: "Crie distância"
+    front: "Fora do alcance, fica mais fácil largar."
+    back: "Deixe o celular em outro cômodo, numa gaveta ou numa bolsa por dez minutos. Avise alguém por perto, para ter apoio."
+  - id: s1-07
+    icon: glyph-puzzle
+    ageBands: ["13-17", "adults"]
+    title: "Escolha de propósito"
+    front: "Se eu pegar o celular, é uma escolha minha. Para quê?"
+    back: "Antes de desbloquear, diga o motivo em voz alta: uma coisa e por quanto tempo. Ao terminar, largue o celular de novo."
+  - id: s1-08
+    icon: sticker-sun
+    ageBands: ["13-17", "adults"]
+    title: "Recomece"
+    front: "Escorreguei. É humano. Posso recomeçar agora mesmo."
+    back: "Pare, beba água, sem culpa. Se isso sair do controle com frequência, fale com alguém de confiança ou um profissional."

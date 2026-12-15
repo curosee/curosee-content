@@ -1,0 +1,193 @@
+translationKey: my-eyes-and-outdoors
+kind: session
+order: 3
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-15"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "07947a19a187c56c"
+icon: glyph-walk
+title: "Meus olhos e o ar livre"
+bigIdea: "Brincar muito ao ar livre, à luz do dia, ajuda a proteger os olhos da miopia, e meu corpo precisa se mexer."
+skill: "Eu escolho um momento ao ar livre, à luz do dia, e experimento durante cinco dias de aula."
+description: "Aula de 40 minutos para crianças de 6 a 12 anos: a luz do dia, os olhos e o corpo, e um momento ao ar livre para experimentar por cinco dias de aula."
+claims:
+  - daylight-eyes
+  - outdoor-time
+  - move-60
+teacher:
+  goal: "Cada aluno liga a luz do dia aos olhos e o movimento ao corpo, e escolhe um momento ao ar livre para experimentar por cinco dias de aula."
+  materials:
+    - "Ficha do aluno, uma por aluno: 6 a 8 anos ou 9 a 12 anos, conforme o leitor"
+    - "Ficha da família, uma por aluno; canhoto opcional, nunca cobrado"
+    - "O caderno de recados, onde se cola as duas fichas dobradas; cola, lápis"
+    - "Caixa opaca perto da porta, furo para a mão, pote colado no fundo; pompons"
+    - "O cartaz (registro da turma) e a tabela; sem projetor"
+  parts:
+    - steps:
+        - minutes: 5
+          title: "O que se pode fazer ao ar livre"
+          board: "Ao ar livre, de dia, podemos…"
+          do: "Diante da janela, ou em fila no fim do recreio: em duplas, ideias gerais para uma criança da idade deles; depois, juntem tudo."
+          ask:
+            - "O que uma criança da sua idade pode fazer ao ar livre?"
+          listenFor:
+            - "Pega-pega, futebol."
+        - minutes: 9
+          title: "A luz do dia e meus olhos"
+          read:
+            - daylight-eyes
+          do: "Distribua as fichas. Leia a frase e diga: “Miopia é ver embaçado de longe. Há muitos motivos para usar óculos: não é culpa de ninguém. Nunca olhamos para o sol.” Em duplas; ficha: 6 a 8 anos, circular o que gostam; 9 a 12, uma frase."
+          ask:
+            - "Na escola, quando estamos ao ar livre, à luz do dia?"
+          listenFor:
+            - "No recreio, no almoço, na educação física."
+        - minutes: 6
+          title: "Se mexer, respirar mais rápido"
+          read:
+            - move-60
+          do: "Não conte os minutos de ninguém. Em duplas; ficha: 6 a 8 anos, desenho; 9 a 12, uma brincadeira e por quê."
+          ask:
+            - "Qual brincadeira do pátio faz respirar mais rápido? Por quê?"
+          listenFor:
+            - "Pega-pega: corremos; corda: pulamos."
+        - minutes: 2
+          title: "Pausa ativa: saída de mentirinha"
+          do: "De pé ou sentados, imitar: abrir a porta, andar no lugar, pular uma poça. Cada um se mexe como pode. Sentar de novo."
+          move: true
+        - minutes: 10
+          title: "Eu escolho meu momento ao ar livre"
+          do: "Leia as opções. Cada um escolhe uma ou escreve a sua, sem dizer em voz alta. Diga: “Um momento do dia na escola: o recreio, o caminho. Não precisa sair sozinho. Em casa, dá para propor uma ideia do quadro.” Ajude baixinho."
+          ask:
+            - "Que momento ao ar livre continua possível quando chove?"
+          listenFor:
+            - "Na área coberta; olhamos a chuva."
+          keep: true
+        - minutes: 8
+          title: "Compartilhamos e contamos"
+          do: "Quem quiser mostra a escolha ao colega. No cartaz, sem número: “Cinco dias de aula, cada um experimenta seu momento ao ar livre.” Cole as fichas no caderno de recados. Depois do último recreio, um pompom para cada um: no pote, se experimentou; ao lado, não é fracasso. Conte o pote. Sentado, quem quiser pinta a casinha."
+          ask:
+            - "O que vai ajudar vocês a lembrar?"
+            - "Dia 5, diante dos totais: o que ajudou?"
+          keep: true
+  levels:
+    a: "6 a 8 anos (1º ao 3º ano): tudo em voz alta; no quadro, palavra e desenho por ideia. Quem ainda não escreve dita baixinho. 1º ano: duas vezes 20 minutos (pausa no passo 4); cole você mesmo as fichas; dê um pompom a cada um na porta."
+    b: "9 a 12 anos (4º ao 7º ano): frases escritas nos passos 2 e 3. Vários níveis: mesmo roteiro, ficha conforme o leitor, duplas mistas. Quem terminar desenha o momento ao ar livre no verso; um maior pode ensinar uma brincadeira a um menor."
+  watchFor:
+    - "Óculos, “eu tenho miopia”, “ele tem miopia porque…”: há muitos motivos, não é culpa de ninguém. Não se comentam os olhos de outro."
+    - "Saúde, deficiência, sem praça, não sai sozinho ou não pode (agradeça, sem comentar): recreio, caminho, janela contam; cada um se mexe do seu jeito."
+    - "Chuva, calor, recreio na sala, escurecendo cedo: sombra, área coberta, janela ou caminho contam. “As telas estragam os olhos”? Volte ao que ajuda: o ar livre."
+    - "Medo de alguém ou de ficar sem adulto, problema em casa, muito pequeno e muitas vezes sozinho ou cuidando de menores: à parte, siga o quadro de proteção."
+  why:
+    - text: "Revisão Cochrane 2024: 5 ensaios, 10.733 escolares, sobretudo de 6 a 9 anos, no Leste Asiático. Depois de 2 anos, 22,5% de novos míopes com mais tempo ao ar livre, contra 26,7% sem (certeza moderada). Daí “ajuda a proteger”, nunca “impede”. O efeito sobre uma miopia que já existe é incerto."
+      claim: daylight-eyes
+    - text: "O ensaio de Guangzhou (2015; 1.903 alunos de 6,5 anos em média) acrescentava uma aula de 40 min ao ar livre a cada dia de escola: 30,4% de novos míopes em 3 anos, contra 39,5%. A comissão francesa sobre telas (2024) considera as atividades regulares ao ar livre “uma medida eficaz contra o desenvolvimento da miopia”."
+      claim: daylight-eyes
+    - text: "As National Academies (Estados Unidos, 2024) aconselham 1 a 2 h ao ar livre por dia; o International Myopia Institute (2025), pelo menos 2 h. É um conselho atribuído, não uma regra: a turma conta momentos, nunca minutos, e ninguém cronometra uma criança."
+      claim: outdoor-time
+    - text: "OMS 2020, de 5 a 17 anos: em média, pelo menos 60 min por dia de atividade moderada a intensa, somadas ao longo da semana (recomendação forte, certeza moderada). “O bastante para respirar mais rápido” diz isso em palavras de criança. Referência de saúde, não nota: não se comparam alunos."
+      claim: move-60
+pupil:
+  a:
+    title: "Meus olhos e o ar livre"
+    blocks:
+      - id: dehors
+        type: choose
+        prompt: "Circule o que você gosta de fazer ao ar livre."
+        options:
+          - label: "Andar"
+            icon: glyph-walk
+          - label: "Jogar bola"
+            icon: glyph-ball
+          - label: "Olhar as plantas"
+            icon: glyph-plant
+          - label: "Andar de bicicleta"
+            icon: glyph-bike
+        many: true
+      - id: jeu
+        type: draw
+        prompt: "Desenhe uma brincadeira que faz respirar mais rápido."
+        size: m
+      - id: objectif
+        type: goal
+        prompt: "Meu momento ao ar livre"
+        options:
+          - label: "No recreio, eu brinco de um jogo."
+            icon: glyph-ball
+          - label: "Eu procuro um passarinho ou uma árvore."
+            icon: glyph-plant
+          - label: "Eu ensino uma brincadeira a alguém."
+            icon: glyph-talk
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Depois do último recreio: hoje eu experimentei? Eu pinto."
+  b:
+    title: "Meu momento ao ar livre"
+    blocks:
+      - id: fait-lumiere
+        type: fact
+        claim: daylight-eyes
+      - id: moment
+        type: write
+        prompt: "Em que momento do seu dia na escola você está ao ar livre, à luz do dia? O que você faz lá?"
+        lines: 2
+      - id: jeu
+        type: write
+        prompt: "Escolha uma brincadeira do pátio que faz respirar mais rápido. Explique em uma frase por quê."
+        lines: 2
+      - id: objectif
+        type: goal
+        prompt: "Escolha um momento ao ar livre do seu dia na escola, ou escreva o seu. Experimente por cinco dias de aula."
+        options:
+          - label: "No recreio, brinco do meu jogo do pátio."
+            icon: glyph-ball
+          - label: "Eu olho as árvores e os pássaros."
+            icon: glyph-plant
+          - label: "Eu ensino uma brincadeira a alguém."
+            icon: glyph-talk
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Depois do último recreio, pinte a casinha do dia se você experimentou. Experimentar conta, mesmo quando chove."
+poster:
+  headline: "Ao ar livre, à luz do dia, a gente brinca e se mexe!"
+  lines:
+    - "Cada um escolhe um momento ao ar livre, à luz do dia."
+    - "Experimentamos por cinco dias de aula e contamos juntos."
+    - "Nosso objetivo da turma:"
+  writeIn: 3
+  claim: daylight-eyes
+tracker:
+  title: "Nossos momentos ao ar livre"
+  unit: "pompons"
+  how: "Todo dia, depois do último recreio, um pompom para cada um, solto na caixa: no pote, se experimentou; ao lado, se não. Contem o pote. Experimentar conta."
+  days: 5
+family:
+  title: "Algo para fazer ao ar livre, proposto pela criança"
+  message: "Hoje, em aula, conversamos sobre a luz do dia, os olhos e o corpo. Seu filho ou sua filha escolheu um momento ao ar livre na escola. Não é uma regra para a casa: ele ou ela também propõe uma ideia a você."
+  together:
+    title: "Para fazer juntos, a criança guia você"
+    steps:
+      - "Seu filho ou sua filha mostra a ficha, colada neste caderno, e propõe algo para fazerem juntos ao ar livre."
+      - "Quando puderem, de dia: alguns passos perto de casa, uma brincadeira, as árvores ou a rua vistas da janela ou da varanda. Nada a comprar, nada a preparar."
+      - "Depois, ele ou ela conta o que viu ou de que gostou. Experimentar conta, mesmo em dia nublado."
+  slip: "Canhoto opcional: nosso filho ou nossa filha nos propôs algo para fazer ao ar livre."
+show:
+  - title: "Meus olhos e o ar livre"
+    text: "Brincar muito ao ar livre, à luz do dia, ajuda a proteger os olhos da miopia, e meu corpo precisa se mexer. Hoje, cada um escolhe um momento ao ar livre."
+  - title: "O que se pode fazer ao ar livre"
+    text: "O que uma criança da sua idade pode fazer ao ar livre, à luz do dia?"
+  - title: "A luz do dia e meus olhos"
+    text: "Na escola, em que momentos estamos ao ar livre, à luz do dia?"
+    claim: daylight-eyes
+  - title: "Se mexer, respirar mais rápido"
+    text: "Qual brincadeira do pátio faz respirar mais rápido? Por quê?"
+    claim: move-60
+  - title: "Meu momento ao ar livre"
+    text: "Eu escolho um momento ao ar livre e experimento por cinco dias de aula. Experimentar conta."
+  - title: "A contagem da turma"
+    text: "Todo dia de aula, depois do último recreio, cada um recebe um pompom e solta na caixa, de mão fechada: no pote, se experimentou; ao lado, se não."

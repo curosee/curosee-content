@@ -1,0 +1,198 @@
+translationKey: hard-to-stop
+kind: session
+order: 5
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-15"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "9edcedb0ff5558fb"
+icon: glyph-board-game
+title: "Por que é difícil parar?"
+bigIdea: "Alguns jogos são feitos para a gente ficar. Difícil parar? Não é defeito: eu escolho meu sinal."
+skill: "Eu escolho meu sinal para parar, antes de começar, e experimento durante cinco dias."
+description: "Aula de 40 minutos para crianças de 6 a 12 anos: um jokenpô sem fim, o que torna um jogo difícil de parar e um sinal para parar escolhido antes de começar."
+claims:
+  - designed-to-keep
+  - goal-and-tracking
+teacher:
+  goal: "Cada aluno vive, sem tela, a dificuldade de parar, percebe o que dá vontade de continuar e escolhe seu sinal para parar, por cinco dias."
+  materials:
+    - "Ficha do aluno, uma por aluno: 6 a 8 anos ou 9 a 12 anos, conforme o leitor"
+    - "Ficha da família, uma por aluno; canhoto opcional, nunca cobrado"
+    - "O caderno de recados, onde se cola as duas fichas dobradas; cola"
+    - "Lápis de cor"
+    - "Uma caixa opaca com furo para a mão, um pote colado no fundo; pompons"
+    - "O cartaz (registro da turma) e a tabela; sem projetor"
+  parts:
+    - steps:
+        - minutes: 6
+          title: "Jokenpô sem fim"
+          board: "Duas colunas: “vontade de continuar” e “ajuda a parar”"
+          do: "Em duplas, jokenpô. Lance cada rodada: “Jo-ken-pô!”, depois “Mais uma!” Às vezes: “Rodada surpresa, sussurrando!” Após dois minutos, pare de repente. Anote as ideias."
+          ask:
+            - "O que dava vontade de continuar?"
+            - "O que teria ajudado a parar?"
+          listenFor:
+            - "Eu queria a revanche; a surpresa."
+        - minutes: 8
+          title: "O que faz continuar"
+          read:
+            - designed-to-keep
+          do: "Distribua as fichas, leia a frase. Diga: “Um feed é uma lista que se desliza com o dedo, sem fim. Ter dificuldade de parar não é defeito.” Em duplas; ficha: circular (6 a 8 anos), duas coisas (9 a 12)."
+          ask:
+            - "O que dá vontade de continuar um jogo, um vídeo, um livro?"
+          listenFor:
+            - "O que vem depois, ganhar, ver a surpresa."
+        - minutes: 2
+          title: "Pausa ativa: as estátuas"
+          do: "De pé. Palmas: mexer-se no lugar, como puder. Mão levantada e “pare”: ficar parado. Três vezes; sentar de novo."
+          move: true
+        - minutes: 6
+          title: "Jogamos de novo, com um sinal"
+          do: "Cada dupla decide antes quando vai parar: três rodadas… Relance (“Mais uma!”): cada um para no seu sinal. Complete a segunda coluna. Ficha (9 a 12 anos): uma frase."
+          ask:
+            - "O que mudou?"
+          listenFor:
+            - "Sabíamos o fim; foi difícil do mesmo jeito."
+        - minutes: 10
+          title: "Eu escolho meu sinal"
+          do: "Diga: “Um sinal se decide antes de começar, para uma tela, um livro, um jogo. É um momento, não uma duração: fim de um episódio, de uma música. Um aparelho para falar, ouvir, ver, aprender ou se tratar pode ficar ligado.” Cada um escolhe ou escreve o seu, sem dizer em voz alta."
+          ask:
+            - "O que torna um sinal fácil de seguir?"
+          listenFor:
+            - "Sabemos antes; eu mesmo escolhi."
+          keep: true
+        - minutes: 8
+          title: "Compartilhamos e contamos"
+          do: "Quem quiser mostra ao colega. No cartaz, sem número: “Cinco dias, cada um experimenta seu sinal.” Cole as fichas no caderno de recados. Toda manhã, um pompom para cada um: no pote, se experimentou o sinal na véspera; senão, ao lado. Cada um pinta sua casinha quando quiser. Conte o pote."
+          ask:
+            - "O que vai ajudar vocês a lembrar?"
+            - "No dia 5, diante dos totais: o que ajudou a lembrar?"
+          keep: true
+  levels:
+    a: "6 a 8 anos (1º ao 3º ano): tudo em voz alta; no quadro, palavra e desenho por ideia. Passo 2: circular; passo 5: desenhar, circular ou ditar o sinal baixinho. 1º ano: duas vezes 20 min (pausa após o passo 4); cole você mesmo."
+    b: "9 a 12 anos (4º ao 7º ano): escrita nos passos 2 e 4, sinal no passo 5; um sinal é um momento, não uma duração. Vários níveis: mesmo roteiro, ficha conforme o leitor, duplas mistas. Quem terminar desenha o sinal no verso."
+  watchFor:
+    - "Sem jogos nem vídeos, o sinal vale para um livro, um desenho. Não peça que digam os aparelhos nem o tempo de jogo; um aluno fala disso? Agradeça, sem comentar."
+    - "Um aluno cita um jogo “de gente grande”: sem bronca nem pergunta, não é o tema do dia. No quadro, anote a ideia sem nome de jogo nem de aplicativo."
+    - "“Meu pai também não consegue parar”: agradeça, sem comentar. Se a tela é o momento calmo de uma casa difícil, o sinal não a tira."
+    - "Problema em casa, algo visto que assusta (interrompa gentilmente, agradeça), muito novo, muitas vezes só ou cuidando de menores: à parte, quadro de proteção."
+  why:
+    - text: "A comissão francesa sobre telas (2024) descreve designs que “visam maximizar o tempo passado online” (rolagem infinita, recompensa aleatória); a AAP (2026), ferramentas que empurram para um uso prolongado. Descreve-se a função (“o feed nunca acaba”), não uma intenção, e não se cita nenhuma marca."
+      claim: designed-to-keep
+    - text: "Perceber essas funções ajuda a entender. Nada mostra que isso mude o que alunos do ensino fundamental fazem, nem que reduza o tempo de tela: a aula não promete isso. Ela ensina uma habilidade: decidir o fim antes de começar."
+      claim: designed-to-keep
+    - text: "Por que um sinal escolhido e uma volta no dia 5: numa metanálise sobre tempo de tela (Jones, 2021; 204 estudos, 0 a 18 anos), o grupo “metas, feedback e planejamento” funcionou um pouco melhor (0,145 contra 0,001). Efeitos pequenos; corrigido o viés de publicação, o efeito geral cai para quase zero."
+      claim: goal-and-tracking
+    - text: "O sinal decidido antes de começar é uma ideia prática, não um resultado de estudo com crianças. Experimenta-se por cinco dias e depois se vê junto o que ajudou. O jokenpô faz viver a dificuldade de parar sem mostrar tela nem conteúdo."
+pupil:
+  a:
+    title: "Meu sinal para parar"
+    blocks:
+      - id: dur-a-arreter
+        type: choose
+        prompt: "Circule o que é difícil de parar."
+        options:
+          - label: "Ler"
+            icon: glyph-book
+          - label: "Desenhar"
+            icon: glyph-paint
+          - label: "Brincar lá fora"
+            icon: glyph-ball
+          - label: "Jogar um jogo de tabuleiro"
+            icon: glyph-board-game
+          - label: "Assistir a um desenho"
+        many: true
+      - id: objectif
+        type: goal
+        prompt: "Meu sinal, escolhido antes de começar"
+        options:
+          - label: "Acabou a história: eu paro."
+            icon: glyph-book
+          - label: "Acabou a partida: eu guardo."
+            icon: glyph-board-game
+          - label: "Acabou o desenho: largo o lápis."
+            icon: glyph-paint
+          - label: "Eu canto baixinho e paro."
+            icon: glyph-music
+        lines: 1
+      - id: mon-signal
+        type: draw
+        prompt: "Desenhe seu sinal para parar."
+        size: m
+      - id: suivi
+        type: track
+        prompt: "Toda manhã de aula: ontem eu experimentei? Eu pinto."
+  b:
+    title: "Por que é difícil parar?"
+    blocks:
+      - id: fait-continuer
+        type: fact
+        claim: designed-to-keep
+      - id: pas-un-defaut
+        type: say
+        text: "Ter dificuldade de parar não é defeito. Um sinal escolhido antes de começar é uma ideia para experimentar: com uma tela, um livro ou uma brincadeira lá fora."
+      - id: envie
+        type: write
+        prompt: "Escreva duas coisas que dão vontade de continuar, num jogo, num vídeo ou num livro."
+        lines: 3
+      - id: aide
+        type: write
+        prompt: "No segundo jokenpô, o sinal foi decidido antes. O que mudou? Explique em uma frase."
+        lines: 2
+      - id: objectif
+        type: goal
+        prompt: "Escolha seu sinal para parar, ou escreva o seu. Você experimenta por cinco dias."
+        options:
+          - label: "Fim de episódio ou capítulo: eu paro."
+            icon: glyph-book
+          - label: "No fim da partida, eu guardo."
+            icon: glyph-board-game
+          - label: "Acabou o desenho: largo o lápis."
+            icon: glyph-paint
+          - label: "Antes de jogar, decido o fim."
+            icon: glyph-talk
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Toda manhã de aula, pinte a casinha se você experimentou seu sinal ontem. Experimentar conta, mesmo que seja difícil."
+poster:
+  headline: "Antes de começar, eu escolho meu sinal para parar."
+  lines:
+    - "Ter dificuldade de parar não é defeito."
+    - "Experimentar conta, mesmo quando é difícil."
+    - "Nosso objetivo da turma:"
+  writeIn: 3
+  claim: designed-to-keep
+tracker:
+  title: "Nossos sinais para parar"
+  unit: "pompons"
+  how: "Toda manhã de aula, na entrada, um pompom para cada um: no pote da caixa, se experimentou o sinal ontem; senão, ao lado do pote: não é fracasso. Contem o pote."
+  days: 5
+family:
+  title: "Nossos sinais para parar"
+  message: "Hoje, em aula, seu filho ou sua filha escolheu um sinal para parar uma atividade de que gosta, com ou sem tela, para experimentar por cinco dias. Não é uma regra para a casa: é a experiência dele ou dela, que vai apresentar a você."
+  together:
+    title: "Para fazer juntos, a criança guia você"
+    steps:
+      - "Seu filho ou sua filha mostra a ficha, colada neste caderno, e explica seu sinal para parar."
+      - "Se quiserem, a criança propõe uma palavra ou um gesto que quer dizer “já vai acabar”; escolham juntos, com antecedência."
+      - "No dia seguinte, ele ou ela conta como foi. Experimentar conta, mesmo quando não foi fácil."
+  slip: "Canhoto opcional: nosso filho ou nossa filha nos apresentou seu sinal para parar."
+show:
+  - title: "Por que é difícil parar?"
+    text: "Hoje, procuramos o que dá vontade de continuar, e cada um escolhe seu sinal para parar."
+  - title: "Jokenpô sem fim"
+    text: "O que dava vontade de continuar? O que teria ajudado a parar?"
+  - title: "O que faz continuar"
+    text: "Num jogo, num vídeo ou num livro, o que dá vontade de continuar?"
+    claim: designed-to-keep
+  - title: "Jogamos de novo, com um sinal"
+    text: "Decidam antes de jogar quando vão parar. O que mudou?"
+  - title: "Meu sinal para parar"
+    text: "Eu escolho antes de começar e experimento por cinco dias. Experimentar conta."
+  - title: "A contagem da turma"
+    text: "Toda manhã de aula, cada um recebe um pompom e solta na caixa, de mão fechada: no pote, se experimentou o sinal ontem; ao lado, se não."

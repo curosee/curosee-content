@@ -1,0 +1,204 @@
+translationKey: my-day
+kind: session
+order: 2
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-15"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "3003498c0f0b299f"
+icon: glyph-ball
+title: "Meu dia"
+bigIdea: "No meu dia: o sono, a escola, o movimento, a brincadeira, as outras pessoas, as telas… e um momento que eu escolho."
+skill: "Eu acrescento ao meu dia uma coisa de que gosto, sem tela, e experimento durante cinco dias."
+description: "Aula de 40 minutos para crianças de 6 a 12 anos: o dia de uma criança imaginária, o lugar de cada coisa e um momento sem tela para experimentar por cinco dias."
+claims:
+  - sleep-need
+  - move-60
+  - no-daily-number
+  - family-rules-together
+  - goal-and-tracking
+teacher:
+  goal: "Cada aluno vê, no dia de uma criança imaginária, o lugar do sono, do movimento e das telas, e escolhe um momento sem tela para cinco dias."
+  materials:
+    - "Ficha do aluno, uma por aluno: 6 a 8 anos ou 9 a 12 anos, conforme o leitor"
+    - "Ficha da família, uma por aluno; canhoto opcional, nunca cobrado"
+    - "O caderno de recados, onde se cola as duas fichas dobradas; cola"
+    - "Lápis de cor; livros da turma para emprestar; folhas"
+    - "Uma caixa opaca com furo para a mão, um pote colado no fundo; pompons"
+    - "O cartaz (registro da turma) e a tabela de acompanhamento; sem projetor"
+  parts:
+    - steps:
+        - minutes: 6
+          title: "O dia da Noa"
+          board: "Noa: escola, jantar, dormir, recreio, desenho animado, café da manhã, brincar com a irmã, ir a pé"
+          do: "Noa, criança imaginária de outra escola. Em duplas, ordenar seus momentos; depois, linha do tempo no quadro, da manhã à noite. Falamos da Noa, não de nós."
+          listenFor:
+            - "O café da manhã, depois o caminho."
+        - minutes: 8
+          title: "Dormir e se mexer"
+          read:
+            - sleep-need
+            - move-60
+          do: "Distribua as fichas. Leia; nunca compare as horas dos alunos. Ficha: circular (6 a 8 anos), duas frases (9 a 12). Na linha, pinte a noite e marque onde a Noa se mexe."
+          ask:
+            - "No dia da Noa, qual momento é o mais longo?"
+            - "Quando a Noa respira mais rápido?"
+          listenFor:
+            - "A escola! Não, a noite."
+            - "No recreio, com a irmã."
+        - minutes: 6
+          title: "E as telas?"
+          read:
+            - no-daily-number
+          do: "Leia e diga: “Em casa, a família decide. Aqui não contamos horas: cada coisa tem seu lugar, as telas também, sem ocupar tudo. Um aparelho para falar, ouvir, ver, aprender ou se tratar não é tela.” Em duplas: o que a Noa acrescentaria, sem tela? Ponha na linha."
+          listenFor:
+            - "Bicicleta, um gibi, cartas."
+            - "“Então pode quanto quiser?” Repita a frase."
+        - minutes: 2
+          title: "Pausa ativa"
+          do: "Em silêncio, imitar a Noa: se espreguiçar, andar, jogar bola, pedalar ou mexer os braços. Dormir encolhido; sentar sussurrando."
+          move: true
+        - minutes: 10
+          title: "Meu momento sem tela"
+          do: "Cada um desenha (6 a 8 anos) ou escreve (9 a 12) o que gosta de fazer sem tela; depois escolhe na ficha algo que faça sozinho hoje, ou escreve o seu, sem dizer. O recreio vale. Ajude baixinho."
+          ask:
+            - "O que torna uma coisa fácil?"
+          listenFor:
+            - "É rápido, tenho o que preciso."
+          keep: true
+        - minutes: 8
+          title: "Compartilhamos e contamos"
+          do: "Quem quiser mostra a ficha ao colega. No cartaz, sem número: “Cinco dias, cada um experimenta seu momento sem tela.” Cole as fichas no caderno de recados. Toda manhã, um pompom para cada um: no pote, se experimentou na véspera; ao lado, não é fracasso. Conte o pote. Na chegada, quem quiser pinta a casinha."
+          ask:
+            - "O que vai ajudar vocês a lembrar?"
+            - "No dia 5, diante dos totais: o que ajudou?"
+          keep: true
+  levels:
+    a: "6 a 8 anos (1º ao 3º ano): tudo em voz alta; linha do tempo da turma, desenhada. A noite: “mais longa que um dia de escola”. Ditado ao adulto, baixinho. Empreste livro ou folha. 1º ano: duas vezes 20 min (pausa no passo 4); cole você mesmo."
+    b: "9 a 12 anos (4º ao 7º ano): frases escritas nos passos 2 e 5. Passo 1: peça que justifiquem a ordem. Vários níveis: mesmo roteiro, ficha conforme o leitor, duplas mistas. Empreste livro ou folha. Quem terminar desenha o momento no verso."
+  watchFor:
+    - "Duas casas, um cômodo só: cada escolha se faz sozinho, o recreio vale. Novo demais para voltar só ou cuidar de um menor? Siga o quadro de proteção."
+    - "Nunca peça que digam a hora de dormir, as telas, os aparelhos ou as regras da casa. Um aluno fala disso, ou não tem tela nenhuma? Agradeça, sem comentar."
+    - "Um aluno conta o próprio dia? Volte com delicadeza à Noa. “Estou entediado”, “meu pai está no celular”: agradeça, sem comentar."
+    - "Medo de alguém, ficar sem adulto, vídeo visto, problema em casa: interrompa com gentileza, agradeça, retome a conversa à parte e siga o quadro de proteção."
+  why:
+    - text: "A referência de 9 a 11 horas por 24 horas, dos 6 aos 13 anos, vem de uma tabela da National Sleep Foundation retomada pela comissão francesa sobre telas (2024); a AASM (2016) diz 9 a 12 horas. Na linha da Noa, é o momento mais longo. Referência de saúde, não nota: não se comparam alunos."
+      claim: sleep-need
+    - text: "OMS 2020, de 5 a 17 anos: em média, pelo menos 60 minutos por dia de atividade moderada a intensa ao longo da semana; “respirar mais rápido” diz isso em palavras de criança. Recomendação forte, certeza moderada. Procura-se no dia da Noa, nunca no dos alunos."
+      claim: move-60
+    - text: "A OMS (2020) pede que se limite o tempo de tela para lazer, sem dar número, por falta de provas de dose-resposta; a comissão francesa sobre telas (2024) escreve que “qualquer limite seria necessariamente arbitrário”. O Canadá e a Austrália dão um. Daí a aula: não se contam horas, olha-se o lugar de cada coisa."
+      claim: no-daily-number
+    - text: "Conselho de especialistas, não resultado de estudo: sobre videogames, a comissão francesa sobre telas (2024) quer promover o diálogo entre pais e filhos para definir juntos as regras; a AAP (2026) aconselha ouvir as crianças. A ficha da família não fixa regra nem horário, e nunca deixa isso a cargo da criança."
+      claim: family-rules-together
+    - text: "Uma revisão de 204 estudos (0 a 18 anos): os programas do grupo “metas, feedback e planejamento” funcionaram um pouco melhor (efeito 0,145, contra 0,001 sem eles); corrigido o viés de publicação, o efeito geral cai para quase zero. Não prometemos menos tela: experimentamos, contamos juntos, conversamos."
+      claim: goal-and-tracking
+pupil:
+  a:
+    title: "Meu dia"
+    blocks:
+      - id: bouger
+        type: choose
+        prompt: "Circule o que faz o corpo se mexer."
+        options:
+          - label: "Andar"
+            icon: glyph-walk
+          - label: "Andar de bicicleta"
+            icon: glyph-bike
+          - label: "Jogar bola"
+            icon: glyph-ball
+          - label: "Ler"
+            icon: glyph-book
+          - label: "Montar um quebra-cabeça"
+            icon: glyph-puzzle
+        many: true
+      - id: j-aime
+        type: draw
+        prompt: "Desenhe o que você gosta de fazer sem tela."
+        size: m
+      - id: objectif
+        type: goal
+        prompt: "Meu momento sem tela"
+        options:
+          - label: "Eu desenho."
+            icon: glyph-paint
+          - label: "Eu leio ou olho um livro."
+            icon: glyph-book
+          - label: "Eu brinco de um jogo em que me mexo."
+            icon: glyph-ball
+          - label: "Eu canto uma música."
+            icon: glyph-music
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Toda manhã de aula: ontem eu experimentei? Eu pinto."
+  b:
+    title: "Meu dia, meu momento sem tela"
+    blocks:
+      - id: fait-bouger
+        type: fact
+        claim: move-60
+      - id: noa-bouge
+        type: write
+        prompt: "No dia da Noa, quando ela se mexe o bastante para respirar mais rápido? Responda em duas frases."
+        lines: 3
+      - id: j-aime
+        type: write
+        prompt: "Escreva três coisas que você gosta de fazer sem tela. Em uma delas, explique por quê."
+        lines: 4
+      - id: objectif
+        type: goal
+        prompt: "Escolha uma coisa que você consegue fazer sem ajuda, para acrescentar ao seu dia durante cinco dias, ou escreva a sua."
+        options:
+          - label: "Eu leio algumas páginas de um livro."
+            icon: glyph-book
+          - label: "Eu desenho ou escrevo uma história."
+            icon: glyph-paint
+          - label: "Eu brinco de um jogo em que me mexo."
+            icon: glyph-ball
+          - label: "Eu aprendo uma música."
+            icon: glyph-music
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Toda manhã de aula, pinte a casinha se você experimentou no dia anterior. Experimentar conta, mesmo quando é difícil."
+poster:
+  headline: "No nosso dia, tem lugar para tudo!"
+  lines:
+    - "Dormir, aprender, se mexer, brincar, estar junto… e as telas também."
+    - "Cada um acrescenta uma coisa de que gosta, sem tela, e experimenta por cinco dias."
+    - "Nosso objetivo da turma:"
+  writeIn: 3
+  claim: move-60
+tracker:
+  title: "Nosso momento sem tela"
+  unit: "pompons"
+  how: "Toda manhã de aula, na entrada, um pompom para cada um, solto na caixa: no pote, se experimentou ontem; ao lado, se não. Contem o pote. Experimentar conta."
+  days: 5
+family:
+  title: "Um momento sem tela, escolhido pela criança"
+  message: "Hoje, em aula, conversamos sobre tudo o que tem lugar no dia de uma pessoa. Seu filho ou sua filha escolheu uma coisa de que gosta, sem tela, para experimentar por cinco dias. Não é uma regra para a casa: é a experiência dele ou dela."
+  together:
+    title: "Para fazer juntos, seu filho ou sua filha guia você"
+    steps:
+      - "Seu filho ou sua filha mostra a ficha, colada neste caderno, e conta o que escolheu."
+      - "Quando puderem, encontrem juntos o momento de experimentar, e façam com ele ou ela, se tiverem vontade."
+      - "No dia seguinte, ele ou ela conta como foi. Experimentar conta, mesmo que não tenha sido fácil."
+  slip: "Canhoto opcional: nosso filho ou nossa filha nos apresentou o seu momento sem tela."
+show:
+  - title: "Meu dia"
+    text: "Em um dia, há lugar para muitas coisas. Hoje, cada um escolhe um momento sem tela."
+  - title: "O dia da Noa"
+    text: "Coloquem em ordem os momentos do dia da Noa, da manhã à noite."
+  - title: "Dormir e se mexer"
+    text: "Na linha do tempo da Noa: qual parte é a mais longa? Quando a Noa se mexe o bastante para respirar mais rápido?"
+    claim: move-60
+  - title: "E as telas?"
+    text: "O que a Noa poderia acrescentar ao seu dia, sem tela? Em que lugar da linha do tempo?"
+    claim: no-daily-number
+  - title: "Meu momento sem tela"
+    text: "Eu escolho uma coisa de que gosto, sem tela, e experimento por cinco dias. Experimentar conta."
+  - title: "A contagem da turma"
+    text: "Toda manhã de aula, cada um recebe um pompom e solta na caixa, de mão fechada: no pote, se experimentou no dia anterior; ao lado, se não."

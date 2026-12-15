@@ -1,0 +1,60 @@
+translationKey: conflict-de-escalation
+code: P3
+persona: parent
+icon: sticker-leaf
+title: "Quando os ânimos esquentam"
+description: "Oito frases e gestos para momentos tensos por causa das telas. Primeiro desacelere, depois escute, e procure uma solução mais tarde, juntos."
+updated: "2026-12-10"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "9ff18274f997485e"
+cards:
+  - id: p3-01
+    icon: sticker-leaf
+    ageBands: ["3-5", "6-9", "10-12", "13-17"]
+    title: "Primeiro, uma pausa"
+    front: "Eu também estou perdendo a calma. Vou respirar fundo, devagar, três vezes antes de falar."
+    back: "Apoie os dois pés no chão e solte o ar devagar, três vezes. Sua calma ajuda seu filho a encontrar a dele."
+  - id: p3-02
+    icon: sticker-heart
+    ageBands: ["3-5", "6-9"]
+    title: "Dê nome ao sentimento"
+    front: "Você está com muita raiva porque o jogo acabou. É difícil. Eu estou aqui."
+    back: "Abaixe-se à altura dos olhos, nomeie um sentimento e fique em silêncio. Deixe-o corrigir você. Nada a resolver ainda."
+  - id: p3-03
+    icon: glyph-music
+    ageBands: ["6-9", "10-12", "13-17"]
+    title: "Uma voz mais baixa"
+    front: "Quero ouvir você, e não consigo quando gritamos. Vamos os dois baixar o volume?"
+    back: "Sente-se e baixe a voz até quase um sussurro. Espere seus ombros relaxarem antes de continuar."
+  - id: p3-04
+    icon: glyph-walk
+    ageBands: ["10-12", "13-17"]
+    title: "Faça uma pausa"
+    front: "Vamos fazer uma pausa e conversar de novo em vinte minutos. Eu vou te procurar."
+    back: "Vão para cômodos separados ou deem uma volta. Marque um tempo e cumpra a palavra: volte, nem que seja para dizer oi."
+  - id: p3-05
+    icon: sticker-rainbow
+    ageBands: ["3-5", "6-9", "10-12"]
+    title: "Todos seguros"
+    front: "Você pode sentir toda a raiva que precisar. Não vou deixar ninguém se machucar."
+    back: "Afaste o que quebra e fique perto. Ofereça uma almofada. Se a raiva leva a bater com frequência, fale com o médico."
+  - id: p3-06
+    icon: glyph-talk
+    ageBands: ["10-12", "13-17"]
+    title: "O que eu ouvi"
+    front: "Conte o seu lado. Eu repito com minhas palavras, para você ver se entendi."
+    back: "Ouça até o fim e diga: “Então, para você, o mais difícil é…”. Pergunte se é isso antes de dar a sua opinião."
+  - id: p3-07
+    icon: sticker-moon
+    ageBands: ["10-12", "13-17"]
+    title: "Amanhã pode ser"
+    front: "Isto é importante e não vamos resolver hoje à noite. Vamos conversar amanhã, descansados."
+    back: "Escolha um bom lugar e hora para amanhã, como o café da manhã ou uma caminhada. Anote num bilhete na geladeira."
+  - id: p3-08
+    icon: sticker-sun
+    ageBands: ["3-5", "6-9", "10-12", "13-17"]
+    title: "Fazer as pazes"
+    front: "Desculpe por ter gritado. Você é mais importante para mim do que qualquer regra sobre telas."
+    back: "Peça desculpa só pela sua parte, sem “mas”. Depois façam algo pequeno juntos, como preparar um lanche ou olhar o céu."

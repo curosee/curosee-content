@@ -28,6 +28,7 @@ understands it: avoid slang and strongly regional words when a neutral word exis
 | American Academy of Pediatrics (AAP) | Academia Americana de Pediatria (AAP) |
 | French expert commission on screens (2024) | comissão francesa de especialistas sobre telas (2024) |
 | screen time | tempo de tela |
+| CuroSee (brand, masculine) | o CuroSee, do CuroSee, no CuroSee |
 | recreational screen time | tempo de tela para lazer |
 | watching together (co-viewing) | assistir junto |
 | family media plan | plano familiar de mídia |

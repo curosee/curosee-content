@@ -1,0 +1,198 @@
+translationKey: our-rules
+kind: session
+order: 6
+status: pilot
+draft: false
+minutes: 45
+updated: "2026-12-15"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "a460fb0046bc3fe5"
+icon: glyph-talk
+title: "Nossas regras, na escola"
+bigIdea: "Uma regra justa vale para todos, diz por quê e protege: a turma escreve a sua; cada família, a dela."
+skill: "Eu escrevo com a turma um acordo em “nós”, cada frase com seu motivo, e cuido de uma frase."
+description: "Aula de 45 minutos para crianças de 6 a 12 anos: o que torna uma regra justa, um acordo da turma sobre as telas na escola e uma frase de que cada um cuida."
+claims:
+  - family-rules-together
+  - no-daily-number
+  - goal-and-tracking
+teacher:
+  goal: "A turma escreve um acordo de três a cinco frases, cada uma com seu motivo: quando as telas descansam na escola. Cada um cuida de uma frase."
+  materials:
+    - "Ficha do aluno, uma por aluno: 6 a 8 anos ou 9 a 12 anos, conforme o leitor"
+    - "Ficha da família, colocada sem cola no caderno; canhoto nunca cobrado"
+    - "O caderno de recados, onde se cola a ficha do aluno dobrada; cola"
+    - "Uma tira por grupo, para sua frase, a colar no cartaz; lápis"
+    - "Caixa opaca, furo para a mão, pote colado no fundo; um pompom por aluno, em fila"
+    - "O cartaz (o acordo, registro da turma) e a tabela; sem projetor"
+  parts:
+    - steps:
+        - minutes: 5
+          title: "O que é uma regra justa?"
+          board: "Uma regra justa… ; regra, direito, respeito"
+          do: "Sem ficha: parta de uma brincadeira do pátio."
+          ask:
+            - "Por que regras? O que torna uma regra justa?"
+          listenFor:
+            - "Senão tem trapaça; igual para todos."
+        - minutes: 7
+          title: "Quem decide, e onde?"
+          read:
+            - family-rules-together
+          board: "Cada família decide em casa. Aqui, decidimos para a escola."
+          do: "Leia a frase e o quadro. Fora de debate: o regimento (celulares inclusive), que protege a todos; as telas escolhidas para aprender. Diga: “Um aparelho para falar, ouvir, ver, aprender ou se tratar pode ficar.” Distribua as fichas. Em duplas; ficha: 6 a 8 anos, circular; 9 a 12, um motivo."
+          ask:
+            - "Por que esses especialistas aconselham decidir juntos?"
+          listenFor:
+            - "Cada um dá sua opinião."
+        - minutes: 2
+          title: "Pausa: o mestre mandou"
+          do: "De pé ou sentados, sem eliminar ninguém. Terminar sussurrando."
+          move: true
+        - minutes: 9
+          title: "A tela descansa"
+          board: "“No recreio, brincamos juntos, porque…”"
+          do: "Dois minutos sozinho, ficha: 6 a 8 anos, desenho; 9 a 12, uma frase. Depois, em quartetos, um momento por grupo (recreio, refeitório, chuva, trabalho terminado): uma frase em “nós” e seu motivo."
+          ask:
+            - "Para fazer o quê?"
+          listenFor:
+            - "Chuva: um jogo, não um desenho animado."
+        - minutes: 10
+          title: "Nosso acordo, sem votação"
+          board: "Não concordo com…, porque…"
+          do: "Cada grupo lê sua frase. Ela entra se ninguém se opõe; senão, sem perguntar por quê, reformula-se, sem cobrança, ou deixa-se de lado. Três a cinco tiras no cartaz."
+          ask:
+            - "Todos podem dizer sim?"
+          listenFor:
+            - "Nem todos gostam de futebol: “brincamos juntos”."
+          keep: true
+        - minutes: 7
+          title: "Eu cuido de uma frase"
+          do: "Cada um escolhe sua frase. Cuidar: tentar segui-la, sem vigiar os outros. Ficha: 6 a 8 anos, circular seu momento ou ditar; 9 a 12, copiar com o motivo."
+          ask:
+            - "O que vai ajudar vocês a segui-la?"
+          keep: true
+        - minutes: 5
+          title: "Contamos e compartilhamos"
+          do: "Ficha do aluno colada, ficha da família solta no caderno. A partir de amanhã, no fim do dia, em fila, cada um solta seu pompom na caixa: no pote, se cuidou da frase; ao lado, se não. Conte o pote. Cada um pinta sua casinha quando quiser."
+          ask:
+            - "Dia 5, diante dos totais: o que nos ajudou? O que mudar no acordo?"
+          keep: true
+  levels:
+    a: "6 a 8 anos (1º ao 3º ano): leia tudo, mostrando cada casinha; no quadro, uma palavra e um desenho por ideia. Os grupos ditam a frase ao adulto, que escreve a tira. 1º ano: duas vezes, pausa antes do passo 5; cole você mesmo as fichas."
+    b: "9 a 12 anos (4º ao 7º ano): um secretário escreve a frase do grupo; acrescente “bem comum”. Vários níveis: mesmo roteiro, ficha conforme o leitor, grupos mistos em que um maior escreve o que um menor dita."
+  watchFor:
+    - "Casa sem regra, muito rígida, ou duas casas: não se compara nem se julga, “cada família decide em casa”. Nunca pergunte as regras da casa."
+    - "Cuida de menores diante da tela, pai ou mãe trabalha em tela? Agradeça, sem comentar: o acordo é da escola. Pequeno demais para cuidar? Quadro de proteção."
+    - "“Em casa é injusto!”: não tome partido. “Então pode quanto quiser?”: “A OMS diz para limitar, sem número; cada família escolhe seus momentos.”"
+    - "Medo de alguém, de ficar sem adulto, problema em casa, algo visto, muito novo e muitas vezes só: pare-o com calma, agradeça, à parte, quadro de proteção."
+  why:
+    - text: "Conselho de especialistas, não resultado de estudo: a comissão francesa sobre telas (2024) quer promover “o diálogo entre pais e filhos para definir juntos as regras de uso”; a AAP (2026), ouvir as crianças para achar limites que se sustentem. Aqui, a ideia serve à escola; a criança não carrega as regras da família."
+      claim: family-rules-together
+    - text: "A OMS (2020) pede que se limite o tempo de tela para lazer, sem número, por falta de provas; para a comissão francesa (2024), “qualquer limite seria necessariamente arbitrário”; a AAP (2026) convida a ir além dos limites de tempo. O Canadá e a Austrália dão um número: não diga que nenhum órgão dá."
+      claim: no-daily-number
+    - text: "Uma revisão de 204 estudos (0 a 18 anos) encontra efeito médio de 0,145 com metas, feedback e planejamento, contra 0,001 sem. Efeitos pequenos; corrigido o viés de publicação, o efeito geral cai para quase zero. Daí uma frase escolhida e uma contagem da turma, sem prometer nada sobre o tempo de tela."
+      claim: goal-and-tracking
+    - text: "O regimento da escola não se vota em sala. Na França, segundo a circular de 10 de julho de 2025, o artigo L. 511-5 do Código da Educação estabelece a proibição do celular na escola, com exceções (deficiência, problema de saúde incapacitante, usos pedagógicos, exceções do regimento)."
+    - text: "Por que consenso e não voto: uma votação deixa perdedores, que não escolheram a regra. Aqui, uma frase entra no acordo quando ninguém tem objeção. Deixe a votação por maioria, em uma assembleia de turma por exemplo, para outras decisões."
+pupil:
+  a:
+    title: "Nossas regras"
+    blocks:
+      - id: regle-juste
+        type: choose
+        prompt: "Circule o que torna uma regra justa."
+        options:
+          - label: "A mesma para todos"
+          - label: "A gente sabe por quê"
+          - label: "Ela protege cada um"
+          - label: "O mais forte decide"
+        many: true
+      - id: a-la-place
+        type: draw
+        prompt: "Desenhe um momento da escola sem tela."
+        size: m
+      - id: ma-phrase
+        type: goal
+        prompt: "Minha frase do acordo: circule o momento."
+        options:
+          - label: "No recreio"
+            icon: glyph-ball
+          - label: "No refeitório"
+            icon: glyph-dinner
+          - label: "Quando chove"
+            icon: glyph-board-game
+          - label: "Quando termino o trabalho"
+            icon: glyph-book
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Hoje eu cuidei da minha frase? Eu pinto. Experimentar conta."
+  b:
+    title: "Nosso acordo, minha frase"
+    blocks:
+      - id: fait-ensemble
+        type: fact
+        claim: family-rules-together
+      - id: pourquoi-ensemble
+        type: write
+        prompt: "Cada família decide em casa. Por que esses especialistas aconselham decidir juntos? Escreva um motivo."
+        lines: 2
+      - id: a-la-place
+        type: write
+        prompt: "Escreva um momento da escola em que uma tela pode descansar e o que a turma pode fazer no lugar."
+        lines: 2
+      - id: ma-phrase
+        type: goal
+        prompt: "Marque o momento de que você cuida e copie a frase do acordo com o motivo."
+        options:
+          - label: "No recreio"
+            icon: glyph-ball
+          - label: "No refeitório"
+            icon: glyph-dinner
+          - label: "Quando chove"
+            icon: glyph-board-game
+          - label: "Quando termino o trabalho"
+            icon: glyph-book
+        lines: 3
+      - id: suivi
+        type: track
+        prompt: "No fim de cada dia de aula, pinte a casinha se você cuidou da sua frase. Experimentar conta."
+poster:
+  headline: "Nosso acordo: na escola, quando as telas descansam"
+  lines:
+    - "Decidimos juntos, cada frase com seu motivo; cada um de nós cuida de uma frase."
+    - "Um aparelho de que alguém precisa fica com essa pessoa."
+    - "Em casa, cada família decide a sua."
+  writeIn: 5
+tracker:
+  title: "Nosso acordo, dia após dia"
+  unit: "pompons"
+  how: "No fim de cada dia, em fila, cada um solta seu pompom na caixa: no pote, se cuidou da frase; ao lado, não é fracasso. Contem o pote."
+  days: 5
+family:
+  title: "O acordo da turma, apresentado pela criança"
+  message: "Hoje, a turma escreveu seu acordo: os momentos em que as telas descansam na escola e o que fazemos no lugar. Não é uma regra para a casa: cada família decide em casa."
+  together:
+    title: "Para fazer juntos, a criança guia você"
+    steps:
+      - "Seu filho ou sua filha mostra a ficha do aluno, colada neste caderno, e conta a frase do acordo de que cuida, com o motivo."
+      - "Pergunte como a turma chegou a um acordo."
+      - "Se quiserem, escolham juntos um momento em que as telas descansam em casa. Anote aqui, para vocês, e guarde esta ficha em casa."
+  slip: "Canhoto opcional, para recortar e pôr no caderno: nosso filho ou nossa filha nos apresentou o acordo da turma."
+show:
+  - title: "Nossas regras"
+    text: "Uma regra justa vale para todos, diz por quê e protege. Hoje, a turma escreve junto seu acordo para a escola."
+  - title: "O que é uma regra justa?"
+    text: "Pensem em uma brincadeira do pátio. Por que ela tem regras? O que torna uma regra justa?"
+  - title: "Quem decide, e onde?"
+    text: "Cada família decide em casa, do seu jeito. Aqui, decidimos para a escola."
+    claim: family-rules-together
+  - title: "Quando a tela descansa na escola"
+    text: "Em grupo, uma frase em “nós”: um momento da escola, o que fazemos no lugar e por quê."
+  - title: "Nosso acordo"
+    text: "Uma frase entra no acordo quando toda a turma pode dizer sim. Uma objeção, mesmo sem motivo? Reformulamos juntos, ou deixamos de lado."
+  - title: "A contagem da turma"
+    text: "No fim de cada dia de aula, em fila, cada um solta seu pompom na caixa, de mão fechada: no pote, se cuidou da frase; ao lado, se não."

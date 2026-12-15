@@ -1,0 +1,123 @@
+translationKey: parents-meeting
+kind: meeting
+order: 8
+status: pilot
+draft: false
+minutes: 30
+updated: "2026-12-15"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "097465a7a79e7b60"
+icon: glyph-talk
+title: "Telas: uma reunião de pais"
+bigIdea: "Além de um número de horas, podemos olhar o sono, a tela à noite, o ar livre e regras feitas em conjunto."
+skill: "Apresentar o trabalho da turma e falar das horas de tela sem número inventado e sem julgar as famílias."
+description: "Uma reunião de pais de 30 minutos, sem projetor: o que a turma faz, a questão das horas, o sono, o ar livre e uma ficha para levar para casa."
+claims:
+  - no-daily-number
+  - sleep-need
+  - screens-in-bedroom
+  - daylight-eyes
+  - family-rules-together
+  - goal-and-tracking
+teacher:
+  goal: "Os pais sabem o que a turma faz, ouvem uma resposta honesta sobre as horas de tela e saem com uma ficha, sem se sentirem julgados."
+  materials:
+    - "O documento para as famílias, um por família, no idioma dela, se existir"
+    - "O dos ausentes vai no caderno de recados; um segundo a quem pedir"
+    - "Fichas em branco de aluno e de família de uma aula (“Meu sono”), para expor"
+    - "O quadro ou uma folha grande, uma caneta e ímãs"
+    - "Os nomes dos contatos da escola (direção, saúde escolar, psicólogo)"
+  parts:
+    - steps:
+        - minutes: 3
+          title: "Acolhida sem julgamento"
+          board: "Cada casa é diferente. Aqui, ninguém é julgado."
+          do: "Diga: “Vou contar o que a turma faz, não o que cada família deve fazer. Saúde não é a minha área. Falamos das crianças em geral, sem nomes.”"
+          keep: true
+        - minutes: 5
+          title: "O que a turma faz"
+          do: "Exponha fichas em branco: uma ideia por aula, um hábito que a criança escolhe, uma ficha no caderno. Nada é anotado nem perguntado sobre as horas. Um aparelho de que uma criança precisa para falar, ouvir, ver, aprender ou se tratar nunca é contado. Não prometa menos telas."
+        - minutes: 5
+          title: "A questão das horas"
+          read:
+            - no-daily-number
+            - sleep-need
+          do: "Diga: “Isto é o que lemos para os alunos.” Leia o primeiro texto, sem acrescentar nada. Diga: “Para o sono, há uma referência, não uma nota”, e leia o segundo. Em duplas, algumas respostas; depois, o quadro."
+          board: "O que observar: o sono, a tela à noite, o ar livre, regras feitas em conjunto."
+          ask:
+            - "Além das horas, o que observar em uma criança?"
+          listenFor:
+            - "O cansaço, o humor, a brincadeira lá fora, o que ela assiste."
+          keep: true
+        - minutes: 6
+          title: "A noite e o ar livre"
+          read:
+            - screens-in-bedroom
+            - daylight-eyes
+          do: "Leia os dois textos. Diga: “Referências, não ordens. Uma tela pode dormir longe da cama, mesmo sem quarto próprio. Um aparelho necessário pode ficar.” Em duplas, uma ideia geral; algumas no quadro, sem horário."
+          ask:
+            - "O que ajuda uma criança a dormir? A brincar lá fora?"
+          listenFor:
+            - "Uma história; o celular carregando em outro lugar; a praça."
+        - minutes: 7
+          title: "O que já funciona"
+          read:
+            - family-rules-together
+          do: "Leia a frase. Diga: “Cada família decide.” Em duplas, entre famílias se possível, no seu idioma, uma coisa que funciona, em casa ou fora, nunca o que vai mal; pode-se só ouvir. Ninguém repete o que o outro disse. Depois, algumas ideias, sem nome nem horário."
+          board: "Ideias que funcionam:"
+          listenFor:
+            - "Ler à noite. Decidir juntos quando o tablet para."
+        - minutes: 4
+          title: "A ficha, e se houver preocupação"
+          do: "Distribua o documento e leia: nada a assinar nem devolver. Diga os contatos. A quem quiser: conversar à parte, ou reler."
+          board: "Uma preocupação: o professor, a direção, a saúde escolar, o médico de vocês."
+          keep: true
+  levels:
+    a: "Pais de crianças de 6 a 8 anos (1º ao 3º ano): mostre a ficha com imagens. A criança circula e desenha. Diga: “Ela contará sua escolha; vejam a ficha com ela.” Exemplos: uma história, no idioma da casa, uma brincadeira lá fora."
+    b: "Pais de crianças de 9 a 12 anos (4º ao 7º ano): mostre a ficha escrita; a criança explica sua escolha. Celular, redes: “Vejam a regra de onde vocês vivem”, sem idade nem número. Conselho escolar: etapas marcadas, sem conversa em duplas."
+  watchFor:
+    - "“Quantas?”: “Nessa idade, a OMS e os especialistas franceses não dão número; Canadá e Austrália, sim.” Sem número. Sem diagnóstico nem regra: o médico deles."
+    - "Alguém dá lição, critica outra família ou sente vergonha: corte com educação, repita “cada casa é diferente”, retome. Citou um nome: pare com gentileza."
+    - "“A escola dá telas demais”: diga o que a turma usa, nunca a ferramenta de um aluno, ou anote a pergunta para a direção ou o conselho escolar."
+    - "Violência contra pai, mãe ou criança, adulto preocupante online: à parte; não investigue, não prometa segredo, não avise a família; quadro de proteção hoje."
+  why:
+    - text: "A OMS (2020) pede que se limite o tempo de tela para lazer, sem número, por falta de provas de dose-resposta. A comissão francesa sobre telas (2024): “qualquer limite seria necessariamente arbitrário”. A AAP (2026) convida a ir além dos limites de tempo. O Canadá e a Austrália dão um número: não diga que ninguém dá."
+      claim: no-daily-number
+    - text: "Sono: 9 a 11 h por 24 h dos 6 aos 13 anos (National Sleep Foundation, citada pela comissão francesa, 2024); a AASM (2016) diz 9 a 12 h. Quarto: uma metanálise de 2016, sobretudo de adolescentes, associa uma tela usada na hora de dormir, ou no quarto sem uso, a um sono curto demais. Uma associação, não uma prova."
+      claim: screens-in-bedroom
+    - text: "Revisão Cochrane 2024: 5 ensaios, sobretudo escolares de 6 a 9 anos, todos no Leste Asiático. Em dois anos (3 ensaios), um pouco menos de crianças ficam míopes com mais tempo ao ar livre (certeza moderada). Diz-se “ajuda a proteger”, nunca “impede”."
+      claim: daylight-eyes
+    - text: "Conselho de especialistas, não resultado de estudo: a comissão francesa sobre telas (2024) quer promover “o diálogo entre pais e filhos para definir juntos as regras de uso”; a AAP (2026) diz para ouvir as crianças e achar limites que se sustentem. A criança nunca é responsável pelas regras da família."
+      claim: family-rules-together
+    - text: "Por que um hábito escolhido: em 204 estudos (0 a 18 anos), os programas do grupo “metas, feedback e planejamento” têm efeito um pouco maior. Mas os efeitos são pequenos; corrigido o viés de publicação, o efeito geral fica quase nulo. Daí: a turma não promete menos telas."
+      claim: goal-and-tracking
+family:
+  title: "As telas: o que a turma faz"
+  message: "Na escola, seu filho ou sua filha às vezes escolhe um pequeno hábito para experimentar: sono, ar livre ou telas. Não é uma regra para a casa: cada família mantém suas escolhas. Nada a assinar nem devolver. Uma dúvida? Converse com a escola."
+  together:
+    title: "Na semana em que chega uma ficha, a criança guia você"
+    steps:
+      - "Seu filho ou sua filha mostra a ficha colada no caderno de recados."
+      - "Ele ou ela explica o hábito escolhido e por quê."
+      - "Se quiser, pergunte o que vai ajudar a lembrar. Experimentar conta, mesmo quando não é fácil."
+show:
+  - title: "Telas: uma reunião de pais"
+    text: "Cada casa é diferente. Aqui, ninguém é julgado. Falamos das crianças em geral."
+  - title: "O que a turma faz"
+    text: "Uma ideia por aula, um pequeno hábito que a criança escolhe, uma ficha que vai no caderno de recados. Sem nota, e toda contagem da turma é anônima."
+  - title: "A questão das horas"
+    text: "Além das horas, podemos olhar o sono, a tela à noite, o ar livre e regras feitas em conjunto."
+    claim: no-daily-number
+  - title: "A noite"
+    text: "Uma tela pode dormir longe da cama, mesmo sem quarto próprio. Um aparelho de que a criança precisa pode ficar perto dela."
+    claim: screens-in-bedroom
+  - title: "O ar livre"
+    text: "Em duplas: o que ajuda uma criança a brincar lá fora?"
+    claim: daylight-eyes
+  - title: "Em duplas: o que já funciona"
+    text: "Uma coisa que funciona para uma criança dessa idade, em casa ou fora. Pode-se só ouvir. Ninguém repete o que o outro disse."
+    claim: family-rules-together
+  - title: "Uma dúvida, uma preocupação?"
+    text: "Conversem depois da reunião com o professor, a direção, a saúde escolar ou o médico de vocês."
