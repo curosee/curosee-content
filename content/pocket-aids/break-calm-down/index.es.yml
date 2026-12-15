@@ -1,0 +1,60 @@
+translationKey: break-calm-down
+code: T5
+persona: teacher
+icon: sticker-moon
+title: "Pausas tranquilas para la clase"
+description: "Ocho pausas tranquilas para toda la clase tras un momento movido: respirar despacio, estirar suave, escuchar. Para docentes: en la silla, sin preparar nada."
+updated: "2026-12-14"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "f1b381829c4e0aa5"
+cards:
+  - id: t5-01
+    icon: sticker-heart
+    ageBands: ["6-9", "10-12"]
+    title: "Apretar y soltar"
+    front: "Apretamos las manos, como si sostuviéramos un limón. Soltamos. Subimos los hombros. Los dejamos caer. ¿Cómo están ahora?"
+    back: "1 a 2 min, en la silla, 3 veces cada parte. Apretar suave, nunca fuerte; sin dejar de respirar. Manos, hombros o pies."
+  - id: t5-02
+    icon: sticker-leaf
+    ageBands: ["6-9", "10-12"]
+    title: "Lluvia suave"
+    front: "Lluvia suave: frotamos las manos… un dedo en la palma… luego dos… palmaditas suaves en rodillas… y, despacio, silencio."
+    back: "2 min, en la silla. La clase te imita; suave, sin pisotones. Participar mirando, o moviéndose sin ruido, también vale."
+  - id: t5-03
+    icon: sticker-rainbow
+    ageBands: ["6-9", "10-12"]
+    title: "Brazos de arcoíris"
+    front: "Espalda recta. Brazos en arcoíris: arriba, tomamos aire; abajo, lo soltamos. Hasta donde sea cómodo. ¿Mareo? Descansa."
+    back: "1 min, en la silla, 3 veces. Despacio, sin rebotes. Vale con un brazo o solo las manos. ¿Mareo? Para y descansa."
+  - id: t5-04
+    icon: sticker-star
+    ageBands: ["6-9", "10-12"]
+    title: "Recorrer la mano"
+    front: "Con un dedo subimos por la otra mano abierta o por la mesa: tomamos aire. Bajamos: lo soltamos. ¿Mareo? Para y descansa."
+    back: "1 min, en la silla, cada dedo una vez; si cuesta, en el aire. Lento y suave, sin aguantar el aire. ¿Tos o mareo? Para."
+  - id: t5-05
+    icon: glyph-plant
+    ageBands: ["6-9", "10-12"]
+    title: "Flor y sopa caliente"
+    front: "Tomamos aire despacio: olemos una flor. Lo soltamos despacio: enfriamos la sopa. Otra vez. ¿Mareo? Para y descansa."
+    back: "1 min, en la silla, 4 o 5 veces. Respiraciones pequeñas y suaves, sin aguantar el aire. ¿Mareo? Para y respira normal."
+  - id: t5-06
+    icon: sticker-moon
+    ageBands: ["6-9", "10-12"]
+    title: "Cámara lenta"
+    front: "Como astronautas, en cámara lenta: subimos una mano… saludamos… tocamos la nariz… manos otra vez en la mesa."
+    back: "1 min, en la silla. Muy, muy despacio. Vale cualquier parte: mano, dedo, pie, cabeza. En calma; un ruidito está bien."
+  - id: t5-07
+    icon: glyph-paint
+    ageBands: ["6-9", "10-12"]
+    title: "El caracol"
+    front: "Con un dedo, dibujamos un caracol en la mesa: vueltas y vueltas, despacio, hasta el centro. Y despacio, hacia fuera."
+    back: "1 min, en la silla, 2 veces. Vale con un dedo, un codo o solo con los ojos. Sin papel. Final: manos quietas."
+  - id: t5-08
+    icon: sticker-leaf
+    ageBands: ["6-9", "10-12"]
+    title: "Minuto de calma"
+    front: "Nos acomodamos. Miramos las manos, o quien quiera cierra los ojos. ¿Qué se oye? ¿Sentimos la silla? Pensamos sin hablar."
+    back: "30 s (6-8 años), 1 min (9-12), en la silla. Cerrar los ojos: a elegir, nunca se pide. Al final di bajito: ojos abiertos."

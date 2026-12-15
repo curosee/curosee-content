@@ -1,0 +1,60 @@
+translationKey: break-calm-down
+code: T5
+persona: teacher
+icon: sticker-moon
+title: "Pauses calmes pour la classe"
+description: "Huit pauses calmes pour toute la classe après un moment agité : respirer lentement, s’étirer en douceur, écouter. Pour les enseignants : assis, rien à préparer."
+updated: "2026-12-14"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "f1b381829c4e0aa5"
+cards:
+  - id: t5-01
+    icon: sticker-heart
+    ageBands: ["6-9", "10-12"]
+    title: "Serrer et relâcher"
+    front: "Serrez les mains, comme si vous teniez un citron. Lâchez. Montez les épaules. Lâchez. Elles sont comment, maintenant ?"
+    back: "1 à 2 min, assis, 3 fois par geste. Serrer doucement, jamais fort ; on continue de respirer. Mains, épaules ou orteils."
+  - id: t5-02
+    icon: sticker-leaf
+    ageBands: ["6-9", "10-12"]
+    title: "Petite pluie"
+    front: "Petite pluie : frottez les mains… un doigt sur la paume… deux… tapotez doucement les genoux… puis lentement, le calme."
+    back: "2 min, assis. La classe vous imite, doucement, sans taper des pieds. Regarder, ou bouger sans bruit, c’est participer."
+  - id: t5-03
+    icon: sticker-rainbow
+    ageBands: ["6-9", "10-12"]
+    title: "Bras arc-en-ciel"
+    front: "Le dos droit, dessinez un arc-en-ciel : bras en haut, inspirez ; en bas, soufflez. Sans forcer. La tête tourne ? Repos."
+    back: "1 min, assis, 3 fois. Lentement, sans à-coups. Un bras ou juste les mains, c’est bien. Tête qui tourne ? Arrêt et repos."
+  - id: t5-04
+    icon: sticker-star
+    ageBands: ["6-9", "10-12"]
+    title: "Suivre ses doigts"
+    front: "Main en étoile, ou la table. Suivez un doigt qui monte : inspirez. Qui descend : soufflez. La tête tourne ? Stop, repos."
+    back: "1 min, assis, chaque doigt une fois, ou dans l’air. Lent, facile, souffle jamais retenu. Toux ou tête qui tourne ? Stop."
+  - id: t5-05
+    icon: glyph-plant
+    ageBands: ["6-9", "10-12"]
+    title: "Fleur et chocolat chaud"
+    front: "Sentez une fleur, lentement. Soufflez lentement sur un chocolat chaud. Encore. La tête tourne ? On arrête, on se repose."
+    back: "1 min, assis, 4 ou 5 fois. Petits souffles faciles, jamais retenus. La tête tourne ? On arrête, on respire normalement."
+  - id: t5-06
+    icon: sticker-moon
+    ageBands: ["6-9", "10-12"]
+    title: "Au ralenti"
+    front: "On bouge au ralenti, comme des astronautes : levez une main… faites coucou… touchez le nez… mains sur la table."
+    back: "1 min, assis. Très, très lentement. Tout peut bouger : main, doigt, pied, tête. Calme ; un petit bruit, ça va."
+  - id: t5-07
+    icon: glyph-paint
+    ageBands: ["6-9", "10-12"]
+    title: "Coquille d’escargot"
+    front: "Du doigt, dessinez une coquille d’escargot sur la table : tournez lentement vers le centre. Puis ressortez lentement."
+    back: "1 min, assis, deux fois. Un doigt, un coude ou juste les yeux dessinent. Pas besoin de papier. Fin : mains immobiles."
+  - id: t5-08
+    icon: sticker-leaf
+    ageBands: ["6-9", "10-12"]
+    title: "Une minute au calme"
+    front: "Posez-vous. Regardez vos mains ou fermez les yeux. Qu’entendez-vous ? Sentez-vous la chaise ? Répondez dans votre tête."
+    back: "30 s à 6-8 ans, 1 min à 9-12, assis. Yeux fermés : un choix, jamais une consigne. Fin, dites tout bas : yeux ouverts."

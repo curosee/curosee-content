@@ -1,0 +1,60 @@
+translationKey: break-wake-up
+code: T4
+persona: teacher
+icon: glyph-walk
+title: "Pausas para despertar a la clase"
+description: "Ocho pausas de movimiento para toda la clase, de uno a dos minutos, de pie o en la silla. Para docentes: sin material, cada cual participa a su manera."
+updated: "2026-12-14"
+sourceLocale: en
+translation:
+  status: machine
+  sourceHash: "45fe8bec03d21fe5"
+cards:
+  - id: t4-01
+    icon: sticker-sun
+    ageBands: ["6-9", "10-12"]
+    title: "Estirar y sacudir"
+    front: "De pie o en la silla, brazos bien arriba. Ahora sacudimos las manos, los hombros, los pies. Todo el mundo a su manera."
+    back: "1 min, en o tras la silla. Suave, sin fuerza. Para parar, levanta la mano y di bajito: manos abajo, nos sentamos."
+  - id: t4-02
+    icon: glyph-do
+    ageBands: ["6-9", "10-12"]
+    title: "Haz como yo"
+    front: "De pie o en la silla, ¡a copiarme despacio! Toco rodillas, nariz, saludo, giro hombros. Cada cual copia lo que pueda."
+    back: "2 min, en o tras la silla. Movimientos lentos y sin ruido; nómbralos al hacerlos. Nadie queda fuera. Final: a sentarse."
+  - id: t4-03
+    icon: glyph-walk
+    ageBands: ["6-9", "10-12"]
+    title: "Marchar sin avanzar"
+    front: "De pie o en la silla, marchamos sin avanzar: rodillas arriba, brazos al compás. Más despacio y sin ruido, como gatos."
+    back: "1 a 2 min, en o tras la silla (vale apoyar una mano en ella). Para parar, cuenta bajito de cinco a uno con los dedos."
+  - id: t4-04
+    icon: glyph-ball
+    ageBands: ["6-9", "10-12"]
+    title: "Cruzar"
+    front: "De pie o en la silla, una mano cruza a tocar la otra rodilla. Ahora la otra mano. ¡Despacio! También valen los hombros."
+    back: "1 min, en o tras la silla. Sin izquierda ni derecha; pies en el suelo. 6-7 años: primero, la rodilla del mismo lado."
+  - id: t4-05
+    icon: sticker-rainbow
+    ageBands: ["6-9", "10-12"]
+    title: "Nieve, barro, arena"
+    front: "De pie o en la silla, caminamos sin avanzar por nieve… barro pegajoso… arena caliente… hierba alta. Con pies o manos."
+    back: "2 min, en o tras la silla. Despacio, otro lugar cada pocos segundos. Pies suaves, sin saltar. Final: quietud y sentarse."
+  - id: t4-06
+    icon: glyph-plant
+    ageBands: ["6-9"]
+    title: "De semilla a árbol"
+    front: "Las manos son una semilla. Crece despacio, arriba, arriba: un árbol alto. Se mece suave al viento, de pie o en la silla."
+    back: "1 min. Vale solo con brazos. Viento suave, un poco más, y calma. Pies quietos, brazos cerca. Final: manos en la mesa."
+  - id: t4-07
+    icon: sticker-star
+    ageBands: ["6-9", "10-12"]
+    title: "Robot y espagueti"
+    front: "De pie o en la silla, robot tieso: brazos rectos y lentos. Ahora, espagueti cocido: ¡brazos blandos! Robot. Espagueti."
+    back: "1 a 2 min, cada cual en su sitio. Pies quietos: sin dejarse caer ni girar. Cambia a menudo. Final: quietud y a sentarse."
+  - id: t4-08
+    icon: sticker-heart
+    ageBands: ["6-9", "10-12"]
+    title: "Del cinco al uno"
+    front: "En la silla o de pie: 5 círculos, 4 hombros arriba, 3 toques de rodilla, 2 respiros lentos, 1 quietud. ¿Mareo? Descansa."
+    back: "2 min, en o tras la silla. Di cada número bajito y muéstralo con los dedos. Círculos pequeños, codos pegados al cuerpo."

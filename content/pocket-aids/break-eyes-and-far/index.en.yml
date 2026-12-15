@@ -1,0 +1,59 @@
+translationKey: break-eyes-and-far
+code: T6
+persona: teacher
+icon: sticker-rainbow
+title: "Eye breaks for the class"
+description: "Eight short breaks for the whole class after close work: look far, near and far, gentle eye and neck moves, the daylight. For teachers: seated, no equipment."
+updated: "2026-12-14"
+sourceLocale: en
+translation:
+  status: source
+cards:
+  - id: t6-01
+    icon: sticker-rainbow
+    ageBands: ["6-9", "10-12"]
+    title: "Look far away"
+    front: "Put your work down. Look out of the window at the farthest thing you can see. We never look at the sun."
+    back: "1 minute, seated. No window? Use the farthest wall. Each child names the thing in their head, then looks back slowly."
+  - id: t6-02
+    icon: glyph-do
+    ageBands: ["6-9", "10-12"]
+    title: "Near and far"
+    front: "Hold your thumb out at arm’s length and look at it. Now at something far across the room. Thumb… far… thumb… far."
+    back: "1 minute, seated, five times each. A thumb, a pencil or the edge of the desk, at arm’s length. Go slowly."
+  - id: t6-03
+    icon: sticker-star
+    ageBands: ["6-9", "10-12"]
+    title: "Eyes up, eyes down"
+    front: "Keep your head still. Look up high, down low, to one side, to the other side. Slowly, like a snail."
+    back: "1 minute, seated, three rounds. Small moves are fine. Tired eyes or dizzy? Stop and blink. End by looking far away."
+  - id: t6-04
+    icon: glyph-walk
+    ageBands: ["6-9", "10-12"]
+    title: "Look over your shoulder"
+    front: "Turn your head slowly to look over one shoulder, then the other. Now nod yes, slowly. Only as far as feels easy."
+    back: "1 minute, seated. No full head circles. Shoulders stay low and soft. Moving just the eyes is fine too."
+  - id: t6-05
+    icon: sticker-moon
+    ageBands: ["6-9", "10-12"]
+    title: "Blink and rest"
+    front: "Blink slowly a few times, like a sleepy cat. Now rest: look down at your desk, or close your eyes if you like."
+    back: "1 minute, seated only. Looking down or closed eyes: each child chooses. Glasses stay on. To end, say softly: eyes up."
+  - id: t6-06
+    icon: glyph-plant
+    ageBands: ["6-9", "10-12"]
+    title: "Sky shapes"
+    front: "Look out of the window at the sky or the trees. What shapes and colors can you find? We never look at the sun."
+    back: "1 to 2 minutes, everyone from their own seat. No view? Use the farthest wall. Nobody has to say what they saw."
+  - id: t6-07
+    icon: sticker-leaf
+    ageBands: ["6-9", "10-12"]
+    title: "Find the daylight"
+    front: "Turn your head, or your whole body, to the window. We never look at the sun. Is it bright or gray outside today?"
+    back: "1 to 2 minutes, seated. No window? Skip this card. Sun straight in? Leave the blinds as they are. Turn back slowly."
+  - id: t6-08
+    icon: sticker-star
+    ageBands: ["6-9", "10-12"]
+    title: "Up high and far"
+    front: "Look far, up high: find a corner of the ceiling. Now the top of the door. Now the far corner. Point to each, quietly."
+    back: "1 minute, seated. Only things up high, never people. Point with a finger, a nod or the eyes. Nobody has to be right."

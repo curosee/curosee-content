@@ -1,0 +1,59 @@
+translationKey: break-calm-down
+code: T5
+persona: teacher
+icon: sticker-moon
+title: "Quiet breaks for the class"
+description: "Eight quiet breaks for the whole class after a busy moment: slow breathing, gentle stretches, listening. For teachers: seated, nothing to set up."
+updated: "2026-12-14"
+sourceLocale: en
+translation:
+  status: source
+cards:
+  - id: t5-01
+    icon: sticker-heart
+    ageBands: ["6-9", "10-12"]
+    title: "Squeeze and let go"
+    front: "Squeeze your hands, like holding a lemon. Let go. Lift your shoulders up. Drop them. How do they feel now?"
+    back: "1 to 2 minutes, seated, three times each. A gentle squeeze, never hard; keep breathing. Hands, shoulders or toes."
+  - id: t5-02
+    icon: sticker-leaf
+    ageBands: ["6-9", "10-12"]
+    title: "Soft rain"
+    front: "Soft rain: rub your hands… tap one finger on your palm… then two… pat your knees softly… then slowly back to quiet."
+    back: "2 minutes, seated. The class copies you; soft, no stamping. Joining by watching, or moving without a sound, is fine."
+  - id: t5-03
+    icon: sticker-rainbow
+    ageBands: ["6-9", "10-12"]
+    title: "Rainbow arms"
+    front: "Sitting tall, draw a rainbow: arms up and over, breathe in; down, breathe out. Only as high as feels good. Dizzy? Rest."
+    back: "1 minute, seated, three times. Slow, no bouncing. One arm or just the hands can draw it. Dizzy? Stop and rest."
+  - id: t5-04
+    icon: sticker-star
+    ageBands: ["6-9", "10-12"]
+    title: "Trace your hand"
+    front: "Spread one hand like a star, or use the desk. Trace up a finger: breathe in. Down: breathe out. Dizzy? Stop and rest."
+    back: "1 minute, seated, each finger once. Trace in the air if easier. Slow and easy, no holding. Coughing or dizzy? Stop."
+  - id: t5-05
+    icon: glyph-plant
+    ageBands: ["6-9", "10-12"]
+    title: "Flower and hot drink"
+    front: "Breathe in slowly, as if smelling a flower. Out slowly, as if cooling a hot drink. Again. Dizzy? Stop and rest."
+    back: "1 minute, seated, four or five times. Small, easy breaths; no holding. Anyone dizzy stops and breathes normally."
+  - id: t5-06
+    icon: sticker-moon
+    ageBands: ["6-9", "10-12"]
+    title: "Slow motion"
+    front: "Let’s move in slow motion, like astronauts: raise a hand… wave… touch your nose… hands back on the desk."
+    back: "1 minute, seated. Very, very slowly. Any part works: a hand, a finger, a foot, the head. Quiet; a small sound is fine."
+  - id: t5-07
+    icon: glyph-paint
+    ageBands: ["6-9", "10-12"]
+    title: "Snail shell"
+    front: "With one finger, draw a snail shell on your desk, round and round, slowly into the middle. Now slowly back out."
+    back: "1 minute, seated, twice. A finger, an elbow or just the eyes can draw it. No paper needed. End with still hands."
+  - id: t5-08
+    icon: sticker-leaf
+    ageBands: ["6-9", "10-12"]
+    title: "Quiet minute"
+    front: "Get comfortable. Look at your hands, or close your eyes. What can you hear? Can you feel the chair? Answer in your head."
+    back: "30 seconds at 6 to 8, 1 minute at 9 to 12, seated. Closed eyes are a choice, never asked. To end, say softly: eyes open."
