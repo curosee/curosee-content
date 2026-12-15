@@ -217,4 +217,6 @@ you delete one, send its old paths to the closest article that stays, in one hop
 ## License
 
 Content © CuroSee, all rights reserved unless stated otherwise. Printable materials may be printed and shared
-free of charge for personal, family and classroom use. Tooling in `scripts/` is MIT licensed.
+free of charge for personal, family and classroom use. For items marked "CuroSee classroom licence", teachers and
+school staff also have the rights in the [CuroSee classroom licence](https://curosee.com/pages/classroom-licence)
+(source: `content/pages/classroom-licence/`, French text is the reference). Tooling in `scripts/` is MIT licensed.
