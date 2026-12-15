@@ -117,4 +117,6 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Planner link text "p
 | Language fa        | pass    | 32e8432f79134199 | language-fa-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
 | Language fr        | pass    | ab38122d29d02324 | language-fr-5   | 2026-12-11 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | 0bc8e804358cb12e | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | 00ea594bf95e7faa | advisor         | 2026-12-11 |

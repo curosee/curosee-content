@@ -109,4 +109,6 @@ Language fr, follow-ups (2026-12-12), language-fr-fB, round 2: pass. 6b0b3ff: li
 | Language es        | pass    | 800fbc89528fbb33 | language-es-11   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-11 | 2026-12-11 |
 | Language fa        | pass    | 95c9fb4d6b071828 | language-fa-11   | 2026-12-11 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | 323e5475f2f88a78 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | 2df893bfbc961bb3 | advisor          | 2026-12-11 |

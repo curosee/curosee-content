@@ -169,4 +169,6 @@ Language fa, round 2 (2026-12-12), language-fa-r2: pass. The danger sentence is 
 | Language fr        | pass    | b28861d645b1dd14 | language-fr-12   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-12 | 2026-12-11 |
 | Language fa        | pass    | c09d6f2952337bee | language-fa-r2   | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | 7d4dd81ddf954a49 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | 7203ad3698f45d50 | advisor          | 2026-12-11 |

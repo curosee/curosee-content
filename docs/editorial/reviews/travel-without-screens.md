@@ -127,4 +127,6 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Footnote 2 "norma 98
 | Language es        | pass    | 1a1c9ac26acfcc55 | language-es-fB   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-11 | 2026-12-11 |
 | Language fa        | pass    | 002ce73d4553f984 | language-fa-fB   | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | ff1d1a5ee38f3629 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | 67dc63fd567b5d42 | advisor          | 2026-12-11 |

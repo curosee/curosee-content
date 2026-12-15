@@ -197,4 +197,6 @@ Language fa, URL punctuation fix round 2 (2026-12-12), language-arfa-url: pass. 
 | Language fr        | pass    | 4dfecd7a9ff7cafc | language-fr-fB    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-1   | 2026-12-11 |
 | Language fa        | pass    | 20e98eebe36c0fce | language-arfa-url | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | ab33c60f43b91439 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | 3700607a06c81309 | advisor           | 2026-12-11 |

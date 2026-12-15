@@ -152,4 +152,6 @@ Language es, round 2 (2026-12-12), language-es-r2: pass. Heading «Cuando no se 
 | Language fa        | pass    | bd88ae72731c08c3 | language-fa-r2  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
 | Language fr        | pass    | 2593b592561501b4 | language-fr-r2  | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | 0a5d4a3cd87ddbaa | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | 3a8a1339fdfa5930 | advisor         | 2026-12-11 |

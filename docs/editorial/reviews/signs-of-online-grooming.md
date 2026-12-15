@@ -157,4 +157,6 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. "La IWF recuerda que
 | Language fr        | pass    | e0dbab98c0278338 | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
 | Language fa        | pass    | 466066614141d13b | language-fa-fB  | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | 2abf4dc949524ed0 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | 3063ef44568489a2 | advisor         | 2026-12-11 |

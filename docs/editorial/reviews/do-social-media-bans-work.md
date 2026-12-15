@@ -171,4 +171,6 @@ Language fa, follow-ups round 2 (2026-12-12), language-fa-fA: pass. «بخش ن�
 | Language es        | pass    | 3975e37f15ec57e3 | language-es-10   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-9  | 2026-12-11 |
 | Language fa        | pass    | 92a96040fa83a7be | language-fa-fA   | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | 6eca5aa3af88ea67 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | 19bac7a11177b4c2 | advisor          | 2026-12-11 |

@@ -123,4 +123,6 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. "como premio o casti
 | Language fr        | pass    | a0d93024905c937a | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
 | Language fa        | pass    | 9f4e38cfb1bbcf03 | language-fa-fB  | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | 232882b8216d34c0 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | eec619d802525301 | advisor         | 2026-12-11 |

@@ -132,4 +132,6 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. French government ad
 | Language es        | pass    | 335f7184776834a9 | language-es-fB    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-4   | 2026-12-11 |
 | Language fa        | pass    | c138bdef4351f658 | language-fa-fB    | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | e7d865ec777d74af | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | f91074c5312a558f | advisor           | 2026-12-11 |

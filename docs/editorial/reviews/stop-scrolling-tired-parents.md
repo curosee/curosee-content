@@ -110,4 +110,6 @@ Optional:
 | Language fr        | pass    | 6a2a953cf8b312ff | language-fr-12   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-12 | 2026-12-11 |
 | Language fa        | pass    | 889b4bebf2330f34 | language-fa-10   | 2026-12-11 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | 7b0e043dceb79c22 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | 8e90da314d0af3bd | advisor          | 2026-12-11 |

@@ -195,4 +195,6 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "Plan fami
 | Language fa        | pass    | bc02e42785882461 | language-fa-fB  | 2026-12-12 |
 | Translator fr      | written |                  | translator-fr-5 | 2026-12-11 |
 | Language fr        | pass    | 58cbe288a3237d88 | language-fr-fB  | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | 5d0a58d9c0fa1191 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | 14ce88690d46ab4a | advisor         | 2026-12-11 |
