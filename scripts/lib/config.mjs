@@ -69,6 +69,20 @@ export const ASSET_PAGES = [
   ...['screen-free-week', 'activities'].map((p) => `/printables/${p}`),
   ...['calm-limit-setter', 'conflict-de-escalation', 'connection-first', 'conversation-starters', 'micro-alternatives', 'urge-surfing'].map((c) => `/printables/${c}`),
   ...['ages-0-2', 'ages-3-5', 'ages-6-9', 'ages-10-12', 'teens', 'together'].map((d) => `/printables/activity-cards-${d}`),
+  // Second-edition courses (curosee/digital-wellbeing-courses catalog.yml). Articles may link to them directly; the
+  // first-edition paths in plan.csv still count because the app redirects them to these.
+  ...[
+    'see-screens-in-your-family',
+    'set-up-screens-at-home',
+    'keep-going-with-screens',
+    'see-what-your-phone-does',
+    'set-up-your-phone-nights-and-rules',
+    'hard-moments-other-people-long-run',
+    'worried-about-an-adults-screen-use',
+    'talking-with-an-adult-about-screens',
+    'supporting-an-adult-hard-cases',
+    'what-a-teacher-can-do-about-screens',
+  ].map((c) => `/courses/${c}`),
 ];
 
 /** App routes (locale-agnostic) that internal Markdown links may point to besides content entries. */
