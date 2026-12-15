@@ -6,15 +6,15 @@ updated: "2026-12-15"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "78d04a7a1bd31160"
+  sourceHash: "955bd11f25cbcf3d"
 draft: false
 ---
 
 CuroSee aide les familles à trouver un équilibre plus serein avec les écrans. Pour cela, nous avons besoin de quelques informations sur vous, et de rien de plus. Cette page explique ce que nous recueillons, pourquoi, qui peut le voir, combien de temps nous le gardons et ce que vous pouvez faire.
 
-Dernière mise à jour : 15 décembre 2026.
+Dernière mise à jour : 15 décembre 2026.
 
-> **Cette page est encore en construction.** Quelques informations, comme l'organisme qui gère CuroSee ou la durée de conservation de certaines données, sont signalées plus bas comme « en cours de finalisation ». Nous les ajouterons bientôt. Tout ce que cette page dit de l'utilisation de vos données par CuroSee s'applique déjà aujourd'hui. Une question ? Écrivez-nous depuis notre [page de contact](/contact).
+> **Cette page est encore en construction.** Quelques informations, comme l'organisme qui gère CuroSee ou la durée de conservation de certaines données, sont signalées plus bas comme « en cours de finalisation ». Nous les ajouterons bientôt. Tout ce que cette page dit de l'utilisation de vos données par CuroSee s'applique déjà aujourd'hui. Une question ? Écrivez-nous depuis notre [page de contact](/contact).
 
 ## En bref
 
@@ -28,11 +28,11 @@ Dernière mise à jour : 15 décembre 2026.
 
 ## Qui est responsable de vos données
 
-Le nom et l'adresse de l'organisme responsable de CuroSee sont en cours de finalisation. En droit, c'est le « responsable du traitement ». Nous les indiquerons ici très bientôt.
+Le nom et l'adresse de l'organisme responsable de CuroSee sont en cours de finalisation. En droit, c'est le « responsable du traitement ». Nous les indiquerons ici très bientôt.
 
 Pour toute question sur vos données, écrivez-nous depuis notre [page de contact](/contact). Une adresse e-mail dédiée à la vie privée est en cours de finalisation.
 
-Délégué à la protection des données : en cours de finalisation.
+Délégué à la protection des données : en cours de finalisation.
 
 ## Ce que nous recueillons, et pourquoi
 
@@ -47,19 +47,19 @@ Délégué à la protection des données : en cours de finalisation.
 
 - **Votre adresse e-mail**, pour vous envoyer un lien de connexion. Il n'y a pas de mot de passe.
 - **Un nom affiché**, seulement si vous souhaitez en donner un, et votre **langue préférée**.
-- **Des données de connexion** : dates, adresse IP et type de navigateur, pour protéger votre compte.
-- **Votre progression** : cours commencés, leçons terminées et badges.
+- **Des données de connexion** : dates, adresse IP et type de navigateur, pour protéger votre compte.
+- **Votre progression et vos bilans** : cours commencés, leçons terminées, badges, les plans et les jours de défi que vous notez dans un cours, et les bilans quotidiens que vous remplissez (par exemple votre humeur, le temps passé hors écran et une note).
 
 ### Quand vous utilisez un outil
 
-Certains outils enregistrent leurs résultats dans votre compte, si vous êtes connecté :
+Certains outils enregistrent leurs résultats dans votre compte, si vous êtes connecté :
 
-- **Calculateur de temps d'écran** : heures par activité et note que vous ajoutez.
-- **Plan média familial** : nom de la famille, prénoms ou surnoms, âges, rôles et préoccupations que vous indiquez.
-- **Recommandations de contenus** : surnom de l'enfant, âge, centres d'intérêt et préoccupations.
-- **Défi détox** : prénoms ou surnoms des participants, suivi quotidien et notes.
+- **Calculateur de temps d'écran** : heures par activité et note que vous ajoutez.
+- **Plan média familial** : nom de la famille, prénoms ou surnoms, âges, rôles et préoccupations que vous indiquez.
+- **Recommandations de contenus** : âge et centres d'intérêt de l'enfant, types de contenus choisis, vos préoccupations et les suggestions obtenues. L'outil ne demande pas le prénom de l'enfant.
+- **Défi détox** : prénoms ou surnoms des participants, suivi quotidien et notes.
 
-D'autres outils gardent vos réponses **uniquement sur votre appareil** : le planning familial, le calculateur de risque pour le sommeil et le tableau de bord bien-être. Si vous demandez un PDF, vos réponses sont envoyées à notre serveur pour créer le fichier. Nous ne les conservons pas.
+D'autres outils gardent vos réponses **uniquement sur votre appareil** : le planning familial, le calculateur de risque pour le sommeil et le tableau de bord bien-être. Si vous demandez un PDF, vos réponses sont envoyées à notre serveur pour créer le fichier. Nous ne les conservons pas.
 
 Certaines informations que vous pouvez choisir d'écrire, comme l'humeur, le sommeil ou une inquiétude pour un enfant, peuvent être sensibles. C'est vous qui décidez. Nous les utilisons seulement pour vous donner le résultat demandé, jamais pour porter un jugement médical.
 
@@ -74,9 +74,9 @@ Les rappels de cours sont désactivés tant que vous ne les activez pas. Ensuite
 - **Nous comptons, c'est tout.** Nous gardons le nombre de conversations, de messages et de recherches web utilisés, rattaché à votre compte, ou au code brouillé calculé à partir de votre adresse IP si vous n'êtes pas connecté.
 - **Recherche web, si vous êtes connecté.** Pour répondre, Curo peut faire une recherche sur le web. OpenAI la lance alors avec des mots tirés de votre question et votre pays, rien de plus. Nous n'envoyons jamais votre ville, votre adresse IP ni les informations de votre compte. Les visiteurs non connectés ne déclenchent jamais de recherche.
 - **Plan média familial.** Pour rédiger votre plan, les rôles et âges des membres de la famille, ainsi que les lieux, moments et inquiétudes que vous avez choisis, sont transmis aux mêmes prestataires. Pas leurs prénoms.
-- **Recommandations de contenus.** L'âge et les centres d'intérêt de l'enfant, les types de contenus souhaités et vos préoccupations sont transmis aux mêmes prestataires. Ni le prénom ni le surnom de l'enfant.
+- **Recommandations de contenus.** L'âge et les centres d'intérêt de l'enfant, les types de contenus souhaités et vos préoccupations sont transmis aux mêmes prestataires. L'outil ne demande pas le prénom de l'enfant.
 
-OpenAI et Google expliquent sur leurs propres pages comment ils traitent les données qu'ils reçoivent : [OpenAI](https://openai.com/enterprise-privacy/) et [Google Gemini](https://aistudio.google.com/docs/terms) (en anglais).
+OpenAI et Google expliquent sur leurs propres pages comment ils traitent les données qu'ils reçoivent : [OpenAI](https://openai.com/enterprise-privacy/) et [Google Gemini](https://aistudio.google.com/docs/terms) (en anglais).
 
 Les réponses de l'IA peuvent être fausses. Nous ne prenons aucune décision automatisée qui ait un effet juridique pour vous.
 
@@ -86,27 +86,18 @@ Le formulaire de contact recueille votre nom, votre e-mail, le sujet choisi et l
 
 ## Sur quelles bases légales
 
-La loi nous demande d'indiquer une base légale pour chaque utilisation de vos données.
-
-| Ce que nous faisons | Base légale |
-| --- | --- |
-| Gérer votre compte, enregistrer votre progression et vos résultats | L'exécution du contrat qui nous lie (nos conditions d'utilisation) |
-| Vous répondre avec l'IA, ou utiliser des informations sensibles que vous choisissez d'indiquer | Votre consentement, que vous donnez en les saisissant et en les envoyant |
-| Envoyer les rappels de cours que vous avez demandés | Votre consentement, que vous pouvez retirer à tout moment |
-| Protéger le site, limiter les abus, mesurer les visites sans vous identifier | Notre intérêt légitime à proposer un service sûr et utile |
-| Répondre à vos messages | Notre intérêt légitime à vous répondre |
-| Conserver les documents exigés par la loi | Une obligation légale |
+La loi nous demande d'indiquer une base légale pour chaque utilisation de vos données, comme un contrat avec vous, votre consentement ou un intérêt légitime. La base légale de chaque utilisation décrite sur cette page est en cours de finalisation. Nous les indiquerons ici.
 
 ## Qui peut voir vos données
 
-Seulement les personnes qui gèrent CuroSee, et les prestataires suivants, pour les tâches indiquées :
+Seulement les personnes qui gèrent CuroSee, et les prestataires suivants, pour les tâches indiquées :
 
 | Prestataire | Pour quoi faire | Ce qu'il reçoit |
 | --- | --- | --- |
 | Notre hébergeur (nom et pays en cours de finalisation) | Héberger nos serveurs et notre base de données | Toutes les données enregistrées sur CuroSee |
 | Cloudflare | Distribuer et protéger le site, filtrer les robots (Turnstile) | Adresse IP, signaux techniques de votre navigateur |
 | Scaleway (Transactional Email, région de Paris) | Envoyer les e-mails de connexion et les rappels de cours que vous demandez | Votre adresse e-mail et l'e-mail lui-même |
-| OpenAI | Réponses de l'IA, et recherches web pour les conversations des personnes connectées | Ce que vous écrivez dans les fonctions d'IA ; pour une recherche, ses mots et votre pays |
+| OpenAI | Réponses de l'IA, et recherches web pour les conversations des personnes connectées | Ce que vous écrivez dans les fonctions d'IA ; pour une recherche, ses mots et votre pays |
 | Google (Gemini) | Réponses de l'IA, en secours | Ce que vous écrivez dans les fonctions d'IA |
 | Telegram | Nous transmettre les messages du formulaire de contact | Ce que vous envoyez par le formulaire de contact |
 
@@ -116,7 +107,7 @@ Nous pouvons aussi devoir communiquer des données si un tribunal ou une autorit
 
 ### En dehors de l'Europe
 
-Certaines de ces entreprises se trouvent aux États-Unis ou dans d'autres pays. Quand vos données sortent de l'Espace économique européen, nous nous appuyons sur les protections prévues par le droit européen, comme le cadre de protection des données UE–États-Unis ou les clauses contractuelles types de la Commission européenne. La protection qui s'applique à chaque prestataire est en cours de finalisation.
+Certaines de ces entreprises se trouvent aux États-Unis ou dans d'autres pays. Le droit européen prévoit des protections pour les données qui sortent de l'Espace économique européen, comme le cadre de protection des données UE–États-Unis ou les clauses contractuelles types de la Commission européenne. La protection qui couvre chaque prestataire est en cours de finalisation.
 
 ## Combien de temps nous les gardons
 
@@ -124,7 +115,7 @@ Certaines de ces entreprises se trouvent aux États-Unis ou dans d'autres pays. 
 | --- | --- |
 | Compte, progression et résultats enregistrés | Jusqu'à ce que vous les supprimiez, ou que vous supprimiez votre compte. La règle pour les comptes inutilisés est en cours de finalisation. |
 | Réglage des rappels de cours et liste des rappels envoyés | Jusqu'à la suppression de votre compte |
-| Conversations avec l'IA | Non conservées par CuroSee. Si vous êtes connecté : dans l'onglet de votre navigateur, jusqu'à la déconnexion, une nouvelle conversation ou la fermeture de l'onglet |
+| Conversations avec l'IA | Non conservées par CuroSee. Si vous êtes connecté : dans l'onglet de votre navigateur, jusqu'à la déconnexion, une nouvelle conversation ou la fermeture de l'onglet |
 | Compteurs d'utilisation de l'IA | Environ 40 jours |
 | Sauvegardes | En cours de finalisation |
 | Journaux du serveur | En cours de finalisation |
@@ -143,7 +134,7 @@ Si vous pensez qu'un enfant a créé un compte, prévenez-nous depuis notre [pag
 
 ## Vos droits
 
-Vous pouvez :
+Vous pouvez :
 
 - **consulter** les données que nous avons sur vous et en recevoir une copie,
 - les **corriger**,
@@ -156,19 +147,24 @@ En France, vous pouvez aussi indiquer ce que doivent devenir vos données après
 
 ### Comment les exercer
 
-- **Télécharger ou supprimer vous-même votre compte** : connectez-vous, ouvrez votre [tableau de bord](/dashboard), puis votre profil. Le téléchargement est un fichier qui contient votre profil, votre progression, vos plans et résultats enregistrés, vos défis et vos compteurs d'utilisation.
-- **Effacer les données de votre appareil** : supprimez les données du site CuroSee dans les réglages de votre navigateur.
-- **Pour le reste** : écrivez-nous depuis notre [page de contact](/contact). Nous répondons en un mois au plus, et c'est gratuit.
+- **Télécharger ou supprimer vous-même votre compte** : connectez-vous, ouvrez votre [tableau de bord](/dashboard), puis votre profil. Le téléchargement est un fichier qui contient votre profil, votre progression, vos plans et résultats enregistrés, vos défis et vos compteurs d'utilisation.
+- **Effacer les données de votre appareil** : supprimez les données du site CuroSee dans les réglages de votre navigateur.
+- **Pour le reste** : écrivez-nous depuis notre [page de contact](/contact). La loi nous demande de répondre en un mois au plus, et c'est gratuit.
 
 Si notre réponse ne vous convient pas, vous pouvez adresser une réclamation à l'autorité de protection des données de votre pays. En France, c'est la [CNIL](https://www.cnil.fr/fr/plaintes).
 
 ## Comment nous protégeons vos données
 
-Les échanges avec le site sont chiffrés. Chaque compte ne peut lire que ses propres données. La connexion se fait par un lien à usage unique : il n'y a donc pas de mot de passe à voler. Aucun système n'est parfait : si un incident fait courir un risque grave à vos données, nous vous préviendrons.
+Les échanges avec le site sont chiffrés. Chaque compte ne peut lire que ses propres données. La connexion se fait par un lien à usage unique : il n'y a donc pas de mot de passe à voler. Aucun système n'est parfait : si un incident fait courir un risque grave à vos données, nous vous préviendrons.
 
 ## Cookies
 
-Nous utilisons uniquement les cookies et les espaces de stockage dont le site a besoin pour fonctionner. La liste complète figurera sur notre page cookies, en cours de finalisation.
+Nous n'utilisons aucun cookie publicitaire ni de suivi, et nos statistiques de visite n'en utilisent pas. Le site garde seulement ceci sur votre appareil :
+
+- **Cookies** : ceux qui vous gardent connecté, un qui retient la langue que vous avez choisie, et deux qui retiennent que vous avez fermé un message.
+- **Stockage de votre navigateur** : votre thème clair ou sombre, vos réglages d'impression, et ce que vous saisissez dans les outils, les cours et les activités sur cet appareil. Si vous êtes connecté, la conversation en cours reste seulement dans cet onglet.
+
+Si vous lancez une vidéo YouTube ou Vimeo, cette entreprise peut utiliser ses propres cookies. La liste complète figurera sur notre page cookies, en cours de finalisation.
 
 ## Évolution de cette page
 

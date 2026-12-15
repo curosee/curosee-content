@@ -47,7 +47,7 @@ Data protection officer: being finalised.
 - **Your email address**, so we can send you a sign-in link. There is no password.
 - **A display name**, only if you choose to give one, and your **preferred language**.
 - **Sign-in data**: dates, IP address and browser type, to protect your account.
-- **Your learning progress**: courses started, lessons completed and badges.
+- **Your progress and check-ins**: courses started, lessons completed, badges, the plans and challenge days you note in a course, and the daily check-ins you answer (for example your mood, time offline and a note).
 
 ### When you use a tool
 
@@ -55,7 +55,7 @@ Some tools save results to your account, if you are signed in:
 
 - **Screen time calculator**: hours per activity and the note you add.
 - **Family media plan**: the family name, members' names or nicknames, ages, roles and concerns you enter.
-- **Content recommender**: the child's nickname, age, interests and your concerns.
+- **Content recommender**: the child's age and interests, the kinds of content you chose, your concerns and the suggestions you got. It does not ask for the child's name.
 - **Detox challenge**: participants' names or nicknames, daily check-ins and notes.
 
 Other tools keep your entries **on your device only**: the family scheduler, the sleep risk calculator and the well-being dashboard. If you ask for a PDF, your entries are sent to our server to create the file. We don't keep them.
@@ -73,7 +73,7 @@ Course reminders are off until you switch them on. Then we send at most one emai
 - **We only count.** We keep the number of chats, messages and web searches you used, linked to your account, or to the scrambled code made from your IP address if you are not signed in.
 - **Web search, when you are signed in.** To answer, Curo may search the web. OpenAI then runs the search with words taken from your question and your country only. We never send your city, your IP address or your account details. Visitors who are not signed in never trigger a search.
 - **Family media plan.** To word your plan, the roles and ages of the family members, and the places, times and worries you chose, are sent to the same providers. Not their names.
-- **Content recommender.** The child's age and interests, the kinds of content you want and your concerns are sent to the same providers. Not the child's name or nickname.
+- **Content recommender.** The child's age and interests, the kinds of content you want and your concerns are sent to the same providers. The tool does not ask for the child's name.
 
 OpenAI and Google explain how they handle the data sent to them on their own pages: [OpenAI](https://openai.com/enterprise-privacy/) and [Google Gemini](https://aistudio.google.com/docs/terms).
 
@@ -85,16 +85,7 @@ The contact form collects your name, email, topic and message, plus your languag
 
 ## Our legal reasons
 
-The law asks us to name a legal basis for each use of your data.
-
-| What we do | Legal basis |
-| --- | --- |
-| Run your account, save your progress and results | Performing our contract with you (our terms of use) |
-| Answer you with AI, or use sensitive details you choose to enter | Your consent, which you give by entering and sending them |
-| Send the course reminders you asked for | Your consent, which you can withdraw at any time |
-| Keep the site secure, limit abuse, measure visits without identifying you | Our legitimate interest in running a safe and useful service |
-| Answer your messages | Our legitimate interest in replying to you |
-| Keep records the law requires | Legal obligation |
+The law asks us to name a legal basis for each use of your data, such as a contract with you, your consent or a legitimate interest. The legal basis for each use described on this page is being finalised. We will list them here.
 
 ## Who can see your data
 
@@ -115,7 +106,7 @@ We may also have to share data if a court or an authority legally requires it.
 
 ### Outside Europe
 
-Some of these companies are in the United States or other countries. When your data leaves the European Economic Area, we rely on the protections set by European law, such as the EU-US Data Privacy Framework or the European Commission's standard contractual clauses. Which protection applies to each provider is being finalised.
+Some of these companies are in the United States or other countries. European law sets protections for data that leaves the European Economic Area, such as the EU-US Data Privacy Framework or the European Commission's standard contractual clauses. Which protection covers each provider is being finalised.
 
 ## How long we keep it
 
@@ -157,7 +148,7 @@ In France, you can also say what should happen to your data after your death.
 
 - **Download or delete your account yourself:** sign in, open your [dashboard](/dashboard), then your profile. The download is a file with your profile, course progress, saved plans and results, challenges and usage counters.
 - **Clear the data on your device:** delete the site data for CuroSee in your browser settings.
-- **Anything else:** write to us through our [contact page](/contact). We answer within one month, and it is free.
+- **Anything else:** write to us through our [contact page](/contact). The law asks us to answer within one month, and it is free.
 
 If you are not satisfied with our answer, you can complain to the data protection authority in your country. In France, it is the [CNIL](https://www.cnil.fr).
 
@@ -167,7 +158,12 @@ Traffic to the site is encrypted. Each account can only read its own data. Sign-
 
 ## Cookies
 
-We only use cookies and storage that the site needs to work. The full list will be on our cookie page, which is being finalised.
+We use no advertising or tracking cookies, and our visit statistics use none. The site keeps only this on your device:
+
+- **Cookies**: the ones that keep you signed in, one that remembers the language you picked, and two that remember you closed a message.
+- **Storage in your browser**: your light or dark theme, your print settings, and what you enter in tools, courses and activities on this device. If you are signed in, your current chat stays in that tab only.
+
+If you play a YouTube or Vimeo video, that company may use its own cookies. The full list will be on our cookie page, which is being finalised.
 
 ## Changes to this page
 

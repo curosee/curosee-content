@@ -6,7 +6,7 @@ updated: "2026-12-15"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "78d04a7a1bd31160"
+  sourceHash: "955bd11f25cbcf3d"
 draft: false
 ---
 
@@ -48,7 +48,7 @@ Delegado de protección de datos: en preparación.
 - **Tu correo electrónico**, para enviarte un enlace de acceso. No hay contraseña.
 - **Un nombre visible**, solo si quieres dar uno, y tu **idioma preferido**.
 - **Datos de acceso**: fechas, dirección IP y tipo de navegador, para proteger tu cuenta.
-- **Tu avance**: cursos empezados, lecciones terminadas e insignias.
+- **Tu avance y tus registros**: cursos empezados, lecciones terminadas, insignias, los planes y los días de reto que anotas en un curso, y los registros diarios que respondes (por ejemplo, tu estado de ánimo, el tiempo sin pantallas y una nota).
 
 ### Cuando usas una herramienta
 
@@ -56,7 +56,7 @@ Algunas herramientas guardan los resultados en tu cuenta, si has iniciado sesió
 
 - **Calculadora de tiempo de pantalla**: horas por actividad y la nota que añadas.
 - **Plan familiar de medios**: nombre de la familia, nombres o apodos, edades, roles y preocupaciones que indiques.
-- **Recomendador de contenidos**: apodo, edad e intereses del niño o la niña, y tus preocupaciones.
+- **Recomendador de contenidos**: edad e intereses del niño o la niña, los tipos de contenido que elegiste, tus preocupaciones y las sugerencias que recibiste. No pide el nombre del niño o la niña.
 - **Reto detox**: nombres o apodos de los participantes, registro diario y notas.
 
 Otras herramientas guardan tus respuestas **solo en tu dispositivo**: el horario familiar, la calculadora de riesgo para el sueño y el panel de bienestar. Si pides un PDF, tus respuestas se envían a nuestro servidor para crear el archivo. No las conservamos.
@@ -74,7 +74,7 @@ Los recordatorios de cursos están desactivados hasta que tú los activas. Despu
 - **Solo contamos.** Guardamos cuántas conversaciones, mensajes y búsquedas web has usado, vinculados a tu cuenta o, si no has iniciado sesión, al código cifrado creado a partir de tu dirección IP.
 - **Búsqueda web, si has iniciado sesión.** Para responder, Curo puede buscar en internet. OpenAI hace entonces la búsqueda con palabras tomadas de tu pregunta y solo tu país. Nunca enviamos tu ciudad, tu dirección IP ni los datos de tu cuenta. Quien no ha iniciado sesión nunca activa una búsqueda.
 - **Plan familiar de medios.** Para redactar tu plan, los roles y edades de los miembros de la familia, y los lugares, momentos y preocupaciones que elegiste, se envían a esos mismos proveedores. Sus nombres, no.
-- **Recomendador de contenidos.** La edad y los intereses del niño o la niña, los tipos de contenido que buscas y tus preocupaciones se envían a esos mismos proveedores. Ni su nombre ni su apodo.
+- **Recomendador de contenidos.** La edad y los intereses del niño o la niña, los tipos de contenido que buscas y tus preocupaciones se envían a esos mismos proveedores. La herramienta no pide su nombre.
 
 OpenAI y Google explican en sus propias páginas cómo tratan los datos que reciben: [OpenAI](https://openai.com/enterprise-privacy/) y [Google Gemini](https://aistudio.google.com/docs/terms) (en inglés).
 
@@ -86,16 +86,7 @@ El formulario de contacto recoge tu nombre, correo, tema y mensaje, además de t
 
 ## En qué nos basamos legalmente
 
-La ley nos pide indicar una base legal para cada uso de tus datos.
-
-| Qué hacemos | Base legal |
-| --- | --- |
-| Gestionar tu cuenta y guardar tu avance y tus resultados | El contrato que tenemos contigo (nuestros términos de uso) |
-| Responderte con IA o usar datos delicados que decidas escribir | Tu consentimiento, que das al escribirlos y enviarlos |
-| Enviarte los recordatorios de cursos que pediste | Tu consentimiento, que puedes retirar cuando quieras |
-| Proteger el sitio, limitar abusos y medir visitas sin identificarte | Nuestro interés legítimo en ofrecer un servicio seguro y útil |
-| Responder a tus mensajes | Nuestro interés legítimo en contestarte |
-| Guardar los documentos que exige la ley | Obligación legal |
+La ley nos pide indicar una base legal para cada uso de tus datos, como un contrato contigo, tu consentimiento o un interés legítimo. La base legal de cada uso que describe esta página está en preparación. Las indicaremos aquí.
 
 ## Quién puede ver tus datos
 
@@ -116,7 +107,7 @@ También podemos tener que entregar datos si un tribunal o una autoridad lo exig
 
 ### Fuera de Europa
 
-Algunas de estas empresas están en Estados Unidos o en otros países. Cuando tus datos salen del Espacio Económico Europeo, nos apoyamos en las protecciones del derecho europeo, como el Marco de Privacidad de Datos UE-EE. UU. o las cláusulas contractuales tipo de la Comisión Europea. Qué protección se aplica a cada proveedor está en preparación.
+Algunas de estas empresas están en Estados Unidos o en otros países. El derecho europeo fija protecciones para los datos que salen del Espacio Económico Europeo, como el Marco de Privacidad de Datos UE-EE. UU. o las cláusulas contractuales tipo de la Comisión Europea. Qué protección cubre a cada proveedor está en preparación.
 
 ## Cuánto tiempo los guardamos
 
@@ -158,7 +149,7 @@ En Francia, también puedes indicar qué debe pasar con tus datos después de tu
 
 - **Descarga o borra tu cuenta:** inicia sesión, abre tu [panel](/dashboard) y entra en tu perfil. La descarga es un archivo con tu perfil, tu avance en los cursos, tus planes y resultados guardados, tus retos y tus contadores de uso.
 - **Borra los datos de tu dispositivo:** elimina los datos del sitio CuroSee en los ajustes de tu navegador.
-- **Para lo demás:** escríbenos desde nuestra [página de contacto](/contact). Respondemos en un mes como máximo, y es gratis.
+- **Para lo demás:** escríbenos desde nuestra [página de contacto](/contact). La ley nos pide responder en un mes como máximo, y es gratis.
 
 Si nuestra respuesta no te convence, puedes reclamar ante la autoridad de protección de datos de tu país. En España es la [AEPD](https://www.aepd.es); en Francia, la [CNIL](https://www.cnil.fr).
 
@@ -168,7 +159,12 @@ La comunicación con el sitio está cifrada. Cada cuenta solo puede leer sus pro
 
 ## Cookies
 
-Solo usamos las cookies y el almacenamiento que el sitio necesita para funcionar. La lista completa estará en nuestra página de cookies, que está en preparación.
+No usamos cookies de publicidad ni de seguimiento, y nuestras estadísticas de visitas no usan ninguna. El sitio solo guarda esto en tu dispositivo:
+
+- **Cookies**: las que mantienen tu sesión iniciada, una que recuerda el idioma que elegiste y dos que recuerdan que cerraste un mensaje.
+- **Almacenamiento del navegador**: tu tema claro u oscuro, tus ajustes de impresión y lo que escribes en las herramientas, los cursos y las actividades en este dispositivo. Si has iniciado sesión, la conversación actual se queda solo en esa pestaña.
+
+Si reproduces un video de YouTube o Vimeo, esa empresa puede usar sus propias cookies. La lista completa estará en nuestra página de cookies, que está en preparación.
 
 ## Cambios en esta página
 
