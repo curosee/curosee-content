@@ -38,11 +38,11 @@ Readers: teachers in France, then other French-speaking countries. Texts: `safeg
    disclose, and every language follows (es « mucho tiempo sin compañía » [a lot of time without company]). Should
    every box say "a young child", so that older children of shift-working families are not reported for being alone
    after school? Who: a child-protection professional; the answer applies to all five boxes.
-8. **An adult who discloses, before any parents' meeting.** The box is written for a child's disclosure, but
-   `parents-meeting` `teacher.watchFor` line 4 sends « Violence contre un parent ou un enfant » to « encadré le jour
-   même ». Should paragraph 2 gain, after « N'avertissez pas vous-même la famille. », the sentence the safety check
-   proposed: « Si c'est un parent qui se confie, faites de même et dites-lui d'abord à qui vous en parlerez. »? Who: a
-   safeguarding lead in France; the same decision is needed in all five languages before a parents' meeting is held.
+8. **An adult who discloses, before any parents' meeting.** With the owner's approval (2026-12-15), paragraph 2 now
+   ends « Si c’est un parent qui se confie, suivez ces mêmes étapes et dites-lui d’abord à quel adulte vous en
+   parlerez. », and paragraph 3 says « les mots exacts de la personne », not only the pupil's. Is that right for a
+   parent who discloses violence at home, and does the school's procedure take a report about an adult's disclosure?
+   Who: a safeguarding lead in France, before a parents' meeting is held. The same sentence is in all five languages.
 9. **Fear of being left without an adult.** `teacher.watchFor` line 4 of `my-sleep`, `my-day`, `my-eyes-and-outdoors`,
    `our-rules` and `class-challenge` sends « peur de quelqu'un, de rester sans adulte » to the box. Does it catch an
    ordinary fear, such as a child who dislikes staying alone for a while, or miss a real one? Who: a safeguarding lead
@@ -93,11 +93,11 @@ count, day 5 and `my-eyes-and-outdoors` are in the French section (items 10 to 1
    The Spanish box makes the same promise.
 3. **"The person or office above your school".** What does it mean for public, charter and private schools? Who: a
    principal or district child-protection lead in a US state.
-4. **An adult who discloses, before any parents' meeting.** `parents-meeting` `teacher.watchFor` line 4 sends
-   "Violence against a parent or child" to the box "that day", and the box is written for a child. Two sentences were
-   proposed for paragraph 2: "If a parent confides in you, do the same, and tell them first who you will tell." and
-   "If a parent tells you of violence toward them or a child, do the same, and tell them who you will inform." Which,
-   if either? Who: a safeguarding lead in a US state (French item 8 asks the same).
+4. **An adult who discloses, before any parents' meeting.** With the owner's approval (2026-12-15), paragraph 2 now
+   ends "If a parent confides in you, follow these same steps, and tell them first which adult you will tell.", and
+   paragraph 3 says "the person’s exact words". Is that right for a parent who discloses violence at home, and does a
+   mandated reporter's duty cover what a parent says? Who: a safeguarding lead in a US state (French item 8 asks the
+   same).
 5. **Fear of being left unattended.** `teacher.watchFor` line 4 of `my-sleep`, `my-day`, `my-eyes-and-outdoors`,
    `our-rules` and `class-challenge` sends "Fear of someone or being left unattended" to the box. Does it catch an
    ordinary fear or miss a real one? Who: a safeguarding lead and a primary teacher in the US.
@@ -465,7 +465,9 @@ there. Texts: the Arabic fields of `classroom.yml` and the eight Arabic kits. Wh
 Readers: primary teachers in Iran (grades 1 to 6), then Persian speakers elsewhere. Before the box is used in Iran, a
 child-protection professional or lawyer who works in Iran and an Iranian primary teacher must answer the items on
 child safety and reporting. Texts: the Persian fields of `classroom.yml` and the eight Persian kits. Where an item names
-no kit, it is about `my-sleep`, the first kit translated.
+no kit, it is about `my-sleep`, the first kit translated. One of the volunteer teachers of the trial reads Persian
+(owner, 2026-12-15): they can take the wording and school-practice items first; the items on reporting still need a
+professional who works in Iran.
 
 ### Child safety and reporting
 
