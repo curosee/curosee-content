@@ -44,6 +44,8 @@ Opened myself on 11 Dec 2026: Kroese 2014 (full text PMC4062817: N = 177 after e
 
 ## Problems
 
+(2026-12-15, link only: the sentence linking to the course Reclaim Your Attention was removed in every language, because that course is held back from the second edition and its page returns 404. Nothing else changed; Text refreshed by the lead.)
+
 Quality and safety, round 1 (safety-m, 2026-12-11, Text 881d958a163cc9aa):
 
 1. SAFETY, ruling on the writer's question: the second help-wording sentence belongs. help-wording.md says "Both, in this order, when the subject touches danger, abuse, blackmail or distress", and this section names thoughts of suicide. The reader is a parent, often with children at home who can be in distress too, and partner-always-on-phone (published, also written to an adult about adults) carries both sentences. After "If there is none for your country, go to a doctor, a hospital or an adult you trust." add a new paragraph, word for word: "If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them." Not fixed. No direct question ("Are you thinking about killing yourself?") is needed: the self-harm named here is the reader's own, and "If you have thoughts of suicide or of harming yourself or your baby, get help now" already sends them to help before the help-wording.
@@ -97,15 +99,15 @@ Optional:
 
 | Check              | Verdict | Text             | By               | Date       |
 | ------------------ | ------- | ---------------- | ---------------- | ---------- |
-| Writer             | written | f5169ffd5883db84 | writer-5m        | 2026-12-11 |
-| Sources            | pass    | f5169ffd5883db84 | sources-m        | 2026-12-11 |
-| Quality and safety | pass    | f5169ffd5883db84 | safety-m         | 2026-12-11 |
+| Writer             | written | 8e90da314d0af3bd | writer-5m        | 2026-12-11 |
+| Sources            | pass    | 8e90da314d0af3bd | sources-m        | 2026-12-11 |
+| Quality and safety | pass    | 8e90da314d0af3bd | safety-m         | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-11 | 2026-12-11 |
-| Language ar        | pass    | 3842a9387ad3e06a | language-ar-10   | 2026-12-11 |
+| Language ar        | pass    | 4327085b3c1ed3b4 | language-ar-10   | 2026-12-11 |
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |
-| Language es        | pass    | 72cb84e818cb2b1c | language-es-12   | 2026-12-11 |
+| Language es        | pass    | dd1705f11527fa21 | language-es-12   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-12 | 2026-12-11 |
-| Language fr        | pass    | 41af98875328d53a | language-fr-12   | 2026-12-11 |
+| Language fr        | pass    | 6a2a953cf8b312ff | language-fr-12   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-12 | 2026-12-11 |
-| Language fa        | pass    | 5028d2c5f7382bb7 | language-fa-10   | 2026-12-11 |
-| Advisor            | pass    | f5169ffd5883db84 | advisor          | 2026-12-11 |
+| Language fa        | pass    | 889b4bebf2330f34 | language-fa-10   | 2026-12-11 |
+| Advisor            | pass    | 8e90da314d0af3bd | advisor          | 2026-12-11 |

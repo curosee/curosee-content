@@ -47,6 +47,8 @@ Not used: the brief's other neighbours and figures. No study-hour figures, no ph
 
 ## Problems
 
+(2026-12-15, link only: the sentence linking to the course Rewire Your Day was removed in every language, because that course is held back from the second edition and its page returns 404. Nothing else changed; Text refreshed by the lead.)
+
 Writer notes (writer-5n, 2026-12-11):
 
 - Reader: the student ("you"), with "## If you're the parent", as the advisor ruled. `## When to get help` uses the young-reader form from help-wording.md ("tell an adult you trust today") for the student, then the danger sentence word for word, then the parent sentence word for word under "**For parents.**", followed by the direct question.
@@ -156,15 +158,15 @@ Language fa, round 2 (2026-12-12), language-fa-r2: pass. The danger sentence is 
 
 | Check              | Verdict | Text             | By               | Date       |
 | ------------------ | ------- | ---------------- | ---------------- | ---------- |
-| Writer             |         | 7ba5a1afde19acf4 | writer-5n        | 2026-12-11 |
-| Sources            | pass    | 7ba5a1afde19acf4 | sources-n        | 2026-12-11 |
-| Quality and safety | pass    | 7ba5a1afde19acf4 | safety-n         | 2026-12-11 |
+| Writer             |         | 7203ad3698f45d50 | writer-5n        | 2026-12-11 |
+| Sources            | pass    | 7203ad3698f45d50 | sources-n        | 2026-12-11 |
+| Quality and safety | pass    | 7203ad3698f45d50 | safety-n         | 2026-12-11 |
 | Translator ar      | written |                  | translator-ar-12 | 2026-12-11 |
-| Language ar        | pass    | dc92d3dfa011baab | language-ar-r2   | 2026-12-12 |
+| Language ar        | pass    | 83ff32fb3ab3d1b4 | language-ar-r2   | 2026-12-12 |
 | Translator es      | written |                  | translator-es-12 | 2026-12-11 |
-| Language es        | pass    | c86322db2bdeeb9b | language-es-12   | 2026-12-11 |
+| Language es        | pass    | 2b51ea203542fe84 | language-es-12   | 2026-12-11 |
 | Translator fr      | written |                  | translator-fr-12 | 2026-12-11 |
-| Language fr        | pass    | d27285b4f9946e5e | language-fr-12   | 2026-12-11 |
+| Language fr        | pass    | b28861d645b1dd14 | language-fr-12   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-12 | 2026-12-11 |
-| Language fa        | pass    | b9d793af1e6f329f | language-fa-r2   | 2026-12-12 |
-| Advisor            | pass    | 7ba5a1afde19acf4 | advisor          | 2026-12-11 |
+| Language fa        | pass    | c09d6f2952337bee | language-fa-r2   | 2026-12-12 |
+| Advisor            | pass    | 7203ad3698f45d50 | advisor          | 2026-12-11 |

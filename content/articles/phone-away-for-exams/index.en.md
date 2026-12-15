@@ -30,8 +30,6 @@ It's 10.40 pm, seven months before the Konkur, the bac or your finals. The maths
 4. **Tell one person.** To a friend: "I'm offline until 9 every evening until June. Call if it's urgent." To your parents: "Here's my plan. Can you ask me on Sundays how it's going?" If friends' messages are the hard part: [fear of missing out](/articles/help-teens-with-fomo).
 5. **Protect your sleep for weeks, not one night.** Among 88 American college students wearing sleep trackers, better sleep over the month and the week before a test was linked with better grades. Sleep on the night before was not.[^1] In Norway, among 7,798 students aged 16 to 19, short sleep went with lower grades.[^2] Both are links, not proof that sleep raised the grades. To keep the phone out of your room at night: [here is how](/articles/phones-out-of-the-bedroom).
 
-Our course [Rewire Your Day](/courses/rewire-your-day) is about days that don't revolve around a screen; its first module is free.
-
 ## Does a phone on the desk drain your brain?
 
 The idea that a phone nearby lowers your thinking power, even switched off, came from a 2017 American study. Students did better on tests of mental capacity when their phone was in another room than when it lay on the desk.[^3] When researchers in Switzerland (302 people) and Canada (383 students) tested it again, the phone's place made no overall difference.[^3] [^4] A 2024 review of 56 studies with 7,093 people found a small drop in working memory, the mind's notepad, and no clear effect on the other skills tested.[^5] What eats the evening is picking it up to check.
