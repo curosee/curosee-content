@@ -1,0 +1,127 @@
+translationKey: parents-meeting
+kind: meeting
+order: 8
+status: pilot
+draft: false
+minutes: 30
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "097465a7a79e7b60"
+icon: glyph-talk
+title: "Pantallas: una reunión con las familias"
+bigIdea: "Más allá de un número de horas, podemos mirar el sueño, la pantalla de noche, el aire libre y reglas hechas en familia."
+skill: "Presentar el trabajo de la clase y hablar de las horas de pantalla sin inventar cifras y sin juzgar a las familias."
+description: "Reunión de 30 minutos con las familias, sin proyector: lo que hace la clase, la pregunta de las horas, el sueño, el aire libre y una hoja para llevar a casa."
+claims:
+  - no-daily-number
+  - sleep-need
+  - screens-in-bedroom
+  - daylight-eyes
+  - family-rules-together
+  - goal-and-tracking
+programme:
+  - place: "Estados Unidos · Grados 1 a 5 · National Health Education Standards (2024)"
+    text: "Apoya, en la reunión con las familias, el trabajo de la clase sobre el estándar 6, fijar metas (6.2.2, 6.2.5, 6.5.1, 6.5.5: elegir una meta de salud, actuar, seguir el progreso), y el 7, prácticas que favorecen la salud (7.2.1, 7.5.2)."
+    url: "https://education.vermont.gov/sites/aoe/files/documents/2024_National_Health_Education_Standards_Educator_Kit.pdf"
+teacher:
+  goal: "Las familias saben lo que hace la clase, oyen una respuesta honesta sobre las horas de pantalla y se llevan una hoja, sin sentirse juzgadas."
+  materials:
+    - "La hoja para las familias, una por familia, en su idioma si existe"
+    - "La de quien falte, a la carpeta que va y viene de casa; otra a quien la pida"
+    - "Fichas en blanco y la ficha para la familia de “Dormir y descansar”, para colgar"
+    - "La pizarra o un papel grande, un marcador e imanes"
+    - "Nombres de los contactos: dirección, enfermería, orientación o psicología"
+  parts:
+    - steps:
+        - minutes: 3
+          title: "Bienvenida sin juzgar"
+          board: "Cada casa es distinta. Aquí no se juzga a nadie."
+          do: "Di: “Explico lo que hace la clase, no lo que debe hacer cada familia. No soy profesional de la salud. Hablamos de la infancia en general, sin nombres.”"
+          keep: true
+        - minutes: 5
+          title: "Lo que hace la clase"
+          do: "Cuelga fichas en blanco: una idea por sesión, un hábito que elige cada estudiante, una ficha en la carpeta. Sin calificaciones ni preguntas sobre horas. Un aparato que alguien necesita para hablar, oír, ver, aprender o cuidarse nunca cuenta como pantalla. No prometas menos pantallas."
+        - minutes: 5
+          title: "Las horas"
+          read:
+            - no-daily-number
+            - sleep-need
+          do: "Di: “Esto es lo que leemos en clase.” Lee el primer texto, sin agregar nada. Di: “Para el sueño hay un rango de salud, no una calificación”, y el segundo. De dos en dos; algunas respuestas; luego, la pizarra."
+          board: "Para mirar: sueño, pantalla de noche, aire libre, reglas en familia."
+          ask:
+            - "Más allá de las horas, ¿qué mirar en una niña o un niño?"
+          listenFor:
+            - "Cansancio, humor, juego al aire libre, lo que mira."
+          keep: true
+        - minutes: 6
+          title: "Noche y aire libre"
+          read:
+            - screens-in-bedroom
+            - daylight-eyes
+          do: "Lee ambos textos. Di: “Pautas, no órdenes. Una pantalla puede dormir lejos de la cama, aunque no haya cuarto propio. Un aparato necesario puede quedarse.” De dos en dos, una idea general; algunas a la pizarra, sin horas."
+          ask:
+            - "¿Qué ayuda a una niña o un niño a dormir? ¿Y a jugar fuera?"
+          listenFor:
+            - "Un cuento; el teléfono cargando lejos; el parque."
+        - minutes: 7
+          title: "Lo que ya funciona"
+          read:
+            - family-rules-together
+          do: "Lee la frase y di: “Cada familia decide.” De dos en dos, mejor con otra familia, cada cual en su idioma: algo que funciona, en casa o fuera, nunca lo que va mal; basta con escuchar. Nadie repite lo que oyó. Luego, ideas sin nombres ni horas."
+          board: "Ideas que funcionan:"
+          listenFor:
+            - "Leer de noche. Decidir juntos cuándo se apaga la tableta."
+        - minutes: 4
+          title: "La hoja y las preocupaciones"
+          do: "Reparte la hoja y léela: nada que firmar ni devolver. Nombra los contactos. A quien quiera: hablar aparte o releer la hoja."
+          board: "¿Algo preocupa? Docente, dirección, enfermería u orientación, médico o pediatra."
+          keep: true
+  levels:
+    a: "Familias de estudiantes de 6 a 8 años: muestra la ficha con dibujos, donde marcan y dibujan. Di: “En casa, la niña o el niño cuenta lo que eligió y miran juntos la ficha.” Ejemplos: un cuento en el idioma de casa, un juego al aire libre."
+    b: "Familias de estudiantes de 9 a 12 años: muestra la ficha escrita; la niña o el niño explica su elección. Teléfono, redes: “Conviene revisar la regla del lugar”, sin edad ni cifra. Consejo escolar: pasos marcados, sin charla de dos en dos."
+  watchFor:
+    - "“¿Cuánto?”: “A esta edad la OMS y los pediatras de EE. UU. no dan cifra; Canadá, Australia y los de España, sí.” Sin cifras. Ni diagnóstico ni regla: su médico."
+    - "Alguien sermonea, señala a otro o siente vergüenza: interrumpe con tacto, repite “cada casa es distinta”, sigue. ¿Sale el nombre de un niño? Corta con suavidad."
+    - "“La escuela usa demasiadas pantallas”: di qué usa la clase, nunca el aparato de un estudiante, o anota la pregunta para la dirección o el consejo escolar."
+    - "¿Violencia contra un adulto o un niño? ¿Adulto inquietante en línea? Lejos del grupo; sin investigar, prometer secreto ni avisar a la familia; hoy, el recuadro."
+  why:
+    - text: "La OMS (2020) pide limitar las pantallas de ocio, sin cifra, por falta de pruebas de dosis y efecto. La AAP (2026): ir más allá de los límites de tiempo. Comisión francesa (2024): cualquier umbral sería arbitrario. Canadá, Australia y la Asociación Española de Pediatría sí dan una cifra: nunca decir que nadie la da."
+      claim: no-daily-number
+    - text: "Sueño: de 9 a 12 horas cada 24 h, de 6 a 12 años (AASM, 2016, avalado por la AAP); la National Sleep Foundation: de 9 a 11, de 6 a 13 años. Cuarto: un metaanálisis de 2016, sobre todo de adolescentes, relaciona usar un aparato al acostarse, o tenerlo en el cuarto sin usarlo, con dormir menos. Un vínculo, no una prueba."
+      claim: screens-in-bedroom
+    - text: "Revisión Cochrane de 2024: 5 ensayos, sobre todo con escolares de 6 a 9 años, todos en Asia oriental. A los dos años (3 ensayos), con más tiempo al aire libre, se volvieron miopes algo menos niños (certeza moderada). Se dice “ayuda a proteger”, nunca “evita”. Ningún ensayo se hizo en Europa ni en América."
+      claim: daylight-eyes
+    - text: "Consejo de expertos, no el resultado de un ensayo: la AAP (2026) dice que hay que escuchar a los niños para encontrar límites que se mantengan; la comisión francesa (2024) apoya el diálogo entre madres, padres, hijos e hijas para fijar juntos las reglas de uso. Un niño nunca es responsable de las reglas de su familia."
+      claim: family-rules-together
+    - text: "Por qué un hábito elegido: en 204 estudios (0 a 18 años), los programas del grupo “objetivos, retroalimentación y planificación” tuvieron un efecto un poco mayor. Pero los efectos son pequeños; corregido el sesgo de publicación, el efecto global queda cerca de cero. Por eso la clase no promete menos pantallas."
+      claim: goal-and-tracking
+family:
+  title: "Las pantallas: lo que hace la clase"
+  message: "En clase, cada estudiante elige a veces un pequeño hábito para probar: sueño, aire libre o pantallas. No es una regla para la casa: cada familia decide. Nada que firmar ni devolver: es una invitación. ¿Alguna pregunta? La escuela responde."
+  together:
+    title: "La semana en que llega una ficha, guía la niña o el niño"
+    steps:
+      - "La niña o el niño muestra la ficha guardada en la carpeta que va y viene de casa."
+      - "Explica el hábito que eligió, y por qué."
+      - "Si se desea, se puede preguntar qué le ayudará a recordarlo. Probarlo cuenta, aunque no sea fácil."
+show:
+  - title: "Pantallas: una reunión con las familias"
+    text: "Cada casa es distinta. Aquí no se juzga a nadie. Hablamos de niñas y niños en general."
+  - title: "Lo que hace la clase"
+    text: "Una idea por sesión, un pequeño hábito que elige cada estudiante, una ficha que va a casa en la carpeta. Sin calificaciones, y los recuentos de la clase son anónimos."
+  - title: "La pregunta de las horas"
+    text: "Más allá de las horas, podemos mirar el sueño, la pantalla de noche, el aire libre y las reglas hechas en familia."
+    claim: no-daily-number
+  - title: "La noche"
+    text: "Una pantalla puede dormir lejos de la cama, aunque no haya cuarto propio. Un aparato que la niña o el niño necesita puede quedarse cerca."
+    claim: screens-in-bedroom
+  - title: "El aire libre"
+    text: "De dos en dos: ¿qué ayuda a una niña o un niño a jugar al aire libre?"
+    claim: daylight-eyes
+  - title: "De dos en dos: lo que ya funciona"
+    text: "Una cosa que funciona para una niña o un niño de esta edad, en casa o fuera. Basta con escuchar, si se prefiere. Nadie repite lo que dijo la otra persona."
+    claim: family-rules-together
+  - title: "¿Una pregunta, una preocupación?"
+    text: "Después de la reunión, se puede hablar con la maestra o el maestro, la dirección, enfermería u orientación escolar, o con el médico o pediatra."

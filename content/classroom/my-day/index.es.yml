@@ -1,0 +1,217 @@
+translationKey: my-day
+kind: session
+order: 2
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "3003498c0f0b299f"
+icon: glyph-ball
+title: "Mi día"
+bigIdea: "En mi día: dormir, la escuela, moverme, jugar, los demás, las pantallas… y una actividad sin pantalla que yo elijo."
+skill: "Agrego a mi día algo que me gusta hacer sin pantalla y lo pruebo durante cinco días."
+description: "Sesión de 40 minutos para estudiantes de 6 a 12 años: el día de un personaje imaginario, el lugar de cada cosa y una actividad sin pantalla para cinco días."
+claims:
+  - sleep-need
+  - move-60
+  - no-daily-number
+  - family-rules-together
+  - goal-and-tracking
+programme:
+  - place: "Estados Unidos · Grados 1 a 5 · National Health Education Standards (2024)"
+    text: "Apoya el estándar 6, fijar metas (indicadores 6.2.2, 6.2.5, 6.5.1, 6.5.5: elegir una meta de salud, actuar, seguir el progreso), y el estándar 7, prácticas que favorecen la salud (7.2.1, 7.5.2)."
+    url: "https://education.vermont.gov/sites/aoe/files/documents/2024_National_Health_Education_Standards_Educator_Kit.pdf"
+  - place: "Estados Unidos · Grados 1 a 5 · National Health Education Standards (2024)"
+    text: "Apoya el estándar 1, información funcional de salud (indicadores 1.2.4, 1.5.2: describir conductas que favorecen la salud). Los estándares dejan el contenido al docente; aquí, el sueño y el movimiento."
+    url: "https://education.vermont.gov/sites/aoe/files/documents/2024_National_Health_Education_Standards_Educator_Kit.pdf"
+  - place: "Estados Unidos · Grado 3 · Common Core ELA, Speaking and Listening"
+    text: "Apoya SL.3.1, en su texto original: “Engage effectively in a range of collaborative discussions (one-on-one, in groups, and teacher-led) with diverse partners on grade 3 topics and texts…”"
+    url: "https://www.thecorestandards.org/ELA-Literacy/SL/3/"
+  - place: "Estados Unidos · Marco de CASEL · Autogestión (self-management)"
+    text: "Desarrolla la autogestión, que CASEL describe con ejemplos como “Setting personal and collective goals” (fijar metas personales y colectivas)."
+    url: "https://casel.org/fundamentals-of-sel/what-is-the-casel-framework/"
+teacher:
+  goal: "Cada estudiante ve el lugar del sueño, el movimiento y las pantallas en el día de un personaje imaginario y elige una actividad sin pantalla para cinco días."
+  materials:
+    - "Una ficha por estudiante: la de 6 a 8 años o la de 9 a 12, según su lectura"
+    - "Ficha para la familia, una por estudiante; desprendible opcional, nunca se pide"
+    - "La carpeta que va y viene de casa cada día, para guardar las dos fichas"
+    - "Lápices de colores; libros de la clase para prestar; hojas en blanco"
+    - "Caja opaca con agujero para la mano y vaso de plástico pegado al fondo; pompones"
+    - "El póster y el registro de la clase; no hace falta proyector"
+  parts:
+    - steps:
+        - minutes: 6
+          title: "El día de Pim"
+          board: "Pim: escuela, cena, dormir, recreo, dibujos animados, desayuno, jugar con su hermana, caminar a la escuela"
+          do: "Pim, personaje imaginario de otra escuela. En parejas, ordenar sus momentos; luego, línea del tiempo en la pizarra, de la mañana a la noche. Hablamos de Pim, no de nosotros."
+          listenFor:
+            - "Desayuno; luego, caminar."
+        - minutes: 8
+          title: "Dormir y moverse"
+          read:
+            - sleep-need
+            - move-60
+          do: "Reparte fichas; lee las frases. Nunca compares horas de sueño. Ficha: marcar (6-8), dos frases (9-12). En la línea del tiempo, colorea la noche y pon flechas donde se mueve Pim."
+          ask:
+            - "¿Qué dura más en el día de Pim?"
+            - "¿Cuándo respira Pim más rápido?"
+          listenFor:
+            - "¡La escuela! No, la noche."
+            - "En el recreo, con su hermana."
+        - minutes: 6
+          title: "¿Y las pantallas?"
+          read:
+            - no-daily-number
+          do: "Lee y di: “En casa, cada familia decide sobre las pantallas. Aquí no contamos horas: cada cosa tiene su lugar, pantallas incluidas, sin ocuparlo todo. Un aparato que alguien necesita para hablar, oír, ver, aprender o cuidarse no es una pantalla.” Parejas: ¿qué agregaría Pim sin pantalla? Ponlo en la línea del tiempo."
+          listenFor:
+            - "Bici, cómics, cartas."
+            - "“Entonces, ¿tanto como queramos?” Repite la frase."
+        - minutes: 2
+          title: "Pausa activa"
+          do: "En silencio, imitamos a Pim: estirarnos, caminar, lanzar la pelota, pedalear o mover los brazos. Acurrucarnos para dormir; sentarnos, susurrando."
+          move: true
+        - minutes: 10
+          title: "Elijo mi actividad"
+          do: "Cada quien dibuja (6-8) o escribe (9-12) lo que le gusta hacer sin pantalla; elige en la ficha una actividad que pueda hacer hoy sin ayuda, o escribe la suya, sin decirla en voz alta. Vale hacerla en el recreo. Ayuda bajito."
+          ask:
+            - "¿Qué hace que algo sea fácil?"
+          listenFor:
+            - "Dura poco; tengo lo necesario."
+          keep: true
+        - minutes: 8
+          title: "Compartimos y contamos"
+          do: "Quien quiera muestra su ficha al de al lado. En el póster, sin número: “Cinco días, cada quien prueba su actividad.” Fichas a la carpeta. Cada mañana, pompón para cada quien, en la caja: al vaso si la probó ayer; si no, junto al vaso: está bien. Cuenta el vaso. Al llegar, quien quiera colorea su casilla."
+          ask:
+            - "¿Qué nos ayudará a recordar la actividad?"
+            - "Día 5, ante los totales: ¿qué nos ayudó?"
+          keep: true
+  levels:
+    a: "De 6 a 8 años: todo en voz alta; línea del tiempo entre todos, en dibujos. La noche dura “más que un día de escuela”. Quien no escribe dicta bajito. Presta libro u hoja. A los 6: dos partes de 20 min (corta en el 4); guarda tú las fichas."
+    b: "De 9 a 12 años: frases escritas en los pasos 2 y 5. Paso 1: que justifiquen el orden. Varios niveles: mismos pasos, ficha según cómo lea cada quien, parejas mezcladas. Presta libro u hoja. Quien termine dibuja su actividad al reverso."
+  watchFor:
+    - "¿Dos casas, un solo cuarto? Cada opción se hace sin ayuda; vale el recreo. ¿Muy pocos años para volver solo o cuidar a un niño? Sigue el recuadro de protección."
+    - "Nunca pidas a nadie su hora de acostarse, sus pantallas, aparatos o reglas de casa. ¿Alguien lo cuenta o no tiene pantallas? Gracias, sin comentarios."
+    - "¿Alguien cuenta su propio día? Vuelve con suavidad a Pim. “Me aburro”, “papá está con su teléfono”: gracias, sin comentarios."
+    - "¿Miedo a alguien, a estar sin adultos, algo visto, problemas en casa? Interrumpe con tacto, agradece; luego, lejos del grupo, sigue el recuadro de protección."
+  why:
+    - text: "De 9 a 12 horas cada 24 horas, de los 6 a los 12 años: consenso de la AASM (2016), avalado por la AAP; la National Sleep Foundation da de 9 a 11 horas de los 6 a los 13 años. En la línea del tiempo de Pim, dormir es lo más largo. Es un rango de salud, no una calificación: nunca se compara a los estudiantes."
+      claim: sleep-need
+    - text: "OMS 2020, de 5 a 17 años: un promedio de al menos 60 minutos al día de actividad moderada a intensa a lo largo de la semana; “respirar más rápido” lo dice con palabras sencillas. Recomendación fuerte, certeza moderada. Se busca en el día de Pim, nunca en el de los estudiantes."
+      claim: move-60
+    - text: "La OMS (2020) pide limitar las pantallas de ocio sin cifra, por falta de pruebas; la AAP (2026), ir más allá de los límites de tiempo; la comisión francesa (2024): todo umbral sería arbitrario. Canadá, Australia y la Asociación Española de Pediatría sí la dan. Por eso no se cuentan horas: se mira el lugar de cada cosa."
+      claim: no-daily-number
+    - text: "Consejo de expertos, no el resultado de un ensayo: sobre los videojuegos, la comisión francesa (2024) apoya el diálogo en familia para fijar juntos las reglas de uso; la AAP (2026) aconseja escuchar a los niños. Por eso la ficha para la familia no fija reglas ni horarios, y nunca le deja esa carga al niño."
+      claim: family-rules-together
+    - text: "Revisión de 204 estudios (0-18 años): los programas con “objetivos, retroalimentación y planificación” funcionaron algo mejor (efecto 0.145, frente a 0.001 sin ellos); corregido el sesgo de publicación, el efecto global queda cerca de cero. Por eso no se promete menos pantalla: probamos, contamos juntos y lo hablamos."
+      claim: goal-and-tracking
+pupil:
+  a:
+    title: "Mi día"
+    blocks:
+      - id: bouger
+        type: choose
+        prompt: "Marca lo que hace mover el cuerpo."
+        options:
+          - label: "Caminar"
+            icon: glyph-walk
+          - label: "Ir en bicicleta"
+            icon: glyph-bike
+          - label: "Jugar a la pelota"
+            icon: glyph-ball
+          - label: "Leer"
+            icon: glyph-book
+          - label: "Hacer un rompecabezas"
+            icon: glyph-puzzle
+        many: true
+      - id: j-aime
+        type: draw
+        prompt: "Dibuja lo que te gusta hacer sin pantalla."
+        size: m
+      - id: objectif
+        type: goal
+        prompt: "Mi actividad sin pantalla"
+        options:
+          - label: "Hago un dibujo."
+            icon: glyph-paint
+          - label: "Leo o miro un libro."
+            icon: glyph-book
+          - label: "Juego y me muevo."
+            icon: glyph-ball
+          - label: "Canto una canción."
+            icon: glyph-music
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Cada mañana de clase: ¿ayer probé mi actividad? Coloreo la casilla."
+  b:
+    title: "Mi día, mi actividad sin pantalla"
+    blocks:
+      - id: fait-bouger
+        type: fact
+        claim: move-60
+      - id: noa-bouge
+        type: write
+        prompt: "En el día de Pim, ¿cuándo se mueve lo bastante para respirar más rápido? Responde con dos frases."
+        lines: 3
+      - id: j-aime
+        type: write
+        prompt: "Escribe tres cosas que te gusta hacer sin pantalla. Para una de ellas, explica por qué."
+        lines: 4
+      - id: objectif
+        type: goal
+        prompt: "Elige algo que puedas hacer sin ayuda, para agregarlo a tu día durante cinco días, o escribe tu propia actividad."
+        options:
+          - label: "Leo unas páginas de un libro."
+            icon: glyph-book
+          - label: "Dibujo o escribo un cuento."
+            icon: glyph-paint
+          - label: "Juego a algo en que me muevo."
+            icon: glyph-ball
+          - label: "Aprendo una canción."
+            icon: glyph-music
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Cada mañana de clase, colorea la casilla si probaste tu actividad el día anterior. Probarlo cuenta, aunque sea difícil."
+poster:
+  headline: "¡En nuestro día hay espacio para muchas cosas!"
+  lines:
+    - "Dormir, aprender, moverse, jugar, estar con los demás… y también las pantallas."
+    - "Cada quien agrega algo que le gusta hacer sin pantalla y lo prueba cinco días."
+    - "Nuestra meta de clase:"
+  writeIn: 3
+  claim: move-60
+tracker:
+  title: "Nuestras actividades sin pantalla"
+  unit: "pompones"
+  how: "Cada mañana de clase, al entrar, cada quien suelta un pompón en la caja: al vaso si probó su actividad ayer; si no, junto a él. Cuenta el vaso. Probarlo cuenta."
+  days: 5
+family:
+  title: "Una actividad sin pantalla, elegida por la niña o el niño"
+  message: "Hoy en clase hablamos de todo lo que cabe en un día. Cada estudiante eligió algo que le gusta hacer sin pantalla, para probarlo cinco días. No es una regla para la casa: es algo que eligió probar. Esta ficha es una invitación, no una tarea."
+  together:
+    title: "Una invitación para hacer juntos"
+    steps:
+      - "La niña o el niño guía: muestra la ficha que hizo en clase, guardada en esta carpeta, y explica qué actividad eligió."
+      - "Cuando se pueda, buscar juntos un momento para probarla y, si hay ganas, hacerla con la niña o el niño."
+      - "Al día siguiente, la niña o el niño cuenta cómo le fue. Probarlo cuenta, aunque no haya sido fácil."
+  slip: "Desprendible opcional: el niño o la niña nos mostró su actividad sin pantalla."
+show:
+  - title: "Mi día"
+    text: "En un día hay espacio para muchas cosas. Hoy, cada quien elige una actividad sin pantalla."
+  - title: "El día de Pim"
+    text: "Ordenamos los momentos del día de Pim, de la mañana a la noche."
+  - title: "Dormir y moverse"
+    text: "En la línea del tiempo de Pim: ¿qué parte es la más larga? ¿Cuándo se mueve Pim lo bastante para respirar más rápido?"
+    claim: move-60
+  - title: "¿Y las pantallas?"
+    text: "¿Qué podría agregar Pim a su día, sin pantalla? ¿Dónde, en la línea del tiempo?"
+    claim: no-daily-number
+  - title: "Mi actividad sin pantalla"
+    text: "Elijo algo que me gusta hacer sin pantalla y lo pruebo durante cinco días. Probarlo cuenta."
+  - title: "Nuestra cuenta de la clase"
+    text: "Cada mañana de clase, cada quien recibe un pompón y lo suelta en la caja, con la mano cerrada: en el vaso si probó su actividad ayer, junto al vaso si no."

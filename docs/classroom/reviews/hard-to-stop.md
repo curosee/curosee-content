@@ -68,6 +68,15 @@ Two rounds on the French file, two on the English. All were fixed.
   for "looking after little ones". SOURCES, SAFETY and CLASSROOM on the French, and LANGUAGE, SAFETY and SOURCES on the
   English: yes on the text as it is now.
 
+- Spanish, Arabic and Persian, each from the French: a translator, then a language check and a safety check by other
+  agents, one round that applied the checkers' findings together with the second correction of the French, and a
+  confirmation by both checkers on the final file. The day-5 question had lost what the children were asked about in several languages, as in the French; it names the signal again. Language and safety: yes on each final file; where a
+  line was reworded afterwards so that the series says one thing one way (the child afraid of being left without an
+  adult), both checkers of that file confirmed the reworded line. No source check was run on these three files: they
+  print the claim statements of their language from classroom.yml, and their programme lines are none (Arabic,
+  Persian) or United States lines of the English kit, whose sources were checked there (Spanish). What a person in
+  each country must check, starting with the safeguarding box, is in `docs/classroom/person-checks.md`.
+
 ## Open points
 
 - The English `watchFor[3]` names "being alone a lot"; the French `watchFor[3]` does not yet. Changing the French line would change its hash, so both checkers would have to read it again.
@@ -88,3 +97,12 @@ Two rounds on the French file, two on the English. All were fixed.
 | Language en   | pass    | 8ba8380c853a35b8 | agent (language checker, a different model from the translator) | 2026-12-14 |
 | Sources en    | pass    | 8ba8380c853a35b8 | agent (source checker, English file)                            | 2026-12-14 |
 | Safety en     | pass    | 8ba8380c853a35b8 | agent (safety checker, English file)                            | 2026-12-14 |
+| Translator es |         | 9b67bc2461e9c76d | agent (translator)                                              | 2026-12-14 |
+| Language es   | pass    | 9b67bc2461e9c76d | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Safety es     | pass    | 9b67bc2461e9c76d | agent (safety checker, Spanish file)                            | 2026-12-14 |
+| Translator ar |         | 899c6d7039d520b2 | agent (translator)                                              | 2026-12-14 |
+| Language ar   | pass    | 899c6d7039d520b2 | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Safety ar     | pass    | 899c6d7039d520b2 | agent (safety checker, Arabic file)                             | 2026-12-14 |
+| Translator fa |         | 411010b3e827221c | agent (translator)                                              | 2026-12-14 |
+| Language fa   | pass    | 411010b3e827221c | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Safety fa     | pass    | 411010b3e827221c | agent (safety checker, Persian file)                            | 2026-12-14 |

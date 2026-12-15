@@ -1,0 +1,208 @@
+translationKey: hard-to-stop
+kind: session
+order: 5
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "9edcedb0ff5558fb"
+icon: glyph-board-game
+title: "¿Por qué es difícil parar?"
+bigIdea: "Algunos juegos están hechos para que te quedes más tiempo. ¿Te cuesta parar? No es un defecto: elijo mi señal."
+skill: "Elijo mi señal para parar antes de empezar, y la pruebo durante cinco días."
+description: "Sesión de 40 minutos para estudiantes de 6 a 12 años: piedra, papel o tijera sin fin, qué hace difícil parar un juego y una señal para parar elegida antes."
+claims:
+  - designed-to-keep
+  - goal-and-tracking
+programme:
+  - place: "Estados Unidos · Grados 1 a 5 · National Health Education Standards (2024)"
+    text: "Apoya el estándar 2, influencias (indicadores 2.2.1, 2.5.4: identificar influencias, usar estrategias para manejarlas), y el estándar 6, fijar metas (6.2.2, 6.2.5, 6.5.1, 6.5.5: elegir una meta, actuar, seguir el progreso)."
+    url: "https://education.vermont.gov/sites/aoe/files/documents/2024_National_Health_Education_Standards_Educator_Kit.pdf"
+  - place: "Estados Unidos · Grado 3 · Common Core ELA, Speaking and Listening"
+    text: "Apoya SL.3.1, en su texto original: “Engage effectively in a range of collaborative discussions (one-on-one, in groups, and teacher-led) with diverse partners on grade 3 topics and texts…”"
+    url: "https://www.thecorestandards.org/ELA-Literacy/SL/3/"
+  - place: "Estados Unidos · Marco de CASEL · Autogestión (self-management)"
+    text: "Desarrolla la autogestión, que CASEL describe con ejemplos como “Setting personal and collective goals” (fijar metas personales y colectivas)."
+    url: "https://casel.org/fundamentals-of-sel/what-is-the-casel-framework/"
+teacher:
+  goal: "Cada estudiante vive sin pantallas lo difícil que puede ser parar, descubre qué da ganas de seguir y elige su señal para parar, para probarla cinco días."
+  materials:
+    - "Una ficha por estudiante: la de 6 a 8 años o la de 9 a 12, según su lectura"
+    - "Ficha para la familia, una por estudiante; desprendible opcional, nunca se pide"
+    - "La carpeta que va y viene de casa cada día, para guardar las dos fichas"
+    - "Lápices de colores"
+    - "Caja opaca con agujero para la mano y vaso de plástico pegado al fondo; pompones"
+    - "El póster y el registro de la clase; no hace falta proyector"
+  parts:
+    - steps:
+        - minutes: 6
+          title: "Piedra, papel o tijera sin fin"
+          board: "Dos columnas: “ganas de seguir” y “ayuda a parar”"
+          do: "Juegan en parejas. Anuncia cada ronda: “¡Piedra, papel o tijera!”, luego “¡Otra más!” A veces: “¡Ronda sorpresa, en susurros!” Tras dos minutos, detén el juego de golpe. Anota ideas."
+          ask:
+            - "¿Qué daba ganas de seguir?"
+            - "¿Qué habría ayudado a parar?"
+          listenFor:
+            - "¡La revancha! La sorpresa."
+        - minutes: 8
+          title: "Qué nos hace seguir"
+          read:
+            - designed-to-keep
+          do: "Reparte fichas; lee la frase. Di: “Algunos videos no se acaban: pasas el dedo y siempre llega otro. Que te cueste parar no es un defecto.” En parejas; ficha: 6-8, marcar lo difícil de parar; 9-12, dos cosas."
+          ask:
+            - "¿Qué da ganas de seguir con un juego, un video, un libro?"
+          listenFor:
+            - "Lo que sigue; ganar; ver la sorpresa."
+        - minutes: 2
+          title: "Pausa activa: las estatuas"
+          do: "De pie. Palmadas: nos movemos en nuestro lugar, como podamos. Mano arriba y “¡Alto!”: quietos como estatuas. Tres veces; nos sentamos."
+          move: true
+        - minutes: 6
+          title: "Jugamos otra vez, con una señal"
+          do: "Cada pareja decide antes cuándo parar: tras tres rondas… Anuncia “¡Otra más!”: cada quien para en su señal. Completa la segunda columna. Ficha (9-12): una frase."
+          ask:
+            - "¿Qué cambió?"
+          listenFor:
+            - "Sabíamos el final; aun así costó."
+        - minutes: 10
+          title: "Elijo mi señal"
+          do: "Di: “Una señal se decide antes de empezar, para una pantalla, un libro, un juego. Es un momento, no una duración: el fin de un episodio, de una canción. Un aparato que alguien necesita para hablar, oír, ver, aprender o cuidarse puede seguir encendido.” Cada quien elige o escribe la suya, sin decirla en voz alta."
+          ask:
+            - "¿Qué hace fácil seguir una señal?"
+          listenFor:
+            - "Se sabe antes; la elegí."
+          keep: true
+        - minutes: 8
+          title: "Compartimos y contamos"
+          do: "Quien quiera muestra su señal al de al lado. En el póster, sin número: “Cinco días, cada quien prueba su señal.” Fichas a la carpeta. Cada mañana, pompón para cada quien, en la caja: al vaso si ayer probó su señal; si no, junto al vaso. Cada quien colorea su casilla cuando quiera. Cuenta el vaso."
+          ask:
+            - "¿Qué nos ayudará a recordar la señal?"
+            - "Día 5, ante los totales: ¿qué nos ayudó a acordarnos?"
+          keep: true
+  levels:
+    a: "De 6 a 8 años: todo en voz alta; en la pizarra, palabra y dibujo por idea. Paso 2: marcar; paso 5: dibujar, marcar o dictarte bajito su señal. A los 6 años: dos partes de 20 min (corta en el 4); guarda tú las fichas."
+    b: "De 9 a 12 años: escriben en los pasos 2 y 4, y su señal en el 5; una señal es un momento, no una duración. Clase de varios niveles: mismos pasos, ficha según cómo lea cada quien, parejas mezcladas. Quien termine dibuja su señal al reverso."
+  watchFor:
+    - "Sin juegos ni videos, la señal sirve para un libro o un dibujo. Nunca preguntes por aparatos ni tiempo de juego; si alguien lo cuenta: gracias, sin comentarios."
+    - "¿Alguien nombra un juego “para mayores”? Ni reproches ni preguntas: no es el tema de hoy. En la pizarra, anota la idea sin nombre de juego ni de aplicación."
+    - "“Mi papá tampoco puede parar”: gracias, sin comentarios. Si la pantalla es el momento tranquilo de una casa difícil, la señal no le quita ese momento."
+    - "Problema en casa, algo visto que asusta (corta con tacto, agradece), niño muy pequeño a menudo solo o cuidando a otros: lejos del grupo, recuadro de protección."
+  why:
+    - text: "La AAP (2026) describe productos que priorizan captar la atención y animan a un uso prolongado; la comisión francesa (2024), el desplazamiento infinito y las recompensas aleatorias, comunes en aplicaciones para 3-5 años (estudio de 2022). Se describe la función (“los videos no se acaban”), no una intención ni marcas."
+      claim: designed-to-keep
+    - text: "Reconocer estas funciones ayuda a entender. Nada muestra que cambie lo que hacen los estudiantes de primaria ni que reduzca el tiempo de pantalla: la sesión no lo promete. Enseña una habilidad: decidir el final antes de empezar."
+      claim: designed-to-keep
+    - text: "Por qué una señal elegida y una puesta en común el día 5: en un metaanálisis sobre pantallas (Jones, 2021; 204 estudios, 0-18 años), el grupo “objetivos, retroalimentación y planificación” funcionó un poco mejor (0.145 contra 0.001). Efectos pequeños; corregido el sesgo de publicación, el efecto global es casi cero."
+      claim: goal-and-tracking
+    - text: "La señal decidida antes de empezar es una idea práctica, no un resultado de estudios con niños. Se prueba cinco días y luego se mira en grupo qué ayudó. Piedra, papel o tijera hace vivir lo difícil que es parar sin mostrar ninguna pantalla ni contenido."
+pupil:
+  a:
+    title: "Mi señal para parar"
+    blocks:
+      - id: dur-a-arreter
+        type: choose
+        prompt: "Marca lo que te cuesta parar."
+        options:
+          - label: "Leer"
+            icon: glyph-book
+          - label: "Dibujar"
+            icon: glyph-paint
+          - label: "Jugar al aire libre"
+            icon: glyph-ball
+          - label: "Jugar a un juego de mesa"
+            icon: glyph-board-game
+          - label: "Ver dibujos animados"
+        many: true
+      - id: objectif
+        type: goal
+        prompt: "Mi señal, elegida antes de empezar"
+        options:
+          - label: "Fin del cuento: paro."
+            icon: glyph-book
+          - label: "Fin del juego: lo guardo."
+            icon: glyph-board-game
+          - label: "Fin del dibujo: dejo el lápiz."
+            icon: glyph-paint
+          - label: "Canto bajito y luego paro."
+            icon: glyph-music
+        lines: 1
+      - id: mon-signal
+        type: draw
+        prompt: "Dibuja tu señal para parar."
+        size: m
+      - id: suivi
+        type: track
+        prompt: "Cada mañana de clase: ¿ayer probé mi señal? Coloreo la casilla."
+  b:
+    title: "¿Por qué es difícil parar?"
+    blocks:
+      - id: fait-continuer
+        type: fact
+        claim: designed-to-keep
+      - id: pas-un-defaut
+        type: say
+        text: "Que te cueste parar no es un defecto. Una señal elegida antes de empezar es una idea para probar: con una pantalla, un libro o un juego al aire libre."
+      - id: envie
+        type: write
+        prompt: "Escribe dos cosas que dan ganas de seguir, en un juego, un video o un libro."
+        lines: 3
+      - id: aide
+        type: write
+        prompt: "La segunda vez que jugamos, la señal estaba decidida antes. ¿Qué cambió? Explícalo en una frase."
+        lines: 2
+      - id: objectif
+        type: goal
+        prompt: "Elige tu señal para parar, o escribe la tuya. La pruebas durante cinco días."
+        options:
+          - label: "Fin del episodio o del capítulo: paro."
+            icon: glyph-book
+          - label: "Al final del juego, lo guardo."
+            icon: glyph-board-game
+          - label: "Fin del dibujo: dejo el lápiz."
+            icon: glyph-paint
+          - label: "Antes de jugar, decido dónde paro."
+            icon: glyph-talk
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Cada mañana de clase, colorea la casilla si probaste tu señal el día anterior. Probarla cuenta, aunque sea difícil."
+poster:
+  headline: "Antes de empezar, elijo mi señal para parar."
+  lines:
+    - "Que te cueste parar no es un defecto."
+    - "Probar mi señal cuenta, aunque sea difícil."
+    - "Nuestra meta de clase:"
+  writeIn: 3
+  claim: designed-to-keep
+tracker:
+  title: "Nuestras señales para parar"
+  unit: "pompones"
+  how: "Cada mañana de clase, al entrar, cada quien suelta un pompón en la caja: al vaso si ayer probó su señal; si no, junto al vaso: está bien. Cuenta el vaso."
+  days: 5
+family:
+  title: "Nuestras señales para parar"
+  message: "Hoy en clase, cada estudiante eligió una señal para parar algo que le gusta, con o sin pantalla, y la probará cinco días. No es una regla para la casa: es algo que eligió probar, y lo mostrará. Esta ficha es una invitación, no una tarea."
+  together:
+    title: "Una invitación para hacer juntos"
+    steps:
+      - "La niña o el niño guía: muestra la ficha que hizo en clase, guardada en esta carpeta, y explica su señal para parar."
+      - "Si se desea, la niña o el niño propone una palabra o un gesto que quiera decir “ya casi termina”, y lo eligen juntos antes de empezar."
+      - "Al día siguiente, la niña o el niño cuenta cómo le fue. Probar la señal cuenta, aunque no haya sido fácil."
+  slip: "Desprendible opcional: el niño o la niña nos mostró su señal para parar."
+show:
+  - title: "¿Por qué es difícil parar?"
+    text: "Hoy buscamos qué nos da ganas de seguir, y cada quien elige su señal para parar."
+  - title: "Piedra, papel o tijera sin fin"
+    text: "¿Qué daba ganas de seguir? ¿Qué habría ayudado a parar?"
+  - title: "Qué nos hace seguir"
+    text: "En un juego, un video o un libro, ¿qué da ganas de seguir?"
+    claim: designed-to-keep
+  - title: "Jugamos otra vez, con una señal"
+    text: "Antes de jugar, decidimos cuándo paramos. ¿Qué cambió?"
+  - title: "Mi señal para parar"
+    text: "La elijo antes de empezar y la pruebo durante cinco días. Probarla cuenta."
+  - title: "Nuestra cuenta de la clase"
+    text: "Cada mañana de clase, cada quien recibe un pompón y lo suelta en la caja, con la mano cerrada: en el vaso si probó su señal el día anterior, junto al vaso si no."

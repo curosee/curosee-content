@@ -1,0 +1,215 @@
+translationKey: my-sleep
+kind: session
+order: 1
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "e509c9572553a6e6"
+icon: glyph-sleep
+title: "Dormir y descansar"
+bigIdea: "Mi cuerpo y mi cerebro necesitan dormir; por la noche, las pantallas pueden dormir lejos de mi cama."
+skill: "Elijo un hábito para antes de dormir y lo pruebo durante cinco días."
+description: "Sesión de 40 minutos para estudiantes de 6 a 12 años: para qué sirve dormir, dónde puede dormir una pantalla por la noche y un hábito para probar cinco días."
+claims:
+  - sleep-need
+  - sleep-attention
+  - screens-in-bedroom
+  - screens-before-bed
+programme:
+  - place: "Estados Unidos · Grados 1 a 5 · National Health Education Standards (2024)"
+    text: "Apoya el estándar 6, fijar metas (indicadores 6.2.2, 6.2.5, 6.5.1, 6.5.5: elegir una meta de salud, actuar, seguir el progreso), y el estándar 7, prácticas que favorecen la salud (7.2.1, 7.5.2)."
+    url: "https://education.vermont.gov/sites/aoe/files/documents/2024_National_Health_Education_Standards_Educator_Kit.pdf"
+  - place: "Estados Unidos · Grado 3 · Common Core ELA, Speaking and Listening"
+    text: "Apoya SL.3.1, en su texto original: “Engage effectively in a range of collaborative discussions (one-on-one, in groups, and teacher-led) with diverse partners on grade 3 topics and texts…”"
+    url: "https://www.thecorestandards.org/ELA-Literacy/SL/3/"
+  - place: "Estados Unidos · Marco de CASEL · Autogestión (self-management)"
+    text: "Desarrolla la autogestión, que CASEL describe con ejemplos como “Setting personal and collective goals” (fijar metas personales y colectivas)."
+    url: "https://casel.org/fundamentals-of-sel/what-is-the-casel-framework/"
+teacher:
+  goal: "Cada estudiante relaciona el sueño con su cuerpo y su cerebro, busca dónde puede dormir una pantalla por la noche y elige un hábito para cinco días."
+  materials:
+    - "Una ficha por estudiante: la de 6 a 8 años o la de 9 a 12, según su lectura"
+    - "Ficha para la familia, una por estudiante; desprendible opcional, nunca se pide"
+    - "La carpeta que va y viene de casa cada día, para guardar las dos fichas"
+    - "Lápices de colores; un libro de la clase para prestar"
+    - "Caja opaca con agujero para la mano y vaso de plástico pegado al fondo; pompones"
+    - "El póster y el registro de la clase; no hace falta proyector"
+  parts:
+    - steps:
+        - minutes: 5
+          title: "Lo que ayuda a dormirse"
+          board: "Dos columnas: “ayuda a dormirse” y “no deja dormir”"
+          do: "En parejas, ideas para alguien de su edad; luego, puesta en común. Anota sin juzgar, en general. No agregues tú las pantallas."
+          ask:
+            - "¿Qué ayuda a alguien a dormirse, o se lo impide?"
+          listenFor:
+            - "El peluche, un cuento; el ruido, tener miedo, la tableta."
+        - minutes: 8
+          title: "¿Para qué sirve dormir?"
+          read:
+            - sleep-need
+            - sleep-attention
+          do: "Reparte fichas; lee las dos frases. Nunca compares horas de sueño. En parejas; luego, ficha: 6-8, marcar lo que les calma; 9-12, una frase."
+          ask:
+            - "¿Cuándo, en clase, necesitamos haber dormido bien? ¿Por qué?"
+          listenFor:
+            - "En lectura, en gimnasia; si no, bostezamos, olvidamos."
+        - minutes: 8
+          title: "¿Dónde duermen las pantallas?"
+          read:
+            - screens-in-bedroom
+          do: "Lee y di: “Tener pantallas donde se duerme y dormir menos suelen ir juntos; aún se investiga por qué. Un aparato que alguien necesita para hablar, oír, ver, aprender o cuidarse puede quedarse junto a la cama.” En parejas; luego, ficha: dibujo (6-8) o razón y lugar (9-12)."
+          ask:
+            - "¿Por qué será?"
+            - "¿Dónde puede dormir una pantalla, lejos de la cama?"
+          listenFor:
+            - "Terminar el juego; suena el teléfono."
+            - "En la cocina, en un estante."
+        - minutes: 2
+          title: "Pausa activa: dormir y despertar"
+          do: "De pie, en silencio, imitamos: prepararnos para dormir, lavarnos los dientes, acurrucarnos. Luego, despertar: estirarnos, saltar o mover los brazos. Sentados, susurrando."
+          move: true
+        - minutes: 10
+          title: "Elijo mi hábito"
+          do: "Lee las opciones. Cada quien elige una que pueda hacer sin ayuda esta noche, o escribe la suya, sin decirla en voz alta. Ayuda bajito a quien dude."
+          ask:
+            - "¿Qué hace que un hábito sea fácil esta noche?"
+          listenFor:
+            - "Lo tengo en casa, es corto, sin ayuda."
+          keep: true
+        - minutes: 7
+          title: "Compartimos y contamos"
+          do: "Quien quiera muestra su elección al de al lado. En el póster, sin número: “Cinco noches, cada quien prueba su hábito.” Fichas a la carpeta. Cada mañana, pompón para cada quien, en la caja: al vaso si probó su hábito anoche; si no, junto al vaso: está bien. Cuenta el vaso. Al llegar, quien quiera colorea su casilla."
+          ask:
+            - "¿Qué nos ayudará a recordar el hábito esta noche?"
+            - "Día 5, ante los totales: ¿qué nos ayudó?"
+          keep: true
+  levels:
+    a: "De 6 a 8 años: todo en voz alta; en la pizarra, palabra y dibujo por idea. Horas de sueño: di “más tiempo que un día de escuela”. Quien no escribe te lo dicta bajito. A los 6 años: dos partes de 20 min (corta en el 4); guarda tú las fichas."
+    b: "De 9 a 12 años: frases escritas en los pasos 2 y 3. Clase de varios niveles: mismos pasos, ficha según cómo lea cada quien, parejas mezcladas. Presta un libro a quien elija leer. Quien termine dibuja su hábito al reverso."
+  watchFor:
+    - "Si alguien no tiene cama propia, duerme junto a una tele o vive entre dos casas, di “lejos de la cama”, nunca “tu cuarto”. Cada hábito se hace sin ayuda."
+    - "Nunca pidas a nadie su hora de acostarse, sus pantallas o sus reglas de casa. ¿Alguien lo cuenta o dice “duermo con la tele”? Gracias, sin comentarios."
+    - "Miedo a la oscuridad, pesadillas: escucha sin dramatizar. Si tiene muy pocos años y a menudo está solo o cuida de otros niños, sigue el recuadro de protección."
+    - "¿Miedo a alguien o a estar sin adultos, algo visto, problemas en casa? Interrumpe con tacto y agradece; luego, lejos del grupo, sigue el recuadro de protección."
+  why:
+    - text: "La cifra de 9 a 12 horas cada 24 horas, de los 6 a los 12 años, viene del consenso de la Academia Estadounidense de Medicina del Sueño (AASM, 2016), avalado por la AAP. La National Sleep Foundation da de 9 a 11 horas de los 6 a los 13 años. Es un rango de salud, no una calificación: nunca se compara a los estudiantes."
+      claim: sleep-need
+    - text: "El consenso de la AASM (2016, 864 artículos) asocia dormir de forma habitual menos de lo recomendado con problemas de atención, de conducta y de aprendizaje. El vínculo es muy constante, pero es una asociación: quien se distrae no tiene por qué dormir mal."
+      claim: sleep-attention
+    - text: "Un metaanálisis de 2016 (20 estudios, jóvenes de 6 a 19 años, edad media 14.5) relaciona usar un aparato al acostarse, e incluso tenerlo en el cuarto sin usarlo, con dormir demasiado poco. Son estudios de un solo momento: un vínculo, no una prueba de causa."
+      claim: screens-in-bedroom
+    - text: "La Sociedad Canadiense de Pediatría (2019, reafirmado en 2025) y la AAP (sitio para familias, 2026) aconsejan no usar pantallas la hora antes de dormir. Evidencia moderada: estudio con cámaras (79 jóvenes de 11-14 años, 2024): pantallas las 2 h previas, casi sin vínculo; en la cama, menos sueño. Así: lejos de la cama."
+      claim: screens-before-bed
+pupil:
+  a:
+    title: "Dormir y descansar"
+    blocks:
+      - id: calme
+        type: choose
+        prompt: "Marca lo que te calma por la noche."
+        options:
+          - label: "Leer"
+            icon: glyph-book
+          - label: "Cantar"
+            icon: glyph-music
+          - label: "Dibujar"
+            icon: glyph-paint
+          - label: "Hablar"
+            icon: glyph-talk
+          - label: "Hacer un rompecabezas"
+            icon: glyph-puzzle
+        many: true
+      - id: ecran-dort
+        type: draw
+        prompt: "Dibuja una pantalla dormida, lejos de la cama."
+        size: m
+      - id: objectif
+        type: goal
+        prompt: "Mi hábito antes de dormir"
+        options:
+          - label: "Leo o miro un libro."
+            icon: glyph-book
+          - label: "Hago un dibujo pequeño."
+            icon: glyph-paint
+          - label: "Canto bajito mi canción para dormir."
+            icon: glyph-music
+          - label: "Mi pantalla duerme lejos de la cama."
+            icon: glyph-phone-basket
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Cada mañana de clase: ¿anoche probé mi hábito? Coloreo la casilla."
+  b:
+    title: "Dormir y descansar: mi hábito antes de dormir"
+    blocks:
+      - id: fait-sommeil
+        type: fact
+        claim: sleep-attention
+      - id: repose
+        type: write
+        prompt: "¿En qué momento de tu día de escuela más necesitas haber dormido bien? Explícalo en una frase."
+        lines: 2
+      - id: fait-ecran
+        type: fact
+        claim: screens-in-bedroom
+      - id: pourquoi
+        type: write
+        prompt: "¿Por qué crees que pasa esto? Escribe una razón posible y luego un lugar donde una pantalla puede dormir por la noche."
+        lines: 3
+      - id: objectif
+        type: goal
+        prompt: "Elige un hábito para probar durante cinco noches, o escribe el tuyo."
+        options:
+          - label: "Leo unas páginas antes de dormir."
+            icon: glyph-book
+          - label: "Preparo mis cosas para mañana."
+          - label: "Respiro despacio, con los ojos cerrados."
+          - label: "Dejo mi pantalla lejos de la cama."
+            icon: glyph-phone-basket
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Cada mañana de clase, colorea la casilla si probaste tu hábito la noche anterior. Probarlo cuenta, aunque sea difícil."
+poster:
+  headline: "De noche dormimos… ¡y las pantallas también!"
+  lines:
+    - "Por la noche, cada quien elige un hábito que le ayude a dormirse."
+    - "Lo probamos durante cinco días y contamos juntos los pompones."
+    - "Nuestra meta de clase:"
+  writeIn: 3
+  claim: sleep-need
+tracker:
+  title: "Nuestro hábito antes de dormir"
+  unit: "pompones"
+  how: "Cada mañana de clase, al entrar, cada quien suelta un pompón en la caja: al vaso si probó su hábito anoche; si no, junto a él. Cuenta el vaso. Probarlo cuenta."
+  days: 5
+family:
+  title: "Esta noche, un hábito para probar"
+  message: "Hoy en clase hablamos de dormir. Cada estudiante eligió un pequeño hábito para antes de dormir y lo va a probar cinco días. No es una regla para la casa: es algo que eligió probar. Esta ficha es una invitación, no una tarea."
+  together:
+    title: "Una invitación para hacer juntos"
+    steps:
+      - "La niña o el niño guía: muestra la ficha que hizo en clase, guardada en esta carpeta, y explica el hábito que eligió."
+      - "Cuando se pueda, buscar juntos un buen momento de la noche para probarlo."
+      - "Al día siguiente, la niña o el niño cuenta cómo le fue. Probarlo cuenta, aunque no haya sido fácil."
+  slip: "Desprendible opcional: el niño o la niña nos mostró su hábito para antes de dormir."
+show:
+  - title: "Dormir y descansar"
+    text: "Mi cuerpo y mi cerebro necesitan dormir. Hoy, cada quien elige un hábito para antes de dormir."
+  - title: "¿Qué ayuda a dormirse?"
+    text: "Dos columnas: lo que ayuda a dormirse y lo que no deja dormir."
+  - title: "¿Para qué sirve dormir?"
+    text: "¿En qué momento del día de clase necesitamos haber dormido bien?"
+    claim: sleep-attention
+  - title: "¿Dónde duermen las pantallas?"
+    text: "Una razón posible, y luego un lugar lejos de la cama donde una pantalla puede dormir por la noche."
+    claim: screens-in-bedroom
+  - title: "Mi hábito antes de dormir"
+    text: "Elijo un hábito y lo pruebo durante cinco días. Probarlo cuenta."
+  - title: "Nuestra cuenta de la clase"
+    text: "Cada mañana de clase, cada quien recibe un pompón y lo suelta en la caja, con la mano cerrada: en el vaso si probó su hábito anoche, junto al vaso si no."
