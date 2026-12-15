@@ -71,7 +71,7 @@ slug:
 
 i18n:
   structure: multiple_files
-  locales: [en, fr, es, ar, fa]
+  locales: [en, fr, es, ar, fa, pt]
   default_locale: en
   # New entries start in English only. The other languages are added by the translation step or from the language menu.
   initial_locales: [en]
@@ -251,6 +251,7 @@ collections:
           - { value: es, label: Español }
           - { value: ar, label: العربية }
           - { value: fa, label: فارسی }
+          - { value: pt, label: Português (Brasil) }
         default: en
         hint: The language the text was first written in.
       - &translation
@@ -268,7 +269,7 @@ collections:
               - { value: machine, label: Automatic translation (not checked) }
               - { value: reviewed, label: Translation checked by a person }
             default: source
-            default_localized: { fr: machine, es: machine, ar: machine, fa: machine }
+            default_localized: { fr: machine, es: machine, ar: machine, fa: machine, pt: machine }
             hint: The original language is always "Original text". Only a fluent person sets "checked".
           - { name: reviewedBy, label: Checked by, widget: string, i18n: true, required: false }
           - name: sourceHash
@@ -409,7 +410,7 @@ collections:
     label_singular: Pocket-aid set
     icon: style
     description: >-
-      Printable card sets. Every set is printed as a whole in each language, so all five languages must exist and fit
+      Printable card sets. Every set is printed as a whole in each language, so every language must exist and fit
       the limits (120 characters on each side of a card). Plain text only: no Markdown, links or line breaks.
     folder: content/pocket-aids
     path: '{{slug}}/index'

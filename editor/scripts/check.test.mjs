@@ -224,7 +224,7 @@ test('config policy catches risky settings', () => {
     public_folder: '/media',
     output: { omit_empty_optional_fields: true },
     editor: { preview: false },
-    i18n: { structure: 'multiple_files', locales: ['en', 'fr', 'es', 'ar', 'fa'], default_locale: 'en' },
+    i18n: { structure: 'multiple_files', locales: ['en', 'fr', 'es', 'ar', 'fa', 'pt'], default_locale: 'en' },
     field_defaults: { richtext: { captioned_images: false, linked_images: false } },
     collections: [
       {

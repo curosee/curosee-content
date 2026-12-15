@@ -2,7 +2,7 @@
 import { parseCsp } from './headers.mjs';
 
 export const REPO = 'curosee/curosee-content';
-export const LOCALES = ['en', 'fr', 'es', 'ar', 'fa'];
+export const LOCALES = ['en', 'fr', 'es', 'ar', 'fa', 'pt'];
 
 /** Origins the editor may contact besides itself. Anything else in connect-src fails the check. */
 export const ALLOWED_CONNECT = ['https://api.github.com', 'https://www.githubstatus.com'];

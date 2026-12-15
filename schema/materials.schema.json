@@ -37,6 +37,11 @@
             "type": "string",
             "minLength": 1,
             "maxLength": 60
+          },
+          "pt": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60
           }
         },
         "required": [
@@ -44,7 +49,8 @@
           "fr",
           "es",
           "ar",
-          "fa"
+          "fa",
+          "pt"
         ],
         "additionalProperties": false
       },

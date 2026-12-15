@@ -143,6 +143,7 @@ function localDigits(locale, text) {
 function localTime(locale, time) {
   const [h, m] = time.split(':');
   if (locale === 'fr') return m === '00' ? `${h}\u00a0h` : `${h}\u00a0h\u00a0${m}`;
+  if (locale === 'pt') return m === '00' ? `${h}h` : `${h}h${m}`;
   return localDigits(locale, time);
 }
 

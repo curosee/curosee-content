@@ -9,7 +9,7 @@ export const ROOT = process.env.CONTENT_ROOT
 export const CONTENT_DIR = path.join(ROOT, 'content');
 export const MEDIA_DIR = path.join(ROOT, 'media');
 
-export const LOCALES = /** @type {const} */ (['en', 'fr', 'es', 'ar', 'fa']);
+export const LOCALES = /** @type {const} */ (['en', 'fr', 'es', 'ar', 'fa', 'pt']);
 export const RTL_LOCALES = /** @type {const} */ (['ar', 'fa']);
 export const DEFAULT_LOCALE = 'en';
 

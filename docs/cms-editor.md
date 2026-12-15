@@ -161,7 +161,7 @@ Read-only people cannot sign in (Sveltia needs Write). Reviewers who only commen
 6. **Hide a language version:** turn on *Draft* in that language and say why in *Why it is a draft*.
 7. **Images:** landscape, ours or freely licensed, no identifiable children. Always write the image description (alt text) in every language.
 8. **Offline activities:** steps start with a verb; only household items from the list; add a safety note whenever water, heat, sharp items, food, roads or the dark are involved. `content:check` enforces the safety rules.
-9. **Pocket aids:** plain text only (no Markdown, links or line breaks), short enough for a printed card. All five languages must be ready, because a deck is printed as a whole.
+9. **Pocket aids:** plain text only (no Markdown, links or line breaks), short enough for a printed card. Every language must be ready, because a deck is printed as a whole.
 
 If something looks wrong, close the entry without saving. Nothing changes on the site until a reviewer merges.
 

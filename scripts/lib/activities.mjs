@@ -73,6 +73,12 @@ export const SCREEN_WORDS = {
     'en línea',
     'ordenador(?:es)?',
     'computadoras?',
+    'telefones?',
+    'televisão',
+    'tevê',
+    'aplicativos?',
+    'computador(?:es)?',
+    'videogames?',
   ],
   arabicScript: ['شاشة', 'شاشات', 'هاتف', 'هواتف', 'جوال', 'تلفاز', 'تلفزيون', 'فيديو', 'إنترنت', 'انترنت', 'تطبيق', 'صفحه‌نمایش', 'صفحه نمایش', 'گوشی', 'موبایل', 'تبلت', 'تلویزیون', 'ویدیو', 'ویدئو', 'اینترنت', 'کامپیوتر', 'رایانه', 'اپلیکیشن'],
 };
@@ -106,9 +112,22 @@ export const EXCLUDED_FOOD_WORDS = {
     'beicon',
     'chorizo',
     'gelatina',
+    'vinho',
+    'cervejas?',
+    'álcool',
+    'porco',
+    'presunto',
+    'toucinho',
+    'linguiças?',
+    'salsichas?',
+    'mortadela',
+    'banha',
   ],
   arabicScript: ['خمر', 'نبيذ', 'بيرة', 'كحول', 'خنزير', 'جيلاتين', 'شراب', 'آبجو', 'الکل', 'خوک', 'ژلاتین', 'سوسیس', 'کالباس'],
 };
+
+/** Portuguese only: "tela" is cloth in Spanish (una bolsa de tela), a screen in Portuguese. */
+const SCREEN_PT = /(?<![\p{L}\p{N}])telas?(?![\p{L}\p{N}])/iu;
 
 const latinRe = (words) => new RegExp(`(?<![\\p{L}\\p{N}])(?:${words.join('|')})(?![\\p{L}\\p{N}])`, 'iu');
 const SCREEN_LATIN = latinRe(SCREEN_WORDS.latin);
@@ -304,7 +323,7 @@ export function validateActivities({ entries, materials, materialsFile, activiti
       for (const [field, text] of textFields(data)) {
         for (const hit of findPatterns(text, FORBIDDEN_PATTERNS)) error(file, `${field}: ${hit.message}`);
         if (field !== 'offlineNudge') {
-          const w = findWord(text, SCREEN_WORDS, SCREEN_LATIN);
+          const w = findWord(text, SCREEN_WORDS, SCREEN_LATIN) ?? (locale === 'pt' ? (SCREEN_PT.exec(text)?.[0] ?? null) : null);
           if (w) error(file, `${field}: mentions a screen ("${w}"); activities are screen-free (only offlineNudge may mention putting devices away)`);
         }
         const food = findWord(text, EXCLUDED_FOOD_WORDS, FOOD_LATIN);

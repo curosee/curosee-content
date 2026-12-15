@@ -353,7 +353,7 @@ const ONE_WORD = `(?:${SPACE}+\\p{L}+)?`;
 const NOT_LETTER_BEFORE = '(?<![\\p{L}\\p{N}])';
 /** After an hour or minute word: no letter (a digit may follow, as in 20h30). */
 const NOT_LETTER_AFTER = '(?!\\p{L})';
-/** Hour and minute words in the five languages (digits may be followed directly by h or min: 20h30, 45min). */
+/** Hour and minute words in the six languages (es and pt share horas, hora, minutos, minuto) (digits may be followed directly by h or min: 20h30, 45min). */
 const TIME_UNITS = alternation([
   'hours', 'hour', 'hrs', 'hr', 'minutes', 'minute', 'mins', 'min', 'h', 'mn',
   'heures', 'heure',
@@ -366,6 +366,7 @@ const NUMBER_WORDS = alternation([
   'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty', 'thirty', 'forty', 'forty-five', 'fifty', 'sixty', 'ninety', 'half', 'an', 'couple of',
   'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix', 'onze', 'douze', 'treize', 'quatorze', 'quinze', 'seize', 'vingt', 'trente', 'quarante', 'cinquante', 'soixante', 'demi', 'demie', 'une',
   'dos', 'tres', 'cuatro', 'cinco', 'seis', 'siete', 'ocho', 'nueve', 'diez', 'once', 'doce', 'trece', 'catorce', 'quince', 'dieciséis', 'diecisiete', 'dieciocho', 'diecinueve', 'veinte', 'treinta', 'cuarenta', 'cincuenta', 'sesenta', 'media', 'medio', 'una',
+  'um', 'dois', 'duas', 'três', 'quatro', 'cinco', 'seis', 'sete', 'oito', 'nove', 'dez', 'onze', 'doze', 'treze', 'catorze', 'quatorze', 'quinze', 'dezesseis', 'dezasseis', 'dezessete', 'dezassete', 'dezoito', 'dezenove', 'dezanove', 'vinte', 'trinta', 'quarenta', 'cinquenta', 'sessenta', 'meia', 'meio', 'uma',
   'یک', 'دو', 'سه', 'چهار', 'پنج', 'شش', 'هفت', 'هشت', 'نه', 'ده', 'یازده', 'دوازده', 'سیزده', 'چهارده', 'پانزده', 'شانزده', 'هفده', 'هجده', 'هیجده', 'نوزده', 'بیست', 'سی', 'چهل', 'پنجاه', 'شصت', 'نود', 'نیم', 'ربع',
 ]);
 const AR_NUMBER_WORDS = alternation([
@@ -375,7 +376,7 @@ const AR_NUMBER_WORDS = alternation([
 /** Arabic words carry و ف ب ل ك ال as prefixes: وساعتين, بثلاث. */
 const AR_PREFIX = foldLetters('(?:[وف]?(?:[بلك]|ال|لل|[بك]ال)?)');
 /** "une minute", "a minute", "una minuta": the article alone counts only before an hour word. */
-const ARTICLE_ONLY = /^(?:an|une|una)$/;
+const ARTICLE_ONLY = /^(?:an|une|una|um|uma)$/;
 const TIME_FIGURE_RES = [
   new RegExp(`${NOT_LETTER_BEFORE}\\d+(?:[.,]\\d+)?${ONE_WORD}${SPACE}*(?:${TIME_UNITS})${NOT_LETTER_AFTER}`, 'gu'),
   new RegExp(`${NOT_LETTER_BEFORE}(?:${NUMBER_WORDS})${ONE_WORD}${SPACE}+(?:${TIME_UNITS})${NOT_LETTER_AFTER}`, 'gu'),
@@ -383,7 +384,7 @@ const TIME_FIGURE_RES = [
   // Arabic: a dual is a number by itself; "one hour" puts the number after the noun.
   new RegExp(`${NOT_LETTER_BEFORE}${AR_PREFIX}(?:${alternation(['ساعتين', 'ساعتان', 'دقيقتين', 'دقيقتان'])}|(?:${alternation(['ساعة', 'دقيقة'])})\\s+${fold('واحدة')})${NOT_LETTER_AFTER}`, 'gu'),
   // Quarters: un quart d'heure, un cuarto de hora, a quarter of an hour.
-  new RegExp(`${NOT_LETTER_BEFORE}(?:quarts?\\s+d['’ʼ]\\s*heures?|cuartos?\\s+de\\s+hora|quarter(?:\\s+of\\s+an|\\s+an|\\s*-)?\\s*hours?)${NOT_LETTER_AFTER}`, 'gu'),
+  new RegExp(`${NOT_LETTER_BEFORE}(?:quarts?\\s+d['’ʼ]\\s*heures?|cuartos?\\s+de\\s+hora|quartos?\\s+de\\s+hora|quarter(?:\\s+of\\s+an|\\s+an|\\s*-)?\\s*hours?)${NOT_LETTER_AFTER}`, 'gu'),
 ];
 /**
  * Persian "یک ساعت" is also "a clock": "یک ساعت روی دیوار بکش" (draw a clock on the wall) is not a duration. A verb that
@@ -425,6 +426,8 @@ const HOURS_QUESTION_RE = new RegExp(
     'quelle\\s+heure',
     'cuant[oa]s?\\s+horas?',
     'que\\s+hora',
+    'quant[oa]s?\\s+horas?',
+    'que\\s+horas',
     foldLetters('كم\\s+(?:من\\s+)?(?:ال)?(?:ساعة|ساعات)'),
     foldLetters('(?:أي|اي)\\s+ساعة'),
     foldLetters('چند\\s+(?:تا\\s+)?ساعت'),
@@ -440,6 +443,7 @@ const AMOUNT_QUESTION_RE = new RegExp(
     'how\\s+long',
     "combien\\s+(?:d['’ʼ]\\s*|de\\s+)(?:minutes?|temps)",
     'cuant[oa]s?\\s+(?:minutos?|tiempo)',
+    'quant[oa]s?\\s+(?:minutos?|tempo)',
     foldLetters('كم\\s+(?:من\\s+)?(?:ال)?(?:دقيقة|دقائق|وقت)'),
     foldLetters('چند\\s+(?:تا\\s+)?دقیقه'),
     foldLetters('چقدر\\s+(?:وقت|زمان)'),
@@ -455,6 +459,8 @@ const SCREEN_OR_SLEEP = [
   'écran*', 'téléphone*', 'portable*', 'tablette*', 'télé', 'télés', 'télévision*', 'ordinateur*', 'vidéo*', 'dormir', 'dors', 'dort', 'dorment', 'dormez', 'sommeil*', 'couche', 'couches', 'coucher', 'couchez', 'lit', 'lits',
   // es
   'pantalla*', 'móvil*', 'celular*', 'teléfono*', 'tableta*', 'tele', 'televisión*', 'ordenador*', 'computadora*', 'consola*', 'videojuego*', 'dorm*', 'duerm*', 'sueño*', 'cama*', 'acuest*',
+  // pt (shared with es or en: celular*, tablet*, tv, video*, console*, internet, online, dorm*, cama*)
+  'tela*', 'telefone*', 'televisão', 'televisor*', 'tevê', 'computador*', 'videogame*', 'aplicativo*', 'durm*', 'sono', 'deit*',
   // ar
   'شاش', 'هاتف', 'جوال', 'تلفاز', 'تلفزيون', 'لوحي', 'حاسوب', 'كمبيوتر', 'فيديو', 'نوم', 'تنام', 'ينام', 'سرير',
   // fa
@@ -488,10 +494,12 @@ const isDateLike = (raw) => ISO_DATE_RE.test(raw) || YEAR_RANGE_RE.test(raw) || 
 const NUMBER_RE = /(?<!\d)\+?\d+(?:[\s.\-/()‐-―−]{1,2}\d+)*(?!\d)/g;
 const CHILD_NUMBER_RE = /(?<!\d)\+?\d+(?:[\s.,\-/()‐-―−]{1,3}\d+)*(?!\d)/g;
 /** Words that link a call word to its number: le, au, the, ال, به… */
-const CALL_LINKS = alternation(['le', 'la', 'au', 'el', 'al', 'the', 'to', 'on', 'number', 'numéro', 'número', 'ال', 'به', 'با', 'ب', 'بال', 'على', 'رقم', 'الرقم', 'بالرقم', 'شماره']);
-const CALL_VERBS = `appel\\p{L}*|compos\\p{L}*|telephon\\p{L}*|call\\p{L}*|dial\\p{L}*|phone|llam\\p{L}*|marca|marque|marcar|${foldLetters('اتصل')}\\p{L}*|${alternation(['تماس', 'زنگ'])}`;
-/** A call word just before the number: "appelez le", "call", "llama al", "اتصل بالرقم", "تماس با". */
-const CALL_BEFORE_RE = new RegExp(`(?<!\\p{L})(?:${CALL_VERBS})(?:[\\s:]*(?:${CALL_LINKS}))*[\\s:]*$`, 'u');
+const CALL_LINKS = alternation(['le', 'la', 'au', 'el', 'al', 'the', 'to', 'on', 'number', 'numéro', 'número', 'ao', 'ال', 'به', 'با', 'ب', 'بال', 'على', 'رقم', 'الرقم', 'بالرقم', 'شماره']);
+const CALL_VERBS = `appel\\p{L}*|compos\\p{L}*|telephon\\p{L}*|call\\p{L}*|dial\\p{L}*|phone|llam\\p{L}*|marca|marque|marcar|ligu\\p{L}*|ligar|ligou|ligando|telefon\\p{L}*|disqu\\p{L}*|disca\\p{L}*|${foldLetters('اتصل')}\\p{L}*|${alternation(['تماس', 'زنگ'])}`;
+/** Portuguese words that link a call word to its number ("ligue para o 188"); too common to count as a link on their own. */
+const CALL_ONLY_LINKS = alternation(['o', 'para', 'pelo']);
+/** A call word just before the number: "appelez le", "call", "llama al", "ligue para o", "اتصل بالرقم", "تماس با". */
+const CALL_BEFORE_RE = new RegExp(`(?<!\\p{L})(?:${CALL_VERBS})(?:[\\s:]*(?:${CALL_LINKS}|${CALL_ONLY_LINKS}))*[\\s:]*$`, 'u');
 /** In child text: a call word, then at most two words, then the number ("Appelle vite le 15", "زنگ بزن به ۱۱۵"). */
 const CALL_NEAR_RE = new RegExp(`(?<!\\p{L})(?:${CALL_VERBS})(?:[\\s:,]+[\\p{L}\\p{M}'’]+){0,2}[\\s:]*$`, 'u');
 /** A link word just before the number ("le 119", "au 3018"): a help number there is never a count. */
@@ -566,6 +574,7 @@ const SUFFIXES = {
   fr: ['s', 'x', 'e', 'es'],
   en: ['s', 'es', 'd', 'ed', 'ing', 'er', 'ers'],
   es: ['s', 'es'],
+  pt: ['s', 'es'],
   ar: ['ات', 'ين', 'ون', 'ان', 'ة', 'ه', 'ها', 'هم', 'ي'].map(fold),
   fa: ['ها', 'های', 'هایی', 'ی', 'ان', 'ای'].map(fold),
 };
@@ -590,7 +599,7 @@ function sameWord(word, entry, locale, { first, last, star }) {
     if (b === entry) return true;
     if (!last) return false;
     if ((SUFFIXES[/** @type {keyof typeof SUFFIXES} */ (locale)] ?? []).some((s) => b === entry + s)) return true;
-    if (locale === 'es' && /[oa]$/.test(entry)) return ['o', 'os', 'a', 'as'].some((s) => b === entry.slice(0, -1) + s);
+    if ((locale === 'es' || locale === 'pt') && /[oa]$/.test(entry)) return ['o', 'os', 'a', 'as'].some((s) => b === entry.slice(0, -1) + s);
     return false;
   });
 }
