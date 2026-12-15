@@ -2,11 +2,11 @@
 translationKey: terms
 title: "شروط الاستخدام"
 description: "القواعد البسيطة لاستخدام CuroSee: الحساب والحد الأدنى للعمر، وميزات الذكاء الاصطناعي، والأوراق المعدّة للطباعة، وما نستطيع وما لا نستطيع أن نعد به، وحقوقكم."
-updated: "2026-12-10"
+updated: "2026-12-15"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "00d546f06519de80"
+  sourceHash: "c8d97553f228d42b"
 draft: true
 draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)"
 ---
@@ -61,6 +61,8 @@ draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACE
 النصوص والرسوم والدورات والأوراق المعدّة للطباعة ملك لنا أو لمن يمنحنا ترخيص استخدامها.
 
 يمكنكم قراءتها وطباعتها ومشاركتها مجانًا، لعائلتكم أو لصفّكم الدراسي، بشرط إبقاء اسم CuroSee عليها. لا يجوز لكم بيعها أو نسبتها إلى أنفسكم.
+
+بالنسبة إلى المواد التي تحمل علامة «ترخيص CuroSee للفصل الدراسي»، يتمتع المعلمون والعاملون في المدارس أيضًا بالحقوق الواردة في [ترخيص CuroSee للفصل الدراسي](/pages/classroom-licence).
 
 ما تكتبونه في الأدوات يبقى ملكًا لكم. وتسمحون لنا بحفظه ومعالجته فقط لتقديم الخدمة.
 

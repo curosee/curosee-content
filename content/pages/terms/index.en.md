@@ -2,7 +2,7 @@
 translationKey: terms
 title: Terms of use
 description: The simple rules for using CuroSee, including accounts and minimum age, AI features, printables, what we can and cannot promise, and your rights.
-updated: "2026-12-10"
+updated: "2026-12-15"
 sourceLocale: en
 translation:
   status: source
@@ -60,6 +60,8 @@ Some features use artificial intelligence from OpenAI and Google.
 The texts, illustrations, courses and printables belong to us or to the people who license them to us.
 
 You may read, print and share them for free, for your family or your classroom, as long as you keep the CuroSee name on them. You may not sell them or present them as your own.
+
+For items marked "CuroSee classroom licence", teachers and school staff also have the rights in the [CuroSee classroom licence](/pages/classroom-licence).
 
 What you type into the tools stays yours. You let us store and process it only to provide the service.
 

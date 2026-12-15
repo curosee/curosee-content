@@ -2,11 +2,11 @@
 translationKey: terms
 title: "Términos de uso"
 description: "Las reglas sencillas para usar CuroSee: cuenta y edad mínima, funciones de IA, imprimibles, qué podemos prometer y qué no, y cuáles son tus derechos."
-updated: "2026-12-10"
+updated: "2026-12-15"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "00d546f06519de80"
+  sourceHash: "c8d97553f228d42b"
 draft: true
 draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)"
 ---
@@ -61,6 +61,8 @@ Algunas funciones usan inteligencia artificial de OpenAI y Google.
 Los textos, ilustraciones, cursos e imprimibles son nuestros o de quienes nos permiten usarlos.
 
 Puedes leerlos, imprimirlos y compartirlos gratis con tu familia o en clase, siempre que mantengas el nombre de CuroSee. No puedes venderlos ni presentarlos como tuyos.
+
+Para los materiales marcados «Licencia CuroSee para el aula», los docentes y el personal de las escuelas tienen además los derechos de la [Licencia CuroSee para el aula](/pages/classroom-licence).
 
 Lo que escribes en las herramientas sigue siendo tuyo. Nos permites guardarlo y tratarlo solo para prestar el servicio.
 
