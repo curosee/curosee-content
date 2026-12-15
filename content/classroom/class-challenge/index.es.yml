@@ -1,0 +1,267 @@
+translationKey: class-challenge
+kind: challenge
+order: 7
+status: pilot
+draft: false
+minutes: 45
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "88875110d38e7c6f"
+icon: glyph-board-game
+title: "Diez días para probar otras cosas"
+bigIdea: "En nuestro tiempo libre podemos probar cosas distintas de las pantallas, y luego quedarnos con lo que nos gusta."
+skill: "Preparo mi lista de ideas, las pruebo durante diez días de clase y elijo con cuál me quedo."
+description: "Reto para clases de 6 a 12 años: sesión de 45 minutos para prepararlo, una rutina cada mañana durante diez días de clase y, al final, con qué nos quedamos."
+claims:
+  - goal-and-tracking
+  - no-daily-number
+  - move-60
+  - family-rules-together
+programme:
+  - place: "Estados Unidos · Grados 1 a 5 · National Health Education Standards (2024)"
+    text: "Apoya el estándar 6, fijar metas (indicadores 6.2.2, 6.2.5, 6.2.6, 6.5.1, 6.5.5, 6.5.6: elegir una meta de salud, actuar, seguir el progreso, valorar el resultado), y el estándar 7, prácticas que favorecen la salud (7.2.1, 7.5.2)."
+    url: "https://education.vermont.gov/sites/aoe/files/documents/2024_National_Health_Education_Standards_Educator_Kit.pdf"
+  - place: "Estados Unidos · Grado 3 · Common Core ELA, Speaking and Listening"
+    text: "Apoya SL.3.1, en su texto original: “Engage effectively in a range of collaborative discussions (one-on-one, in groups, and teacher-led) with diverse partners on grade 3 topics and texts…”"
+    url: "https://www.thecorestandards.org/ELA-Literacy/SL/3/"
+  - place: "Estados Unidos · Marco de CASEL · Autogestión (self-management)"
+    text: "Desarrolla la autogestión, que CASEL describe con ejemplos como “Setting personal and collective goals” (fijar metas personales y colectivas)."
+    url: "https://casel.org/fundamentals-of-sel/what-is-the-casel-framework/"
+teacher:
+  goal: "La clase prepara su tiempo libre; cada quien prueba dos o tres ideas durante diez días de clase y luego se queda con la que le gusta."
+  materials:
+    - "Una ficha por estudiante: la de 6 a 8 años o la de 9 a 12, según su lectura"
+    - "Ficha para la familia, una por estudiante, con las fechas del reto; nada vuelve"
+    - "La carpeta que va y viene de casa cada día, para guardar las dos fichas"
+    - "Caja opaca con agujero para la mano y vaso de plástico pegado al fondo; pompones"
+    - "El póster, el registro de la clase de diez días y una hoja grande para la lista"
+    - "No hace falta proyector; tu agenda, para la cuenta de cuatro semanas después"
+  parts:
+    - title: "Antes: la sesión de inicio"
+      steps:
+        - minutes: 6
+          title: "Nuestro tiempo libre"
+          board: "Tiempo libre: mañana, tras la escuela, noche, fin de semana"
+          do: "Toda la clase. Anota bajo cada momento, sin juzgar, pantallas incluidas."
+          ask:
+            - "¿Qué hace alguien de esta edad en esos momentos?"
+          listenFor:
+            - "La tele, videojuegos, aburrirse, jugar al aire libre, leer."
+        - minutes: 12
+          title: "Nuestra lista de ideas"
+          read:
+            - move-60
+          board: "A solas · Con otras personas · Bajo techo · Al aire libre · Nada que comprar"
+          do: "En parejas, una idea por palabra de la pizarra, con lo que ya hay. Puesta en común: palabra y dibujo en la pizarra; tras la sesión, a la hoja grande. Lee la frase."
+          ask:
+            - "¿Cuáles hacen mover el cuerpo?"
+          listenFor:
+            - "Fútbol, bici, bailar, esconderse; dibujar, no."
+        - minutes: 2
+          title: "Pausa activa: representamos nuestras ideas"
+          do: "De pie: representamos en silencio tres ideas de la lista. Cada quien se mueve como puede. Nos sentamos susurrando."
+          move: true
+        - minutes: 10
+          title: "Elijo mis ideas"
+          do: "Reparte fichas. Cada quien elige dos o tres ideas que pueda hacer sin ayuda esta noche, esté donde esté, sin decirlas en voz alta. 6-8: marcar; una idea propia, si quiere, te la dicta bajito. 9-12: marcar, escribir, pregunta “moverse”."
+          ask:
+            - "¿Qué hace fácil una idea para esta noche?"
+          listenFor:
+            - "Tengo lo necesario, es corto, sin ayuda."
+          keep: true
+        - minutes: 8
+          title: "La opción de la familia"
+          read:
+            - no-daily-number
+          do: "Ficha para la familia: la familia marca una opción, o ninguna; nada vuelve. Lee la frase. Di: “El reto de cada quien es su lista, elija lo que elija su familia. Un aparato que alguien necesita para hablar, oír, ver, aprender o cuidarse puede quedarse, como el trabajo escolar.”"
+          ask:
+            - "¿Por qué no hay el mismo número para todos?"
+          listenFor:
+            - "Las familias son distintas, y nuestros días también."
+        - minutes: 7
+          title: "La caja de la mañana"
+          do: "Lee el póster. Muestra la caja y su vaso: cada mañana, en la puerta, cada quien recibe un pompón y lo suelta en la caja, con la mano cerrada: al vaso si “ayer hice algo de mi lista”; si no, junto al vaso. Di: “Nadie ve quién; junto al vaso también está bien.” Fichas a la carpeta."
+          ask:
+            - "¿Qué nos ayudará a acordarnos esta noche?"
+          keep: true
+    - title: "Cada mañana: la rutina de cinco minutos"
+      steps:
+        - minutes: 1
+          title: "La caja en la puerta"
+          do: "En la puerta, un pompón a cada quien; lo suelta en la caja, mano cerrada: al vaso si “ayer hice algo de mi lista”; si no, junto al vaso. Alguien cuenta el vaso contigo; anota el total y vacía la caja. Ni nombres, ni recompensas, ni número que alcanzar; nunca preguntes quién. Al llegar, quien quiera colorea su casilla."
+          keep: true
+        - minutes: 2
+          title: "La idea del día"
+          do: "Cada día, otra persona voluntaria presenta una idea para esta noche; se agrega a la hoja grande y entra en la lista de cada quien. Si nadie se ofrece, propón tú una."
+          ask:
+            - "¿Cómo hacerla a solas? ¿Y entre varios?"
+            - "Día 5, en lugar de la idea del día, ante los totales y sin buscar quién: ¿qué nos ayuda a acordarnos?"
+          listenFor:
+            - "Una cabaña: a solas, con una silla; entre varios, con sábanas."
+        - minutes: 2
+          title: "Pausa activa: el gesto del día"
+          do: "De pie. Quien presentó la idea del día (día 5: tú) la representa con un gesto; la clase lo repite cinco veces y luego nos estiramos. Cada quien se mueve como puede."
+          move: true
+    - title: "Después: con qué nos quedamos"
+      steps:
+        - minutes: 5
+          title: "Nuestros totales"
+          do: "Tras el día 10 (o el 7, para un reto más corto), muestra el registro de la clase. Miramos juntos los totales, sin buscar quién ni comparar con otras clases. Recuerda que cada quien participó con su lista."
+          ask:
+            - "¿Qué notamos en nuestros totales?"
+            - "¿Qué ayudó a la clase a acordarse?"
+          listenFor:
+            - "Menos al volver del fin de semana; sube y baja."
+            - "La caja, la idea del día, la ficha en la carpeta."
+        - minutes: 10
+          title: "La idea con la que me quedo"
+          do: "Abrimos las carpetas. En su ficha, cada quien elige con qué idea quedarse, una que pueda hacer sin ayuda: 6-8, un dibujo; 9-12, la idea y una razón. Sin decirla en voz alta; quien quiera la enseña al de al lado."
+          ask:
+            - "¿Qué hace que queramos quedarnos con una idea?"
+          listenFor:
+            - "Fue divertido, es fácil, la hice con mi hermana."
+          keep: true
+        - minutes: 2
+          title: "Pausa activa: las estatuas"
+          do: "De pie: representamos tres ideas de la lista y, a la señal, ¡estatuas! Cada quien se mueve como puede."
+          move: true
+        - minutes: 8
+          title: "La frase de la clase"
+          board: "Nuestra clase se queda con:"
+          do: "En parejas, una frase sin nombres sobre con qué se queda la clase: oral (6-8), en una pizarra pequeña (9-12). Puesta en común; la clase elige una para el póster."
+          ask:
+            - "¿Con qué queremos quedarnos como clase?"
+          listenFor:
+            - "La idea del día tras el fin de semana, leer después de comer, la lista en la pared."
+        - minutes: 5
+          title: "Cuatro semanas después"
+          do: "Anota la fecha, cuatro semanas de clase más tarde, en tu agenda y en el póster. Esa mañana, la misma caja: un pompón a cada quien, al vaso si “ayer hice la idea con la que me quedé”; si no, junto al vaso. Escribe el total bajo el último día del registro; luego, haz la pregunta."
+          ask:
+            - "¿Qué ayuda a que una idea dure?"
+          listenFor:
+            - "Acordarse, hacerla a la misma hora, hacerla con alguien."
+  levels:
+    a: "De 6 a 8 años: todo en voz alta; en la pizarra, palabra y dibujo por idea. Quien no escribe te lo dicta bajito. A los 6 años: inicio en dos partes, corta antes de la pausa; guarda tú las fichas; da un pompón a cada quien en la puerta."
+    b: "De 9 a 12 años: ideas escritas, pregunta “moverse”, razón de la idea elegida. Varios niveles: mismos pasos, ficha según su lectura, parejas mezcladas; alguien mayor lee las consignas a alguien menor. Quien termine agrega ideas a la lista."
+  watchFor:
+    - "¿Alguien cuenta la opción de su familia, sus horas o reglas? Gracias, sin comentarios. ¿Albergue, dos casas, solo tras la escuela? No preguntes; su lista basta."
+    - "Para algunos, la pantalla es el momento tranquilo: el reto suma ideas, no quita pantallas. Pompón junto al vaso: también participa; nadie tiene que mentir."
+    - "Tras un día sin clase, “ayer” es el día anterior, aunque no hubo clase; nada se recupera. ¿Alguien llega tras la cuenta? Ese día, sin pompón y sin decir nada."
+    - "¿Miedo a alguien o a estar sin adultos, algo visto? Corta con tacto, agradece. ¿Muy pocos años y a menudo solo o cuidando niños? Lejos del grupo, el recuadro."
+  why:
+    - text: "Un metaanálisis de 204 estudios (0 a 18 años, 2021) halla un efecto algo mayor con el grupo “objetivos, retroalimentación y planificación” (0.145, frente a 0.001 sin él). Los efectos son pequeños; corregido el sesgo de publicación, el efecto global queda cerca de cero. Por eso el reto no promete menos pantalla."
+      claim: goal-and-tracking
+    - text: "Este kit no se apoya en ninguna medida de lo que queda tras un reto tan corto: por eso la tercera parte hace elegir con qué quedarse y vuelve a mirar un mes después. No se promete nada sobre lo que viene luego."
+    - text: "Ni la OMS (2020) ni la AAP (2026) dan un número de horas de pantalla al día a esta edad; para la comisión francesa (2024), todo umbral sería arbitrario. Canadá, Australia y la Asociación Española de Pediatría sí dan una cifra. De ahí tres opciones de familia, ninguna mejor que otra, y ninguna cuenta de horas en clase."
+      claim: no-daily-number
+    - text: "La comisión francesa (2024) apoya el diálogo en familia para fijar juntos las reglas de uso, y la AAP (2026) aconseja escuchar a los niños: consejo de expertos, no el resultado de un ensayo. Un niño nunca es responsable de las reglas de su familia; participa con su lista, elija lo que elija su casa."
+      claim: family-rules-together
+    - text: "OMS 2020, de 5 a 17 años: un promedio de al menos 60 minutos al día de actividad moderada a intensa (recomendación fuerte, certeza moderada). Muchas ideas de la lista hacen mover el cuerpo. No es una meta del reto ni algo que se mida."
+      claim: move-60
+pupil:
+  a:
+    title: "Mis ideas para probar"
+    blocks:
+      - id: mes-idees
+        type: choose
+        prompt: "Marca dos o tres ideas."
+        options:
+          - label: "Leer"
+            icon: glyph-book
+          - label: "Dibujar"
+            icon: glyph-paint
+          - label: "Cantar"
+            icon: glyph-music
+          - label: "Inventar un cuento"
+            icon: glyph-talk
+          - label: "Inventar un juego"
+            icon: glyph-board-game
+          - label: "Moverme, bailar"
+            icon: glyph-walk
+        many: true
+      - id: mon-idee
+        type: goal
+        prompt: "Mi propia idea"
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Cada mañana de clase, pienso en ayer. ¿Hice algo de mi lista? Coloreo la casilla."
+      - id: je-garde
+        type: draw
+        prompt: "Al final, ¿con qué idea te quedas? Dibújala."
+        size: m
+  b:
+    title: "Mis ideas para probar"
+    blocks:
+      - id: mes-idees
+        type: choose
+        prompt: "Marca dos o tres ideas para probar en tu tiempo libre."
+        options:
+          - label: "Leer un libro o un cómic"
+            icon: glyph-book
+          - label: "Dibujar o colorear"
+            icon: glyph-paint
+          - label: "Inventar un cuento o una adivinanza"
+            icon: glyph-talk
+          - label: "Cantar, inventar una canción"
+            icon: glyph-music
+          - label: "Inventar un juego"
+            icon: glyph-board-game
+          - label: "Moverse: bailar, estirarse, hacer mímica"
+            icon: glyph-walk
+        many: true
+      - id: mes-idees-a-moi
+        type: write
+        prompt: "Escribe una o dos ideas tuyas, de la lista de la clase o inventadas."
+        lines: 2
+      - id: fait-bouger
+        type: fact
+        claim: move-60
+      - id: bouger
+        type: write
+        prompt: "¿Cuál de tus ideas te hace mover el cuerpo, a tu manera? Si ninguna, ¿cuál podrías agregar?"
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Cada mañana de clase, colorea la casilla si el día anterior hiciste algo de tu lista. Probarlo cuenta."
+      - id: je-garde
+        type: write
+        prompt: "Al final del reto: ¿con qué idea de tu lista quieres quedarte? Explica por qué en una frase."
+        lines: 2
+poster:
+  headline: "Diez días para probar otras cosas"
+  lines:
+    - "En nuestro tiempo libre, cada quien prueba las ideas de su lista."
+    - "Cada mañana, un solo total para toda la clase, sin nombres."
+    - "Nuestra clase se queda con:"
+  writeIn: 3
+tracker:
+  title: "Nuestras ideas, día a día"
+  unit: "pompones"
+  how: "Cada mañana de clase, un pompón a cada quien en la caja: al vaso si ayer hizo algo de su lista; si no, junto al vaso. Cuenta el vaso y vacía la caja."
+  days: 10
+family:
+  title: "Diez días para probar otras cosas, cada familia a su manera"
+  message: "Cada estudiante eligió ideas para su tiempo libre y las probará diez días de clase. Es una invitación: se puede marcar una opción, o ninguna, sin devolver nada. El trabajo escolar y un aparato que la niña o el niño necesita quedan fuera."
+  together:
+    title: "La primera noche, la niña o el niño guía"
+    steps:
+      - "La niña o el niño muestra su lista, guardada en esta carpeta, y las dos o tres ideas que eligió."
+      - "Cuando se pueda, buscar juntos en qué momento puede hacerse cada idea en casa, con lo que ya hay."
+      - "Los días siguientes, la niña o el niño puede contar una idea que probó. Probarlo cuenta, aunque sea un poco, se haya marcado una opción o no."
+  choices:
+    - "Sin pantallas para divertirse durante todo el reto."
+    - "Nuestra propia regla, elegida en familia."
+    - "Un poco menos de pantallas para divertirse que de costumbre."
+show:
+  - title: "Diez días para probar otras cosas"
+    text: "En nuestro tiempo libre, probamos cosas distintas de las pantallas y luego nos quedamos con lo que nos gusta."
+  - title: "Nuestra lista de ideas"
+    text: "A solas, con otras personas, bajo techo, al aire libre, sin comprar nada: ¿qué ideas tenemos para nuestro tiempo libre?"
+    claim: move-60
+  - title: "La caja de la mañana"
+    text: "Cada mañana de clase, cada quien recibe un pompón y lo suelta en la caja, con la mano cerrada: en el vaso si ayer hizo algo de su lista, junto al vaso si no."
+  - title: "Con qué nos quedamos"
+    text: "Cada quien se queda con una idea de su lista. La clase escribe su frase en el póster."

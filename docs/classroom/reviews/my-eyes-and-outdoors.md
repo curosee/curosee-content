@@ -69,12 +69,16 @@ Two rounds on the French file, two on the English. All were fixed.
 
 - Spanish, Arabic and Persian, each from the French: a translator, then a language check and a safety check by other
   agents, one round that applied the checkers' findings together with the second correction of the French, and a
-  confirmation by both checkers on the final file. The Spanish safety check found one blocker: the line to watch for had lost a trigger. Fixed with the checker's wording and confirmed. The lines to watch for now name heat and a recess kept indoors, shade first. Language and safety: yes on each final file; where a
-  line was reworded afterwards so that the series says one thing one way (the child afraid of being left without an
-  adult), both checkers of that file confirmed the reworded line. No source check was run on these three files: they
-  print the claim statements of their language from classroom.yml, and their programme lines are none (Arabic,
-  Persian) or United States lines of the English kit, whose sources were checked there (Spanish). What a person in
-  each country must check, starting with the safeguarding box, is in `docs/classroom/person-checks.md`.
+  confirmation by both checkers on the final file. The Spanish safety check found one blocker: the line to watch for had
+  lost a trigger. Fixed with the checker's wording and confirmed. The lines to watch for now name heat and a recess kept
+  indoors, shade first. Language and safety: yes on each final file; where a line was reworded afterwards so that the
+  series says one thing one way (the child afraid of being left without an adult), both checkers of that file confirmed
+  the reworded line. No source check was run on these three files: they print the claim statements of their language
+  from classroom.yml, and their programme lines are none (Arabic, Persian) or United States lines of the English kit,
+  whose sources were checked there (Spanish). Later the Arabic pupil sheet b lost "even when it is hot", which a child
+  alone could read as "go out in the heat anyway"; it now says "in the shade when it is very hot", the safety checker's
+  wording, confirmed by both Arabic checkers. What a person in each country must check, starting with the safeguarding
+  box, is in `docs/classroom/person-checks.md`.
 
 ## Open points
 
@@ -98,9 +102,9 @@ Two rounds on the French file, two on the English. All were fixed.
 | Translator es |         | 843b75d59c67bf3c | agent (translator)                                              | 2026-12-14 |
 | Language es   | pass    | 843b75d59c67bf3c | agent (language checker, a different model from the translator) | 2026-12-14 |
 | Safety es     | pass    | 843b75d59c67bf3c | agent (safety checker, Spanish file)                            | 2026-12-14 |
-| Translator ar |         | 6408c22b5267f786 | agent (translator)                                              | 2026-12-14 |
-| Language ar   | pass    | 6408c22b5267f786 | agent (language checker, a different model from the translator) | 2026-12-14 |
-| Safety ar     | pass    | 6408c22b5267f786 | agent (safety checker, Arabic file)                             | 2026-12-14 |
+| Translator ar |         | ae67e5c478dbf83d | agent (translator)                                              | 2026-12-14 |
+| Language ar   | pass    | ae67e5c478dbf83d | agent (language checker, a different model from the translator) | 2026-12-14 |
+| Safety ar     | pass    | ae67e5c478dbf83d | agent (safety checker, Arabic file)                             | 2026-12-14 |
 | Translator fa |         | 8149dc35a9544f7f | agent (translator)                                              | 2026-12-14 |
 | Language fa   | pass    | 8149dc35a9544f7f | agent (language checker, a different model from the translator) | 2026-12-14 |
 | Safety fa     | pass    | 8149dc35a9544f7f | agent (safety checker, Persian file)                            | 2026-12-14 |
