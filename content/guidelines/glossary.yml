@@ -1,7 +1,7 @@
 # CuroSee termbase: one approved translation per concept, shared by articles, pages, courses,
 # printables and the app UI (curosee/curosee.com messages/*.json, see its ui-copy skill).
 #
-# Status: AI-drafted (TASK-017). fr/es/ar/fa terms need a native reviewer. When a reviewer changes a
+# Status: AI-drafted (TASK-017). fr/es/ar/fa/pt terms need a native reviewer. When a reviewer changes a
 # term, update it here first, then fix the content in a separate PR.
 #
 # Use: translate the concept with the term below, every time. Do not alternate synonyms for
@@ -36,18 +36,21 @@ organizations:
     es: Organización Mundial de la Salud (OMS)
     ar: منظمة الصحة العالمية
     fa: سازمان جهانی بهداشت
+    pt: Organização Mundial da Saúde (OMS)
   AAP:
     en: American Academy of Pediatrics (AAP)
     fr: Académie américaine de pédiatrie (AAP)
     es: Academia Estadounidense de Pediatría (AAP)
     ar: الأكاديمية الأمريكية لطب الأطفال (AAP)
     fa: آکادمی اطفال آمریکا (AAP)
+    pt: Academia Americana de Pediatria (AAP)
   FR-commission:
     en: French expert commission on screens (2024)
     fr: commission d'experts sur l'exposition des jeunes aux écrans (2024)
     es: comisión de expertos francesa sobre las pantallas (2024)
     ar: لجنة الخبراء الفرنسية المعنية بالشاشات (2024)
     fa: کمیسیون کارشناسان فرانسه دربارهٔ صفحه‌نمایش‌ها (۲۰۲۴)
+    pt: comissão francesa de especialistas sobre telas (2024)
 
 terms:
   screen-time:
@@ -56,6 +59,7 @@ terms:
     es: tiempo de pantalla
     ar: وقت الشاشة
     fa: زمان صفحه‌نمایش
+    pt: tempo de tela
     note: The app UI currently says "زمان صفحه" in fa; align it when the UI copy is next edited.
   recreational-screen-time:
     en: recreational screen time
@@ -63,31 +67,36 @@ terms:
     es: pantallas de ocio
     ar: الشاشات الترفيهية
     fa: زمان تفریحی پای صفحه‌نمایش
+    pt: tempo de tela para lazer
   co-viewing:
     en: watching together (co-viewing)
     fr: regarder ensemble
     es: ver juntos
     ar: المشاهدة معًا
     fa: تماشای مشترک
+    pt: assistir junto
   family-media-plan:
     en: family media plan
     fr: plan médias familial
     es: plan familiar de medios
     ar: خطة الإعلام العائلية
     fa: برنامهٔ رسانه‌ای خانواده
+    pt: plano familiar de mídia
   screen-free-zone:
     en: screen-free zone
     fr: zone sans écran
     es: zona sin pantallas
     ar: منطقة خالية من الشاشات
     fa: محدودهٔ بدون صفحه‌نمایش
+    pt: zona sem telas
   problematic-screen-use:
     en: problematic screen use
     fr: usage problématique des écrans
     es: uso problemático de las pantallas
     ar: الاستخدام الإشكالي للشاشات
     fa: استفادهٔ مشکل‌ساز از صفحه‌نمایش
-    avoid: [screen addiction, addiction aux écrans, adicción a las pantallas, إدمان الشاشات, اعتیاد به صفحه‌نمایش]
+    pt: uso problemático de telas
+    avoid: [screen addiction, addiction aux écrans, adicción a las pantallas, إدمان الشاشات, اعتیاد به صفحه‌نمایش, vício em telas, viciado em telas, dependência de telas]
     note: '"Addiction" only when quoting a source. The clinical term is gaming disorder (below).'
   gaming-disorder:
     en: gaming disorder (ICD-11)
@@ -95,6 +104,7 @@ terms:
     es: trastorno por videojuegos (CIE-11)
     ar: اضطراب الألعاب (ICD-11)
     fa: اختلال بازی (ICD-11)
+    pt: transtorno do jogo eletrônico (CID-11)
     note: A clinical diagnosis made by a professional. Never suggest a reader or child "has" it.
   digital-wellbeing:
     en: digital wellbeing
@@ -102,54 +112,61 @@ terms:
     es: bienestar digital
     ar: الرفاه الرقمي
     fa: سلامت دیجیتال
+    pt: bem-estar digital
   offline-time:
     en: time offline
     fr: temps hors écran
     es: tiempo sin pantallas
     ar: وقت بلا شاشات
     fa: زمان آفلاین
+    pt: tempo sem telas
   wind-down-routine:
     en: wind-down routine
     fr: rituel du coucher
     es: rutina para relajarse antes de dormir
     ar: روتين الاسترخاء قبل النوم
     fa: روال آرام‌شدن پیش از خواب
+    pt: rotina para desacelerar antes de dormir
   parental-controls:
     en: parental controls
     fr: contrôle parental
     es: control parental
     ar: أدوات الرقابة الأبوية
     fa: کنترل والدین
+    pt: controle parental
   social-media:
     en: social media
     fr: réseaux sociaux
     es: redes sociales
     ar: وسائل التواصل الاجتماعي
     fa: شبکه‌های اجتماعی
+    pt: redes sociais
   printable:
     en: printable
     fr: fiche à imprimer
     es: imprimible
     ar: ورقة للطباعة
     fa: برگهٔ چاپی
+    pt: material para imprimir
   sticker-chart:
     en: sticker chart
     fr: tableau à gommettes
     es: tabla de pegatinas
     ar: جدول الملصقات
     fa: جدول برچسب
+    pt: quadro de adesivos
 
 # Reserved section headings. The app or tooling may detect them, so use exactly these strings
 # (sentence case) in the locale file. Course labels are rendered by the app from messages/*.json;
 # in course Markdown keep the English token (see the course-authoring skill).
 headings:
-  key-takeaways: { en: Key takeaways, fr: À retenir, es: Lo esencial, ar: أبرز النقاط, fa: نکته‌های کلیدی }
-  try-this: { en: Try this offline, fr: À essayer hors écran, es: Prueba esto sin pantallas, ar: جرّبوا هذا بعيدًا عن الشاشات, fa: این را آفلاین امتحان کنید }
-  when-to-get-help: { en: When to get help, fr: Quand demander de l'aide, es: Cuándo pedir ayuda, ar: متى تطلبون المساعدة, fa: چه زمانی کمک بگیریم }
-  sources: { en: Sources, fr: Sources, es: Fuentes, ar: المصادر, fa: منابع }
-  learning-goal: { en: Learning Goal, fr: Objectif, es: Objetivo, ar: هدف التعلّم, fa: هدف یادگیری }
-  key-takeaway: { en: Key Takeaway, fr: À retenir, es: Idea clave, ar: الفكرة الأساسية, fa: نکتهٔ کلیدی }
-  exercise: { en: Exercise, fr: Exercice, es: Ejercicio, ar: تمرين, fa: تمرین }
+  key-takeaways: { en: Key takeaways, fr: À retenir, es: Lo esencial, ar: أبرز النقاط, fa: نکته‌های کلیدی, pt: Pontos principais }
+  try-this: { en: Try this offline, fr: À essayer hors écran, es: Prueba esto sin pantallas, ar: جرّبوا هذا بعيدًا عن الشاشات, fa: این را آفلاین امتحان کنید, pt: Experimente longe das telas }
+  when-to-get-help: { en: When to get help, fr: Quand demander de l'aide, es: Cuándo pedir ayuda, ar: متى تطلبون المساعدة, fa: چه زمانی کمک بگیریم, pt: Quando buscar ajuda }
+  sources: { en: Sources, fr: Sources, es: Fuentes, ar: المصادر, fa: منابع, pt: Fontes }
+  learning-goal: { en: Learning Goal, fr: Objectif, es: Objetivo, ar: هدف التعلّم, fa: هدف یادگیری, pt: Objetivo }
+  key-takeaway: { en: Key Takeaway, fr: À retenir, es: Idea clave, ar: الفكرة الأساسية, fa: نکتهٔ کلیدی, pt: Ideia principal }
+  exercise: { en: Exercise, fr: Exercice, es: Ejercicio, ar: تمرين, fa: تمرین, pt: Exercício }
 
 # Wording we never use, in any locale (translate the idea, then check it is not here).
 avoid:

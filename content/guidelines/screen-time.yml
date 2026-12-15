@@ -17,7 +17,7 @@
 # - Present disagreements with `presentation` below. Do not pick a winner silently.
 #
 # Plain-language texts were drafted by an AI agent (TASK-017) from the quoted sources. `en` is the
-# source; all five locales need a human review before this file is marked `reviewed`. See
+# source; every locale needs a human review before this file is marked `reviewed`. See
 # `translation` at the end of this file.
 
 schemaVersion: 1
@@ -282,6 +282,7 @@ ageBands:
       es: "Los bebés aprenden de las personas, del juego y de la conversación, no de las pantallas. La OMS y los expertos franceses aconsejan nada de pantallas antes de los 2 años (antes de los 3 en Francia). Una videollamada ocasional con la familia está bien."
       ar: "يتعلّم الرُّضّع والأطفال الصغار من الناس واللعب والكلام، لا من الشاشات. تنصح منظمة الصحة العالمية والخبراء الفرنسيون بعدم استخدام الشاشات قبل سنّ الثانية (وقبل الثالثة في فرنسا). لا بأس بمكالمة فيديو عائلية من حين لآخر."
       fa: "نوزادان و کودکان نوپا از آدم‌ها، بازی و گفت‌وگو یاد می‌گیرند، نه از صفحه‌نمایش. سازمان جهانی بهداشت و کارشناسان فرانسوی توصیه می‌کنند پیش از ۲ سالگی صفحه‌نمایش نباشد (در فرانسه پیش از ۳ سالگی). یک تماس تصویری گاه‌به‌گاه با خانواده اشکالی ندارد."
+      pt: "Bebês e crianças pequenas aprendem com pessoas, brincadeiras e conversas, não com telas. A OMS e os especialistas franceses aconselham nenhum tempo de tela antes dos 2 anos (a França diz antes dos 3). Uma chamada de vídeo de vez em quando com a família não tem problema."
 
   - id: age-2
     ages: 2 years
@@ -294,6 +295,7 @@ ageBands:
       es: "La OMS recomienda como máximo 1 hora al día a los 2 años, y cuanto menos, mejor. Los expertos franceses aconsejan esperar hasta los 3. Si usas pantallas, que sea poco tiempo, con contenido tranquilo y de calidad, y mirando juntos."
       ar: "توصي منظمة الصحة العالمية بساعة واحدة يوميًا كحدّ أقصى في سنّ الثانية، والأقلّ أفضل. وينصح الخبراء الفرنسيون بالانتظار حتى الثالثة. إن استخدمتم الشاشة، فلتكن مدة قصيرة بمحتوى هادئ وجيّد، وشاهدوه معًا."
       fa: "سازمان جهانی بهداشت در ۲ سالگی حداکثر ۱ ساعت در روز را توصیه می‌کند و کمتر بهتر است. کارشناسان فرانسوی می‌گویند تا ۳ سالگی صبر کنید. اگر از صفحه‌نمایش استفاده می‌کنید، کوتاه باشد، محتوای آرام و باکیفیت انتخاب کنید و با هم تماشا کنید."
+      pt: "A OMS recomenda no máximo 1 hora por dia aos 2 anos, e quanto menos, melhor. Os especialistas franceses aconselham esperar até os 3. Se você usar telas, que seja por pouco tempo, com conteúdo calmo e de qualidade, e assistam juntos."
 
   - id: age-3-5
     ages: 3-5 years
@@ -306,6 +308,7 @@ ageBands:
       es: "La OMS recomienda como máximo 1 hora al día entre los 3 y los 4 años, y cuanto menos, mejor. Los expertos franceses van más allá y desaconsejan las pantallas antes de los 6, salvo un uso ocasional, de calidad y acompañado. El juego, los libros y el aire libre van primero."
       ar: "توصي منظمة الصحة العالمية بساعة واحدة يوميًا كحدّ أقصى بين 3 و4 سنوات، والأقلّ أفضل. ويذهب الخبراء الفرنسيون أبعد فينصحون بتجنّب الشاشات قبل السادسة، إلا لمشاهدة عرضية وجيّدة برفقة شخص بالغ. اللعب والكتب والوقت في الخارج أولًا."
       fa: "سازمان جهانی بهداشت برای ۳ تا ۴ سالگی حداکثر ۱ ساعت در روز را توصیه می‌کند و کمتر بهتر است. کارشناسان فرانسوی فراتر می‌روند و تا ۶ سالگی صفحه‌نمایش را توصیه نمی‌کنند، مگر گاهی، باکیفیت و همراه یک بزرگسال. بازی، کتاب و بیرون رفتن در اولویت است."
+      pt: "A OMS recomenda no máximo 1 hora por dia dos 3 aos 4 anos, e quanto menos, melhor. Os especialistas franceses vão além e desaconselham telas até os 6, exceto de vez em quando, com conteúdo de qualidade e na companhia de um adulto. Brincar, ler e passar tempo ao ar livre vêm primeiro."
 
   - id: age-6-10
     ages: 6-10 years
@@ -318,6 +321,7 @@ ageBands:
       es: "La OMS, la AAP y los expertos franceses no fijan una cantidad diaria a esta edad; algunos países sí, como Suecia (2024). La OMS pide limitar las pantallas de ocio. La AAP propone un plan familiar de medios, sin pantallas en el dormitorio ni en la mesa. Los expertos franceses aconsejan un uso moderado y supervisado, y nada de teléfono propio antes de los 11."
       ar: "لا تحدّد منظمة الصحة العالمية ولا الأكاديمية الأمريكية لطب الأطفال ولا الخبراء الفرنسيون مدة يومية لهذا العمر، لكنّ بعض الدول تحدّدها، مثل السويد (2024). تطلب منظمة الصحة العالمية الحدّ من الشاشات الترفيهية. وتقترح الأكاديمية الأمريكية خطة إعلامية عائلية وغرف نوم ووجبات بلا شاشات. وينصح الخبراء الفرنسيون باستخدام معتدل تحت الإشراف، وبلا هاتف شخصي قبل 11 سنة."
       fa: "سازمان جهانی بهداشت، آکادمی اطفال آمریکا و کارشناسان فرانسوی برای این سن مدت روزانه‌ای تعیین نکرده‌اند؛ اما برخی کشورها، مانند سوئد (۲۰۲۴)، تعیین کرده‌اند. سازمان جهانی بهداشت می‌خواهد زمان تفریحی پای صفحه‌نمایش محدود شود. آکادمی اطفال آمریکا برنامهٔ رسانه‌ای خانواده و اتاق خواب و وعده‌های غذایی بدون صفحه‌نمایش را پیشنهاد می‌کند. کارشناسان فرانسوی استفادهٔ معتدل و با نظارت و نداشتن گوشی شخصی پیش از ۱۱ سالگی را توصیه می‌کنند."
+      pt: "A OMS, a AAP e os especialistas franceses não definem um número diário para esta idade; alguns países definem, como a Suécia (2024). A OMS pede às famílias que limitem o tempo de tela para lazer. A AAP sugere um plano familiar de mídia e quartos e refeições sem telas. Os especialistas franceses aconselham um uso moderado e acompanhado, e nenhum celular próprio antes dos 11."
 
   - id: age-11-12
     ages: 11-12 years
@@ -330,6 +334,7 @@ ageBands:
       es: "La OMS, la AAP y los expertos franceses no fijan una cantidad diaria a esta edad; algunos países sí, como Suecia (2024). Los expertos franceses proponen que el primer teléfono, a los 11, no tenga conexión a internet. La AAP dice que no hay una edad única para el primer teléfono; fíjate en la madurez de tu hijo o hija y acuerden juntos las normas."
       ar: "لا تحدّد منظمة الصحة العالمية ولا الأكاديمية الأمريكية لطب الأطفال ولا الخبراء الفرنسيون مدة يومية لهذا العمر، لكنّ بعض الدول تحدّدها، مثل السويد (2024). يقترح الخبراء الفرنسيون أن يكون أول هاتف في سنّ 11 بلا اتصال بالإنترنت. وتقول الأكاديمية الأمريكية إنه لا يوجد عمر واحد مناسب لأول هاتف؛ انظروا إلى نضج طفلكم واتفقوا على القواعد معًا."
       fa: "سازمان جهانی بهداشت، آکادمی اطفال آمریکا و کارشناسان فرانسوی برای این سن مدت روزانه‌ای تعیین نکرده‌اند؛ اما برخی کشورها، مانند سوئد (۲۰۲۴)، تعیین کرده‌اند. کارشناسان فرانسوی پیشنهاد می‌کنند نخستین گوشی در ۱۱ سالگی به اینترنت وصل نشود. آکادمی اطفال آمریکا می‌گوید سن واحدی برای نخستین گوشی وجود ندارد؛ به پختگی فرزندتان نگاه کنید و قواعد را با هم توافق کنید."
+      pt: "A OMS, a AAP e os especialistas franceses não definem um número diário para esta idade; alguns países definem, como a Suécia (2024). Os especialistas franceses sugerem que o primeiro celular, aos 11, não se conecte à internet. A AAP diz que não existe uma idade única certa para o primeiro celular; observe a maturidade do seu filho e combinem as regras juntos."
 
   - id: age-13-14
     ages: 13-14 years
@@ -342,6 +347,7 @@ ageBands:
       es: "La OMS, la AAP y los expertos franceses tampoco fijan aquí una cantidad diaria; algunos países sí, como Suecia (2024). Los expertos franceses consideran posible un smartphone con internet desde los 13, pero sin redes sociales hasta los 15. La AAP se centra en el sueño, en los diseños que empujan a seguir deslizando y en hablar con frecuencia."
       ar: "لا تحدّد منظمة الصحة العالمية ولا الأكاديمية الأمريكية لطب الأطفال ولا الخبراء الفرنسيون مدة يومية هنا أيضًا، لكنّ بعض الدول تحدّدها، مثل السويد (2024). يرى الخبراء الفرنسيون أن الهاتف الذكي المتصل بالإنترنت ممكن من سنّ 13، ولكن بلا شبكات تواصل اجتماعي حتى 15. وتركّز الأكاديمية الأمريكية على النوم، وعلى حيل التصميم التي تُبقي المراهقين يتصفّحون، وعلى الحوار المنتظم."
       fa: "اینجا هم سازمان جهانی بهداشت، آکادمی اطفال آمریکا و کارشناسان فرانسوی مدت روزانه‌ای تعیین نکرده‌اند؛ اما برخی کشورها، مانند سوئد (۲۰۲۴)، تعیین کرده‌اند. کارشناسان فرانسوی می‌گویند گوشی هوشمند با اینترنت از ۱۳ سالگی ممکن است، اما بدون شبکه‌های اجتماعی تا ۱۵ سالگی. آکادمی اطفال آمریکا بر خواب، ترفندهای طراحی که نوجوانان را به پیمایش بی‌پایان وامی‌دارد و گفت‌وگوی منظم تأکید می‌کند."
+      pt: "A OMS, a AAP e os especialistas franceses também não definem um número diário aqui; alguns países definem, como a Suécia (2024). Os especialistas franceses dizem que um smartphone com internet é possível a partir dos 13, mas sem redes sociais até os 15. A AAP se concentra no sono, nos truques de design que mantêm os adolescentes rolando a tela e em conversas frequentes."
 
   - id: age-15-17
     ages: 15-17 years
@@ -354,6 +360,7 @@ ageBands:
       es: "Los adolescentes construyen sus propios hábitos. Los expertos franceses proponen las redes sociales a partir de los 15, idealmente en plataformas diseñadas sin mecanismos adictivos. Ayuda a tu hijo a proteger su sueño, a notar cómo le hacen sentir las apps y a planear tiempo sin conexión."
       ar: "يبني المراهقون عاداتهم بأنفسهم. يقترح الخبراء الفرنسيون شبكات التواصل الاجتماعي من سنّ 15، ويُفضَّل أن تكون منصّات مصمَّمة بلا آليات إدمانية. ساعدوا ابنكم المراهق على حماية نومه، وملاحظة شعوره مع التطبيقات، والتخطيط لوقت بلا شاشات."
       fa: "نوجوانان عادت‌های خودشان را می‌سازند. کارشناسان فرانسوی شبکه‌های اجتماعی را از ۱۵ سالگی پیشنهاد می‌کنند، ترجیحاً در پلتفرم‌هایی که بدون سازوکارهای اعتیادآور طراحی شده‌اند. به نوجوانتان کمک کنید از خوابش محافظت کند، ببیند برنامه‌ها چه حسی به او می‌دهند و برای زمان آفلاین برنامه بریزد."
+      pt: "Os adolescentes constroem os próprios hábitos. Os especialistas franceses sugerem redes sociais a partir dos 15, de preferência em plataformas criadas sem recursos feitos para prender o usuário. Ajude seu filho adolescente a proteger o sono, a perceber como os aplicativos o fazem se sentir e a planejar tempo sem telas."
 
 # What all three bodies support. Safe to state without naming each body, but cite at least one.
 commonGround:
@@ -411,3 +418,4 @@ translation:
   es: { status: machine, note: needs native review }
   ar: { status: machine, note: needs native review (Modern Standard Arabic) }
   fa: { status: machine, note: needs native review }
+  pt: { status: machine, note: needs native review (Brazilian Portuguese) }
