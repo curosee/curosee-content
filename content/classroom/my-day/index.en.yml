@@ -1,0 +1,217 @@
+translationKey: my-day
+kind: session
+order: 2
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "3003498c0f0b299f"
+icon: glyph-ball
+title: "My day"
+bigIdea: "In my day: sleep, school, moving, playing, other people, screens… and one thing without a screen that I choose."
+skill: "I add to my day one thing I like doing without a screen, and I try it for five days."
+description: "A 40-minute lesson for ages 6 to 12: an imaginary child’s day, where each thing fits in it, and one thing without a screen each child tries for five days."
+claims:
+  - sleep-need
+  - move-60
+  - no-daily-number
+  - family-rules-together
+  - goal-and-tracking
+programme:
+  - place: "United States · Grades 1–5 · National Health Education Standards (2024)"
+    text: "Supports Standard 6, goal-setting (indicators 6.2.2, 6.2.5, 6.5.1, 6.5.5: choose a health goal, act on it, track progress), and Standard 7, health-promoting practices (7.2.1, 7.5.2)."
+    url: "https://education.vermont.gov/sites/aoe/files/documents/2024_National_Health_Education_Standards_Educator_Kit.pdf"
+  - place: "United States · Grades 1–5 · National Health Education Standards (2024)"
+    text: "Supports Standard 1, functional health information (indicators 1.2.4, 1.5.2: describe behaviors that promote health). The standards leave the content to the teacher; here, sleep and being active."
+    url: "https://education.vermont.gov/sites/aoe/files/documents/2024_National_Health_Education_Standards_Educator_Kit.pdf"
+  - place: "United States · Grade 3 · Common Core ELA, Speaking and Listening"
+    text: "Supports SL.3.1: “Engage effectively in a range of collaborative discussions (one-on-one, in groups, and teacher-led) with diverse partners on grade 3 topics and texts…”"
+    url: "https://www.thecorestandards.org/ELA-Literacy/SL/3/"
+  - place: "United States · CASEL framework · Self-management"
+    text: "Builds self-management, which CASEL describes with examples such as “Setting personal and collective goals”."
+    url: "https://casel.org/fundamentals-of-sel/what-is-the-casel-framework/"
+teacher:
+  goal: "Each child sees where sleep, moving and screens fit in an imaginary child’s day, then chooses one thing to do without a screen for five days."
+  materials:
+    - "Student sheet, one each: ages 6 to 8 or 9 to 12, by reading level"
+    - "Family sheet, one each; its return slip is optional, never asked for"
+    - "Take-home folders, which go home and come back daily; a stapler"
+    - "Crayons; books from the class library to lend; blank paper"
+    - "A box no one can see into, hand hole, cup glued inside to its bottom; pompoms"
+    - "The class poster and the class tracker; no projector needed"
+  parts:
+    - steps:
+        - minutes: 6
+          title: "Pip’s day"
+          board: "Pip: school, dinner, sleep, recess, cartoon, breakfast, playing with a sister, walking to school"
+          do: "Pip is an imaginary child from another school. In pairs, put Pip’s moments in order, then make a timeline on the board, morning to night. We talk about Pip, not ourselves."
+          listenFor:
+            - "Breakfast, then walking to school."
+        - minutes: 8
+          title: "Sleeping and moving"
+          read:
+            - sleep-need
+            - move-60
+          do: "Hand out sheets. Read both sentences; never compare children’s hours. Sheets: ages 6–8 circle what moves the body; 9–12 write two sentences. On the timeline, color the night, draw arrows where Pip moves."
+          ask:
+            - "Which of Pip’s moments is the longest?"
+            - "When does Pip breathe faster?"
+          listenFor:
+            - "School! No, the night."
+            - "At recess, with a sister."
+        - minutes: 6
+          title: "And screens?"
+          read:
+            - no-daily-number
+          do: "Read, then say: “At home, each family decides about screens. Here, we don’t count hours. Everything has its place, screens too, without taking all the room. A device you need for talking, hearing, seeing, learning or health is not a screen in this lesson.” Pairs: add one thing without a screen to Pip’s timeline."
+          listenFor:
+            - "Biking, comics."
+            - "“So, as much as we want?” Repeat the line."
+        - minutes: 2
+          title: "Movement break"
+          do: "In silence, mime Pip: stretch, walk, throw a ball, pedal or move your arms. Mime sleeping curled up, then sit back down, whispering."
+          move: true
+        - minutes: 10
+          title: "I choose my thing"
+          do: "Ages 6–8 draw, 9–12 write what they enjoy without a screen, then pick one from the sheet to do alone today, or write their own, without saying it aloud. Doing it at recess counts. Help quietly."
+          ask:
+            - "What makes something easy to do?"
+          listenFor:
+            - "It’s short; I have what I need."
+          keep: true
+        - minutes: 8
+          title: "We share, we count"
+          do: "Volunteers show their sheet to a partner. Poster goal, no number: “Five days: everyone tries their thing without a screen.” Staple sheets for the folder. Each morning, a pompom each: into the box’s cup if they tried yesterday, beside it if not: never a failure. Count the cup. At arrival, anyone may color their square."
+          ask:
+            - "What will help you remember to try?"
+            - "Day 5, with the totals: what helped?"
+          keep: true
+  levels:
+    a: "Ages 6 to 8 (grades 1–2): read everything aloud; class timeline, in drawings. For the night, say “longer than a school day”. Non-writers whisper to you. Lend books or paper. Age 6: two 20-minute halves, split at step 4; you file the sheets."
+    b: "Ages 9 to 12 (grades 3–6): written sentences in steps 2 and 5. In step 1, have them explain the order. Mixed-grade class: same steps, sheet by reading level, mixed pairs. Lend a book or paper. Early finishers draw their thing on the back."
+  watchFor:
+    - "Two homes, one room: every choice works alone; recess counts. Too young to go home alone or look after a little one? Follow the safeguarding box."
+    - "Never have a child say their bedtime, screens, devices or home rules. If one does, or has no screen at all, thank them and make no comment."
+    - "A child talks about their own day? Gently go back to Pip. “I’m bored”, “Dad’s on his phone”: thank them and make no comment."
+    - "Fear of someone or being left unattended, a video seen, a worry at home: stop them gently, thank them, take them aside afterward, follow the safeguarding box."
+  why:
+    - text: "The 9 to 12 hours per 24 hours for ages 6 to 12 come from the American Academy of Sleep Medicine (2016), endorsed by the American Academy of Pediatrics (AAP). The National Sleep Foundation says 9 to 11 hours for ages 6 to 13. On Pip’s timeline, sleep is the longest part. For health, not a score: never compare children."
+      claim: sleep-need
+    - text: "WHO 2020, ages 5 to 17: an average of at least 60 minutes a day of moderate to vigorous activity across the week; “breathe faster” says it in a child’s words. Strong recommendation, moderate certainty. Look for it in Pip’s day, never in the children’s."
+      claim: move-60
+    - text: "WHO (2020) advises limiting recreational screen time, with no number, for lack of dose-response evidence; the AAP (2026) advises moving beyond simple time limits. Canada and Australia do give a number. So in this lesson we count no hours: we look at the place each thing has."
+      claim: no-daily-number
+    - text: "Expert advice, not a trial result: on video games, France’s 2024 screens commission backs parent-child dialogue to set the rules of use together, and the AAP (2026) says to listen to children. So the family sheet sets no rule and no schedule, and never makes the child responsible for one."
+      claim: family-rules-together
+    - text: "A review of 204 studies (ages 0 to 18): programs using goals, feedback and planning worked a little better (effect 0.145, against 0.001 without); corrected for publication bias, the overall effect falls close to zero. So we never promise less screen time: we try, we count together, we talk about it."
+      claim: goal-and-tracking
+pupil:
+  a:
+    title: "My day"
+    blocks:
+      - id: bouger
+        type: choose
+        prompt: "Circle what makes your body move."
+        options:
+          - label: "Walking"
+            icon: glyph-walk
+          - label: "Riding a bike"
+            icon: glyph-bike
+          - label: "Playing ball"
+            icon: glyph-ball
+          - label: "Reading"
+            icon: glyph-book
+          - label: "Doing a puzzle"
+            icon: glyph-puzzle
+        many: true
+      - id: j-aime
+        type: draw
+        prompt: "Draw what you like doing without a screen."
+        size: m
+      - id: objectif
+        type: goal
+        prompt: "My thing to do without a screen"
+        options:
+          - label: "I draw."
+            icon: glyph-paint
+          - label: "I read or look at a book."
+            icon: glyph-book
+          - label: "I play a game where I move."
+            icon: glyph-ball
+          - label: "I sing a song."
+            icon: glyph-music
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Each school morning: did I try yesterday? I color the square."
+  b:
+    title: "My day, my thing without a screen"
+    blocks:
+      - id: fait-bouger
+        type: fact
+        claim: move-60
+      - id: noa-bouge
+        type: write
+        prompt: "In Pip’s day, when does Pip move enough to breathe faster? Answer in two sentences."
+        lines: 3
+      - id: j-aime
+        type: write
+        prompt: "Write three things you like doing without a screen. For one of them, explain why."
+        lines: 4
+      - id: objectif
+        type: goal
+        prompt: "Choose one thing you can do without help, to add to your day for five days, or write your own."
+        options:
+          - label: "I read a few pages of a book."
+            icon: glyph-book
+          - label: "I draw or write a story."
+            icon: glyph-paint
+          - label: "I play a game where I move."
+            icon: glyph-ball
+          - label: "I learn a song."
+            icon: glyph-music
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Each school morning, color in the square if you tried the day before. Trying counts, even when it is hard."
+poster:
+  headline: "There’s room in our day!"
+  lines:
+    - "Sleeping, learning, moving, playing, being together… and screens too."
+    - "Each of us adds one thing we like doing without a screen, and tries it for five days."
+    - "Our class goal:"
+  writeIn: 3
+  claim: move-60
+tracker:
+  title: "Our things to do without a screen"
+  unit: "pompoms"
+  how: "Each school morning, at the door, one pompom each in the box: into the cup if they tried the day before, beside it if not. Count the cup. Trying counts."
+  days: 5
+family:
+  title: "One thing to do without a screen, chosen by your child"
+  message: "Today in class we talked about everything that has a place in a day. Your child picked one thing they like doing without a screen, to try for five days. It is not a rule for your home: it is something your child chose to try."
+  together:
+    title: "Together, with your child leading"
+    steps:
+      - "Your child shows you their sheet, in this folder, and tells you what they chose."
+      - "When you can, find a moment together to try it, and do it with your child if you would like to."
+      - "The next day, your child tells you how it went. Trying counts, even if it was not easy."
+  slip: "Optional slip: our child showed us their thing to do without a screen."
+show:
+  - title: "My day"
+    text: "A day has room for lots of things. Today, each of us chooses one thing to do without a screen."
+  - title: "Pip’s day"
+    text: "Put the moments of Pip’s day in order, from morning to night."
+  - title: "Sleeping and moving"
+    text: "On Pip’s timeline: which part is the longest? When does Pip move enough to breathe faster?"
+    claim: move-60
+  - title: "And screens?"
+    text: "What could Pip add to this day, with no screen? Where on the timeline?"
+    claim: no-daily-number
+  - title: "My thing without a screen"
+    text: "I choose one thing I like doing without a screen and try it for five days. Trying counts."
+  - title: "Our class count"
+    text: "Each school morning, everyone gets a pompom and drops it in the box, hand closed: into the cup if they tried the day before, beside it if not."

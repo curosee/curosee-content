@@ -8,7 +8,7 @@ updated: "2026-12-14"
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "95a8dd94e22d322c"
+  sourceHash: "a69dfc5269d84134"
 icon: glyph-sleep
 title: My sleep
 bigIdea: Sleep helps me feel well, and I can choose an evening habit that helps me sleep.
@@ -19,7 +19,7 @@ teacher:
   goal: Each pupil notices what helps them fall asleep and chooses one evening habit to try for five days.
   materials:
     - The pupil sheet, one per pupil, at the level you choose
-    - A box and some tokens for the class tracker
+    - A box no one can see into, with a hand hole and a cup glued inside, and pompoms
   parts:
     - steps:
         - minutes: 5
@@ -59,9 +59,9 @@ teacher:
           keep: true
         - minutes: 5
           title: The class tracker
-          do: Show the box. Each morning, a pupil who kept their goal may put in a token, without saying their name. Count only the class total.
+          do: Show the box. Each morning, one pompom each, dropped in the box, hand closed. Into the cup if they tried the evening before, beside it if not, which is never a failure. Count only the cup.
   levels:
-    a: Read everything aloud. Pupils circle and draw. The class tracks with tokens, as a whole class.
+    a: Read everything aloud. Pupils circle and draw. The class tracks with pompoms, as a whole class.
     b: Pupils read the sheet on their own and write two ideas. They may compare ideas in pairs before they choose.
   watchFor:
     - A pupil who talks about hard nights or fears. Listen, then follow your school’s procedure.
@@ -134,8 +134,8 @@ poster:
   claim: sleep-need
 tracker:
   title: Our evening habit
-  unit: tokens
-  how: Each morning, pupils who kept their goal put a token in the box. We write down the class total.
+  unit: pompoms
+  how: Each morning, one pompom each, dropped in the box. Into the cup if they tried the evening before, beside it if not. We write down the cup total.
   days: 5
 family:
   title: An evening for good sleep

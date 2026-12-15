@@ -1,0 +1,203 @@
+translationKey: my-eyes-and-outdoors
+kind: session
+order: 3
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "07947a19a187c56c"
+icon: glyph-walk
+title: "My eyes and the outdoors"
+bigIdea: "Playing outside often, in daylight, helps protect eyes from nearsightedness, and my body needs to move."
+skill: "I choose a moment outside, in daylight, and try it for five school days."
+description: "A 40-minute lesson for ages 6 to 12: daylight, eyes and the body, and one moment outside that each child tries for five school days."
+claims:
+  - daylight-eyes
+  - outdoor-time
+  - move-60
+programme:
+  - place: "United States · Grades 1–5 · National Health Education Standards (2024)"
+    text: "Supports Standard 1, health-promoting behaviors (1.2.4, 1.5.2); Standard 6, goal-setting (6.2.2, 6.2.5, 6.5.1, 6.5.5: choose a health goal, act on it, track progress); and Standard 7, health-promoting practices (7.2.1, 7.5.2)."
+    url: "https://education.vermont.gov/sites/aoe/files/documents/2024_National_Health_Education_Standards_Educator_Kit.pdf"
+  - place: "United States · Grade 3 · Common Core ELA, Speaking and Listening"
+    text: "Supports SL.3.1: “Engage effectively in a range of collaborative discussions (one-on-one, in groups, and teacher-led) with diverse partners on grade 3 topics and texts…”"
+    url: "https://www.thecorestandards.org/ELA-Literacy/SL/3/"
+  - place: "United States · CASEL framework · Self-management"
+    text: "Builds self-management, which CASEL describes with examples such as “Setting personal and collective goals”."
+    url: "https://casel.org/fundamentals-of-sel/what-is-the-casel-framework/"
+teacher:
+  goal: "Each child links daylight to their eyes and movement to their body, then chooses a moment outside to try for five school days."
+  materials:
+    - "Student sheet, one each: ages 6 to 8 or 9 to 12, by reading level"
+    - "Family sheet, one each; its return slip is optional, never asked for"
+    - "Take-home folders; a stapler for the two sheets; crayons"
+    - "A box no one can see into, by the door, hand hole, cup glued inside; pompoms"
+    - "The class poster and the class tracker; no projector needed"
+  parts:
+    - steps:
+        - minutes: 5
+          title: "What we can do outside"
+          board: "Outside, in daylight, we can…"
+          do: "By a window, or lined up as recess ends. Think-pair-share: ideas for a child their age. Write them on the board in general words."
+          ask:
+            - "What can a child your age do outside?"
+          listenFor:
+            - "Playing tag, playing soccer."
+        - minutes: 9
+          title: "Daylight and my eyes"
+          read:
+            - daylight-eyes
+          do: "Hand out sheets. Read the sentence. Say: “Nearsighted, or short-sighted, means far-away things look blurry. People wear glasses for many reasons. Needing glasses is nobody’s fault. We never look at the sun.” Partner talk. Then ages 6–8 circle what they like doing outside; 9–12 write when they are outside."
+          ask:
+            - "At school, when are we outside in daylight?"
+          listenFor:
+            - "At recess, at lunch, in PE."
+        - minutes: 6
+          title: "Moving, breathing faster"
+          read:
+            - move-60
+          do: "Don’t count anyone’s minutes. Partner talk, then sheets: ages 6–8 draw a game; 9–12 write which game, and why."
+          ask:
+            - "Which playground game makes you breathe faster? Why?"
+          listenFor:
+            - "Tag, jump rope: you run, you jump."
+        - minutes: 2
+          title: "Movement break: a pretend trip outside"
+          do: "Standing or sitting, mime: opening the door, walking in place, jumping over a puddle. Everyone moves the way they can. Sit back down, whispering."
+          move: true
+        - minutes: 10
+          title: "I choose my moment outside"
+          do: "Read the choices. Each child picks one or writes their own, without saying it aloud. Say: “A moment in the school day: recess, getting to school. You don’t need to go outside alone. At home, you could suggest an idea from the board.” Quietly help anyone unsure."
+          ask:
+            - "Which moment outside still works when it rains?"
+          listenFor:
+            - "Under cover; we watch the rain."
+          keep: true
+        - minutes: 8
+          title: "We share, we count"
+          do: "Volunteers show their choice to a partner. Poster goal, no number: “Five school days: everyone tries their moment outside.” Staple sheets for the folder. After the last recess, a pompom each: into the box’s cup if they tried, beside it if not: never a failure. Count the cup. Once seated, anyone may color their square."
+          ask:
+            - "What will help you remember your moment?"
+            - "Day 5, with the totals: what helped?"
+          keep: true
+  levels:
+    a: "Ages 6 to 8 (grades 1–2): read everything aloud; on the board, a word and drawing per idea. Non-writers whisper theirs to you. Age 6: two 20-minute halves, split at step 4; staple for them; hand each child a pompom at the door."
+    b: "Ages 9 to 12 (grades 3–6): written sentences in steps 2 and 3. Mixed-grade class: same steps, sheet by reading level, mixed pairs. Early finishers draw their moment on the back; an older child can teach a younger one a playground game."
+  watchFor:
+    - "Glasses, “I’m nearsighted”, “He’s nearsighted because…”: there are many reasons, it is nobody’s fault. Nobody comments on anyone else’s eyes."
+    - "Health, a disability, no park, can’t go out alone or isn’t allowed (thank them, no comment): recess, the way to school, a window count; all move their own way."
+    - "Rain, heat, indoor recess, dark early: shade, shelter, a window or the way to school count. “Screens hurt your eyes”? Go back to what helps: being outside."
+    - "Fear of someone or being left unattended, a worry at home, a very young child often alone or looking after little ones: take them aside, safeguarding box."
+  why:
+    - text: "Cochrane review 2024: 5 trials, 10,733 children mostly aged 6 to 9, in East Asia. After 2 years, 22.5% became nearsighted with more outdoor time, against 26.7% without (moderate certainty). Hence “helps protect”, never “prevents”. The effect on existing nearsightedness is uncertain."
+      claim: daylight-eyes
+    - text: "A trial in Guangzhou, China (2015; 1,903 children, average age 6.6) added a 40-minute outdoor class each school day: 30.4% became nearsighted in 3 years, against 39.5% without it. France’s 2024 expert commission calls regular outdoor activity in natural light an effective measure against developing nearsightedness."
+      claim: daylight-eyes
+    - text: "The US National Academies (2024) advise one to two hours outdoors a day; the International Myopia Institute (2025), at least two. This is advice from named experts, not a rule: the class counts moments, never minutes, and nobody times a child."
+      claim: outdoor-time
+    - text: "WHO 2020, ages 5 to 17: an average of at least 60 minutes a day of moderate to vigorous activity across the week (strong recommendation, moderate certainty). “Enough to breathe faster” says it in a child’s words. A health guide, not a score: never compare children."
+      claim: move-60
+pupil:
+  a:
+    title: "My eyes and the outdoors"
+    blocks:
+      - id: dehors
+        type: choose
+        prompt: "Circle what you like to do outside."
+        options:
+          - label: "Walking"
+            icon: glyph-walk
+          - label: "Playing ball"
+            icon: glyph-ball
+          - label: "Looking at plants"
+            icon: glyph-plant
+          - label: "Riding a bike"
+            icon: glyph-bike
+        many: true
+      - id: jeu
+        type: draw
+        prompt: "Draw a game that makes you breathe faster."
+        size: m
+      - id: objectif
+        type: goal
+        prompt: "My moment outside"
+        options:
+          - label: "At recess, I play a game."
+            icon: glyph-ball
+          - label: "I look for a bird or a tree."
+            icon: glyph-plant
+          - label: "I show someone a game."
+            icon: glyph-talk
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "After the last recess: did I try today? I color the square."
+  b:
+    title: "My moment outside"
+    blocks:
+      - id: fait-lumiere
+        type: fact
+        claim: daylight-eyes
+      - id: moment
+        type: write
+        prompt: "When in your school day are you outside in daylight? What do you do then?"
+        lines: 2
+      - id: jeu
+        type: write
+        prompt: "Choose a playground game that makes you breathe faster. Explain why in one sentence."
+        lines: 2
+      - id: objectif
+        type: goal
+        prompt: "Choose a moment outside in your school day, or write your own. Try it for five school days."
+        options:
+          - label: "At recess, I play my playground game."
+            icon: glyph-ball
+          - label: "I look at the trees and the birds."
+            icon: glyph-plant
+          - label: "I teach someone a playground game."
+            icon: glyph-talk
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "After the last recess, color in the day’s square if you tried. Trying counts, even when it rains."
+poster:
+  headline: "Outside, in daylight, we play and we move!"
+  lines:
+    - "Each of us chooses a moment outside, in daylight."
+    - "We try it for five school days, and we count together."
+    - "Our class goal:"
+  writeIn: 3
+  claim: daylight-eyes
+tracker:
+  title: "Our moments outside"
+  unit: "pompoms"
+  how: "Each day, after the last recess, one pompom each in the box: into the cup if they tried, beside it if not. Count the cup. Trying counts."
+  days: 5
+family:
+  title: "Something to do outside, suggested by your child"
+  message: "Today in class we talked about daylight, eyes and the body. Your child chose a moment outside at school. It is not a rule for your home: your child will also suggest an idea to you."
+  together:
+    title: "Together, with your child leading"
+    steps:
+      - "Your child shows you their sheet, in this folder, and suggests one thing to do outside together."
+      - "When you can, in daylight: a few steps near home, a game, or a look at the trees or the street from a window or balcony. Nothing to buy, nothing to prepare."
+      - "Afterward, your child tells you what they saw or liked. Trying counts, even on a cloudy day."
+  slip: "Optional slip: our child suggested something to do outside."
+show:
+  - title: "My eyes and the outdoors"
+    text: "Playing outside often, in daylight, helps protect eyes from nearsightedness, and my body needs to move. Today, each of us chooses a moment outside."
+  - title: "What we can do outside"
+    text: "What can a child your age do outside, in daylight?"
+  - title: "Daylight and my eyes"
+    text: "At school, when are we outside in daylight?"
+    claim: daylight-eyes
+  - title: "Moving, breathing faster"
+    text: "Which playground game makes you breathe faster? Why?"
+    claim: move-60
+  - title: "My moment outside"
+    text: "I choose a moment outside and try it for five school days. Trying counts."
+  - title: "Our class count"
+    text: "Each school day, after the last recess, everyone gets a pompom and drops it in the box, hand closed: into the cup if they tried, beside it if not."

@@ -1,0 +1,482 @@
+# Classroom kits: the single list of health and science statements that may reach a pupil, poster,
+# tracker or family sheet, plus the safeguarding box, words to avoid and good material by others.
+#
+# Rules for writers:
+# - A health or science figure reaches a sheet only through a claim below, by its id, word for word.
+# - `careful` statements are attributed in their wording; keep the attribution when quoting.
+# - No daily screen-hour limit appears anywhere for ages 6 to 12: WHO, the AAP and the French
+#   commission give none (content/guidelines/screen-time.yml).
+# - Every source was opened again on the `opened` date. `read: abstract` means only the abstract was
+#   read. PubMed and PMC refused automated page reads on 2026-12-14; their records were read through
+#   NCBI's own E-utilities service (details in claims-notes.md).
+# - Statements and teacher notes are drafted by an AI agent; the safeguarding box needs a human
+#   review in each country before it is final.
+
+id: classroom
+schemaVersion: 1
+
+claims:
+  - id: sleep-need
+    verdict: solid
+    statement:
+      fr: "À ton âge, le corps a besoin d’environ 9 à 11 heures de sommeil par jour."
+      en: "Children aged 6 to 12 need 9 to 12 hours of sleep a day, say sleep doctors in the US."
+    teacherNote:
+      fr: "Chiffre repris par la commission Écrans (2024) d’une table de la National Sleep Foundation : 9 à 11 h par 24 h de 6 à 13 ans. L’AASM (2016, avalisée par l’AAP) dit 9 à 12 h de 6 à 12 ans. C’est un repère de santé, pas une note : ne pas comparer les heures de sommeil des élèves."
+      en: "AASM consensus (2016; 13 experts, 864 papers; endorsed by the AAP): 9 to 12 hours per 24 hours for ages 6 to 12. France’s 2024 screens commission prints a National Sleep Foundation range of 9 to 11 hours for ages 6 to 13. A range for health, not a score: never compare pupils’ sleep."
+    sources:
+      - title: "Recharge with sleep: Pediatric sleep recommendations promoting optimal health (AASM, 13 June 2016)"
+        url: "https://aasm.org/recharge-with-sleep-pediatric-sleep-recommendations-promoting-optimal-health/"
+        opened: "2026-12-14"
+        read: full
+      - title: "Consensus Statement of the American Academy of Sleep Medicine on the Recommended Amount of Sleep for Healthy Children: Methodology and Discussion (Paruthi et al., J Clin Sleep Med 2016)"
+        url: "https://pubmed.ncbi.nlm.nih.gov/27707447/"
+        opened: "2026-12-14"
+        read: abstract
+      - title: "Enfants et écrans. À la recherche du temps perdu (rapport de la commission d’experts, avril 2024), tableau 4"
+        url: "https://www.vie-publique.fr/files/rapport/pdf/293978.pdf"
+        opened: "2026-12-14"
+        read: full
+
+  - id: sleep-attention
+    verdict: solid
+    statement:
+      fr: "Quand on dort trop peu, on a souvent plus de mal à faire attention et à apprendre."
+      en: "Sleeping too little often goes with finding it harder to pay attention and to learn."
+    teacherNote:
+      fr: "Consensus AASM (2016, 864 articles) : dormir régulièrement moins que recommandé est associé à des problèmes d’attention, de comportement et d’apprentissage. Lien très constant, mais c’est une association. Ne pas en conclure qu’un élève distrait dort mal, ni le lui demander devant la classe."
+      en: "AASM consensus (2016, 864 papers): regularly sleeping less than recommended is associated with attention, behaviour and learning problems. A very consistent link, but an association. Do not conclude that a distracted pupil sleeps badly, and never ask about it in front of the class."
+    sources:
+      - title: "Recharge with sleep: Pediatric sleep recommendations promoting optimal health (AASM, 13 June 2016)"
+        url: "https://aasm.org/recharge-with-sleep-pediatric-sleep-recommendations-promoting-optimal-health/"
+        opened: "2026-12-14"
+        read: full
+      - title: "Consensus Statement of the American Academy of Sleep Medicine on the Recommended Amount of Sleep for Healthy Children: Methodology and Discussion (Paruthi et al., J Clin Sleep Med 2016)"
+        url: "https://pubmed.ncbi.nlm.nih.gov/27707447/"
+        opened: "2026-12-14"
+        read: abstract
+
+  - id: screens-in-bedroom
+    verdict: solid
+    statement:
+      fr: "Un écran dans la chambre, la nuit, va souvent avec moins de sommeil."
+      en: "A phone, tablet or TV in the bedroom at night often goes with less sleep."
+    teacherNote:
+      fr: "Méta-analyse 2016 (20 études, 125 198 jeunes de 6 à 19 ans, âge moyen 14,5) : un appareil utilisé au coucher va avec un sommeil trop court, et même un appareil présent dans la chambre la nuit sans servir. Études transversales : un lien, pas une preuve de cause. Le HCSP (2019) recommande de ne mettre aucun écran dans la chambre."
+      en: "2016 meta-analysis (20 studies, 125,198 young people aged 6 to 19, mean age 14.5): a device used at bedtime went with too little sleep, and so did having one in the bedroom at night without using it. Cross-sectional, so a link, not proof of cause. A 2024 camera study (ages 11 to 14) found screen use once in bed went with less sleep."
+    sources:
+      - title: "Association Between Portable Screen-Based Media Device Access or Use and Sleep Outcomes: A Systematic Review and Meta-analysis (Carter et al., JAMA Pediatrics 2016)"
+        url: "https://pubmed.ncbi.nlm.nih.gov/27802500/"
+        opened: "2026-12-14"
+        read: abstract
+      - title: "Screen Use at Bedtime and Sleep Duration and Quality Among Youths (Brosnan et al., JAMA Pediatrics 2024)"
+        url: "https://pubmed.ncbi.nlm.nih.gov/39226046/"
+        opened: "2026-12-14"
+        read: abstract
+      - title: "Analyse des données scientifiques : effets de l’exposition des enfants et des jeunes aux écrans (Haut Conseil de la santé publique, décembre 2019)"
+        url: "https://www.vie-publique.fr/files/rapport/pdf/273315.pdf"
+        opened: "2026-12-14"
+        read: full
+
+  - id: screens-before-bed
+    verdict: careful
+    statement:
+      fr: "En France, le carnet de santé conseille d’éteindre les écrans une heure avant d’aller dormir."
+      en: "Children’s doctors in Canada and the US suggest no screens in the hour before bed."
+    teacherNote:
+      fr: "Conseil officiel (carnet de santé 2025, HCSP 2019), preuve modérée. Dans une étude par caméras (79 jeunes de 11 à 14 ans, 2024), les écrans dans les 2 h avant le coucher ne changeaient presque rien au sommeil ; l’écran utilisé une fois au lit, lui, allait avec moins de sommeil. Le présenter comme un conseil, pas comme une règle prouvée."
+      en: "Advice from the Canadian Paediatric Society (2019, reaffirmed 2025) and the AAP parent site (2026). Evidence is moderate: in a 2024 camera study of 79 children aged 11 to 14, screen use in the 2 hours before bed made almost no difference to sleep, while screen use once in bed went with less sleep. Teach it as advice."
+    sources:
+      - title: "Carnet de santé, modèle en vigueur depuis le 1er janvier 2025 (copie publiée par la Ville de Paris), page « Votre enfant et les écrans »"
+        url: "https://cdn.paris.fr/paris/2025/12/09/carnet-de-sante-2025-compresse-V80g.pdf"
+        opened: "2026-12-14"
+        read: full
+      - title: "Digital media: Promoting healthy screen use in school-aged children and adolescents (Canadian Paediatric Society, 2019, reaffirmed 4 July 2025)"
+        url: "https://www.cps.ca/en/documents/position/digital-media"
+        opened: "2026-12-14"
+        read: full
+      - title: "Helping Kids Thrive in a Digital World: AAP Policy Explained (HealthyChildren.org, updated 3 June 2026)"
+        url: "https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx"
+        opened: "2026-12-14"
+        read: full
+
+  - id: daylight-eyes
+    verdict: solid
+    statement:
+      fr: "Jouer souvent dehors, à la lumière du jour, aide à protéger les yeux de la myopie."
+      en: "Playing outside in daylight often helps protect children’s eyes from becoming nearsighted (short-sighted)."
+    teacherNote:
+      fr: "Revue Cochrane 2024 : 5 essais, 10 733 écoliers surtout de 6 à 9 ans, en Asie de l’Est. Après 2 ans, 22,5 % de nouveaux myopes avec plus de temps dehors contre 26,7 % (certitude modérée). L’effet sur une myopie déjà là reste incertain. Dire « aide à protéger », jamais « empêche ». Pas d’essai en France."
+      en: "Cochrane review 2024: 5 trials, 10,733 pupils mostly aged 6 to 9, in East Asia. After 2 years, 22.5% became short-sighted with more outdoor time against 26.7% without (moderate certainty). The effect on existing short sight is uncertain. Say helps protect, never prevents."
+    sources:
+      - title: "Interventions to increase time spent outdoors for preventing incidence and progression of myopia in children (Kido et al., Cochrane Database of Systematic Reviews 2024)"
+        url: "https://pubmed.ncbi.nlm.nih.gov/38864362/"
+        opened: "2026-12-14"
+        read: abstract
+      - title: "Effect of Time Spent Outdoors at School on the Development of Myopia Among Children in China: A Randomized Clinical Trial (He et al., JAMA 2015)"
+        url: "https://pubmed.ncbi.nlm.nih.gov/26372583/"
+        opened: "2026-12-14"
+        read: abstract
+      - title: "Enfants et écrans. À la recherche du temps perdu (rapport de la commission d’experts, avril 2024), section 2.1.3"
+        url: "https://www.vie-publique.fr/files/rapport/pdf/293978.pdf"
+        opened: "2026-12-14"
+        read: full
+
+  - id: outdoor-time
+    verdict: careful
+    statement:
+      fr: "Des experts américains des yeux conseillent aux enfants de passer une à deux heures dehors chaque jour."
+      en: "Eye experts in the US advise one to two hours outdoors each day for children."
+    teacherNote:
+      fr: "National Academies (États-Unis, 2024) : 1 à 2 h dehors par jour ; l’International Myopia Institute (2025) dit au moins 2 h. Aucun chiffre officiel français n’a été vérifié. Les essais ajoutaient environ 40 min d’école dehors. Toujours dire qui le conseille : ce n’est pas une règle française."
+      en: "US National Academies (2024): one to two hours outdoors a day; the International Myopia Institute (2025) says at least two. No French official figure was verified. The school trials added about 40 minutes outdoors a day. Always name who advises it; it is not a rule everywhere."
+    sources:
+      - title: "New Report Recommends Myopia Be Classified as a Disease, Policies for Children to Spend Time Outdoors (National Academies, 17 September 2024)"
+        url: "https://www.nationalacademies.org/news/2024/09/new-report-recommends-myopia-be-classified-as-a-disease-policies-for-children-to-spend-time-outdoors"
+        opened: "2026-12-14"
+        read: full
+      - title: "IMI clinical summary: The Role of Light in Refractive Development and Myopia (International Myopia Institute, 2025)"
+        url: "https://myopiainstitute.org/imi-whitepaper/imi-the-role-of-light-in-refractive-error-development-and-myopia/"
+        opened: "2026-12-14"
+        read: full
+
+  - id: move-60
+    verdict: solid
+    statement:
+      fr: "L’OMS conseille aux enfants de bouger au moins 60 minutes par jour en moyenne, assez pour respirer plus vite."
+      en: "WHO advises children to be active for at least 60 minutes a day on average, enough to breathe faster."
+    teacherNote:
+      fr: "OMS 2020, 5 à 17 ans : en moyenne au moins 60 min par jour d’activité modérée à soutenue sur la semaine, et des activités intenses ou de renforcement 3 jours par semaine. Recommandation forte, certitude modérée. L’OMS demande aussi de limiter les écrans de loisir, sans donner de chiffre."
+      en: "WHO 2020, ages 5 to 17: an average of at least 60 minutes a day of moderate to vigorous activity across the week, plus vigorous or muscle and bone strengthening activity 3 days a week. Strong recommendation, moderate certainty. WHO also asks to limit recreational screen time, with no number."
+    sources:
+      - title: "2020 WHO guidelines on physical activity and sedentary behaviour for children and adolescents aged 5-17 years: summary of the evidence (Chaput et al., IJBNPA 2020)"
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7691077/"
+        opened: "2026-12-14"
+        read: full
+      - title: "WHO guidelines on physical activity and sedentary behaviour (WHO publication page, 25 November 2020)"
+        url: "https://www.who.int/publications/i/item/9789240015128"
+        opened: "2026-12-14"
+        read: full
+
+  - id: movement-break-attention
+    verdict: solid
+    statement:
+      fr: "Après une courte pause où l’on bouge, la classe reste souvent mieux concentrée sur son travail."
+      en: "After a short break to move, a class often stays more focused on its work."
+    teacherNote:
+      fr: "Méta-analyse 2017 (39 études en école primaire, 16 regroupées) : l’activité physique en classe augmente le temps passé « à la tâche » (effet 0,60), sans effet net sur les tests de mémoire ou d’attention. Revue 2020 (22 études) : même constat. Parler de concentration sur le travail, pas d’intelligence."
+      en: "2017 meta-analysis (39 primary-school studies, 16 pooled): classroom physical activity raised on-task behaviour (effect 0.60), with no clear effect on tests of memory or attention. A 2020 review of 22 studies agrees. Talk about staying on task, not about getting cleverer."
+    sources:
+      - title: "Effect of classroom-based physical activity interventions on academic and physical activity outcomes: a systematic review and meta-analysis (Watson et al., IJBNPA 2017)"
+        url: "https://pubmed.ncbi.nlm.nih.gov/28841890/"
+        opened: "2026-12-14"
+        read: abstract
+      - title: "Evaluation of school-based interventions of active breaks in primary schools: A systematic review and meta-analysis (Masini et al., J Sci Med Sport 2020)"
+        url: "https://pubmed.ncbi.nlm.nih.gov/31722840/"
+        opened: "2026-12-14"
+        read: abstract
+
+  - id: attention-one-thing
+    verdict: solid
+    statement:
+      fr: "Changer sans cesse de tâche nous ralentit et fait faire plus d’erreurs. Faire une chose à la fois, c’est plus facile."
+      en: "Switching back and forth between tasks makes us slower and causes more mistakes. One thing at a time is easier."
+    teacherNote:
+      fr: "Effet bien établi en laboratoire, le « coût du changement de tâche » (revue Monsell 2003). Il est plus grand chez les jeunes enfants et baisse avec l’entraînement (152 personnes de 7 à 82 ans, 2001). Ce sont des tâches simples de laboratoire : n’en tirer aucun chiffre sur les devoirs ou les écrans."
+      en: "Well established in the lab as the task-switch cost (Monsell review, 2003). It is larger in young children and shrinks with practice (152 people aged 7 to 82, 2001). These are simple lab tasks: draw no figure about homework or screens from them."
+    sources:
+      - title: "Task switching (Monsell, Trends in Cognitive Sciences 2003)"
+        url: "https://pubmed.ncbi.nlm.nih.gov/12639695/"
+        opened: "2026-12-14"
+        read: abstract
+      - title: "Changes in executive control across the life span: examination of task-switching performance (Cepeda et al., Developmental Psychology 2001)"
+        url: "https://pubmed.ncbi.nlm.nih.gov/11552766/"
+        opened: "2026-12-14"
+        read: abstract
+
+  - id: phone-nearby-homework
+    verdict: careful
+    statement:
+      fr: "Des études, surtout avec des plus grands, montrent qu’un téléphone tout près peut gêner l’attention, même sans s’en servir."
+      en: "Studies, mostly with older students and adults, found that a phone close by can pull at attention, even when not in use."
+    teacherNote:
+      fr: "Méta-analyse 2023 (22 études, 43 effets) : effet négatif global de l’usage et de la simple présence d’un smartphone sur la mémoire, l’attention et la performance, très variable selon les études et les pays. Âges non donnés, surtout des adultes. Rien de vérifié sur la télé allumée pendant les devoirs."
+      en: "2023 meta-analysis (22 studies, 43 effects): an overall negative effect of using, or just having, a smartphone nearby on memory, attention and performance, varying widely by study and country. Ages not given; mostly adults. Nothing verified here on a TV left on during homework."
+    sources:
+      - title: "Does the Brain Drain Effect Really Exist? A Meta-Analysis (Böttger et al., Behavioral Sciences 2023)"
+        url: "https://pubmed.ncbi.nlm.nih.gov/37754029/"
+        opened: "2026-12-14"
+        read: abstract
+      - title: "Enfants et écrans. À la recherche du temps perdu (rapport de la commission d’experts, avril 2024), section 2.2.3"
+        url: "https://www.vie-publique.fr/files/rapport/pdf/293978.pdf"
+        opened: "2026-12-14"
+        read: full
+
+  - id: designed-to-keep
+    verdict: solid
+    statement:
+      fr: "Certaines applis et certains jeux sont faits pour qu’on y reste longtemps, par exemple avec un fil qui défile sans fin."
+      en: "Some apps and games are made to keep you there longer, for example with a feed that never ends or surprise rewards."
+    teacherNote:
+      fr: "La commission Écrans (2024) décrit des designs qui « visent à maximiser le temps passé en ligne » (défilement infini, récompense aléatoire). L’AAP (2026) parle d’outils qui privilégient l’engagement et poussent à un usage prolongé. Repérer ces astuces aide à comprendre ; rien ne montre que cela réduit le temps d’écran."
+      en: "The AAP (2026) describes digital products that put engagement first and encourage prolonged use; France’s 2024 commission names endless scrolling and random rewards. A 2022 study of children’s apps (ages 3 to 5) found such designs common. Spotting tricks builds understanding; no study shows it cuts screen time."
+    sources:
+      - title: "Digital Ecosystems, Children, and Adolescents: Policy Statement (Munzer et al., AAP, Pediatrics 2026)"
+        url: "https://pubmed.ncbi.nlm.nih.gov/41556917/"
+        opened: "2026-12-14"
+        read: abstract
+      - title: "Prevalence and Characteristics of Manipulative Design in Mobile Applications Used by Children (Radesky et al., JAMA Network Open 2022)"
+        url: "https://pubmed.ncbi.nlm.nih.gov/35713902/"
+        opened: "2026-12-14"
+        read: abstract
+      - title: "Enfants et écrans. À la recherche du temps perdu (rapport de la commission d’experts, avril 2024), sections 2.2.3 et 2.3"
+        url: "https://www.vie-publique.fr/files/rapport/pdf/293978.pdf"
+        opened: "2026-12-14"
+        read: full
+
+  - id: game-ratings
+    verdict: solid
+    statement:
+      fr: "Le chiffre PEGI sur un jeu dit à partir de quel âge son contenu convient. Il ne dit pas si le jeu est difficile."
+      en: "In Europe, the PEGI number on a game says what age its content suits, not how hard the game is."
+    teacherNote:
+      fr: "PEGI : 3, 7, 12, 16, 18. « La classification considère l’adaptation à l’âge, pas le niveau de difficulté. » Des pictogrammes signalent aussi les achats en jeu et les objets aléatoires payants. Le ministère conseille de respecter ces âges. Ne pas faire dire aux élèves à quels jeux ils jouent."
+      en: "PEGI labels: 3, 7, 12, 16, 18; the rating is about age suitability, not difficulty. Icons also flag in-game purchases and paid random items. US games carry ESRB labels; esrb.org refused automated reading today, so check it before naming ESRB. Never ask pupils which games they play."
+    sources:
+      - title: "PEGI age ratings (PEGI public site)"
+        url: "https://pegi.info/page/pegi-age-ratings"
+        opened: "2026-12-14"
+        read: full
+      - title: "Écrans : des risques pour la santé physique et mentale des enfants, un accompagnement nécessaire (ministère, publié le 2 juillet 2025, mis à jour le 31 mars 2026)"
+        url: "https://solidarites.gouv.fr/enfants-et-ecrans-des-risques-sanitaires-reels-un-accompagnement-necessaire"
+        opened: "2026-12-14"
+        read: full
+
+  - id: screens-and-mood
+    verdict: careful
+    statement:
+      fr: "Des chercheurs ont vu que beaucoup d’écrans va un peu avec plus de soucis, et que les soucis donnent envie d’écrans."
+      en: "Researchers found lots of screen time goes a little with more worries, and worries make people reach for screens."
+    teacherNote:
+      fr: "87 études, 159 425 enfants de 12 ans ou moins : liens faibles (r = 0,11 pour le comportement, 0,07 pour les émotions). 117 études suivies dans le temps : lien faible dans les deux sens, plus fort pour les jeux vidéo. Ne pas dire que les écrans rendent triste. Ce qu’on fait à l’écran compte aussi."
+      en: "87 studies, 159,425 children aged 12 or under: small links (r = 0.11 for behaviour, 0.07 for emotions). 117 studies that followed children over time: a small link in both directions, stronger for gaming. Do not say screens make children sad. What they do on screens matters too."
+    sources:
+      - title: "Association of Screen Time With Internalizing and Externalizing Behavior Problems in Children 12 Years or Younger: A Systematic Review and Meta-analysis (Eirich et al., JAMA Psychiatry 2022)"
+        url: "https://pubmed.ncbi.nlm.nih.gov/35293954/"
+        opened: "2026-12-14"
+        read: abstract
+      - title: "Electronic screen use and children’s socioemotional problems: A systematic review and meta-analysis of longitudinal studies (Vasconcellos et al., Psychological Bulletin 2025)"
+        url: "https://pubmed.ncbi.nlm.nih.gov/40489178/"
+        opened: "2026-12-14"
+        read: abstract
+
+  - id: family-rules-together
+    verdict: careful
+    statement:
+      fr: "En France et aux États-Unis, des experts conseillent aux familles de décider ensemble des règles d’écrans."
+      en: "Experts in the US and France advise families to talk together and agree on their screen rules."
+    teacherNote:
+      fr: "Conseil d’experts, pas un résultat d’essai. La commission Écrans (2024) veut promouvoir « le dialogue parents-enfants permettant d’établir ensemble les règles d’usage » ; l’AAP (2026) dit d’écouter les enfants pour trouver des limites qui tiennent. L’enfant n’est jamais responsable des règles de sa famille."
+      en: "Expert advice, not a trial result. France’s 2024 commission backs parent-child dialogue to set the rules of use together; the AAP (2026) says to listen to children to find limits that will stick. A child is never responsible for the family’s rules, and no pupil reports home rules in class."
+    sources:
+      - title: "Enfants et écrans. À la recherche du temps perdu (rapport de la commission d’experts, avril 2024), section 4.1.1 (jeux vidéo)"
+        url: "https://www.vie-publique.fr/files/rapport/pdf/293978.pdf"
+        opened: "2026-12-14"
+        read: full
+      - title: "Understanding the New AAP Digital Media Guidelines for Screen Time and Social Media (AAP, updated 20 January 2026)"
+        url: "https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-AAP-digital-media-guidelines/"
+        opened: "2026-12-14"
+        read: full
+
+  - id: goal-and-tracking
+    verdict: careful
+    statement:
+      fr: "Dans les études, les programmes où les enfants choisissaient un petit objectif et le suivaient ont un peu mieux marché."
+      en: "In studies, programmes where children picked a small goal and kept track of it worked a little better."
+    teacherNote:
+      fr: "204 études (0 à 18 ans) : effet moyen 0,145 avec le groupe « objectifs, retour et planification », 0,001 sans. Effets petits, plus forts dans les petites études ; corrigé du biais de publication, l’effet global tombe presque à zéro. Temps d’écran surtout déclaré. Ne jamais promettre moins d’heures d’écran."
+      en: "204 studies (ages 0 to 18): average effect 0.145 with the “Goals, Feedback and Planning” group of techniques, 0.001 without. Small effects, larger in small studies; corrected for publication bias, the overall effect falls close to zero. Screen time was mostly self-reported. Never promise fewer screen hours."
+    sources:
+      - title: "Identifying effective intervention strategies to reduce children’s screen time: a systematic review and meta-analysis (Jones et al., IJBNPA 2021)"
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8447784/"
+        opened: "2026-12-14"
+        read: full
+      - title: "The effectiveness of school-based interventions for reducing screen time: a systematic review and meta-analysis (Lai et al., Child and Adolescent Mental Health 2025)"
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12351200/"
+        opened: "2026-12-14"
+        read: full
+
+  - id: no-daily-number
+    verdict: solid
+    statement:
+      fr: "Pour ton âge, l’OMS et les experts français ne donnent pas de nombre d’heures d’écran par jour."
+      en: "For your age, WHO and US children’s doctors give no set number of screen hours a day."
+    teacherNote:
+      fr: "OMS 2020 : limiter les écrans de loisir, sans chiffre, faute de preuves dose-effet. Commission 2024 : « tout seuil serait nécessairement arbitraire ». AAP 2026 : aller au-delà des limites de temps. Le Canada et l’Australie donnent un chiffre : ne jamais écrire « aucun organisme »."
+      en: "WHO 2020: limit recreational screen time, with no number, for lack of dose-response evidence. France’s 2024 commission: any threshold would be arbitrary. AAP 2026: move beyond simple time limits. Canada and Australia do give a number, so never write that no body does."
+    sources:
+      - title: "2020 WHO guidelines on physical activity and sedentary behaviour for children and adolescents aged 5-17 years: summary of the evidence (Chaput et al., IJBNPA 2020)"
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7691077/"
+        opened: "2026-12-14"
+        read: full
+      - title: "Enfants et écrans. À la recherche du temps perdu (rapport de la commission d’experts, avril 2024), section 4.3"
+        url: "https://www.vie-publique.fr/files/rapport/pdf/293978.pdf"
+        opened: "2026-12-14"
+        read: full
+      - title: "Helping Kids Thrive in a Digital World: AAP Policy Explained (HealthyChildren.org, updated 3 June 2026)"
+        url: "https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx"
+        opened: "2026-12-14"
+        read: full
+
+safeguarding:
+  fr:
+    - "Une séance sur les écrans peut amener un élève à confier quelque chose d’inquiétant : ce qu’il a vu en ligne, ce qui se passe à la maison, son sommeil, le fait d’être souvent seul. S’il commence devant la classe, arrêtez-le doucement, remerciez-le et proposez d’en parler juste après, à l’écart du groupe, à un endroit où d’autres peuvent vous voir sans vous entendre."
+    - "Là, laissez-le parler et croyez-le, sans montrer de choc. Ne posez pas d’autres questions, ne menez pas l’enquête et ne le faites pas répéter. Ne promettez pas le secret : dites-lui que vous en parlerez à un adulte dont le rôle est d’aider. N’avertissez pas vous-même la famille. Si c’est un parent qui se confie, suivez ces mêmes étapes et dites-lui d’abord à quel adulte vous en parlerez."
+    - "Si quelqu’un est en danger immédiat, appelez tout de suite les services d’urgence de votre pays. Notez les mots exacts de la personne, entre guillemets, sans les interpréter, avec la date et l’heure. Le jour même, prévenez le directeur ou la directrice d’école et suivez la procédure de protection de l’enfance de l’école : c’est par cette voie que part, si besoin, une information préoccupante."
+    - "Si la loi vous oblige à signaler vous-même, comme en France un fonctionnaire qui apprend au travail un crime ou délit, faites-le aussi : prévenir un collègue ne suffit pas. Si l’inquiétude concerne le directeur ou la directrice, ou si vous craignez qu’il ou elle couvre l’adulte en cause, prévenez plutôt, le jour même, l’autorité scolaire au-dessus de l’école. Ne restez pas seul avec la situation."
+  en:
+    - "A lesson about screens can lead a pupil to share something worrying: something seen online, something at home, trouble sleeping, or being alone a lot. If they start in front of the class, stop them kindly, thank them and offer to talk just after, away from the group, somewhere others can see you but not hear you."
+    - "Then let them speak and believe them, without showing shock. Do not ask more questions, do not investigate and do not make them repeat it. Do not promise to keep it secret: say you will tell an adult whose job is to help. Do not contact the family yourself. If a parent confides in you, follow these same steps, and tell them first which adult you will tell."
+    - "If someone is in immediate danger, call your country’s emergency services now. Write down the person’s exact words, in quotation marks, with the date and time, without adding your own reading. The same day, tell your school’s designated child-protection lead (often the principal or counselor) and follow your school’s procedure."
+    - "If you are a mandated reporter, make the report yourself too, unless you know your law lets the person in charge make it for you; if unsure it was made, report yourself. Telling a colleague is not enough. If the worry is about that lead or the principal, or you fear they would cover for the adult, tell the person or office above your school instead of them, the same day. Do not carry it alone."
+
+# Words and phrases refused in pupil, poster, tracker and family text. A word may still appear in
+# teacher text when quoting a source. es, ar and fa lists are drafts for the translators.
+avoid:
+  # Matched as whole words plus regular inflection; a trailing * also matches longer words.
+  fr:
+    - "addict*" # absent du programme
+    - "accro" # étiquette sur l'enfant
+    - "dépendance" # absent du programme
+    - "détox*" # absent du programme
+    - "désintox*" # faux cadre médical
+    - "sevrage" # faux cadre médical
+    - "dopamine" # mythe non fondé
+    - "drogue numérique" # comparaison qui effraie
+    - "zombie" # étiquette qui humilie
+    - "dangers des écrans" # titre qui effraie
+    - "ennemis du sommeil" # ton qui accuse
+    - "abîme le cerveau" # non prouvé, effraie
+    - "lumière bleue détruit" # cause non prouvée
+    - "les écrans rendent triste" # cause non prouvée
+    - "TDAH" # pas causé, stigmatise
+    - "tu dois" # injonction morale proscrite
+    - "il ne faut jamais" # injonction morale proscrite
+    - "paresseux" # étiquette qui juge
+    - "mauvais parents" # culpabilise les familles
+    - "podium" # pas de compétition
+    - "meilleur élève" # pas de compétition
+    - "gagnant" # pas de compétition
+    - "médaille" # pas de prix
+    - "bon point" # pas de prix
+    - "combien d’heures" # questions sur l'intime
+    - "10 jours sans écrans" # nom d'une association
+  en:
+    - "addict*" # clinical word misused
+    - "hooked" # labels the child
+    - "screen junkie" # shaming drug image
+    - "detox*" # false medical frame
+    - "dopamine" # unsupported brain myth
+    - "digital heroin" # fear drug comparison
+    - "zombie" # shaming label, fear
+    - "brain rot" # unproven, shaming slang
+    - "rewires your brain" # unproven brain claim
+    - "damages your brain" # unproven brain claim
+    - "dangers of screens" # fear headline framing
+    - "blue light ruins sleep" # cause not shown
+    - "screens make you sad" # cause not shown
+    - "ADHD" # not caused, stigmatising
+    - "you must" # no moral orders
+    - "lazy" # judging label, shaming
+    - "bad parent" # blames the family
+    - "leaderboard" # no ranking pupils
+    - "winner" # no ranking pupils
+    - "prize" # rewards lower motivation
+    - "how many hours" # private family question
+  es: # draft for the translators
+    - "adicción" # clinical word misused
+    - "adicto" # labels the child
+    - "enganchado" # labels the child
+    - "desintoxicación digital" # false medical frame
+    - "detox" # false medical frame
+    - "dopamina" # unsupported brain myth
+    - "zombi" # shaming label, fear
+    - "los peligros de las pantallas" # fear headline framing
+    - "daña el cerebro" # unproven brain claim
+    - "la luz azul arruina el sueño" # cause not shown
+    - "TDAH" # not caused, stigmatising
+    - "debes" # no moral orders
+    - "tienes que" # no moral orders
+    - "vago" # judging label, shaming
+    - "malos padres" # blames the family
+    - "ganador" # no ranking pupils
+    - "premio" # rewards lower motivation
+    - "cuántas horas" # private family question
+  ar: # draft for the translators
+    - "إدمان" # clinical word misused
+    - "مدمن" # labels the child
+    - "ديتوكس رقمي" # false medical frame
+    - "التخلص من السموم الرقمية" # false medical frame
+    - "دوبامين" # unsupported brain myth
+    - "زومبي" # shaming label, fear
+    - "مخاطر الشاشات" # fear headline framing
+    - "يدمّر الدماغ" # unproven brain claim
+    - "الضوء الأزرق يفسد النوم" # cause not shown
+    - "فرط الحركة وتشتت الانتباه" # not caused, stigmatising
+    - "يجب عليك" # no moral orders
+    - "كسول" # judging label, shaming
+    - "أهل سيئون" # blames the family
+    - "الفائز" # no ranking pupils
+    - "جائزة" # rewards lower motivation
+    - "كم ساعة" # private family question
+  fa: # draft for the translators
+    - "اعتیاد" # clinical word misused
+    - "معتاد" # labels the child
+    - "سم‌زدایی دیجیتال" # false medical frame
+    - "دیتاکس" # false medical frame
+    - "دوپامین" # unsupported brain myth
+    - "زامبی" # shaming label, fear
+    - "خطرات صفحه‌نمایش" # fear headline framing
+    - "مغز را خراب می‌کند" # unproven brain claim
+    - "نور آبی خواب را خراب می‌کند" # cause not shown
+    - "بیش‌فعالی" # not caused, stigmatising
+    - "حتماً باید" # no moral orders
+    - "تنبل" # judging label, shaming
+    - "پدر و مادر بد" # blames the family
+    - "برنده" # no ranking pupils
+    - "جایزه" # rewards lower motivation
+    - "چند ساعت" # private family question
+
+links:
+  fr:
+    - name: "La main à la pâte : « Les écrans, le cerveau… et l’enfant »"
+      url: "https://fondation-lamap.org/projet/les-ecrans-le-cerveau-et-l-enfant"
+      text: "Projet pour les cycles 2 et 3 : 15 séquences, 32 activités d’environ une heure. Gratuit en ligne ; certaines activités utilisent des vidéos."
+    - name: "La main à la pâte : séance « Le temps du sommeil »"
+      url: "https://fondation-lamap.org/sites/default/files/sequence_pdf/le-temps-du-sommeil.pdf"
+      text: "Séance pour le CE2 et le cycle 3, 1 h 15 en deux fois, avec un carnet de sommeil tenu une semaine. PDF gratuit."
+    - name: "Internet Sans Crainte : Safer Internet Day, espace enseignants"
+      url: "https://www.internetsanscrainte.fr/sid/enseignant"
+      text: "Kits d’ateliers par cycle, envoyés par e-mail après inscription. Le kit primaire 2026 demandait un ordinateur, des enceintes et un vidéoprojecteur."
+    - name: "PLAY International : « Bien utiliser les écrans »"
+      url: "https://www.play-international.org/sites/default/files/2020-09/Kit%20BULE%20-%20Compil%C3%A9.pdf"
+      text: "Six séances de cycle 3 qui mêlent jeu sportif et débat. PDF gratuit ; demande un espace pour jouer et du petit matériel de sport."
+    - name: "Les Petits Citoyens : ressources sur les écrans"
+      url: "https://lespetitscitoyens.com/?s=%C3%A9crans"
+      text: "Association agréée par l’Éducation nationale : articles écrits pour les enfants, une vidéo et une carte de débat sur le numérique. En ligne."
+  en:
+    - name: "Common Sense Education: Digital Literacy & Well-Being Curriculum"
+      url: "https://www.commonsense.org/education/digital-literacy"
+      text: "Free lessons from kindergarten to grade 12 in six topics, including Healthy Habits. Some activities use video; others are offline (drawing, card games)."
+    - name: "Be Internet Awesome (Google): resources for educators"
+      url: "https://beinternetawesome.withgoogle.com/en_us/educators"
+      text: "Free curriculum, a digital wellbeing packet and five printable offline activities, in English and Spanish. No login; the Interland game needs a device."
+    - name: "KidsHealth in the Classroom: Sleep, grades 3 to 5"
+      url: "https://kidshealth.org/classroom/3to5/body/functions/sleep.pdf"
+      text: "Teacher’s guide from 2015 with discussion questions, activities and handouts. Free PDF; reproduction permitted for classroom use."
+    - name: "Screen-Free Week: resources for school organizers"
+      url: "https://screenfree.org/resources/resources-for-school-organizers/"
+      text: "Planning guides, a pledge, an activity log and certificates for a school screen-free week; many items in English, French and Spanish. Printable."
+    - name: "Digital Wellness Lab: Family Digital Wellness Guide"
+      url: "https://digitalwellnesslab.org/family-digital-wellness-guide/"
+      text: "Web guide for parents from a children’s hospital, with a section for ages 6 to 12, in English and Spanish. No sign-up."

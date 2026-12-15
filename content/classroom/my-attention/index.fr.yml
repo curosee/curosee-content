@@ -1,0 +1,219 @@
+translationKey: my-attention
+kind: session
+order: 4
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: source
+icon: glyph-puzzle
+title: "Mon attention"
+bigIdea: "Mon attention marche mieux sur une chose à la fois ; des choses peuvent la tirer ailleurs ; je peux essayer une astuce."
+skill: "Je choisis une astuce à essayer quand je travaille, pendant cinq jours."
+description: "Une séance de 40 minutes pour les 6 à 12 ans : un jeu pour sentir son attention, ce qui la tire ailleurs, et une astuce de travail à essayer cinq jours."
+claims:
+  - attention-one-thing
+  - phone-nearby-homework
+  - movement-break-attention
+  - sleep-attention
+programme:
+  - place: "France · CM1 · Sciences et technologie (2026), « Le cerveau »"
+    text: "Déterminer des stratégies pour focaliser son attention sur une tâche identifiée et/ou mémoriser une information (mémoire à court terme et mémoire à long terme)."
+    url: "https://www.education.gouv.fr/sites/default/files/document/bulletin-officiel-ndeg-24-du-11-juin-2026-519026.pdf"
+  - place: "France · CM1 · Sciences et technologie (2026), « Le cerveau », but du thème"
+    text: "L’objectif est aussi de les amener à identifier des stratégies favorisant l’attention et la mémorisation, en lien direct avec leur vécu d’élèves et leurs apprentissages quotidiens."
+    url: "https://www.education.gouv.fr/sites/default/files/document/bulletin-officiel-ndeg-24-du-11-juin-2026-519026.pdf"
+  - place: "France · CP · Sciences et technologie (2026), « Le corps humain et la santé »"
+    text: "Des notions sur le fonctionnement du cerveau sont introduites pour aider les élèves à mieux comprendre le fonctionnement cognitif et l’importance de l’attention afin de développer des stratégies d’apprentissage."
+    url: "https://www.education.gouv.fr/sites/default/files/document/annexe-1-programme-de-sciences-et-technologie-du-cycle-2-519020.pdf"
+  - place: "France · CM1 et CM2 · CRCN, compétence 4.3, niveau 2 (2019)"
+    text: "Utiliser des moyens simples pour préserver sa santé en adaptant son espace de travail et en régulant ses pratiques"
+    url: "https://doc.dis.ac-guyane.fr/IMG/pdf/document_accompagnement_crcn_1205570.pdf"
+  - place: "France · CP à CM2 · 30 min d’APQ, fiche DSDEN 54 citant la note de 2022"
+    text: "Elles peuvent être fractionnées et combinées sur les différents temps scolaires (par exemple sous forme de pauses actives), en articulation ou en lien avec les temps d’enseignement."
+    url: "https://sites.ac-nancy-metz.fr/dsden54-circo/ienvandoeuvre/sites/ienvandoeuvre/IMG/pdf/apq_explications_et_informations.pdf"
+teacher:
+  goal: "Chaque élève sent qu’une chose à la fois est plus facile, repère ce qui tire l’attention et choisit une astuce de travail pour cinq jours."
+  materials:
+    - "Fiche élève, une par élève : 6 à 8 ans ou 9 à 12 ans, selon le lecteur"
+    - "Fiche famille, une par élève ; coupon facultatif, jamais réclamé"
+    - "Le cahier de liaison, où l’on colle les deux fiches pliées ; de la colle"
+    - "Crayons de couleur"
+    - "Une boîte opaque percée pour la main, un pot collé au fond ; des pompons"
+    - "L’affiche (trace écrite) et le tableau de suivi ; pas de vidéoprojecteur"
+  parts:
+    - steps:
+        - minutes: 7
+          title: "Le jeu du 1, A, 2, B"
+          board: "1, 2, 3… A, B, C… 1, A, 2, B…"
+          do: "Trois tours de vingt secondes pour tous, sans main levée : chacun pour soi, tout bas ou dans sa tête, jusqu’à 10, jusqu’à J, puis les deux mélangés. Personne n’écoute le voisin ni ne compte les erreurs."
+          ask:
+            - "Quel tour était le plus difficile ?"
+          listenFor:
+            - "Le dernier : ça embrouille."
+        - minutes: 7
+          title: "Une chose à la fois"
+          read:
+            - attention-one-thing
+          do: "Distribuez les fiches. Par deux, parlez-en, puis lisez la phrase. Fiche : 6-8 ans, dessin ; 9-12 ans, un exemple."
+          ask:
+            - "Pourquoi le tour 3 était-il plus difficile ?"
+          listenFor:
+            - "Il faut changer sans arrêt."
+        - minutes: 8
+          title: "Ce qui tire l’attention"
+          board: "« Tire l’attention » et « aide l’attention »"
+          read:
+            - phone-nearby-homework
+          do: "Par deux, idées pour un enfant qui travaille ; mise en commun en termes généraux : des idées seulement, sans rien ajouter. Lisez la phrase. Dites : « Un appareil pour apprendre, parler, entendre, voir ou se soigner peut rester : c’est un outil. » Fiche : 6-8 ans, entourer ; 9-12 ans, une raison."
+          ask:
+            - "Pourquoi un téléphone tout près pourrait-il gêner, même sans s’en servir ?"
+          listenFor:
+            - "On a envie de regarder, ça sonne."
+        - minutes: 3
+          title: "Pause active : statue !"
+          read:
+            - movement-break-attention
+          do: "Lisez la phrase, puis : « Observez-vous après. » Marche sur place ; à « statue ! », on se fige, trois fois ; qui reste assis bouge les bras. On se rassoit."
+          ask:
+            - "Après la pause, qu’avez-vous remarqué ?"
+          listenFor:
+            - "Plus réveillé ; j’ai chaud ; rien de spécial."
+          move: true
+        - minutes: 8
+          title: "Je choisis mon astuce"
+          do: "Lisez et mimez les astuces de la fiche. Chacun en choisit une, faisable seul, en classe ou à la maison, ou écrit la sienne, sans la dire à voix haute. Aidez tout bas. Chaque jour, avant un travail seul, à tous : « Pensez à votre astuce. »"
+          keep: true
+        - minutes: 7
+          title: "On partage, on compte"
+          do: "Qui veut montre son astuce au voisin. Affiche, sans nombre : « Cinq jours, chacun essaie son astuce. » Collez les deux fiches dans le cahier de liaison. Chaque matin, pompon à chacun : au pot de la boîte s’il a essayé, sinon à côté. Comptez le pot. À l’accueil, qui veut colorie sa case."
+          ask:
+            - "Jour 5, devant les totaux : qu’est-ce qui vous a aidés à essayer votre astuce ?"
+          keep: true
+  levels:
+    a: "6 à 8 ans (CP-CE1) : tout à voix haute ; au tableau, dessin par idée. Jeu : de 1 à 5 et de A à E. Mimez les astuces. Qui ne sait pas écrire dicte tout bas. CP : deux fois 20 minutes (coupure avant l’étape 4) ; collez vous-même."
+    b: "9 à 12 ans (CE2-CM2) : phrases écrites aux étapes 2 et 3. Plusieurs niveaux : même déroulé, fiche selon le lecteur, binômes mêlés. Chacun colorie sa case pour soi ; vous ne la regardez pas. Qui a fini dessine son astuce au dos."
+  watchFor:
+    - "Élève qui a du mal à se concentrer, avec ou sans diagnostic : jamais en exemple ; ne reliez cela ni aux écrans ni à la volonté. Télé allumée : merci, sans plus."
+    - "Leçons à la garderie, sans coin calme ou près d’une télé qu’il ne peut éteindre : chaque astuce se fait seul. Dites « là où tu travailles », pas « ton bureau »."
+    - "Tablette, ordinateur ou téléphone pour l’école, un handicap ou un soin : un outil qui reste, jamais un écran à éloigner. Sans téléphone : les autres astuces."
+    - "Maison : ne demandez rien. Disputes chez lui, faim, peur, très jeune, et souvent seul ou gardant des petits : rien au tableau, à l’écart, encadré de protection."
+  why:
+    - text: "Le « coût du changement de tâche » est établi en laboratoire (revue Monsell 2003) : après un changement, on répond plus lentement, souvent avec plus d’erreurs. Il est plus grand chez les jeunes enfants et baisse avec l’entraînement (2001, 152 personnes de 7 à 82 ans). Le jeu ne prouve rien ; il donne à sentir l’idée."
+      claim: attention-one-thing
+    - text: "Phrase prudente. Une méta-analyse de 2023 (22 études) trouve un effet négatif global de l’usage et de la simple présence d’un smartphone sur l’attention, la mémoire et la performance, très variable selon les études. Âges non donnés, surtout des adultes. Elle parle d’un téléphone : rien de vérifié sur la télé."
+      claim: phone-nearby-homework
+    - text: "Une méta-analyse de 2017 (39 études en primaire) : après une activité physique en classe, les élèves passent plus de temps « à la tâche » (effet 0,60), sans effet net sur les tests de mémoire ou d’attention ; une revue de 2020 (22 études) va dans le même sens. D’où la pause : on observe, on ne promet rien."
+      claim: movement-break-attention
+    - text: "Le consensus de l’AASM (2016) associe le fait de dormir régulièrement trop peu à des problèmes d’attention et d’apprentissage. Si « bien dormir » sort dans la colonne « aide », notez-le : le lien est très constant, mais c’est une association ; un élève distrait ne dort pas forcément mal. Voir la séance « Mon sommeil »."
+      claim: sleep-attention
+pupil:
+  a:
+    title: "Mon attention"
+    blocks:
+      - id: une-chose
+        type: draw
+        prompt: "Dessine-toi en train de faire une seule chose."
+        size: m
+      - id: tire
+        type: choose
+        prompt: "Entoure ce qui te tire ailleurs, parfois."
+        options:
+          - label: "Quelqu’un qui parle"
+            icon: glyph-talk
+          - label: "De la musique"
+            icon: glyph-music
+          - label: "Penser au goûter"
+            icon: glyph-dinner
+          - label: "Un téléphone tout près"
+        many: true
+      - id: objectif
+        type: goal
+        prompt: "Mon astuce quand je travaille"
+        options:
+          - label: "Je bouge à ma place avant."
+            icon: glyph-walk
+          - label: "Je commence par un petit bout."
+            icon: glyph-puzzle
+          - label: "Devant moi, juste mon travail."
+            icon: glyph-book
+          - label: "Je tourne le dos à l’écran."
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Chaque matin de classe : j’ai essayé ? Je colorie."
+  b:
+    title: "Mon attention, mon astuce"
+    blocks:
+      - id: fait-une-chose
+        type: fact
+        claim: attention-one-thing
+      - id: jeu
+        type: write
+        prompt: "À l’école, quand dois-tu faire deux choses à la fois ? Raconte ce qui se passe."
+        lines: 2
+      - id: fait-telephone
+        type: fact
+        claim: phone-nearby-homework
+      - id: pourquoi
+        type: write
+        prompt: "Pourquoi, à ton avis, un téléphone tout près peut-il gêner, même sans s’en servir ? Écris une raison."
+        lines: 2
+      - id: objectif
+        type: goal
+        prompt: "Choisis une astuce à essayer quand tu travailles, en classe ou à la maison, ou écris la tienne."
+        options:
+          - label: "Je pose loin l’écran qui ne sert pas."
+            icon: glyph-phone-basket
+          - label: "Je tourne le dos à l’écran allumé."
+          - label: "Je commence par une petite tâche."
+            icon: glyph-puzzle
+          - label: "Je bouge à ma place avant de commencer."
+            icon: glyph-walk
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Chaque matin de classe, colorie la case si tu as essayé ton astuce depuis la dernière fois. Essayer compte."
+poster:
+  headline: "Mon attention, mon astuce"
+  lines:
+    - "Quand on travaille, chacun choisit une astuce à essayer."
+    - "On l’essaie pendant cinq jours, et on compte ensemble."
+    - "Notre objectif de classe :"
+  writeIn: 3
+  claim: attention-one-thing
+tracker:
+  title: "Nos astuces d’attention"
+  unit: "pompons"
+  how: "Chaque matin, à l’entrée, un pompon à chacun dans la boîte : au pot s’il a essayé son astuce ; à côté, ce n’est pas raté. Comptez le pot. Essayer compte."
+  days: 5
+family:
+  title: "Une astuce pour le moment du travail"
+  message: "Aujourd’hui en classe, nous avons parlé de l’attention. Votre enfant a choisi une astuce à essayer cinq jours quand il ou elle travaille, en classe ou à la maison. Ce n’est pas une règle pour la maison : c’est son essai."
+  together:
+    title: "À faire ensemble, votre enfant vous guide"
+    steps:
+      - "Votre enfant vous montre sa fiche, collée dans ce cahier, et vous fait voir l’astuce choisie."
+      - "Quand vous le pouvez, cherchez ensemble où l’essayer : un bout de table, un coin, ici ou ailleurs. Une pièce partagée convient aussi."
+      - "Le lendemain, votre enfant vous raconte comment ça s’est passé. Essayer compte, même si ce n’était pas facile."
+  slip: "Coupon facultatif : notre enfant nous a présenté son astuce."
+show:
+  - title: "Mon attention"
+    text: "Un jeu, des idées, puis chacun choisit une astuce pour quand il travaille."
+  - title: "Le jeu du 1, A, 2, B"
+    text: "Tour 1 : on compte. Tour 2 : l’alphabet. Tour 3 : on mélange, 1, A, 2, B… Chacun pour soi, tout bas."
+  - title: "Pourquoi le tour 3 est-il plus difficile ?"
+    text: "Parlez-en à deux, puis dessinez ou écrivez sur la fiche."
+    claim: attention-one-thing
+  - title: "Ce qui tire l’attention"
+    text: "Deux colonnes : ce qui tire l’attention, ce qui l’aide, quand on travaille."
+    claim: phone-nearby-homework
+  - title: "Pause active : statue !"
+    text: "Marche sur place ; au signal, statue. Puis observe-toi : comment te sens-tu pour travailler ?"
+    claim: movement-break-attention
+  - title: "Mon astuce"
+    text: "Je choisis une astuce et je l’essaie pendant cinq jours, en classe ou à la maison. Essayer compte."
+  - title: "Notre compte de classe"
+    text: "Chaque matin de classe, chacun reçoit un pompon et le lâche dans la boîte, main fermée : dans le pot s’il a essayé, à côté sinon."

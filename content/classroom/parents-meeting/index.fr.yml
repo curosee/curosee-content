@@ -1,0 +1,129 @@
+translationKey: parents-meeting
+kind: meeting
+order: 8
+status: pilot
+draft: false
+minutes: 30
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: source
+icon: glyph-talk
+title: "Écrans : une réunion de parents"
+bigIdea: "Au-delà d’un nombre d’heures, on peut regarder le sommeil, l’écran la nuit, le dehors et des règles faites ensemble."
+skill: "Présenter le travail de la classe et parler des heures d’écran sans chiffre inventé et sans juger les familles."
+description: "Une réunion de parents de 30 minutes, sans vidéoprojecteur : ce que fait la classe, la question des heures, le sommeil, le dehors, une fiche à emporter."
+claims:
+  - no-daily-number
+  - sleep-need
+  - screens-in-bedroom
+  - daylight-eyes
+  - family-rules-together
+  - goal-and-tracking
+programme:
+  - place: "France · CP · Sciences et technologie (2026)"
+    text: "Identifier quelques règles d’hygiène de vie au quotidien et les relier à sa santé (sommeil, variété alimentaire, activité physique régulière, repos, lavage des mains et du corps, brossage des dents, limitation des temps d’écran)."
+    url: "https://www.education.gouv.fr/sites/default/files/document/annexe-1-programme-de-sciences-et-technologie-du-cycle-2-519020.pdf"
+  - place: "France · Toutes les classes · Circulaire de rentrée 2025 (BO n° 27)"
+    text: "…à limiter l’exposition excessive aux écrans et à s’assurer de la plus-value pédagogique du numérique. Cette approche sera présentée et expliquée régulièrement aux familles, plus particulièrement en début d’année scolaire."
+    url: "https://www.education.gouv.fr/sites/default/files/boenjs_27.pdf"
+teacher:
+  goal: "Les parents savent ce que fait la classe, entendent une réponse honnête sur les heures d’écran et repartent avec une fiche, sans se sentir jugés."
+  materials:
+    - "Le document pour les familles, un par famille, dans sa langue s’il existe"
+    - "Celui des absents part au cahier de liaison ; un second à qui le demande"
+    - "Fiches élève vierges et fiche famille d’une séance (« Mon sommeil »), à afficher"
+    - "Le tableau ou une grande feuille, un feutre et des aimants"
+    - "Les noms des contacts de l’école (direction, santé scolaire, psychologue)"
+  parts:
+    - steps:
+        - minutes: 3
+          title: "Accueil sans jugement"
+          board: "Chaque maison est différente. Ici, personne n’est jugé."
+          do: "Dites : « Je dis ce que fait la classe, pas ce que chaque famille doit faire. La santé n’est pas mon métier. On parle des enfants en général, sans prénom. »"
+          keep: true
+        - minutes: 5
+          title: "Ce que fait la classe"
+          do: "Affichez des fiches vierges : une idée par séance, une habitude que l’enfant choisit, une fiche dans le cahier. Rien n’est noté ni demandé sur les heures. Un appareil dont un enfant a besoin pour parler, entendre, voir, apprendre ou se soigner n’est jamais compté. Ne promettez pas moins d’écrans."
+        - minutes: 5
+          title: "La question des heures"
+          read:
+            - no-daily-number
+            - sleep-need
+          do: "Dites : « Voici ce que nous lisons aux élèves. » Lisez le premier texte, sans rien ajouter. Dites : « Pour le sommeil, il y a un repère, pas une note », puis le second. Par deux, quelques réponses, puis le tableau."
+          board: "À regarder : le sommeil, l’écran la nuit, le dehors, les règles faites ensemble."
+          ask:
+            - "Au-delà des heures, que regarder chez un enfant ?"
+          listenFor:
+            - "Sa fatigue, son humeur, le jeu dehors, ce qu’il regarde."
+          keep: true
+        - minutes: 6
+          title: "La nuit, et le dehors"
+          read:
+            - screens-in-bedroom
+            - daylight-eyes
+          do: "Lisez les deux textes. Dites : « Des repères, pas des ordres. Un écran peut dormir loin du lit, même sans chambre à soi. Un appareil nécessaire peut rester. » Par deux, une idée générale ; quelques-unes au tableau, sans heure."
+          ask:
+            - "Qu’est-ce qui aide un enfant à dormir ? À jouer dehors ?"
+          listenFor:
+            - "Une histoire ; le téléphone qui charge ailleurs ; le parc."
+        - minutes: 7
+          title: "Ce qui marche déjà"
+          read:
+            - family-rules-together
+          do: "Lisez la phrase. Dites : « Chaque famille décide. » Par deux, entre familles si possible, dans sa langue, une chose qui marche, chez soi ou ailleurs, jamais ce qui va mal ; on peut juste écouter. Personne ne rapporte ce que l’autre a dit. Puis quelques idées, sans nom ni heure."
+          board: "Idées qui marchent :"
+          listenFor:
+            - "Lire le soir. Décider ensemble quand la tablette s’arrête."
+        - minutes: 4
+          title: "La fiche, et si l’on s’inquiète"
+          do: "Distribuez le document et lisez-le : rien à signer ni à renvoyer. Nommez les contacts. À qui veut : reparler à part, ou le relire."
+          board: "Un souci : l’enseignant, la direction, la santé scolaire, votre médecin."
+          keep: true
+  levels:
+    a: "Parents d’enfants de 6 à 8 ans (CP-CE1) : montrez la fiche à images. L’enfant entoure et dessine. Dites : « Il vous racontera son choix ; regardez la fiche avec lui. » Exemples : une histoire, dans la langue de la maison, un jeu dehors."
+    b: "Parents d’enfants de 9 à 12 ans (CE2-CM2) : montrez la fiche écrite ; l’enfant explique son choix. Téléphone, réseaux : « Vérifiez la règle là où vous vivez », sans âge ni chiffre. Conseil d’école : étapes marquées, sans échange par deux."
+  watchFor:
+    - "« Combien ? » : « À cet âge, l’OMS et les experts français n’en donnent pas ; le Canada, l’Australie, si. » Sans chiffre. Ni diagnostic ni règle : leur médecin."
+    - "Un parent fait la leçon, en vise un autre ou a honte : coupez poliment, redites « chaque maison est différente », reprenez. Prénom cité : arrêtez doucement."
+    - "« L’école donne trop d’écrans » : dites ce que la classe utilise, jamais l’outil d’un élève, ou notez la question pour la direction ou le conseil d’école."
+    - "Violence contre un parent ou un enfant, adulte inquiétant en ligne : à part, sans enquêter, promettre le secret ni avertir la famille ; encadré le jour même."
+  why:
+    - text: "L’OMS (2020) demande de limiter les écrans de loisir sans chiffre, faute de preuves dose-effet. La commission Écrans (2024) : « tout seuil serait nécessairement arbitraire ». L’AAP (2026) invite à aller au-delà des limites de temps. Le Canada ou l’Australie donnent un chiffre : ne dites pas que personne n’en donne."
+      claim: no-daily-number
+    - text: "Sommeil : 9 à 11 h par 24 h de 6 à 13 ans (National Sleep Foundation, citée par la commission Écrans, 2024) ; l’AASM (2016) dit 9 à 12 h. Chambre : une méta-analyse de 2016, surtout d’adolescents, relie un écran utilisé au coucher, ou dans la chambre sans servir, à un sommeil trop court. Un lien, pas une preuve."
+      claim: screens-in-bedroom
+    - text: "Revue Cochrane 2024 : 5 essais, surtout des écoliers de 6 à 9 ans, tous en Asie de l’Est. À deux ans (3 essais), un peu moins d’enfants deviennent myopes avec plus de temps dehors (certitude modérée). On dit « aide à protéger », jamais « empêche ». Aucun essai en France."
+      claim: daylight-eyes
+    - text: "Conseil d’experts, pas résultat d’essai : la commission Écrans (2024) veut promouvoir « le dialogue parents-enfants permettant d’établir ensemble les règles d’usage » ; l’AAP (2026) dit d’écouter les enfants pour trouver des limites qui tiennent. L’enfant n’est jamais responsable des règles de sa famille."
+      claim: family-rules-together
+    - text: "Pourquoi une habitude choisie : sur 204 études (0 à 18 ans), les programmes du groupe « objectifs, retour et planification » ont un effet un peu plus grand. Mais les effets sont petits ; corrigé du biais de publication, l’effet global devient presque nul. D’où : la classe ne promet pas moins d’écrans."
+      claim: goal-and-tracking
+family:
+  title: "Les écrans : ce que fait la classe"
+  message: "En classe, votre enfant choisit parfois une petite habitude à essayer : sommeil, dehors ou écrans. Ce n’est pas une règle pour la maison : chaque famille garde ses choix. Rien à signer ni à renvoyer. Une question ? Parlez-en à l’école."
+  together:
+    title: "La semaine où une fiche arrive, votre enfant vous guide"
+    steps:
+      - "Votre enfant vous montre la fiche collée dans le cahier de liaison."
+      - "Il ou elle vous explique l’habitude choisie, et pourquoi."
+      - "Si vous voulez, demandez ce qui l’aidera à y penser. Essayer compte, même quand ce n’est pas facile."
+show:
+  - title: "Écrans : une réunion de parents"
+    text: "Chaque maison est différente. Ici, personne n’est jugé. On parle des enfants en général."
+  - title: "Ce que fait la classe"
+    text: "Une idée par séance, une petite habitude que l’enfant choisit, une fiche qui rentre dans le cahier de liaison. Pas de note, et tout compte de la classe est anonyme."
+  - title: "La question des heures"
+    text: "Au-delà des heures, on peut regarder le sommeil, l’écran la nuit, le dehors et des règles faites ensemble."
+    claim: no-daily-number
+  - title: "La nuit"
+    text: "Un écran peut dormir loin du lit, même sans chambre à soi. Un appareil dont l’enfant a besoin peut rester près de lui."
+    claim: screens-in-bedroom
+  - title: "Le dehors"
+    text: "Par deux : qu’est-ce qui aide un enfant à jouer dehors ?"
+    claim: daylight-eyes
+  - title: "Par deux : ce qui marche déjà"
+    text: "Une chose qui marche pour un enfant de cet âge, chez soi ou ailleurs. On peut juste écouter. Personne ne rapporte ce que l’autre a dit."
+    claim: family-rules-together
+  - title: "Une question, un souci ?"
+    text: "Parlez-en après la réunion à l’enseignant, à la direction, à la santé scolaire ou à votre médecin."

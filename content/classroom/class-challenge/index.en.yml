@@ -1,0 +1,267 @@
+translationKey: class-challenge
+kind: challenge
+order: 7
+status: pilot
+draft: false
+minutes: 45
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "88875110d38e7c6f"
+icon: glyph-board-game
+title: "Ten days to try other things"
+bigIdea: "In our free time, we can try things other than screens, then keep what we like."
+skill: "I make my list of ideas, try them for ten school days and choose what I keep."
+description: "A class challenge for ages 6 to 12: a 45-minute session to get ready, a short routine each morning for ten school days, then what we keep."
+claims:
+  - goal-and-tracking
+  - no-daily-number
+  - move-60
+  - family-rules-together
+programme:
+  - place: "United States · Grades 1–5 · National Health Education Standards (2024)"
+    text: "Supports Standard 6, goal-setting (indicators 6.2.2, 6.2.5, 6.2.6, 6.5.1, 6.5.5, 6.5.6: choose a health goal, act on it, track progress, reflect on the results), and Standard 7, health-promoting practices (7.2.1, 7.5.2)."
+    url: "https://education.vermont.gov/sites/aoe/files/documents/2024_National_Health_Education_Standards_Educator_Kit.pdf"
+  - place: "United States · Grade 3 · Common Core ELA, Speaking and Listening"
+    text: "Supports SL.3.1: “Engage effectively in a range of collaborative discussions (one-on-one, in groups, and teacher-led) with diverse partners on grade 3 topics and texts…”"
+    url: "https://www.thecorestandards.org/ELA-Literacy/SL/3/"
+  - place: "United States · CASEL framework · Self-management"
+    text: "Builds self-management, which CASEL describes with examples such as “Setting personal and collective goals”."
+    url: "https://casel.org/fundamentals-of-sel/what-is-the-casel-framework/"
+teacher:
+  goal: "The class plans its free time; each child tries two or three ideas for ten school days, then keeps the one they like."
+  materials:
+    - "Student sheet, one each: ages 6 to 8 or 9 to 12, by reading level"
+    - "Family sheet, one each, challenge dates written on the master; none comes back"
+    - "Take-home folders; a stapler to join the two sheets"
+    - "A box no one can see into, hand hole, cup glued inside to its bottom; pompoms"
+    - "The class poster, the ten-day class tracker and a large sheet for the list"
+    - "No projector needed. Your planner, to note the check-in four weeks later"
+  parts:
+    - title: "Before: the launch session"
+      steps:
+        - minutes: 6
+          title: "Our free time"
+          board: "Free time: morning, after school, evening, weekend"
+          do: "Whole class. Write answers under each one, without judging; screens too, like everything else."
+          ask:
+            - "What does a child your age do at these times?"
+          listenFor:
+            - "TV, video games, being bored, playing outside, reading."
+        - minutes: 12
+          title: "Our list of ideas"
+          read:
+            - move-60
+          board: "Alone · With others · Indoors · Outdoors · Nothing to buy"
+          do: "In pairs: an idea per board word, with what you already have. Share on the board, word and drawing; copy to the large sheet later. Read the sentence."
+          ask:
+            - "Which ones get you moving?"
+          listenFor:
+            - "Tag, biking, dancing, hide-and-seek; not drawing."
+        - minutes: 2
+          title: "Movement break: act out our ideas"
+          do: "Stand up: act out three list ideas in silence. Everyone moves the way they can. Sit back down, whispering."
+          move: true
+        - minutes: 10
+          title: "I choose my ideas"
+          do: "Hand out sheets. Each child picks two or three ideas they can do alone, tonight, wherever they are, without saying them aloud. Ages 6–8 circle; their own idea, if any, whispered to you. Ages 9–12 check, write, answer the “moving” question."
+          ask:
+            - "What makes an idea easy to do tonight?"
+          listenFor:
+            - "I have what I need, it’s short, I can do it alone."
+          keep: true
+        - minutes: 8
+          title: "The family choice"
+          read:
+            - no-daily-number
+          do: "Show the family sheet: the family checks one box, or none; nothing comes back. Read the sentence. Say: “Your challenge is your list, whatever your family chooses. A device you need for talking, hearing, seeing, learning or health can stay, and so can schoolwork on a screen.”"
+          ask:
+            - "Why isn’t there one number for everyone?"
+          listenFor:
+            - "Families are different; our days aren’t the same."
+        - minutes: 7
+          title: "The morning box"
+          do: "Read the poster. Show the box and its cup: each morning at the door, everyone gets a pompom and drops it in the box, hand closed: into the cup if “yesterday I did one thing from my list”, beside the cup if not. Say: “Nobody sees who; beside the cup, you’re still in the challenge.” Staple both sheets for the folder."
+          ask:
+            - "What will help you remember your list tonight?"
+          keep: true
+    - title: "Each morning: the five-minute routine"
+      steps:
+        - minutes: 1
+          title: "The box at the door"
+          do: "At the door, one pompom each, dropped in the box, hand closed: into the cup if “yesterday I did one thing from my list”, beside it if not. A child counts the cup with you; write the total; empty the box. No names, no rewards, no goal number; never ask who. At arrival, anyone may color in their square."
+          keep: true
+        - minutes: 2
+          title: "Idea of the day"
+          do: "A different volunteer each day shares an idea for tonight; added to the large sheet, it joins everyone’s list. If no one volunteers, suggest one."
+          ask:
+            - "How can you do it alone? And with others?"
+            - "On day 5, instead of the idea of the day, with the totals, without trying to find out who: what helps you remember?"
+          listenFor:
+            - "A fort: alone, with a chair; with others, with blankets."
+        - minutes: 2
+          title: "Movement break: today’s move"
+          do: "Stand up. Whoever shared today’s idea (day 5: you) acts it out in one move; the class copies it five times, then stretches. Everyone moves the way they can."
+          move: true
+    - title: "After: what we keep"
+      steps:
+        - minutes: 5
+          title: "Our totals"
+          do: "After day 10 (or day 7, for a shorter challenge), point to the class tracker. Look at the totals together, without trying to find out who or comparing with another class. Remind them that everyone took part with their list."
+          ask:
+            - "What do you notice about our totals?"
+            - "What helped the class remember?"
+          listenFor:
+            - "Fewer after the weekend; it goes up and down."
+            - "The box, the idea of the day, the sheet in the folder."
+        - minutes: 10
+          title: "What I keep"
+          do: "Open the folders. On their sheet, each child picks an idea to keep, doable alone: ages 6–8 draw it; ages 9–12 write it and a reason. Nobody has to say it aloud; anyone may show a partner."
+          ask:
+            - "What makes you want to keep an idea?"
+          listenFor:
+            - "It was fun, it’s easy, I did it with my sister."
+          keep: true
+        - minutes: 2
+          title: "Movement break: statues"
+          do: "Stand up: act out three list ideas, freezing into statues at the signal. Everyone moves the way they can."
+          move: true
+        - minutes: 8
+          title: "Our class sentence"
+          board: "What our class keeps:"
+          do: "In pairs, one sentence about what the class keeps, no names: said aloud (ages 6–8), on a mini whiteboard (ages 9–12). Share; the class picks one for the poster."
+          ask:
+            - "What do we want to keep, all together?"
+          listenFor:
+            - "The idea of the day after the weekend, reading after lunch, the list on the wall."
+        - minutes: 5
+          title: "Four weeks later"
+          do: "Write the date four school weeks after the last day in your planner and on the poster. That morning, same box, one pompom each: into the cup if “yesterday I did the thing I kept”, beside it if not. Write the total under the last square, then ask the question."
+          ask:
+            - "What helps an idea last?"
+          listenFor:
+            - "Remembering it, doing it at the same time, doing it with someone."
+  levels:
+    a: "Ages 6 to 8 (grades 1–2): read everything aloud; on the board, a word and drawing per idea. Non-writers whisper theirs to you. Age 6: launch in two halves, split before step 3; you staple the sheets; hand each child a pompom at the door."
+    b: "Ages 9 to 12 (grades 3–6): written ideas, the “moving” question, why they keep their idea. Mixed grades: same steps, sheet by reading level, mixed pairs; an older child reads instructions to a younger one. Early finishers add to the list."
+  watchFor:
+    - "A child mentions their family’s choice, hours or rules? Thank them, no comment. A shelter, two homes, alone in the evening: ask nothing; their list is enough."
+    - "For some, a screen is the calm time: the challenge adds ideas, it takes no screen away. A pompom beside the cup still means taking part; no one has to pretend."
+    - "After a day off, “yesterday” means the day before, even with no school; earlier days are not made up. Arrived after the count? No pompom that day, not a word."
+    - "Fear of someone or being left unattended, something seen (stop gently, thank), if very young: often alone or looking after little ones. Aside, safeguarding box."
+  why:
+    - text: "A 2021 meta-analysis of 204 studies (ages 0 to 18): average effect 0.145 with the “Goals, Feedback and Planning” group of techniques, 0.001 without. The effects are small; corrected for publication bias, the overall effect falls close to zero. So this challenge promises no drop in screen time."
+      claim: goal-and-tracking
+    - text: "This kit has no measure of what lasts after a challenge this short. So the third part has each child choose what to keep, and the class checks again a month later. Nothing is promised about what comes after."
+    - text: "Neither WHO (2020) nor the AAP (2026) gives a number of screen hours a day at this age; the AAP advises moving beyond simple time limits, and France’s 2024 screens commission finds any threshold would be arbitrary. So there are three family choices, none better than another, and no counting of hours in class."
+      claim: no-daily-number
+    - text: "France’s 2024 screens commission backs parent-child dialogue to set the rules of use together, and the AAP (2026) says to listen to children to find limits that stick: expert advice, not a trial result. A child is never responsible for the family’s rules; they take part through their list, whatever the family chooses."
+      claim: family-rules-together
+    - text: "WHO (2020) advises ages 5 to 17 to get at least 60 minutes a day, on average, of moderate to vigorous activity. Many ideas on the list get children moving. This is neither a goal of the challenge nor something it measures."
+      claim: move-60
+pupil:
+  a:
+    title: "My ideas to try"
+    blocks:
+      - id: mes-idees
+        type: choose
+        prompt: "Circle two or three ideas."
+        options:
+          - label: "Reading"
+            icon: glyph-book
+          - label: "Drawing"
+            icon: glyph-paint
+          - label: "Singing"
+            icon: glyph-music
+          - label: "Making up a story"
+            icon: glyph-talk
+          - label: "Making up a game"
+            icon: glyph-board-game
+          - label: "Moving, dancing"
+            icon: glyph-walk
+        many: true
+      - id: mon-idee
+        type: goal
+        prompt: "My own idea"
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Each school morning, I think of yesterday. Did I do one thing from my list? I color the square."
+      - id: je-garde
+        type: draw
+        prompt: "At the end, draw the idea you keep."
+        size: m
+  b:
+    title: "My ideas to try"
+    blocks:
+      - id: mes-idees
+        type: choose
+        prompt: "Check two or three ideas to try in your free time."
+        options:
+          - label: "Reading a book or a comic"
+            icon: glyph-book
+          - label: "Drawing or coloring"
+            icon: glyph-paint
+          - label: "Making up a story or a riddle"
+            icon: glyph-talk
+          - label: "Singing, making up a song"
+            icon: glyph-music
+          - label: "Making up a game"
+            icon: glyph-board-game
+          - label: "Moving: dancing, stretching, acting out"
+            icon: glyph-walk
+        many: true
+      - id: mes-idees-a-moi
+        type: write
+        prompt: "Write one or two ideas of your own, from the class list or made up."
+        lines: 2
+      - id: fait-bouger
+        type: fact
+        claim: move-60
+      - id: bouger
+        type: write
+        prompt: "Which of your ideas gets you moving, in your own way? If none does, which one could you add?"
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Each school morning, color in the square if you did one thing from your list the day before. Trying counts."
+      - id: je-garde
+        type: write
+        prompt: "At the end of the challenge: which idea from your list do you want to keep? Explain why in one sentence."
+        lines: 2
+poster:
+  headline: "Ten days to try other things"
+  lines:
+    - "In our free time, each of us tries the ideas on our list."
+    - "Each morning, one total for the whole class, with no names."
+    - "What our class keeps:"
+  writeIn: 3
+tracker:
+  title: "Our ideas, day by day"
+  unit: "pompoms"
+  how: "Each school morning, one pompom each in the box: into the cup if they did one thing from their list yesterday, beside it if not. Count the cup, empty the box."
+  days: 10
+family:
+  title: "Ten days to try other things, your way"
+  message: "In class, your child chose ideas for their free time, to try for ten school days. Check one box, or none: every choice is fine, and nothing comes back. Your child’s own list is the challenge. Homework and needed devices are not part of it."
+  together:
+    title: "On the first evening, your child leads"
+    steps:
+      - "Your child shows you their list, in this folder, and the two or three ideas they chose."
+      - "When you can, find a moment together when each idea could fit in at home, with what you already have."
+      - "On the following days, your child can tell you about an idea they tried. Trying counts, even a little, whether or not you checked a box."
+  choices:
+    - "No screens just for fun during the whole challenge."
+    - "Our own rule, which we choose together."
+    - "A little less screen time just for fun than usual."
+show:
+  - title: "Ten days to try other things"
+    text: "In our free time, we try things other than screens, then keep what we like."
+  - title: "Our list of ideas"
+    text: "Alone, with others, indoors, outdoors, with nothing to buy: what ideas do we have for our free time?"
+    claim: move-60
+  - title: "The morning box"
+    text: "Each school morning, everyone drops a pompom in the box with a closed hand: into the cup if they did one thing from their list yesterday, beside it if not."
+  - title: "What we keep"
+    text: "Each of us keeps one idea from our list. The class writes its sentence on the poster."

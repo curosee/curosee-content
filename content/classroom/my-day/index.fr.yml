@@ -1,0 +1,219 @@
+translationKey: my-day
+kind: session
+order: 2
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: source
+icon: glyph-ball
+title: "Ma journée"
+bigIdea: "Dans ma journée : le sommeil, l’école, le mouvement, le jeu, les autres, les écrans… et un moment que je choisis."
+skill: "J’ajoute à ma journée une chose que j’aime faire sans écran, et je l’essaie pendant cinq jours."
+description: "Une séance de 40 minutes pour les 6 à 12 ans : la journée d’un enfant imaginaire, la place de chaque chose, et un moment sans écran à essayer cinq jours."
+claims:
+  - sleep-need
+  - move-60
+  - no-daily-number
+  - family-rules-together
+  - goal-and-tracking
+programme:
+  - place: "France · CP · Sciences et technologie (2026)"
+    text: "Observer son rythme d’activité quotidien (sommeil, activité physique, activité intellectuelle, repos et relaxation)."
+    url: "https://www.education.gouv.fr/sites/default/files/document/annexe-1-programme-de-sciences-et-technologie-du-cycle-2-519020.pdf"
+  - place: "France · CP · Sciences et technologie (2026)"
+    text: "Identifier quelques règles d’hygiène de vie au quotidien et les relier à sa santé (sommeil, variété alimentaire, activité physique régulière, repos, lavage des mains et du corps, brossage des dents, limitation des temps d’écran)."
+    url: "https://www.education.gouv.fr/sites/default/files/document/annexe-1-programme-de-sciences-et-technologie-du-cycle-2-519020.pdf"
+  - place: "France · CP à CE2 · Français, langage oral (2024)"
+    text: "Le professeur intègre les séances consacrées à la pratique de l’oral (écouter, raconter, décrire, expliquer, prendre part à des échanges) dans les séquences constitutives des divers enseignements…"
+    url: "https://education.gouv.fr/sites/default/files/ensel135_annexe3.pdf"
+  - place: "France · CM1 · Enseignement moral et civique (2024)"
+    text: "aborder la question du droit à la déconnexion numérique et de son importance pour la santé mentale et physique."
+    url: "https://canabae.enseigne.ac-lyon.fr/spip/IMG/pdf/1_programme_emc_2024.pdf"
+  - place: "France · CP à CM2 · 30 min d’APQ, fiche DSDEN 54 citant la note de 2022"
+    text: "Elles peuvent être fractionnées et combinées sur les différents temps scolaires (par exemple sous forme de pauses actives), en articulation ou en lien avec les temps d’enseignement."
+    url: "https://sites.ac-nancy-metz.fr/dsden54-circo/ienvandoeuvre/sites/ienvandoeuvre/IMG/pdf/apq_explications_et_informations.pdf"
+teacher:
+  goal: "Chaque élève voit, dans la journée d’un enfant imaginaire, la place du sommeil, du mouvement et des écrans, puis choisit un moment sans écran pour cinq jours."
+  materials:
+    - "Fiche élève, une par élève : 6 à 8 ans ou 9 à 12 ans, selon le lecteur"
+    - "Fiche famille, une par élève ; coupon facultatif, jamais réclamé"
+    - "Le cahier de liaison, où l’on colle les deux fiches pliées ; de la colle"
+    - "Crayons de couleur ; des livres de la classe à prêter ; des feuilles"
+    - "Une boîte opaque percée pour la main, un pot collé au fond ; des pompons"
+    - "L’affiche (trace écrite) et le tableau de suivi ; pas de vidéoprojecteur"
+  parts:
+    - steps:
+        - minutes: 6
+          title: "La journée de Noa"
+          board: "Noa : école, dîner, dormir, récré, dessin animé, petit-déjeuner, jeu avec sa sœur, trajet à pied"
+          do: "Noa, enfant imaginaire d’une autre école. Par deux, remettre ses moments dans l’ordre, puis frise au tableau, du matin à la nuit. On parle de Noa, pas de soi."
+          listenFor:
+            - "Le petit-déjeuner, puis le trajet."
+        - minutes: 8
+          title: "Dormir et bouger"
+          read:
+            - sleep-need
+            - move-60
+          do: "Distribuez les fiches. Lisez les phrases ; ne comparez jamais les heures des élèves. Fiche : entourer (6-8 ans), deux phrases (9-12 ans). Sur la frise, coloriez la nuit, fléchez où Noa bouge."
+          ask:
+            - "Chez Noa, quel moment est le plus long ?"
+            - "Quand Noa respire-t-il plus vite ?"
+          listenFor:
+            - "L’école ! Non, la nuit."
+            - "À la récré, avec sa sœur."
+        - minutes: 6
+          title: "Et les écrans ?"
+          read:
+            - no-daily-number
+          do: "Lisez, puis dites : « Chez soi, la famille décide. Ici, on ne compte pas d’heures : chaque chose a sa place, les écrans aussi, sans prendre toute la place. Un appareil pour parler, entendre, voir, apprendre ou se soigner n’est pas un écran. » Par deux : qu’ajouterait Noa, sans écran ? Ajoutez-le à la frise."
+          listenFor:
+            - "Du vélo, une BD, des cartes."
+            - "« Alors, autant qu’on veut ? » Redites la phrase."
+        - minutes: 2
+          title: "Pause active"
+          do: "En silence, on mime Noa : s’étirer, marcher, lancer le ballon, pédaler ou bouger les bras. On dort en boule, on se rassoit en chuchotant."
+          move: true
+        - minutes: 10
+          title: "Mon moment sans écran"
+          do: "Chacun dessine (6-8 ans) ou écrit (9-12 ans) ce qu’il aime faire sans écran, puis choisit sur la fiche une chose faisable seul aujourd’hui, ou écrit la sienne, sans la dire. La récré compte. Aidez tout bas."
+          ask:
+            - "Qu’est-ce qui rend une chose facile ?"
+          listenFor:
+            - "C’est court, j’ai ce qu’il faut."
+          keep: true
+        - minutes: 8
+          title: "On partage, on compte"
+          do: "Qui veut montre sa fiche au voisin. Affiche, sans nombre : « Cinq jours, chacun essaie son moment sans écran. » Collez les fiches dans le cahier de liaison. Chaque matin, pompon à chacun : au pot s’il a essayé la veille ; à côté, ce n’est pas raté. Comptez le pot. À l’accueil, qui veut colorie sa case."
+          ask:
+            - "Qu’est-ce qui vous aidera à y penser ?"
+            - "Jour 5, devant les totaux : qu’est-ce qui a aidé ?"
+          keep: true
+  levels:
+    a: "6 à 8 ans (CP-CE1) : tout à voix haute ; frise en classe entière, en dessins. La nuit : « plus longue qu’une journée d’école ». Dictée à l’adulte tout bas. Prêtez livre ou feuille. CP : deux fois 20 min (coupure étape 4) ; collez vous-même."
+    b: "9 à 12 ans (CE2-CM2) : phrases écrites aux étapes 2 et 5. Étape 1 : faites justifier l’ordre. Plusieurs niveaux : même déroulé, fiche selon le lecteur, binômes mêlés. Prêtez livre ou feuille. Qui a fini dessine son moment au dos."
+  watchFor:
+    - "Deux maisons, une pièce : chaque choix se fait seul, la récré compte. Trop jeune pour rentrer seul ou garder un petit ? Suivez l’encadré de protection."
+    - "Ne faites jamais dire l’heure du coucher, les écrans, les appareils ou les règles de la maison. Un élève en parle, ou n’a aucun écran ? Merci, sans commentaire."
+    - "Un élève raconte sa propre journée ? Revenez doucement à Noa. « Je m’ennuie », « papa est sur son téléphone » : merci, sans commentaire."
+    - "Peur de quelqu’un, de rester sans adulte, vidéo vue, souci à la maison : arrêtez-le doucement, remerciez-le, reprenez à l’écart, suivez l’encadré de protection."
+  why:
+    - text: "Le repère de 9 à 11 heures par 24 heures, de 6 à 13 ans, vient d’une table de la National Sleep Foundation reprise par la commission Écrans (2024) ; l’AASM (2016) dit 9 à 12 heures. Sur la frise de Noa, c’est le plus long moment. C’est un repère de santé, pas une note : on ne compare pas les élèves."
+      claim: sleep-need
+    - text: "OMS 2020, 5 à 17 ans : en moyenne au moins 60 minutes par jour d’activité modérée à soutenue sur la semaine ; « respirer plus vite » le dit en mots d’enfant. Recommandation forte, certitude modérée. On le cherche dans la journée de Noa, jamais dans celle des élèves."
+      claim: move-60
+    - text: "L’OMS (2020) demande de limiter les écrans de loisir sans donner de chiffre, faute de preuves dose-effet ; la commission Écrans (2024) écrit que « tout seuil serait nécessairement arbitraire ». Le Canada ou l’Australie en donnent un. D’où la séance : on ne compte pas les heures, on regarde la place de chaque chose."
+      claim: no-daily-number
+    - text: "Conseil d’experts, pas un résultat d’essai : à propos des jeux vidéo, la commission Écrans (2024) veut promouvoir le dialogue parents-enfants pour établir ensemble les règles d’usage ; l’AAP (2026) conseille d’écouter les enfants. La fiche famille ne fixe donc ni règle ni horaire, et n’en charge jamais l’enfant."
+      claim: family-rules-together
+    - text: "Une revue de 204 études (0 à 18 ans) : les programmes du groupe « objectifs, retour et planification » ont un peu mieux marché (effet 0,145, contre 0,001 sans) ; corrigé du biais de publication, l’effet global tombe presque à zéro. On ne promet donc pas moins d’écran : on essaie, on compte ensemble, on en parle."
+      claim: goal-and-tracking
+pupil:
+  a:
+    title: "Ma journée"
+    blocks:
+      - id: bouger
+        type: choose
+        prompt: "Entoure ce qui fait bouger le corps."
+        options:
+          - label: "Marcher"
+            icon: glyph-walk
+          - label: "Faire du vélo"
+            icon: glyph-bike
+          - label: "Jouer au ballon"
+            icon: glyph-ball
+          - label: "Lire"
+            icon: glyph-book
+          - label: "Faire un puzzle"
+            icon: glyph-puzzle
+        many: true
+      - id: j-aime
+        type: draw
+        prompt: "Dessine ce que tu aimes faire sans écran."
+        size: m
+      - id: objectif
+        type: goal
+        prompt: "Mon moment sans écran"
+        options:
+          - label: "Je dessine."
+            icon: glyph-paint
+          - label: "Je lis ou je regarde un livre."
+            icon: glyph-book
+          - label: "Je joue à un jeu où je bouge."
+            icon: glyph-ball
+          - label: "Je chante une chanson."
+            icon: glyph-music
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Chaque matin de classe : hier, j’ai essayé ? Je colorie."
+  b:
+    title: "Ma journée, mon moment sans écran"
+    blocks:
+      - id: fait-bouger
+        type: fact
+        claim: move-60
+      - id: noa-bouge
+        type: write
+        prompt: "Dans la journée de Noa, quand bouge-t-il assez pour respirer plus vite ? Réponds en deux phrases."
+        lines: 3
+      - id: j-aime
+        type: write
+        prompt: "Écris trois choses que tu aimes faire sans écran. Pour l’une, explique pourquoi."
+        lines: 4
+      - id: objectif
+        type: goal
+        prompt: "Choisis une chose que tu peux faire sans aide, à ajouter à ta journée pendant cinq jours, ou écris la tienne."
+        options:
+          - label: "Je lis quelques pages d’un livre."
+            icon: glyph-book
+          - label: "Je dessine ou j’écris une histoire."
+            icon: glyph-paint
+          - label: "Je joue à un jeu où je bouge."
+            icon: glyph-ball
+          - label: "J’apprends une chanson."
+            icon: glyph-music
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Chaque matin de classe, colorie la case si tu as essayé la veille. Essayer compte, même quand c’est difficile."
+poster:
+  headline: "Dans notre journée, il y a de la place !"
+  lines:
+    - "Dormir, apprendre, bouger, jouer, être ensemble… et les écrans aussi."
+    - "Chacun ajoute une chose qu’il aime faire sans écran, et l’essaie cinq jours."
+    - "Notre objectif de classe :"
+  writeIn: 3
+  claim: move-60
+tracker:
+  title: "Notre moment sans écran"
+  unit: "pompons"
+  how: "Chaque matin de classe, à l’entrée, un pompon à chacun, lâché dans la boîte : dans le pot s’il a essayé la veille, à côté sinon. Comptez le pot. Essayer compte."
+  days: 5
+family:
+  title: "Un moment sans écran, choisi par votre enfant"
+  message: "Aujourd’hui en classe, nous avons parlé de tout ce qui a sa place dans une journée. Votre enfant a choisi une chose qu’il ou elle aime faire sans écran, à essayer cinq jours. Ce n’est pas une règle pour la maison : c’est son essai."
+  together:
+    title: "À faire ensemble, votre enfant vous guide"
+    steps:
+      - "Votre enfant vous montre sa fiche, collée dans ce cahier, et vous dit ce qu’il ou elle a choisi."
+      - "Quand vous le pouvez, trouvez ensemble le moment de l’essayer, et faites-le avec votre enfant si vous en avez envie."
+      - "Le lendemain, votre enfant vous raconte comment ça s’est passé. Essayer compte, même si ce n’était pas facile."
+  slip: "Coupon facultatif : notre enfant nous a présenté son moment sans écran."
+show:
+  - title: "Ma journée"
+    text: "Dans une journée, il y a de la place pour beaucoup de choses. Aujourd’hui, chacun choisit un moment sans écran."
+  - title: "La journée de Noa"
+    text: "Remettez dans l’ordre les moments de la journée de Noa, du matin à la nuit."
+  - title: "Dormir et bouger"
+    text: "Sur la frise de Noa : quelle partie est la plus longue ? Quand Noa bouge-t-il assez pour respirer plus vite ?"
+    claim: move-60
+  - title: "Et les écrans ?"
+    text: "Que pourrait ajouter Noa à sa journée, sans écran ? Où sur la frise ?"
+    claim: no-daily-number
+  - title: "Mon moment sans écran"
+    text: "Je choisis une chose que j’aime faire sans écran et je l’essaie pendant cinq jours. Essayer compte."
+  - title: "Notre compte de classe"
+    text: "Chaque matin de classe, chacun reçoit un pompon et le lâche dans la boîte, main fermée : dans le pot s’il a essayé la veille, à côté sinon."

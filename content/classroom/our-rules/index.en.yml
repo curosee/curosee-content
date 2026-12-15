@@ -1,0 +1,208 @@
+translationKey: our-rules
+kind: session
+order: 6
+status: pilot
+draft: false
+minutes: 45
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "a460fb0046bc3fe5"
+icon: glyph-talk
+title: "Our rules, at school"
+bigIdea: "A fair rule applies to everyone, says why, and protects. Our class writes its own; each family decides at home."
+skill: "With my class, I write an agreement in “we” sentences, each with its reason, and I look after one sentence."
+description: "A 45-minute lesson for ages 6 to 12: what makes a rule fair, a class agreement on screens at school, and one sentence each child looks after."
+claims:
+  - family-rules-together
+  - no-daily-number
+  - goal-and-tracking
+programme:
+  - place: "United States · Grades 1–5 · National Health Education Standards (2024)"
+    text: "Supports Standard 6, goal-setting (indicators 6.2.2, 6.2.5, 6.2.6, 6.5.1, 6.5.5, 6.5.6: choose a goal, act on it, track and reflect), and Standard 7, health-promoting practices (7.2.1, 7.5.2)."
+    url: "https://education.vermont.gov/sites/aoe/files/documents/2024_National_Health_Education_Standards_Educator_Kit.pdf"
+  - place: "United States · Grade 3 · Common Core ELA, Speaking and Listening"
+    text: "Supports SL.3.1: “Engage effectively in a range of collaborative discussions…”, and SL.3.1.d: “Explain their own ideas and understanding in light of the discussion.”"
+    url: "https://www.thecorestandards.org/ELA-Literacy/SL/3/"
+  - place: "United States · CASEL framework · Self-management"
+    text: "Builds self-management, which CASEL describes with examples such as “Setting personal and collective goals”."
+    url: "https://casel.org/fundamentals-of-sel/what-is-the-casel-framework/"
+teacher:
+  goal: "The class writes an agreement of three to five sentences, each with its reason: when screens rest at school. Each child looks after one sentence."
+  materials:
+    - "Student sheet, one each: ages 6 to 8 or 9 to 12, by reading level"
+    - "Family sheet, slipped in loose; its optional slip is never asked for"
+    - "Take-home folders, with the student sheet stapled inside; a stapler"
+    - "A paper strip per group for its sentence; crayons; glue for the poster"
+    - "Opaque box, hand hole, a cup glued inside to the bottom; a pompom per child"
+    - "The class poster (our agreement) and the class tracker; no projector needed"
+  parts:
+    - steps:
+        - minutes: 5
+          title: "What is a fair rule?"
+          board: "A fair rule… ; rule, right, respect"
+          do: "No sheets. Use a playground game."
+          ask:
+            - "Why have rules? What makes a rule fair?"
+          listenFor:
+            - "Otherwise people cheat; it’s the same for everyone."
+        - minutes: 7
+          title: "Who decides, and where?"
+          read:
+            - family-rules-together
+          board: "Each family decides at home. Here, we decide for school."
+          do: "Read it, then the board. Already settled: school rules (phones included), which protect us; screens for learning. Say: “A device you need for talking, hearing, seeing, learning or health stays with you.” Hand out sheets. Partner talk. Ages 6–8 circle what makes rules fair; 9–12, a reason."
+          ask:
+            - "Why do experts advise deciding together?"
+          listenFor:
+            - "Everyone gets a say."
+        - minutes: 2
+          title: "Movement break: Simon Says"
+          do: "Stand or sit, nobody out. End in a whisper."
+          move: true
+        - minutes: 9
+          title: "The screen rests"
+          board: "“At recess, we play together, because…”"
+          do: "Two minutes alone, on sheets: 6–8 draw, 9–12 write, a screen-free time at school. Then groups of four, one time per group (recess, lunch, rain, finished work): a “we” sentence and its reason."
+          ask:
+            - "Doing what instead?"
+          listenFor:
+            - "Rainy day: a game, not a cartoon."
+        - minutes: 10
+          title: "Our agreement, without a vote"
+          board: "I don’t agree with…, because…"
+          do: "Groups read sentences. It goes in if nobody objects; if someone does, without asking why, we reword it, without blame, or we leave it out. Three to five strips on the poster."
+          ask:
+            - "Can everyone say yes?"
+          listenFor:
+            - "Not everyone likes tag: “we play together”."
+          keep: true
+        - minutes: 7
+          title: "I look after one sentence"
+          do: "Each child picks one sentence. Looking after it means trying to follow it, not watching others. Ages 6–8 circle its time or dictate it; 9–12 copy it with its reason."
+          ask:
+            - "What will help you follow it?"
+          keep: true
+        - minutes: 5
+          title: "Count and share"
+          do: "Staple student sheets in folders, family sheets loose. From tomorrow, at day’s end, in line, give everyone a pompom to drop in the box, hand closed: into the cup if they looked after their sentence, beside the cup if not. Count the cup. Each child colors their square when they like."
+          ask:
+            - "Day 5, with totals: what helped us? What to change in our agreement?"
+          keep: true
+  levels:
+    a: "Ages 6 to 8 (grades 1–2): read everything aloud, pointing to each choice; on the board, a word and a drawing per idea. Groups dictate their sentence; an adult writes the strip. Age 6: two parts, pause before step 5; you staple the sheets."
+    b: "Ages 9 to 12 (grades 3–6): a group writer writes the sentence; add “the common good” to the board. Mixed grades: same steps, sheet by reading level, mixed groups where an older child writes what a younger one dictates."
+  watchFor:
+    - "A home with no rules, very strict ones, or two homes: no comparing, no judging; “each family decides at home”. Never ask about home rules."
+    - "Looks after little ones by a screen, a parent works on one? Thank them, no comment: the agreement is about school. Too young to be in charge? Safeguarding box."
+    - "“At home it’s not fair!”: don’t take sides. “As much as we want?”: “The World Health Organization says to limit screens, with no number; each family chooses.”"
+    - "Fear of someone or being left unattended, worry at home, something seen, a very young child often alone? Stop gently, thank, take them aside, safeguarding box."
+  why:
+    - text: "Expert advice, not a trial result: France’s 2024 screens commission backs parent-child dialogue to set the rules of use together; the AAP (2026) says to listen to children to find limits that will stick. Here the idea serves the school; a child is never responsible for their family’s rules."
+      claim: family-rules-together
+    - text: "WHO (2020) advises limiting recreational screen time, with no number, for lack of evidence; France’s 2024 commission finds any threshold would be arbitrary; the AAP (2026) advises moving beyond simple time limits. Canada and Australia do give a number, so never say that no body does."
+      claim: no-daily-number
+    - text: "A review of 204 studies (ages 0 to 18) found an average effect of 0.145 with the “Goals, Feedback and Planning” techniques, against 0.001 without. The effects are small; corrected for publication bias, the overall effect falls close to zero. So: one chosen sentence, a class count, no promise about screen time."
+      claim: goal-and-tracking
+    - text: "School rules are not voted on in class. Your school’s own rules, including any phone rule or acceptable-use agreement families sign, stay as they are, with any exceptions they set, for example for disability, health or learning."
+    - text: "Why consensus rather than a vote: a vote leaves losers, who did not choose the rule. Here, a sentence goes into the agreement when no one objects. Keep majority votes, in a class meeting for example, for other decisions."
+pupil:
+  a:
+    title: "Our rules"
+    blocks:
+      - id: regle-juste
+        type: choose
+        prompt: "Circle what makes a rule fair."
+        options:
+          - label: "The same for everyone"
+          - label: "We know why"
+          - label: "It protects everyone"
+          - label: "The strongest one decides"
+        many: true
+      - id: a-la-place
+        type: draw
+        prompt: "Draw a time at school without screens."
+        size: m
+      - id: ma-phrase
+        type: goal
+        prompt: "My sentence from our rules: circle its time."
+        options:
+          - label: "At recess"
+            icon: glyph-ball
+          - label: "At lunch"
+            icon: glyph-dinner
+          - label: "When it rains"
+            icon: glyph-board-game
+          - label: "When I finish my work"
+            icon: glyph-book
+        lines: 1
+      - id: suivi
+        type: track
+        prompt: "Did I look after my sentence today? I color the square. Trying counts."
+  b:
+    title: "Our agreement, my sentence"
+    blocks:
+      - id: fait-ensemble
+        type: fact
+        claim: family-rules-together
+      - id: pourquoi-ensemble
+        type: write
+        prompt: "Each family decides at home. Why do you think these experts advise deciding together? Write one reason."
+        lines: 2
+      - id: a-la-place
+        type: write
+        prompt: "Write a time at school when a screen can rest, and what the class can do instead."
+        lines: 2
+      - id: ma-phrase
+        type: goal
+        prompt: "Mark the time of your sentence, then copy the sentence and its reason from our agreement."
+        options:
+          - label: "At recess"
+            icon: glyph-ball
+          - label: "At lunch"
+            icon: glyph-dinner
+          - label: "When it rains"
+            icon: glyph-board-game
+          - label: "When I have finished my work"
+            icon: glyph-book
+        lines: 3
+      - id: suivi
+        type: track
+        prompt: "At the end of each school day, color in the square if you looked after your sentence. Trying counts."
+poster:
+  headline: "Our agreement: when screens rest at school"
+  lines:
+    - "We decided it together, each sentence with its reason; each of us looks after one sentence."
+    - "A device someone needs stays with them."
+    - "At home, each family decides for itself."
+  writeIn: 5
+tracker:
+  title: "Our agreement, day by day"
+  unit: "pompoms"
+  how: "At day’s end, in line, everyone drops a pompom in the box: into the cup if they looked after their sentence; beside it, it is not a failure. Count the cup."
+  days: 5
+family:
+  title: "The class agreement, presented by your child"
+  message: "Today, the class wrote its agreement: the times when screens rest at school, and what we do instead. It is not a rule for your home: each family decides for itself."
+  together:
+    title: "Together, with your child leading"
+    steps:
+      - "Your child shows you their student sheet, in this folder, and tells you the sentence from the class agreement that they follow, with its reason."
+      - "Ask your child how the class agreed on its sentences."
+      - "If you like, choose together a time when screens rest at your home. Write it here for yourselves, and keep this sheet at home."
+  slip: "Optional slip, to cut off and put in the folder: our child showed us the class agreement."
+show:
+  - title: "Our rules"
+    text: "A fair rule applies to everyone, says why, and protects. Today, the class writes its own agreement for school."
+  - title: "What is a fair rule?"
+    text: "Think of a playground game. Why does it have rules? What makes a rule fair?"
+  - title: "Who decides, and where?"
+    text: "Each family decides at home, in its own way. Here, we decide for school."
+    claim: family-rules-together
+  - title: "When the screen rests at school"
+    text: "In groups, one “we” sentence: a time at school, what we do instead, and why."
+  - title: "Our agreement"
+    text: "A sentence goes into our agreement when the whole class can say yes. Someone disagrees, even without a reason? We reword it together, or leave it out."
+  - title: "Our class count"
+    text: "At the end of each school day, in line, everyone gets a pompom and drops it in the box, hand closed: into the cup if they looked after their sentence, beside the cup if not."

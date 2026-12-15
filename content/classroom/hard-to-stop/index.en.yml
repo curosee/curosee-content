@@ -1,0 +1,208 @@
+translationKey: hard-to-stop
+kind: session
+order: 5
+status: pilot
+draft: false
+minutes: 40
+updated: "2026-12-14"
+sourceLocale: fr
+translation:
+  status: machine
+  sourceHash: "9edcedb0ff5558fb"
+icon: glyph-board-game
+title: "Why is it hard to stop?"
+bigIdea: "Some games are made to keep you playing longer. Hard to stop? It is not something wrong with you: I choose my signal."
+skill: "I choose my stop signal before I start, and I try it for five days."
+description: "A 40-minute lesson for ages 6 to 12: rock, paper, scissors with no end, what makes a game hard to stop, and a stop signal chosen before starting."
+claims:
+  - designed-to-keep
+  - goal-and-tracking
+programme:
+  - place: "United States · Grades 1–5 · National Health Education Standards (2024)"
+    text: "Supports Standard 2, influences (indicators 2.2.1, 2.5.4: identify influences, use a strategy to manage them), and Standard 6, goal-setting (6.2.2, 6.2.5, 6.5.1, 6.5.5: choose a goal, act on it, track progress)."
+    url: "https://education.vermont.gov/sites/aoe/files/documents/2024_National_Health_Education_Standards_Educator_Kit.pdf"
+  - place: "United States · Grade 3 · Common Core ELA, Speaking and Listening"
+    text: "Supports SL.3.1: “Engage effectively in a range of collaborative discussions (one-on-one, in groups, and teacher-led) with diverse partners on grade 3 topics and texts…”"
+    url: "https://www.thecorestandards.org/ELA-Literacy/SL/3/"
+  - place: "United States · CASEL framework · Self-management"
+    text: "Builds self-management, which CASEL describes with examples such as “Setting personal and collective goals”."
+    url: "https://casel.org/fundamentals-of-sel/what-is-the-casel-framework/"
+teacher:
+  goal: "Each child feels, with no screen, how hard it can be to stop, spots what makes us want to keep going, and chooses a stop signal to try for five days."
+  materials:
+    - "Student sheet, one each: ages 6 to 8 or 9 to 12, by reading level"
+    - "Family sheet, one each; its return slip is optional, never asked for"
+    - "Take-home folders, which go home and come back daily; a stapler"
+    - "Crayons"
+    - "A box no one can see into, hand hole, cup glued inside to its bottom; pompoms"
+    - "The class poster and the class tracker; no projector needed"
+  parts:
+    - steps:
+        - minutes: 6
+          title: "Endless rock, paper, scissors"
+          board: "Two columns: “want to keep going” and “helps to stop”"
+          do: "Pairs play. Call each round: “Rock, paper, scissors!” Then “One more!” Sometimes: “Surprise: whisper round!” After two minutes, end the game suddenly. Note ideas."
+          ask:
+            - "What made you want to keep going?"
+            - "What would help you stop?"
+          listenFor:
+            - "A rematch! The surprise."
+        - minutes: 8
+          title: "What keeps us going"
+          read:
+            - designed-to-keep
+          do: "Hand out sheets; read the fact. Say: “A feed is a list you scroll with your finger; it never ends. Finding it hard to stop is not something wrong with you.” Partner talk. Ages 6–8 circle what’s hard to stop; 9–12 write two things."
+          ask:
+            - "What makes a game, video or book hard to stop?"
+          listenFor:
+            - "What’s next; winning; the surprise."
+        - minutes: 2
+          title: "Movement break: freeze"
+          do: "Stand. You clap: children move in place, any way they can. Hand up and “Stop!”: they freeze. Three times; sit back down."
+          move: true
+        - minutes: 6
+          title: "Play again, with a signal"
+          do: "Pairs decide when to stop, for example after three rounds. Call “One more!”: all stop at their signal. Add ideas to column two. Ages 9–12 write a sentence."
+          ask:
+            - "What changed?"
+          listenFor:
+            - "We knew the end; it was still hard."
+        - minutes: 10
+          title: "I choose my signal"
+          do: "Say: “You choose a signal before you start: for a screen, a book, a game. It’s a moment, not a length of time: the end of an episode or a song. A device you need for talking, hearing, seeing, learning or health can stay on.” Each child silently picks or writes one."
+          ask:
+            - "What makes a signal easy to follow?"
+          listenFor:
+            - "You know it before; I chose it."
+          keep: true
+        - minutes: 8
+          title: "We share, we count"
+          do: "Volunteers show their signal to a partner. Poster goal, no target: “Five days: everyone tries their own signal.” Staple sheets for the folder. Each morning, one pompom each: into the box’s cup if they tried their signal the day before, beside the cup if not. Children color their square when they like. Count the cup."
+          ask:
+            - "What will help you remember it?"
+            - "Day 5, with the totals: what helped you remember it?"
+          keep: true
+  levels:
+    a: "Ages 6 to 8 (grades 1–2): read everything aloud; on the board, a word and a drawing per idea. Step 2: circle; step 5: draw, circle, or whisper their signal to you. Age 6: two 20-minute halves, split after step 4; you staple the sheets."
+    b: "Ages 9 to 12 (grades 3–6): writing in steps 2 and 4; in step 5, a written signal; a signal is a moment, not a length of time. Mixed-grade class: same steps, sheet by reading level, mixed pairs. Early finishers draw their signal on the back."
+  watchFor:
+    - "Without games or videos, the signal works for a book or a drawing. Never ask a child about devices or playing time; if one tells you, thank them, no comment."
+    - "A child names a game meant for older kids: no blame, no questions; it is not today’s topic. On the board, write the idea without naming a game or app."
+    - "“My dad can’t stop either”: thank them, no comment. If a screen is the calm moment in a difficult home, the signal does not take it away."
+    - "Worry at home, a scary thing seen (stop gently, thank them), a very young child often alone or looking after little ones: take them aside, safeguarding box."
+  why:
+    - text: "The AAP (2026) describes digital products that put engagement first and encourage prolonged use; France’s 2024 commission names endless scrolling and random rewards; a 2022 study of children’s apps (ages 3 to 5) found such designs common. Describe the feature (“the feed never ends”), not an intent; name no brand."
+      claim: designed-to-keep
+    - text: "Spotting these features helps understanding. The sources do not show that it changes what elementary students do or that it cuts screen time; the lesson does not promise it. It teaches a skill: deciding the end before you start."
+      claim: designed-to-keep
+    - text: "Why a goal set ahead and day-5 feedback: in a meta-analysis of children’s screen-time programs (Jones, 2021; 204 studies, ages 0 to 18), those using the “Goals, Feedback and Planning” group worked a little better (0.145 against 0.001). Small effects; corrected for publication bias, the effect falls close to zero."
+      claim: goal-and-tracking
+    - text: "A signal decided before starting is a practical idea, not a finding from studies of children. The class tries it for five days, then looks together at what helped. Rock, paper, scissors lets children feel how hard it is to stop without showing any screen or content."
+pupil:
+  a:
+    title: "My stop signal"
+    blocks:
+      - id: dur-a-arreter
+        type: choose
+        prompt: "Circle what is hard to stop."
+        options:
+          - label: "Reading"
+            icon: glyph-book
+          - label: "Drawing"
+            icon: glyph-paint
+          - label: "Playing outside"
+            icon: glyph-ball
+          - label: "Playing a board game"
+            icon: glyph-board-game
+          - label: "Watching cartoons"
+        many: true
+      - id: objectif
+        type: goal
+        prompt: "My signal, chosen before I start"
+        options:
+          - label: "End of the story: I stop."
+            icon: glyph-book
+          - label: "End of the game: I put it away."
+            icon: glyph-board-game
+          - label: "End of the drawing: pencil down."
+            icon: glyph-paint
+          - label: "I sing quietly, then I stop."
+            icon: glyph-music
+        lines: 1
+      - id: mon-signal
+        type: draw
+        prompt: "Draw your stop signal."
+        size: m
+      - id: suivi
+        type: track
+        prompt: "Each school morning: did I try yesterday? I color the square."
+  b:
+    title: "Why is it hard to stop?"
+    blocks:
+      - id: fait-continuer
+        type: fact
+        claim: designed-to-keep
+      - id: pas-un-defaut
+        type: say
+        text: "Finding it hard to stop is not something wrong with you. A signal chosen before you start is an idea to try: for a screen, a book or a game outside."
+      - id: envie
+        type: write
+        prompt: "Write two things that make you want to keep going, in a game, a video or a book."
+        lines: 3
+      - id: aide
+        type: write
+        prompt: "In our second game, you chose your signal before playing. What changed? Explain in one sentence."
+        lines: 2
+      - id: objectif
+        type: goal
+        prompt: "Choose your stop signal, or write your own. You try it for five days."
+        options:
+          - label: "End of an episode or chapter: I stop."
+            icon: glyph-book
+          - label: "At the end of the game, I put it away."
+            icon: glyph-board-game
+          - label: "End of the drawing: pencil down."
+            icon: glyph-paint
+          - label: "Before I play, I pick where I stop."
+            icon: glyph-talk
+        lines: 2
+      - id: suivi
+        type: track
+        prompt: "Each school morning, color in the square if you tried your signal the day before. Trying counts, even when it is hard."
+poster:
+  headline: "Before I start, I choose my stop signal."
+  lines:
+    - "Finding it hard to stop is not something wrong with you."
+    - "Trying counts, even when it is hard."
+    - "Our class goal:"
+  writeIn: 3
+  claim: designed-to-keep
+tracker:
+  title: "Our stop signals"
+  unit: "pompoms"
+  how: "Each morning at the door, a pompom each in the box: in the cup if they tried their signal the day before, if not beside the cup: not a failure. Count the cup."
+  days: 5
+family:
+  title: "Our stop signals"
+  message: "Today in class, your child chose a signal for stopping something they enjoy, with or without a screen, to try for five days. It is not a rule for your home: it is something your child chose to try, and they will show it to you."
+  together:
+    title: "Together, with your child leading"
+    steps:
+      - "Your child shows you their sheet, in this folder, and explains their stop signal."
+      - "If you like, your child suggests a word or a hand sign that means “almost done”. Choose it together, ahead of time."
+      - "The next day, your child tells you how it went. Trying counts, even if it was not easy."
+  slip: "Optional slip: our child showed us their stop signal."
+show:
+  - title: "Why is it hard to stop?"
+    text: "Today we look for what makes us want to keep going, and each of us chooses a stop signal."
+  - title: "Endless rock, paper, scissors"
+    text: "What made you want to keep going? What would help you stop?"
+  - title: "What keeps us going"
+    text: "In a game, a video or a book, what makes you want to keep going?"
+    claim: designed-to-keep
+  - title: "Play again, with a signal"
+    text: "Decide before you play when you will stop. What changed?"
+  - title: "My stop signal"
+    text: "I choose it before I start and I try it for five days. Trying counts."
+  - title: "Our class count"
+    text: "Each school morning, everyone gets a pompom and drops it in the box, hand closed: into the cup if they tried their signal the day before, beside it if not."
