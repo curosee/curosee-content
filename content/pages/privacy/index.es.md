@@ -2,18 +2,19 @@
 translationKey: privacy
 title: "Política de privacidad"
 description: "Qué datos recoge CuroSee, para qué los usamos, quién puede verlos, cuánto tiempo los guardamos y cómo puedes descargarlos o borrarlos."
-updated: "2026-12-10"
+updated: "2026-12-15"
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "22567c6aa2351e19"
-draft: true
-draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)"
+  sourceHash: "78d04a7a1bd31160"
+draft: false
 ---
 
 CuroSee ayuda a las familias a encontrar un equilibrio más tranquilo con las pantallas. Para eso necesitamos algunos datos tuyos, y nada más. Esta página explica qué recogemos, para qué, quién puede verlo, cuánto tiempo lo guardamos y qué puedes hacer.
 
-En vigor desde: [PLACEHOLDER: EFFECTIVE_DATE].
+Última actualización: 15 de diciembre de 2026.
+
+> **Esta página todavía está en construcción.** Algunos datos, como quién gestiona CuroSee o cuánto tiempo guardamos cierta información, aparecen más abajo como «en preparación». Los añadiremos pronto. Todo lo que esta página dice sobre cómo usa CuroSee tus datos ya se aplica hoy. ¿Tienes alguna pregunta? Escríbenos desde nuestra [página de contacto](/contact).
 
 ## En pocas palabras
 
@@ -21,17 +22,17 @@ En vigor desde: [PLACEHOLDER: EFFECTIVE_DATE].
 - Para crear una cuenta solo hace falta un correo electrónico.
 - No mostramos publicidad, no vendemos tus datos y no te seguimos por otros sitios.
 - Los datos de tu cuenta se guardan en nuestros propios servidores.
-- Cuando usas una función de IA, lo que escribes se envía a OpenAI o a Google para que redacten la respuesta.
+- Cuando usas una función de IA, lo que escribes se envía a OpenAI o a Google para que redacten la respuesta. No guardamos tus conversaciones.
 - No necesitamos el nombre real de tu hijo o hija. Por favor, no lo escribas.
 - Puedes descargar o borrar tus datos cuando quieras.
 
 ## Quién es responsable de tus datos
 
-[PLACEHOLDER: LEGAL_ENTITY], [PLACEHOLDER: REGISTERED_ADDRESS], decide cómo se usan tus datos en CuroSee. En términos legales, es el «responsable del tratamiento».
+El nombre y la dirección de la entidad responsable de CuroSee están en preparación. En términos legales, es el «responsable del tratamiento». Los añadiremos aquí pronto.
 
-Si tienes preguntas sobre tus datos, escribe a [PLACEHOLDER: PRIVACY_EMAIL].
+Si tienes preguntas sobre tus datos, escríbenos desde nuestra [página de contacto](/contact). Un correo propio para temas de privacidad está en preparación.
 
-Delegado de protección de datos: [PLACEHOLDER: DPO_CONTACT].
+Delegado de protección de datos: en preparación.
 
 ## Qué recogemos y para qué
 
@@ -40,7 +41,7 @@ Delegado de protección de datos: [PLACEHOLDER: DPO_CONTACT].
 - **Datos técnicos.** Como cualquier sitio web, el nuestro recibe tu dirección IP, el tipo de navegador y las páginas que pides. Los usamos para que el sitio funcione y sea seguro.
 - **Protección contra robots.** Los formularios y las funciones de IA usan Cloudflare Turnstile, que comprueba que eres una persona a partir de señales técnicas de tu navegador.
 - **Límites de uso.** Para limitar cuántos mensajes puede enviar cada visitante a la IA, guardamos un código cifrado creado a partir de tu dirección IP. Nunca guardamos la dirección misma con este fin.
-- **Estadísticas de visitas.** Cuando medimos las visitas, usamos Umami, una herramienta instalada en nuestro propio servidor. No usa cookies y no nos dice quién eres.
+- **Estadísticas de visitas.** Cuando medimos las visitas, usamos Umami, una herramienta instalada en nuestro propio servidor. No usa cookies, no guarda direcciones IP y no nos dice quién eres.
 
 ### Cuando creas una cuenta
 
@@ -62,18 +63,26 @@ Otras herramientas guardan tus respuestas **solo en tu dispositivo**: el horario
 
 Algunas cosas que puedes decidir escribir, como el estado de ánimo, el sueño o una preocupación por un menor, pueden ser delicadas. Tú decides qué poner. Solo las usamos para darte el resultado que pides, nunca para hacer una valoración médica.
 
+### Cuando pides recordatorios de cursos
+
+Los recordatorios de cursos están desactivados hasta que tú los activas. Después, te enviamos como máximo un correo por semana mientras un curso que empezaste siga sin terminar, y una pregunta breve más o menos un mes después de terminar un módulo que tenga un reto. Guardamos tu elección, la frase que aceptaste y cuándo, tu idioma, un código para el enlace de baja y una lista de los recordatorios enviados. Los correos no llevan píxeles de seguimiento ni cargan nada de internet. Cada recordatorio tiene un enlace para dejar de recibirlos, y también puedes desactivarlos en tu panel.
+
 ### Cuando usas la IA
 
-- **Curo, nuestro asistente de IA.** Tu mensaje, los últimos mensajes de la conversación y tu idioma se envían a OpenAI. Si OpenAI no está disponible, se envían a Google (Gemini). No enviamos tu nombre, tu correo ni tu dirección IP. No guardamos la conversación. Solo contamos los mensajes.
-- **Recomendador de contenidos.** El apodo, la edad, los intereses y las preocupaciones que indiques se envían a esos mismos proveedores.
+- **Curo, nuestro asistente de IA.** Tu mensaje, los mensajes anteriores de la conversación y tu idioma se envían a OpenAI para redactar la respuesta. Si OpenAI no está disponible, se envían a Google (Gemini). No enviamos tu nombre, tu correo ni tu dirección IP.
+- **No guardamos tus conversaciones.** Si has iniciado sesión, la conversación actual se queda en la pestaña de tu navegador. Se borra cuando cierras sesión, empiezas una conversación nueva o cierras la pestaña. En estas conversaciones, además, pedimos a OpenAI que no las guarde en su servicio.
+- **Solo contamos.** Guardamos cuántas conversaciones, mensajes y búsquedas web has usado, vinculados a tu cuenta o, si no has iniciado sesión, al código cifrado creado a partir de tu dirección IP.
+- **Búsqueda web, si has iniciado sesión.** Para responder, Curo puede buscar en internet. OpenAI hace entonces la búsqueda con palabras tomadas de tu pregunta y solo tu país. Nunca enviamos tu ciudad, tu dirección IP ni los datos de tu cuenta. Quien no ha iniciado sesión nunca activa una búsqueda.
+- **Plan familiar de medios.** Para redactar tu plan, los roles y edades de los miembros de la familia, y los lugares, momentos y preocupaciones que elegiste, se envían a esos mismos proveedores. Sus nombres, no.
+- **Recomendador de contenidos.** La edad y los intereses del niño o la niña, los tipos de contenido que buscas y tus preocupaciones se envían a esos mismos proveedores. Ni su nombre ni su apodo.
 
-[PLACEHOLDER: AI_PROVIDER_TERMS]
+OpenAI y Google explican en sus propias páginas cómo tratan los datos que reciben: [OpenAI](https://openai.com/enterprise-privacy/) y [Google Gemini](https://aistudio.google.com/docs/terms) (en inglés).
 
 Las respuestas de la IA pueden estar equivocadas. No tomamos ninguna decisión automatizada que tenga efectos legales para ti.
 
 ### Cuando nos escribes
 
-El formulario de contacto recoge tu nombre, correo, asunto y mensaje, además de tu idioma, dirección IP y tipo de navegador para filtrar abusos. Recibimos estos mensajes por Telegram.
+El formulario de contacto recoge tu nombre, correo, tema y mensaje, además de tu idioma, dirección IP y tipo de navegador para filtrar abusos. Recibimos estos mensajes por Telegram.
 
 ## En qué nos basamos legalmente
 
@@ -81,8 +90,9 @@ La ley nos pide indicar una base legal para cada uso de tus datos.
 
 | Qué hacemos | Base legal |
 | --- | --- |
-| Gestionar tu cuenta y guardar tu avance y tus resultados | El contrato que tenemos contigo (los [términos de uso](/terms)) |
+| Gestionar tu cuenta y guardar tu avance y tus resultados | El contrato que tenemos contigo (nuestros términos de uso) |
 | Responderte con IA o usar datos delicados que decidas escribir | Tu consentimiento, que das al escribirlos y enviarlos |
+| Enviarte los recordatorios de cursos que pediste | Tu consentimiento, que puedes retirar cuando quieras |
 | Proteger el sitio, limitar abusos y medir visitas sin identificarte | Nuestro interés legítimo en ofrecer un servicio seguro y útil |
 | Responder a tus mensajes | Nuestro interés legítimo en contestarte |
 | Guardar los documentos que exige la ley | Obligación legal |
@@ -93,10 +103,10 @@ Solo las personas que gestionan CuroSee y estos proveedores, para las tareas ind
 
 | Proveedor | Para qué | Qué recibe |
 | --- | --- | --- |
-| [PLACEHOLDER: HOSTING_PROVIDER] | Alojar nuestros servidores y nuestra base de datos, situados en [PLACEHOLDER: SERVER_COUNTRY] | Todos los datos guardados en CuroSee |
+| Nuestro proveedor de alojamiento (nombre y país en preparación) | Alojar nuestros servidores y nuestra base de datos | Todos los datos guardados en CuroSee |
 | Cloudflare | Distribuir y proteger el sitio, filtrar robots (Turnstile) | Dirección IP, señales técnicas de tu navegador |
-| [PLACEHOLDER: SMTP_PROVIDER] | Enviar los correos de acceso | Tu correo electrónico |
-| OpenAI | Respuestas de la IA | Lo que escribes en las funciones de IA |
+| Scaleway (Transactional Email, región de París) | Enviar los correos de acceso y los recordatorios de cursos que pidas | Tu correo electrónico y el propio mensaje |
+| OpenAI | Respuestas de la IA, y búsquedas web en las conversaciones con sesión iniciada | Lo que escribes en las funciones de IA; en una búsqueda, sus palabras y tu país |
 | Google (Gemini) | Respuestas de la IA, como respaldo | Lo que escribes en las funciones de IA |
 | Telegram | Hacernos llegar los mensajes de contacto | Lo que envías por el formulario de contacto |
 
@@ -106,28 +116,30 @@ También podemos tener que entregar datos si un tribunal o una autoridad lo exig
 
 ### Fuera de Europa
 
-Algunas de estas empresas están en Estados Unidos o en otros países. Cuando tus datos salen del Espacio Económico Europeo, nos apoyamos en las protecciones del derecho europeo, como el Marco de Privacidad de Datos UE-EE. UU. o las cláusulas contractuales tipo de la Comisión Europea. [PLACEHOLDER: TRANSFER_DETAILS]
+Algunas de estas empresas están en Estados Unidos o en otros países. Cuando tus datos salen del Espacio Económico Europeo, nos apoyamos en las protecciones del derecho europeo, como el Marco de Privacidad de Datos UE-EE. UU. o las cláusulas contractuales tipo de la Comisión Europea. Qué protección se aplica a cada proveedor está en preparación.
 
 ## Cuánto tiempo los guardamos
 
 | Datos | Cuánto tiempo |
 | --- | --- |
-| Cuenta, avance y resultados guardados | Hasta que los borres o borres tu cuenta. [PLACEHOLDER: INACTIVE_ACCOUNT_RULE] |
-| Copias de seguridad | Hasta [PLACEHOLDER: BACKUP_RETENTION] después del borrado |
+| Cuenta, avance y resultados guardados | Hasta que los borres o borres tu cuenta. La regla para las cuentas sin uso está en preparación. |
+| Ajuste de recordatorios y lista de recordatorios enviados | Hasta que borres tu cuenta |
+| Conversaciones con la IA | CuroSee no las guarda. Con sesión iniciada: en la pestaña de tu navegador, hasta que cierres sesión, empieces una conversación nueva o cierres la pestaña |
 | Contadores de uso de la IA | Unos 40 días |
-| Registros del servidor | [PLACEHOLDER: LOG_RETENTION] |
-| Mensajes de contacto | [PLACEHOLDER: CONTACT_RETENTION] |
+| Copias de seguridad | En preparación |
+| Registros del servidor | En preparación |
+| Mensajes de contacto | En preparación |
 | Datos en tu dispositivo | Hasta que los borres en tu navegador |
 
 ## Niños, niñas y adolescentes
 
 CuroSee está pensado para madres, padres y otros adultos. No creamos cuentas para niños.
 
-- Para crear una cuenta debes tener al menos esta edad: [PLACEHOLDER: MINIMUM_AGE]. En España, una persona joven puede aceptar por sí sola este tipo de servicio desde los 14 años; en Francia, desde los 15. En otros países de la Unión Europea, la edad está entre los 13 y los 16.
-- Si tienes menos edad, pide a tu madre o a tu padre que cree la cuenta y usen CuroSee juntos.
+- La edad mínima para crear una cuenta está en preparación. En España, una persona joven puede aceptar por sí sola este tipo de servicio desde los 14 años; en Francia, desde los 15. En otros países de la Unión Europea, la edad está entre los 13 y los 16.
+- Si tienes menos de la edad que se aplica donde vives, pide a tu madre o a tu padre que cree la cuenta y usen CuroSee juntos.
 - Cuando una herramienta pregunte por un niño o una niña, usa un apodo o una inicial, nunca la escuela ni la dirección.
 
-Si crees que un niño o una niña ha creado una cuenta, escribe a [PLACEHOLDER: PRIVACY_EMAIL] y la borraremos.
+Si crees que un niño o una niña ha creado una cuenta, avísanos desde nuestra [página de contacto](/contact) y la borraremos.
 
 ## Tus derechos
 
@@ -144,9 +156,9 @@ En Francia, también puedes indicar qué debe pasar con tus datos después de tu
 
 ### Cómo usarlos
 
-- **Descarga o borra tu cuenta:** inicia sesión, abre tu [panel](/dashboard) y entra en tu perfil.
+- **Descarga o borra tu cuenta:** inicia sesión, abre tu [panel](/dashboard) y entra en tu perfil. La descarga es un archivo con tu perfil, tu avance en los cursos, tus planes y resultados guardados, tus retos y tus contadores de uso.
 - **Borra los datos de tu dispositivo:** elimina los datos del sitio CuroSee en los ajustes de tu navegador.
-- **Para lo demás:** escribe a [PLACEHOLDER: PRIVACY_EMAIL]. Respondemos en un mes como máximo, y es gratis.
+- **Para lo demás:** escríbenos desde nuestra [página de contacto](/contact). Respondemos en un mes como máximo, y es gratis.
 
 Si nuestra respuesta no te convence, puedes reclamar ante la autoridad de protección de datos de tu país. En España es la [AEPD](https://www.aepd.es); en Francia, la [CNIL](https://www.cnil.fr).
 
@@ -156,8 +168,8 @@ La comunicación con el sitio está cifrada. Cada cuenta solo puede leer sus pro
 
 ## Cookies
 
-Solo usamos las cookies y el almacenamiento que el sitio necesita para funcionar. La lista está en nuestra [página de cookies](/cookie).
+Solo usamos las cookies y el almacenamiento que el sitio necesita para funcionar. La lista completa estará en nuestra página de cookies, que está en preparación.
 
 ## Cambios en esta página
 
-Si cambiamos algo importante, te lo diremos en el sitio o por correo antes de que entre en vigor.
+Mientras esta página esté en construcción, iremos añadiendo aquí los datos que faltan y cambiaremos la fecha de arriba. Si cambiamos algo importante, te lo diremos en el sitio o por correo antes de que entre en vigor.
