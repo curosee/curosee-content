@@ -79,7 +79,7 @@ Cloudflare → `sveltia-cms-auth` → **Settings** → **Variables and Secrets**
 
 ### 3.4 DNS for editor.curosee.com
 
-Cloudflare → `curosee.com` → **DNS** → **Add record**: type `A`, name `editor`, IPv4 = the Coolify server (add `AAAA` too if the server has IPv6), **Proxied**. TLS between Cloudflare and Coolify works as for the app (Full (strict), see the app's `docs/CUTOVER.md` §2).
+Cloudflare → `curosee.com` → **DNS** → **Add record**: name `editor`, **the same proxied `A` records as `curosee.com`** (one per address), never the Coolify server's own address. No certificate step: Cloudflare connects to the same edge as for the app (app repo `docs/INFRA_RUNBOOK.md` §4.3).
 
 For this hostname, make sure Cloudflare does not inject scripts the CSP would block: no Rocket Loader, no automatic Web Analytics beacon, no Email Address Obfuscation (Rules → Configuration Rules, hostname `editor.curosee.com`, if any of these is on for the zone).
 
@@ -106,6 +106,8 @@ The image builds the site with `npm ci && npm run build` and serves `dist/` with
 Alternatives: Coolify's **Static** build pack (build command `npm ci && npm run build`, publish directory `dist`, base directory `/editor`, and paste `editor/deploy/nginx.conf` as the custom nginx configuration), or **Cloudflare Pages** (root directory `editor`, build command `npm ci && npm run build`, output `dist`; it applies `_headers` itself). Neither writes `/version.json`, so the **Deploy Editor** pipeline only works with the Dockerfile.
 
 ### 3.6 Check the deployment
+
+The editor is behind Cloudflare Access (app repo `docs/INFRA_RUNBOOK.md` §4.9). Plain `curl` calls to `editor.curosee.com` get the Access login redirect: add `-H "CF-Access-Client-Id: …" -H "CF-Access-Client-Secret: …"` with the service token, from a shell that does not log it. The `cms-auth.curosee.com` check needs no token.
 
 The **Deploy Editor** run checks this for you and lists every check in its summary: the expected commit in `/version.json`; every security header of `editor/public/_headers` sent unchanged; only same-origin scripts whose bytes match their `integrity` hash, and nothing injected by Cloudflare; `config.yml` identical to the deployed commit; `robots.txt`; and that the sign-in Worker redirects to GitHub for `editor.curosee.com` and refuses other sites. By hand:
 
@@ -156,7 +158,7 @@ Read-only people cannot sign in (Sveltia needs Write). Reviewers who only commen
 1. Go to `https://editor.curosee.com` and click **Sign In with GitHub**.
 2. Pick a collection, open an entry. The left pane is English; the right pane shows another language (switch it with the language menu). Fields marked `*` are required. The counters show the length limits.
 3. **Save** creates or updates your pull request on GitHub. The status menu at the top shows *Draft*, *In review* or *Ready*. There is no Publish button: a reviewer merges the pull request on GitHub after the automatic checks pass. Merging does not publish: the site updates at the app's next production deploy.
-4. **New article:** fill in the English version first (title, description, URL key, category, text). The URL key becomes the address and the folder name and never changes after the first save. The other four languages must exist before the pull request can pass `content:check`: the translation step adds them, or the reviewer lists them in `content/missing-locales.yml` with a reason.
+4. **New article:** fill in the English version first (title, description, URL key, category, text). The URL key becomes the address and the folder name and never changes after the first save. The other five languages must exist before the pull request can pass `content:check`: the translation step adds them, or the reviewer lists them in `content/missing-locales.yml` with a reason.
 5. **Translations:** set *Translation status* honestly. Only a fluent person sets *checked*, and fills in *Checked by*. Read [human-review.md](human-review.md) and [editorial-policy.md](editorial-policy.md).
 6. **Hide a language version:** turn on *Draft* in that language and say why in *Why it is a draft*.
 7. **Images:** landscape, ours or freely licensed, no identifiable children. Always write the image description (alt text) in every language.
