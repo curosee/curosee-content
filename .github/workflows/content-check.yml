@@ -38,5 +38,8 @@ jobs:
       - name: Activities data file up to date
         run: npm run activities:build -- --check
 
+      - name: YAML in the editor's style (npm run content:format)
+        run: npm run content:format -- --check
+
       - name: Validate content (schema, locales, links, images, media budget, residue)
         run: npm run content:check
