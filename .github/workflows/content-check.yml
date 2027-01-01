@@ -21,6 +21,16 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: ${{ github.event_name == 'workflow_dispatch' && github.ref != 'refs/heads/main' && '0' || '1' }}
+
+      # A dispatched run on a branch (review-renew.yml after its push) tests the branch merged with
+      # main, like a pull_request run does.
+      - name: Merge main (dispatched runs on a branch)
+        if: github.event_name == 'workflow_dispatch' && github.ref != 'refs/heads/main'
+        run: |
+          git fetch --no-tags origin main
+          git -c user.name=ci -c user.email=ci@invalid merge --no-edit FETCH_HEAD
 
       - uses: actions/setup-node@v4
         with:

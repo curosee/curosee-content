@@ -249,6 +249,11 @@ Fill the "Language {locale}" row under "Verdicts": pass, or fail and why; Text f
 Report: the verdict for each article and its worst problem.
 ```
 
+When a person corrects a translation in the editor, `.github/workflows/review-renew.yml` renews this
+row on their pull request with their GitHub name, and logs it under "Editor edits" in the record. Such a
+row says a person wrote the text, not that a second reader checked it: an agent that later reviews the
+language replaces the row as above.
+
 ---
 
 ## Safety checklist
