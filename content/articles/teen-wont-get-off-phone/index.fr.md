@@ -1,9 +1,9 @@
 ---
 translationKey: teen-wont-get-off-phone
-title: "Mon ado ne lâche pas son téléphone : ce qui marche"
-description: "Moins de téléphone, c'est facile à refuser. Demandez à votre ado une heure qui compte, voyez ce que le téléphone lui apporte, et proposez un échange juste."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Mon ado ne lâche pas son téléphone : ce qui marche'
+description: Moins de téléphone, c'est facile à refuser. Demandez à votre ado une heure qui compte, voyez ce que le téléphone lui apporte, et proposez un échange juste.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en
@@ -13,7 +13,7 @@ translation:
 draft: false
 ---
 
-« Deux minutes », pour la troisième fois de la soirée. Votre ado de 15 ans est sur le canapé, écouteurs dans les oreilles, depuis la sortie des cours. Demander moins de téléphone en général, c'est facile à refuser, et cela déclenche souvent une dispute. Demandez plutôt un moment précis qui compte, cherchez à comprendre ce que le téléphone apporte à votre ado, et proposez un échange.
+« Une minute », pour la troisième fois de la soirée. Votre ado de 15 ans est sur le canapé, écouteurs dans les oreilles, depuis la sortie des cours. Demander moins de téléphone en général, c'est facile à refuser, et cela déclenche souvent une dispute. Demandez plutôt un moment précis qui compte, cherchez à comprendre ce que le téléphone apporte à votre ado, et proposez un échange.
 
 ## Votre ado est peut-être déjà à moitié d'accord
 
