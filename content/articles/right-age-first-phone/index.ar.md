@@ -2,8 +2,8 @@
 translationKey: right-age-first-phone
 title: في أي سنّ أول هاتف ووسائل التواصل الاجتماعي؟
 description: لا يوجد عمر واحد مناسب لأول هاتف. إليكم ما تقترحه الأكاديمية الأمريكية والخبراء الفرنسيون، وما يقوله القانون، وكيف تعرفون أن طفلكم مستعد.
-date: "2024-01-26"
-updated: "2026-12-11"
+date: 2024-01-26
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/la-france-veut-reguler-le-temps-decran-des-enfants/cover.webp

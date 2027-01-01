@@ -1,9 +1,9 @@
 ---
 translationKey: whatsapp-age-and-class-groups
-title: "WhatsApp: الحد الأدنى للعمر وقواعد مجموعات الصف"
-description: "الحد الأدنى للعمر في WhatsApp هو 13 سنة، ومن هم أصغر لا يستخدمونه إلا بحساب يديره أحد الوالدين. وفي أي عمر، مجموعة الصف غرفة عامة يدخلها طفلكم معكم."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'WhatsApp: الحد الأدنى للعمر وقواعد مجموعات الصف'
+description: الحد الأدنى للعمر في WhatsApp هو 13 سنة، ومن هم أصغر لا يستخدمونه إلا بحساب يديره أحد الوالدين. وفي أي عمر، مجموعة الصف غرفة عامة يدخلها طفلكم معكم.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

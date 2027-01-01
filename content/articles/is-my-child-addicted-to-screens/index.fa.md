@@ -4,8 +4,8 @@ title: آیا فرزندم به صفحه‌نمایش معتاد است؟ نشا
 seo:
   title: آیا فرزندم به صفحه‌نمایش معتاد است؟ نشانه‌ها و راه‌ها
 description: زمان زیاد پای صفحه‌نمایش به‌خودی‌خود اعتیاد نیست. ببینید چه چیزی از دست می‌رود، مثل خواب، درس، دوستان و حال خوب، و آیا فرزندتان می‌تواند دست بکشد.
-date: "2023-12-07"
-updated: "2026-12-11"
+date: 2023-12-07
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants/teen-girl-looking-at-phone.webp

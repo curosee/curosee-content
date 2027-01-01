@@ -1,9 +1,9 @@
 ---
 translationKey: family-screen-rules
-title: "Normas de pantallas que funcionan: el plan familiar de medios"
+title: 'Normas de pantallas que funcionan: el plan familiar de medios'
 description: Escribe las normas de pantallas en familia. Cinco decisiones, una reunión de 20 minutos, un plan para los tropiezos y un acuerdo para imprimir.
-date: "2024-01-24"
-updated: "2026-12-11"
+date: 2024-01-24
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 faq:
@@ -16,7 +16,7 @@ faq:
   - q: ¿Cómo llevar las normas de pantallas entre dos casas?
     a: Busca unas pocas bases comunes con la otra casa, como cargar los dispositivos fuera del dormitorio por la noche y no usar el móvil en la mesa, y acepta que otros detalles cambien. Explica con calma a tu hijo que cada casa tiene sus normas. Evita pedirle que lleve mensajes o que cuente lo que pasa en la otra casa, pero sí escúchale si algo de allí le preocupa. Habla directamente con el otro progenitor cuando sea seguro.
 seo:
-  title: "Normas de pantallas que funcionan: plan familiar de medios"
+  title: 'Normas de pantallas que funcionan: plan familiar de medios'
 sourceLocale: en
 translation:
   status: machine

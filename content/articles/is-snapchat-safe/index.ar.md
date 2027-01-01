@@ -1,9 +1,9 @@
 ---
 translationKey: is-snapchat-safe
-title: "هل Snapchat آمن في سنّ 13؟ الخريطة والأصدقاء وMy AI"
-description: "في سنّ 13، قد يكون Snapchat مقبولًا إن بدأ بتاريخ الميلاد الحقيقي. ثم اضبطوا معًا ثلاثة أمور في اليوم الأول: الخريطة، ومن يستطيع إضافته، وMy AI."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: هل Snapchat آمن في سنّ 13؟ الخريطة والأصدقاء وMy AI
+description: 'في سنّ 13، قد يكون Snapchat مقبولًا إن بدأ بتاريخ الميلاد الحقيقي. ثم اضبطوا معًا ثلاثة أمور في اليوم الأول: الخريطة، ومن يستطيع إضافته، وMy AI.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

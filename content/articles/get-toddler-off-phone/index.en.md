@@ -1,9 +1,9 @@
 ---
 translationKey: get-toddler-off-phone
-title: "How to get a 1- or 2-year-old off the phone, step by step"
-description: "How to get your toddler off the phone: find the moments when adults hand it over, replace one at a time, and keep your own phone out of sight. Steps and words."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: How to get a 1- or 2-year-old off the phone, step by step
+description: 'How to get your toddler off the phone: find the moments when adults hand it over, replace one at a time, and keep your own phone out of sight. Steps and words.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

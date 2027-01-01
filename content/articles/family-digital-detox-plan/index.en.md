@@ -1,9 +1,9 @@
 ---
 translationKey: family-digital-detox-plan
 title: A 7-day or 30-day family digital detox plan
-description: "A family digital detox challenge you can finish: one phone-free hour a day for seven days, parents first. Carry on to thirty only if you liked the seven."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: 'A family digital detox challenge you can finish: one phone-free hour a day for seven days, parents first. Carry on to thirty only if you liked the seven.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

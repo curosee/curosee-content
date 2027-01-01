@@ -7,21 +7,36 @@ steps:
   - Mark a starting line with tape and throw one at a time.
   - Award prizes for the longest flight, the longest time in the air and the best loop.
   - Change one fold at a time and see what happens.
-offlineNudge: "Swap a game level for a flight test: fold, throw, improve."
-ageBands: ['6-8', '9-12', '13-17']
+offlineNudge: 'Swap a game level for a flight test: fold, throw, improve.'
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 20
 durationMax: 40
 setting: both
-season: [any]
-occasions: [rainy-day, weekend]
+season:
+  - any
+occasions:
+  - rainy-day
+  - weekend
 energy: moderate
-who: [family, group]
+who:
+  - family
+  - group
 prep: none
 supervision: nearby
-skills: [science, fine-motor, problem-solving]
-materials: [paper, tape]
+skills:
+  - science
+  - fine-motor
+  - problem-solving
+materials:
+  - paper
+  - tape
 glyph: paper-plane
-pairsWith: [gaming]
+pairsWith:
+  - gaming
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

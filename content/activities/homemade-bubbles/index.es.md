@@ -9,20 +9,38 @@ steps:
   - Intenten atrapar burbujas con la mano mojada o cuéntenlas antes de que exploten.
 offlineNudge: Una burbuja dura unos segundos, así que todos tienen que levantar la vista de la pantalla.
 safetyNote: Mantén la mezcla lejos de ojos y boca; si entra, enjuaga con agua limpia. No es para beber.
-ageBands: ['3-5', '6-8']
+ageBands:
+  - 3-5
+  - 6-8
 durationMin: 20
 durationMax: 30
 setting: outdoor
-season: [spring, summer]
-occasions: [weekend]
+season:
+  - spring
+  - summer
+occasions:
+  - weekend
 energy: active
-who: [pair, family, group]
+who:
+  - pair
+  - family
+  - group
 prep: light
 supervision: active
-skills: [science, gross-motor, observation]
-materials: [washing-up-liquid, water, bowl, string]
-hazards: [water]
+skills:
+  - science
+  - gross-motor
+  - observation
+materials:
+  - washing-up-liquid
+  - water
+  - bowl
+  - string
+hazards:
+  - water
 glyph: bubbles
 sourceLocale: en
-translation: { status: machine, sourceHash: 22bc66e205fa7884 }
+translation:
+  status: machine
+  sourceHash: 22bc66e205fa7884
 ---

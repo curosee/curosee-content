@@ -1,9 +1,9 @@
 ---
 translationKey: taking-away-phone-as-punishment
-title: "Você deve tirar o celular do seu filho como castigo?"
-description: "Às vezes: por algo que aconteceu no celular, por pouco tempo, dito de antemão. Nunca por ele ter contado que algo deu errado on-line. O que funciona melhor."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Você deve tirar o celular do seu filho como castigo?
+description: 'Às vezes: por algo que aconteceu no celular, por pouco tempo, dito de antemão. Nunca por ele ter contado que algo deu errado on-line. O que funciona melhor.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

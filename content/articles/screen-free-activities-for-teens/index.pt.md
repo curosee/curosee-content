@@ -1,9 +1,9 @@
 ---
 translationKey: screen-free-activities-for-teens
-title: "Atividades sem telas que adolescentes não detestam"
-description: "Com um adolescente, achamos que quem escolhe o plano e quem vai junto pesam mais que a atividade. Pergunte, diga sim a uma ideia, resolva a carona e o dinheiro."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Atividades sem telas que adolescentes não detestam
+description: Com um adolescente, achamos que quem escolhe o plano e quem vai junto pesam mais que a atividade. Pergunte, diga sim a uma ideia, resolva a carona e o dinheiro.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

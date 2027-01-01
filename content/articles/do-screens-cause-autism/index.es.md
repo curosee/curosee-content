@@ -1,9 +1,9 @@
 ---
 translationKey: do-screens-cause-autism
-title: "¿Las pantallas causan autismo? Qué es el «autismo virtual»"
-description: "El «autismo virtual» no es un diagnóstico y no está probado que las pantallas causen autismo. Un niño pequeño con estas señales necesita revisión esta semana."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: ¿Las pantallas causan autismo? Qué es el «autismo virtual»
+description: El «autismo virtual» no es un diagnóstico y no está probado que las pantallas causen autismo. Un niño pequeño con estas señales necesita revisión esta semana.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

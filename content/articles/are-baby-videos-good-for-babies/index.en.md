@@ -1,9 +1,9 @@
 ---
 translationKey: are-baby-videos-good-for-babies
-title: "Are Ms Rachel and sensory videos good for babies?"
-description: "Under 2, babies learn words far better from people than from screens. Why we'd skip Ms Rachel and sensory videos for now, and borrow her tricks instead."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Are Ms Rachel and sensory videos good for babies?
+description: Under 2, babies learn words far better from people than from screens. Why we'd skip Ms Rachel and sensory videos for now, and borrow her tricks instead.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

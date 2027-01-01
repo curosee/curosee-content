@@ -1,20 +1,20 @@
 ---
 translationKey: screens-and-social-skills
-title: "Les écrans nuisent-ils aux compétences sociales des enfants\_? Comment les renforcer"
+title: Les écrans nuisent-ils aux compétences sociales des enfants ? Comment les renforcer
 description: Les écrans sont liés à de faibles effets sociaux et émotionnels, dans les deux sens. Les enfants apprennent en jouant et en parlant avec les autres.
-date: "2023-08-03"
-updated: "2026-12-11"
+date: 2023-08-03
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants/children-classroom-craft-table.webp
 imageAlt: Des enfants assis côte à côte à une longue table de bricolage dans une classe dessinent et piochent dans des boîtes de feutres partagées.
 imageCredit: Cdc / Unsplash
 faq:
-  - q: "Les écrans peuvent-ils rendre un enfant autiste\_?"
-    a: "Aucune donnée solide ne le montre. Une synthèse de 2023 portant sur 46 études (Ophir et ses collègues, JAMA Network Open) conclut que ce lien n'est pas assez étayé. L'autisme a des racines surtout génétiques, comme l'a montré en 2019 une étude sur deux millions d'enfants dans cinq pays (Bai et ses collègues, JAMA Psychiatry). Certains enfants autistes sont très attirés par les écrans. Si votre enfant ne réagit pas à son prénom, pointe rarement du doigt ou partage peu son attention, ou perd des mots ou des acquis, consultez vite un médecin. N'attendez pas de voir si moins d'écrans suffit."
-  - q: "Mon enfant est enfant unique. Les écrans comptent-ils davantage\_?"
-    a: "Pas forcément. Les enfants uniques développent leurs compétences sociales comme les autres\_: avec leurs parents, la famille, les amis, la crèche ou l'école, les clubs et les invitations. L'essentiel est que les écrans ne prennent pas la place de ces occasions. Inviter un copain, s'inscrire à une activité ou jouer à un jeu de société avec vous, tout cela est un bon entraînement."
-  - q: "Les appels vidéo avec les cousins ou les grands-parents comptent-ils comme du temps d'écran\_?"
+  - q: Les écrans peuvent-ils rendre un enfant autiste ?
+    a: Aucune donnée solide ne le montre. Une synthèse de 2023 portant sur 46 études (Ophir et ses collègues, JAMA Network Open) conclut que ce lien n'est pas assez étayé. L'autisme a des racines surtout génétiques, comme l'a montré en 2019 une étude sur deux millions d'enfants dans cinq pays (Bai et ses collègues, JAMA Psychiatry). Certains enfants autistes sont très attirés par les écrans. Si votre enfant ne réagit pas à son prénom, pointe rarement du doigt ou partage peu son attention, ou perd des mots ou des acquis, consultez vite un médecin. N'attendez pas de voir si moins d'écrans suffit.
+  - q: Mon enfant est enfant unique. Les écrans comptent-ils davantage ?
+    a: "Pas forcément. Les enfants uniques développent leurs compétences sociales comme les autres : avec leurs parents, la famille, les amis, la crèche ou l'école, les clubs et les invitations. L'essentiel est que les écrans ne prennent pas la place de ces occasions. Inviter un copain, s'inscrire à une activité ou jouer à un jeu de société avec vous, tout cela est un bon entraînement."
+  - q: Les appels vidéo avec les cousins ou les grands-parents comptent-ils comme du temps d'écran ?
     a: Ils passent par un écran, mais c'est différent de regarder seul. Un appel vidéo est une vraie conversation, avec des tours de parole, des visages et des émotions, surtout quand un adulte aide un jeune enfant à y participer. Beaucoup de familles s'en servent pour rester proches de la famille qui vit loin. Profitez-en, et gardez aussi beaucoup de jeux en face à face.
 seo:
   title: Écrans et compétences sociales des enfants

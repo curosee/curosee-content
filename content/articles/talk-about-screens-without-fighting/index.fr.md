@@ -2,18 +2,18 @@
 translationKey: talk-about-screens-without-fighting
 title: Comment parler des écrans sans se disputer
 description: Commencez par la curiosité, posez la limite une fois et avec douceur, gardez votre calme si ça explose, puis réparez. Avec des mots pour chaque âge.
-date: "2023-08-11"
-updated: "2026-12-11"
+date: 2023-08-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans/father-son-laughing-breakfast.webp
 imageAlt: Un père et son jeune fils rient ensemble à la table du petit-déjeuner, un ordinateur portable ouvert à côté d'eux.
 faq:
-  - q: "Mon ado refuse de me parler des écrans. Que faire\_?"
-    a: "Parlez côte à côte plutôt que face à face\_: en voiture, en marchant ou en cuisinant. Interrogez-le sur ce qu'il aime, pas sur ce qu'il fait mal. Partagez d'abord quelque chose de vos propres habitudes avec le téléphone. Faites court et revenez-y un autre jour. Certains ados s'ouvrent quand la conversation ne ressemble pas à un examen."
-  - q: "On finit par crier à chaque fois qu'on parle d'écrans. Par où commencer\_?"
-    a: "Choisissez un moment calme, pas celui où vous voulez récupérer l'appareil. Dites ce que vous voulez changer\_: «\_Je n'aime pas qu'on se dispute sans arrêt à ce sujet. On fait un plan ensemble\_?\_» Mettez-vous d'accord sur une règle à la fois et écrivez-la. Si vous vous emportez, réparez ensuite. S'excuser montre à votre enfant comment faire."
-  - q: "Dois-je jouer aux jeux vidéo de mon enfant avec lui\_?"
+  - q: Mon ado refuse de me parler des écrans. Que faire ?
+    a: "Parlez côte à côte plutôt que face à face : en voiture, en marchant ou en cuisinant. Interrogez-le sur ce qu'il aime, pas sur ce qu'il fait mal. Partagez d'abord quelque chose de vos propres habitudes avec le téléphone. Faites court et revenez-y un autre jour. Certains ados s'ouvrent quand la conversation ne ressemble pas à un examen."
+  - q: On finit par crier à chaque fois qu'on parle d'écrans. Par où commencer ?
+    a: "Choisissez un moment calme, pas celui où vous voulez récupérer l'appareil. Dites ce que vous voulez changer : « Je n'aime pas qu'on se dispute sans arrêt à ce sujet. On fait un plan ensemble ? » Mettez-vous d'accord sur une règle à la fois et écrivez-la. Si vous vous emportez, réparez ensuite. S'excuser montre à votre enfant comment faire."
+  - q: Dois-je jouer aux jeux vidéo de mon enfant avec lui ?
     a: Si vous le pouvez, oui, de temps en temps. Jouer ensemble vous montre à quoi ressemble le jeu, pourquoi il lui plaît et avec qui il joue. Cela vous donne aussi un sujet de conversation qui n'est pas une règle. Laissez votre enfant être l'expert et vous apprendre. Pas besoin d'être doué.
 sourceLocale: en
 translation:

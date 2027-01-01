@@ -1,16 +1,16 @@
 ---
 translationKey: offline-play-ideas-under-5
-title: "Jugar para crecer: ideas sin pantallas para menores de 5 años"
+title: 'Jugar para crecer: ideas sin pantallas para menores de 5 años'
 description: Los bebés y niños pequeños desarrollan cuerpo y cerebro con el juego diario. Las pautas de la OMS sobre actividad por edad y 12 ideas de juego gratis.
-date: "2024-02-19"
-updated: "2026-12-11"
+date: 2024-02-19
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/cover.webp
-imageAlt: "Ilustración de juegos sin pantallas sobre una alfombra: bloques de madera apilados, una olla con una cuchara de madera, una pelota, ceras con un dibujo y una pila de cojines"
+imageAlt: 'Ilustración de juegos sin pantallas sobre una alfombra: bloques de madera apilados, una olla con una cuchara de madera, una pelota, ceras con un dibujo y una pila de cojines'
 faq:
   - q: ¿Dibujar en una tableta es igual de bueno que con ceras?
-    a: "No del todo. Las ceras, la tiza y la pintura piden a las manos pequeñas agarrar, presionar y controlar una herramienta, y les dan la sensación de materiales reales. Una tableta puede ser divertida en un momento corto y compartido, pero hace trabajar menos la mano. Antes de los 5 años, ofrece primero ceras gruesas y papel. Quédate al lado de un niño menor de 3 años: puede morder trocitos y atragantarse."
+    a: 'No del todo. Las ceras, la tiza y la pintura piden a las manos pequeñas agarrar, presionar y controlar una herramienta, y les dan la sensación de materiales reales. Una tableta puede ser divertida en un momento corto y compartido, pero hace trabajar menos la mano. Antes de los 5 años, ofrece primero ceras gruesas y papel. Quédate al lado de un niño menor de 3 años: puede morder trocitos y atragantarse.'
   - q: ¿Sigue haciendo falta el tiempo boca abajo cuando mi bebé ya se da la vuelta?
     a: Sí, el tiempo en el suelo sigue siendo importante. La OMS (2019) recomienda que los bebés estén activos varias veces al día, sobre todo con juegos en el suelo. Para los bebés que aún no se desplazan, eso incluye al menos 30 minutos boca abajo repartidos a lo largo del día mientras están despiertos. Cuando gateen, quita del suelo los objetos pequeños y déjalos explorar contigo cerca.
   - q: Mi hijo solo quiere pantallas. ¿Cómo consigo que juegue?

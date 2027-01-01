@@ -1,14 +1,14 @@
 ---
 translationKey: help
-title: "Pide ayuda ahora"
-description: "Si tú o alguien cercano está en peligro o lo pasa mal, aquí tienes números de emergencia y líneas de ayuda gratuitas por país, para adultos y menores."
-updated: "2026-12-10"
+title: Pide ayuda ahora
+description: Si tú o alguien cercano está en peligro o lo pasa mal, aquí tienes números de emergencia y líneas de ayuda gratuitas por país, para adultos y menores.
+updated: 2026-12-10
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "8760aa49ef470f78"
+  sourceHash: 8760aa49ef470f78
 draft: true
-draftReason: "safety page, needs human review: check the help lines (content/guidelines/crisis-resources.yml) and the wording in each locale, then set draft to false (docs/human-review.md)"
+draftReason: 'safety page, needs human review: check the help lines (content/guidelines/crisis-resources.yml) and the wording in each locale, then set draft to false (docs/human-review.md)'
 ---
 
 **Si alguien está en peligro inmediato, llama ahora al número de emergencias de tu país.**

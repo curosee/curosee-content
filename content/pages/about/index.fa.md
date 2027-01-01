@@ -1,12 +1,12 @@
 ---
 translationKey: about
-title: "دربارهٔ ما"
-description: "CuroSee به خانواده‌ها کمک می‌کند رابطهٔ آرام‌تری با صفحه‌نمایش داشته باشند: دوره‌ها، ابزارها، مقاله‌ها و برگه‌های چاپی رایگان به شش زبان."
-updated: "2026-12-11"
+title: دربارهٔ ما
+description: 'CuroSee به خانواده‌ها کمک می‌کند رابطهٔ آرام‌تری با صفحه‌نمایش داشته باشند: دوره‌ها، ابزارها، مقاله‌ها و برگه‌های چاپی رایگان به شش زبان.'
+updated: 2026-12-11
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "b30097c2dcc3f582"
+  sourceHash: b30097c2dcc3f582
 draft: false
 ---
 

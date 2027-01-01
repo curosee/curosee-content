@@ -1,9 +1,9 @@
 ---
 translationKey: phone-away-for-exams
-title: "Como deixar o celular de lado nas provas: Konkur, bac, Enem"
-description: "Você não precisa largar o celular o ano inteiro. Decida no papel quando olhar, o que fica nele e onde ele dorme, e proteja seu sono."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Como deixar o celular de lado nas provas: Konkur, bac, Enem'
+description: Você não precisa largar o celular o ano inteiro. Decida no papel quando olhar, o que fica nele e onde ele dorme, e proteja seu sono.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

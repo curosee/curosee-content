@@ -1,9 +1,9 @@
 ---
 translationKey: middle-school-phone-rules
-title: "صفحه‌نمایش در ۱۰ تا ۱۴ سالگی: راهنمای والدین"
+title: 'صفحه‌نمایش در ۱۰ تا ۱۴ سالگی: راهنمای والدین'
 description: وقتی فرزندتان گوشی دارد، روی قواعد گروه‌های گفت‌وگو، تکالیف بدون اعلان، بیرون ماندن گوشی از اتاق خواب در شب و یک فعالیت آفلاین تمرکز کنید.
-date: "2024-02-08"
-updated: "2026-12-11"
+date: 2024-02-08
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/boy-and-girl-outdoors.webp

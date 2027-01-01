@@ -2,17 +2,17 @@
 translationKey: talk-about-screens-without-fighting
 title: Cómo hablar de pantallas sin discutir
 description: Empieza con curiosidad, di el límite una vez y con cariño, mantén la calma si estalla y repara después. Con frases para cada edad.
-date: "2023-08-11"
-updated: "2026-12-11"
+date: 2023-08-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans/father-son-laughing-breakfast.webp
 imageAlt: Un padre y su hijo pequeño se ríen juntos en la mesa del desayuno, con un portátil abierto a su lado.
 faq:
   - q: Mi hijo adolescente no quiere hablar conmigo de pantallas. ¿Qué hago?
-    a: "Hablen uno al lado del otro en vez de cara a cara: en el coche, paseando o cocinando. Pregunta por lo que le gusta, no por lo que hace mal. Cuenta primero algo de tus propios hábitos con el móvil. Que sea breve y vuelve al tema otro día. Algunos adolescentes se abren cuando la conversación no parece un examen."
+    a: 'Hablen uno al lado del otro en vez de cara a cara: en el coche, paseando o cocinando. Pregunta por lo que le gusta, no por lo que hace mal. Cuenta primero algo de tus propios hábitos con el móvil. Que sea breve y vuelve al tema otro día. Algunos adolescentes se abren cuando la conversación no parece un examen.'
   - q: Acabamos gritando cada vez que salen las pantallas. ¿Por dónde empiezo?
-    a: "Elige un momento tranquilo, no el momento en que quieres recuperar el dispositivo. Di qué quieres cambiar: «No me gusta que discutamos siempre por esto. ¿Hacemos un plan juntos?». Acuerden una norma cada vez y escríbanla. Si pierdes los nervios, repara después. Pedir perdón le enseña a tu hijo a hacerlo también."
+    a: 'Elige un momento tranquilo, no el momento en que quieres recuperar el dispositivo. Di qué quieres cambiar: «No me gusta que discutamos siempre por esto. ¿Hacemos un plan juntos?». Acuerden una norma cada vez y escríbanla. Si pierdes los nervios, repara después. Pedir perdón le enseña a tu hijo a hacerlo también.'
   - q: ¿Debería jugar a los videojuegos de mi hijo con él?
     a: Si puedes, sí, de vez en cuando. Jugar juntos te muestra cómo es el juego, por qué le gusta y con quién juega. También les da un tema de conversación que no es una norma. Deja que tu hijo sea el experto y te enseñe. No hace falta que se te dé bien.
 sourceLocale: en

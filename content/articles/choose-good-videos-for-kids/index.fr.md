@@ -1,9 +1,9 @@
 ---
 translationKey: choose-good-videos-for-kids
-title: "Comment choisir de bonnes vidéos et applis pour les 2-6 ans"
-description: "Ce que regardent les enfants, et avec qui, compte aussi, pas seulement la durée. Un test de 60 secondes pour des vidéos et applis calmes, sans publicité."
-date: "2024-02-20"
-updated: "2026-12-11"
+title: Comment choisir de bonnes vidéos et applis pour les 2-6 ans
+description: Ce que regardent les enfants, et avec qui, compte aussi, pas seulement la durée. Un test de 60 secondes pour des vidéos et applis calmes, sans publicité.
+date: 2024-02-20
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants/cover.webp
@@ -15,7 +15,7 @@ faq:
   - q: Les applis éducatives valent-elles mieux que les dessins animés ?
     a: "Pas forcément. « Éducatif » sur une étiquette est souvent un argument de vente. Une appli qui invite votre enfant à créer, réfléchir et parler, qui s'arrête d'elle-même et sans publicité peut être un bon choix. Un quiz aux récompenses sans fin, peut-être pas. Une grande revue a montré que ce que regardent les jeunes enfants, et la présence d'un adulte, comptent, pas seulement la durée. Regarder des programmes était en soi associé à des capacités de réflexion un peu plus faibles : moins reste donc mieux."
   - q: Peut-on laisser des dessins animés allumés en fond ?
-    a: "Mieux vaut les éteindre. Une grande revue a associé la télévision en fond sonore à des capacités de réflexion plus faibles chez les jeunes enfants, peut-être parce qu'elle détourne l'attention du jeu et des échanges. Si personne ne regarde vraiment, éteignez. Si vous aimez avoir un peu de son à la maison, essayez plutôt la musique."
+    a: Mieux vaut les éteindre. Une grande revue a associé la télévision en fond sonore à des capacités de réflexion plus faibles chez les jeunes enfants, peut-être parce qu'elle détourne l'attention du jeu et des échanges. Si personne ne regarde vraiment, éteignez. Si vous aimez avoir un peu de son à la maison, essayez plutôt la musique.
 sourceLocale: en
 translation:
   status: machine

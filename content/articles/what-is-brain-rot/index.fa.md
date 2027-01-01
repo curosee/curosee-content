@@ -2,8 +2,8 @@
 translationKey: what-is-brain-rot
 title: «پوسیدگی مغز» چیست و آیا واقعی است؟ راهنمای والدین
 description: «پوسیدگی مغز» یک واژهٔ شوخی است، نه یک تشخیص، و چیزی برای درمان وجود ندارد. پژوهش‌ها دربارهٔ ویدیوهای کوتاه و توجه چه نشان می‌دهند و چه نشان نمی‌دهند.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

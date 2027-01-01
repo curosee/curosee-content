@@ -1,13 +1,13 @@
 ---
 translationKey: roblox-ban-arab-countries
-title: "Por que o Roblox está banido no Egito e em outros países árabes, e o que dizer ao seu filho?"
-description: "O Roblox está bloqueado no Egito e em vários países árabes para proteger crianças. Decisão, data e fonte de cada país, como explicar e onde rever os amigos."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Por que o Roblox está banido no Egito e em outros países árabes, e o que dizer ao seu filho?
+description: O Roblox está bloqueado no Egito e em vários países árabes para proteger crianças. Decisão, data e fonte de cada país, como explicar e onde rever os amigos.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Por que o Roblox está banido no Egito? O que dizer ao seu filho"
+  title: Por que o Roblox está banido no Egito? O que dizer ao seu filho
 sourceLocale: ar
 translation:
   status: machine

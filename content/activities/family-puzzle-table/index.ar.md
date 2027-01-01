@@ -8,20 +8,35 @@ steps:
   - اتركوها على طاولة جانبية ليضيف أي شخص قطعًا كلما مرّ.
   - احتفلوا بالقطعة الأخيرة واختاروا الأحجية التالية.
 offlineNudge: كلما شعرتم برغبة في مسك الهاتف، ضعوا ثلاث قطع بدلًا منه.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 20
 durationMax: 60
 setting: indoor
-season: [any]
-occasions: [rainy-day, weekend]
+season:
+  - any
+occasions:
+  - rainy-day
+  - weekend
 energy: calm
-who: [family]
+who:
+  - family
 prep: none
 supervision: nearby
-skills: [problem-solving, observation, cooperation]
-materials: [jigsaw-puzzle]
+skills:
+  - problem-solving
+  - observation
+  - cooperation
+materials:
+  - jigsaw-puzzle
 glyph: puzzle
-pairsWith: [gaming, social]
+pairsWith:
+  - gaming
+  - social
 sourceLocale: en
-translation: { status: machine, sourceHash: a16ab117c64dc9d2 }
+translation:
+  status: machine
+  sourceHash: a16ab117c64dc9d2
 ---

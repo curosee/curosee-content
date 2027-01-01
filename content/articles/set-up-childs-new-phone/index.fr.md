@@ -1,9 +1,9 @@
 ---
 translationKey: set-up-childs-new-phone
-title: "Configurer le nouveau téléphone de votre enfant : la liste"
+title: 'Configurer le nouveau téléphone de votre enfant : la liste'
 description: "Configurez le téléphone en deux demi-heures : compte enfant, téléchargements validés et nuit calme avant de l'emballer, puis position et contacts ensemble."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

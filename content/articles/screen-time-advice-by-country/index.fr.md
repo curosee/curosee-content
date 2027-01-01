@@ -1,11 +1,11 @@
 ---
 translationKey: screen-time-advice-by-country
-title: "Limites de temps d'écran par pays, et ce que chacune compte"
+title: Limites de temps d'écran par pays, et ce que chacune compte
 seo:
   title: "Temps d'écran : recommandations par pays et par âge (2026)"
-description: "Les repères écrans, pays par pays. L'Espagne compte les devoirs, le Canada et l'Australie les seuls loisirs ; l'OMS, l'AAP et la France aucun chiffre dès 5 ans."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: Les repères écrans, pays par pays. L'Espagne compte les devoirs, le Canada et l'Australie les seuls loisirs ; l'OMS, l'AAP et la France aucun chiffre dès 5 ans.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

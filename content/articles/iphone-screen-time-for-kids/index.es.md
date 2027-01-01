@@ -1,9 +1,9 @@
 ---
 translationKey: iphone-screen-time-for-kids
-title: "Tiempo de uso del iPhone para niños: si los límites fallan"
-description: "¿El límite de Tiempo de uso de tu hijo nunca se activó? Revisa primero los dispositivos de la familia: un iPad o un móvil viejo sin actualizar puede escaparse."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Tiempo de uso del iPhone para niños: si los límites fallan'
+description: '¿El límite de Tiempo de uso de tu hijo nunca se activó? Revisa primero los dispositivos de la familia: un iPad o un móvil viejo sin actualizar puede escaparse.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

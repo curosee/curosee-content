@@ -1,16 +1,16 @@
 ---
 translationKey: screens-and-childrens-eyes
-title: "Are screens bad for my child's eyes?"
+title: Are screens bad for my child's eyes?
 description: "What research says about screens and children's eyes: short sight, tired eyes and blue light, and why time outdoors is the first thing to add."
-date: "2023-12-26"
-updated: "2026-12-11"
+date: 2023-12-26
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents/young-people-bedroom-breaks.webp
 imageAlt: In a bedroom, young people take different kinds of breaks. One sits at a laptop, one rides an exercise bike, one looks out of the window and one reads on the bed.
 imageCredit: Ramiro Pianarosa / Unsplash
 seo:
-  title: "Are screens bad for children's eyes? What research says"
+  title: Are screens bad for children's eyes? What research says
 sourceLocale: en
 translation:
   status: source

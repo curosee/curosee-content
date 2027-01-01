@@ -2,12 +2,12 @@
 translationKey: cookie
 title: Cookies and storage
 description: CuroSee uses no advertising or tracking cookies. See the few cookies and storage items the site needs, what each one does, and how to remove them.
-updated: "2026-12-10"
+updated: 2026-12-10
 sourceLocale: en
 translation:
   status: source
 draft: true
-draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)"
+draftReason: legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)
 ---
 
 CuroSee uses no advertising cookies and no tracking cookies. We only store what the site needs to work, or what you ask it to remember. That is why you don't see a cookie banner.

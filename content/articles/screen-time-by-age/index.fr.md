@@ -1,22 +1,22 @@
 ---
 translationKey: screen-time-by-age
-title: "Combien de temps d'écran pour un enfant\_? Le guide par âge"
+title: Combien de temps d'écran pour un enfant ? Le guide par âge
 description: L'OMS conseille zéro écran avant 2 ans et 1 heure par jour au plus entre 2 et 4 ans. Dès 5 ans, elle ne fixe pas de durée. Voici ce qui compte.
-date: "2025-09-10"
-updated: "2026-12-11"
+date: 2025-09-10
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/girl-cheering-at-laptop.webp
 imageAlt: Une fille souriante lève les bras devant un ordinateur portable, devant une bibliothèque remplie de livres.
 imageCredit: Annie Spratt / Unsplash
 faq:
-  - q: "Deux heures d'écran par jour, est-ce trop\_?"
-    a: "Tout dépend de l'âge. Entre 2 et 4 ans, l'OMS (2019) conseille au maximum 1 heure par jour d'écran en position assise\_: 2 heures, c'est au-dessus. À partir de 5 ans, l'OMS, l'Académie américaine de pédiatrie et les experts français ne fixent pas de durée quotidienne, mais certains pays le font\_: le Canada (2016) et l'Australie (2019) conseillent au maximum 2 heures par jour d'écran de loisir, et la Suède (2024) au maximum 1 à 2 heures entre 6 et 12 ans, puis 2 à 3 heures entre 13 et 18 ans. Dès 5 ans, plutôt que de seulement compter, regardez si votre enfant dort bien, bouge chaque jour, joue hors écran et profite des moments en famille."
-  - q: "Les appels vidéo avec la famille comptent-ils comme du temps d'écran\_?"
-    a: "Un appel vidéo en direct n'est pas comme une vidéo\_: votre enfant parle et réagit à une vraie personne. La commission d'experts française (2024) ne condamne pas les appels vidéo courts et occasionnels, par exemple avec les grands-parents, même pour les tout-petits. Faites court et restez à côté pour aider votre enfant à participer."
-  - q: "Les devoirs sur écran comptent-ils\_?"
-    a: "L'OMS (2020) demande de limiter les écrans de loisir, c'est-à-dire utilisés pour se divertir. Le travail scolaire est un besoin différent. Mais les longues journées devant un écran fatiguent les yeux et le corps\_: prévoyez des pauses pour bouger et gardez si possible l'heure avant le coucher sans écran."
-  - q: "Et si nous sommes déjà bien au-delà des recommandations\_?"
+  - q: Deux heures d'écran par jour, est-ce trop ?
+    a: "Tout dépend de l'âge. Entre 2 et 4 ans, l'OMS (2019) conseille au maximum 1 heure par jour d'écran en position assise : 2 heures, c'est au-dessus. À partir de 5 ans, l'OMS, l'Académie américaine de pédiatrie et les experts français ne fixent pas de durée quotidienne, mais certains pays le font : le Canada (2016) et l'Australie (2019) conseillent au maximum 2 heures par jour d'écran de loisir, et la Suède (2024) au maximum 1 à 2 heures entre 6 et 12 ans, puis 2 à 3 heures entre 13 et 18 ans. Dès 5 ans, plutôt que de seulement compter, regardez si votre enfant dort bien, bouge chaque jour, joue hors écran et profite des moments en famille."
+  - q: Les appels vidéo avec la famille comptent-ils comme du temps d'écran ?
+    a: "Un appel vidéo en direct n'est pas comme une vidéo : votre enfant parle et réagit à une vraie personne. La commission d'experts française (2024) ne condamne pas les appels vidéo courts et occasionnels, par exemple avec les grands-parents, même pour les tout-petits. Faites court et restez à côté pour aider votre enfant à participer."
+  - q: Les devoirs sur écran comptent-ils ?
+    a: "L'OMS (2020) demande de limiter les écrans de loisir, c'est-à-dire utilisés pour se divertir. Le travail scolaire est un besoin différent. Mais les longues journées devant un écran fatiguent les yeux et le corps : prévoyez des pauses pour bouger et gardez si possible l'heure avant le coucher sans écran."
+  - q: Et si nous sommes déjà bien au-delà des recommandations ?
     a: Vous n'échouez pas, et beaucoup de familles en sont au même point. Choisissez un petit changement plutôt qu'une grosse coupure, comme des repas sans écran ou les appareils qui dorment hors de la chambre. Ajoutez une activité hors écran que votre enfant aime. De petits pas qui durent aident plus que des règles strictes abandonnées au bout d'une semaine.
 sourceLocale: en
 translation:

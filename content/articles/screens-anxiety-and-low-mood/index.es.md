@@ -1,9 +1,9 @@
 ---
 translationKey: screens-anxiety-and-low-mood
-title: "Pantallas, ansiedad y bajo ánimo en niños y adolescentes: qué ayuda"
-description: "La investigación ve una relación pequeña entre pantallas y ansiedad o bajo ánimo, en ambos sentidos. Sueño, movimiento y personas: buenos puntos de partida."
-date: "2023-12-06"
-updated: "2026-12-11"
+title: 'Pantallas, ansiedad y bajo ánimo en niños y adolescentes: qué ayuda'
+description: 'La investigación ve una relación pequeña entre pantallas y ansiedad o bajo ánimo, en ambos sentidos. Sueño, movimiento y personas: buenos puntos de partida.'
+date: 2023-12-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/two-people-laptops-kitchen-table.webp
@@ -11,13 +11,13 @@ imageAlt: Dos personas trabajan con portátiles en la mesa de una cocina, en una
 imageCredit: Alexander Grey / Unsplash
 faq:
   - q: ¿Debería mi hijo adolescente borrar sus redes sociales si parece ansioso?
-    a: "No necesariamente. A algunos adolescentes les ayuda un descanso; para otros, las redes son un vínculo vital con sus amigos. Empieza preguntando cómo le hace sentir cada app y haz cambios con él: desactivar notificaciones, dejar de seguir cuentas que le hacen sentir peor y dejar el móvil fuera del dormitorio por la noche. Si la ansiedad dura o empeora, consulta a un profesional."
+    a: 'No necesariamente. A algunos adolescentes les ayuda un descanso; para otros, las redes son un vínculo vital con sus amigos. Empieza preguntando cómo le hace sentir cada app y haz cambios con él: desactivar notificaciones, dejar de seguir cuentas que le hacen sentir peor y dejar el móvil fuera del dormitorio por la noche. Si la ansiedad dura o empeora, consulta a un profesional.'
   - q: ¿El «doomscrolling» es señal de que algo va mal?
-    a: "Puede serlo. Mucha gente desliza más cuando se siente preocupada, sola o decaída, y deslizar mucho rato puede dejarla peor. No es un diagnóstico, pero merece una pregunta suave: «He notado que estás mucho con el móvil por la noche. ¿Cómo estás?». Fíjate en el sueño y el ánimo, no solo en los minutos."
+    a: 'Puede serlo. Mucha gente desliza más cuando se siente preocupada, sola o decaída, y deslizar mucho rato puede dejarla peor. No es un diagnóstico, pero merece una pregunta suave: «He notado que estás mucho con el móvil por la noche. ¿Cómo estás?». Fíjate en el sueño y el ánimo, no solo en los minutos.'
   - q: ¿Pueden ayudar los amigos en línea a un niño ansioso?
-    a: "Pueden. Los amigos en línea pueden dar un apoyo real, sobre todo a niños que se sienten diferentes o aislados donde viven. Pero algunas personas en internet se hacen pasar por otras, así que tu hijo nunca debe quedar con un amigo en línea sin ti. Reserva tiempo con gente que conoce en persona, ajusta bien la privacidad y ponle fácil contarte si algo en internet le hace sentir mal."
+    a: Pueden. Los amigos en línea pueden dar un apoyo real, sobre todo a niños que se sienten diferentes o aislados donde viven. Pero algunas personas en internet se hacen pasar por otras, así que tu hijo nunca debe quedar con un amigo en línea sin ti. Reserva tiempo con gente que conoce en persona, ajusta bien la privacidad y ponle fácil contarte si algo en internet le hace sentir mal.
 seo:
-  title: "Pantallas, ansiedad y bajo ánimo en niños: qué ayuda"
+  title: 'Pantallas, ansiedad y bajo ánimo en niños: qué ayuda'
 sourceLocale: en
 translation:
   status: machine

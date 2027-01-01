@@ -1,9 +1,9 @@
 ---
 translationKey: kids-bypassing-screen-limits
-title: "How kids get round screen time limits, and what to do about it"
-description: "Your child found a way round the screen time limit? Close the gap tonight in two minutes, then ask what they were trying to reach. The answer can fix the rule."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: How kids get round screen time limits, and what to do about it
+description: Your child found a way round the screen time limit? Close the gap tonight in two minutes, then ask what they were trying to reach. The answer can fix the rule.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

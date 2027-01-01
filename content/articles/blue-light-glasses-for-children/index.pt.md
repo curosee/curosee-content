@@ -1,9 +1,9 @@
 ---
 translationKey: blue-light-glasses-for-children
-title: "Óculos com filtro de luz azul ajudam as crianças?"
-description: "Provavelmente não. Os principais ensaios de filtros de luz azul foram feitos em adultos e acharam pouco. Em que a ótica se apoia e no que gastar em vez disso."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Óculos com filtro de luz azul ajudam as crianças?
+description: Provavelmente não. Os principais ensaios de filtros de luz azul foram feitos em adultos e acharam pouco. Em que a ótica se apoia e no que gastar em vez disso.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

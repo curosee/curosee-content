@@ -7,21 +7,38 @@ steps:
   - Encaixe dois ou três feijões secos entre o papel e o vidro.
   - Mantenha o papel úmido e deixe o pote em uma janela com luz.
   - Desenhem o que veem a cada dois dias, durante duas semanas.
-offlineNudge: "Um vídeo acelerado de verdade: olhem o pote toda manhã, em vez de uma tela."
+offlineNudge: 'Um vídeo acelerado de verdade: olhem o pote toda manhã, em vez de uma tela.'
 safetyNote: Feijão seco pode causar engasgo e alguns tipos são tóxicos crus; deixe longe de irmãos menores e não comam os feijões.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 15
 durationMax: 20
 setting: indoor
-season: [spring]
-occasions: [after-school, rainy-day]
+season:
+  - spring
+occasions:
+  - after-school
+  - rainy-day
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: light
 supervision: nearby
-skills: [science, nature, observation]
-materials: [glass-jar, kitchen-paper, dried-beans, water]
+skills:
+  - science
+  - nature
+  - observation
+materials:
+  - glass-jar
+  - kitchen-paper
+  - dried-beans
+  - water
 glyph: plant
 sourceLocale: en
-translation: { status: machine, sourceHash: 7df43b5f6f86e8d5 }
+translation:
+  status: machine
+  sourceHash: 7df43b5f6f86e8d5
 ---

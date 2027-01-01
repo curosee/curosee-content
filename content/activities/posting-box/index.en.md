@@ -9,19 +9,29 @@ steps:
   - Name colours or count each lid as it goes in.
 offlineNudge: Simple and repeatable is what toddlers love, no screen required.
 safetyNote: Use lids wider than a toilet-roll tube, do the cutting away from your child and stay beside them.
-ageBands: ['0-2']
+ageBands:
+  - 0-2
 durationMin: 10
 durationMax: 15
 setting: indoor
-season: [any]
-occasions: [rainy-day, morning]
+season:
+  - any
+occasions:
+  - rainy-day
+  - morning
 energy: calm
-who: [pair]
+who:
+  - pair
 prep: light
 supervision: active
-skills: [fine-motor, problem-solving]
-materials: [cardboard-box, large-lids]
+skills:
+  - fine-motor
+  - problem-solving
+materials:
+  - cardboard-box
+  - large-lids
 glyph: blocks
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

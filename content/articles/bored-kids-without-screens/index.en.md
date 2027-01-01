@@ -2,8 +2,8 @@
 translationKey: bored-kids-without-screens
 title: I'm bored! Screens, boredom and creativity
 description: Boredom is a pause, not a problem. A few minutes without a screen can lead children to invent their own play. Here is what to say and how to set it up.
-date: "2023-12-06"
-updated: "2026-12-11"
+date: 2023-12-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/children-playing-with-toys.webp

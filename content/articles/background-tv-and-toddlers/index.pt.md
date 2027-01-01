@@ -1,9 +1,9 @@
 ---
 translationKey: background-tv-and-toddlers
-title: "TV ligada ao fundo: o que ela faz com a conversa e a brincadeira com seu filho"
-description: "A TV ligada ao fundo está associada a menos palavras e a brincadeiras mais curtas entre pais e crianças pequenas. Desligá-la por uma hora é um bom começo."
-date: "2024-02-13"
-updated: "2026-12-11"
+title: 'TV ligada ao fundo: o que ela faz com a conversa e a brincadeira com seu filho'
+description: A TV ligada ao fundo está associada a menos palavras e a brincadeiras mais curtas entre pais e crianças pequenas. Desligá-la por uma hora é um bom começo.
+date: 2024-02-13
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant/family-relaxing-on-bed.webp

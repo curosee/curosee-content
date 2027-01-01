@@ -2,8 +2,8 @@
 translationKey: right-age-first-phone
 title: What age for a first phone and social media?
 description: No single age is right for a first phone. Here is what the AAP and French experts suggest, what the law says, and how to judge if your child is ready.
-date: "2024-01-26"
-updated: "2026-12-11"
+date: 2024-01-26
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/la-france-veut-reguler-le-temps-decran-des-enfants/cover.webp

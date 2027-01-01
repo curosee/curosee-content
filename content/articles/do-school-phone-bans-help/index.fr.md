@@ -2,8 +2,8 @@
 translationKey: do-school-phone-bans-help
 title: "Interdire le portable à l'école : est-ce que ça aide ?"
 description: "Le portable interdit à l'école, c'est moins de téléphone en journée. Notes et bien-être : ce qu'ont vu la Norvège, les Pays-Bas, l'Angleterre et les États-Unis."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

@@ -1,9 +1,9 @@
 ---
 translationKey: ten-days-without-screens
-title: "Dez dias sem telas: apoiar seu filho e participar junto"
-description: "Para o desafio de dez dias sem telas, monte tudo na nossa ferramenta, planeje as horas vazias antes do primeiro dia e conte os dias em que seu filho resistiu."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Dez dias sem telas: apoiar seu filho e participar junto'
+description: Para o desafio de dez dias sem telas, monte tudo na nossa ferramenta, planeje as horas vazias antes do primeiro dia e conte os dias em que seu filho resistiu.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

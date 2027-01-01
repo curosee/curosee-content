@@ -2,11 +2,11 @@
 translationKey: classroom-licence
 title: CuroSee classroom licence
 description: For teachers and school staff. What you may do with CuroSee classroom materials, the credit line to keep, and answers to the questions teachers ask.
-updated: "2026-12-15"
+updated: 2026-12-15
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "d281d66bda4b4b73"
+  sourceHash: d281d66bda4b4b73
 draft: false
 ---
 

@@ -1,22 +1,22 @@
 ---
 translationKey: background-tv-and-toddlers
-title: "La télé en fond sonore\_: quel effet sur les échanges et le jeu avec votre enfant\_?"
+title: 'La télé en fond sonore : quel effet sur les échanges et le jeu avec votre enfant ?'
 seo:
-  title: "Télé en fond sonore\_: quel effet sur votre jeune enfant\_?"
+  title: 'Télé en fond sonore : quel effet sur votre jeune enfant ?'
 description: Une télé allumée en fond est associée à moins de mots et à des jeux plus courts entre parents et jeunes enfants. L'éteindre une heure est un geste simple.
-date: "2024-02-13"
-updated: "2026-12-11"
+date: 2024-02-13
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant/family-relaxing-on-bed.webp
 imageAlt: Une fillette brandit un téléphone comme pour photographier ses parents souriants et le bébé de la famille sur un lit.
 imageCredit: Jonathan Borba / Unsplash
 faq:
-  - q: "La musique compte-t-elle comme une télé en fond sonore\_?"
+  - q: La musique compte-t-elle comme une télé en fond sonore ?
     a: Les études ont porté sur la télévision, pas sur la musique, donc on en sait moins. La musique n'a pas d'images qui attirent le regard, et beaucoup de familles chantent, dansent et parlent par-dessus. Si vous aimez avoir du son à la maison, une musique à faible volume est un choix raisonnable. Baissez-la quand vous voulez discuter ou lire ensemble.
-  - q: "Puis-je laisser les infos allumées pendant que mon enfant joue\_?"
+  - q: Puis-je laisser les infos allumées pendant que mon enfant joue ?
     a: De temps en temps, oui. Mais les informations sont faites pour les adultes, elles détournent votre attention, et certaines images ou histoires peuvent inquiéter un jeune enfant même s'il semble ne pas regarder. Essayez de suivre l'actualité après le coucher, ou à la radio quand votre enfant n'est pas là.
-  - q: "Et si les grands-parents ont toujours la télé allumée\_?"
+  - q: Et si les grands-parents ont toujours la télé allumée ?
     a: Inutile de changer leur maison. Demandez si la télé pourrait être éteinte pendant une partie de la visite, par exemple pendant un repas ou un jeu. Apportez un livre ou un jouet simple à partager. Les grands-parents aiment souvent qu'on leur confie un rôle, comme lire une histoire ou jouer à un jeu, et il est plus facile d'éteindre quand il y a mieux à faire.
 sourceLocale: en
 translation:

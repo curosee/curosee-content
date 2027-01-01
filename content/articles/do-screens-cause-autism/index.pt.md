@@ -1,9 +1,9 @@
 ---
 translationKey: do-screens-cause-autism
-title: "Tela causa autismo? O que significa o “autismo virtual”"
-description: "“Autismo virtual” não é um diagnóstico, e estudos não mostraram que telas causem autismo. Uma criança pequena com esses sinais precisa de avaliação esta semana."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Tela causa autismo? O que significa o “autismo virtual”
+description: “Autismo virtual” não é um diagnóstico, e estudos não mostraram que telas causem autismo. Uma criança pequena com esses sinais precisa de avaliação esta semana.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

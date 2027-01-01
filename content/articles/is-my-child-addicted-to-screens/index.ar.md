@@ -2,8 +2,8 @@
 translationKey: is-my-child-addicted-to-screens
 title: هل طفلي مدمن على الشاشات؟ علامات المشكلة وما الذي يساعد
 description: كثرة وقت الشاشة ليست إدمانًا بحدّ ذاتها. انظروا إلى ما يضيع، مثل النوم والدراسة والأصدقاء والمزاج، وإلى قدرة طفلكم على التوقّف حين يُطلب منه.
-date: "2023-12-07"
-updated: "2026-12-11"
+date: 2023-12-07
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants/teen-girl-looking-at-phone.webp

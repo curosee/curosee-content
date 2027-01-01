@@ -1,9 +1,9 @@
 ---
 translationKey: screens-at-the-dinner-table
-title: "Telas à mesa: como trazer de volta as refeições em família"
+title: 'Telas à mesa: como trazer de volta as refeições em família'
 description: Refeições em família sem telas dão tempo para as crianças conversarem e aproveitarem a comida. Comece com uma refeição por semana e um jogo de mesa divertido.
-date: "2024-02-29"
-updated: "2026-12-11"
+date: 2024-02-29
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication/cover.webp

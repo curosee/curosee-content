@@ -1,9 +1,9 @@
 ---
 translationKey: boredom-jar-ideas
 title: "Bocal à ennui : des idées que l'enfant démarre seul"
-description: "Un bocal à ennui marche si l'enfant peut lancer seul chaque carte, tout de suite, avec ce qu'on a chez soi. Imprimez-les, retirez celles qui exigent un adulte."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: Un bocal à ennui marche si l'enfant peut lancer seul chaque carte, tout de suite, avec ce qu'on a chez soi. Imprimez-les, retirez celles qui exigent un adulte.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

@@ -1,9 +1,9 @@
 ---
 translationKey: is-character-ai-safe
-title: "Character.AI امن است؟ نوجوانم هنوز می‌تواند سراغش برود؟"
-description: "از اواخر ۲۰۲۵، Character.AI گپ آزاد با شخصیت‌ها را برای زیر ۱۸ ساله‌ها، اول در آمریکا، کنار می‌گذارد. اگر نوجوانتان هنوز گپ می‌زند، سن حسابش را بررسی کنید."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Character.AI امن است؟ نوجوانم هنوز می‌تواند سراغش برود؟
+description: از اواخر ۲۰۲۵، Character.AI گپ آزاد با شخصیت‌ها را برای زیر ۱۸ ساله‌ها، اول در آمریکا، کنار می‌گذارد. اگر نوجوانتان هنوز گپ می‌زند، سن حسابش را بررسی کنید.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

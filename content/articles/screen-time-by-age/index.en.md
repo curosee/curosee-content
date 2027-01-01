@@ -2,8 +2,8 @@
 translationKey: screen-time-by-age
 title: How much screen time is OK for kids? A guide by age
 description: WHO advises no screens before 2 and up to 1 hour a day at ages 2 to 4. From 5, it sets no daily number. Here is what matters instead.
-date: "2025-09-10"
-updated: "2026-12-11"
+date: 2025-09-10
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/girl-cheering-at-laptop.webp
@@ -11,7 +11,7 @@ imageAlt: A smiling girl raises her arms in front of a laptop, with full bookshe
 imageCredit: Annie Spratt / Unsplash
 faq:
   - q: Is 2 hours of screen time a day too much?
-    a: "It depends on age. For children aged 2 to 4, WHO (2019) advises no more than 1 hour a day of sitting screen time, so 2 hours is above that. From age 5, WHO, the American Academy of Pediatrics and French experts set no daily number, but some countries do: Canada (2016) and Australia (2019) advise no more than 2 hours a day of screens for fun, and Sweden (2024) no more than 1 to 2 hours at ages 6 to 12 and 2 to 3 hours at 13 to 18. From age 5, rather than only counting, check whether your child sleeps well, moves every day, plays offline and enjoys family time."
+    a: 'It depends on age. For children aged 2 to 4, WHO (2019) advises no more than 1 hour a day of sitting screen time, so 2 hours is above that. From age 5, WHO, the American Academy of Pediatrics and French experts set no daily number, but some countries do: Canada (2016) and Australia (2019) advise no more than 2 hours a day of screens for fun, and Sweden (2024) no more than 1 to 2 hours at ages 6 to 12 and 2 to 3 hours at 13 to 18. From age 5, rather than only counting, check whether your child sleeps well, moves every day, plays offline and enjoys family time.'
   - q: Do video calls with family count as screen time?
     a: Live video calls are different from watching videos, because your child talks and reacts to a real person. The French expert commission (2024) does not object to short, occasional video calls, for example with grandparents, even for very young children. Keep them short and stay close so you can help your child join in.
   - q: Does homework on a screen count?

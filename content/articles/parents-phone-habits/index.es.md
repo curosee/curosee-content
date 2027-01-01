@@ -1,9 +1,9 @@
 ---
 translationKey: parents-phone-habits
-title: "Tus propios hábitos: ¿afecta a los hijos el teléfono de los padres?"
-description: "No hace falta ser perfecto. Qué dice la investigación sobre el teléfono en los momentos en familia y cómo proteger los momentos que más cuentan."
-date: "2024-02-23"
-updated: "2026-12-11"
+title: 'Tus propios hábitos: ¿afecta a los hijos el teléfono de los padres?'
+description: No hace falta ser perfecto. Qué dice la investigación sobre el teléfono en los momentos en familia y cómo proteger los momentos que más cuentan.
+date: 2024-02-23
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants/cover.webp
@@ -11,13 +11,13 @@ imageAlt: Un bebé acostado en una alfombra suave estira los brazos mientras un 
 imageCredit: Alex Bodini / Unsplash
 faq:
   - q: ¿Es malo escribir mensajes mientras doy de comer a mi bebé?
-    a: "Por un mensaje de vez en cuando no hace falta sentirse culpable. Las tomas son momentos en los que los bebés miran tu cara y te responden con sonidos, así que intenta que la mayoría sean casi sin teléfono, sobre todo cuando tu bebé está despierto y atento. En las tomas largas de la noche, un audiolibro o un pódcast te deja los ojos libres para tu bebé."
+    a: Por un mensaje de vez en cuando no hace falta sentirse culpable. Las tomas son momentos en los que los bebés miran tu cara y te responden con sonidos, así que intenta que la mayoría sean casi sin teléfono, sobre todo cuando tu bebé está despierto y atento. En las tomas largas de la noche, un audiolibro o un pódcast te deja los ojos libres para tu bebé.
   - q: ¿Y si tengo urgencias de trabajo en casa?
-    a: "Algunos trabajos exigen estar localizable, y está bien. Hazlo predecible: pon un tono especial para los contactos urgentes y silencia lo demás. Cuando tengas que responder, dile a tu hijo qué pasa y cuándo vuelves: \"Es del trabajo, necesito dos minutos y luego terminamos el rompecabezas\". Y vuelve como prometiste."
+    a: 'Algunos trabajos exigen estar localizable, y está bien. Hazlo predecible: pon un tono especial para los contactos urgentes y silencia lo demás. Cuando tengas que responder, dile a tu hijo qué pasa y cuándo vuelves: "Es del trabajo, necesito dos minutos y luego terminamos el rompecabezas". Y vuelve como prometiste.'
   - q: ¿Pueden mis hijos llamarme la atención por mi uso del teléfono?
-    a: "Sí, si lo planteas como una norma familiar amable y no como una trampa. Acuerden una señal, como una palabra o un golpecito en la mesa, que cualquiera pueda usar cuando alguien saque el teléfono en un momento sin pantallas. A los niños suele gustarles recordárselo a los adultos, y así la norma puede parecer más justa."
+    a: Sí, si lo planteas como una norma familiar amable y no como una trampa. Acuerden una señal, como una palabra o un golpecito en la mesa, que cualquiera pueda usar cuando alguien saque el teléfono en un momento sin pantallas. A los niños suele gustarles recordárselo a los adultos, y así la norma puede parecer más justa.
 seo:
-  title: "El uso del teléfono de los padres y los hijos"
+  title: El uso del teléfono de los padres y los hijos
 sourceLocale: en
 translation:
   status: machine

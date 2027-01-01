@@ -8,20 +8,35 @@ steps:
   - Quando o canto para, todos congelam.
   - Revezem quem canta; os pequenos podem só parar e começar com você.
 offlineNudge: A música é você. Não precisa de caixa de som nem de tela.
-ageBands: ['0-2', '3-5', '6-8']
+ageBands:
+  - 0-2
+  - 3-5
+  - 6-8
 durationMin: 10
 durationMax: 15
 setting: indoor
-season: [any]
-occasions: [rainy-day, morning]
+season:
+  - any
+occasions:
+  - rainy-day
+  - morning
 energy: active
-who: [pair, family, group]
+who:
+  - pair
+  - family
+  - group
 prep: none
 supervision: active
-skills: [movement, music, gross-motor]
+skills:
+  - movement
+  - music
+  - gross-motor
 materials: []
 glyph: dance
-pairsWith: [video]
+pairsWith:
+  - video
 sourceLocale: en
-translation: { status: machine, sourceHash: 6d64366c6989e485 }
+translation:
+  status: machine
+  sourceHash: 6d64366c6989e485
 ---

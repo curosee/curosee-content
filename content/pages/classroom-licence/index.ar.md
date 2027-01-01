@@ -1,12 +1,12 @@
 ---
 translationKey: classroom-licence
-title: "ترخيص CuroSee للفصل الدراسي"
-description: "للمعلمين والعاملين في المدارس: كل ما يمكنكم فعله بمواد CuroSee للفصل الدراسي، وسطر الإسناد الذي يجب أن يبقى على كل نسخة."
-updated: "2026-12-15"
+title: ترخيص CuroSee للفصل الدراسي
+description: 'للمعلمين والعاملين في المدارس: كل ما يمكنكم فعله بمواد CuroSee للفصل الدراسي، وسطر الإسناد الذي يجب أن يبقى على كل نسخة.'
+updated: 2026-12-15
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "d281d66bda4b4b73"
+  sourceHash: d281d66bda4b4b73
 draft: false
 ---
 

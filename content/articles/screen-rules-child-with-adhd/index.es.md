@@ -1,9 +1,9 @@
 ---
 translationKey: screen-rules-child-with-adhd
-title: "Normas de pantallas que funcionan para un niño con TDAH"
-description: "A un niño con TDAH le cuesta sentir cómo pasa el tiempo. Pon el tiempo de pantalla en la pared: franjas fijas, hechas juntos, que acaban en un punto natural."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Normas de pantallas que funcionan para un niño con TDAH
+description: 'A un niño con TDAH le cuesta sentir cómo pasa el tiempo. Pon el tiempo de pantalla en la pared: franjas fijas, hechas juntos, que acaban en un punto natural.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

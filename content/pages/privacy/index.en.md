@@ -2,7 +2,7 @@
 translationKey: privacy
 title: Privacy policy
 description: What personal data CuroSee collects, why we use it, who can see it, how long we keep it, and how to download or delete everything yourself.
-updated: "2026-12-15"
+updated: 2026-12-15
 sourceLocale: en
 translation:
   status: source

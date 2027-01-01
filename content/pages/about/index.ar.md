@@ -1,12 +1,12 @@
 ---
 translationKey: about
-title: "من نحن"
-description: "تساعد CuroSee العائلات على علاقة أهدأ مع الشاشات، من خلال دورات وأدوات ومقالات وأوراق للطباعة مجانية وبست لغات. هكذا نعمل."
-updated: "2026-12-11"
+title: من نحن
+description: تساعد CuroSee العائلات على علاقة أهدأ مع الشاشات، من خلال دورات وأدوات ومقالات وأوراق للطباعة مجانية وبست لغات. هكذا نعمل.
+updated: 2026-12-11
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "b30097c2dcc3f582"
+  sourceHash: b30097c2dcc3f582
 draft: false
 ---
 

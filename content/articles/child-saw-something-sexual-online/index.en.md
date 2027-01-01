@@ -1,9 +1,9 @@
 ---
 translationKey: child-saw-something-sexual-online
-title: "My young child saw something sexual online: what to say"
-description: "Your 4- to 10-year-old saw a sexual picture or video. Thank them, say a few calm words for their age, and find out one thing: did a person show it?"
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'My young child saw something sexual online: what to say'
+description: 'Your 4- to 10-year-old saw a sexual picture or video. Thank them, say a few calm words for their age, and find out one thing: did a person show it?'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

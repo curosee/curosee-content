@@ -1,9 +1,9 @@
 ---
 translationKey: travel-without-screens
-title: "Travel activities for toddlers, without a screen"
-description: "Pack the travel bag as a timeline: one soft, new thing for each stretch of the trip, handed out one at a time. If the screen comes at all, it comes last."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Travel activities for toddlers, without a screen
+description: 'Pack the travel bag as a timeline: one soft, new thing for each stretch of the trip, handed out one at a time. If the screen comes at all, it comes last.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

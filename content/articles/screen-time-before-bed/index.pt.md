@@ -1,9 +1,9 @@
 ---
 translationKey: screen-time-before-bed
-title: "Tela antes de dormir atrapalha o sono das crianças?"
-description: "Telas antes de dormir podem atrasar o sono das crianças: tempo perdido, conteúdo empolgante e notificações pesam. O que ajuda na última hora e no quarto."
-date: "2023-08-03"
-updated: "2026-12-11"
+title: Tela antes de dormir atrapalha o sono das crianças?
+description: 'Telas antes de dormir podem atrasar o sono das crianças: tempo perdido, conteúdo empolgante e notificações pesam. O que ajuda na última hora e no quarto.'
+date: 2023-08-03
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant/cover.webp
@@ -11,15 +11,15 @@ imageAlt: Uma pessoa deitada numa cama branca, com o edredom puxado até o nariz
 imageCredit: Alexandra Gorn / Unsplash
 faq:
   - q: O modo noturno basta para proteger o sono do meu filho?
-    a: "O modo noturno deixa a tela mais quente e mais fraca, o que pode ajudar um pouco. Mas o papel da luz é menos claro, e o tempo perdido, o conteúdo empolgante e as notificações da noite também pesam. Um painel de especialistas, em 2024, não chegou a um acordo de que a luz da tela, sozinha, prejudica o sono. Nós começaríamos encerrando as telas mais cedo e deixando os aparelhos fora do quarto."
+    a: O modo noturno deixa a tela mais quente e mais fraca, o que pode ajudar um pouco. Mas o papel da luz é menos claro, e o tempo perdido, o conteúdo empolgante e as notificações da noite também pesam. Um painel de especialistas, em 2024, não chegou a um acordo de que a luz da tela, sozinha, prejudica o sono. Nós começaríamos encerrando as telas mais cedo e deixando os aparelhos fora do quarto.
   - q: Quanto tempo antes de dormir as telas devem parar?
-    a: "A Academia Americana de Pediatria (2026) sugere manter a hora antes de dormir sem telas, e o CuroSee usa a mesma regra para todas as idades. Se uma hora parecer um salto grande, comece com 20 ou 30 minutos e antecipe o horário de corte semana a semana. Uma rotina calma nesse intervalo, como banho e uma história, ajuda."
+    a: A Academia Americana de Pediatria (2026) sugere manter a hora antes de dormir sem telas, e o CuroSee usa a mesma regra para todas as idades. Se uma hora parecer um salto grande, comece com 20 ou 30 minutos e antecipe o horário de corte semana a semana. Uma rotina calma nesse intervalo, como banho e uma história, ajuda.
   - q: Tudo bem usar audiolivros na hora de dormir?
-    a: "Em geral, sim. Um audiolivro, uma música calma ou uma história para dormir com a tela apagada evita os principais problemas: não há nada para assistir nem feed para rolar. Escolha histórias tranquilas, programe um timer e toque o som numa caixa de som ou num aparelho fora do quarto, para que as notificações não acordem seu filho."
+    a: 'Em geral, sim. Um audiolivro, uma música calma ou uma história para dormir com a tela apagada evita os principais problemas: não há nada para assistir nem feed para rolar. Escolha histórias tranquilas, programe um timer e toque o som numa caixa de som ou num aparelho fora do quarto, para que as notificações não acordem seu filho.'
   - q: Tudo bem meu filho dormir com a TV ligada?
-    a: "É melhor desligar. Uma TV ligada na hora de dormir acrescenta luz, som e conteúdo empolgante justo quando o cérebro está se acalmando, e pode virar um hábito difícil de largar. Experimente, no lugar, uma luz de presença fraca, música baixinha ou um audiolivro com timer."
+    a: É melhor desligar. Uma TV ligada na hora de dormir acrescenta luz, som e conteúdo empolgante justo quando o cérebro está se acalmando, e pode virar um hábito difícil de largar. Experimente, no lugar, uma luz de presença fraca, música baixinha ou um audiolivro com timer.
 seo:
-  title: "Telas antes de dormir e o sono das crianças"
+  title: Telas antes de dormir e o sono das crianças
 sourceLocale: en
 translation:
   status: machine

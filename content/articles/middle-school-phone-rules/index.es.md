@@ -1,9 +1,9 @@
 ---
 translationKey: middle-school-phone-rules
-title: "Pantallas de los 10 a los 14 años: guía para padres"
+title: 'Pantallas de los 10 a los 14 años: guía para padres'
 description: Cuando tu hijo ya tiene móvil, céntrate en normas para los grupos, deberes sin avisos, el móvil fuera del dormitorio por la noche y una actividad sin pantallas.
-date: "2024-02-08"
-updated: "2026-12-11"
+date: 2024-02-08
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/boy-and-girl-outdoors.webp
@@ -13,7 +13,7 @@ faq:
   - q: Mi hijo recibe 200 mensajes cada noche. ¿Es un problema?
     a: No por sí solo. Los grupos de chat muy activos son frecuentes a esta edad. Se convierte en un problema si los mensajes le quitan el sueño, le distraen de los deberes o le generan ansiedad. Enséñale a silenciar un grupo o activar un modo concentración, acuerda con él una hora para que el móvil vaya a su sitio de carga y recuérdale que nunca tiene que contestar al momento.
   - q: Han dejado a mi hijo fuera de un grupo de chat. ¿Qué hago?
-    a: "Escucha primero y toma en serio su dolor: que te dejen fuera en internet puede doler tanto como en el patio. Evita contactar directamente con otros niños. Ayúdale a pensar con quién le gusta pasar tiempo y organiza un encuentro cara a cara. Si la exclusión es intencionada y repetida, o va con mensajes crueles, trátala como acoso y habla con el centro."
+    a: 'Escucha primero y toma en serio su dolor: que te dejen fuera en internet puede doler tanto como en el patio. Evita contactar directamente con otros niños. Ayúdale a pensar con quién le gusta pasar tiempo y organiza un encuentro cara a cara. Si la exclusión es intencionada y repetida, o va con mensajes crueles, trátala como acoso y habla con el centro.'
   - q: ¿Debe mi hijo llevar el móvil al colegio o instituto?
     a: Las normas varían según el país y el centro, y muchos piden ya que los móviles estén apagados o guardados durante la jornada. Apoya la norma del centro, para que tu hijo no quede atrapado entre dos tipos de expectativas. Si necesitas localizarle, acuerden hacerlo a través de secretaría o al final del día.
 sourceLocale: en

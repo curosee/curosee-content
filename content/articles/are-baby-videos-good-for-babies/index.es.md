@@ -1,9 +1,9 @@
 ---
 translationKey: are-baby-videos-good-for-babies
-title: "¿Ms Rachel y los vídeos sensoriales son buenos para bebés?"
-description: "Antes de los 2 años, los bebés aprenden palabras mucho mejor de las personas que de una pantalla. Por qué esperaríamos con Ms Rachel y copiaríamos sus trucos."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: ¿Ms Rachel y los vídeos sensoriales son buenos para bebés?
+description: Antes de los 2 años, los bebés aprenden palabras mucho mejor de las personas que de una pantalla. Por qué esperaríamos con Ms Rachel y copiaríamos sus trucos.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

@@ -8,19 +8,29 @@ steps:
   - Point to pictures, name them and make the sounds, such as "The cow says moo".
   - Let your child turn the pages, even backwards, and read it again if asked.
 offlineNudge: Your voice and a book beat any screen for a baby's language.
-ageBands: ['0-2']
+ageBands:
+  - 0-2
 durationMin: 5
 durationMax: 15
 setting: indoor
-season: [any]
-occasions: [bedtime, morning]
+season:
+  - any
+occasions:
+  - bedtime
+  - morning
 energy: calm
-who: [pair]
+who:
+  - pair
 prep: none
 supervision: active
-skills: [language, connection, literacy]
-materials: [picture-books]
+skills:
+  - language
+  - connection
+  - literacy
+materials:
+  - picture-books
 glyph: book
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

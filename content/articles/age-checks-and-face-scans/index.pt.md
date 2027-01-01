@@ -1,9 +1,9 @@
 ---
 translationKey: age-checks-and-face-scans
-title: "É seguro meu filho fazer um escaneamento do rosto ou verificar a idade com documento?"
-description: "Escanear o rosto no aplicativo oficial expõe menos uma criança do que enviar um documento. Os maiores riscos: links falsos de verificação e burlar a checagem."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: É seguro meu filho fazer um escaneamento do rosto ou verificar a idade com documento?
+description: 'Escanear o rosto no aplicativo oficial expõe menos uma criança do que enviar um documento. Os maiores riscos: links falsos de verificação e burlar a checagem.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

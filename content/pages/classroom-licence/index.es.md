@@ -1,12 +1,12 @@
 ---
 translationKey: classroom-licence
-title: "Licencia CuroSee para el aula"
-description: "Para docentes y personal de las escuelas: qué puedes hacer con los materiales CuroSee para el aula y la línea de atribución que debes conservar."
-updated: "2026-12-15"
+title: Licencia CuroSee para el aula
+description: 'Para docentes y personal de las escuelas: qué puedes hacer con los materiales CuroSee para el aula y la línea de atribución que debes conservar.'
+updated: 2026-12-15
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "d281d66bda4b4b73"
+  sourceHash: d281d66bda4b4b73
 draft: false
 ---
 

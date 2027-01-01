@@ -1,9 +1,9 @@
 ---
 translationKey: child-has-an-ai-friend
 title: "Mon enfant a un ami IA : faut-il s'inquiéter ?"
-description: "Un ami IA est inquiétant s'il remplace les gens, devient secret ou sexuel, ou entend ce que votre enfant ne dit à personne. Parlez-en comme d'un nouvel ami."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: Un ami IA est inquiétant s'il remplace les gens, devient secret ou sexuel, ou entend ce que votre enfant ne dit à personne. Parlez-en comme d'un nouvel ami.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

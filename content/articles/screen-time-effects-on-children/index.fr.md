@@ -1,22 +1,22 @@
 ---
 translationKey: screen-time-effects-on-children
-title: "Quels effets ont les écrans sur les enfants\_? Ce que dit la science"
+title: Quels effets ont les écrans sur les enfants ? Ce que dit la science
 seo:
-  title: "Effets des écrans sur les enfants\_: ce que dit la science"
-description: "Les études associent l'usage intensif des écrans à des écarts de sommeil, de langage et d'humeur. Souvent petits, plus grands chez les bébés très exposés."
-date: "2025-09-10"
-updated: "2026-12-11"
+  title: 'Effets des écrans sur les enfants : ce que dit la science'
+description: Les études associent l'usage intensif des écrans à des écarts de sommeil, de langage et d'humeur. Souvent petits, plus grands chez les bébés très exposés.
+date: 2025-09-10
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/negative-effects-of-screen-time-on-children-what-science-says/children-laughing-and-dancing.webp
 imageAlt: Trois petites filles en tenues colorées rient et dansent ensemble.
 faq:
-  - q: "Les écrans abîment-ils le cerveau des enfants\_?"
-    a: "Les études sur un usage ordinaire des écrans n'ont pas montré de lésions du cerveau, mais la plupart ne permettent pas de dire ce qui cause quoi. Une étude qui a observé par IRM le cerveau d'enfants pendant 4 ans, à partir de 10 ans environ (Nivins, 2024), n'a trouvé aucun effet sur la croissance du cortex, la couche externe du cerveau, et seulement une très petite différence dans une zone chez les grands utilisateurs de réseaux sociaux. Ses auteurs demandent des études plus longues. Elle ne portait pas sur les bébés."
-  - q: "Les écrans causent-ils un TDAH\_?"
+  - q: Les écrans abîment-ils le cerveau des enfants ?
+    a: Les études sur un usage ordinaire des écrans n'ont pas montré de lésions du cerveau, mais la plupart ne permettent pas de dire ce qui cause quoi. Une étude qui a observé par IRM le cerveau d'enfants pendant 4 ans, à partir de 10 ans environ (Nivins, 2024), n'a trouvé aucun effet sur la croissance du cortex, la couche externe du cerveau, et seulement une très petite différence dans une zone chez les grands utilisateurs de réseaux sociaux. Ses auteurs demandent des études plus longues. Elle ne portait pas sur les bébés.
+  - q: Les écrans causent-ils un TDAH ?
     a: "Les études n'ont pas montré que les écrans causent un trouble du déficit de l'attention avec ou sans hyperactivité (TDAH). Dans une étude américaine chez des adolescents (Ra, 2018), environ 5 jeunes sur 100 sans usage numérique très fréquent ont signalé plus tard des symptômes de TDAH, contre environ 10 sur 100 chez les plus gros utilisateurs. C'est un lien, pas la preuve d'une cause. Les enfants qui ont du mal à se concentrer peuvent aussi être plus attirés par les écrans : le lien peut donc aller dans les deux sens. Si l'attention de votre enfant vous inquiète, parlez-en à votre médecin."
-  - q: "Les contenus éducatifs sont-ils différents\_?"
-    a: "Le contenu et le contexte comptent. Une revue de 100 études sur des enfants de moins de 6 ans (2024) a montré que regarder ensemble était associé à de meilleures capacités de réflexion, alors que la télévision en fond sonore et les contenus destinés à des enfants plus âgés étaient associés à de moins bons résultats. Regarder des programmes était en soi associé à des capacités de réflexion un peu plus faibles. Si votre enfant regarde quelque chose, choisissez un programme calme, fait pour son âge, et parlez-en ensemble."
+  - q: Les contenus éducatifs sont-ils différents ?
+    a: Le contenu et le contexte comptent. Une revue de 100 études sur des enfants de moins de 6 ans (2024) a montré que regarder ensemble était associé à de meilleures capacités de réflexion, alors que la télévision en fond sonore et les contenus destinés à des enfants plus âgés étaient associés à de moins bons résultats. Regarder des programmes était en soi associé à des capacités de réflexion un peu plus faibles. Si votre enfant regarde quelque chose, choisissez un programme calme, fait pour son âge, et parlez-en ensemble.
 sourceLocale: en
 translation:
   status: machine

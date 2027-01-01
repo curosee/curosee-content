@@ -1,9 +1,9 @@
 ---
 translationKey: tiktok-age-and-risks
-title: "TikTok: a partir de que idade, e faz mal aos adolescentes?"
+title: 'TikTok: a partir de que idade, e faz mal aos adolescentes?'
 description: A idade mínima do TikTok é 13 anos. Mais do que os minutos, nos preocupa o que o feed aprende a mostrar ao seu filho. Vejam juntos uma vez por semana.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

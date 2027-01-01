@@ -2,13 +2,13 @@
 translationKey: terms
 title: Termos de uso
 description: As regras simples para usar o CuroSee, com contas e idade mínima, recursos de IA, materiais para imprimir, o que podemos prometer e os seus direitos.
-updated: "2026-12-15"
+updated: 2026-12-15
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "c8d97553f228d42b"
+  sourceHash: c8d97553f228d42b
 draft: true
-draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)"
+draftReason: legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)
 ---
 
 Estas são as regras para usar o CuroSee. Procuramos mantê-las curtas e simples. Ao criar uma conta ou usar o site, você concorda com elas.

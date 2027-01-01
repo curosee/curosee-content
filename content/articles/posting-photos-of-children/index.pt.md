@@ -1,9 +1,9 @@
 ---
 translationKey: posting-photos-of-children
-title: "Devo postar fotos dos meus filhos nas redes sociais?"
-description: "Sim, se for como um álbum de família, não um outdoor: em privado, sem nada que mostre onde seu filho está e com fotos que ele gostaria de ver aos 15 anos."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Devo postar fotos dos meus filhos nas redes sociais?
+description: 'Sim, se for como um álbum de família, não um outdoor: em privado, sem nada que mostre onde seu filho está e com fotos que ele gostaria de ver aos 15 anos.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

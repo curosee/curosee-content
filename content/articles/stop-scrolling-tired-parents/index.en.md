@@ -1,9 +1,9 @@
 ---
 translationKey: stop-scrolling-tired-parents
-title: "How to stop scrolling (for tired parents)"
-description: "The late-night scroll is often the only hour nobody needs you. Keep the hour, choose what fills it at lunchtime, and give the scrolling an end you can see."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: How to stop scrolling (for tired parents)
+description: The late-night scroll is often the only hour nobody needs you. Keep the hour, choose what fills it at lunchtime, and give the scrolling an end you can see.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

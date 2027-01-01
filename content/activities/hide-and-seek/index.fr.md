@@ -9,20 +9,33 @@ steps:
   - Le premier trouvé compte au tour suivant.
 offlineNudge: Les cachettes de votre maison sont plus passionnantes que n’importe quel niveau de jeu.
 safetyNote: Pas de cachette dans un placard qui ferme à clé, un appareil ménager, une voiture ou près de l’eau.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 15
 durationMax: 30
 setting: both
-season: [any]
-occasions: [rainy-day, weekend]
+season:
+  - any
+occasions:
+  - rainy-day
+  - weekend
 energy: active
-who: [family, group]
+who:
+  - family
+  - group
 prep: none
 supervision: nearby
-skills: [gross-motor, problem-solving]
+skills:
+  - gross-motor
+  - problem-solving
 materials: []
 glyph: hide
-pairsWith: [gaming]
+pairsWith:
+  - gaming
 sourceLocale: en
-translation: { status: machine, sourceHash: 8ec78e95f9f1d62e }
+translation:
+  status: machine
+  sourceHash: 8ec78e95f9f1d62e
 ---

@@ -1,9 +1,9 @@
 ---
 translationKey: weekly-screen-schedule
-title: "Horario semanal de pantallas familiar, con plantilla gratis"
-description: "Decide las pantallas una vez por semana y no discutas cincuenta veces al día. Colorea primero los ratos sin pantallas, imprime y sigue el plan cuatro semanas."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Horario semanal de pantallas familiar, con plantilla gratis
+description: Decide las pantallas una vez por semana y no discutas cincuenta veces al día. Colorea primero los ratos sin pantallas, imprime y sigue el plan cuatro semanas.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

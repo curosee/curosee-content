@@ -1,13 +1,13 @@
 ---
 translationKey: toddler-wont-eat-without-screen
-title: "Meu filho pequeno não come sem tela: comece por uma refeição"
-description: "Seu filho pequeno não come sem TV? Mantenha a comida e tire a tela aos poucos, um passo a cada dois dias, em uma refeição calma. Um plano de 14 dias."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Meu filho pequeno não come sem tela: comece por uma refeição'
+description: Seu filho pequeno não come sem TV? Mantenha a comida e tire a tela aos poucos, um passo a cada dois dias, em uma refeição calma. Um plano de 14 dias.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Criança não come sem tela? Um plano de duas semanas"
+  title: Criança não come sem tela? Um plano de duas semanas
 sourceLocale: en
 translation:
   status: machine

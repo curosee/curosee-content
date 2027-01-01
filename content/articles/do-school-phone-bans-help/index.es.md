@@ -1,9 +1,9 @@
 ---
 translationKey: do-school-phone-bans-help
-title: "¿Sirve de algo prohibir el móvil en el colegio?"
-description: "Prohibir el móvil en el colegio reduce su uso durante el día. Si mejora notas o bienestar depende del estudio: Noruega, Países Bajos, Inglaterra y EE. UU."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: ¿Sirve de algo prohibir el móvil en el colegio?
+description: 'Prohibir el móvil en el colegio reduce su uso durante el día. Si mejora notas o bienestar depende del estudio: Noruega, Países Bajos, Inglaterra y EE. UU.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

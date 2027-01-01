@@ -1,13 +1,13 @@
 ---
 translationKey: reward-charts-that-work
-title: "جدول تشویقی بدون دعوا، با برگهٔ چاپی رایگان"
+title: جدول تشویقی بدون دعوا، با برگهٔ چاپی رایگان
 description: یک جدول برچسب ۷ روزهٔ رایگان چاپ کنید، یک عادت انتخاب کنید که از پس فرزندتان برمی‌آید، بلند تحسینش کنید و جدول را پیش از آنکه به معامله تبدیل شود بردارید.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 seo:
-  title: "جدول برچسب رایگان برای چاپ: ۷، ۱۴ و ۳۰ روزه"
+  title: 'جدول برچسب رایگان برای چاپ: ۷، ۱۴ و ۳۰ روزه'
 sourceLocale: en
 translation:
   status: machine

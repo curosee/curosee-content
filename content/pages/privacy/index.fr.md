@@ -1,12 +1,12 @@
 ---
 translationKey: privacy
-title: "Politique de confidentialité"
-description: "Quelles données CuroSee recueille, pourquoi, qui peut les voir, combien de temps nous les gardons et comment les télécharger ou les supprimer."
-updated: "2026-12-15"
+title: Politique de confidentialité
+description: Quelles données CuroSee recueille, pourquoi, qui peut les voir, combien de temps nous les gardons et comment les télécharger ou les supprimer.
+updated: 2026-12-15
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "955bd11f25cbcf3d"
+  sourceHash: 955bd11f25cbcf3d
 draft: false
 ---
 

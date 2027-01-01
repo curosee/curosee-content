@@ -1,9 +1,9 @@
 ---
 translationKey: background-tv-and-toddlers
-title: "Background TV: what it does to talk and play with your child"
-description: "A TV left on in the background is linked with fewer words and shorter play between parents and young children. Turning it off for an hour is a good start."
-date: "2024-02-13"
-updated: "2026-12-11"
+title: 'Background TV: what it does to talk and play with your child'
+description: A TV left on in the background is linked with fewer words and shorter play between parents and young children. Turning it off for an hour is a good start.
+date: 2024-02-13
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant/family-relaxing-on-bed.webp

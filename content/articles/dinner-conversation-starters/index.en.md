@@ -1,9 +1,9 @@
 ---
 translationKey: dinner-conversation-starters
-title: "Dinner conversation starters, with a question bowl to print"
-description: "Questions that get more than \"fine\" at dinner: 24 to copy onto slips, by age, plus our question bowl card. Everyone answers, parents too, and anyone can pass."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Dinner conversation starters, with a question bowl to print
+description: 'Questions that get more than "fine" at dinner: 24 to copy onto slips, by age, plus our question bowl card. Everyone answers, parents too, and anyone can pass.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

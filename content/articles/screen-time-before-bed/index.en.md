@@ -1,9 +1,9 @@
 ---
 translationKey: screen-time-before-bed
-title: "Is screen time before bed bad for kids' sleep?"
-description: "Screens before bed can push children's sleep later. Lost time, exciting content and notifications all play a part. What helps in the last hour and the bedroom."
-date: "2023-08-03"
-updated: "2026-12-11"
+title: Is screen time before bed bad for kids' sleep?
+description: Screens before bed can push children's sleep later. Lost time, exciting content and notifications all play a part. What helps in the last hour and the bedroom.
+date: 2023-08-03
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant/cover.webp
@@ -11,13 +11,13 @@ imageAlt: A person lying in a white bed, holding the duvet up to their nose, eye
 imageCredit: Alexandra Gorn / Unsplash
 faq:
   - q: Is night mode enough to protect my child's sleep?
-    a: "Night mode makes the screen warmer and dimmer, which may help a little. But the role of light is less clear, and lost time, exciting content and night-time notifications all play a part. A 2024 expert panel did not agree that screen light on its own harms sleep. We would start by ending screens earlier and keeping devices out of the bedroom."
+    a: Night mode makes the screen warmer and dimmer, which may help a little. But the role of light is less clear, and lost time, exciting content and night-time notifications all play a part. A 2024 expert panel did not agree that screen light on its own harms sleep. We would start by ending screens earlier and keeping devices out of the bedroom.
   - q: How long before bed should screens stop?
-    a: "The American Academy of Pediatrics (2026) suggests keeping the hour before bed screen-free, and CuroSee uses the same rule for all ages. If an hour feels like a big jump, start with 20 or 30 minutes and move the cut-off earlier week by week. A calm routine in that gap, like a bath and a story, makes it easier."
+    a: The American Academy of Pediatrics (2026) suggests keeping the hour before bed screen-free, and CuroSee uses the same rule for all ages. If an hour feels like a big jump, start with 20 or 30 minutes and move the cut-off earlier week by week. A calm routine in that gap, like a bath and a story, makes it easier.
   - q: Are audiobooks OK at bedtime?
-    a: "Usually, yes. An audiobook, calm music or a sleep story with the screen off avoids the main problems: there is nothing to watch and no feed to scroll. Choose calm stories, set a timer, and play it from a speaker or a device outside the room, so notifications do not wake your child."
+    a: 'Usually, yes. An audiobook, calm music or a sleep story with the screen off avoids the main problems: there is nothing to watch and no feed to scroll. Choose calm stories, set a timer, and play it from a speaker or a device outside the room, so notifications do not wake your child.'
   - q: Is it OK for my child to fall asleep with the TV on?
-    a: "It is better to switch it off. A TV left on at sleep time adds light, sound and exciting content just when the brain is settling, and it can become a habit that is hard to break. Try a dim night light, quiet music or an audiobook on a timer instead."
+    a: It is better to switch it off. A TV left on at sleep time adds light, sound and exciting content just when the brain is settling, and it can become a habit that is hard to break. Try a dim night light, quiet music or an audiobook on a timer instead.
 sourceLocale: en
 translation:
   status: source

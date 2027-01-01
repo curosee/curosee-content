@@ -9,20 +9,36 @@ steps:
   - بخوریدش، از دماغ شروع کنید.
 offlineNudge: میان‌وعده سر میز، نه جلوی صفحه‌نمایش.
 safetyNote: برای کودکان زیر پنج سال، انگور، گوجه‌گیلاسی و خوراکی‌های گرد مشابه را از طول چهار قسمت کنید؛ حساسیت غذایی را بررسی کنید.
-ageBands: ['3-5', '6-8']
+ageBands:
+  - 3-5
+  - 6-8
 durationMin: 15
 durationMax: 20
 setting: indoor
-season: [any]
-occasions: [dinner, after-school]
+season:
+  - any
+occasions:
+  - dinner
+  - after-school
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: light
 supervision: active
-skills: [cooking, creativity, fine-motor]
-materials: [fruit, vegetables, plates]
-hazards: [food-allergy]
+skills:
+  - cooking
+  - creativity
+  - fine-motor
+materials:
+  - fruit
+  - vegetables
+  - plates
+hazards:
+  - food-allergy
 glyph: bowl
 sourceLocale: en
-translation: { status: machine, sourceHash: b93992a3579e05b2 }
+translation:
+  status: machine
+  sourceHash: b93992a3579e05b2
 ---

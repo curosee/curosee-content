@@ -2,8 +2,8 @@
 translationKey: dopamine-and-screens
 title: آیا صفحه‌نمایش مغز کودک را غرق دوپامین می‌کند؟
 description: بازی‌ها دوپامین آزاد می‌کنند، غذای محبوب هم همین‌طور. ادعاهای «سیل دوپامین» و «سم‌زدایی دوپامین» کجا اشتباه می‌کنند، و به جایش چه چیزی کمک می‌کند.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

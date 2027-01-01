@@ -9,21 +9,38 @@ steps:
   - Back home, share your favourite find.
 offlineNudge: Leave the phone at home and let the list be your map.
 safetyNote: Stay together near roads and wash hands after touching things you find.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 30
 durationMax: 60
 setting: outdoor
-season: [any]
-occasions: [weekend, after-school]
+season:
+  - any
+occasions:
+  - weekend
+  - after-school
 energy: active
-who: [family, group]
+who:
+  - family
+  - group
 prep: light
 supervision: active
-skills: [nature, observation, literacy]
-materials: [paper, pencils, cloth-bag]
-hazards: [road]
+skills:
+  - nature
+  - observation
+  - literacy
+materials:
+  - paper
+  - pencils
+  - cloth-bag
+hazards:
+  - road
 glyph: walk
-pairsWith: [gaming]
+pairsWith:
+  - gaming
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

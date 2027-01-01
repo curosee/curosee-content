@@ -1,14 +1,14 @@
 ---
 translationKey: terms
-title: "شروط الاستخدام"
-description: "القواعد البسيطة لاستخدام CuroSee: الحساب والحد الأدنى للعمر، وميزات الذكاء الاصطناعي، والأوراق المعدّة للطباعة، وما نستطيع وما لا نستطيع أن نعد به، وحقوقكم."
-updated: "2026-12-15"
+title: شروط الاستخدام
+description: 'القواعد البسيطة لاستخدام CuroSee: الحساب والحد الأدنى للعمر، وميزات الذكاء الاصطناعي، والأوراق المعدّة للطباعة، وما نستطيع وما لا نستطيع أن نعد به، وحقوقكم.'
+updated: 2026-12-15
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "c8d97553f228d42b"
+  sourceHash: c8d97553f228d42b
 draft: true
-draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)"
+draftReason: legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)
 ---
 
 هذه هي قواعد استخدام CuroSee. حرصنا على أن تكون قصيرة وواضحة. بإنشائكم حسابًا أو باستخدامكم الموقع، فإنكم توافقون عليها.

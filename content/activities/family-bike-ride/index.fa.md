@@ -9,21 +9,38 @@ steps:
   - در توقفگاه خوراکی بخورید و بگذارید یک بچه راه برگشت را انتخاب کند.
 offlineNudge: بهترین منظره‌های آخر هفته را از روی زین می‌بینید، نه از روی مبل.
 safetyNote: همه کلاه ایمنی می‌گذارند؛ مسیرهای دور از ماشین را انتخاب کنید و به اندازهٔ سرعت آهسته‌ترین نفر برانید.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 30
 durationMax: 90
 setting: outdoor
-season: [spring, summer, autumn]
-occasions: [weekend]
+season:
+  - spring
+  - summer
+  - autumn
+occasions:
+  - weekend
 energy: active
-who: [family]
+who:
+  - family
 prep: some
 supervision: active
-skills: [gross-motor, movement]
-materials: [bicycles, helmets, water-bottle]
-hazards: [road]
+skills:
+  - gross-motor
+  - movement
+materials:
+  - bicycles
+  - helmets
+  - water-bottle
+hazards:
+  - road
 glyph: bike
-pairsWith: [gaming]
+pairsWith:
+  - gaming
 sourceLocale: en
-translation: { status: machine, sourceHash: 4168f3ddbc03426e }
+translation:
+  status: machine
+  sourceHash: 4168f3ddbc03426e
 ---

@@ -1,9 +1,9 @@
 ---
 translationKey: audiobooks-instead-of-screens
-title: "Audiobooks, podcasts, story boxes: a good swap for screens?"
-description: "Audiobooks don't count as screen time. They make a good swap when the player only plays stories, stops by itself and uses a speaker at a moderate volume."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Audiobooks, podcasts, story boxes: a good swap for screens?'
+description: Audiobooks don't count as screen time. They make a good swap when the player only plays stories, stops by itself and uses a speaker at a moderate volume.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

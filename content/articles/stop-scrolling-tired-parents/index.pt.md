@@ -1,9 +1,9 @@
 ---
 translationKey: stop-scrolling-tired-parents
-title: "Como parar de rolar a tela (para pais cansados)"
-description: "Rolar a tela à noite costuma ser a única hora em que ninguém precisa de você. Mantenha a hora, escolha no almoço o que a preenche e dê à rolagem um fim visível."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Como parar de rolar a tela (para pais cansados)
+description: Rolar a tela à noite costuma ser a única hora em que ninguém precisa de você. Mantenha a hora, escolha no almoço o que a preenche e dê à rolagem um fim visível.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

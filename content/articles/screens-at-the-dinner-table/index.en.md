@@ -1,9 +1,9 @@
 ---
 translationKey: screens-at-the-dinner-table
-title: "Screens at the dinner table: how to bring back family meals"
+title: 'Screens at the dinner table: how to bring back family meals'
 description: Screen-free family meals give children time to talk and to enjoy their food. Start with one meal a week and a simple table game that makes it fun.
-date: "2024-02-29"
-updated: "2026-12-11"
+date: 2024-02-29
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication/cover.webp

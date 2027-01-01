@@ -1,9 +1,9 @@
 ---
 translationKey: weekly-screen-schedule
-title: "A weekly screen schedule for the family, with a free template"
-description: "Plan screen times once a week instead of arguing fifty times a day. Colour the screen-free times first, print the week, and keep it for four weeks."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: A weekly screen schedule for the family, with a free template
+description: Plan screen times once a week instead of arguing fifty times a day. Colour the screen-free times first, print the week, and keep it for four weeks.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

@@ -1,9 +1,9 @@
 ---
 translationKey: child-has-an-ai-friend
-title: "Meu filho tem um amigo de IA: devo me preocupar?"
-description: "Amigo de IA preocupa quando substitui as pessoas, vira segredo ou algo sexual, ou ouve o que seu filho não conta a ninguém. Pergunte como sobre um amigo novo."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Meu filho tem um amigo de IA: devo me preocupar?'
+description: Amigo de IA preocupa quando substitui as pessoas, vira segredo ou algo sexual, ou ouve o que seu filho não conta a ninguém. Pergunte como sobre um amigo novo.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

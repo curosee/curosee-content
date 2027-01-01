@@ -1,21 +1,21 @@
 ---
 translationKey: parental-controls-and-trust
-title: "Contrôle parental, surveillance et confiance\_: plus de liberté de 10 à 17 ans"
+title: 'Contrôle parental, surveillance et confiance : plus de liberté de 10 à 17 ans'
 description: Le contrôle parental aide, mais ne remplace pas le dialogue. Dites à votre enfant ce que vous voyez, et donnez-lui plus de liberté à mesure qu'il est prêt.
-date: "2024-02-21"
-updated: "2026-12-11"
+date: 2024-02-21
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite/parents-daughter-laptop-table.webp
 imageAlt: Deux parents et leur fille, assis à une table, regardent ensemble un ordinateur portable en montrant l'écran.
 imageCredit: Sofatutor / Unsplash
 faq:
-  - q: "Dois-je lire les messages de mon ado\_?"
-    a: "En routine, nous l'éviterions\_: les ados ont besoin d'un peu d'intimité, et découvrir qu'un parent lit leurs messages peut abîmer la confiance. Il est plus juste de convenir de ce que vous vérifierez et pourquoi, et de lui demander de venir vous voir si quelque chose d'inquiétant arrive. Si vous avez une raison sérieuse de craindre pour sa sécurité, la sécurité passe d'abord\_; dites-le-lui ensuite et faites-vous aider par un professionnel."
-  - q: "Le partage de position est-il une bonne idée\_?"
+  - q: Dois-je lire les messages de mon ado ?
+    a: "En routine, nous l'éviterions : les ados ont besoin d'un peu d'intimité, et découvrir qu'un parent lit leurs messages peut abîmer la confiance. Il est plus juste de convenir de ce que vous vérifierez et pourquoi, et de lui demander de venir vous voir si quelque chose d'inquiétant arrive. Si vous avez une raison sérieuse de craindre pour sa sécurité, la sécurité passe d'abord ; dites-le-lui ensuite et faites-vous aider par un professionnel."
+  - q: Le partage de position est-il une bonne idée ?
     a: Il peut l'être, s'il est transparent et convenu ensemble. Il peut servir à des choses pratiques, comme rentrer en sécurité ou se retrouver. Parlez du moment où vous regarderez, par exemple seulement en cas de retard, et de la réciprocité. Revoyez-le quand votre ado grandit. Le suivi secret peut se retourner contre vous quand il est découvert.
-  - q: "Et si mon enfant contourne le contrôle parental\_?"
-    a: "Traitez-le comme une conversation, pas comme un crime. Restez calme et demandez ce qu'il cherchait à faire et pourquoi la règle lui semblait injuste. Réparez l'accord ensemble, avec une étape claire et une date de bilan. Si cela se répète, la règle n'est peut-être plus adaptée à son âge, ou autre chose se passe qui mérite d'être compris."
+  - q: Et si mon enfant contourne le contrôle parental ?
+    a: Traitez-le comme une conversation, pas comme un crime. Restez calme et demandez ce qu'il cherchait à faire et pourquoi la règle lui semblait injuste. Réparez l'accord ensemble, avec une étape claire et une date de bilan. Si cela se répète, la règle n'est peut-être plus adaptée à son âge, ou autre chose se passe qui mérite d'être compris.
 seo:
   title: Contrôle parental et confiance de 10 à 17 ans
 sourceLocale: en

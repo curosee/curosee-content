@@ -1,9 +1,9 @@
 ---
 translationKey: is-character-ai-safe
-title: "Is Character.AI safe, and can my teen still use it?"
-description: "Since late 2025, Character.AI has been ending free chat with characters for under-18s, starting in the US. If your teen still chats, check the account's age."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Is Character.AI safe, and can my teen still use it?
+description: Since late 2025, Character.AI has been ending free chat with characters for under-18s, starting in the US. If your teen still chats, check the account's age.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

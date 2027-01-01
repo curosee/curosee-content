@@ -1,11 +1,11 @@
 ---
 translationKey: how-long-screen-detox-takes
-title: "Quanto tempo leva um detox de telas para uma criança? O que esperar, semana a semana"
+title: Quanto tempo leva um detox de telas para uma criança? O que esperar, semana a semana
 seo:
-  title: "Quanto tempo leva um detox de telas para uma criança?"
-description: "Nenhum estudo que encontramos mediu quanto dura o protesto de uma criança. O que os poucos estudos mostram, como planejar duas semanas e quando não é a tela."
-date: "2026-12-11"
-updated: "2026-12-11"
+  title: Quanto tempo leva um detox de telas para uma criança?
+description: Nenhum estudo que encontramos mediu quanto dura o protesto de uma criança. O que os poucos estudos mostram, como planejar duas semanas e quando não é a tela.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

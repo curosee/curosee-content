@@ -2,8 +2,8 @@
 translationKey: should-kids-earn-screen-time
 title: آیا زمان صفحه‌نمایش باید مزد کار خانه باشد؟
 description: ما مزد کار خانه را با دقیقهٔ صفحه‌نمایش نمی‌دهیم. کارها و صفحه‌نمایش را در دو فهرست جدا نگه دارید، بلند از فرزندتان تشکر کنید و وقت صفحه‌نمایش را تغییر ندهید.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

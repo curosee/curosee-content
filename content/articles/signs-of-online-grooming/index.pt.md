@@ -1,9 +1,9 @@
 ---
 translationKey: signs-of-online-grooming
-title: "Aliciamento on-line: os sinais que os pais deixam passar"
-description: "Sinais de aliciamento on-line raramente estão na tela: presentes, elogios, segredos, a ida para um aplicativo privado. O que notar, como perguntar, o que fazer."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Aliciamento on-line: os sinais que os pais deixam passar'
+description: 'Sinais de aliciamento on-line raramente estão na tela: presentes, elogios, segredos, a ida para um aplicativo privado. O que notar, como perguntar, o que fazer.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

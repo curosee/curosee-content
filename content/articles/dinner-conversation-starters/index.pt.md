@@ -1,9 +1,9 @@
 ---
 translationKey: dinner-conversation-starters
-title: "Perguntas para puxar conversa no jantar, com um pote de perguntas para imprimir"
-description: "Perguntas que rendem mais que “bem” no jantar: 24 para copiar em papeizinhos, por idade, e o pote de perguntas. Todos respondem e qualquer um pode passar."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Perguntas para puxar conversa no jantar, com um pote de perguntas para imprimir
+description: 'Perguntas que rendem mais que “bem” no jantar: 24 para copiar em papeizinhos, por idade, e o pote de perguntas. Todos respondem e qualquer um pode passar.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

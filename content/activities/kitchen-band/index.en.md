@@ -8,20 +8,36 @@ steps:
   - Take turns leading a beat while the others copy it.
   - Finish with one song you all know and a very quiet ending.
 offlineNudge: Phones in the drawer, spoons in hand. The band starts now.
-ageBands: ['0-2', '3-5', '6-8']
+ageBands:
+  - 0-2
+  - 3-5
+  - 6-8
 durationMin: 10
 durationMax: 20
 setting: indoor
-season: [any]
-occasions: [rainy-day, after-school]
+season:
+  - any
+occasions:
+  - rainy-day
+  - after-school
 energy: active
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: none
 supervision: active
-skills: [music, gross-motor, sensory]
-materials: [pots-and-pans, wooden-spoons, plastic-containers]
+skills:
+  - music
+  - gross-motor
+  - sensory
+materials:
+  - pots-and-pans
+  - wooden-spoons
+  - plastic-containers
 glyph: music
-pairsWith: [video]
+pairsWith:
+  - video
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

@@ -9,20 +9,37 @@ steps:
   - Terminez par une boisson chaude et racontez la plus belle chose que vous avez vue.
 offlineNudge: Les soirées sombres sont faites pour une petite balade, pas pour défiler plus longtemps.
 safetyNote: Portez quelque chose de clair ou de réfléchissant, restez sur des chemins éclairés et tenez la main près des routes.
-ageBands: ['3-5', '6-8', '9-12', '13-17']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 20
 durationMax: 40
 setting: outdoor
-season: [winter]
-occasions: [after-school, weekend]
+season:
+  - winter
+occasions:
+  - after-school
+  - weekend
 energy: moderate
-who: [family]
+who:
+  - family
 prep: light
 supervision: active
-skills: [observation, movement, conversation]
-materials: [torch, warm-clothes]
-hazards: [dark, road]
+skills:
+  - observation
+  - movement
+  - conversation
+materials:
+  - torch
+  - warm-clothes
+hazards:
+  - dark
+  - road
 glyph: lantern
 sourceLocale: en
-translation: { status: machine, sourceHash: 5c7923bd48692319 }
+translation:
+  status: machine
+  sourceHash: 5c7923bd48692319
 ---

@@ -1,9 +1,9 @@
 ---
 translationKey: what-counts-as-screen-time
-title: "What counts as screen time? TV, homework, e-readers and calls"
+title: What counts as screen time? TV, homework, e-readers and calls
 description: TV counts as screen time, and so do films, videos and most games. Homework and a call with Grandma don't. Twelve everyday things, sorted in one table.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

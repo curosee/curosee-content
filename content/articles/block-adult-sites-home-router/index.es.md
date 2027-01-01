@@ -1,9 +1,9 @@
 ---
 translationKey: block-adult-sites-home-router
-title: "Cómo bloquear webs para adultos en el router de casa"
-description: "Activa esta noche un filtro familiar en el router para todos los dispositivos del wifi. Luego, los móviles, y dile a tu hijo que siempre puede acudir a ti."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Cómo bloquear webs para adultos en el router de casa
+description: Activa esta noche un filtro familiar en el router para todos los dispositivos del wifi. Luego, los móviles, y dile a tu hijo que siempre puede acudir a ti.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

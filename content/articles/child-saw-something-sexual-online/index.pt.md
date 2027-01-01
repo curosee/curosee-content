@@ -1,9 +1,9 @@
 ---
 translationKey: child-saw-something-sexual-online
-title: "Meu filho pequeno viu algo sexual na internet: o que dizer"
-description: "Seu filho de 4 a 10 anos viu uma imagem ou vídeo sexual. Agradeça, diga poucas palavras calmas para a idade e descubra uma coisa: alguém mostrou isso?"
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Meu filho pequeno viu algo sexual na internet: o que dizer'
+description: 'Seu filho de 4 a 10 anos viu uma imagem ou vídeo sexual. Agradeça, diga poucas palavras calmas para a idade e descubra uma coisa: alguém mostrou isso?'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

@@ -2,8 +2,8 @@
 translationKey: should-kids-earn-screen-time
 title: As crianças devem ganhar tempo de tela com tarefas domésticas?
 description: Não pagaríamos as tarefas em minutos de tela. Mantenha tarefas e telas em duas listas, agradeça em voz alta e deixe o horário da tela onde sempre esteve.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

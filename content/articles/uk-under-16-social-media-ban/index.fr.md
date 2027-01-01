@@ -1,11 +1,11 @@
 ---
 translationKey: uk-under-16-social-media-ban
 title: "Royaume-Uni : le projet d'interdire les réseaux avant 16 ans"
-description: "Pas encore une loi au 11 décembre 2026. Si le Parlement l'approuve, les grandes applis devront exclure les moins de 16 ans dès le 26 mai 2027. À elles d'agir."
+description: Pas encore une loi au 11 décembre 2026. Si le Parlement l'approuve, les grandes applis devront exclure les moins de 16 ans dès le 26 mai 2027. À elles d'agir.
 seo:
-  title: "Réseaux sociaux avant 16 ans au Royaume-Uni : dès quand ?"
-date: "2026-12-11"
-updated: "2026-12-11"
+  title: 'Réseaux sociaux avant 16 ans au Royaume-Uni : dès quand ?'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

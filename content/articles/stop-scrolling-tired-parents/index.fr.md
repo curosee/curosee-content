@@ -1,9 +1,9 @@
 ---
 translationKey: stop-scrolling-tired-parents
-title: "Comment arrêter de scroller (pour les parents fatigués)"
-description: "Le scroll du soir est souvent la seule heure où personne n'a besoin de vous. Gardez-la, choisissez à midi ce qui la remplira, et donnez-lui une fin visible."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Comment arrêter de scroller (pour les parents fatigués)
+description: Le scroll du soir est souvent la seule heure où personne n'a besoin de vous. Gardez-la, choisissez à midi ce qui la remplira, et donnez-lui une fin visible.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

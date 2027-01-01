@@ -2,8 +2,8 @@
 translationKey: when-gaming-becomes-a-problem
 title: ¿Cuándo se convierten los videojuegos en un problema?
 description: Los videojuegos son un problema cuando invaden el día a día, no solo cuando se juega mucho. Señales a vigilar, cómo poner límites y cuándo pedir ayuda.
-date: "2024-01-17"
-updated: "2026-12-11"
+date: 2024-01-17
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse/cover.webp
@@ -11,11 +11,11 @@ imageAlt: Una adolescente sentada con las rodillas dobladas mira un móvil
 imageCredit: Alexander Grey / Unsplash
 faq:
   - q: ¿Cuántas horas de videojuegos son demasiadas?
-    a: "Ningún número de horas marca el límite: la Organización Mundial de la Salud (OMS) no define el trastorno por videojuegos por las horas. Lo que importa es el patrón. Preocúpate menos por un niño que juega mucho el fin de semana pero duerme bien, hace los deberes y ve a sus amigos. Preocúpate más si el juego desplaza el sueño, el colegio, las comidas o los amigos, y si tu hijo no puede parar aunque quiera."
+    a: 'Ningún número de horas marca el límite: la Organización Mundial de la Salud (OMS) no define el trastorno por videojuegos por las horas. Lo que importa es el patrón. Preocúpate menos por un niño que juega mucho el fin de semana pero duerme bien, hace los deberes y ve a sus amigos. Preocúpate más si el juego desplaza el sueño, el colegio, las comidas o los amigos, y si tu hijo no puede parar aunque quiera.'
   - q: ¿Debo prohibir Fortnite o Roblox?
-    a: "Nosotros probaríamos antes otras cosas, porque una prohibición puede llevar a jugar a escondidas. Primero entiende cómo funciona el juego: juega una partida con tu hijo y revisa la clasificación por edad, los ajustes del chat y las opciones de compra. Después acuerden normas claras sobre cuándo, dónde y con quién juega. Si un juego concreto da problemas una y otra vez, prueba una pausa acordada entre los dos."
+    a: 'Nosotros probaríamos antes otras cosas, porque una prohibición puede llevar a jugar a escondidas. Primero entiende cómo funciona el juego: juega una partida con tu hijo y revisa la clasificación por edad, los ajustes del chat y las opciones de compra. Después acuerden normas claras sobre cuándo, dónde y con quién juega. Si un juego concreto da problemas una y otra vez, prueba una pausa acordada entre los dos.'
   - q: Mi hijo se enfada muchísimo cuando pierde. ¿Es señal de un problema?
-    a: "Perder frustra, sobre todo en juegos en línea competitivos, y un solo arrebato dice poco. Acuerden un plan en un momento tranquilo, como una pausa corta tras dos derrotas seguidas. Preocúpate más si el enfado es extremo o frecuente, o si aparece cada vez que se limita el juego. Si alguien está saliendo herido, primero pon a todos a salvo y después pide ayuda."
+    a: Perder frustra, sobre todo en juegos en línea competitivos, y un solo arrebato dice poco. Acuerden un plan en un momento tranquilo, como una pausa corta tras dos derrotas seguidas. Preocúpate más si el enfado es extremo o frecuente, o si aparece cada vez que se limita el juego. Si alguien está saliendo herido, primero pon a todos a salvo y después pide ayuda.
 sourceLocale: en
 translation:
   status: machine

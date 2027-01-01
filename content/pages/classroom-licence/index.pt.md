@@ -2,11 +2,11 @@
 translationKey: classroom-licence
 title: Licença CuroSee para a sala de aula
 description: Para professores e profissionais de escolas. O que você pode fazer com os materiais do CuroSee para a sala de aula e a linha de crédito que deve ser mantida.
-updated: "2026-12-15"
+updated: 2026-12-15
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "d281d66bda4b4b73"
+  sourceHash: d281d66bda4b4b73
 draft: false
 ---
 

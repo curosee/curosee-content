@@ -2,8 +2,8 @@
 translationKey: right-age-first-phone
 title: نخستین گوشی و شبکه‌های اجتماعی در چه سنی؟
 description: سن واحدی برای نخستین گوشی وجود ندارد. ببینید آکادمی اطفال آمریکا و کارشناسان فرانسوی چه می‌گویند، قانون چه می‌گوید و چطور آمادگی فرزندتان را بسنجید.
-date: "2024-01-26"
-updated: "2026-12-11"
+date: 2024-01-26
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/la-france-veut-reguler-le-temps-decran-des-enfants/cover.webp

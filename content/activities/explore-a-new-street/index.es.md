@@ -9,21 +9,38 @@ steps:
   - Encuentren juntos el camino de vuelta con los nombres de las calles y los puntos de referencia.
 offlineNudge: Deja cerrada la app de mapas y que la curiosidad marque el camino.
 safetyNote: Acuerden los límites antes de salir, den la mano cerca del tráfico y lleven a los pequeños en carrito o mochila portabebés.
-ageBands: ['0-2', '3-5', '6-8', '9-12', '13-17']
+ageBands:
+  - 0-2
+  - 3-5
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 30
 durationMax: 60
 setting: outdoor
-season: [any]
-occasions: [weekend]
+season:
+  - any
+occasions:
+  - weekend
 energy: moderate
-who: [family]
+who:
+  - family
 prep: none
 supervision: active
-skills: [observation, movement, conversation]
-materials: [water-bottle]
-hazards: [road]
+skills:
+  - observation
+  - movement
+  - conversation
+materials:
+  - water-bottle
+hazards:
+  - road
 glyph: walk
-pairsWith: [social, browsing]
+pairsWith:
+  - social
+  - browsing
 sourceLocale: en
-translation: { status: machine, sourceHash: 215553fd35dee595 }
+translation:
+  status: machine
+  sourceHash: 215553fd35dee595
 ---

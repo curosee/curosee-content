@@ -1,9 +1,9 @@
 ---
 translationKey: explain-ai-to-a-child
 title: Cómo explicarle la inteligencia artificial a un niño
-description: "La IA es una adivinadora muy rápida: ha visto muchísimos ejemplos y adivina lo que suele venir después. Cinco pasos con las palabras para niños de 6 a 12 años."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: 'La IA es una adivinadora muy rápida: ha visto muchísimos ejemplos y adivina lo que suele venir después. Cinco pasos con las palabras para niños de 6 a 12 años.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

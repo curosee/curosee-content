@@ -2,8 +2,8 @@
 translationKey: should-kids-earn-screen-time
 title: ¿Deben los niños ganarse el tiempo de pantalla con tareas?
 description: No pagaríamos las tareas de casa con minutos de pantalla. Separa tareas y pantallas en dos listas, dale las gracias en voz alta y no muevas su rato de pantalla.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

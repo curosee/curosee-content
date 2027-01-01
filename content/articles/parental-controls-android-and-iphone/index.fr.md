@@ -1,13 +1,13 @@
 ---
 translationKey: parental-controls-android-and-iphone
-title: "Contrôle parental entre Android et iPhone : qui gère quoi"
-description: "Family Link ne peut pas superviser un iPhone, mais l'iPhone de votre enfant peut quand même être géré. Choisissez selon son téléphone, puis qui le configure."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Contrôle parental entre Android et iPhone : qui gère quoi'
+description: Family Link ne peut pas superviser un iPhone, mais l'iPhone de votre enfant peut quand même être géré. Choisissez selon son téléphone, puis qui le configure.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Parent sur Android, enfant sur iPhone : le contrôle parental"
+  title: 'Parent sur Android, enfant sur iPhone : le contrôle parental'
 sourceLocale: en
 translation:
   status: machine

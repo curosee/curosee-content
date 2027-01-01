@@ -1,9 +1,9 @@
 ---
 translationKey: parents-phone-habits
 title: "Your own phone habits: does parents' screen use affect kids?"
-description: "You do not need to be perfect. What research says about phone interruptions in family time, and simple ways to protect the moments that count."
-date: "2024-02-23"
-updated: "2026-12-11"
+description: You do not need to be perfect. What research says about phone interruptions in family time, and simple ways to protect the moments that count.
+date: 2024-02-23
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants/cover.webp
@@ -11,11 +11,11 @@ imageAlt: A baby lies on a soft rug reaching up, while an adult nearby looks at 
 imageCredit: Alex Bodini / Unsplash
 faq:
   - q: Is it bad to text while feeding my baby?
-    a: "An occasional message is nothing to feel guilty about. Feeds are one of the times when babies look at your face and answer you with sounds, so try to keep most of them mostly phone-free, especially when your baby is awake and alert. For long night feeds, an audiobook or a podcast keeps your eyes free for your baby."
+    a: An occasional message is nothing to feel guilty about. Feeds are one of the times when babies look at your face and answer you with sounds, so try to keep most of them mostly phone-free, especially when your baby is awake and alert. For long night feeds, an audiobook or a podcast keeps your eyes free for your baby.
   - q: What if I get work emergencies at home?
-    a: "Some jobs need you to be reachable, and that is fine. Make it predictable: set a special ringtone for urgent contacts and silence everything else. When you must answer, tell your child what is happening and when you will be back: \"This is work, I need two minutes, then we finish the puzzle.\" Then come back as promised."
+    a: 'Some jobs need you to be reachable, and that is fine. Make it predictable: set a special ringtone for urgent contacts and silence everything else. When you must answer, tell your child what is happening and when you will be back: "This is work, I need two minutes, then we finish the puzzle." Then come back as promised.'
   - q: Should my kids be allowed to call me out on my phone use?
-    a: "Yes, if you set it up as a friendly family rule, not a trap. Agree on a signal, such as a word or a tap on the table, that anyone can use when someone picks up a phone at a phone-free time. Children often enjoy reminding adults, and it can make the rules feel fairer."
+    a: Yes, if you set it up as a friendly family rule, not a trap. Agree on a signal, such as a word or a tap on the table, that anyone can use when someone picks up a phone at a phone-free time. Children often enjoy reminding adults, and it can make the rules feel fairer.
 sourceLocale: en
 translation:
   status: source

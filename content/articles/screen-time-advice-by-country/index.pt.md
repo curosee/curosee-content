@@ -1,11 +1,11 @@
 ---
 translationKey: screen-time-advice-by-country
-title: "Limites de tempo de tela por país e o que cada um conta"
+title: Limites de tempo de tela por país e o que cada um conta
 seo:
-  title: "Recomendações de tempo de tela por país e idade (2026)"
-description: "Orientações de tempo de tela por país. A Espanha conta a lição de casa; Canadá e Austrália, só telas de lazer; OMS, EUA e França não dão número após os 5 anos."
-date: "2026-12-11"
-updated: "2026-12-11"
+  title: Recomendações de tempo de tela por país e idade (2026)
+description: Orientações de tempo de tela por país. A Espanha conta a lição de casa; Canadá e Austrália, só telas de lazer; OMS, EUA e França não dão número após os 5 anos.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

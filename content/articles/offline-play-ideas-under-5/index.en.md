@@ -1,13 +1,13 @@
 ---
 translationKey: offline-play-ideas-under-5
-title: "Play that builds bodies and brains: offline ideas for under-5s"
+title: 'Play that builds bodies and brains: offline ideas for under-5s'
 description: Babies and young children grow strong bodies and brains through everyday play. WHO movement advice by age, plus 12 free play ideas for small homes.
-date: "2024-02-19"
-updated: "2026-12-11"
+date: 2024-02-19
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/cover.webp
-imageAlt: "Illustration of offline play things on a rug: stacked wooden blocks, a pot with a wooden spoon, a ball, crayons with a drawing, and a pile of cushions"
+imageAlt: 'Illustration of offline play things on a rug: stacked wooden blocks, a pot with a wooden spoon, a ball, crayons with a drawing, and a pile of cushions'
 faq:
   - q: Is drawing on a tablet as good as drawing with crayons?
     a: Not quite. Crayons, chalk and paint ask small hands to grip, press and control a tool, and give children the feel of real materials. A tablet can be fun for a short shared moment, but it gives less of this practice. For under-5s, offer thick crayons and paper first. Sit with a child under 3, who may bite off small pieces and choke.

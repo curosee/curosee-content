@@ -1,9 +1,9 @@
 ---
 translationKey: do-screens-cause-autism
-title: "Does screen time cause autism? What 'virtual autism' means"
-description: "\"Virtual autism\" is a phrase, not a diagnosis, and studies have not shown that screens cause autism. A toddler with these signs needs a check this week."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Does screen time cause autism? What 'virtual autism' means
+description: '"Virtual autism" is a phrase, not a diagnosis, and studies have not shown that screens cause autism. A toddler with these signs needs a check this week.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

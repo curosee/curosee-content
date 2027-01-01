@@ -3,20 +3,20 @@ translationKey: screen-time-effects-on-children
 title: ¿Cómo afectan las pantallas a los niños? Lo que dice la ciencia
 seo:
   title: Cómo afectan las pantallas a los niños, según la ciencia
-description: "Los estudios relacionan el uso intenso de pantallas con diferencias en sueño, lenguaje y ánimo: suelen ser pequeñas, pero mayores en bebés con muchas horas."
-date: "2025-09-10"
-updated: "2026-12-11"
+description: 'Los estudios relacionan el uso intenso de pantallas con diferencias en sueño, lenguaje y ánimo: suelen ser pequeñas, pero mayores en bebés con muchas horas.'
+date: 2025-09-10
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/negative-effects-of-screen-time-on-children-what-science-says/children-laughing-and-dancing.webp
 imageAlt: Tres niñas pequeñas con ropa de colores ríen y bailan juntas.
 faq:
   - q: ¿Las pantallas dañan el cerebro de los niños?
-    a: "Los estudios sobre un uso normal de las pantallas no han mostrado daño cerebral, pero la mayoría no puede demostrar qué causa qué. Un estudio que observó con resonancia el cerebro de niños durante 4 años, desde los 10 años aproximadamente (Nivins, 2024), no encontró efecto en el crecimiento de la corteza, la capa externa del cerebro, y solo una diferencia muy pequeña en una zona entre quienes más usaban las redes sociales. Sus autores piden estudios más largos. No analizó a bebés."
+    a: Los estudios sobre un uso normal de las pantallas no han mostrado daño cerebral, pero la mayoría no puede demostrar qué causa qué. Un estudio que observó con resonancia el cerebro de niños durante 4 años, desde los 10 años aproximadamente (Nivins, 2024), no encontró efecto en el crecimiento de la corteza, la capa externa del cerebro, y solo una diferencia muy pequeña en una zona entre quienes más usaban las redes sociales. Sus autores piden estudios más largos. No analizó a bebés.
   - q: ¿Las pantallas causan TDAH?
-    a: "Los estudios no han demostrado que las pantallas causen el trastorno por déficit de atención e hiperactividad (TDAH). En un estudio estadounidense con adolescentes (Ra, 2018), unos 5 de cada 100 sin un uso digital muy frecuente indicaron después síntomas de TDAH, frente a unos 10 de cada 100 entre quienes más las usaban. Es una relación, no la prueba de una causa. A los niños que les cuesta concentrarse también pueden atraerles más las pantallas, así que la relación puede ir en ambos sentidos. Si te preocupa la atención de tu hijo, habla con tu médico."
+    a: Los estudios no han demostrado que las pantallas causen el trastorno por déficit de atención e hiperactividad (TDAH). En un estudio estadounidense con adolescentes (Ra, 2018), unos 5 de cada 100 sin un uso digital muy frecuente indicaron después síntomas de TDAH, frente a unos 10 de cada 100 entre quienes más las usaban. Es una relación, no la prueba de una causa. A los niños que les cuesta concentrarse también pueden atraerles más las pantallas, así que la relación puede ir en ambos sentidos. Si te preocupa la atención de tu hijo, habla con tu médico.
   - q: ¿Es diferente el contenido educativo?
-    a: "El contenido y el contexto importan. Una revisión de 100 estudios con niños menores de 6 años (2024) encontró que ver juntos se relacionaba con mejores habilidades de pensamiento, mientras que la televisión de fondo y los contenidos para edades mayores se relacionaban con peores resultados. Ver programas se relacionaba por sí mismo con habilidades de pensamiento algo más débiles. Si tu hijo ve algo, elige un programa tranquilo, hecho para su edad, y coméntalo con él."
+    a: El contenido y el contexto importan. Una revisión de 100 estudios con niños menores de 6 años (2024) encontró que ver juntos se relacionaba con mejores habilidades de pensamiento, mientras que la televisión de fondo y los contenidos para edades mayores se relacionaban con peores resultados. Ver programas se relacionaba por sí mismo con habilidades de pensamiento algo más débiles. Si tu hijo ve algo, elige un programa tranquilo, hecho para su edad, y coméntalo con él.
 sourceLocale: en
 translation:
   status: machine

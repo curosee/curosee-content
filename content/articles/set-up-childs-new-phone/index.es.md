@@ -1,9 +1,9 @@
 ---
 translationKey: set-up-childs-new-phone
-title: "Configurar el móvil nuevo de tu hijo: lista del primer día"
-description: "Prepara el móvil de tu hijo en dos medias horas: cuenta infantil, descargas aprobadas y una noche tranquila antes de darlo; luego, ubicación y contactos juntos."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Configurar el móvil nuevo de tu hijo: lista del primer día'
+description: 'Prepara el móvil de tu hijo en dos medias horas: cuenta infantil, descargas aprobadas y una noche tranquila antes de darlo; luego, ubicación y contactos juntos.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

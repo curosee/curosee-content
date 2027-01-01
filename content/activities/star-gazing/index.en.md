@@ -9,20 +9,35 @@ steps:
   - Invent names for star shapes you see and draw them the next day.
 offlineNudge: Eyes need time in the dark, away from bright screens, to see the faint stars.
 safetyNote: Go with an adult, stay somewhere you know well and take warm layers.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 20
 durationMax: 40
 setting: outdoor
-season: [autumn, winter]
-occasions: [bedtime, weekend]
+season:
+  - autumn
+  - winter
+occasions:
+  - bedtime
+  - weekend
 energy: calm
-who: [family]
+who:
+  - family
 prep: light
 supervision: active
-skills: [science, nature, calm]
-materials: [blankets, warm-clothes]
-hazards: [dark]
+skills:
+  - science
+  - nature
+  - calm
+materials:
+  - blankets
+  - warm-clothes
+hazards:
+  - dark
 glyph: star
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

@@ -1,11 +1,11 @@
 ---
 translationKey: how-long-screen-detox-takes
-title: "How long does a screen detox take for a child? What to expect, week by week"
+title: How long does a screen detox take for a child? What to expect, week by week
 seo:
-  title: "How long does a screen detox take for a child?"
-description: "No study we found has timed how long a child's protest lasts. What the few studies show, how to plan two weeks, and the signs that it isn't about the screen."
-date: "2026-12-11"
-updated: "2026-12-11"
+  title: How long does a screen detox take for a child?
+description: No study we found has timed how long a child's protest lasts. What the few studies show, how to plan two weeks, and the signs that it isn't about the screen.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

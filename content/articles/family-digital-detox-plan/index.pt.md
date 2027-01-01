@@ -1,9 +1,9 @@
 ---
 translationKey: family-digital-detox-plan
 title: Um plano de detox digital em família de 7 ou 30 dias
-description: "Um desafio de detox digital em família que dá para terminar: uma hora por dia sem celular por sete dias, pais primeiro. Vá até trinta só se gostar dos sete."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: 'Um desafio de detox digital em família que dá para terminar: uma hora por dia sem celular por sete dias, pais primeiro. Vá até trinta só se gostar dos sete.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

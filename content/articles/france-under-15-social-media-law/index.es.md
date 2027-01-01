@@ -1,9 +1,9 @@
 ---
 translationKey: france-under-15-social-media-law
-title: "Redes sociales antes de los 15 en Francia: qué dice la ley"
-description: "A 11 de diciembre de 2026, ninguna ley francesa prohíbe las redes antes de los 15: la prohibición de 2026 se anuló. Lo que cambió son los móviles en el lycée."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Redes sociales antes de los 15 en Francia: qué dice la ley'
+description: 'A 11 de diciembre de 2026, ninguna ley francesa prohíbe las redes antes de los 15: la prohibición de 2026 se anuló. Lo que cambió son los móviles en el lycée.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

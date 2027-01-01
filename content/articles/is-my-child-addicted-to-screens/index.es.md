@@ -4,8 +4,8 @@ title: ¿Mi hijo es adicto a las pantallas? Señales de un problema y qué ayuda
 seo:
   title: ¿Mi hijo es adicto a las pantallas? Señales y qué ayuda
 description: Pasar mucho tiempo con pantallas no es, por sí solo, una adicción. Fíjate en lo que se pierde (sueño, estudios, amigos, ánimo) y en si tu hijo puede parar.
-date: "2023-12-07"
-updated: "2026-12-11"
+date: 2023-12-07
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants/teen-girl-looking-at-phone.webp

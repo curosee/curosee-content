@@ -1,9 +1,9 @@
 ---
 translationKey: what-counts-as-screen-time
 title: "Ce qui compte comme temps d'écran : télé, devoirs, appels"
-description: "La télé compte comme temps d'écran, comme les films, les vidéos et la plupart des jeux. Les devoirs et l'appel à Mamie, non. Douze cas triés dans un tableau."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: La télé compte comme temps d'écran, comme les films, les vidéos et la plupart des jeux. Les devoirs et l'appel à Mamie, non. Douze cas triés dans un tableau.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

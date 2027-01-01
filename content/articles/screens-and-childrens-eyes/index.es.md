@@ -1,16 +1,16 @@
 ---
 translationKey: screens-and-childrens-eyes
-title: "¿Son malas las pantallas para los ojos de mi hijo?"
-description: "Qué dice la investigación sobre las pantallas y los ojos de los niños: miopía, ojos cansados y luz azul, y por qué salir al aire libre va primero."
-date: "2023-12-26"
-updated: "2026-12-11"
+title: ¿Son malas las pantallas para los ojos de mi hijo?
+description: 'Qué dice la investigación sobre las pantallas y los ojos de los niños: miopía, ojos cansados y luz azul, y por qué salir al aire libre va primero.'
+date: 2023-12-26
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents/young-people-bedroom-breaks.webp
 imageAlt: En un dormitorio, unos jóvenes hacen distintos tipos de pausa. Uno está sentado frente a un portátil, otro pedalea en una bicicleta estática, otro mira por la ventana y otro lee en la cama.
 imageCredit: Ramiro Pianarosa / Unsplash
 seo:
-  title: "Pantallas y ojos de los niños: qué dice la investigación"
+  title: 'Pantallas y ojos de los niños: qué dice la investigación'
 sourceLocale: en
 translation:
   status: machine

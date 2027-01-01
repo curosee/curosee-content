@@ -8,20 +8,35 @@ steps:
   - Escolham dois personagens e um problema que precisam resolver.
   - Apresentem o show para a família e depois troquem de papel.
 offlineNudge: Troque um desenho animado por um show ao vivo feito pela sua família.
-ageBands: ['3-5', '6-8']
+ageBands:
+  - 3-5
+  - 6-8
 durationMin: 30
 durationMax: 45
 setting: indoor
-season: [any]
-occasions: [rainy-day]
+season:
+  - any
+occasions:
+  - rainy-day
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: light
 supervision: nearby
-skills: [imagination, language, fine-motor]
-materials: [socks, markers, cardboard-box]
+skills:
+  - imagination
+  - language
+  - fine-motor
+materials:
+  - socks
+  - markers
+  - cardboard-box
 glyph: theater
-pairsWith: [video]
+pairsWith:
+  - video
 sourceLocale: en
-translation: { status: machine, sourceHash: b5d84f27a6f36a39 }
+translation:
+  status: machine
+  sourceHash: b5d84f27a6f36a39
 ---

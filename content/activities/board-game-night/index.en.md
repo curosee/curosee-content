@@ -7,21 +7,36 @@ steps:
   - Set up at the table with snacks within reach.
   - Agree on house rules before you start, including how to lose well.
   - Let the winner pick next week's game.
-offlineNudge: "Make it a weekly date: phones go in a basket and the board comes out."
-ageBands: ['6-8', '9-12', '13-17']
+offlineNudge: 'Make it a weekly date: phones go in a basket and the board comes out.'
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 30
 durationMax: 60
 setting: indoor
-season: [any]
-occasions: [weekend, dinner]
+season:
+  - any
+occasions:
+  - weekend
+  - dinner
 energy: calm
-who: [family, group]
+who:
+  - family
+  - group
 prep: none
 supervision: nearby
-skills: [problem-solving, numeracy, connection]
-materials: [board-game]
+skills:
+  - problem-solving
+  - numeracy
+  - connection
+materials:
+  - board-game
 glyph: board-game
-pairsWith: [gaming, video]
+pairsWith:
+  - gaming
+  - video
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

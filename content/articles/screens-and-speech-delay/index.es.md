@@ -1,9 +1,9 @@
 ---
 translationKey: screens-and-speech-delay
-title: "¿Las pantallas retrasan el habla? Lo que dicen los estudios"
-description: "Mucha pantalla en los primeros años se asocia a hablar más tarde. Pero un niño que habla tarde necesita una prueba de audición y una evaluación del habla."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: ¿Las pantallas retrasan el habla? Lo que dicen los estudios
+description: Mucha pantalla en los primeros años se asocia a hablar más tarde. Pero un niño que habla tarde necesita una prueba de audición y una evaluación del habla.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

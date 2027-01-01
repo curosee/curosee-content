@@ -1,9 +1,9 @@
 ---
 translationKey: posting-photos-of-children
-title: "¿Debo publicar fotos de mis hijos en redes sociales?"
-description: "Sí, si lo haces como en un álbum familiar, no como en una valla publicitaria: en privado, sin pistas de dónde está tu hijo y con fotos que querrá ver a los 15."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: ¿Debo publicar fotos de mis hijos en redes sociales?
+description: 'Sí, si lo haces como en un álbum familiar, no como en una valla publicitaria: en privado, sin pistas de dónde está tu hijo y con fotos que querrá ver a los 15.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

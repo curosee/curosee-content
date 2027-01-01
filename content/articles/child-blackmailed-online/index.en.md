@@ -1,9 +1,9 @@
 ---
 translationKey: child-blackmailed-online
-title: "My child is being blackmailed online: what to do now"
+title: 'My child is being blackmailed online: what to do now'
 description: Someone threatens to share a picture of your child unless they pay or send more. Stay with them, stop paying, keep the chat, never copy the image.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

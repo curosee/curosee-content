@@ -9,19 +9,33 @@ steps:
   - Name what they hold and copy their sounds.
 offlineNudge: Ten minutes on the floor together beats ten minutes of cartoons.
 safetyNote: Stay right beside your child; remove anything that breaks, is small enough to swallow or has a cord.
-ageBands: ['0-2']
+ageBands:
+  - 0-2
 durationMin: 10
 durationMax: 20
 setting: indoor
-season: [any]
-occasions: [morning, after-school]
+season:
+  - any
+occasions:
+  - morning
+  - after-school
 energy: calm
-who: [pair]
+who:
+  - pair
 prep: light
 supervision: active
-skills: [sensory, fine-motor, observation]
-materials: [basket, wooden-spoons, large-lids, scarf, plastic-containers]
+skills:
+  - sensory
+  - fine-motor
+  - observation
+materials:
+  - basket
+  - wooden-spoons
+  - large-lids
+  - scarf
+  - plastic-containers
 glyph: baby
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

@@ -1,9 +1,9 @@
 ---
 translationKey: screens-babies-and-toddlers
-title: "Telas, bebês e crianças pequenas: o que importa de 0 a 3 anos"
-description: "A OMS desaconselha telas antes dos 2 anos. Bebês e crianças pequenas precisam sobretudo de conversar com você todo dia. Chamadas de vídeo em família, tudo bem."
-date: "2024-02-06"
-updated: "2026-12-11"
+title: 'Telas, bebês e crianças pequenas: o que importa de 0 a 3 anos'
+description: A OMS desaconselha telas antes dos 2 anos. Bebês e crianças pequenas precisam sobretudo de conversar com você todo dia. Chamadas de vídeo em família, tudo bem.
+date: 2024-02-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau/cover.webp
@@ -11,11 +11,11 @@ imageAlt: Crianças pequenas sentadas no tapete de uma sala de aula levantam a m
 imageCredit: Cdc / Unsplash
 faq:
   - q: Prejudiquei meu bebê por deixá-lo assistir à TV?
-    a: "Ter visto um pouco de TV não significa que você prejudicou seu bebê. Nenhum estudo consegue dizer o que isso representa para uma criança em particular. A maioria encontra associações pequenas, e maiores com muitas horas por dia: em um estudo japonês (Takahashi, 2023), crianças de 1 ano com 4 horas ou mais de telas por dia tinham chance várias vezes maior de atraso na comunicação aos 2 anos. É uma associação, não a prova de uma causa. Comece aos poucos, por exemplo desligando a TV quando ninguém está assistindo. Se seu bebê assistiu muito, ou se você está preocupado, peça uma avaliação ao pediatra."
+    a: 'Ter visto um pouco de TV não significa que você prejudicou seu bebê. Nenhum estudo consegue dizer o que isso representa para uma criança em particular. A maioria encontra associações pequenas, e maiores com muitas horas por dia: em um estudo japonês (Takahashi, 2023), crianças de 1 ano com 4 horas ou mais de telas por dia tinham chance várias vezes maior de atraso na comunicação aos 2 anos. É uma associação, não a prova de uma causa. Comece aos poucos, por exemplo desligando a TV quando ninguém está assistindo. Se seu bebê assistiu muito, ou se você está preocupado, peça uma avaliação ao pediatra.'
   - q: Os vídeos para bebês são educativos?
-    a: "Os bebês aprendem muito mais com pessoas de verdade do que com vídeos. A Academia Americana de Pediatria (2026) diz que bebês com menos de 18 meses aprendem melhor em interações do mundo real, e a OMS (2019) aconselha nenhum tempo de tela antes dos 2 anos. A partir dos 2 anos, se seu filho assistir, a melhor opção é um programa calmo, que vocês vejam e comentem juntos."
+    a: Os bebês aprendem muito mais com pessoas de verdade do que com vídeos. A Academia Americana de Pediatria (2026) diz que bebês com menos de 18 meses aprendem melhor em interações do mundo real, e a OMS (2019) aconselha nenhum tempo de tela antes dos 2 anos. A partir dos 2 anos, se seu filho assistir, a melhor opção é um programa calmo, que vocês vejam e comentem juntos.
   - q: Chamadas de vídeo estão liberadas para bebês e crianças pequenas?
-    a: "Sim. Uma chamada de vídeo com um avô ou com um pai ou uma mãe que está longe é uma conversa de verdade, bem diferente de assistir a vídeos. A comissão francesa de especialistas (2024) não condena chamadas de vídeo curtas e ocasionais com a família. Mantenha o bebê no colo e ajude-o a dar tchau, cantar e mostrar seus brinquedos."
+    a: Sim. Uma chamada de vídeo com um avô ou com um pai ou uma mãe que está longe é uma conversa de verdade, bem diferente de assistir a vídeos. A comissão francesa de especialistas (2024) não condena chamadas de vídeo curtas e ocasionais com a família. Mantenha o bebê no colo e ajude-o a dar tchau, cantar e mostrar seus brinquedos.
 sourceLocale: en
 translation:
   status: machine

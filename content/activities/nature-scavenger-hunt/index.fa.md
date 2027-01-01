@@ -9,21 +9,39 @@ steps:
   - در خانه، هر کس بهترین یافته‌اش را نشان بدهد.
 offlineNudge: گوشی را در خانه بگذارید و بگذارید فهرست نقشهٔ شما باشد.
 safetyNote: نزدیک خیابان کنار هم بمانید و بعد از دست زدن به یافته‌ها دست‌هایتان را بشویید.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 30
 durationMax: 60
 setting: outdoor
-season: [any]
-occasions: [weekend, after-school]
+season:
+  - any
+occasions:
+  - weekend
+  - after-school
 energy: active
-who: [family, group]
+who:
+  - family
+  - group
 prep: light
 supervision: active
-skills: [nature, observation, literacy]
-materials: [paper, pencils, cloth-bag]
-hazards: [road]
+skills:
+  - nature
+  - observation
+  - literacy
+materials:
+  - paper
+  - pencils
+  - cloth-bag
+hazards:
+  - road
 glyph: walk
-pairsWith: [gaming]
+pairsWith:
+  - gaming
 sourceLocale: en
-translation: { status: machine, sourceHash: 033c93c258ee37a6 }
+translation:
+  status: machine
+  sourceHash: 033c93c258ee37a6
 ---

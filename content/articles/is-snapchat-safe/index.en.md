@@ -1,9 +1,9 @@
 ---
 translationKey: is-snapchat-safe
-title: "Is Snapchat safe for a 13-year-old? Map, friends and My AI"
+title: Is Snapchat safe for a 13-year-old? Map, friends and My AI
 description: At 13, Snapchat can be fine if it starts with the real birthday. Then set three things together on day one, the map, who can add them and My AI.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

@@ -1,9 +1,9 @@
 ---
 translationKey: teen-stays-in-room
-title: "Mi hijo adolescente vive en su cuarto: ¿cuándo preocuparme?"
-description: "Una puerta cerrada, por sí sola, no es una señal de alarma. Fíjate en cambios de sueño, comida, estudios, amigos y ánimo que duren dos semanas o más."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Mi hijo adolescente vive en su cuarto: ¿cuándo preocuparme?'
+description: Una puerta cerrada, por sí sola, no es una señal de alarma. Fíjate en cambios de sueño, comida, estudios, amigos y ánimo que duren dos semanas o más.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

@@ -1,9 +1,9 @@
 ---
 translationKey: youtube-kids-or-youtube
-title: "YouTube Kids o YouTube: cuál elegir y cómo bloquearlo"
-description: "Hasta unos 8 años, YouTube Kids con vídeos que tú apruebas. De 9 a 12, una cuenta supervisada. Luego, bloquea la elección. Pasos revisados en diciembre de 2026."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'YouTube Kids o YouTube: cuál elegir y cómo bloquearlo'
+description: Hasta unos 8 años, YouTube Kids con vídeos que tú apruebas. De 9 a 12, una cuenta supervisada. Luego, bloquea la elección. Pasos revisados en diciembre de 2026.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

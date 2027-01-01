@@ -4,6 +4,7 @@
 // parses identically in Node, the app loader and Sveltia CMS. The app loader must do the same
 // (gray-matter: engines.yaml = s => yaml.load(s, { schema: yaml.CORE_SCHEMA })).
 import yaml from 'js-yaml';
+import { sveltiaYaml } from './sveltia-yaml.mjs';
 
 const FENCE_RE = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?/;
 
@@ -25,16 +26,17 @@ export function parseFrontmatter(source) {
  * @param {string} body
  */
 export function stringifyFrontmatter(data, body) {
-  // Dump with the default schema so date-like strings are quoted ("2024-02-29") and stay strings in any
-  // YAML parser, including ones that resolve timestamps.
-  const front = yaml.dump(dropUndefined(data), {
-    schema: yaml.DEFAULT_SCHEMA,
-    lineWidth: -1,
-    noRefs: true,
-    quotingType: '"',
-  });
+  // Sveltia CMS's own output (sveltia-yaml.mjs), so a later save in the editor changes no formatting.
   const cleanBody = body.replace(/^\n+/, '').replace(/\s+$/, '');
-  return `---\n${front}---\n\n${cleanBody}\n`;
+  return `---\n${sveltiaYaml(dropUndefined(data))}\n---\n\n${cleanBody}\n`;
+}
+
+/**
+ * A pure YAML content file (pocket aids, classroom kits) as Sveltia CMS writes it.
+ * @param {unknown} data
+ */
+export function stringifyYamlFile(data) {
+  return `${sveltiaYaml(dropUndefined(data))}\n`;
 }
 
 /** @param {unknown} value */

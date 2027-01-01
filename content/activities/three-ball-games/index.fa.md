@@ -8,20 +8,34 @@ steps:
   - در هوا، توپ را با دست، زانو یا سر از زمین دور نگه دارید.
   - هر نفر یک قانون اضافه ابداع کند.
 offlineNudge: یک توپ و هوای تازه از هر بازی روی صفحه‌نمایش بهتر است.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 20
 durationMax: 45
 setting: outdoor
-season: [any]
-occasions: [weekend, after-school]
+season:
+  - any
+occasions:
+  - weekend
+  - after-school
 energy: active
-who: [family, group]
+who:
+  - family
+  - group
 prep: none
 supervision: nearby
-skills: [gross-motor, cooperation]
-materials: [ball]
+skills:
+  - gross-motor
+  - cooperation
+materials:
+  - ball
 glyph: ball
-pairsWith: [gaming]
+pairsWith:
+  - gaming
 sourceLocale: en
-translation: { status: machine, sourceHash: cc770f91eeac948e }
+translation:
+  status: machine
+  sourceHash: cc770f91eeac948e
 ---

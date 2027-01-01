@@ -1,22 +1,22 @@
 ---
 translationKey: help-teens-with-fomo
-title: "El FOMO y la presión de estar siempre conectado: cómo aliviarla"
+title: 'El FOMO y la presión de estar siempre conectado: cómo aliviarla'
 description: El FOMO es la preocupación de que otros se diviertan sin ti. Las rachas y las alertas lo aumentan. Unos ajustes y horarios claros para responder ayudan.
-date: "2023-08-10"
-updated: "2026-12-11"
+date: 2023-08-10
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/stress-et-reseaux-sociaux-un-lien-complexe/phone-social-app-icons.webp
 imageAlt: Un smartphone sobre una mesa muestra en pantalla los iconos de varias apps de mensajería y redes sociales.
 faq:
   - q: ¿Es mejor desactivar las notificaciones o borrar las apps?
-    a: "Nosotros empezaríamos por las notificaciones. Desactivar las alertas de todo salvo las llamadas y mensajes de la familia cercana y los amigos baja el ruido sin aislar a tu hijo. Si una app le sigue dejando peor, prueben un descanso de una o dos semanas y vean cómo se siente. Deja que decida él: es más fácil mantener una decisión propia."
+    a: 'Nosotros empezaríamos por las notificaciones. Desactivar las alertas de todo salvo las llamadas y mensajes de la familia cercana y los amigos baja el ruido sin aislar a tu hijo. Si una app le sigue dejando peor, prueben un descanso de una o dos semanas y vean cómo se siente. Deja que decida él: es más fácil mantener una decisión propia.'
   - q: ¿Qué hacemos con las rachas?
-    a: "Las rachas premian abrir la app cada día, así que perder una puede sentirse como fallarle a un amigo. Háblenlo abiertamente: es la app la que cuenta los días, no la amistad. Algunos amigos acuerdan dejar las rachas juntos, o pausarlas en vacaciones o exámenes. Tu hijo también puede avisar a sus amigos de que estará desconectado un tiempo."
+    a: 'Las rachas premian abrir la app cada día, así que perder una puede sentirse como fallarle a un amigo. Háblenlo abiertamente: es la app la que cuenta los días, no la amistad. Algunos amigos acuerdan dejar las rachas juntos, o pausarlas en vacaciones o exámenes. Tu hijo también puede avisar a sus amigos de que estará desconectado un tiempo.'
   - q: ¿Cómo puede mi hijo decir a sus amigos que no contestará enseguida?
-    a: "Breve y amable, hablando de sus hábitos y no de los amigos. Por ejemplo: «Por las noches dejo el móvil, contesto por la mañana. Si es urgente, llámame». Puede que sus amigos sientan la misma presión y se alegren de que alguien lo diga primero. También puedes sugerirle acordar horarios de respuesta en grupo."
+    a: 'Breve y amable, hablando de sus hábitos y no de los amigos. Por ejemplo: «Por las noches dejo el móvil, contesto por la mañana. Si es urgente, llámame». Puede que sus amigos sientan la misma presión y se alegren de que alguien lo diga primero. También puedes sugerirle acordar horarios de respuesta en grupo.'
 seo:
-  title: "El FOMO y la presión de estar conectado: cómo aliviarla"
+  title: 'El FOMO y la presión de estar conectado: cómo aliviarla'
 sourceLocale: en
 translation:
   status: machine

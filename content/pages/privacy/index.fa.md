@@ -1,12 +1,12 @@
 ---
 translationKey: privacy
-title: "سیاست حریم خصوصی"
-description: "CuroSee چه داده‌های شخصی‌ای جمع می‌کند، چرا از آن‌ها استفاده می‌کنیم، چه کسی آن‌ها را می‌بیند، تا کی نگهشان می‌داریم و چطور همه را خودتان دانلود یا حذف کنید."
-updated: "2026-12-15"
+title: سیاست حریم خصوصی
+description: CuroSee چه داده‌های شخصی‌ای جمع می‌کند، چرا از آن‌ها استفاده می‌کنیم، چه کسی آن‌ها را می‌بیند، تا کی نگهشان می‌داریم و چطور همه را خودتان دانلود یا حذف کنید.
+updated: 2026-12-15
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "955bd11f25cbcf3d"
+  sourceHash: 955bd11f25cbcf3d
 draft: false
 ---
 

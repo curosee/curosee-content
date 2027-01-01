@@ -1,9 +1,9 @@
 ---
 translationKey: youtube-kids-or-youtube
-title: "YouTube Kids ou YouTube: qual escolher e como travar"
-description: "Até uns 8 anos, YouTube Kids com vídeos que você aprova. De 9 a 12, uma conta supervisionada do YouTube. Depois, trave a escolha. Conferido em dez. de 2026."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'YouTube Kids ou YouTube: qual escolher e como travar'
+description: Até uns 8 anos, YouTube Kids com vídeos que você aprova. De 9 a 12, uma conta supervisionada do YouTube. Depois, trave a escolha. Conferido em dez. de 2026.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

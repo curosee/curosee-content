@@ -2,8 +2,8 @@
 translationKey: screens-and-speech-delay
 title: آیا صفحه‌نمایش حرف زدن کودک را عقب می‌اندازد؟
 description: زمان زیاد پای صفحه‌نمایش در سال‌های اول با دیرتر حرف زدن همراه است. اما کودکی که دیر حرف می‌زند، جدا از صفحه‌نمایش، به شنوایی‌سنجی و ارزیابی گفتار نیاز دارد.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

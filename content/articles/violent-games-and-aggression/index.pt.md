@@ -1,9 +1,9 @@
 ---
 translationKey: violent-games-and-aggression
-title: "Jogos violentos deixam as crianças agressivas?"
-description: "Jogos violentos deixam as crianças mais agressivas? Os estudos divergem. O que se sabe, como funciona a classificação etária, o que dizer e quando buscar ajuda."
-date: "2023-12-13"
-updated: "2026-12-11"
+title: Jogos violentos deixam as crianças agressivas?
+description: Jogos violentos deixam as crianças mais agressivas? Os estudos divergem. O que se sabe, como funciona a classificação etária, o que dizer e quando buscar ajuda.
+date: 2023-12-13
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/ecran-et-agressivite-chez-les-jeunes-enfants/hands-holding-game-controller.webp
@@ -11,11 +11,11 @@ imageAlt: Duas mãos seguram um controle de videogame diante de uma tela de comp
 imageCredit: Glenn Carstens Peters / Unsplash
 faq:
   - q: Fortnite é adequado para uma criança de 9 anos?
-    a: "A classificação sugere esperar. Na Europa, o modo principal do Fortnite Battle Royale tem classificação PEGI 12 por violência, e o conteúdo criado pelos jogadores traz o aviso \"recomenda-se orientação dos pais\". O jogo também pode levar as crianças a compras dentro do jogo e a conversas com desconhecidos. Se mesmo assim você disser sim, joguem juntos primeiro, desative ou limite o chat de voz e defina limites de gastos."
+    a: A classificação sugere esperar. Na Europa, o modo principal do Fortnite Battle Royale tem classificação PEGI 12 por violência, e o conteúdo criado pelos jogadores traz o aviso "recomenda-se orientação dos pais". O jogo também pode levar as crianças a compras dentro do jogo e a conversas com desconhecidos. Se mesmo assim você disser sim, joguem juntos primeiro, desative ou limite o chat de voz e defina limites de gastos.
   - q: Devo proibir jogos de tiro?
     a: Não é obrigatório. Uma proibição pode empurrar o jogo para a casa dos amigos, onde você não tem voz. Use a classificação etária como guia, jogue você mesmo e observe como seu filho se comporta depois. Se ele parecer agitado, assustado ou bruto, tente outro jogo ou sessões mais curtas e converse sobre o que ele viu. Crianças maiores podem ajudar a decidir as regras.
   - q: Violência de desenho animado conta?
-    a: "A violência de desenho animado é mais branda, e as classificações a permitem para idades baixas porque não é realista. Mesmo assim, crianças pequenas copiam o que veem, inclusive bater e empurrar num desenho. Se seu filho começar a copiar, converse: \"No desenho ninguém se machuca, mas na vida real bater machuca.\" Se continuar acontecendo, escolha por um tempo programas mais calmos."
+    a: 'A violência de desenho animado é mais branda, e as classificações a permitem para idades baixas porque não é realista. Mesmo assim, crianças pequenas copiam o que veem, inclusive bater e empurrar num desenho. Se seu filho começar a copiar, converse: "No desenho ninguém se machuca, mas na vida real bater machuca." Se continuar acontecendo, escolha por um tempo programas mais calmos.'
 sourceLocale: en
 translation:
   status: machine

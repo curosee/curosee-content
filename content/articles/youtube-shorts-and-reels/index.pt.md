@@ -2,8 +2,8 @@
 translationKey: youtube-shorts-and-reels
 title: O YouTube Shorts e o Reels fazem mal às crianças?
 description: Um vídeo longo termina; um feed de Shorts ou Reels nunca. O uso intenso e difícil de parar se associa a atenção pior. Dê aos vídeos curtos um fim visível.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

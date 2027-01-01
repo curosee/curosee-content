@@ -1,9 +1,9 @@
 ---
 translationKey: is-roblox-safe
-title: "هل Roblox آمنة لطفل في الثامنة؟ الأمر يتوقّف على الحساب"
-description: "Roblox ملايين الألعاب يصنعها اللاعبون. من 5 إلى 8 سنوات قد تناسب طفلكم: حساب Roblox Kids، وحسابكم مرتبط به، والدردشة مطفأة. ما تضبطونه حسب العمر."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: هل Roblox آمنة لطفل في الثامنة؟ الأمر يتوقّف على الحساب
+description: 'Roblox ملايين الألعاب يصنعها اللاعبون. من 5 إلى 8 سنوات قد تناسب طفلكم: حساب Roblox Kids، وحسابكم مرتبط به، والدردشة مطفأة. ما تضبطونه حسب العمر.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

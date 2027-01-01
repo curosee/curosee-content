@@ -1,9 +1,9 @@
 ---
 translationKey: kids-bypassing-screen-limits
-title: "Cómo se saltan los niños los límites de pantalla y qué hacer"
-description: "¿Tu hijo se saltó el límite de pantalla? Cierra el hueco esta noche en dos minutos y pregúntale luego qué buscaba. Su respuesta puede arreglar la regla."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Cómo se saltan los niños los límites de pantalla y qué hacer
+description: ¿Tu hijo se saltó el límite de pantalla? Cierra el hueco esta noche en dos minutos y pregúntale luego qué buscaba. Su respuesta puede arreglar la regla.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

@@ -1,9 +1,9 @@
 ---
 translationKey: screens-and-homework
-title: "Pantallas en el colegio y deberes: qué ayuda a aprender"
-description: "La tecnología ayuda a aprender cuando tiene un propósito claro, pero un móvil cerca puede distraer. Qué dice la investigación sobre prohibiciones y deberes."
-date: "2023-12-21"
-updated: "2026-12-11"
+title: 'Pantallas en el colegio y deberes: qué ayuda a aprender'
+description: La tecnología ayuda a aprender cuando tiene un propósito claro, pero un móvil cerca puede distraer. Qué dice la investigación sobre prohibiciones y deberes.
+date: 2023-12-21
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation/cover.webp
@@ -11,11 +11,11 @@ imageAlt: Una computadora portátil cerrada con pegatinas, un cuaderno con apunt
 imageCredit: Matt Ragland / Unsplash
 faq:
   - q: ¿Está bien escuchar música mientras estudia?
-    a: "Depende del niño y de la tarea. Algunos niños se concentran mejor con música tranquila, conocida y sin letra; otros prefieren el silencio, sobre todo para leer o memorizar. A menudo, el problema mayor es el aparato que reproduce la música: en un móvil, las notificaciones y las ganas de cambiar de canción interrumpen. Un altavoz o una lista descargada con las notificaciones desactivadas puede funcionar mejor."
+    a: 'Depende del niño y de la tarea. Algunos niños se concentran mejor con música tranquila, conocida y sin letra; otros prefieren el silencio, sobre todo para leer o memorizar. A menudo, el problema mayor es el aparato que reproduce la música: en un móvil, las notificaciones y las ganas de cambiar de canción interrumpen. Un altavoz o una lista descargada con las notificaciones desactivadas puede funcionar mejor.'
   - q: ¿Es mejor leer en papel que en pantalla?
-    a: "Para las tareas escolares, el papel suele tener una pequeña ventaja. Una revisión de 54 estudios encontró que se entendían un poco mejor los textos en papel que en pantalla, sobre todo los textos informativos y al leer con prisa. En los cuentos leídos al propio ritmo, la diferencia desaparecía. Si tu hijo tiene que leer en pantalla, cierra las demás apps y dale tiempo."
+    a: Para las tareas escolares, el papel suele tener una pequeña ventaja. Una revisión de 54 estudios encontró que se entendían un poco mejor los textos en papel que en pantalla, sobre todo los textos informativos y al leer con prisa. En los cuentos leídos al propio ritmo, la diferencia desaparecía. Si tu hijo tiene que leer en pantalla, cierra las demás apps y dale tiempo.
   - q: ¿Qué normas poner para la tableta del colegio en casa?
-    a: "Trátala como una herramienta escolar. Se guarda con las demás cosas del colegio, se usa para tareas escolares y por la noche va al punto de carga familiar. Pregunta al colegio qué ajustes y filtros ya están activados, y déjalos como están. Si la tableta también se usa para juegos o vídeos, acuerden cuándo, como con cualquier otro dispositivo."
+    a: Trátala como una herramienta escolar. Se guarda con las demás cosas del colegio, se usa para tareas escolares y por la noche va al punto de carga familiar. Pregunta al colegio qué ajustes y filtros ya están activados, y déjalos como están. Si la tableta también se usa para juegos o vídeos, acuerden cuándo, como con cualquier otro dispositivo.
 sourceLocale: en
 translation:
   status: machine

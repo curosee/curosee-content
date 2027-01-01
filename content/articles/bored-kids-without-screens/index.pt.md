@@ -1,9 +1,9 @@
 ---
 translationKey: bored-kids-without-screens
-title: "Estou entediado! Telas, tédio e criatividade"
-description: "O tédio é uma pausa, não um problema. Alguns minutos sem tela podem levar as crianças a inventar a própria brincadeira. Veja o que dizer e como preparar tudo."
-date: "2023-12-06"
-updated: "2026-12-11"
+title: Estou entediado! Telas, tédio e criatividade
+description: O tédio é uma pausa, não um problema. Alguns minutos sem tela podem levar as crianças a inventar a própria brincadeira. Veja o que dizer e como preparar tudo.
+date: 2023-12-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/children-playing-with-toys.webp

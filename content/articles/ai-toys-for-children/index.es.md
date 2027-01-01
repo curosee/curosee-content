@@ -1,9 +1,9 @@
 ---
 translationKey: ai-toys-for-children
-title: "Juguetes con IA: ¿deberías comprarle uno a tu hijo?"
-description: "Este año no compraríamos un juguete con IA para un niño menor de diez años. Cinco preguntas antes de pagar, y qué hacer si ya hay uno envuelto para regalo."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Juguetes con IA: ¿deberías comprarle uno a tu hijo?'
+description: Este año no compraríamos un juguete con IA para un niño menor de diez años. Cinco preguntas antes de pagar, y qué hacer si ya hay uno envuelto para regalo.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

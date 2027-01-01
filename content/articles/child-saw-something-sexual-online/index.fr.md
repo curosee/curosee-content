@@ -1,9 +1,9 @@
 ---
 translationKey: child-saw-something-sexual-online
-title: "Mon enfant a vu une image sexuelle en ligne : que lui dire"
+title: 'Mon enfant a vu une image sexuelle en ligne : que lui dire'
 description: "Votre enfant de 4 à 10 ans a vu une image sexuelle. Remerciez-le, dites des mots calmes adaptés à son âge, puis vérifiez : quelqu'un la lui a-t-il montrée ?"
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

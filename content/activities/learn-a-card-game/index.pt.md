@@ -8,20 +8,37 @@ steps:
   - Joguem três rodadas, com uma pessoa diferente dando as cartas a cada vez.
   - Na próxima vez, quem ganhou escolhe o jogo ou inventa uma regra nova.
 offlineNudge: Um baralho cabe em qualquer bolsa e nunca precisa de carregador.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 20
 durationMax: 45
 setting: indoor
-season: [any]
-occasions: [dinner, rainy-day, waiting]
+season:
+  - any
+occasions:
+  - dinner
+  - rainy-day
+  - waiting
 energy: calm
-who: [pair, family, group]
+who:
+  - pair
+  - family
+  - group
 prep: none
 supervision: nearby
-skills: [numeracy, memory, connection]
-materials: [playing-cards]
+skills:
+  - numeracy
+  - memory
+  - connection
+materials:
+  - playing-cards
 glyph: board-game
-pairsWith: [gaming]
+pairsWith:
+  - gaming
 sourceLocale: en
-translation: { status: machine, sourceHash: 9c9164612bccf0ee }
+translation:
+  status: machine
+  sourceHash: 9c9164612bccf0ee
 ---
