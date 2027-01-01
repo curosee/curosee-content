@@ -1,13 +1,13 @@
 ---
 translationKey: reward-charts-that-work
-title: "Quadros de recompensa: como usar um sem briga (material para imprimir grátis)"
+title: 'Quadros de recompensa: como usar um sem briga (material para imprimir grátis)'
 description: Imprima um quadro de recompensa de 7 dias grátis, escolha um hábito que seu filho consiga cumprir, elogie em voz alta e retire o quadro antes que vire barganha.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 seo:
-  title: "Quadros de recompensa para imprimir grátis: 7, 14 e 30 dias"
+  title: 'Quadros de recompensa para imprimir grátis: 7, 14 e 30 dias'
 sourceLocale: en
 translation:
   status: machine

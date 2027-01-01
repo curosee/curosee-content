@@ -1,9 +1,9 @@
 ---
 translationKey: is-snapchat-safe
-title: "O Snapchat é seguro para uma criança de 13 anos? Mapa, amigos e My AI"
+title: O Snapchat é seguro para uma criança de 13 anos? Mapa, amigos e My AI
 description: Aos 13 anos, o Snapchat pode ser tranquilo se a conta nascer com a idade real. No primeiro dia, ajustem juntos o mapa, quem pode adicionar e o My AI.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

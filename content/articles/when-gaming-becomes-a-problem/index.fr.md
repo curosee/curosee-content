@@ -1,21 +1,21 @@
 ---
 translationKey: when-gaming-becomes-a-problem
-title: "Jeux vidéo\_: quand est-ce que ça devient un problème\_?"
+title: 'Jeux vidéo : quand est-ce que ça devient un problème ?'
 description: Le jeu vidéo devient un problème quand il envahit le quotidien, pas seulement quand les heures s'allongent. Les signes à surveiller et quand demander de l'aide.
-date: "2024-01-17"
-updated: "2026-12-11"
+date: 2024-01-17
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse/cover.webp
 imageAlt: Une adolescente assise, genoux repliés, regarde un téléphone
 imageCredit: Alexander Grey / Unsplash
 faq:
-  - q: "Combien d'heures de jeu vidéo, c'est trop\_?"
+  - q: Combien d'heures de jeu vidéo, c'est trop ?
     a: "Aucun nombre d'heures ne fixe la limite : l'Organisation mondiale de la santé (OMS) ne définit pas le trouble du jeu vidéo par un nombre d'heures. Ce qui compte, c'est l'ensemble des habitudes. Inquiétez-vous moins pour un enfant qui joue beaucoup le week-end mais dort bien, fait ses devoirs et voit ses amis. Inquiétez-vous davantage si le jeu empiète sur le sommeil, l'école, les repas ou les amis, et si votre enfant n'arrive pas à s'arrêter même quand il le veut."
-  - q: "Faut-il interdire Fortnite ou Roblox\_?"
+  - q: Faut-il interdire Fortnite ou Roblox ?
     a: "Nous essaierions d'abord autre chose, car une interdiction peut pousser à jouer en cachette. Commencez par comprendre le jeu : jouez une partie avec votre enfant, vérifiez la classification d'âge, les réglages de discussion et les options d'achat. Puis convenez de règles claires sur quand, où et avec qui il joue. Si un jeu précis pose sans cesse problème, essayez une pause décidée ensemble."
-  - q: "Mon enfant explose de colère quand il perd. Est-ce le signe d'un problème\_?"
-    a: "Perdre est frustrant, surtout dans les jeux en ligne compétitifs, et un seul accès de colère ne dit pas grand-chose. Convenez d'un plan à un moment calme, par exemple une courte pause après deux défaites d'affilée. Inquiétez-vous davantage si la colère est extrême ou fréquente, ou si elle apparaît dès que le jeu est limité. Si quelqu'un est blessé ou risque de l'être, mettez d'abord tout le monde en sécurité, puis demandez de l'aide."
+  - q: Mon enfant explose de colère quand il perd. Est-ce le signe d'un problème ?
+    a: Perdre est frustrant, surtout dans les jeux en ligne compétitifs, et un seul accès de colère ne dit pas grand-chose. Convenez d'un plan à un moment calme, par exemple une courte pause après deux défaites d'affilée. Inquiétez-vous davantage si la colère est extrême ou fréquente, ou si elle apparaît dès que le jeu est limité. Si quelqu'un est blessé ou risque de l'être, mettez d'abord tout le monde en sécurité, puis demandez de l'aide.
 sourceLocale: en
 translation:
   status: machine

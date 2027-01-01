@@ -1,11 +1,11 @@
 ---
 translationKey: uk-under-16-social-media-ban
-title: "Reino Unido y las redes antes de los 16: cuándo y qué hacer"
-description: "No es ley a 11 de diciembre de 2026. Si se aprueba, desde el 26 de mayo de 2027 las grandes apps deberán dejar fuera a los menores de 16: es tarea de las apps."
+title: 'Reino Unido y las redes antes de los 16: cuándo y qué hacer'
+description: 'No es ley a 11 de diciembre de 2026. Si se aprueba, desde el 26 de mayo de 2027 las grandes apps deberán dejar fuera a los menores de 16: es tarea de las apps.'
 seo:
-  title: "Veto a las redes antes de los 16 en el Reino Unido: ¿cuándo?"
-date: "2026-12-11"
-updated: "2026-12-11"
+  title: 'Veto a las redes antes de los 16 en el Reino Unido: ¿cuándo?'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

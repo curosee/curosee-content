@@ -1,20 +1,20 @@
 ---
 translationKey: screen-time-effects-on-children
 title: How does screen time affect children? What the science says
-description: "Research links heavy screen use with differences in sleep, language, mood and fitness. Most are small, but larger for babies who watch many hours a day."
-date: "2025-09-10"
-updated: "2026-12-11"
+description: Research links heavy screen use with differences in sleep, language, mood and fitness. Most are small, but larger for babies who watch many hours a day.
+date: 2025-09-10
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/negative-effects-of-screen-time-on-children-what-science-says/children-laughing-and-dancing.webp
 imageAlt: Three young girls in colourful clothes laugh and dance together.
 faq:
   - q: Do screens damage children's brains?
-    a: "Studies of ordinary screen use have not shown brain damage, but most cannot show what causes what. A study that scanned children's brains over 4 years from about age 10 (Nivins, 2024) found no effect on the growth of the cortex, the brain's outer layer, and only a very small difference in one area among heavy social media users. Its authors ask for longer studies. It did not look at babies."
+    a: Studies of ordinary screen use have not shown brain damage, but most cannot show what causes what. A study that scanned children's brains over 4 years from about age 10 (Nivins, 2024) found no effect on the growth of the cortex, the brain's outer layer, and only a very small difference in one area among heavy social media users. Its authors ask for longer studies. It did not look at babies.
   - q: Do screens cause ADHD?
-    a: "Studies have not shown that screens cause ADHD. In a US study of teens (Ra, 2018), about 5 in 100 of those with no very frequent digital media use later reported ADHD symptoms, against about 10 in 100 of the heaviest users. That is a link, not proof of the cause. Children who find it hard to focus may also be drawn to screens, so the link may run both ways. If you are worried about your child's attention, talk to your doctor."
+    a: Studies have not shown that screens cause ADHD. In a US study of teens (Ra, 2018), about 5 in 100 of those with no very frequent digital media use later reported ADHD symptoms, against about 10 in 100 of the heaviest users. That is a link, not proof of the cause. Children who find it hard to focus may also be drawn to screens, so the link may run both ways. If you are worried about your child's attention, talk to your doctor.
   - q: Is educational content different?
-    a: "Content and context matter. A 2024 review of 100 studies of children under 6 found that watching together was linked with better thinking skills, while background TV and content meant for older ages were linked with poorer outcomes. Watching programmes was itself linked with slightly weaker thinking skills. If your child watches, choose something calm, made for their age, and talk about it together."
+    a: Content and context matter. A 2024 review of 100 studies of children under 6 found that watching together was linked with better thinking skills, while background TV and content meant for older ages were linked with poorer outcomes. Watching programmes was itself linked with slightly weaker thinking skills. If your child watches, choose something calm, made for their age, and talk about it together.
 sourceLocale: en
 translation:
   status: source

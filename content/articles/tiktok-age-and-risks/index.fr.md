@@ -1,9 +1,9 @@
 ---
 translationKey: tiktok-age-and-risks
-title: "TikTok : à quel âge, et est-ce mauvais pour les ados ?"
-description: "L'âge minimum sur TikTok est de 13 ans. Le temps passé nous inquiète moins que ce que le fil apprend à montrer à votre ado. Regardez-le ensemble chaque semaine."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'TikTok : à quel âge, et est-ce mauvais pour les ados ?'
+description: L'âge minimum sur TikTok est de 13 ans. Le temps passé nous inquiète moins que ce que le fil apprend à montrer à votre ado. Regardez-le ensemble chaque semaine.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

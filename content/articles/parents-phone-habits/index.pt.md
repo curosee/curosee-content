@@ -1,9 +1,9 @@
 ---
 translationKey: parents-phone-habits
-title: "Seus próprios hábitos: o uso do celular dos pais afeta os filhos?"
-description: "Você não precisa ser perfeito. O que a pesquisa diz sobre o celular nos momentos em família e como proteger, de forma simples, os momentos que mais contam."
-date: "2024-02-23"
-updated: "2026-12-11"
+title: 'Seus próprios hábitos: o uso do celular dos pais afeta os filhos?'
+description: Você não precisa ser perfeito. O que a pesquisa diz sobre o celular nos momentos em família e como proteger, de forma simples, os momentos que mais contam.
+date: 2024-02-23
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants/cover.webp
@@ -11,11 +11,11 @@ imageAlt: Um bebê deitado num tapete macio estica os braços para o alto, enqua
 imageCredit: Alex Bodini / Unsplash
 faq:
   - q: Mandar mensagem enquanto amamento ou dou mamadeira é ruim?
-    a: "Uma mensagem de vez em quando não é motivo para culpa. A hora de mamar é um dos momentos em que o bebê olha para o seu rosto e responde com sons, então tente deixar a maior parte das mamadas sem celular, principalmente quando o bebê está acordado e atento. Nas mamadas longas da madrugada, um audiolivro ou um podcast deixa seus olhos livres para o bebê."
+    a: Uma mensagem de vez em quando não é motivo para culpa. A hora de mamar é um dos momentos em que o bebê olha para o seu rosto e responde com sons, então tente deixar a maior parte das mamadas sem celular, principalmente quando o bebê está acordado e atento. Nas mamadas longas da madrugada, um audiolivro ou um podcast deixa seus olhos livres para o bebê.
   - q: E se eu receber emergências de trabalho em casa?
-    a: "Alguns trabalhos exigem que você esteja disponível, e tudo bem. Torne isso previsível: defina um toque especial para os contatos urgentes e silencie o resto. Quando precisar atender, diga ao seu filho o que está acontecendo e quando você volta: \"É do trabalho, preciso de dois minutos, depois a gente termina o quebra-cabeça.\" Depois volte como prometeu."
+    a: 'Alguns trabalhos exigem que você esteja disponível, e tudo bem. Torne isso previsível: defina um toque especial para os contatos urgentes e silencie o resto. Quando precisar atender, diga ao seu filho o que está acontecendo e quando você volta: "É do trabalho, preciso de dois minutos, depois a gente termina o quebra-cabeça." Depois volte como prometeu.'
   - q: Meus filhos podem me chamar a atenção quando eu uso o celular?
-    a: "Sim, se você combinar isso como uma regra amigável da família, e não como uma armadilha. Combinem um sinal, como uma palavra ou uma batidinha na mesa, que qualquer pessoa possa usar quando alguém pegar o celular num horário sem celular. As crianças costumam gostar de lembrar os adultos, e isso pode fazer as regras parecerem mais justas."
+    a: Sim, se você combinar isso como uma regra amigável da família, e não como uma armadilha. Combinem um sinal, como uma palavra ou uma batidinha na mesa, que qualquer pessoa possa usar quando alguém pegar o celular num horário sem celular. As crianças costumam gostar de lembrar os adultos, e isso pode fazer as regras parecerem mais justas.
 sourceLocale: en
 translation:
   status: machine

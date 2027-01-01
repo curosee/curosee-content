@@ -1,9 +1,9 @@
 ---
 translationKey: what-is-brain-rot
-title: "What is brain rot, and is it real? A guide for parents"
-description: "Brain rot is a joke word, not a diagnosis, and there is nothing to cure. What research on short videos and attention does and doesn't show."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: What is brain rot, and is it real? A guide for parents
+description: Brain rot is a joke word, not a diagnosis, and there is nothing to cure. What research on short videos and attention does and doesn't show.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

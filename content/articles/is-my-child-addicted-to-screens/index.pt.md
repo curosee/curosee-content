@@ -4,8 +4,8 @@ title: Meu filho usa telas demais? Sinais de um problema e o que ajuda
 seo:
   title: Meu filho usa telas demais? Sinais de alerta e o que ajuda
 description: Muito tempo de tela não é, por si só, uso problemático. Veja o que está se perdendo, como sono, escola, amigos e humor, e se seu filho consegue parar.
-date: "2023-12-07"
-updated: "2026-12-11"
+date: 2023-12-07
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants/teen-girl-looking-at-phone.webp

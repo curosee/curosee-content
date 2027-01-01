@@ -1,13 +1,13 @@
 ---
 translationKey: bedtime-by-age
-title: "À quelle heure coucher mon enfant ? Le tableau par âge"
+title: À quelle heure coucher mon enfant ? Le tableau par âge
 description: "Un tableau de l'heure du coucher par âge : partez de l'heure du lever, visez le milieu et avancez d'un quart d'heure à la fois. Pour les enfants de 1 à 18 ans."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Heure du coucher par âge : à quelle heure doit-il dormir ?"
+  title: 'Heure du coucher par âge : à quelle heure doit-il dormir ?'
 sourceLocale: en
 translation:
   status: machine

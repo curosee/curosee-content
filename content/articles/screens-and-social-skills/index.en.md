@@ -2,8 +2,8 @@
 translationKey: screens-and-social-skills
 title: Do screens hurt children's social skills? How to build them
 description: Screens are linked with small social and emotional effects, in both directions. Children build social skills through play, talk and practice with people.
-date: "2023-08-03"
-updated: "2026-12-11"
+date: 2023-08-03
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants/children-classroom-craft-table.webp
@@ -13,7 +13,7 @@ faq:
   - q: Can screens make a child autistic?
     a: There is no good evidence that they can. A 2023 review of 46 studies (Ophir and colleagues, JAMA Network Open) found that the claimed link is not well supported. Autism has mostly genetic roots, as a 2019 study of two million children in five countries showed (Bai and colleagues, JAMA Psychiatry). Some autistic children are very drawn to screens. If your child does not respond to their name, rarely points or shares attention, or loses words or skills, see a doctor soon. Don't wait to see whether less screen time helps.
   - q: My child is an only child. Do screens matter more?
-    a: "Not necessarily. Only children build social skills like other children: through time with parents, relatives, friends, nursery or school, clubs and play dates. What matters is that screens do not crowd out those chances. Inviting a friend over, joining a club or playing a board game with you all give useful practice."
+    a: 'Not necessarily. Only children build social skills like other children: through time with parents, relatives, friends, nursery or school, clubs and play dates. What matters is that screens do not crowd out those chances. Inviting a friend over, joining a club or playing a board game with you all give useful practice.'
   - q: Do video calls with cousins or grandparents count as screen time?
     a: They use a screen, but they are different from watching on your own. A video call is a real conversation with turn-taking, faces and feelings, especially when an adult helps a young child join in. Many families use them to keep close to relatives far away. Enjoy them, and keep plenty of face-to-face play too.
 seo:

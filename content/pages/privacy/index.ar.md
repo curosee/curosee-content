@@ -1,12 +1,12 @@
 ---
 translationKey: privacy
-title: "سياسة الخصوصية"
-description: "ما البيانات الشخصية التي تجمعها CuroSee، ولماذا نستخدمها، ومن يمكنه رؤيتها، وكم نحتفظ بها، وكيف تنزّلون كل شيء أو تحذفونه بأنفسكم."
-updated: "2026-12-15"
+title: سياسة الخصوصية
+description: ما البيانات الشخصية التي تجمعها CuroSee، ولماذا نستخدمها، ومن يمكنه رؤيتها، وكم نحتفظ بها، وكيف تنزّلون كل شيء أو تحذفونه بأنفسكم.
+updated: 2026-12-15
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "955bd11f25cbcf3d"
+  sourceHash: 955bd11f25cbcf3d
 draft: false
 ---
 

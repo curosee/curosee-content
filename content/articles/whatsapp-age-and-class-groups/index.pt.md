@@ -1,9 +1,9 @@
 ---
 translationKey: whatsapp-age-and-class-groups
-title: "WhatsApp: idade mínima e regras para grupos da turma"
-description: "A idade mínima do WhatsApp é 13 anos; menores só com conta gerenciada pelos pais. Em qualquer idade, o grupo da turma é um espaço público: entrem nele juntos."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'WhatsApp: idade mínima e regras para grupos da turma'
+description: 'A idade mínima do WhatsApp é 13 anos; menores só com conta gerenciada pelos pais. Em qualquer idade, o grupo da turma é um espaço público: entrem nele juntos.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

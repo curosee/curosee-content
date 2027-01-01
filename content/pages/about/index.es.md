@@ -1,12 +1,12 @@
 ---
 translationKey: about
-title: "Acerca de CuroSee"
-description: "CuroSee ayuda a las familias a encontrar un equilibrio con las pantallas: cursos, herramientas, artículos e imprimibles gratis en seis idiomas."
-updated: "2026-12-11"
+title: Acerca de CuroSee
+description: 'CuroSee ayuda a las familias a encontrar un equilibrio con las pantallas: cursos, herramientas, artículos e imprimibles gratis en seis idiomas.'
+updated: 2026-12-11
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "b30097c2dcc3f582"
+  sourceHash: b30097c2dcc3f582
 draft: false
 ---
 

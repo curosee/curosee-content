@@ -2,8 +2,8 @@
 translationKey: screens-and-learning-difficulties
 title: Can screens cause learning difficulties? Myths and facts
 description: There is no good evidence that screens cause dyslexia or ADHD. They can affect sleep, attention and talk, and some tools help children who learn differently.
-date: "2023-08-03"
-updated: "2026-12-11"
+date: 2023-08-03
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants/cover.webp

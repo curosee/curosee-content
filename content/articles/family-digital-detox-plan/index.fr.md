@@ -1,9 +1,9 @@
 ---
 translationKey: family-digital-detox-plan
-title: "Détox numérique en famille : un plan sur 7 ou 30 jours"
+title: 'Détox numérique en famille : un plan sur 7 ou 30 jours'
 description: "Un défi de détox numérique en famille à votre portée : une heure sans téléphone par jour pendant sept jours, parents d'abord. Trente, si les sept vous ont plu."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

@@ -2,8 +2,8 @@
 translationKey: when-gaming-becomes-a-problem
 title: Quando o videogame se torna um problema? Um guia para pais
 description: O videogame vira problema quando toma conta do dia a dia, não só quando as horas são muitas. Veja os sinais a observar, os limites e quando buscar ajuda.
-date: "2024-01-17"
-updated: "2026-12-11"
+date: 2024-01-17
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse/cover.webp
@@ -11,11 +11,11 @@ imageAlt: Um adolescente sentado com os joelhos dobrados, olhando para um celula
 imageCredit: Alexander Grey / Unsplash
 faq:
   - q: Quantas horas de videogame são demais?
-    a: "Nenhum número de horas marca o limite: a Organização Mundial da Saúde (OMS) não define o transtorno do jogo eletrônico por horas. O que importa é o padrão. Preocupe-se menos com uma criança que joga bastante no fim de semana, mas dorme bem, faz a lição de casa e encontra os amigos. Preocupe-se mais se o jogo toma o lugar do sono, da escola, das refeições ou dos amigos, e se seu filho não consegue parar mesmo quando quer."
+    a: 'Nenhum número de horas marca o limite: a Organização Mundial da Saúde (OMS) não define o transtorno do jogo eletrônico por horas. O que importa é o padrão. Preocupe-se menos com uma criança que joga bastante no fim de semana, mas dorme bem, faz a lição de casa e encontra os amigos. Preocupe-se mais se o jogo toma o lugar do sono, da escola, das refeições ou dos amigos, e se seu filho não consegue parar mesmo quando quer.'
   - q: Devo proibir Fortnite ou Roblox?
-    a: "Nós tentaríamos outros passos antes, porque uma proibição pode empurrar o jogo para longe da sua vista. Entenda como o jogo funciona: jogue uma partida com seu filho e confira a classificação indicativa, as configurações de chat e as opções de gasto. Depois combinem regras claras sobre quando, onde e com quem ele joga. Se um jogo específico continua causando problemas, tentem uma pausa combinada em conjunto."
+    a: 'Nós tentaríamos outros passos antes, porque uma proibição pode empurrar o jogo para longe da sua vista. Entenda como o jogo funciona: jogue uma partida com seu filho e confira a classificação indicativa, as configurações de chat e as opções de gasto. Depois combinem regras claras sobre quando, onde e com quem ele joga. Se um jogo específico continua causando problemas, tentem uma pausa combinada em conjunto.'
   - q: Meu filho tem um ataque de raiva quando perde. Isso é sinal de problema?
-    a: "Perder é frustrante, principalmente em jogos competitivos on-line, e um episódio de raiva diz pouco. Combine um plano num momento calmo, como uma pausa curta depois de duas derrotas seguidas. Preocupe-se mais se a raiva for extrema ou frequente, ou aparecer sempre que o jogo é limitado. Se alguém estiver se machucando, primeiro deixe todos em segurança e depois peça ajuda."
+    a: Perder é frustrante, principalmente em jogos competitivos on-line, e um episódio de raiva diz pouco. Combine um plano num momento calmo, como uma pausa curta depois de duas derrotas seguidas. Preocupe-se mais se a raiva for extrema ou frequente, ou aparecer sempre que o jogo é limitado. Se alguém estiver se machucando, primeiro deixe todos em segurança e depois peça ajuda.
 sourceLocale: en
 translation:
   status: machine

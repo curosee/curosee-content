@@ -9,20 +9,36 @@ steps:
   - Dale las gracias por ayudar y usa sus verduras en la comida.
 offlineNudge: Cocinar se vuelve un rato juntos cuando las manitas tienen una tarea.
 safetyNote: Unos centímetros de agua, quédate a un brazo de distancia, vigila que no muerda trozos crudos y aleja cuchillos y ollas calientes.
-ageBands: ['0-2', '3-5']
+ageBands:
+  - 0-2
+  - 3-5
 durationMin: 10
 durationMax: 15
 setting: indoor
-season: [any]
-occasions: [dinner]
+season:
+  - any
+occasions:
+  - dinner
 energy: calm
-who: [pair]
+who:
+  - pair
 prep: light
 supervision: active
-skills: [cooking, sensory, life-skills]
-materials: [large-vegetables, washing-up-bowl, water, towels]
-hazards: [water, food-allergy]
+skills:
+  - cooking
+  - sensory
+  - life-skills
+materials:
+  - large-vegetables
+  - washing-up-bowl
+  - water
+  - towels
+hazards:
+  - water
+  - food-allergy
 glyph: cooking
 sourceLocale: en
-translation: { status: machine, sourceHash: 60a8958821e1f4a7 }
+translation:
+  status: machine
+  sourceHash: 60a8958821e1f4a7
 ---

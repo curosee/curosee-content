@@ -8,20 +8,33 @@ steps:
   - به کودکتان کمک کنید حرکت‌ها را تقلید کند، یا دست‌هایش را آرام حرکت دهید.
   - شعرهای محبوب را تکرار کنید؛ کوچولوها عاشق تکرار یک شعرند.
 offlineNudge: اتاق انتظار و صندلی ماشین برای شعرخوانی عالی است، بدون گوشی.
-ageBands: ['0-2', '3-5']
+ageBands:
+  - 0-2
+  - 3-5
 durationMin: 5
 durationMax: 10
 setting: both
-season: [any]
-occasions: [car, waiting, bedtime]
+season:
+  - any
+occasions:
+  - car
+  - waiting
+  - bedtime
 energy: calm
-who: [pair]
+who:
+  - pair
 prep: none
 supervision: active
-skills: [language, music, fine-motor]
+skills:
+  - language
+  - music
+  - fine-motor
 materials: []
 glyph: music
-pairsWith: [video]
+pairsWith:
+  - video
 sourceLocale: en
-translation: { status: machine, sourceHash: db9e7a318e2af97e }
+translation:
+  status: machine
+  sourceHash: db9e7a318e2af97e
 ---

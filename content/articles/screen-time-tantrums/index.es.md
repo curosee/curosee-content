@@ -2,8 +2,8 @@
 translationKey: screen-time-tantrums
 title: ¿Por qué mi hijo está tan irritable después de las pantallas? Apagar sin rabietas
 description: Apagar una pantalla es dejar algo divertido a medias, y muchos niños protestan. Un final claro, una rutina y un aterrizaje tranquilo pueden ayudar.
-date: "2023-12-06"
-updated: "2026-12-11"
+date: 2023-12-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant/boy-looking-at-laptop.webp
@@ -11,11 +11,11 @@ imageAlt: Un niño con cara seria mira con atención la pantalla de un portátil
 imageCredit: Thomas Park / Unsplash
 faq:
   - q: ¿Conviene avisar antes de que termine el tiempo de pantalla?
-    a: "Un vago «dos minutos más» puede no ayudar. En un estudio estadounidense, 28 familias con niños de 1 a 5 años llevaron un diario durante dos semanas. Los niños se enfadaban más cuando recibían un aviso de dos minutos. Parar iba mejor cuando el episodio o el juego terminaba solo, o cuando apagar era parte de la rutina. Por eso uniríamos el final al contenido, por ejemplo «Cuando acabe este episodio, apagamos»."
+    a: Un vago «dos minutos más» puede no ayudar. En un estudio estadounidense, 28 familias con niños de 1 a 5 años llevaron un diario durante dos semanas. Los niños se enfadaban más cuando recibían un aviso de dos minutos. Parar iba mejor cuando el episodio o el juego terminaba solo, o cuando apagar era parte de la rutina. Por eso uniríamos el final al contenido, por ejemplo «Cuando acabe este episodio, apagamos».
   - q: ¿Está bien usar una tableta para calmar una rabieta?
     a: De vez en cuando es comprensible, sobre todo en una sala de espera o en un viaje largo. Como costumbre, puede no ayudar. En un estudio estadounidense con niños de 3 a 5 años, los varones y los niños muy enérgicos a quienes se daba a menudo un dispositivo para calmarse reaccionaban con más fuerza a los disgustos unos meses después. Es una relación, no una prueba. Los niños también necesitan practicar cómo calmarse con una persona.
   - q: ¿Deberíamos quitar las pantallas del todo?
-    a: "No empezaríamos por ahí. Primero probaríamos rutinas claras y previsibles: horarios fijos, un final conocido, la reproducción automática desactivada y una actividad tranquila después. Si las peleas al apagar son diarias e intensas, simplifica un tiempo, por ejemplo con un solo rato de pantalla planificado al día, y luego ve ampliando."
+    a: 'No empezaríamos por ahí. Primero probaríamos rutinas claras y previsibles: horarios fijos, un final conocido, la reproducción automática desactivada y una actividad tranquila después. Si las peleas al apagar son diarias e intensas, simplifica un tiempo, por ejemplo con un solo rato de pantalla planificado al día, y luego ve ampliando.'
 seo:
   title: ¿Irritable tras las pantallas? Cómo apagar con calma
 sourceLocale: en

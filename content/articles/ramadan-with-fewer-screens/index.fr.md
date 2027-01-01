@@ -2,12 +2,12 @@
 translationKey: ramadan-with-fewer-screens
 title: "Ramadan, enfants et moins d'écrans : un tableau de 30 jours"
 description: "Imprimez un tableau d'autocollants gratuit de 30 jours pour le ramadan : 30 petites tâches pour les 4 à 14 ans, une par jour, loin de l'écran, jusqu'à l'Aïd."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 seo:
-  title: "Ramadan avec les enfants : 30 jours de gommettes"
+  title: 'Ramadan avec les enfants : 30 jours de gommettes'
 sourceLocale: en
 translation:
   status: machine

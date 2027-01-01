@@ -9,20 +9,36 @@ steps:
   - Inventen nombres para las figuras que vean y dibújenlas al día siguiente.
 offlineNudge: Los ojos necesitan un rato a oscuras, lejos de pantallas brillantes, para ver las estrellas más débiles.
 safetyNote: Salgan con un adulto, quédense en un sitio que conozcan bien y lleven ropa de abrigo.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 20
 durationMax: 40
 setting: outdoor
-season: [autumn, winter]
-occasions: [bedtime, weekend]
+season:
+  - autumn
+  - winter
+occasions:
+  - bedtime
+  - weekend
 energy: calm
-who: [family]
+who:
+  - family
 prep: light
 supervision: active
-skills: [science, nature, calm]
-materials: [blankets, warm-clothes]
-hazards: [dark]
+skills:
+  - science
+  - nature
+  - calm
+materials:
+  - blankets
+  - warm-clothes
+hazards:
+  - dark
 glyph: star
 sourceLocale: en
-translation: { status: machine, sourceHash: 8507f6c0773cda8c }
+translation:
+  status: machine
+  sourceHash: 8507f6c0773cda8c
 ---

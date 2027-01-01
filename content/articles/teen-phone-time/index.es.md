@@ -2,8 +2,8 @@
 translationKey: teen-phone-time
 title: ¿Cuánto tiempo de pantalla es normal a los 14 años?
 description: A los 14 años, varias horas al día es lo habitual y el total dice poco. Pregunta a tu hijo si es lo que quiere y mira su sueño, estudios, amigos y ánimo.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

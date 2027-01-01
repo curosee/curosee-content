@@ -1,9 +1,9 @@
 ---
 translationKey: video-games-and-friendships
-title: "Les jeux vidéo nuisent-ils aux amitiés ? Bien jouer ensemble"
-description: "Pour bien des enfants, le jeu vidéo est une vie sociale avec leurs amis. Comment le garder sympa et sûr, et l'équilibrer avec du temps hors écran."
-date: "2024-02-12"
-updated: "2026-12-11"
+title: Les jeux vidéo nuisent-ils aux amitiés ? Bien jouer ensemble
+description: Pour bien des enfants, le jeu vidéo est une vie sociale avec leurs amis. Comment le garder sympa et sûr, et l'équilibrer avec du temps hors écran.
+date: 2024-02-12
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation/cover.webp
@@ -11,9 +11,9 @@ imageAlt: Un jeune tient une tablette et joue à un jeu de course de voitures, a
 imageCredit: Onur Binay / Unsplash
 faq:
   - q: Mon fils ne joue qu'en ligne. A-t-il de vrais amis ?
-    a: "C'est tout à fait possible. Jouer ensemble en ligne peut être une vraie amitié, surtout s'il joue avec les mêmes personnes, leur parle et parle d'elles. Intéressez-vous à eux. S'il ne joue qu'avec des inconnus, semble seul ou ne voit plus personne en vrai, aidez-le à créer un lien hors ligne, par exemple en invitant un camarade de classe à la maison ou en s'inscrivant à un club."
+    a: C'est tout à fait possible. Jouer ensemble en ligne peut être une vraie amitié, surtout s'il joue avec les mêmes personnes, leur parle et parle d'elles. Intéressez-vous à eux. S'il ne joue qu'avec des inconnus, semble seul ou ne voit plus personne en vrai, aidez-le à créer un lien hors ligne, par exemple en invitant un camarade de classe à la maison ou en s'inscrivant à un club.
   - q: À quel âge peut-on jouer à des jeux coopératifs ?
-    a: "Les jeux coopératifs, où les joueurs s'entraident au lieu de s'affronter, conviennent à beaucoup d'âges. De nombreux jeux de société coopératifs simples sont conçus pour les jeunes enfants, et la boîte indique l'âge. Pour les jeux vidéo, vérifiez la classification par âge, comme PEGI en Europe, et essayez le jeu vous-même d'abord. Jouer en coopération dans la même pièce est une façon facile de commencer."
+    a: Les jeux coopératifs, où les joueurs s'entraident au lieu de s'affronter, conviennent à beaucoup d'âges. De nombreux jeux de société coopératifs simples sont conçus pour les jeunes enfants, et la boîte indique l'âge. Pour les jeux vidéo, vérifiez la classification par âge, comme PEGI en Europe, et essayez le jeu vous-même d'abord. Jouer en coopération dans la même pièce est une façon facile de commencer.
   - q: Que doit faire mon enfant si des inconnus lui parlent dans le chat vocal ?
     a: "Pour les plus jeunes, réglez le chat sur « amis seulement », ou désactivez-le. Pour les plus grands, convenez de règles : ne jamais donner d'informations personnelles, ne jamais passer sur une appli privée avec quelqu'un qu'il ne connaît pas, et vous prévenir si quelque chose semble bizarre. Entraînez-vous ensemble à couper le son, bloquer et signaler. Promettez-lui que vous en parler ne lui fera pas perdre le jeu, pour qu'il continue à se confier."
 sourceLocale: en

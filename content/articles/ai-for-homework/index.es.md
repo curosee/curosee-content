@@ -1,9 +1,9 @@
 ---
 translationKey: ai-for-homework
-title: "¿Deberían los niños usar la IA para los deberes? Por edad"
-description: "Desde unos 13 años, y dentro de las normas del colegio, la IA puede ayudar con los deberes si da pistas, no respuestas. A los 11 y 12, con un adulto al lado."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: ¿Deberían los niños usar la IA para los deberes? Por edad
+description: Desde unos 13 años, y dentro de las normas del colegio, la IA puede ayudar con los deberes si da pistas, no respuestas. A los 11 y 12, con un adulto al lado.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

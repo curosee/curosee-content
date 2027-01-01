@@ -8,20 +8,36 @@ steps:
   - هیچ‌کس نقاشی‌ها را قضاوت نمی‌کند؛ طرح سریع مهم است.
   - در خانه مقایسه کنید هر کدام جاهای یکسان را چطور دیده‌اید.
 offlineNudge: به جای عکس گرفتن، بکشیدش. بهتر یادتان می‌ماند.
-ageBands: ['9-12', '13-17']
+ageBands:
+  - 9-12
+  - 13-17
 durationMin: 45
 durationMax: 60
 setting: outdoor
-season: [spring, summer, autumn]
-occasions: [weekend]
+season:
+  - spring
+  - summer
+  - autumn
+occasions:
+  - weekend
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: light
 supervision: nearby
-skills: [creativity, observation, calm]
-materials: [notebook, pencils]
+skills:
+  - creativity
+  - observation
+  - calm
+materials:
+  - notebook
+  - pencils
 glyph: paint
-pairsWith: [social]
+pairsWith:
+  - social
 sourceLocale: en
-translation: { status: machine, sourceHash: 025d4d10e286c2a2 }
+translation:
+  status: machine
+  sourceHash: 025d4d10e286c2a2
 ---

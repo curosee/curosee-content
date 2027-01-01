@@ -1,9 +1,9 @@
 ---
 translationKey: phones-out-of-the-bedroom
-title: "Les téléphones hors de la chambre la nuit, ados compris"
-description: "La nuit, un téléphone a plusieurs rôles. Décidez du changement en journée, remplacez chaque rôle, puis rangez tous les téléphones au même endroit le même soir."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Les téléphones hors de la chambre la nuit, ados compris
+description: La nuit, un téléphone a plusieurs rôles. Décidez du changement en journée, remplacez chaque rôle, puis rangez tous les téléphones au même endroit le même soir.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

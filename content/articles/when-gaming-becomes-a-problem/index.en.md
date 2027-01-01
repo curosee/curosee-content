@@ -2,8 +2,8 @@
 translationKey: when-gaming-becomes-a-problem
 title: When does gaming become a problem? A guide for parents
 description: Gaming becomes a problem when it takes over daily life, not just when hours are long. Learn the signs to watch, how to set limits and when to get help.
-date: "2024-01-17"
-updated: "2026-12-11"
+date: 2024-01-17
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/guide-ultime-pour-combattre-la-dependance-aux-ecrans-laddiction-aux-jeux-video-incluse/cover.webp
@@ -11,11 +11,11 @@ imageAlt: A teenager sitting with knees drawn up, looking down at a phone
 imageCredit: Alexander Grey / Unsplash
 faq:
   - q: How many hours of gaming is too much?
-    a: "No number of hours marks the line: the World Health Organization (WHO) does not define gaming disorder by hours. What matters is the pattern. Worry less about a child who games a lot at the weekend but sleeps well, does schoolwork and sees friends. Be more concerned if gaming pushes out sleep, school, meals or friends, and if your child cannot stop even when they want to."
+    a: 'No number of hours marks the line: the World Health Organization (WHO) does not define gaming disorder by hours. What matters is the pattern. Worry less about a child who games a lot at the weekend but sleeps well, does schoolwork and sees friends. Be more concerned if gaming pushes out sleep, school, meals or friends, and if your child cannot stop even when they want to.'
   - q: Should I ban Fortnite or Roblox?
-    a: "We would try other steps first, because a ban can push gaming out of sight. Learn how the game works: play a round with your child, check the age rating, chat settings and spending options. Then agree clear rules on when, where and with whom they play. If a specific game keeps causing trouble, try a break agreed together."
+    a: 'We would try other steps first, because a ban can push gaming out of sight. Learn how the game works: play a round with your child, check the age rating, chat settings and spending options. Then agree clear rules on when, where and with whom they play. If a specific game keeps causing trouble, try a break agreed together.'
   - q: My child rages when they lose. Is that a sign of a problem?
-    a: "Losing is frustrating, especially in competitive online games, and one outburst tells you little. Agree a plan in a calm moment, such as a short break after two losses in a row. Be more concerned if the anger is extreme or frequent, or appears whenever gaming is limited. If anyone is getting hurt, make everyone safe first, then ask for help."
+    a: Losing is frustrating, especially in competitive online games, and one outburst tells you little. Agree a plan in a calm moment, such as a short break after two losses in a row. Be more concerned if the anger is extreme or frequent, or appears whenever gaming is limited. If anyone is getting hurt, make everyone safe first, then ask for help.
 sourceLocale: en
 translation:
   status: source

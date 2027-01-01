@@ -1,23 +1,23 @@
 ---
 translationKey: child-cyberbullied-what-to-do
-title: "Cyberharcèlement et risques en ligne\_: comment protéger votre enfant"
+title: 'Cyberharcèlement et risques en ligne : comment protéger votre enfant'
 seo:
-  title: "Cyberharcèlement\_: comment protéger votre enfant"
-description: "Votre enfant est harcelé ou menacé en ligne ? Restez calme, gardez des preuves sans jamais copier d'image sexuelle, et demandez de l'aide."
-date: "2023-12-18"
-updated: "2026-12-11"
+  title: 'Cyberharcèlement : comment protéger votre enfant'
+description: Votre enfant est harcelé ou menacé en ligne ? Restez calme, gardez des preuves sans jamais copier d'image sexuelle, et demandez de l'aide.
+date: 2023-12-18
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants/phone-charging-on-laptop.webp
 imageAlt: Un smartphone rempli d'applications est posé en charge sur le clavier d'un ordinateur portable.
 imageCredit: Szabo Viktor / Unsplash
 faq:
-  - q: "Faut-il contacter les parents de l'autre enfant\_?"
+  - q: Faut-il contacter les parents de l'autre enfant ?
     a: "Parfois cela aide, mais cela peut aussi aggraver les choses. Si les enfants sont dans le même établissement, il est généralement plus sûr de passer d'abord par l'école, avec vos preuves (jamais une image sexuelle). Si vous connaissez bien l'autre famille et que vous êtes calme, un message court et factuel peut fonctionner. Décrivez ce qui s'est passé, sans accuser, et demandez de l'aide pour que cela cesse. Ne les contactez pas si une image sexuelle est en cause, ou si l'un des enfants risque d'être maltraité chez lui : demandez d'abord conseil à un service de protection de l'enfance."
-  - q: "Mon enfant doit-il supprimer son compte\_?"
+  - q: Mon enfant doit-il supprimer son compte ?
     a: "Pas tout de suite. Supprimer un compte peut aussi effacer les preuves dont vous aurez peut-être besoin. Gardez d'abord les preuves, mais ne copiez jamais une image sexuelle : notez plutôt les pseudos, les dates et les menaces. Ensuite, bloquez et signalez les personnes en cause, et renforcez les paramètres de confidentialité. Plus tard, votre enfant pourra choisir de faire une pause ou de fermer le compte. Laissez-le participer à la décision, pour que cela ne ressemble pas à une punition."
-  - q: "Quand faut-il prévenir la police\_?"
-    a: "Signalez les faits à la police en cas de menaces de violence, si quelqu'un diffuse ou demande des images sexuelles d'un enfant, si quelqu'un réclame de l'argent ou d'autres images, ou si un adulte cherche à rencontrer votre enfant. N'effacez rien, ne copiez pas d'image sexuelle, ne payez pas et ne répondez pas. Si la police peut mettre votre enfant en danger, commencez par un service de protection de l'enfance, un médecin ou une ligne d'écoute. Pour les autres formes de harcèlement, commencez par les outils de signalement de l'appli et par l'école."
+  - q: Quand faut-il prévenir la police ?
+    a: Signalez les faits à la police en cas de menaces de violence, si quelqu'un diffuse ou demande des images sexuelles d'un enfant, si quelqu'un réclame de l'argent ou d'autres images, ou si un adulte cherche à rencontrer votre enfant. N'effacez rien, ne copiez pas d'image sexuelle, ne payez pas et ne répondez pas. Si la police peut mettre votre enfant en danger, commencez par un service de protection de l'enfance, un médecin ou une ligne d'écoute. Pour les autres formes de harcèlement, commencez par les outils de signalement de l'appli et par l'école.
 sourceLocale: en
 translation:
   status: machine

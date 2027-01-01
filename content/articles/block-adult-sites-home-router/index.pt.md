@@ -1,9 +1,9 @@
 ---
 translationKey: block-adult-sites-home-router
-title: "Como bloquear sites adultos no roteador de casa"
-description: "Ative esta noite um filtro familiar no roteador, para todo o Wi-Fi da casa. Depois configure os celulares e diga a seu filho que ele sempre pode falar com você."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Como bloquear sites adultos no roteador de casa
+description: Ative esta noite um filtro familiar no roteador, para todo o Wi-Fi da casa. Depois configure os celulares e diga a seu filho que ele sempre pode falar com você.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

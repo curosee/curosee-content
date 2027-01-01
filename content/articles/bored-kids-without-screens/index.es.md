@@ -2,8 +2,8 @@
 translationKey: bored-kids-without-screens
 title: ¡Me aburro! Pantallas, aburrimiento y creatividad
 description: El aburrimiento es una pausa, no un problema. Unos minutos sin pantalla pueden llevar a los niños a inventar sus propios juegos. Qué decir y cómo prepararlo.
-date: "2023-12-06"
-updated: "2026-12-11"
+date: 2023-12-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/children-playing-with-toys.webp

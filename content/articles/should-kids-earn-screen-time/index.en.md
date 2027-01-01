@@ -2,8 +2,8 @@
 translationKey: should-kids-earn-screen-time
 title: Should kids earn screen time with chores?
 description: We wouldn't pay for chores in minutes of screen time. Keep jobs and screens on two lists, thank your child out loud, and keep the screen slot where it was.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

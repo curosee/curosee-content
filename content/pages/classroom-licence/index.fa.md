@@ -1,12 +1,12 @@
 ---
 translationKey: classroom-licence
-title: "مجوز CuroSee برای کلاس درس"
-description: "برای معلمان و کارکنان مدرسه‌ها: با مطالب کلاسی CuroSee چه کارهایی می‌توانید بکنید و کدام سطر ذکر منبع باید روی هر نسخه بماند."
-updated: "2026-12-15"
+title: مجوز CuroSee برای کلاس درس
+description: 'برای معلمان و کارکنان مدرسه‌ها: با مطالب کلاسی CuroSee چه کارهایی می‌توانید بکنید و کدام سطر ذکر منبع باید روی هر نسخه بماند.'
+updated: 2026-12-15
 sourceLocale: fr
 translation:
   status: machine
-  sourceHash: "d281d66bda4b4b73"
+  sourceHash: d281d66bda4b4b73
 draft: false
 ---
 

@@ -1,9 +1,9 @@
 ---
 translationKey: kids-bypassing-screen-limits
-title: "Como as crianças driblam os limites de tempo de tela, e o que fazer"
-description: "Seu filho driblou o limite de tela? Feche a brecha esta noite, em dois minutos, e depois pergunte aonde ele queria chegar. A resposta pode ajustar a regra."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Como as crianças driblam os limites de tempo de tela, e o que fazer
+description: Seu filho driblou o limite de tela? Feche a brecha esta noite, em dois minutos, e depois pergunte aonde ele queria chegar. A resposta pode ajustar a regra.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

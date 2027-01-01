@@ -1,13 +1,13 @@
 ---
 translationKey: parental-controls-android-and-iphone
-title: "الرقابة الأبوية: هاتفكم Android وهاتف طفلكم iPhone أو العكس"
-description: "لا يستطيع Family Link الإشراف على iPhone، لكن يمكن إدارة iPhone طفلكم مع ذلك. اختاروا الأدوات حسب هاتف طفلكم، ثم ابحثوا عمّن يستطيع إعدادها."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'الرقابة الأبوية: هاتفكم Android وهاتف طفلكم iPhone أو العكس'
+description: لا يستطيع Family Link الإشراف على iPhone، لكن يمكن إدارة iPhone طفلكم مع ذلك. اختاروا الأدوات حسب هاتف طفلكم، ثم ابحثوا عمّن يستطيع إعدادها.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "هاتفكم Android وطفلكم iPhone: رقابة أبوية تعمل فعلًا"
+  title: 'هاتفكم Android وطفلكم iPhone: رقابة أبوية تعمل فعلًا'
 sourceLocale: en
 translation:
   status: machine

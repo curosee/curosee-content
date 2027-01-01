@@ -8,20 +8,33 @@ steps:
   - Put the lines together and sing it all the way through.
   - Add claps or stomps and perform it at the next family gathering.
 offlineNudge: Your family has its own soundtrack. Sing it instead of streaming one.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 15
 durationMax: 30
 setting: both
-season: [any]
-occasions: [car, weekend]
+season:
+  - any
+occasions:
+  - car
+  - weekend
 energy: moderate
-who: [family]
+who:
+  - family
 prep: none
 supervision: nearby
-skills: [music, creativity, language]
+skills:
+  - music
+  - creativity
+  - language
 materials: []
 glyph: music
-pairsWith: [video, social]
+pairsWith:
+  - video
+  - social
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

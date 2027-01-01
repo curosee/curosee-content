@@ -1,9 +1,9 @@
 ---
 translationKey: teen-stays-in-room
-title: "My teen stays in their room all day: when should I worry?"
-description: "A closed door on its own isn't a warning sign. Watch for change in sleep, eating, school, friends and mood that lasts two weeks or more."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'My teen stays in their room all day: when should I worry?'
+description: A closed door on its own isn't a warning sign. Watch for change in sleep, eating, school, friends and mood that lasts two weeks or more.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

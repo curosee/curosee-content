@@ -9,20 +9,36 @@ steps:
   - Comam, começando pelo nariz.
 offlineNudge: Hora do lanche à mesa, não em frente a uma tela.
 safetyNote: Para menores de cinco anos, corte uvas, tomates-cereja e alimentos redondos parecidos em quatro, no sentido do comprimento; verifique alergias.
-ageBands: ['3-5', '6-8']
+ageBands:
+  - 3-5
+  - 6-8
 durationMin: 15
 durationMax: 20
 setting: indoor
-season: [any]
-occasions: [dinner, after-school]
+season:
+  - any
+occasions:
+  - dinner
+  - after-school
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: light
 supervision: active
-skills: [cooking, creativity, fine-motor]
-materials: [fruit, vegetables, plates]
-hazards: [food-allergy]
+skills:
+  - cooking
+  - creativity
+  - fine-motor
+materials:
+  - fruit
+  - vegetables
+  - plates
+hazards:
+  - food-allergy
 glyph: bowl
 sourceLocale: en
-translation: { status: machine, sourceHash: b93992a3579e05b2 }
+translation:
+  status: machine
+  sourceHash: b93992a3579e05b2
 ---

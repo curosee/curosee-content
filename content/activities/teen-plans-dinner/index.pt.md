@@ -9,21 +9,41 @@ steps:
   - Cada um faz um elogio e dá uma ideia para a próxima vez.
 offlineNudge: Planeje o cardápio com cadernos de receitas da família ou de memória, não com vídeos.
 safetyNote: Revise antes a segurança com facas e fogão e fique por perto; verifique alergias alimentares.
-ageBands: ['13-17']
+ageBands:
+  - 13-17
 durationMin: 60
 durationMax: 120
 setting: indoor
-season: [any]
-occasions: [dinner, weekend]
+season:
+  - any
+occasions:
+  - dinner
+  - weekend
 energy: moderate
-who: [family]
+who:
+  - family
 prep: some
 supervision: active
-skills: [cooking, life-skills, numeracy]
-materials: [ingredients, cooking-pot, kitchen-knife, paper, pencils]
-hazards: [heat, sharp, food-allergy]
+skills:
+  - cooking
+  - life-skills
+  - numeracy
+materials:
+  - ingredients
+  - cooking-pot
+  - kitchen-knife
+  - paper
+  - pencils
+hazards:
+  - heat
+  - sharp
+  - food-allergy
 glyph: dinner
-pairsWith: [social, video]
+pairsWith:
+  - social
+  - video
 sourceLocale: en
-translation: { status: machine, sourceHash: 571972d392fcf630 }
+translation:
+  status: machine
+  sourceHash: 571972d392fcf630
 ---

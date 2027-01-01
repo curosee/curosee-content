@@ -1,9 +1,9 @@
 ---
 translationKey: child-cyberbullied-what-to-do
-title: "Cyberbullying and online risks: how to keep your child safe"
-description: "Is your child bullied or threatened online? Stay calm, keep proof but never copy a sexual image, and get help. What to do in the first 24 hours."
-date: "2023-12-18"
-updated: "2026-12-11"
+title: 'Cyberbullying and online risks: how to keep your child safe'
+description: Is your child bullied or threatened online? Stay calm, keep proof but never copy a sexual image, and get help. What to do in the first 24 hours.
+date: 2023-12-18
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants/phone-charging-on-laptop.webp
@@ -11,11 +11,11 @@ imageAlt: A smartphone full of apps lies charging on a laptop keyboard.
 imageCredit: Szabo Viktor / Unsplash
 faq:
   - q: Should I contact the other child's parents?
-    a: "Sometimes it helps, but it can also make things worse. If the children are at the same school, it is usually safer to go to the school first, with your saved evidence (never a sexual image). If you know the other family well and feel calm, a short, factual message can work. Describe what happened, avoid blaming, and ask for help to make it stop. Do not contact them if a sexual image is involved, or if either child could be hurt at home: ask a child-protection service first."
+    a: 'Sometimes it helps, but it can also make things worse. If the children are at the same school, it is usually safer to go to the school first, with your saved evidence (never a sexual image). If you know the other family well and feel calm, a short, factual message can work. Describe what happened, avoid blaming, and ask for help to make it stop. Do not contact them if a sexual image is involved, or if either child could be hurt at home: ask a child-protection service first.'
   - q: Should my child delete their account?
-    a: "Not straight away. Deleting an account can also delete the evidence you may need. First save the evidence, but never copy a sexual image: note the usernames, dates and threats instead. Then block and report the people involved, and tighten privacy settings. Later, your child may choose to take a break from the app or close the account. Let them help decide, so it does not feel like a punishment."
+    a: 'Not straight away. Deleting an account can also delete the evidence you may need. First save the evidence, but never copy a sexual image: note the usernames, dates and threats instead. Then block and report the people involved, and tighten privacy settings. Later, your child may choose to take a break from the app or close the account. Let them help decide, so it does not feel like a punishment.'
   - q: When should I report to the police?
-    a: "Report to the police if there are threats of violence, if someone shares or asks for sexual images of a child, if someone demands money or more images, or if an adult is trying to meet your child. Do not delete anything, do not copy a sexual image, and do not pay or reply. If the police could put your child in danger, start with a child-protection service, a doctor or a helpline. For other bullying, start with the app's reporting tools and the school."
+    a: Report to the police if there are threats of violence, if someone shares or asks for sexual images of a child, if someone demands money or more images, or if an adult is trying to meet your child. Do not delete anything, do not copy a sexual image, and do not pay or reply. If the police could put your child in danger, start with a child-protection service, a doctor or a helpline. For other bullying, start with the app's reporting tools and the school.
 sourceLocale: en
 translation:
   status: source

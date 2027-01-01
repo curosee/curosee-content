@@ -9,20 +9,36 @@ steps:
   - اشكروه على المساعدة واستخدموا خضاره في الوجبة.
 offlineNudge: وقت الطبخ يصير وقتًا معًا عندما تكون للأيدي الصغيرة مهمة.
 safetyNote: بضعة سنتيمترات من الماء، ابقوا على مسافة ذراع، وانتبهوا ألا يقضم قطعًا نيئة، وأبعدوا السكاكين والقدور الساخنة.
-ageBands: ['0-2', '3-5']
+ageBands:
+  - 0-2
+  - 3-5
 durationMin: 10
 durationMax: 15
 setting: indoor
-season: [any]
-occasions: [dinner]
+season:
+  - any
+occasions:
+  - dinner
 energy: calm
-who: [pair]
+who:
+  - pair
 prep: light
 supervision: active
-skills: [cooking, sensory, life-skills]
-materials: [large-vegetables, washing-up-bowl, water, towels]
-hazards: [water, food-allergy]
+skills:
+  - cooking
+  - sensory
+  - life-skills
+materials:
+  - large-vegetables
+  - washing-up-bowl
+  - water
+  - towels
+hazards:
+  - water
+  - food-allergy
 glyph: cooking
 sourceLocale: en
-translation: { status: machine, sourceHash: 60a8958821e1f4a7 }
+translation:
+  status: machine
+  sourceHash: 60a8958821e1f4a7
 ---

@@ -9,20 +9,33 @@ steps:
   - El primero en ser encontrado cuenta la próxima vez.
 offlineNudge: Los escondites de tu casa son más emocionantes que cualquier nivel de un juego.
 safetyNote: Nada de esconderse en armarios que se cierren con llave, electrodomésticos, coches o cerca del agua.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 15
 durationMax: 30
 setting: both
-season: [any]
-occasions: [rainy-day, weekend]
+season:
+  - any
+occasions:
+  - rainy-day
+  - weekend
 energy: active
-who: [family, group]
+who:
+  - family
+  - group
 prep: none
 supervision: nearby
-skills: [gross-motor, problem-solving]
+skills:
+  - gross-motor
+  - problem-solving
 materials: []
 glyph: hide
-pairsWith: [gaming]
+pairsWith:
+  - gaming
 sourceLocale: en
-translation: { status: machine, sourceHash: 8ec78e95f9f1d62e }
+translation:
+  status: machine
+  sourceHash: 8ec78e95f9f1d62e
 ---

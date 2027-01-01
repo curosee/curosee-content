@@ -1,13 +1,13 @@
 ---
 translationKey: parental-controls-android-and-iphone
-title: "Control parental cuando tú tienes Android y tu hijo un iPhone (o al revés)"
-description: "Family Link no puede supervisar un iPhone, pero el iPhone de tu hijo sí se puede gestionar. Elige los controles según su teléfono y busca quién los configura."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Control parental cuando tú tienes Android y tu hijo un iPhone (o al revés)
+description: Family Link no puede supervisar un iPhone, pero el iPhone de tu hijo sí se puede gestionar. Elige los controles según su teléfono y busca quién los configura.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Control parental de un iPhone desde Android: lo que funciona"
+  title: 'Control parental de un iPhone desde Android: lo que funciona'
 sourceLocale: en
 translation:
   status: machine

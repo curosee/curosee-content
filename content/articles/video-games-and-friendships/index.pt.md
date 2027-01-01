@@ -1,9 +1,9 @@
 ---
 translationKey: video-games-and-friendships
-title: "Videogames atrapalham as amizades? Como jogar bem juntos"
-description: "Para muitas crianças, jogar é vida social: jogar e conversar com amigos. Como manter o clima amigável e seguro e equilibrar com tempo juntos longe das telas."
-date: "2024-02-12"
-updated: "2026-12-11"
+title: Videogames atrapalham as amizades? Como jogar bem juntos
+description: 'Para muitas crianças, jogar é vida social: jogar e conversar com amigos. Como manter o clima amigável e seguro e equilibrar com tempo juntos longe das telas.'
+date: 2024-02-12
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation/cover.webp
@@ -11,11 +11,11 @@ imageAlt: Uma pessoa jovem segura um tablet e joga um jogo de corrida de carros 
 imageCredit: Onur Binay / Unsplash
 faq:
   - q: Meu filho só joga online. Ele tem amigos de verdade?
-    a: "É bem possível. Jogar junto online pode ser uma amizade de verdade, principalmente se ele joga com as mesmas pessoas, conversa com elas e fala delas. Pergunte sobre elas com interesse. Se ele só joga com desconhecidos, parece solitário ou não vê mais ninguém pessoalmente, ajude-o a criar um laço fora das telas, como convidar um colega de classe para vir em casa ou entrar num clube."
+    a: É bem possível. Jogar junto online pode ser uma amizade de verdade, principalmente se ele joga com as mesmas pessoas, conversa com elas e fala delas. Pergunte sobre elas com interesse. Se ele só joga com desconhecidos, parece solitário ou não vê mais ninguém pessoalmente, ajude-o a criar um laço fora das telas, como convidar um colega de classe para vir em casa ou entrar num clube.
   - q: Com que idade dá para jogar jogos cooperativos?
-    a: "Jogos cooperativos, em que os jogadores trabalham juntos em vez de uns contra os outros, servem para muitas idades. Muitos jogos de tabuleiro cooperativos simples são feitos para crianças pequenas, e a caixa indica a idade. Nos videogames, confira a classificação indicativa, como o PEGI na Europa, e jogue você mesmo primeiro. Jogar em cooperação na mesma sala é um jeito fácil de começar."
+    a: Jogos cooperativos, em que os jogadores trabalham juntos em vez de uns contra os outros, servem para muitas idades. Muitos jogos de tabuleiro cooperativos simples são feitos para crianças pequenas, e a caixa indica a idade. Nos videogames, confira a classificação indicativa, como o PEGI na Europa, e jogue você mesmo primeiro. Jogar em cooperação na mesma sala é um jeito fácil de começar.
   - q: O que meu filho deve fazer se desconhecidos falarem com ele no chat de voz?
-    a: "Para os menores, deixe o chat só para amigos, ou desligue. Com os maiores, combinem regras: nunca compartilhar dados pessoais, nunca passar para um aplicativo privado com alguém que não conhece e contar a você se algo parecer errado. Pratiquem juntos silenciar, bloquear e denunciar. Prometa que contar não significará perder o jogo, para que ele continue conversando com você."
+    a: 'Para os menores, deixe o chat só para amigos, ou desligue. Com os maiores, combinem regras: nunca compartilhar dados pessoais, nunca passar para um aplicativo privado com alguém que não conhece e contar a você se algo parecer errado. Pratiquem juntos silenciar, bloquear e denunciar. Prometa que contar não significará perder o jogo, para que ele continue conversando com você.'
 sourceLocale: en
 translation:
   status: machine

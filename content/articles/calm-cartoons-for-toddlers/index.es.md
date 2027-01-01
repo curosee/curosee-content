@@ -1,9 +1,9 @@
 ---
 translationKey: calm-cartoons-for-toddlers
-title: "Dibujos tranquilos para niños pequeños: la prueba del minuto"
-description: "¿Buscas dibujos tranquilos para tu hijo pequeño? Cuenta los cortes, escucha si habla una sola voz, busca lo imposible y luego observa a tu hijo diez minutos."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Dibujos tranquilos para niños pequeños: la prueba del minuto'
+description: ¿Buscas dibujos tranquilos para tu hijo pequeño? Cuenta los cortes, escucha si habla una sola voz, busca lo imposible y luego observa a tu hijo diez minutos.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

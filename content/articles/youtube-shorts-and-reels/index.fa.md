@@ -1,9 +1,9 @@
 ---
 translationKey: youtube-shorts-and-reels
-title: "آیا YouTube Shorts و Reels برای بچه‌ها بد است؟"
-description: "ویدیوی بلند تمام می‌شود؛ فید Shorts یا Reels هرگز. اسکرول کردن زیادی که دست کشیدن از آن سخت است با توجه ضعیف‌تر همراه است. پایانی بگذارید که فرزندتان ببیند."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: آیا YouTube Shorts و Reels برای بچه‌ها بد است؟
+description: ویدیوی بلند تمام می‌شود؛ فید Shorts یا Reels هرگز. اسکرول کردن زیادی که دست کشیدن از آن سخت است با توجه ضعیف‌تر همراه است. پایانی بگذارید که فرزندتان ببیند.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

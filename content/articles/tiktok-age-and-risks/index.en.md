@@ -1,9 +1,9 @@
 ---
 translationKey: tiktok-age-and-risks
-title: "TikTok: what age, and is it bad for teens?"
+title: 'TikTok: what age, and is it bad for teens?'
 description: TikTok's minimum age is 13. We'd worry less about minutes than about what the feed learns to show your teen. Look at it together once a week.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

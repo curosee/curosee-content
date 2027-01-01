@@ -9,20 +9,39 @@ steps:
   - قدّموه مع الخبز ودعوا كل واحد يقترح اسمًا للحساء.
 offlineNudge: خطة الأمسيات الباردة، قدر واحد ومساعدون كثيرون ولا شاشات في المطبخ.
 safetyNote: الكبار يتولون الموقد والقدر الساخن والتقديم؛ والأطفال لا يقطّعون إلا تحت الإشراف.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 40
 durationMax: 60
 setting: indoor
-season: [autumn, winter]
-occasions: [dinner]
+season:
+  - autumn
+  - winter
+occasions:
+  - dinner
 energy: calm
-who: [family]
+who:
+  - family
 prep: some
 supervision: active
-skills: [cooking, life-skills, cooperation]
-materials: [vegetables, lentils, cooking-pot, kitchen-knife]
-hazards: [heat, sharp, food-allergy]
+skills:
+  - cooking
+  - life-skills
+  - cooperation
+materials:
+  - vegetables
+  - lentils
+  - cooking-pot
+  - kitchen-knife
+hazards:
+  - heat
+  - sharp
+  - food-allergy
 glyph: bowl
 sourceLocale: en
-translation: { status: machine, sourceHash: 3ca44ecf735fad19 }
+translation:
+  status: machine
+  sourceHash: 3ca44ecf735fad19
 ---

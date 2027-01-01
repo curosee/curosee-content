@@ -2,8 +2,8 @@
 translationKey: set-up-childs-new-phone
 title: "Setting up your child's new phone: a first-day checklist"
 description: "Set up your child's phone in two half-hours: a child account, approved downloads and a quiet night before you wrap it, then location and contacts together."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

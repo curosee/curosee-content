@@ -1,13 +1,13 @@
 ---
 translationKey: roblox-ban-arab-countries
-title: "مسدود شدن Roblox در مصر و کشورهای عربی: به بچه‌ها چه بگوییم؟"
-description: "Roblox در مصر و چند کشور عربی برای محافظت از کودکان مسدود شد. جدول تصمیم هر کشور با تاریخ و منبع، چطور آن را توضیح دهید و برای دوستانش جای دیگری پیدا کنید."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'مسدود شدن Roblox در مصر و کشورهای عربی: به بچه‌ها چه بگوییم؟'
+description: Roblox در مصر و چند کشور عربی برای محافظت از کودکان مسدود شد. جدول تصمیم هر کشور با تاریخ و منبع، چطور آن را توضیح دهید و برای دوستانش جای دیگری پیدا کنید.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Roblox در مصر: چرا مسدود شد و به بچه‌ها چه بگوییم؟"
+  title: 'Roblox در مصر: چرا مسدود شد و به بچه‌ها چه بگوییم؟'
 sourceLocale: ar
 translation:
   status: machine

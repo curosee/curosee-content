@@ -2,8 +2,8 @@
 translationKey: right-age-first-phone
 title: ¿A qué edad el primer móvil y las redes sociales?
 description: No hay una edad única para el primer móvil. Lo que proponen la AAP y los expertos franceses, lo que dice la ley y cómo saber si tu hijo está preparado.
-date: "2024-01-26"
-updated: "2026-12-11"
+date: 2024-01-26
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/la-france-veut-reguler-le-temps-decran-des-enfants/cover.webp

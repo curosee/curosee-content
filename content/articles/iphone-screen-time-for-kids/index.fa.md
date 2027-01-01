@@ -1,9 +1,9 @@
 ---
 translationKey: iphone-screen-time-for-kids
-title: "وقتی محدودیت‌های Screen Time آیفون بچه‌ها کار نمی‌کند"
-description: "محدودیت Screen Time فرزندتان هیچ‌وقت فعال نشد؟ اول دستگاه‌های خانواده را ببینید: یک آیپد یا گوشی قدیمی که به‌روز نیست ممکن است از محدودیت در برود. راه‌حل‌ها."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: وقتی محدودیت‌های Screen Time آیفون بچه‌ها کار نمی‌کند
+description: 'محدودیت Screen Time فرزندتان هیچ‌وقت فعال نشد؟ اول دستگاه‌های خانواده را ببینید: یک آیپد یا گوشی قدیمی که به‌روز نیست ممکن است از محدودیت در برود. راه‌حل‌ها.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

@@ -1,9 +1,9 @@
 ---
 translationKey: block-adult-sites-home-router
-title: "Bloquer les sites pour adultes sur votre box internet"
-description: "Activez ce soir un filtre familial sur votre box pour tout le wifi. Réglez aussi les téléphones, et dites à votre enfant qu'il peut toujours vous parler."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Bloquer les sites pour adultes sur votre box internet
+description: Activez ce soir un filtre familial sur votre box pour tout le wifi. Réglez aussi les téléphones, et dites à votre enfant qu'il peut toujours vous parler.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

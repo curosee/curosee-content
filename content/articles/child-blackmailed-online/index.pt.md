@@ -1,9 +1,9 @@
 ---
 translationKey: child-blackmailed-online
-title: "Meu filho está sendo chantageado na internet: o que fazer agora"
+title: 'Meu filho está sendo chantageado na internet: o que fazer agora'
 description: Alguém ameaça divulgar uma foto do seu filho se ele não pagar ou não mandar mais. Fique com ele, pare de pagar, guarde a conversa e nunca copie a imagem.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

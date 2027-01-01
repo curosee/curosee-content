@@ -2,8 +2,8 @@
 translationKey: teen-phone-time
 title: "Ado de 14 ans : quel temps d'écran est normal ?"
 description: "À 14 ans, plusieurs heures par jour, c'est courant : le total dit peu. Demandez à votre ado si ça lui convient, et regardez sommeil, école, amis, humeur."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

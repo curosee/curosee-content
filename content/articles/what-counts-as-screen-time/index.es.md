@@ -1,9 +1,9 @@
 ---
 translationKey: what-counts-as-screen-time
-title: "¿Qué cuenta como tiempo de pantalla? Tele, deberes, llamadas"
+title: ¿Qué cuenta como tiempo de pantalla? Tele, deberes, llamadas
 description: La tele cuenta como tiempo de pantalla, como las películas, los vídeos y casi todos los juegos. Los deberes y llamar a la abuela, no. Doce casos en una tabla.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

@@ -1,11 +1,11 @@
 ---
 translationKey: uk-under-16-social-media-ban
-title: "A proibição de redes sociais para menores de 16 anos no Reino Unido: quando começaria e o que os pais podem fazer"
-description: "Não é lei em 11/12/2026. Se aprovada, grandes aplicativos de feed terão de barrar menores de 16 anos a partir de 26/5/2027. O dever é deles, não das famílias."
+title: 'A proibição de redes sociais para menores de 16 anos no Reino Unido: quando começaria e o que os pais podem fazer'
+description: Não é lei em 11/12/2026. Se aprovada, grandes aplicativos de feed terão de barrar menores de 16 anos a partir de 26/5/2027. O dever é deles, não das famílias.
 seo:
-  title: "Reino Unido e redes sociais para menores de 16: quando começa?"
-date: "2026-12-11"
-updated: "2026-12-11"
+  title: 'Reino Unido e redes sociais para menores de 16: quando começa?'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

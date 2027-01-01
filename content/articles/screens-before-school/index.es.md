@@ -1,13 +1,13 @@
 ---
 translationKey: screens-before-school
-title: "Pantallas antes del colegio: por qué sale mal y qué hacer"
-description: "Las mañanas de colegio, la pantalla más fácil de apagar es la que nunca se encendió. Seis pasos que empiezan la noche anterior, con frases para decir."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Pantallas antes del colegio: por qué sale mal y qué hacer'
+description: Las mañanas de colegio, la pantalla más fácil de apagar es la que nunca se encendió. Seis pasos que empiezan la noche anterior, con frases para decir.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Pantallas por la mañana antes del colegio: qué hacer"
+  title: 'Pantallas por la mañana antes del colegio: qué hacer'
 sourceLocale: en
 translation:
   status: machine

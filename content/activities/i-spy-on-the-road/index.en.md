@@ -8,20 +8,33 @@ steps:
   - Little ones can use colours; older children can use first letters.
   - The person who guesses right picks the next thing.
 offlineNudge: The window is the best show on the road. Keep the tablet in the bag.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 10
 durationMax: 30
 setting: both
-season: [any]
-occasions: [car, waiting]
+season:
+  - any
+occasions:
+  - car
+  - waiting
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: none
 supervision: nearby
-skills: [observation, language]
+skills:
+  - observation
+  - language
 materials: []
 glyph: car
-pairsWith: [video, gaming]
+pairsWith:
+  - video
+  - gaming
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

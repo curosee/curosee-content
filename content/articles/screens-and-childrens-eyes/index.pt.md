@@ -1,16 +1,16 @@
 ---
 translationKey: screens-and-childrens-eyes
-title: "As telas fazem mal aos olhos do meu filho?"
-description: "O que a pesquisa diz sobre telas e os olhos das crianças: miopia, olhos cansados e luz azul, e por que o tempo ao ar livre é a primeira coisa a acrescentar."
-date: "2023-12-26"
-updated: "2026-12-11"
+title: As telas fazem mal aos olhos do meu filho?
+description: 'O que a pesquisa diz sobre telas e os olhos das crianças: miopia, olhos cansados e luz azul, e por que o tempo ao ar livre é a primeira coisa a acrescentar.'
+date: 2023-12-26
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents/young-people-bedroom-breaks.webp
 imageAlt: Num quarto, jovens fazem pausas de maneiras diferentes. Um está diante de um notebook, um pedala numa bicicleta ergométrica, um olha pela janela e um lê na cama.
 imageCredit: Ramiro Pianarosa / Unsplash
 seo:
-  title: "As telas fazem mal aos olhos das crianças? O que diz a pesquisa"
+  title: As telas fazem mal aos olhos das crianças? O que diz a pesquisa
 sourceLocale: en
 translation:
   status: machine

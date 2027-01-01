@@ -1,14 +1,14 @@
 ---
 translationKey: legal-notice
-title: "اطلاعات حقوقی"
-description: "ناشر و میزبان CuroSee چه کسانی هستند، چطور با ما تماس بگیرید، مالک محتوا کیست و چطور محتوای غیرقانونی یا آسیب‌زا را در سایت گزارش کنید."
-updated: "2026-12-10"
+title: اطلاعات حقوقی
+description: ناشر و میزبان CuroSee چه کسانی هستند، چطور با ما تماس بگیرید، مالک محتوا کیست و چطور محتوای غیرقانونی یا آسیب‌زا را در سایت گزارش کنید.
+updated: 2026-12-10
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "9f7222a6a632320c"
+  sourceHash: 9f7222a6a632320c
 draft: true
-draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)"
+draftReason: legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)
 ---
 
 ## ناشر

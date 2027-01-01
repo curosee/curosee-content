@@ -1,9 +1,9 @@
 ---
 translationKey: ten-days-without-screens
-title: "Ten days without screens: backing your child, and joining in"
-description: "For the ten-day screen-free challenge, set it up in our tool, plan the empty hours before day one, and count the days your child held, not the slips."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Ten days without screens: backing your child, and joining in'
+description: For the ten-day screen-free challenge, set it up in our tool, plan the empty hours before day one, and count the days your child held, not the slips.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

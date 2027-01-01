@@ -1,9 +1,9 @@
 ---
 translationKey: travel-without-screens
-title: "Actividades de viaje para niños pequeños, sin pantallas"
-description: "Prepara la bolsa de viaje como una línea de tiempo: una cosa blanda y nueva para cada tramo, de una en una. Si la pantalla llega a salir, que sea la última."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Actividades de viaje para niños pequeños, sin pantallas
+description: 'Prepara la bolsa de viaje como una línea de tiempo: una cosa blanda y nueva para cada tramo, de una en una. Si la pantalla llega a salir, que sea la última.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

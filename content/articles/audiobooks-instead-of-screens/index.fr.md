@@ -1,9 +1,9 @@
 ---
 translationKey: audiobooks-instead-of-screens
-title: "Livres audio, podcasts, conteuses : à la place des écrans ?"
-description: "Un livre audio ne compte pas comme temps d'écran. Bon choix si l'appareil ne lit que des histoires, s'arrête seul et passe par un haut-parleur, pas trop fort."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Livres audio, podcasts, conteuses : à la place des écrans ?'
+description: Un livre audio ne compte pas comme temps d'écran. Bon choix si l'appareil ne lit que des histoires, s'arrête seul et passe par un haut-parleur, pas trop fort.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

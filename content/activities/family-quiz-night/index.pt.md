@@ -8,20 +8,36 @@ steps:
   - Revezem-se como apresentador e marquem os pontos em uma folha.
   - Quem vencer escolhe a sobremesa ou a próxima atividade da família.
 offlineNudge: Nada de pesquisar. As respostas estão na cabeça de vocês.
-ageBands: ['9-12', '13-17']
+ageBands:
+  - 9-12
+  - 13-17
 durationMin: 30
 durationMax: 45
 setting: indoor
-season: [any]
-occasions: [dinner, weekend]
+season:
+  - any
+occasions:
+  - dinner
+  - weekend
 energy: moderate
-who: [family, group]
+who:
+  - family
+  - group
 prep: light
 supervision: nearby
-skills: [memory, conversation, literacy]
-materials: [paper, pencils]
+skills:
+  - memory
+  - conversation
+  - literacy
+materials:
+  - paper
+  - pencils
 glyph: question
-pairsWith: [gaming, browsing]
+pairsWith:
+  - gaming
+  - browsing
 sourceLocale: en
-translation: { status: machine, sourceHash: 10e96b370c686f8c }
+translation:
+  status: machine
+  sourceHash: 10e96b370c686f8c
 ---

@@ -2,12 +2,12 @@
 translationKey: legal-notice
 title: Legal notice
 description: Who publishes and hosts CuroSee, how to contact us, who owns the content, and how to report something on the site that is illegal or harmful.
-updated: "2026-12-10"
+updated: 2026-12-10
 sourceLocale: en
 translation:
   status: source
 draft: true
-draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)"
+draftReason: legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)
 ---
 
 ## Publisher

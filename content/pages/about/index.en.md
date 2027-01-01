@@ -2,7 +2,7 @@
 translationKey: about
 title: About CuroSee
 description: CuroSee helps families find a calmer balance with screens, with free courses, tools, articles and printables in six languages. Here is how we work.
-updated: "2026-12-11"
+updated: 2026-12-11
 sourceLocale: en
 translation:
   status: source

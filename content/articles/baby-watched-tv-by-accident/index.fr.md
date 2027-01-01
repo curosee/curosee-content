@@ -1,9 +1,9 @@
 ---
 translationKey: baby-watched-tv-by-accident
 title: "Mon bébé a vu la télé par hasard : faut-il s'inquiéter ?"
-description: "Votre bébé a vu la télé un après-midi ? Les études qui trouvent des liens parlent d'heures, un jour ordinaire. Éteignez sans culpabiliser, regardez la semaine."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: Votre bébé a vu la télé un après-midi ? Les études qui trouvent des liens parlent d'heures, un jour ordinaire. Éteignez sans culpabiliser, regardez la semaine.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

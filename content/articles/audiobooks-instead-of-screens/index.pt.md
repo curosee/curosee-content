@@ -1,9 +1,9 @@
 ---
 translationKey: audiobooks-instead-of-screens
-title: "Audiolivros, podcasts, caixinhas de histórias: uma boa troca pelas telas?"
-description: "Audiolivros não contam como tempo de tela. São uma boa troca quando o player só toca histórias, para sozinho e usa uma caixa de som em volume moderado."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Audiolivros, podcasts, caixinhas de histórias: uma boa troca pelas telas?'
+description: Audiolivros não contam como tempo de tela. São uma boa troca quando o player só toca histórias, para sozinho e usa uma caixa de som em volume moderado.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

@@ -1,9 +1,9 @@
 ---
 translationKey: social-media-and-teen-friendships
-title: "Redes sociales y amistades adolescentes: beneficios, riesgos y equilibrio"
-description: "Las redes sociales ayudan a muchos adolescentes a seguir cerca de sus amigos, pero también pueden traer comparación y exclusión. Depende de quién, qué y cuándo."
-date: "2024-02-06"
-updated: "2026-12-11"
+title: 'Redes sociales y amistades adolescentes: beneficios, riesgos y equilibrio'
+description: Las redes sociales ayudan a muchos adolescentes a seguir cerca de sus amigos, pero también pueden traer comparación y exclusión. Depende de quién, qué y cuándo.
+date: 2024-02-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents/cover.webp
@@ -11,13 +11,13 @@ imageAlt: Un adolescente sostiene un teléfono que muestra iconos de apps, con u
 imageCredit: Arpad Czapp / Unsplash
 faq:
   - q: ¿Los amigos en línea son amigos de verdad?
-    a: "Pueden serlo. Muchos adolescentes tienen amigos a los que conocen sobre todo en línea, por juegos, aficiones o comunidades, y esas amistades pueden ser un apoyo. Pregunta por ellos como lo harías por cualquier amigo. Acuerden unas normas básicas de seguridad: nada de datos personales ni fotos para personas que no conocen en persona, y un primer encuentro solo si tú lo sabes, en un lugar público y contigo o con otro adulto de confianza presente. Un amigo que pide secretos, fotos íntimas o dinero es motivo para pedir ayuda."
+    a: 'Pueden serlo. Muchos adolescentes tienen amigos a los que conocen sobre todo en línea, por juegos, aficiones o comunidades, y esas amistades pueden ser un apoyo. Pregunta por ellos como lo harías por cualquier amigo. Acuerden unas normas básicas de seguridad: nada de datos personales ni fotos para personas que no conocen en persona, y un primer encuentro solo si tú lo sabes, en un lugar público y contigo o con otro adulto de confianza presente. Un amigo que pide secretos, fotos íntimas o dinero es motivo para pedir ayuda.'
   - q: Mi hijo adolescente es tímido. ¿Las redes sociales le hacen bien o mal?
-    a: "Pueden ser una forma suave de empezar. A algunos adolescentes tímidos les resulta más fácil iniciar una conversación por mensaje y luego se sienten más seguros en persona. Observa si el contacto en línea lleva a más conexión o la sustituye. Anima pequeños pasos fuera de línea, como invitar a un amigo a hacer algo que les guste a los dos."
+    a: Pueden ser una forma suave de empezar. A algunos adolescentes tímidos les resulta más fácil iniciar una conversación por mensaje y luego se sienten más seguros en persona. Observa si el contacto en línea lleva a más conexión o la sustituye. Anima pequeños pasos fuera de línea, como invitar a un amigo a hacer algo que les guste a los dos.
   - q: ¿Debo seguir a mi hijo adolescente en redes sociales?
-    a: "Depende de su edad y de la confianza. Para los adolescentes más jóvenes, la Asociación Estadounidense de Psicología (2023) aconseja la supervisión de un adulto, equilibrada con su necesidad de privacidad, y más libertad a medida que crecen. Pregúntale en lugar de hacerlo a escondidas, y acuerden qué significa seguirle, por ejemplo sin comentarios públicos ni capturas de pantalla."
+    a: Depende de su edad y de la confianza. Para los adolescentes más jóvenes, la Asociación Estadounidense de Psicología (2023) aconseja la supervisión de un adulto, equilibrada con su necesidad de privacidad, y más libertad a medida que crecen. Pregúntale en lugar de hacerlo a escondidas, y acuerden qué significa seguirle, por ejemplo sin comentarios públicos ni capturas de pantalla.
 seo:
-  title: "Redes sociales y amistades adolescentes: beneficios y riesgos"
+  title: 'Redes sociales y amistades adolescentes: beneficios y riesgos'
 sourceLocale: en
 translation:
   status: machine

@@ -1,9 +1,9 @@
 ---
 translationKey: my-parents-are-always-on-phones
-title: "My parents are always on their phones: what can I do?"
-description: "It isn't your fault, and it's fair to say how it feels. Pick the moment you miss your parents most and ask for it back, calmly, in words or in a note."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'My parents are always on their phones: what can I do?'
+description: It isn't your fault, and it's fair to say how it feels. Pick the moment you miss your parents most and ask for it back, calmly, in words or in a note.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

@@ -1,9 +1,9 @@
 ---
 translationKey: dopamine-and-screens
-title: "As telas inundam o cérebro de uma criança com dopamina?"
-description: "Os jogos liberam dopamina, e uma refeição de que se gosta também. O que as ideias de “inundação” e “detox” de dopamina entendem errado, e o que ajuda."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: As telas inundam o cérebro de uma criança com dopamina?
+description: Os jogos liberam dopamina, e uma refeição de que se gosta também. O que as ideias de “inundação” e “detox” de dopamina entendem errado, e o que ajuda.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

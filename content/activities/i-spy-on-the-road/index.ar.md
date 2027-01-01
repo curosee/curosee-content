@@ -8,20 +8,34 @@ steps:
   - الصغار يستخدمون الألوان، والأكبر سنًا يستخدمون الحرف الأول.
   - من يخمّن صحيحًا يختار الشيء التالي.
 offlineNudge: النافذة أجمل عرض على الطريق. الجهاز اللوحي يبقى في الحقيبة.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 10
 durationMax: 30
 setting: both
-season: [any]
-occasions: [car, waiting]
+season:
+  - any
+occasions:
+  - car
+  - waiting
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: none
 supervision: nearby
-skills: [observation, language]
+skills:
+  - observation
+  - language
 materials: []
 glyph: car
-pairsWith: [video, gaming]
+pairsWith:
+  - video
+  - gaming
 sourceLocale: en
-translation: { status: machine, sourceHash: 4959b55939a676d5 }
+translation:
+  status: machine
+  sourceHash: 4959b55939a676d5
 ---

@@ -1,14 +1,14 @@
 ---
 translationKey: cookie
-title: "کوکی‌ها و ذخیره‌سازی"
-description: "CuroSee از کوکی تبلیغاتی یا ردیابی استفاده نمی‌کند. کوکی‌ها و داده‌های ذخیره‌شدهٔ اندکی که سایت لازم دارد، کار هرکدام و راه پاک کردنشان را ببینید."
-updated: "2026-12-10"
+title: کوکی‌ها و ذخیره‌سازی
+description: CuroSee از کوکی تبلیغاتی یا ردیابی استفاده نمی‌کند. کوکی‌ها و داده‌های ذخیره‌شدهٔ اندکی که سایت لازم دارد، کار هرکدام و راه پاک کردنشان را ببینید.
+updated: 2026-12-10
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "87523cc9f03dc132"
+  sourceHash: 87523cc9f03dc132
 draft: true
-draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)"
+draftReason: legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)
 ---
 
 CuroSee از کوکی تبلیغاتی و کوکی ردیابی استفاده نمی‌کند. فقط چیزهایی را ذخیره می‌کنیم که سایت برای کار کردن لازم دارد، یا چیزهایی که خودتان می‌خواهید سایت به خاطر بسپارد. به همین دلیل پنجرهٔ تأیید کوکی نمی‌بینید.

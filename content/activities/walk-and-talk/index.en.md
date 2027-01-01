@@ -8,20 +8,31 @@ steps:
   - Ask open questions, such as "What was the best part of your week?".
   - Let them choose the route back and the next walk time.
 offlineNudge: Both phones stay in your pockets on silent. The walk is for you two.
-ageBands: ['9-12', '13-17']
+ageBands:
+  - 9-12
+  - 13-17
 durationMin: 20
 durationMax: 40
 setting: outdoor
-season: [any]
-occasions: [after-school, weekend]
+season:
+  - any
+occasions:
+  - after-school
+  - weekend
 energy: moderate
-who: [pair]
+who:
+  - pair
 prep: none
 supervision: nearby
-skills: [conversation, connection, movement]
+skills:
+  - conversation
+  - connection
+  - movement
 materials: []
 glyph: walk
-pairsWith: [social]
+pairsWith:
+  - social
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

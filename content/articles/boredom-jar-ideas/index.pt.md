@@ -1,9 +1,9 @@
 ---
 translationKey: boredom-jar-ideas
-title: "Ideias para o pote do tédio: cartões que seu filho pode começar sozinho"
-description: "O pote do tédio funciona quando cada cartão é algo que seu filho começa sozinho, agora, com o que há em casa. Imprima e separe os que precisam de você."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Ideias para o pote do tédio: cartões que seu filho pode começar sozinho'
+description: O pote do tédio funciona quando cada cartão é algo que seu filho começa sozinho, agora, com o que há em casa. Imprima e separe os que precisam de você.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

@@ -1,9 +1,9 @@
 ---
 translationKey: how-many-hours-of-video-games
-title: "Quantas horas de videogame por dia são adequadas?"
-description: "A OMS não fixa um número diário de horas a partir dos 5 anos. Alguns países e pediatras fixam, para telas em geral. Só a regra chinesa de 2021 falava de jogos."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Quantas horas de videogame por dia são adequadas?
+description: A OMS não fixa um número diário de horas a partir dos 5 anos. Alguns países e pediatras fixam, para telas em geral. Só a regra chinesa de 2021 falava de jogos.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

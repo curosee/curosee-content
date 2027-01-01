@@ -8,20 +8,34 @@ steps:
   - Move closer and further away to make the shadow grow and shrink.
   - Tell a short story with your shadow animals, then switch off for sleep.
 offlineNudge: A torch is the only light you need before sleep.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 15
 durationMax: 20
 setting: indoor
-season: [any]
-occasions: [bedtime, rainy-day]
+season:
+  - any
+occasions:
+  - bedtime
+  - rainy-day
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: none
 supervision: nearby
-skills: [imagination, fine-motor, science]
-materials: [torch]
+skills:
+  - imagination
+  - fine-motor
+  - science
+materials:
+  - torch
 glyph: theater
-pairsWith: [video]
+pairsWith:
+  - video
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

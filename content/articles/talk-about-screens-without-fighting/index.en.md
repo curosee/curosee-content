@@ -2,17 +2,17 @@
 translationKey: talk-about-screens-without-fighting
 title: How to talk about screens without fighting
 description: Start with curiosity, state the limit once and kindly, stay calm if it explodes and repair afterwards. With words you can use at any age.
-date: "2023-08-11"
-updated: "2026-12-11"
+date: 2023-08-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans/father-son-laughing-breakfast.webp
 imageAlt: A father and his young son laugh together at a breakfast table, with a laptop open beside them.
 faq:
   - q: My teen won't talk to me about screens. What can I do?
-    a: "Talk side by side rather than face to face: in the car, on a walk or while cooking. Ask about what they enjoy, not what they do wrong. Share something about your own phone habits first. Keep it short and come back to it another day. Some teens open up when the conversation does not feel like a test."
+    a: 'Talk side by side rather than face to face: in the car, on a walk or while cooking. Ask about what they enjoy, not what they do wrong. Share something about your own phone habits first. Keep it short and come back to it another day. Some teens open up when the conversation does not feel like a test.'
   - q: We end up yelling every time screens come up. Where do we start?
-    a: "Pick a calm moment, not the moment you want the device back. Say what you want to change: \"I don't like how we keep fighting about this. Can we make a plan together?\" Agree on one rule at a time and write it down. If you lose your temper, repair afterwards. Saying sorry shows your child how to do it too."
+    a: 'Pick a calm moment, not the moment you want the device back. Say what you want to change: "I don''t like how we keep fighting about this. Can we make a plan together?" Agree on one rule at a time and write it down. If you lose your temper, repair afterwards. Saying sorry shows your child how to do it too.'
   - q: Should I play my child's video games with them?
     a: If you can, yes, now and then. Playing together shows you what the game is like, why they enjoy it and who they play with. It also gives you something to talk about that is not a rule. Let your child be the expert and teach you. You do not need to be good at it.
 sourceLocale: en

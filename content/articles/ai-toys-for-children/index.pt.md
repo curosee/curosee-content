@@ -1,9 +1,9 @@
 ---
 translationKey: ai-toys-for-children
-title: "Brinquedos com IA: vale comprar um para seu filho?"
+title: 'Brinquedos com IA: vale comprar um para seu filho?'
 description: Este ano não compraríamos um brinquedo com IA para uma criança menor de dez anos. Cinco perguntas antes de pagar e o que fazer se ele já estiver embrulhado.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

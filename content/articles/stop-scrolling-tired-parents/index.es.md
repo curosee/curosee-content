@@ -1,9 +1,9 @@
 ---
 translationKey: stop-scrolling-tired-parents
-title: "Cómo dejar de hacer scroll (para padres cansados)"
-description: "El scroll de la noche suele ser la única hora en que nadie te necesita. Quédate con esa hora, elige a mediodía qué la llena y ponle un final que puedas ver."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Cómo dejar de hacer scroll (para padres cansados)
+description: El scroll de la noche suele ser la única hora en que nadie te necesita. Quédate con esa hora, elige a mediodía qué la llena y ponle un final que puedas ver.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

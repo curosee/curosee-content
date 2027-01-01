@@ -1,9 +1,9 @@
 ---
 translationKey: family-screen-rules
-title: "قواعد شاشات تدوم: الخطة الإعلامية العائلية"
+title: 'قواعد شاشات تدوم: الخطة الإعلامية العائلية'
 description: اكتبوا قواعد الشاشات معًا كأسرة. خمسة قرارات، واجتماع من 20 دقيقة، وخطة للتعامل مع الهفوات، ونموذج اتفاق عائلي فارغ للطباعة.
-date: "2024-01-24"
-updated: "2026-12-11"
+date: 2024-01-24
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 faq:

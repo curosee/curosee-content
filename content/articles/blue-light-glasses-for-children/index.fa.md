@@ -2,8 +2,8 @@
 translationKey: blue-light-glasses-for-children
 title: آیا عینک ضد نور آبی به کودکان کمک می‌کند؟
 description: احتمالاً نه. آزمایش‌های اصلی فیلترهای نور آبی روی بزرگسالان انجام شده و نتیجهٔ چندانی نداشته‌اند. پیشنهاد عینک‌فروش بر چه پایه‌ای است و پولتان را خرج چه کنید.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

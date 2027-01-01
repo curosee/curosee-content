@@ -8,20 +8,34 @@ steps:
   - Añadan un giro cuando el cuento se atasque, como una puerta que habla.
   - El más pequeño decide cuándo decir «Fin».
 offlineNudge: Para un cuento antes de dormir no hace falta pantalla, solo sus voces.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 10
 durationMax: 15
 setting: both
-season: [any]
-occasions: [bedtime, car]
+season:
+  - any
+occasions:
+  - bedtime
+  - car
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: none
 supervision: nearby
-skills: [imagination, language, conversation]
+skills:
+  - imagination
+  - language
+  - conversation
 materials: []
 glyph: talk
-pairsWith: [video]
+pairsWith:
+  - video
 sourceLocale: en
-translation: { status: machine, sourceHash: 3860213a13a8c244 }
+translation:
+  status: machine
+  sourceHash: 3860213a13a8c244
 ---

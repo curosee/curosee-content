@@ -1,22 +1,22 @@
 ---
 translationKey: social-media-and-body-image
-title: "Réseaux sociaux, image du corps et estime de soi : comment aider votre enfant"
-description: "Se comparer à des photos retouchées en ligne peut changer la façon dont les enfants voient leur corps. Comment ça marche, et comment aider filles et garçons."
-date: "2023-08-02"
-updated: "2026-12-11"
+title: 'Réseaux sociaux, image du corps et estime de soi : comment aider votre enfant'
+description: Se comparer à des photos retouchées en ligne peut changer la façon dont les enfants voient leur corps. Comment ça marche, et comment aider filles et garçons.
+date: 2023-08-02
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants/cover.webp
 imageAlt: Une fille souriante aux longs cheveux bouclés tape sur un ordinateur portable à une table en bois, devant des livres
 faq:
   - q: Instagram cause-t-il des troubles des conduites alimentaires ?
-    a: "La recherche ne peut pas dire qu'une appli cause à elle seule ces troubles, qui ont de nombreuses causes. Mais l'Association américaine de psychologie (2023) note qu'utiliser les réseaux sociaux pour comparer son apparence est associé à une moins bonne image du corps et à des préoccupations alimentaires, et conseille de limiter les contenus centrés sur l'apparence. Si l'alimentation ou le sport de votre enfant vous inquiète, parlez-en tôt à un médecin."
+    a: La recherche ne peut pas dire qu'une appli cause à elle seule ces troubles, qui ont de nombreuses causes. Mais l'Association américaine de psychologie (2023) note qu'utiliser les réseaux sociaux pour comparer son apparence est associé à une moins bonne image du corps et à des préoccupations alimentaires, et conseille de limiter les contenus centrés sur l'apparence. Si l'alimentation ou le sport de votre enfant vous inquiète, parlez-en tôt à un médecin.
   - q: Mon enfant est obsédé par les « j'aime ». Que faire ?
     a: "Les « j'aime » peuvent ressembler à une note. Parlez-en avec curiosité, sans jugement : « Qu'est-ce qui fait qu'une publication a des j'aime ? Comment tu te sens quand ce n'est pas le cas ? » Certaines applis permettent de masquer le nombre de j'aime : essayez ensemble pendant une semaine. Aidez votre enfant à passer du temps sur des activités qui ne dépendent pas de l'approbation des autres, comme un sport, un instrument ou une activité manuelle."
   - q: Dois-je complimenter mon enfant sur son physique ?
     a: "Un « tu es beau » ou « tu es belle » de temps en temps ne pose pas de problème, mais ne parlez plus du tout d'apparence si votre enfant n'aime pas son corps ou si sa façon de manger a changé. Faites porter la plupart de vos compliments sur qui est votre enfant et ce qu'il fait : gentillesse, efforts, humour, talents. Évitez les remarques sur la taille ou la forme du corps, y compris le vôtre, car les enfants écoutent la façon dont les adultes parlent des corps."
 seo:
-  title: "Réseaux sociaux et image du corps : aider votre enfant"
+  title: 'Réseaux sociaux et image du corps : aider votre enfant'
 sourceLocale: en
 translation:
   status: machine

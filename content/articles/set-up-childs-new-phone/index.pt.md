@@ -1,9 +1,9 @@
 ---
 translationKey: set-up-childs-new-phone
-title: "Como configurar o primeiro celular do seu filho: lista para o primeiro dia"
-description: "Configure o celular do seu filho em duas meias horas: conta infantil, downloads aprovados e noite tranquila antes de embrulhar; localização e contatos, juntos."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Como configurar o primeiro celular do seu filho: lista para o primeiro dia'
+description: 'Configure o celular do seu filho em duas meias horas: conta infantil, downloads aprovados e noite tranquila antes de embrulhar; localização e contatos, juntos.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

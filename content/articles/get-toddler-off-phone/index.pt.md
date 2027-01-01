@@ -1,9 +1,9 @@
 ---
 translationKey: get-toddler-off-phone
-title: "Como tirar o celular de uma criança de 1 ou 2 anos, passo a passo"
-description: "Como tirar o celular do seu filho pequeno: ache os momentos em que os adultos o entregam, troque um de cada vez e deixe o seu longe da vista. Passos e frases."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Como tirar o celular de uma criança de 1 ou 2 anos, passo a passo
+description: 'Como tirar o celular do seu filho pequeno: ache os momentos em que os adultos o entregam, troque um de cada vez e deixe o seu longe da vista. Passos e frases.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

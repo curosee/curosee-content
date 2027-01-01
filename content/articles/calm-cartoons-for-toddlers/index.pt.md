@@ -1,9 +1,9 @@
 ---
 translationKey: calm-cartoons-for-toddlers
-title: "Programas de baixo estímulo para crianças pequenas: uma checagem de um minuto"
-description: "Procurando programas de baixo estímulo para seu filho pequeno? Conte os cortes, escute uma voz por vez, note o impossível e observe seu filho por 10 minutos."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Programas de baixo estímulo para crianças pequenas: uma checagem de um minuto'
+description: Procurando programas de baixo estímulo para seu filho pequeno? Conte os cortes, escute uma voz por vez, note o impossível e observe seu filho por 10 minutos.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

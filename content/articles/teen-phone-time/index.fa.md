@@ -2,8 +2,8 @@
 translationKey: teen-phone-time
 title: زمان صفحه‌نمایش عادی برای نوجوان ۱۴ ساله چقدر است؟
 description: در ۱۴ سالگی چند ساعت در روز رایج است، پس جمع ساعت‌ها چیز زیادی نمی‌گوید. از نوجوانتان بپرسید همین را می‌خواهد یا نه، و به خواب، درس، دوستان و حالش نگاه کنید.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

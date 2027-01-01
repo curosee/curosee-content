@@ -8,20 +8,34 @@ steps:
   - Acrescentem uma reviravolta quando a história travar, como uma porta que fala.
   - O mais novo decide quando dizer “Fim”.
 offlineNudge: Não precisa de tela para uma história de dormir, só das suas vozes.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 10
 durationMax: 15
 setting: both
-season: [any]
-occasions: [bedtime, car]
+season:
+  - any
+occasions:
+  - bedtime
+  - car
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: none
 supervision: nearby
-skills: [imagination, language, conversation]
+skills:
+  - imagination
+  - language
+  - conversation
 materials: []
 glyph: talk
-pairsWith: [video]
+pairsWith:
+  - video
 sourceLocale: en
-translation: { status: machine, sourceHash: 3860213a13a8c244 }
+translation:
+  status: machine
+  sourceHash: 3860213a13a8c244
 ---

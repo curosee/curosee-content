@@ -1,13 +1,13 @@
 ---
 translationKey: parental-controls-android-and-iphone
-title: "Parental controls when you have Android and your child has an iPhone (or the reverse)"
-description: "Family Link can't supervise an iPhone, but your child's iPhone can still be managed. Choose controls by your child's phone, then find who can set them up."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Parental controls when you have Android and your child has an iPhone (or the reverse)
+description: Family Link can't supervise an iPhone, but your child's iPhone can still be managed. Choose controls by your child's phone, then find who can set them up.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Android parent, iPhone child: parental controls that work"
+  title: 'Android parent, iPhone child: parental controls that work'
 sourceLocale: en
 translation:
   status: source

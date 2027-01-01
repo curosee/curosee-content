@@ -1,9 +1,9 @@
 ---
 translationKey: screens-at-the-dinner-table
-title: "الشاشات على المائدة: كيف تستعيدون الوجبات العائلية"
+title: 'الشاشات على المائدة: كيف تستعيدون الوجبات العائلية'
 description: تمنح الوجبات العائلية بلا شاشات الأطفالَ وقتًا للحديث والاستمتاع بالطعام. ابدؤوا بوجبة واحدة في الأسبوع ولعبة بسيطة على المائدة تجعلها ممتعة.
-date: "2024-02-29"
-updated: "2026-12-11"
+date: 2024-02-29
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication/cover.webp

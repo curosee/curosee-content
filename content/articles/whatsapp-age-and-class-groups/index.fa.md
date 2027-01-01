@@ -1,9 +1,9 @@
 ---
 translationKey: whatsapp-age-and-class-groups
-title: "WhatsApp: حداقل سن و قانون‌های گروه کلاس"
-description: "حداقل سن WhatsApp ۱۳ سال است و کوچک‌ترها فقط با حسابی که والد مدیریت می‌کند. در هر سنی، گروه کلاس اتاقی عمومی است که فرزندتان همراه شما واردش می‌شود."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'WhatsApp: حداقل سن و قانون‌های گروه کلاس'
+description: حداقل سن WhatsApp ۱۳ سال است و کوچک‌ترها فقط با حسابی که والد مدیریت می‌کند. در هر سنی، گروه کلاس اتاقی عمومی است که فرزندتان همراه شما واردش می‌شود.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

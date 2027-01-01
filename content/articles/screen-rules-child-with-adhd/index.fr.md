@@ -1,9 +1,9 @@
 ---
 translationKey: screen-rules-child-with-adhd
-title: "Des règles d'écran qui marchent pour un enfant avec un TDAH"
+title: Des règles d'écran qui marchent pour un enfant avec un TDAH
 description: "Un enfant avec un TDAH sent mal le temps passer. Affichez le temps d'écran au mur : des créneaux fixes, faits ensemble, qui finissent à un moment naturel."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

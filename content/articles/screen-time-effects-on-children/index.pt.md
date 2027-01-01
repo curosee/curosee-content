@@ -3,20 +3,20 @@ translationKey: screen-time-effects-on-children
 title: Como o tempo de tela afeta as crianças? O que a ciência diz
 seo:
   title: Como o tempo de tela afeta as crianças, segundo a ciência
-description: "Estudos ligam o uso intenso de telas a diferenças no sono, na linguagem, no humor e na forma física. Em geral pequenas, maiores em bebês que veem muitas horas."
-date: "2025-09-10"
-updated: "2026-12-11"
+description: Estudos ligam o uso intenso de telas a diferenças no sono, na linguagem, no humor e na forma física. Em geral pequenas, maiores em bebês que veem muitas horas.
+date: 2025-09-10
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/negative-effects-of-screen-time-on-children-what-science-says/children-laughing-and-dancing.webp
 imageAlt: Três meninas pequenas, com roupas coloridas, riem e dançam juntas.
 faq:
   - q: As telas prejudicam o cérebro das crianças?
-    a: "Estudos sobre o uso comum de telas não mostraram dano ao cérebro, mas a maioria não consegue mostrar o que causa o quê. Um estudo que fez exames do cérebro de crianças por 4 anos, a partir de cerca de 10 anos de idade (Nivins, 2024), não encontrou efeito no crescimento do córtex, a camada externa do cérebro, e só uma diferença muito pequena em uma área entre os que mais usavam redes sociais. Os autores pedem estudos mais longos. O estudo não analisou bebês."
+    a: Estudos sobre o uso comum de telas não mostraram dano ao cérebro, mas a maioria não consegue mostrar o que causa o quê. Um estudo que fez exames do cérebro de crianças por 4 anos, a partir de cerca de 10 anos de idade (Nivins, 2024), não encontrou efeito no crescimento do córtex, a camada externa do cérebro, e só uma diferença muito pequena em uma área entre os que mais usavam redes sociais. Os autores pedem estudos mais longos. O estudo não analisou bebês.
   - q: As telas causam TDAH?
-    a: "Os estudos não mostraram que as telas causem TDAH. Em um estudo americano com adolescentes (Ra, 2018), cerca de 5 em cada 100 dos que não usavam mídia digital com muita frequência relataram sintomas de TDAH depois, contra cerca de 10 em cada 100 entre os que mais usavam. Isso é uma relação, não prova da causa. Crianças que têm dificuldade de se concentrar também podem se sentir atraídas pelas telas, então a relação pode ir nos dois sentidos. Se você está preocupado com a atenção do seu filho, converse com o médico."
+    a: Os estudos não mostraram que as telas causem TDAH. Em um estudo americano com adolescentes (Ra, 2018), cerca de 5 em cada 100 dos que não usavam mídia digital com muita frequência relataram sintomas de TDAH depois, contra cerca de 10 em cada 100 entre os que mais usavam. Isso é uma relação, não prova da causa. Crianças que têm dificuldade de se concentrar também podem se sentir atraídas pelas telas, então a relação pode ir nos dois sentidos. Se você está preocupado com a atenção do seu filho, converse com o médico.
   - q: O conteúdo educativo é diferente?
-    a: "O conteúdo e o contexto importam. Uma revisão de 2024 com 100 estudos de crianças menores de 6 anos concluiu que assistir junto estava ligado a melhores habilidades de raciocínio, enquanto a TV ligada ao fundo e o conteúdo feito para idades maiores estavam ligados a resultados piores. Assistir a programas, por si só, estava ligado a habilidades de raciocínio um pouco mais fracas. Se seu filho assiste, escolha algo calmo, feito para a idade dele, e conversem sobre isso."
+    a: O conteúdo e o contexto importam. Uma revisão de 2024 com 100 estudos de crianças menores de 6 anos concluiu que assistir junto estava ligado a melhores habilidades de raciocínio, enquanto a TV ligada ao fundo e o conteúdo feito para idades maiores estavam ligados a resultados piores. Assistir a programas, por si só, estava ligado a habilidades de raciocínio um pouco mais fracas. Se seu filho assiste, escolha algo calmo, feito para a idade dele, e conversem sobre isso.
 sourceLocale: en
 translation:
   status: machine

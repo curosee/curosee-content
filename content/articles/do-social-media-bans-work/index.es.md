@@ -1,9 +1,9 @@
 ---
 translationKey: do-social-media-bans-work
-title: "¿Funcionan las prohibiciones de redes? Lo que dice Australia"
-description: "A 11 de diciembre de 2026, el veto australiano a menores de 16 redujo las cuentas, pero la mayoría sigue en las apps y ningún estudio hallado mide el bienestar."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: ¿Funcionan las prohibiciones de redes? Lo que dice Australia
+description: A 11 de diciembre de 2026, el veto australiano a menores de 16 redujo las cuentas, pero la mayoría sigue en las apps y ningún estudio hallado mide el bienestar.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

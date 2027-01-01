@@ -1,22 +1,22 @@
 ---
 translationKey: help-teens-with-fomo
-title: "Le FOMO et la pression d'être toujours connecté\_: comment l'apaiser"
+title: "Le FOMO et la pression d'être toujours connecté : comment l'apaiser"
 description: Le FOMO, c'est la peur que les autres s'amusent sans vous. Séries, alertes et notifications l'amplifient. Quelques réglages et des horaires de réponse aident.
-date: "2023-08-10"
-updated: "2026-12-11"
+date: 2023-08-10
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/stress-et-reseaux-sociaux-un-lien-complexe/phone-social-app-icons.webp
 imageAlt: Un smartphone posé sur une table affiche les icônes de plusieurs applis de messagerie et de réseaux sociaux.
 faq:
-  - q: "Vaut-il mieux couper les notifications ou supprimer les applis\_?"
+  - q: Vaut-il mieux couper les notifications ou supprimer les applis ?
     a: "Nous commencerions par les notifications. Couper les alertes de tout, sauf les appels et messages de la famille proche et des amis, baisse le bruit sans isoler votre ado. Si une appli le laisse toujours moins bien, essayez une pause d'une ou deux semaines et voyez ce que ça change. Laissez votre ado choisir : on tient mieux une décision que l'on a prise soi-même."
-  - q: "Que faire des «\_flammes\_» et autres séries de jours\_?"
-    a: "Les séries récompensent le fait d'ouvrir l'appli chaque jour\_: en perdre une peut donner l'impression de laisser tomber un ami. Parlez-en ouvertement\_: c'est l'appli qui compte les jours, pas l'amitié. Certains amis décident d'abandonner les séries ensemble, ou de les mettre en pause pendant les vacances ou les examens. Votre ado peut aussi prévenir ses amis qu'il sera hors ligne un moment."
-  - q: "Comment mon ado peut-il dire à ses amis qu'il ne répondra pas tout de suite\_?"
+  - q: Que faire des « flammes » et autres séries de jours ?
+    a: "Les séries récompensent le fait d'ouvrir l'appli chaque jour : en perdre une peut donner l'impression de laisser tomber un ami. Parlez-en ouvertement : c'est l'appli qui compte les jours, pas l'amitié. Certains amis décident d'abandonner les séries ensemble, ou de les mettre en pause pendant les vacances ou les examens. Votre ado peut aussi prévenir ses amis qu'il sera hors ligne un moment."
+  - q: Comment mon ado peut-il dire à ses amis qu'il ne répondra pas tout de suite ?
     a: "Court et sympathique, en parlant de ses habitudes, pas de ses amis. Par exemple : « Je range mon téléphone le soir, je répondrai le matin. Si c'est urgent, appelle-moi. » Ses amis ressentent peut-être la même pression et seront contents que quelqu'un le dise en premier. Vous pouvez aussi proposer de convenir d'horaires de réponse en groupe."
 seo:
-  title: "Le FOMO et la pression d'être connecté\_: comment l'apaiser"
+  title: "Le FOMO et la pression d'être connecté : comment l'apaiser"
 sourceLocale: en
 translation:
   status: machine

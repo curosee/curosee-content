@@ -1,9 +1,9 @@
 ---
 translationKey: bedtime-routine-chart
-title: "Routine du soir enfant à imprimer, et comment la faire tenir"
-description: "Imprimez notre tableau gratuit de routine du soir : six étapes en images, dans le même ordre chaque soir. Votre enfant coche, et le tableau dit la suite."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Routine du soir enfant à imprimer, et comment la faire tenir
+description: 'Imprimez notre tableau gratuit de routine du soir : six étapes en images, dans le même ordre chaque soir. Votre enfant coche, et le tableau dit la suite.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

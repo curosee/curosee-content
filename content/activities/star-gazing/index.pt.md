@@ -9,20 +9,36 @@ steps:
   - Inventem nomes para as formas que virem e desenhem no dia seguinte.
 offlineNudge: Os olhos precisam de um tempo no escuro, longe de telas brilhantes, para ver as estrelas fracas.
 safetyNote: Vá com um adulto, fique em um lugar que conheça bem e leve agasalhos.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 20
 durationMax: 40
 setting: outdoor
-season: [autumn, winter]
-occasions: [bedtime, weekend]
+season:
+  - autumn
+  - winter
+occasions:
+  - bedtime
+  - weekend
 energy: calm
-who: [family]
+who:
+  - family
 prep: light
 supervision: active
-skills: [science, nature, calm]
-materials: [blankets, warm-clothes]
-hazards: [dark]
+skills:
+  - science
+  - nature
+  - calm
+materials:
+  - blankets
+  - warm-clothes
+hazards:
+  - dark
 glyph: star
 sourceLocale: en
-translation: { status: machine, sourceHash: 8507f6c0773cda8c }
+translation:
+  status: machine
+  sourceHash: 8507f6c0773cda8c
 ---

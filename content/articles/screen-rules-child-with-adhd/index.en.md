@@ -1,9 +1,9 @@
 ---
 translationKey: screen-rules-child-with-adhd
-title: "Screen rules that work for a child with ADHD"
-description: "A child with ADHD finds it hard to feel time pass. Put screen time on the wall instead: fixed slots, made together, that end at a natural stopping point."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Screen rules that work for a child with ADHD
+description: 'A child with ADHD finds it hard to feel time pass. Put screen time on the wall instead: fixed slots, made together, that end at a natural stopping point.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

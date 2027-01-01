@@ -9,20 +9,36 @@ steps:
   - End with a warm drink and share the best thing you saw.
 offlineNudge: Dark evenings are made for a short walk, not a longer scroll.
 safetyNote: Wear something bright or reflective, stay on lit paths and hold hands near roads.
-ageBands: ['3-5', '6-8', '9-12', '13-17']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 20
 durationMax: 40
 setting: outdoor
-season: [winter]
-occasions: [after-school, weekend]
+season:
+  - winter
+occasions:
+  - after-school
+  - weekend
 energy: moderate
-who: [family]
+who:
+  - family
 prep: light
 supervision: active
-skills: [observation, movement, conversation]
-materials: [torch, warm-clothes]
-hazards: [dark, road]
+skills:
+  - observation
+  - movement
+  - conversation
+materials:
+  - torch
+  - warm-clothes
+hazards:
+  - dark
+  - road
 glyph: lantern
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

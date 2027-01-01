@@ -2,12 +2,12 @@
 translationKey: terms
 title: Terms of use
 description: The simple rules for using CuroSee, including accounts and minimum age, AI features, printables, what we can and cannot promise, and your rights.
-updated: "2026-12-15"
+updated: 2026-12-15
 sourceLocale: en
 translation:
   status: source
 draft: true
-draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)"
+draftReason: legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)
 ---
 
 These are the rules for using CuroSee. We have kept them short and plain. By creating an account or using the site, you agree to them.

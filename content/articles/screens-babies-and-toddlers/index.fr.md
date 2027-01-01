@@ -1,9 +1,9 @@
 ---
 translationKey: screens-babies-and-toddlers
-title: "Écrans, bébés et tout-petits : ce qui compte de 0 à 3 ans"
-description: "L'OMS déconseille les écrans avant 2 ans. Pour les bébés et les tout-petits, les échanges quotidiens avec vous comptent le plus ; les appels vidéo, ça va."
-date: "2024-02-06"
-updated: "2026-12-11"
+title: 'Écrans, bébés et tout-petits : ce qui compte de 0 à 3 ans'
+description: L'OMS déconseille les écrans avant 2 ans. Pour les bébés et les tout-petits, les échanges quotidiens avec vous comptent le plus ; les appels vidéo, ça va.
+date: 2024-02-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau/cover.webp
@@ -13,11 +13,11 @@ faq:
   - q: Ai-je fait du mal à mon bébé en le laissant regarder la télévision ?
     a: "Un peu de télévision ne veut pas dire que vous avez fait du mal à votre bébé. Aucune étude ne peut dire ce que cela signifie pour un enfant en particulier. La plupart trouvent de petits liens, plus forts quand les heures s'accumulent : dans une étude japonaise (Takahashi, 2023), les enfants d'un an qui passaient 4 heures ou plus par jour devant un écran avaient plusieurs fois plus de risque d'un retard de communication à 2 ans. C'est un lien, pas la preuve d'une cause. Commencez petit, par exemple en éteignant la télévision quand personne ne la regarde. Si votre bébé a beaucoup regardé les écrans, ou si vous êtes inquiet, demandez un bilan à votre médecin ou à la PMI."
   - q: Les vidéos pour bébés sont-elles éducatives ?
-    a: "Les bébés apprennent bien plus avec de vraies personnes qu'avec des vidéos. L'Académie américaine de pédiatrie (2026) indique que les bébés de moins de 18 mois apprennent mieux par les interactions réelles, et l'OMS (2019) déconseille les écrans avant 2 ans. Après 2 ans, si votre enfant regarde, un programme calme que vous regardez et commentez ensemble reste la meilleure option."
+    a: Les bébés apprennent bien plus avec de vraies personnes qu'avec des vidéos. L'Académie américaine de pédiatrie (2026) indique que les bébés de moins de 18 mois apprennent mieux par les interactions réelles, et l'OMS (2019) déconseille les écrans avant 2 ans. Après 2 ans, si votre enfant regarde, un programme calme que vous regardez et commentez ensemble reste la meilleure option.
   - q: Les appels vidéo sont-ils possibles avec un bébé ou un tout-petit ?
-    a: "Oui. Un appel vidéo avec un grand-parent ou un parent éloigné est une vraie conversation, très différente du visionnage de vidéos. La commission d'experts française (2024) ne condamne pas les appels vidéo courts et occasionnels avec la famille. Gardez votre bébé sur vos genoux et aidez-le à faire coucou, chanter et montrer ses jouets."
+    a: Oui. Un appel vidéo avec un grand-parent ou un parent éloigné est une vraie conversation, très différente du visionnage de vidéos. La commission d'experts française (2024) ne condamne pas les appels vidéo courts et occasionnels avec la famille. Gardez votre bébé sur vos genoux et aidez-le à faire coucou, chanter et montrer ses jouets.
 seo:
-  title: "Écrans et tout-petits : ce qui compte de 0 à 3 ans"
+  title: 'Écrans et tout-petits : ce qui compte de 0 à 3 ans'
 sourceLocale: en
 translation:
   status: machine

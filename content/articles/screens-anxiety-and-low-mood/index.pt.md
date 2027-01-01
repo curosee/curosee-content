@@ -1,9 +1,9 @@
 ---
 translationKey: screens-anxiety-and-low-mood
-title: "Telas, ansiedade e humor baixo em crianças e adolescentes: o que ajuda"
-description: "Pesquisas veem uma relação pequena entre uso de telas e ansiedade ou humor baixo, nos dois sentidos. Sono, movimento e pessoas são bons pontos de partida."
-date: "2023-12-06"
-updated: "2026-12-11"
+title: 'Telas, ansiedade e humor baixo em crianças e adolescentes: o que ajuda'
+description: Pesquisas veem uma relação pequena entre uso de telas e ansiedade ou humor baixo, nos dois sentidos. Sono, movimento e pessoas são bons pontos de partida.
+date: 2023-12-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/two-people-laptops-kitchen-table.webp
@@ -11,11 +11,11 @@ imageAlt: Duas pessoas trabalham em notebooks à mesa de uma cozinha, em uma fot
 imageCredit: Alexander Grey / Unsplash
 faq:
   - q: Meu filho adolescente deve apagar as redes sociais se parece ansioso?
-    a: "Não necessariamente. Para alguns adolescentes, uma pausa ajuda; para outros, as redes sociais são um elo vital com os amigos. Comece perguntando como cada aplicativo faz seu filho se sentir e ajustem juntos: desativar notificações, deixar de seguir perfis que o fazem se sentir pior e manter o celular fora do quarto à noite. Se a ansiedade durar ou piorar, procure um profissional."
+    a: 'Não necessariamente. Para alguns adolescentes, uma pausa ajuda; para outros, as redes sociais são um elo vital com os amigos. Comece perguntando como cada aplicativo faz seu filho se sentir e ajustem juntos: desativar notificações, deixar de seguir perfis que o fazem se sentir pior e manter o celular fora do quarto à noite. Se a ansiedade durar ou piorar, procure um profissional.'
   - q: Rolar a tela sem parar com notícias ruins (doomscrolling) é sinal de que algo está errado?
-    a: "Pode ser. Muita gente rola mais a tela quando está preocupada, sozinha ou para baixo, e a rolagem longa pode deixá-la ainda pior. O doomscrolling não é um diagnóstico, mas vale uma pergunta com delicadeza: \"Reparei que você fica muito no celular tarde da noite. Como você está?\" Olhe o sono e o humor, não só os minutos."
+    a: 'Pode ser. Muita gente rola mais a tela quando está preocupada, sozinha ou para baixo, e a rolagem longa pode deixá-la ainda pior. O doomscrolling não é um diagnóstico, mas vale uma pergunta com delicadeza: "Reparei que você fica muito no celular tarde da noite. Como você está?" Olhe o sono e o humor, não só os minutos.'
   - q: Amigos on-line podem ajudar uma criança ansiosa?
-    a: "Podem. Amigos on-line podem dar apoio de verdade, sobretudo a crianças que se sentem diferentes ou isoladas onde moram. Mas algumas pessoas na internet fingem ser quem não são, então seu filho nunca deve encontrar um amigo on-line sem você. Reserve tempo para as pessoas que ele conhece pessoalmente, use configurações de privacidade seguras e facilite para que seu filho conte a você se algo on-line parecer errado."
+    a: Podem. Amigos on-line podem dar apoio de verdade, sobretudo a crianças que se sentem diferentes ou isoladas onde moram. Mas algumas pessoas na internet fingem ser quem não são, então seu filho nunca deve encontrar um amigo on-line sem você. Reserve tempo para as pessoas que ele conhece pessoalmente, use configurações de privacidade seguras e facilite para que seu filho conte a você se algo on-line parecer errado.
 sourceLocale: en
 translation:
   status: machine

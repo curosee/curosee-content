@@ -1,9 +1,9 @@
 ---
 translationKey: teen-wont-get-off-phone
-title: "Mon ado ne lâche pas son téléphone : ce qui marche"
-description: "Moins de téléphone, c'est facile à refuser. Demandez à votre ado une heure qui compte, voyez ce que le téléphone lui apporte, et proposez un échange juste."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Mon ado ne lâche pas son téléphone : ce qui marche'
+description: Moins de téléphone, c'est facile à refuser. Demandez à votre ado une heure qui compte, voyez ce que le téléphone lui apporte, et proposez un échange juste.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

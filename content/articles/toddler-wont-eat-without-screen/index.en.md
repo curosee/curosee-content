@@ -1,13 +1,13 @@
 ---
 translationKey: toddler-wont-eat-without-screen
 title: "My toddler won't eat without a screen: start with one meal"
-description: "Toddler won't eat without TV? Keep the food the same and let the screen go, one small step every two days, at one calm meal. A 14-day plan for your fridge."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: Toddler won't eat without TV? Keep the food the same and let the screen go, one small step every two days, at one calm meal. A 14-day plan for your fridge.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Toddler won't eat without a screen? A two-week plan"
+  title: Toddler won't eat without a screen? A two-week plan
 sourceLocale: en
 translation:
   status: source

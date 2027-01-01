@@ -1,9 +1,9 @@
 ---
 translationKey: child-cyberbullied-what-to-do
-title: "Cyberbullying e riscos on-line: como proteger seu filho"
-description: "Seu filho sofre bullying ou ameaças on-line? Mantenha a calma, guarde provas sem nunca copiar uma imagem sexual e busque ajuda. O que fazer nas primeiras 24h."
-date: "2023-12-18"
-updated: "2026-12-11"
+title: 'Cyberbullying e riscos on-line: como proteger seu filho'
+description: Seu filho sofre bullying ou ameaças on-line? Mantenha a calma, guarde provas sem nunca copiar uma imagem sexual e busque ajuda. O que fazer nas primeiras 24h.
+date: 2023-12-18
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants/phone-charging-on-laptop.webp
@@ -11,11 +11,11 @@ imageAlt: Um celular cheio de aplicativos carrega sobre o teclado de um notebook
 imageCredit: Szabo Viktor / Unsplash
 faq:
   - q: Devo entrar em contato com os pais da outra criança?
-    a: "Às vezes ajuda, mas também pode piorar as coisas. Se as crianças estudam na mesma escola, costuma ser mais seguro procurar a escola primeiro, com as provas que você guardou (nunca uma imagem sexual). Se você conhece bem a outra família e está calmo, uma mensagem curta e objetiva pode funcionar. Descreva o que aconteceu, sem culpar ninguém, e peça ajuda para que isso pare. Não entre em contato se houver uma imagem sexual envolvida, ou se alguma das crianças puder ser machucada em casa: antes, consulte um serviço de proteção à criança."
+    a: 'Às vezes ajuda, mas também pode piorar as coisas. Se as crianças estudam na mesma escola, costuma ser mais seguro procurar a escola primeiro, com as provas que você guardou (nunca uma imagem sexual). Se você conhece bem a outra família e está calmo, uma mensagem curta e objetiva pode funcionar. Descreva o que aconteceu, sem culpar ninguém, e peça ajuda para que isso pare. Não entre em contato se houver uma imagem sexual envolvida, ou se alguma das crianças puder ser machucada em casa: antes, consulte um serviço de proteção à criança.'
   - q: Meu filho deve apagar a conta dele?
-    a: "Não de imediato. Apagar uma conta também pode apagar as provas de que você talvez precise. Primeiro guarde as provas, mas nunca copie uma imagem sexual: nesse caso, anote os nomes de usuário, as datas e as ameaças. Depois bloqueie e denuncie as pessoas envolvidas e reforce as configurações de privacidade. Mais tarde, seu filho pode decidir fazer uma pausa no aplicativo ou encerrar a conta. Deixe que ele participe da decisão, para que não pareça um castigo."
+    a: 'Não de imediato. Apagar uma conta também pode apagar as provas de que você talvez precise. Primeiro guarde as provas, mas nunca copie uma imagem sexual: nesse caso, anote os nomes de usuário, as datas e as ameaças. Depois bloqueie e denuncie as pessoas envolvidas e reforce as configurações de privacidade. Mais tarde, seu filho pode decidir fazer uma pausa no aplicativo ou encerrar a conta. Deixe que ele participe da decisão, para que não pareça um castigo.'
   - q: Quando devo denunciar à polícia?
-    a: "Denuncie à polícia se houver ameaças de violência, se alguém compartilhar ou pedir imagens sexuais de uma criança, se alguém exigir dinheiro ou mais imagens, ou se um adulto estiver tentando encontrar seu filho. Não apague nada, não copie nenhuma imagem sexual, não pague e não responda. Se procurar a polícia puder colocar seu filho em perigo, comece por um serviço de proteção à criança, um médico ou um canal de ajuda. Nos demais casos de bullying, comece pelas ferramentas de denúncia do aplicativo e pela escola."
+    a: Denuncie à polícia se houver ameaças de violência, se alguém compartilhar ou pedir imagens sexuais de uma criança, se alguém exigir dinheiro ou mais imagens, ou se um adulto estiver tentando encontrar seu filho. Não apague nada, não copie nenhuma imagem sexual, não pague e não responda. Se procurar a polícia puder colocar seu filho em perigo, comece por um serviço de proteção à criança, um médico ou um canal de ajuda. Nos demais casos de bullying, comece pelas ferramentas de denúncia do aplicativo e pela escola.
 sourceLocale: en
 translation:
   status: machine

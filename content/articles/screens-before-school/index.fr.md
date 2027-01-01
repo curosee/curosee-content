@@ -1,9 +1,9 @@
 ---
 translationKey: screens-before-school
 title: "Écran le matin avant l'école : pourquoi ça coince, et que faire à la place"
-description: "Les matins d'école, l'écran le plus facile à éteindre est celui qui ne s'est jamais allumé. Six étapes qui commencent la veille au soir, avec les mots à dire."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: Les matins d'école, l'écran le plus facile à éteindre est celui qui ne s'est jamais allumé. Six étapes qui commencent la veille au soir, avec les mots à dire.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:

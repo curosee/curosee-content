@@ -1,16 +1,16 @@
 ---
 translationKey: screens-and-childrens-eyes
-title: "آیا صفحه‌نمایش برای چشم فرزندم ضرر دارد؟"
-description: "پژوهش‌ها دربارهٔ صفحه‌نمایش و چشم کودکان چه می‌گویند: نزدیک‌بینی، خستگی چشم و نور آبی، و چرا وقت گذراندن در فضای باز در اولویت است."
-date: "2023-12-26"
-updated: "2026-12-11"
+title: آیا صفحه‌نمایش برای چشم فرزندم ضرر دارد؟
+description: 'پژوهش‌ها دربارهٔ صفحه‌نمایش و چشم کودکان چه می‌گویند: نزدیک‌بینی، خستگی چشم و نور آبی، و چرا وقت گذراندن در فضای باز در اولویت است.'
+date: 2023-12-26
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents/young-people-bedroom-breaks.webp
 imageAlt: در یک اتاق خواب، جوان‌ها انواع مختلفی از وقفه را می‌گذرانند. یکی پشت لپ‌تاپ نشسته، یکی روی دوچرخهٔ ثابت رکاب می‌زند، یکی از پنجره بیرون را نگاه می‌کند و یکی روی تخت کتاب می‌خواند.
 imageCredit: Ramiro Pianarosa / Unsplash
 seo:
-  title: "صفحه‌نمایش و چشم کودکان: پژوهش‌ها چه می‌گویند"
+  title: 'صفحه‌نمایش و چشم کودکان: پژوهش‌ها چه می‌گویند'
 sourceLocale: en
 translation:
   status: machine

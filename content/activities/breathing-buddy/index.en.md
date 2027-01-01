@@ -8,19 +8,29 @@ steps:
   - Breathe out slowly and watch it sink, as if rocking it to sleep.
   - Do ten slow breaths together, then say goodnight to the toy.
 offlineNudge: The last thing before sleep is a slow breath, not a bright screen.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 5
 durationMax: 10
 setting: indoor
-season: [any]
-occasions: [bedtime]
+season:
+  - any
+occasions:
+  - bedtime
 energy: calm
-who: [pair]
+who:
+  - pair
 prep: none
 supervision: nearby
-skills: [calm, emotions]
-materials: [soft-toy]
+skills:
+  - calm
+  - emotions
+materials:
+  - soft-toy
 glyph: sleep
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

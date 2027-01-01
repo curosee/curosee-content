@@ -1,9 +1,9 @@
 ---
 translationKey: games-to-play-with-nothing
-title: "Jogos para fazer em casa sem nada, do agitado ao sonolento"
-description: "Quando não há com o que brincar, escolha o jogo pela energia do ambiente, do agitado ao sonolento, jogue a primeira rodada e passe a vez para seu filho."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Jogos para fazer em casa sem nada, do agitado ao sonolento
+description: Quando não há com o que brincar, escolha o jogo pela energia do ambiente, do agitado ao sonolento, jogue a primeira rodada e passe a vez para seu filho.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

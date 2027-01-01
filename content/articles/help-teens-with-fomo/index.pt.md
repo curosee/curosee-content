@@ -1,20 +1,20 @@
 ---
 translationKey: help-teens-with-fomo
-title: "FOMO e a pressão de estar sempre conectado: como aliviar"
+title: 'FOMO e a pressão de estar sempre conectado: como aliviar'
 description: FOMO é o receio de que outros estejam se divertindo sem você. Os aplicativos aumentam isso com sequências e alertas. Ajustes e horários de resposta ajudam.
-date: "2023-08-10"
-updated: "2026-12-11"
+date: 2023-08-10
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/stress-et-reseaux-sociaux-un-lien-complexe/phone-social-app-icons.webp
 imageAlt: Um celular sobre uma mesa, com a tela mostrando os ícones de vários aplicativos de mensagens e redes sociais.
 faq:
   - q: É melhor desativar as notificações ou apagar os aplicativos?
-    a: "Nós começaríamos pelas notificações. Desativar os alertas de tudo, menos de ligações e mensagens de familiares e amigos próximos, diminui o barulho sem isolar seu filho adolescente. Se um aplicativo ainda o deixar se sentindo pior, tentem uma pausa de uma ou duas semanas e vejam como é. Deixe seu filho escolher: é mais fácil manter uma decisão que ele mesmo tomou."
+    a: 'Nós começaríamos pelas notificações. Desativar os alertas de tudo, menos de ligações e mensagens de familiares e amigos próximos, diminui o barulho sem isolar seu filho adolescente. Se um aplicativo ainda o deixar se sentindo pior, tentem uma pausa de uma ou duas semanas e vejam como é. Deixe seu filho escolher: é mais fácil manter uma decisão que ele mesmo tomou.'
   - q: O que fazer com as sequências?
-    a: "As sequências premiam abrir um aplicativo todos os dias, então perder uma pode parecer decepcionar um amigo. Conversem abertamente: quem conta os dias é o aplicativo, não a amizade. Alguns amigos combinam de abandonar as sequências juntos, ou de pausá-las nas férias ou nas provas. Seu filho também pode avisar os amigos com antecedência de que ficará sem telas por um tempo."
+    a: 'As sequências premiam abrir um aplicativo todos os dias, então perder uma pode parecer decepcionar um amigo. Conversem abertamente: quem conta os dias é o aplicativo, não a amizade. Alguns amigos combinam de abandonar as sequências juntos, ou de pausá-las nas férias ou nas provas. Seu filho também pode avisar os amigos com antecedência de que ficará sem telas por um tempo.'
   - q: Como meu filho adolescente pode avisar os amigos de que não vai responder na hora?
-    a: "Seja curto e simpático, e fale dos seus hábitos, não dos amigos. Por exemplo: \"À noite eu guardo o celular, então respondo de manhã. Se for urgente, me ligue.\" Os amigos podem sentir a mesma pressão e ficar contentes por alguém falar primeiro. Você também pode sugerir combinar os horários de resposta em grupo."
+    a: 'Seja curto e simpático, e fale dos seus hábitos, não dos amigos. Por exemplo: "À noite eu guardo o celular, então respondo de manhã. Se for urgente, me ligue." Os amigos podem sentir a mesma pressão e ficar contentes por alguém falar primeiro. Você também pode sugerir combinar os horários de resposta em grupo.'
 sourceLocale: en
 translation:
   status: machine

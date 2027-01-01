@@ -1,13 +1,13 @@
 ---
 translationKey: screens-before-school
-title: "Telas de manhã antes da escola: por que dá errado e o que fazer em vez disso"
-description: "Nas manhãs de aula, a tela mais fácil de desligar é a que nunca foi ligada. Seis passos que começam na noite anterior, com palavras para dizer."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Telas de manhã antes da escola: por que dá errado e o que fazer em vez disso'
+description: Nas manhãs de aula, a tela mais fácil de desligar é a que nunca foi ligada. Seis passos que começam na noite anterior, com palavras para dizer.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Telas de manhã antes da escola: o que fazer em vez disso"
+  title: 'Telas de manhã antes da escola: o que fazer em vez disso'
 sourceLocale: en
 translation:
   status: machine

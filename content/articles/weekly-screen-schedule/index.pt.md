@@ -1,9 +1,9 @@
 ---
 translationKey: weekly-screen-schedule
-title: "Horário semanal de telas para a família, com modelo gratuito"
-description: "Planeje as telas uma vez por semana em vez de discutir cinquenta vezes por dia. Pinte primeiro os horários sem telas, imprima e mantenha por quatro semanas."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Horário semanal de telas para a família, com modelo gratuito
+description: Planeje as telas uma vez por semana em vez de discutir cinquenta vezes por dia. Pinte primeiro os horários sem telas, imprima e mantenha por quatro semanas.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

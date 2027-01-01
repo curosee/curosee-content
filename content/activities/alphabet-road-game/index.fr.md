@@ -8,20 +8,33 @@ steps:
   - Jouez en équipe, ou à deux équipes, une de chaque côté de la voiture.
   - Les lettres difficiles peuvent se trouver n’importe où dans un mot.
 offlineNudge: Toute la voiture contre l’alphabet. Les écrans restent éteints jusqu’au Z.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 15
 durationMax: 30
 setting: both
-season: [any]
-occasions: [car]
+season:
+  - any
+occasions:
+  - car
 energy: calm
-who: [family]
+who:
+  - family
 prep: none
 supervision: nearby
-skills: [literacy, observation, cooperation]
+skills:
+  - literacy
+  - observation
+  - cooperation
 materials: []
 glyph: car
-pairsWith: [video, gaming]
+pairsWith:
+  - video
+  - gaming
 sourceLocale: en
-translation: { status: machine, sourceHash: 7d9e3f357ed047c6 }
+translation:
+  status: machine
+  sourceHash: 7d9e3f357ed047c6
 ---

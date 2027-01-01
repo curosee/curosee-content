@@ -1,9 +1,9 @@
 ---
 translationKey: my-parents-are-always-on-phones
-title: "Mes parents sont toujours sur leur téléphone : que faire ?"
-description: "Ce n'est pas ta faute, et tu peux dire ce que tu ressens. Choisis le moment où tes parents te manquent le plus et redemande-le calmement, à l'oral ou par écrit."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Mes parents sont toujours sur leur téléphone : que faire ?'
+description: Ce n'est pas ta faute, et tu peux dire ce que tu ressens. Choisis le moment où tes parents te manquent le plus et redemande-le calmement, à l'oral ou par écrit.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

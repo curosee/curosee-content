@@ -1,13 +1,13 @@
 ---
 translationKey: reward-charts-that-work
 title: "Tableau de récompenses : l'utiliser sans bataille (gratuit)"
-description: "Imprimez un tableau gratuit de 7 jours, choisissez une habitude à sa portée, félicitez votre enfant à voix haute et retirez le tableau avant le marchandage."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: Imprimez un tableau gratuit de 7 jours, choisissez une habitude à sa portée, félicitez votre enfant à voix haute et retirez le tableau avant le marchandage.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 seo:
-  title: "Tableaux de récompenses à imprimer : 7, 14 et 30 jours"
+  title: 'Tableaux de récompenses à imprimer : 7, 14 et 30 jours'
 sourceLocale: en
 translation:
   status: machine

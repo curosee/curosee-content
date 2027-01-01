@@ -1,9 +1,9 @@
 ---
 translationKey: youtube-kids-or-youtube
-title: "YouTube Kids or YouTube: which one, and how to lock it"
-description: "Up to about 8, YouTube Kids with videos you approve. From 9 to 12, a supervised YouTube account. Then lock the choice. Steps checked in December 2026."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'YouTube Kids or YouTube: which one, and how to lock it'
+description: Up to about 8, YouTube Kids with videos you approve. From 9 to 12, a supervised YouTube account. Then lock the choice. Steps checked in December 2026.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

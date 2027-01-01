@@ -1,9 +1,9 @@
 ---
 translationKey: bored-kids-without-screens
-title: "\"أنا أشعر بالملل!\" الشاشات والملل والإبداع"
+title: '"أنا أشعر بالملل!" الشاشات والملل والإبداع'
 description: الملل استراحة لا مشكلة. دقائق قليلة بلا شاشة قد تدفع الأطفال إلى ابتكار ألعابهم بأنفسهم. إليكم ما تقولونه وكيف تهيّئون المكان.
-date: "2023-12-06"
-updated: "2026-12-11"
+date: 2023-12-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/children-playing-with-toys.webp

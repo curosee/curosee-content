@@ -1,9 +1,9 @@
 ---
 translationKey: what-is-brain-rot
-title: "Le « brain rot », c'est quoi et est-ce réel ? Guide parents"
+title: Le « brain rot », c'est quoi et est-ce réel ? Guide parents
 description: "Le brain rot est un mot pour rire, pas un diagnostic : il n'y a rien à soigner. Ce que la recherche sur les vidéos courtes et l'attention montre, ou pas."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

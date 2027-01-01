@@ -1,9 +1,9 @@
 ---
 translationKey: teen-wont-get-off-phone
-title: "Meu adolescente não larga o celular: o que funciona"
-description: "É fácil recusar um pedido de menos celular. Peça ao seu adolescente uma hora que importa, descubra o que o celular faz por ele e ofereça uma troca justa."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Meu adolescente não larga o celular: o que funciona'
+description: É fácil recusar um pedido de menos celular. Peça ao seu adolescente uma hora que importa, descubra o que o celular faz por ele e ofereça uma troca justa.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

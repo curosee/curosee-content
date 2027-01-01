@@ -2,12 +2,12 @@
 translationKey: ramadan-with-fewer-screens
 title: Ramadan with children and fewer screens, with a 30-day sticker chart
 description: Print a free 30-day sticker chart for Ramadan, with 30 small jobs for children aged 4 to 14, one a day, away from the screen, until Eid.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 seo:
-  title: "Ramadan with children: a 30-day sticker chart"
+  title: 'Ramadan with children: a 30-day sticker chart'
 sourceLocale: en
 translation:
   status: source

@@ -8,19 +8,32 @@ steps:
   - مثل یک موش خوابیده جمع شوید و پنج نفس آرام بکشید.
   - بگذارید کودکتان آخرین کشش حیوانی را ابداع کند.
 offlineNudge: به جای نگاه آخر به صفحه‌نمایش، ده دقیقه کشش بدهید.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 10
 durationMax: 15
 setting: indoor
-season: [any]
-occasions: [bedtime, morning]
+season:
+  - any
+occasions:
+  - bedtime
+  - morning
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: none
 supervision: nearby
-skills: [movement, calm]
-materials: [blankets]
+skills:
+  - movement
+  - calm
+materials:
+  - blankets
 glyph: stretch
 sourceLocale: en
-translation: { status: machine, sourceHash: ed507947ede1b5ad }
+translation:
+  status: machine
+  sourceHash: ed507947ede1b5ad
 ---

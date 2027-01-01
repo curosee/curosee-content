@@ -8,19 +8,34 @@ steps:
   - کاغذها را تا کنید و داخل شیشه بیندازید.
   - آخر ماه با هم آن‌ها را بلند بخوانید.
 offlineNudge: لحظه‌های خوب را روی کاغذ نگه دارید، نه در فید شبکه‌های اجتماعی.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 5
 durationMax: 10
 setting: indoor
-season: [any]
-occasions: [dinner, bedtime]
+season:
+  - any
+occasions:
+  - dinner
+  - bedtime
 energy: calm
-who: [family]
+who:
+  - family
 prep: light
 supervision: nearby
-skills: [emotions, connection, literacy]
-materials: [glass-jar, paper, pencils]
+skills:
+  - emotions
+  - connection
+  - literacy
+materials:
+  - glass-jar
+  - paper
+  - pencils
 glyph: heart
 sourceLocale: en
-translation: { status: machine, sourceHash: 9934651785596f3f }
+translation:
+  status: machine
+  sourceHash: 9934651785596f3f
 ---

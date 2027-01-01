@@ -1,9 +1,9 @@
 ---
 translationKey: screens-anxiety-and-low-mood
-title: "Screens, anxiety and low mood in kids and teens: what helps"
+title: 'Screens, anxiety and low mood in kids and teens: what helps'
 description: Research finds a small link between screen use and anxiety or low mood, and it runs both ways. Sleep, movement and people are good places to start.
-date: "2023-12-06"
-updated: "2026-12-11"
+date: 2023-12-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/two-people-laptops-kitchen-table.webp
@@ -11,11 +11,11 @@ imageAlt: Two people work on laptops at a kitchen table, in a black and white ph
 imageCredit: Alexander Grey / Unsplash
 faq:
   - q: Should my teen delete social media if they seem anxious?
-    a: "Not necessarily. For some teens, a break helps; for others, social media is a lifeline to friends. Start by asking how different apps make them feel, then adjust together: turn off notifications, unfollow accounts that leave them feeling worse, and keep phones out of the bedroom at night. If anxiety lasts or gets worse, talk to a professional."
+    a: 'Not necessarily. For some teens, a break helps; for others, social media is a lifeline to friends. Start by asking how different apps make them feel, then adjust together: turn off notifications, unfollow accounts that leave them feeling worse, and keep phones out of the bedroom at night. If anxiety lasts or gets worse, talk to a professional.'
   - q: Is doomscrolling a sign that something is wrong?
-    a: "It can be. Many people scroll more when they feel worried, lonely or low, and long scrolling can then leave them feeling worse. Doomscrolling is not a diagnosis, but it is worth a gentle question: \"I've noticed you're on your phone a lot late at night. How are you doing?\" Look at sleep and mood, not just minutes."
+    a: 'It can be. Many people scroll more when they feel worried, lonely or low, and long scrolling can then leave them feeling worse. Doomscrolling is not a diagnosis, but it is worth a gentle question: "I''ve noticed you''re on your phone a lot late at night. How are you doing?" Look at sleep and mood, not just minutes.'
   - q: Can online friends help an anxious child?
-    a: "They can. Online friends can offer real support, especially to children who feel different or isolated where they live. But some people online pretend to be someone else, so your child should never meet an online friend without you. Keep some time for people they know in person, set safe privacy settings, and make it easy for your child to tell you if something online feels wrong."
+    a: They can. Online friends can offer real support, especially to children who feel different or isolated where they live. But some people online pretend to be someone else, so your child should never meet an online friend without you. Keep some time for people they know in person, set safe privacy settings, and make it easy for your child to tell you if something online feels wrong.
 sourceLocale: en
 translation:
   status: source

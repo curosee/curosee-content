@@ -1,9 +1,9 @@
 ---
 translationKey: screens-and-homework
-title: "Telas na escola e lição de casa: o que ajuda a aprender"
-description: "A tecnologia ajuda quando tem um objetivo claro, mas um celular por perto distrai. O que a pesquisa diz sobre proibir celulares, lição de casa e telas."
-date: "2023-12-21"
-updated: "2026-12-11"
+title: 'Telas na escola e lição de casa: o que ajuda a aprender'
+description: A tecnologia ajuda quando tem um objetivo claro, mas um celular por perto distrai. O que a pesquisa diz sobre proibir celulares, lição de casa e telas.
+date: 2023-12-21
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation/cover.webp
@@ -11,11 +11,11 @@ imageAlt: Um notebook fechado coberto de adesivos, um caderno aberto com anotaç
 imageCredit: Matt Ragland / Unsplash
 faq:
   - q: Tudo bem ouvir música enquanto estuda?
-    a: "Depende da criança e da tarefa. Algumas se concentram melhor com música calma e conhecida, sem letra; outras rendem mais em silêncio, principalmente para ler ou memorizar. Muitas vezes o problema maior é o aparelho que toca a música: no celular, as notificações e a vontade de trocar de música interrompem. Uma caixa de som ou uma lista baixada, com as notificações desligadas, pode funcionar melhor."
+    a: 'Depende da criança e da tarefa. Algumas se concentram melhor com música calma e conhecida, sem letra; outras rendem mais em silêncio, principalmente para ler ou memorizar. Muitas vezes o problema maior é o aparelho que toca a música: no celular, as notificações e a vontade de trocar de música interrompem. Uma caixa de som ou uma lista baixada, com as notificações desligadas, pode funcionar melhor.'
   - q: Ler no papel é melhor do que ler na tela?
-    a: "Para o trabalho escolar, o papel muitas vezes leva uma pequena vantagem. Uma revisão de 54 estudos encontrou que as pessoas entendiam os textos um pouco melhor no papel do que na tela, principalmente textos informativos e quando liam com pressão de tempo. Em histórias lidas no próprio ritmo, a diferença desapareceu. Se seu filho precisa ler na tela, feche os outros aplicativos e deixe que ele leia com calma."
+    a: Para o trabalho escolar, o papel muitas vezes leva uma pequena vantagem. Uma revisão de 54 estudos encontrou que as pessoas entendiam os textos um pouco melhor no papel do que na tela, principalmente textos informativos e quando liam com pressão de tempo. Em histórias lidas no próprio ritmo, a diferença desapareceu. Se seu filho precisa ler na tela, feche os outros aplicativos e deixe que ele leia com calma.
   - q: Que regras devemos ter para o tablet da escola em casa?
-    a: "Trate-o como uma ferramenta da escola. Ele fica junto com os outros materiais escolares, é usado para tarefas da escola e à noite vai para o lugar onde a família carrega os aparelhos. Pergunte à escola quais configurações e filtros já estão ativos e deixe-os como estão. Se o tablet também é usado para jogos ou vídeos, combinem quando, como fariam com qualquer outro aparelho."
+    a: Trate-o como uma ferramenta da escola. Ele fica junto com os outros materiais escolares, é usado para tarefas da escola e à noite vai para o lugar onde a família carrega os aparelhos. Pergunte à escola quais configurações e filtros já estão ativos e deixe-os como estão. Se o tablet também é usado para jogos ou vídeos, combinem quando, como fariam com qualquer outro aparelho.
 sourceLocale: en
 translation:
   status: machine

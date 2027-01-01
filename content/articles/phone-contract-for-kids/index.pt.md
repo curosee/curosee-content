@@ -1,9 +1,9 @@
 ---
 translationKey: phone-contract-for-kids
-title: "Um contrato de celular para crianças e adolescentes: o que escrever, com material para imprimir"
-description: "Um contrato de celular que funciona cabe numa página e vale para os dois lados. O que escrever, o que deixar de fora e um acordo gratuito para imprimir."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Um contrato de celular para crianças e adolescentes: o que escrever, com material para imprimir'
+description: Um contrato de celular que funciona cabe numa página e vale para os dois lados. O que escrever, o que deixar de fora e um acordo gratuito para imprimir.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

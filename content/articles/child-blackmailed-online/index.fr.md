@@ -1,9 +1,9 @@
 ---
 translationKey: child-blackmailed-online
-title: "Mon enfant est victime de chantage en ligne : que faire"
-description: "On menace de diffuser une photo de votre enfant s'il ne paie pas ou n'en envoie pas d'autres. Restez avec lui, ne payez plus, gardez les preuves, pas l'image."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Mon enfant est victime de chantage en ligne : que faire'
+description: On menace de diffuser une photo de votre enfant s'il ne paie pas ou n'en envoie pas d'autres. Restez avec lui, ne payez plus, gardez les preuves, pas l'image.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

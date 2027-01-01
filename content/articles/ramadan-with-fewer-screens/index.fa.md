@@ -1,13 +1,13 @@
 ---
 translationKey: ramadan-with-fewer-screens
 title: رمضان با بچه‌ها و صفحه‌نمایش کمتر، با جدول برچسب ۳۰ روزه
-description: "یک جدول برچسب ۳۰ روزهٔ رایگان برای رمضان چاپ کنید، با ۳۰ کار کوچک برای بچه‌های ۴ تا ۱۴ سال، هر روز یکی، دور از صفحه‌نمایش، تا عید فطر."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: یک جدول برچسب ۳۰ روزهٔ رایگان برای رمضان چاپ کنید، با ۳۰ کار کوچک برای بچه‌های ۴ تا ۱۴ سال، هر روز یکی، دور از صفحه‌نمایش، تا عید فطر.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 seo:
-  title: "رمضان با بچه‌ها: جدول برچسب ۳۰ روزه"
+  title: 'رمضان با بچه‌ها: جدول برچسب ۳۰ روزه'
 sourceLocale: en
 translation:
   status: machine

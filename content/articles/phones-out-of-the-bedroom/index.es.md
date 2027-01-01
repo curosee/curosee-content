@@ -1,9 +1,9 @@
 ---
 translationKey: phones-out-of-the-bedroom
-title: "Móviles fuera del dormitorio de noche, también adolescentes"
-description: "De noche, el móvil hace varias tareas. Pacta el cambio durante el día, sustituye cada tarea y lleva todos los móviles de casa a un solo cargador la misma noche."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Móviles fuera del dormitorio de noche, también adolescentes
+description: De noche, el móvil hace varias tareas. Pacta el cambio durante el día, sustituye cada tarea y lleva todos los móviles de casa a un solo cargador la misma noche.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

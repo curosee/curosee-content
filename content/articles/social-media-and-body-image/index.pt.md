@@ -1,22 +1,22 @@
 ---
 translationKey: social-media-and-body-image
-title: "Redes sociais, imagem corporal e autoestima: como ajudar seu filho"
-description: "Comparar-se com fotos editadas na internet pode afetar como as crianças se sentem com o próprio corpo. Veja como funciona e como ajudar meninas e meninos."
-date: "2023-08-02"
-updated: "2026-12-11"
+title: 'Redes sociais, imagem corporal e autoestima: como ajudar seu filho'
+description: Comparar-se com fotos editadas na internet pode afetar como as crianças se sentem com o próprio corpo. Veja como funciona e como ajudar meninas e meninos.
+date: 2023-08-02
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants/cover.webp
 imageAlt: Uma menina sorridente de cabelo longo e cacheado digita num notebook sobre uma mesa de madeira, com estantes de livros ao fundo
 faq:
   - q: O Instagram causa transtornos alimentares?
-    a: "A pesquisa não consegue dizer que um único aplicativo causa transtornos alimentares, que têm muitas causas. Mas a Associação Americana de Psicologia (2023) observa que usar as redes sociais para comparar a aparência está ligado a uma imagem corporal pior e a preocupações com a alimentação, e aconselha limitar conteúdos centrados na aparência. Se a alimentação ou os exercícios do seu filho preocupam você, converse cedo com um médico."
+    a: A pesquisa não consegue dizer que um único aplicativo causa transtornos alimentares, que têm muitas causas. Mas a Associação Americana de Psicologia (2023) observa que usar as redes sociais para comparar a aparência está ligado a uma imagem corporal pior e a preocupações com a alimentação, e aconselha limitar conteúdos centrados na aparência. Se a alimentação ou os exercícios do seu filho preocupam você, converse cedo com um médico.
   - q: Meu filho é obcecado por curtidas. O que posso fazer?
-    a: "As curtidas podem parecer uma pontuação. Converse com curiosidade, sem julgar: \"O que faz uma publicação ganhar curtidas? Como você se sente quando uma não ganha?\" Alguns aplicativos permitem esconder o número de curtidas; experimentem juntos por uma semana. Ajude seu filho a dedicar tempo a coisas que não dependem de aprovação, como um esporte, um instrumento ou um trabalho manual."
+    a: 'As curtidas podem parecer uma pontuação. Converse com curiosidade, sem julgar: "O que faz uma publicação ganhar curtidas? Como você se sente quando uma não ganha?" Alguns aplicativos permitem esconder o número de curtidas; experimentem juntos por uma semana. Ajude seu filho a dedicar tempo a coisas que não dependem de aprovação, como um esporte, um instrumento ou um trabalho manual.'
   - q: Devo elogiar a aparência do meu filho?
-    a: "Um “você está bonito” de vez em quando não tem problema, mas deixe a aparência de fora se seu filho está infeliz com o corpo ou se a alimentação dele mudou. Faça a maior parte dos elogios sobre quem seu filho é e o que ele faz: gentileza, esforço, humor, habilidades. Evite comentários sobre o tamanho ou o formato do corpo, inclusive do seu, porque as crianças prestam atenção em como os adultos falam sobre corpos."
+    a: 'Um “você está bonito” de vez em quando não tem problema, mas deixe a aparência de fora se seu filho está infeliz com o corpo ou se a alimentação dele mudou. Faça a maior parte dos elogios sobre quem seu filho é e o que ele faz: gentileza, esforço, humor, habilidades. Evite comentários sobre o tamanho ou o formato do corpo, inclusive do seu, porque as crianças prestam atenção em como os adultos falam sobre corpos.'
 seo:
-  title: "Redes sociais e imagem corporal: como ajudar seu filho"
+  title: 'Redes sociais e imagem corporal: como ajudar seu filho'
 sourceLocale: en
 translation:
   status: machine

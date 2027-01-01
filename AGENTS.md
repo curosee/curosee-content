@@ -61,7 +61,7 @@ The body of an article takes one of five formats: `docs/editorial/editorial-line
 
 1. **Branch** from `main`: `content/<topic>`, `i18n/<locale>-<key>`, `fix/<topic>`, `docs/<topic>`. One topic per branch.
 2. **Edit** only what the task needs.
-3. **Verify:** `npm run content:check` and `npm test` pass, every link and source you added was opened.
+3. **Verify:** `npm run content:format` (the editor's YAML style, so later editor saves change no formatting), then `npm run content:check` and `npm test` pass, and every link and source you added was opened.
 4. **Commit** with a conventional message (`content: write <slug>`, `i18n(fa): <slug>`, `fix: correct WHO year in <slug>`).
 5. **Open a PR to `main`:** what changed and why, languages, anything you could not verify.
 6. **Never** push to `main`, merge work that only its author has checked, force-push someone else's branch, or commit secrets, personal data or real children's details.

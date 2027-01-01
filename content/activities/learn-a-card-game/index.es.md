@@ -8,20 +8,37 @@ steps:
   - Jueguen tres rondas y que reparta una persona distinta cada vez.
   - La próxima vez, quien gane elige o inventa una regla nueva.
 offlineNudge: Una baraja cabe en cualquier bolso y nunca hay que cargarla.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 20
 durationMax: 45
 setting: indoor
-season: [any]
-occasions: [dinner, rainy-day, waiting]
+season:
+  - any
+occasions:
+  - dinner
+  - rainy-day
+  - waiting
 energy: calm
-who: [pair, family, group]
+who:
+  - pair
+  - family
+  - group
 prep: none
 supervision: nearby
-skills: [numeracy, memory, connection]
-materials: [playing-cards]
+skills:
+  - numeracy
+  - memory
+  - connection
+materials:
+  - playing-cards
 glyph: board-game
-pairsWith: [gaming]
+pairsWith:
+  - gaming
 sourceLocale: en
-translation: { status: machine, sourceHash: 9c9164612bccf0ee }
+translation:
+  status: machine
+  sourceHash: 9c9164612bccf0ee
 ---

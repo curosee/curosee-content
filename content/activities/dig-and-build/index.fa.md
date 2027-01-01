@@ -9,20 +9,37 @@ steps:
   - آخر کار دست‌ها را خوب بشویید.
 offlineNudge: دست‌های خاکی نشانهٔ یک بعدازظهر خوب بدون صفحه‌نمایش است.
 safetyNote: مراقب نوپاها باشید که شن یا خاک نخورند؛ بعد دستشان را بشویید و از آفتاب محافظتشان کنید.
-ageBands: ['0-2', '3-5', '6-8']
+ageBands:
+  - 0-2
+  - 3-5
+  - 6-8
 durationMin: 20
 durationMax: 45
 setting: outdoor
-season: [spring, summer]
-occasions: [weekend]
+season:
+  - spring
+  - summer
+occasions:
+  - weekend
 energy: active
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: light
 supervision: active
-skills: [sensory, gross-motor, imagination]
-materials: [bucket, plastic-cups, large-spoons]
-hazards: [sun]
+skills:
+  - sensory
+  - gross-motor
+  - imagination
+materials:
+  - bucket
+  - plastic-cups
+  - large-spoons
+hazards:
+  - sun
 glyph: bucket
 sourceLocale: en
-translation: { status: machine, sourceHash: 79fa1b00845c40c4 }
+translation:
+  status: machine
+  sourceHash: 79fa1b00845c40c4
 ---

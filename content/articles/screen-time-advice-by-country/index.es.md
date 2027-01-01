@@ -1,11 +1,11 @@
 ---
 translationKey: screen-time-advice-by-country
-title: "Límites de tiempo de pantalla por país y qué cuenta cada uno"
+title: Límites de tiempo de pantalla por país y qué cuenta cada uno
 seo:
-  title: "Tiempo de pantalla recomendado por país y edad (2026)"
+  title: Tiempo de pantalla recomendado por país y edad (2026)
 description: Lo que aconseja cada país sobre pantallas. España cuenta los deberes; Canadá y Australia, solo el ocio; la OMS, EE. UU. y Francia no dan cifra desde los 5.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

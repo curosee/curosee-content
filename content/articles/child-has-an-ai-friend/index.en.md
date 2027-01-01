@@ -1,9 +1,9 @@
 ---
 translationKey: child-has-an-ai-friend
-title: "My child has an AI friend: should I worry?"
-description: "An AI friend is a worry when it replaces people, turns secret or sexual, or hears what your child tells no one else. Ask about it as you would a new friend."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'My child has an AI friend: should I worry?'
+description: An AI friend is a worry when it replaces people, turns secret or sexual, or hears what your child tells no one else. Ask about it as you would a new friend.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

@@ -1,9 +1,9 @@
 ---
 translationKey: screens-at-the-dinner-table
-title: "Pantallas en la mesa: cómo recuperar las comidas en familia"
+title: 'Pantallas en la mesa: cómo recuperar las comidas en familia'
 description: Las comidas en familia sin pantallas dan a los niños tiempo para hablar y disfrutar. Empieza con una comida a la semana y un juego sencillo en la mesa.
-date: "2024-02-29"
-updated: "2026-12-11"
+date: 2024-02-29
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication/cover.webp

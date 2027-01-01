@@ -1,9 +1,9 @@
 ---
 translationKey: posting-photos-of-children
-title: "Faut-il publier des photos de ses enfants sur les réseaux ?"
+title: Faut-il publier des photos de ses enfants sur les réseaux ?
 description: "Oui, comme dans un album de famille, pas sur une affiche : en privé, sans rien qui montre où est votre enfant, et des photos qu'il aimera revoir à 15 ans."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

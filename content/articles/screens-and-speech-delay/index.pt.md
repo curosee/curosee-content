@@ -1,9 +1,9 @@
 ---
 translationKey: screens-and-speech-delay
-title: "Telas podem atrasar a fala da criança? O que os estudos mostram"
-description: "Muito tempo de tela nos primeiros anos está ligado a uma fala mais lenta. Mas quem fala tarde precisa de teste de audição e avaliação de fala, com ou sem telas."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Telas podem atrasar a fala da criança? O que os estudos mostram
+description: Muito tempo de tela nos primeiros anos está ligado a uma fala mais lenta. Mas quem fala tarde precisa de teste de audição e avaliação de fala, com ou sem telas.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

@@ -8,20 +8,33 @@ steps:
   - Ajude seu filho a imitar, ou mexa as mãozinhas dele com delicadeza.
   - Repitam as favoritas; os pequenos adoram a mesma cantiga muitas vezes.
 offlineNudge: Salas de espera e cadeirinhas de carro são ótimas para cantigas, sem celular.
-ageBands: ['0-2', '3-5']
+ageBands:
+  - 0-2
+  - 3-5
 durationMin: 5
 durationMax: 10
 setting: both
-season: [any]
-occasions: [car, waiting, bedtime]
+season:
+  - any
+occasions:
+  - car
+  - waiting
+  - bedtime
 energy: calm
-who: [pair]
+who:
+  - pair
 prep: none
 supervision: active
-skills: [language, music, fine-motor]
+skills:
+  - language
+  - music
+  - fine-motor
 materials: []
 glyph: music
-pairsWith: [video]
+pairsWith:
+  - video
 sourceLocale: en
-translation: { status: machine, sourceHash: db9e7a318e2af97e }
+translation:
+  status: machine
+  sourceHash: db9e7a318e2af97e
 ---

@@ -1,9 +1,9 @@
 ---
 translationKey: what-counts-as-screen-time
-title: "O que conta como tempo de tela? TV, lição de casa, e-readers e ligações"
-description: "A TV conta como tempo de tela, e também filmes, vídeos e a maioria dos jogos. Lição de casa e ligar para a vovó não. Doze coisas do dia a dia em uma tabela."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: O que conta como tempo de tela? TV, lição de casa, e-readers e ligações
+description: A TV conta como tempo de tela, e também filmes, vídeos e a maioria dos jogos. Lição de casa e ligar para a vovó não. Doze coisas do dia a dia em uma tabela.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

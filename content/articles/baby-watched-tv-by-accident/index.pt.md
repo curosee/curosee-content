@@ -1,9 +1,9 @@
 ---
 translationKey: baby-watched-tv-by-accident
-title: "Meu bebê assistiu TV sem querer: devo me preocupar?"
-description: "Seu bebê assistiu TV por uma tarde? Os estudos que encontram relações perguntaram sobre um dia comum, em horas. Desligue, dispense a culpa e olhe a semana."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Meu bebê assistiu TV sem querer: devo me preocupar?'
+description: Seu bebê assistiu TV por uma tarde? Os estudos que encontram relações perguntaram sobre um dia comum, em horas. Desligue, dispense a culpa e olhe a semana.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

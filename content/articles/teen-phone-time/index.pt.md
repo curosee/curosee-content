@@ -2,8 +2,8 @@
 translationKey: teen-phone-time
 title: Quanto tempo de tela é normal para um adolescente de 14 anos?
 description: Várias horas por dia são comuns aos 14 anos, então o total diz pouco. Pergunte se é o tempo que ele quer e observe o sono, a escola, os amigos e o humor.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

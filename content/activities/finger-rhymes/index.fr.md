@@ -8,20 +8,33 @@ steps:
   - Aidez votre enfant à imiter les gestes, ou guidez doucement ses mains.
   - Recommencez les préférées ; les petits adorent entendre la même comptine encore et encore.
 offlineNudge: Salles d’attente et sièges auto sont parfaits pour les comptines, sans téléphone.
-ageBands: ['0-2', '3-5']
+ageBands:
+  - 0-2
+  - 3-5
 durationMin: 5
 durationMax: 10
 setting: both
-season: [any]
-occasions: [car, waiting, bedtime]
+season:
+  - any
+occasions:
+  - car
+  - waiting
+  - bedtime
 energy: calm
-who: [pair]
+who:
+  - pair
 prep: none
 supervision: active
-skills: [language, music, fine-motor]
+skills:
+  - language
+  - music
+  - fine-motor
 materials: []
 glyph: music
-pairsWith: [video]
+pairsWith:
+  - video
 sourceLocale: en
-translation: { status: machine, sourceHash: db9e7a318e2af97e }
+translation:
+  status: machine
+  sourceHash: db9e7a318e2af97e
 ---

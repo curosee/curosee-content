@@ -1,9 +1,9 @@
 ---
 translationKey: do-social-media-bans-work
-title: "Do social media bans work? What Australia shows so far"
-description: "By 11 December 2026, Australia's under-16 ban had cut accounts, but most teens still used the apps, and no study we could find had measured wellbeing."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Do social media bans work? What Australia shows so far
+description: By 11 December 2026, Australia's under-16 ban had cut accounts, but most teens still used the apps, and no study we could find had measured wellbeing.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

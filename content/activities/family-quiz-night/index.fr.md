@@ -8,20 +8,36 @@ steps:
   - Animez le quiz chacun votre tour et notez les points sur une feuille.
   - Le gagnant choisit le dessert ou la prochaine activité en famille.
 offlineNudge: Interdit de chercher la réponse. Elle est dans vos têtes.
-ageBands: ['9-12', '13-17']
+ageBands:
+  - 9-12
+  - 13-17
 durationMin: 30
 durationMax: 45
 setting: indoor
-season: [any]
-occasions: [dinner, weekend]
+season:
+  - any
+occasions:
+  - dinner
+  - weekend
 energy: moderate
-who: [family, group]
+who:
+  - family
+  - group
 prep: light
 supervision: nearby
-skills: [memory, conversation, literacy]
-materials: [paper, pencils]
+skills:
+  - memory
+  - conversation
+  - literacy
+materials:
+  - paper
+  - pencils
 glyph: question
-pairsWith: [gaming, browsing]
+pairsWith:
+  - gaming
+  - browsing
 sourceLocale: en
-translation: { status: machine, sourceHash: 10e96b370c686f8c }
+translation:
+  status: machine
+  sourceHash: 10e96b370c686f8c
 ---
