@@ -2,6 +2,9 @@
 import { parseCsp } from './headers.mjs';
 
 export const REPO = 'curosee/curosee-content';
+/** The editor's origin. The sign-in helper (editor-auth) is served on it at /oauth, behind Cloudflare Access. */
+export const EDITOR_ORIGIN = 'https://editor.curosee.com';
+export const AUTH_ENDPOINT = 'oauth/authorize';
 export const LOCALES = ['en', 'fr', 'es', 'ar', 'fa', 'pt'];
 
 /** Origins the editor may contact besides itself. Anything else in connect-src fails the check. */
@@ -32,13 +35,9 @@ export function checkConfigPolicy(config, csp) {
   if (backend.repo !== REPO) errors.push(`backend.repo must be ${REPO}`);
   if (backend.branch !== 'main') errors.push('backend.branch must be main');
   if (backend.open_authoring) errors.push('open_authoring must stay off (it needs an OAuth app with access to all repositories)');
-  let authOrigin;
-  try {
-    authOrigin = new URL(backend.base_url).origin;
-    if (!backend.base_url.startsWith('https://')) errors.push('backend.base_url must be https');
-  } catch {
-    errors.push('backend.base_url must be the auth Worker URL');
-  }
+  // Sign-in goes to editor-auth on the editor's own origin (same Access session, no extra CSP origin).
+  if (backend.base_url !== EDITOR_ORIGIN) errors.push(`backend.base_url must be ${EDITOR_ORIGIN} (editor-auth is served there at /oauth)`);
+  if (backend.auth_endpoint !== AUTH_ENDPOINT) errors.push(`backend.auth_endpoint must be ${AUTH_ENDPOINT}`);
   if (config.publish_mode !== 'editorial_workflow') errors.push('publish_mode must be editorial_workflow (every change is a pull request)');
   if (config.output?.omit_empty_optional_fields !== true) errors.push('output.omit_empty_optional_fields must be true (the schemas reject null and "")');
   if (config.editor?.preview !== false) errors.push('editor.preview must be false (no preview pane: it would not match the site and renders HTML)');
@@ -81,7 +80,7 @@ export function checkConfigPolicy(config, csp) {
   if (defaults?.captioned_images !== false) errors.push('field_defaults: captioned_images must be false (captions are written as HTML, which content:check rejects)');
   if (defaults?.linked_images !== false) errors.push('field_defaults: linked_images must be false');
 
-  errors.push(...checkCsp(csp, authOrigin));
+  errors.push(...checkCsp(csp));
   return errors;
 }
 
