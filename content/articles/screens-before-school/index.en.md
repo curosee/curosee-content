@@ -1,13 +1,13 @@
 ---
 translationKey: screens-before-school
-title: "Screens in the morning before school: why it goes wrong and what to do instead"
-description: "On school mornings, the easiest screen to switch off is the one that never went on. Six steps that start the evening before, with words to say."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Screens in the morning before school: why it goes wrong and what to do instead'
+description: On school mornings, the easiest screen to switch off is the one that never went on. Six steps that start the evening before, with words to say.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Screens in the morning before school: what to do instead"
+  title: 'Screens in the morning before school: what to do instead'
 sourceLocale: en
 translation:
   status: source

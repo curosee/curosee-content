@@ -2,8 +2,8 @@
 translationKey: screens-and-social-skills
 title: As telas prejudicam as habilidades sociais das crianças? Como desenvolvê-las
 description: As telas se associam a pequenos efeitos sociais e emocionais, nos dois sentidos. Crianças aprendem a conviver brincando, conversando e praticando com pessoas.
-date: "2023-08-03"
-updated: "2026-12-11"
+date: 2023-08-03
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants/children-classroom-craft-table.webp
@@ -13,7 +13,7 @@ faq:
   - q: As telas podem tornar uma criança autista?
     a: Não há boas evidências de que possam. Uma revisão de 2023 com 46 estudos (Ophir e colegas, JAMA Network Open) concluiu que a ligação apontada não tem respaldo sólido. O autismo tem origem sobretudo genética, como mostrou um estudo de 2019 com dois milhões de crianças em cinco países (Bai e colegas, JAMA Psychiatry). Algumas crianças autistas se sentem muito atraídas por telas. Se seu filho não responde ao próprio nome, raramente aponta ou compartilha a atenção, ou perde palavras ou habilidades, procure um médico logo. Não espere para ver se menos tempo de tela ajuda.
   - q: Meu filho é filho único. As telas importam mais?
-    a: "Não necessariamente. Filhos únicos desenvolvem habilidades sociais como as outras crianças: no tempo com os pais, parentes e amigos, na creche ou na escola, em clubes e em encontros para brincar. O que importa é que as telas não ocupem o lugar dessas oportunidades. Convidar um amigo para vir em casa, entrar num clube ou jogar um jogo de tabuleiro com você são práticas úteis."
+    a: 'Não necessariamente. Filhos únicos desenvolvem habilidades sociais como as outras crianças: no tempo com os pais, parentes e amigos, na creche ou na escola, em clubes e em encontros para brincar. O que importa é que as telas não ocupem o lugar dessas oportunidades. Convidar um amigo para vir em casa, entrar num clube ou jogar um jogo de tabuleiro com você são práticas úteis.'
   - q: Chamadas de vídeo com primos ou avós contam como tempo de tela?
     a: Elas usam uma tela, mas são diferentes de assistir sozinho. Uma chamada de vídeo é uma conversa de verdade, com vez de falar, rostos e sentimentos, sobretudo quando um adulto ajuda a criança pequena a participar. Muitas famílias as usam para ficar perto de parentes que moram longe. Aproveitem, e mantenham também muita brincadeira ao vivo.
 seo:

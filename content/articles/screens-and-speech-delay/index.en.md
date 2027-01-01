@@ -1,9 +1,9 @@
 ---
 translationKey: screens-and-speech-delay
-title: "Can screens delay a child's speech? What studies show"
-description: "Lots of screen time in the first years is linked with slower talking. But a late talker needs a hearing check and a speech assessment, whatever the screens."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Can screens delay a child's speech? What studies show
+description: Lots of screen time in the first years is linked with slower talking. But a late talker needs a hearing check and a speech assessment, whatever the screens.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

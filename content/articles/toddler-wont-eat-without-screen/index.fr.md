@@ -1,13 +1,13 @@
 ---
 translationKey: toddler-wont-eat-without-screen
 title: "Mon enfant ne mange pas sans écran : un repas d'abord"
-description: "Votre tout-petit ne mange pas sans la télé ? Gardez le même repas et retirez l'écran, une petite étape tous les deux jours, à un repas calme. Plan de 14 jours."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: Votre tout-petit ne mange pas sans la télé ? Gardez le même repas et retirez l'écran, une petite étape tous les deux jours, à un repas calme. Plan de 14 jours.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Il ne mange pas sans écran ? Un plan sur deux semaines"
+  title: Il ne mange pas sans écran ? Un plan sur deux semaines
 sourceLocale: en
 translation:
   status: machine

@@ -8,20 +8,32 @@ steps:
   - Help your child copy the moves, or gently move their hands.
   - Repeat favourites; little ones love the same rhyme many times.
 offlineNudge: Waiting rooms and car seats are perfect for rhymes, no phone needed.
-ageBands: ['0-2', '3-5']
+ageBands:
+  - 0-2
+  - 3-5
 durationMin: 5
 durationMax: 10
 setting: both
-season: [any]
-occasions: [car, waiting, bedtime]
+season:
+  - any
+occasions:
+  - car
+  - waiting
+  - bedtime
 energy: calm
-who: [pair]
+who:
+  - pair
 prep: none
 supervision: active
-skills: [language, music, fine-motor]
+skills:
+  - language
+  - music
+  - fine-motor
 materials: []
 glyph: music
-pairsWith: [video]
+pairsWith:
+  - video
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

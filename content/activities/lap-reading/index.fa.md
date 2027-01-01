@@ -8,19 +8,30 @@ steps:
   - به تصویرها اشاره کنید، اسمشان را بگویید و صدایشان را دربیاورید، مثل «گاو می‌گوید ما».
   - بگذارید کودکتان صفحه‌ها را ورق بزند، حتی برعکس، و اگر خواست دوباره بخوانید.
 offlineNudge: صدای شما و یک کتاب برای زبان‌آموزی نوزاد از هر صفحه‌نمایشی بهتر است.
-ageBands: ['0-2']
+ageBands:
+  - 0-2
 durationMin: 5
 durationMax: 15
 setting: indoor
-season: [any]
-occasions: [bedtime, morning]
+season:
+  - any
+occasions:
+  - bedtime
+  - morning
 energy: calm
-who: [pair]
+who:
+  - pair
 prep: none
 supervision: active
-skills: [language, connection, literacy]
-materials: [picture-books]
+skills:
+  - language
+  - connection
+  - literacy
+materials:
+  - picture-books
 glyph: book
 sourceLocale: en
-translation: { status: machine, sourceHash: 4ffa4bb2b6d05538 }
+translation:
+  status: machine
+  sourceHash: 4ffa4bb2b6d05538
 ---

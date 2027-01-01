@@ -2,8 +2,8 @@
 translationKey: middle-school-phone-rules
 title: "Screens in middle school: a parent's guide (ages 10 to 14)"
 description: Once your child has a phone, focus on group-chat rules, homework without notifications, phones out of the bedroom at night and one offline activity.
-date: "2024-02-08"
-updated: "2026-12-11"
+date: 2024-02-08
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/boy-and-girl-outdoors.webp

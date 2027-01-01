@@ -1,20 +1,20 @@
 ---
 translationKey: help-teens-with-fomo
-title: "FOMO and the pressure to stay connected: how to ease it"
+title: 'FOMO and the pressure to stay connected: how to ease it'
 description: FOMO is the worry that others are having fun without you. Apps make it louder with streaks and alerts. A few settings and clear reply times can ease it.
-date: "2023-08-10"
-updated: "2026-12-11"
+date: 2023-08-10
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/stress-et-reseaux-sociaux-un-lien-complexe/phone-social-app-icons.webp
 imageAlt: A smartphone lies on a table, its screen showing the icons of several messaging and social media apps.
 faq:
   - q: Is it better to turn off notifications or delete the apps?
-    a: "We would start with notifications. Turning off alerts for everything except calls and messages from close family and friends lowers the noise without cutting your teen off. If an app still leaves them feeling worse, try a break of a week or two and see how it feels. Let your teen choose: it is easier to keep to a decision they made themselves."
+    a: 'We would start with notifications. Turning off alerts for everything except calls and messages from close family and friends lowers the noise without cutting your teen off. If an app still leaves them feeling worse, try a break of a week or two and see how it feels. Let your teen choose: it is easier to keep to a decision they made themselves.'
   - q: What should we do about streaks?
-    a: "Streaks reward opening an app every day, so losing one can feel like letting a friend down. Talk about it openly: it is the app, not the friendship, that counts the days. Some friends agree to drop streaks together, or to pause them during holidays or exams. Your teen can also tell friends in advance that they will be offline for a while."
+    a: 'Streaks reward opening an app every day, so losing one can feel like letting a friend down. Talk about it openly: it is the app, not the friendship, that counts the days. Some friends agree to drop streaks together, or to pause them during holidays or exams. Your teen can also tell friends in advance that they will be offline for a while.'
   - q: How can my teen tell friends they won't reply straight away?
-    a: "Keep it short and friendly, and make it about habits, not about the friends. For example: \"I'm putting my phone away in the evenings, so I'll reply in the morning. If it's urgent, call me.\" Friends may feel the same pressure and be glad that someone says it first. You can also suggest agreeing on reply times as a group."
+    a: 'Keep it short and friendly, and make it about habits, not about the friends. For example: "I''m putting my phone away in the evenings, so I''ll reply in the morning. If it''s urgent, call me." Friends may feel the same pressure and be glad that someone says it first. You can also suggest agreeing on reply times as a group.'
 sourceLocale: en
 translation:
   status: source

@@ -1,9 +1,9 @@
 ---
 translationKey: ten-days-without-screens
-title: "10 jours sans écrans : soutenir votre enfant et jouer le jeu"
-description: "Pour le défi des 10 jours sans écrans, préparez-le dans notre outil, prévoyez les heures vides avant le jour 1, et comptez les jours tenus, pas les écarts."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: '10 jours sans écrans : soutenir votre enfant et jouer le jeu'
+description: Pour le défi des 10 jours sans écrans, préparez-le dans notre outil, prévoyez les heures vides avant le jour 1, et comptez les jours tenus, pas les écarts.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

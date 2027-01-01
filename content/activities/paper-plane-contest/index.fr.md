@@ -7,21 +7,37 @@ steps:
   - Marquez une ligne de départ avec du ruban adhésif et lancez chacun votre tour.
   - Remettez des prix pour le vol le plus long, le plus de temps en l’air et le plus beau looping.
   - Modifiez un seul pli à la fois et observez ce qui change.
-offlineNudge: "Remplacez un niveau de jeu par un essai en vol : pliez, lancez, améliorez."
-ageBands: ['6-8', '9-12', '13-17']
+offlineNudge: 'Remplacez un niveau de jeu par un essai en vol : pliez, lancez, améliorez.'
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 20
 durationMax: 40
 setting: both
-season: [any]
-occasions: [rainy-day, weekend]
+season:
+  - any
+occasions:
+  - rainy-day
+  - weekend
 energy: moderate
-who: [family, group]
+who:
+  - family
+  - group
 prep: none
 supervision: nearby
-skills: [science, fine-motor, problem-solving]
-materials: [paper, tape]
+skills:
+  - science
+  - fine-motor
+  - problem-solving
+materials:
+  - paper
+  - tape
 glyph: paper-plane
-pairsWith: [gaming]
+pairsWith:
+  - gaming
 sourceLocale: en
-translation: { status: machine, sourceHash: a853f40a903d655c }
+translation:
+  status: machine
+  sourceHash: a853f40a903d655c
 ---

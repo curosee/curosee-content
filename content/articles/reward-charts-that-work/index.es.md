@@ -1,13 +1,13 @@
 ---
 translationKey: reward-charts-that-work
-title: "Tabla de recompensas: cómo usarla sin peleas (imprimible)"
+title: 'Tabla de recompensas: cómo usarla sin peleas (imprimible)'
 description: Imprime gratis una tabla de recompensas de 7 días, elige un hábito que tu hijo pueda lograr, elógialo en voz alta y retírala antes de que se vuelva un trato.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 seo:
-  title: "Tablas de recompensas para imprimir gratis: 7, 14 y 30 días"
+  title: 'Tablas de recompensas para imprimir gratis: 7, 14 y 30 días'
 sourceLocale: en
 translation:
   status: machine

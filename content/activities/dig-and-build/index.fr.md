@@ -9,20 +9,37 @@ steps:
   - Lavez-vous bien les mains à la fin.
 offlineNudge: Des mains sales sont le signe d’un bon après-midi sans écran.
 safetyNote: Surveillez de près les tout-petits pour qu’ils ne mangent ni sable ni terre ; lavez les mains après et protégez-les du soleil.
-ageBands: ['0-2', '3-5', '6-8']
+ageBands:
+  - 0-2
+  - 3-5
+  - 6-8
 durationMin: 20
 durationMax: 45
 setting: outdoor
-season: [spring, summer]
-occasions: [weekend]
+season:
+  - spring
+  - summer
+occasions:
+  - weekend
 energy: active
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: light
 supervision: active
-skills: [sensory, gross-motor, imagination]
-materials: [bucket, plastic-cups, large-spoons]
-hazards: [sun]
+skills:
+  - sensory
+  - gross-motor
+  - imagination
+materials:
+  - bucket
+  - plastic-cups
+  - large-spoons
+hazards:
+  - sun
 glyph: bucket
 sourceLocale: en
-translation: { status: machine, sourceHash: 79fa1b00845c40c4 }
+translation:
+  status: machine
+  sourceHash: 79fa1b00845c40c4
 ---

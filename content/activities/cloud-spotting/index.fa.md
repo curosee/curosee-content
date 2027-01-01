@@ -9,19 +9,35 @@ steps:
   - دربارهٔ یکی از ابرها یک قصهٔ کوتاه بسازید.
 offlineNudge: به بالا نگاه کنید، نه پایین. آسمان هر دقیقه تصویر تازه‌ای دارد.
 safetyNote: هرگز مستقیم به خورشید نگاه نکنید؛ پشت به خورشید یا در سایه دراز بکشید.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 10
 durationMax: 20
 setting: outdoor
-season: [spring, summer, autumn]
-occasions: [weekend, after-school]
+season:
+  - spring
+  - summer
+  - autumn
+occasions:
+  - weekend
+  - after-school
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: none
 supervision: nearby
-skills: [imagination, observation, calm]
-materials: [blankets]
+skills:
+  - imagination
+  - observation
+  - calm
+materials:
+  - blankets
 glyph: cloud
 sourceLocale: en
-translation: { status: machine, sourceHash: af877903de2eef97 }
+translation:
+  status: machine
+  sourceHash: af877903de2eef97
 ---

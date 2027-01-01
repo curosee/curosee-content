@@ -8,20 +8,37 @@ steps:
   - سه دست بازی کنید و هر بار یک نفر دیگر ورق پخش کند.
   - دفعهٔ بعد برنده یک قانون تازه انتخاب یا ابداع می‌کند.
 offlineNudge: یک دست ورق در هر کیفی جا می‌شود و هیچ‌وقت شارژ لازم ندارد.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 20
 durationMax: 45
 setting: indoor
-season: [any]
-occasions: [dinner, rainy-day, waiting]
+season:
+  - any
+occasions:
+  - dinner
+  - rainy-day
+  - waiting
 energy: calm
-who: [pair, family, group]
+who:
+  - pair
+  - family
+  - group
 prep: none
 supervision: nearby
-skills: [numeracy, memory, connection]
-materials: [playing-cards]
+skills:
+  - numeracy
+  - memory
+  - connection
+materials:
+  - playing-cards
 glyph: board-game
-pairsWith: [gaming]
+pairsWith:
+  - gaming
 sourceLocale: en
-translation: { status: machine, sourceHash: 9c9164612bccf0ee }
+translation:
+  status: machine
+  sourceHash: 9c9164612bccf0ee
 ---

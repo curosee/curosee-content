@@ -1,9 +1,9 @@
 ---
 translationKey: screens-and-speech-delay
-title: "Écrans et retard de parole : ce que disent les études"
-description: "Beaucoup d'écrans très tôt vont de pair avec une parole plus lente. Mais un enfant qui parle tard doit faire tester son audition et sa parole, écrans ou pas."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Écrans et retard de parole : ce que disent les études'
+description: Beaucoup d'écrans très tôt vont de pair avec une parole plus lente. Mais un enfant qui parle tard doit faire tester son audition et sa parole, écrans ou pas.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

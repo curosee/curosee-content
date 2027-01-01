@@ -1,9 +1,9 @@
 ---
 translationKey: audiobooks-instead-of-screens
-title: "¿Audiolibros, pódcast, cajas de cuentos en vez de pantallas?"
-description: "Un audiolibro no cuenta como tiempo de pantalla. Es un buen cambio si el aparato solo reproduce cuentos, se para solo y suena por altavoz a volumen moderado."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: ¿Audiolibros, pódcast, cajas de cuentos en vez de pantallas?
+description: Un audiolibro no cuenta como tiempo de pantalla. Es un buen cambio si el aparato solo reproduce cuentos, se para solo y suena por altavoz a volumen moderado.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

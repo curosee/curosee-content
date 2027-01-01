@@ -1,9 +1,9 @@
 ---
 translationKey: france-under-15-social-media-law
-title: "Réseaux sociaux avant 15 ans en France : ce que dit la loi"
+title: 'Réseaux sociaux avant 15 ans en France : ce que dit la loi'
 description: "Au 11 décembre 2026, aucune loi n'interdit les réseaux sociaux avant 15 ans : l'interdiction de 2026 a été censurée. Ce qui change : le téléphone au lycée."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

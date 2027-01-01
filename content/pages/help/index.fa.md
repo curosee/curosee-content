@@ -1,14 +1,14 @@
 ---
 translationKey: help
-title: "همین حالا کمک بگیرید"
-description: "اگر شما یا یکی از نزدیکانتان در خطر هستید یا روزهای سختی را می‌گذرانید، شماره‌های اورژانس و خط‌های کمک رایگان و محرمانه را به تفکیک کشور ببینید."
-updated: "2026-12-10"
+title: همین حالا کمک بگیرید
+description: اگر شما یا یکی از نزدیکانتان در خطر هستید یا روزهای سختی را می‌گذرانید، شماره‌های اورژانس و خط‌های کمک رایگان و محرمانه را به تفکیک کشور ببینید.
+updated: 2026-12-10
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "8760aa49ef470f78"
+  sourceHash: 8760aa49ef470f78
 draft: true
-draftReason: "safety page, needs human review: check the help lines (content/guidelines/crisis-resources.yml) and the wording in each locale, then set draft to false (docs/human-review.md)"
+draftReason: 'safety page, needs human review: check the help lines (content/guidelines/crisis-resources.yml) and the wording in each locale, then set draft to false (docs/human-review.md)'
 ---
 
 **اگر کسی در خطر فوری است، همین حالا با شمارهٔ اورژانس محلی تماس بگیرید.**

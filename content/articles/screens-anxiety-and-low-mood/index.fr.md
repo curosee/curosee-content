@@ -1,23 +1,23 @@
 ---
 translationKey: screens-anxiety-and-low-mood
-title: "Écrans, anxiété et déprime chez les enfants et les ados\_: ce qui aide"
-description: "La recherche trouve un lien faible entre écrans et anxiété ou déprime, et il va dans les deux sens. Sommeil, mouvement et relations\_: de bons points de départ."
-date: "2023-12-06"
-updated: "2026-12-11"
+title: 'Écrans, anxiété et déprime chez les enfants et les ados : ce qui aide'
+description: 'La recherche trouve un lien faible entre écrans et anxiété ou déprime, et il va dans les deux sens. Sommeil, mouvement et relations : de bons points de départ.'
+date: 2023-12-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/usage-excessif-des-ecrans-chez-les-enfants-anxiete-et-comportements-affectes/two-people-laptops-kitchen-table.webp
 imageAlt: Deux personnes travaillent sur des ordinateurs portables à une table de cuisine, sur une photo en noir et blanc.
 imageCredit: Alexander Grey / Unsplash
 faq:
-  - q: "Mon ado doit-il supprimer ses réseaux sociaux s'il semble anxieux\_?"
-    a: "Pas forcément. Pour certains ados, une pause aide\_; pour d'autres, les réseaux sociaux sont un lien essentiel avec leurs amis. Commencez par demander ce que chaque appli lui fait ressentir, puis ajustez ensemble\_: couper les notifications, ne plus suivre les comptes qui le font se sentir mal, garder le téléphone hors de la chambre la nuit. Si l'anxiété dure ou s'aggrave, consultez un professionnel."
-  - q: "Le «\_doomscrolling\_» est-il le signe que quelque chose ne va pas\_?"
-    a: "Cela peut l'être. Beaucoup de gens font défiler davantage quand ils se sentent inquiets, seuls ou abattus, et ce défilement peut ensuite les faire se sentir encore moins bien. Ce n'est pas un diagnostic, mais cela mérite une question douce\_: «\_J'ai remarqué que tu es souvent sur ton téléphone tard le soir. Comment tu vas\_?\_» Regardez le sommeil et l'humeur, pas seulement les minutes."
-  - q: "Les amis en ligne peuvent-ils aider un enfant anxieux\_?"
-    a: "Cela arrive. Les amis en ligne peuvent apporter un vrai soutien, surtout aux enfants qui se sentent différents ou isolés là où ils vivent. Mais certaines personnes en ligne se font passer pour quelqu'un d'autre\_: votre enfant ne doit jamais rencontrer un ami en ligne sans vous. Gardez du temps avec des gens qu'il connaît en vrai, réglez bien la confidentialité et faites en sorte qu'il puisse facilement vous dire si quelque chose en ligne le met mal à l'aise."
+  - q: Mon ado doit-il supprimer ses réseaux sociaux s'il semble anxieux ?
+    a: "Pas forcément. Pour certains ados, une pause aide ; pour d'autres, les réseaux sociaux sont un lien essentiel avec leurs amis. Commencez par demander ce que chaque appli lui fait ressentir, puis ajustez ensemble : couper les notifications, ne plus suivre les comptes qui le font se sentir mal, garder le téléphone hors de la chambre la nuit. Si l'anxiété dure ou s'aggrave, consultez un professionnel."
+  - q: Le « doomscrolling » est-il le signe que quelque chose ne va pas ?
+    a: "Cela peut l'être. Beaucoup de gens font défiler davantage quand ils se sentent inquiets, seuls ou abattus, et ce défilement peut ensuite les faire se sentir encore moins bien. Ce n'est pas un diagnostic, mais cela mérite une question douce : « J'ai remarqué que tu es souvent sur ton téléphone tard le soir. Comment tu vas ? » Regardez le sommeil et l'humeur, pas seulement les minutes."
+  - q: Les amis en ligne peuvent-ils aider un enfant anxieux ?
+    a: "Cela arrive. Les amis en ligne peuvent apporter un vrai soutien, surtout aux enfants qui se sentent différents ou isolés là où ils vivent. Mais certaines personnes en ligne se font passer pour quelqu'un d'autre : votre enfant ne doit jamais rencontrer un ami en ligne sans vous. Gardez du temps avec des gens qu'il connaît en vrai, réglez bien la confidentialité et faites en sorte qu'il puisse facilement vous dire si quelque chose en ligne le met mal à l'aise."
 seo:
-  title: "Écrans, anxiété et déprime chez les jeunes\_: ce qui aide"
+  title: 'Écrans, anxiété et déprime chez les jeunes : ce qui aide'
 sourceLocale: en
 translation:
   status: machine

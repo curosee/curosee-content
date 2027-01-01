@@ -1,9 +1,9 @@
 ---
 translationKey: signs-of-online-grooming
-title: "Grooming en ligne : les signes que les parents ratent"
+title: 'Grooming en ligne : les signes que les parents ratent'
 description: "Les signes du grooming se voient rarement à l'écran : cadeaux, flatteries, secrets, passage à une appli privée. Quoi repérer, comment demander, quoi faire."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

@@ -1,9 +1,9 @@
 ---
 translationKey: video-games-and-friendships
-title: "¿Los videojuegos perjudican las amistades? Jugar bien juntos"
-description: "Para muchos niños, jugar es vida social: jugar y charlar con amigos. Cómo mantenerlo amable y seguro, y equilibrarlo con tiempo juntos sin pantallas."
-date: "2024-02-12"
-updated: "2026-12-11"
+title: ¿Los videojuegos perjudican las amistades? Jugar bien juntos
+description: 'Para muchos niños, jugar es vida social: jugar y charlar con amigos. Cómo mantenerlo amable y seguro, y equilibrarlo con tiempo juntos sin pantallas.'
+date: 2024-02-12
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation/cover.webp
@@ -11,13 +11,13 @@ imageAlt: Una persona joven sostiene una tableta y juega a un juego de carreras 
 imageCredit: Onur Binay / Unsplash
 faq:
   - q: Mi hijo solo juega en línea. ¿Tiene amigos de verdad?
-    a: "Es muy posible. Jugar juntos en línea puede ser una amistad real, sobre todo si juega con las mismas personas, habla con ellas y las menciona. Pregunta por ellas con interés. Si solo juega con desconocidos, parece solo o ya no ve a nadie en persona, ayúdale a crear un vínculo fuera de línea, como invitar a casa a un compañero de clase o apuntarse a un club."
+    a: Es muy posible. Jugar juntos en línea puede ser una amistad real, sobre todo si juega con las mismas personas, habla con ellas y las menciona. Pregunta por ellas con interés. Si solo juega con desconocidos, parece solo o ya no ve a nadie en persona, ayúdale a crear un vínculo fuera de línea, como invitar a casa a un compañero de clase o apuntarse a un club.
   - q: ¿A qué edad se puede jugar a juegos cooperativos?
-    a: "Los juegos cooperativos, en los que los jugadores colaboran en lugar de competir, sirven para muchas edades. Muchos juegos de mesa cooperativos sencillos están pensados para niños pequeños, y la caja indica la edad. En los videojuegos, revisa la clasificación por edad, como PEGI en Europa, y prueba el juego tú primero. Jugar en cooperación en la misma habitación es una forma fácil de empezar."
+    a: Los juegos cooperativos, en los que los jugadores colaboran en lugar de competir, sirven para muchas edades. Muchos juegos de mesa cooperativos sencillos están pensados para niños pequeños, y la caja indica la edad. En los videojuegos, revisa la clasificación por edad, como PEGI en Europa, y prueba el juego tú primero. Jugar en cooperación en la misma habitación es una forma fácil de empezar.
   - q: ¿Qué debe hacer mi hijo si unos desconocidos le hablan en el chat de voz?
-    a: "Para los más pequeños, pon el chat en solo amigos, o desactívalo. Con los mayores, acuerden normas: nunca dar datos personales, nunca pasar a una app privada con alguien que no conoce y avisarte si algo le parece raro. Practiquen juntos silenciar, bloquear y denunciar. Prométele que contártelo no significará perder el juego, para que siga hablando contigo."
+    a: 'Para los más pequeños, pon el chat en solo amigos, o desactívalo. Con los mayores, acuerden normas: nunca dar datos personales, nunca pasar a una app privada con alguien que no conoce y avisarte si algo le parece raro. Practiquen juntos silenciar, bloquear y denunciar. Prométele que contártelo no significará perder el juego, para que siga hablando contigo.'
 seo:
-  title: "¿Los videojuegos perjudican las amistades?"
+  title: ¿Los videojuegos perjudican las amistades?
 sourceLocale: en
 translation:
   status: machine

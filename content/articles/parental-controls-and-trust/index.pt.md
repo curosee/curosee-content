@@ -1,9 +1,9 @@
 ---
 translationKey: parental-controls-and-trust
-title: "Controle parental, monitoramento e confiança: mais liberdade dos 10 aos 17 anos"
+title: 'Controle parental, monitoramento e confiança: mais liberdade dos 10 aos 17 anos'
 description: O controle parental ajuda, mas não substitui a conversa. Diga ao seu filho o que você vê e dê mais liberdade aos poucos, conforme ele mostrar que está pronto.
-date: "2024-02-21"
-updated: "2026-12-11"
+date: 2024-02-21
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite/parents-daughter-laptop-table.webp
@@ -11,7 +11,7 @@ imageAlt: Dois pais e a filha sentados a uma mesa olham juntos para um notebook,
 imageCredit: Sofatutor / Unsplash
 faq:
   - q: Devo ler as mensagens do meu adolescente?
-    a: "Como rotina, nós evitaríamos: adolescentes precisam de alguma privacidade, e descobrir que um dos pais anda lendo suas mensagens pode abalar a confiança. É mais justo combinar o que você vai verificar e por quê, e pedir que seu filho venha falar com você se acontecer algo preocupante. Se você tem um motivo sério para temer pela segurança dele, a segurança vem primeiro; conte a ele depois e busque ajuda profissional."
+    a: 'Como rotina, nós evitaríamos: adolescentes precisam de alguma privacidade, e descobrir que um dos pais anda lendo suas mensagens pode abalar a confiança. É mais justo combinar o que você vai verificar e por quê, e pedir que seu filho venha falar com você se acontecer algo preocupante. Se você tem um motivo sério para temer pela segurança dele, a segurança vem primeiro; conte a ele depois e busque ajuda profissional.'
   - q: Compartilhar a localização é uma boa ideia?
     a: Pode ser, se for aberto e combinado. Pode ajudar em coisas práticas, como chegar bem em casa ou se encontrar com alguém. Conversem sobre quando você vai olhar, por exemplo só se ele atrasar, e se vale para os dois lados. Revisem o acordo conforme seu filho cresce. Rastrear em segredo pode ter o efeito contrário quando for descoberto.
   - q: E se meu filho encontrar um jeito de burlar os controles?

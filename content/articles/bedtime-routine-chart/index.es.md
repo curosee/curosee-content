@@ -1,9 +1,9 @@
 ---
 translationKey: bedtime-routine-chart
-title: "Tabla de rutina para dormir: imprímela y haz que funcione"
-description: "Imprime gratis nuestra tabla de rutina para dormir: seis pasos con dibujos, en el mismo orden cada noche. Tu hijo los marca y la tabla, no tú, dice qué toca."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Tabla de rutina para dormir: imprímela y haz que funcione'
+description: 'Imprime gratis nuestra tabla de rutina para dormir: seis pasos con dibujos, en el mismo orden cada noche. Tu hijo los marca y la tabla, no tú, dice qué toca.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

@@ -2,8 +2,8 @@
 translationKey: bedtime-routine-chart
 title: Bedtime routine chart to print, and how to make it stick
 description: Print our free bedtime routine chart, six picture steps in the same order every night. Your child ticks each one, and the chart, not you, says what comes next.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

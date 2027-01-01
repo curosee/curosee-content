@@ -1,9 +1,9 @@
 ---
 translationKey: posting-photos-of-children
-title: "Should I post photos of my kids on social media?"
+title: Should I post photos of my kids on social media?
 description: "Yes, if you share like a family album, not a billboard: privately, with nothing that shows where your child is, and photos they'd be glad to see at 15."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

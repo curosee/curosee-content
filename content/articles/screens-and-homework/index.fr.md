@@ -1,9 +1,9 @@
 ---
 translationKey: screens-and-homework
 title: "Écrans à l'école et devoirs : ce qui aide vraiment à apprendre"
-description: "La technologie aide à apprendre quand elle a un but clair, mais un téléphone tout proche peut distraire. Interdictions, devoirs : ce que dit la recherche."
-date: "2023-12-21"
-updated: "2026-12-11"
+description: 'La technologie aide à apprendre quand elle a un but clair, mais un téléphone tout proche peut distraire. Interdictions, devoirs : ce que dit la recherche.'
+date: 2023-12-21
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation/cover.webp
@@ -13,9 +13,9 @@ faq:
   - q: Peut-on écouter de la musique en travaillant ?
     a: "Cela dépend de l'enfant et de la tâche. Certains enfants se concentrent mieux avec une musique calme, connue et sans paroles ; d'autres préfèrent le silence, surtout pour lire ou apprendre par cœur. Souvent, le vrai problème est l'appareil qui joue la musique : sur un téléphone, les notifications et l'envie de changer de morceau interrompent. Une enceinte ou une playlist téléchargée, notifications coupées, peut mieux marcher."
   - q: Lire sur papier vaut-il mieux que lire sur écran ?
-    a: "Pour le travail scolaire, le papier a souvent un léger avantage. Une revue de 54 études a montré que l'on comprenait un peu mieux les textes sur papier que sur écran, surtout les textes documentaires et quand on lit sous la pression du temps. Pour les histoires lues à son rythme, la différence disparaissait. Si votre enfant doit lire sur écran, fermez les autres applis et laissez-lui le temps."
+    a: Pour le travail scolaire, le papier a souvent un léger avantage. Une revue de 54 études a montré que l'on comprenait un peu mieux les textes sur papier que sur écran, surtout les textes documentaires et quand on lit sous la pression du temps. Pour les histoires lues à son rythme, la différence disparaissait. Si votre enfant doit lire sur écran, fermez les autres applis et laissez-lui le temps.
   - q: Quelles règles pour une tablette de l'école à la maison ?
-    a: "Traitez-la comme un outil scolaire. Elle reste avec les affaires d'école, sert aux tâches scolaires et rejoint le coin de recharge familial la nuit. Demandez à l'école quels réglages et filtres sont déjà activés, et laissez-les en place. Si la tablette sert aussi aux jeux ou aux vidéos, mettez-vous d'accord sur les moments, comme pour tout autre appareil."
+    a: Traitez-la comme un outil scolaire. Elle reste avec les affaires d'école, sert aux tâches scolaires et rejoint le coin de recharge familial la nuit. Demandez à l'école quels réglages et filtres sont déjà activés, et laissez-les en place. Si la tablette sert aussi aux jeux ou aux vidéos, mettez-vous d'accord sur les moments, comme pour tout autre appareil.
 sourceLocale: en
 translation:
   status: machine

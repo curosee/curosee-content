@@ -1,9 +1,9 @@
 ---
 translationKey: taking-away-phone-as-punishment
-title: "Should you take your child's phone away as punishment?"
-description: "Sometimes: for what happened on the phone, for a short time you named in advance. Never for telling you something went wrong online. What fits instead."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Should you take your child's phone away as punishment?
+description: 'Sometimes: for what happened on the phone, for a short time you named in advance. Never for telling you something went wrong online. What fits instead.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

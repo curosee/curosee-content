@@ -2,8 +2,8 @@
 translationKey: screen-time-by-age
 title: Quanto tempo de tela é adequado para as crianças? Guia por idade
 description: A OMS aconselha nenhuma tela antes dos 2 anos e até 1 hora por dia dos 2 aos 4. A partir dos 5, não fixa um número diário. Veja o que importa.
-date: "2025-09-10"
-updated: "2026-12-11"
+date: 2025-09-10
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/girl-cheering-at-laptop.webp
@@ -11,7 +11,7 @@ imageAlt: Uma menina sorridente levanta os braços diante de um notebook, com es
 imageCredit: Annie Spratt / Unsplash
 faq:
   - q: Duas horas de tela por dia é demais?
-    a: "Depende da idade. Para crianças de 2 a 4 anos, a OMS (2019) aconselha no máximo 1 hora por dia de tempo de tela sentado, então 2 horas passam disso. A partir dos 5 anos, a OMS, a Academia Americana de Pediatria e os especialistas franceses não fixam um número diário, mas alguns países fixam: o Canadá (2016) e a Austrália (2019) aconselham no máximo 2 horas por dia de telas para diversão, e a Suécia (2024), no máximo de 1 a 2 horas dos 6 aos 12 anos e de 2 a 3 horas dos 13 aos 18. A partir dos 5, em vez de só contar o tempo, observe se seu filho dorme bem, se movimenta todos os dias, brinca longe das telas e aproveita o tempo em família."
+    a: 'Depende da idade. Para crianças de 2 a 4 anos, a OMS (2019) aconselha no máximo 1 hora por dia de tempo de tela sentado, então 2 horas passam disso. A partir dos 5 anos, a OMS, a Academia Americana de Pediatria e os especialistas franceses não fixam um número diário, mas alguns países fixam: o Canadá (2016) e a Austrália (2019) aconselham no máximo 2 horas por dia de telas para diversão, e a Suécia (2024), no máximo de 1 a 2 horas dos 6 aos 12 anos e de 2 a 3 horas dos 13 aos 18. A partir dos 5, em vez de só contar o tempo, observe se seu filho dorme bem, se movimenta todos os dias, brinca longe das telas e aproveita o tempo em família.'
   - q: Chamadas de vídeo com a família contam como tempo de tela?
     a: Uma chamada de vídeo ao vivo é diferente de assistir a vídeos, porque seu filho conversa e reage a uma pessoa de verdade. A comissão francesa de especialistas (2024) não vê problema em chamadas de vídeo curtas e ocasionais, por exemplo com os avós, mesmo para crianças bem pequenas. Mantenha as chamadas curtas e fique por perto para ajudar seu filho a participar.
   - q: A lição de casa na tela conta?

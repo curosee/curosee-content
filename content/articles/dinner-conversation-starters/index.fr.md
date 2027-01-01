@@ -1,9 +1,9 @@
 ---
 translationKey: dinner-conversation-starters
-title: "Lancer la conversation au dîner : un bol à questions"
-description: "Plus que « bien » au dîner : 24 questions par âge à recopier, et notre bol à questions à imprimer. Tout le monde répond, parents compris, et chacun peut passer."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Lancer la conversation au dîner : un bol à questions'
+description: 'Plus que « bien » au dîner : 24 questions par âge à recopier, et notre bol à questions à imprimer. Tout le monde répond, parents compris, et chacun peut passer.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

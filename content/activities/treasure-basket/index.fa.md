@@ -9,19 +9,34 @@ steps:
   - اسم چیزی را که در دست دارد بگویید و صداهایش را تقلید کنید.
 offlineNudge: ده دقیقه با هم روی زمین بهتر از ده دقیقه کارتون است.
 safetyNote: درست کنار کودکتان بمانید و هر چیزی را که می‌شکند، آن‌قدر کوچک است که بلعیده شود یا بند دارد کنار بگذارید.
-ageBands: ['0-2']
+ageBands:
+  - 0-2
 durationMin: 10
 durationMax: 20
 setting: indoor
-season: [any]
-occasions: [morning, after-school]
+season:
+  - any
+occasions:
+  - morning
+  - after-school
 energy: calm
-who: [pair]
+who:
+  - pair
 prep: light
 supervision: active
-skills: [sensory, fine-motor, observation]
-materials: [basket, wooden-spoons, large-lids, scarf, plastic-containers]
+skills:
+  - sensory
+  - fine-motor
+  - observation
+materials:
+  - basket
+  - wooden-spoons
+  - large-lids
+  - scarf
+  - plastic-containers
 glyph: baby
 sourceLocale: en
-translation: { status: machine, sourceHash: cef9093d64400dec }
+translation:
+  status: machine
+  sourceHash: cef9093d64400dec
 ---

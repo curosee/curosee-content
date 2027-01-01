@@ -1,13 +1,13 @@
 ---
 translationKey: offline-play-ideas-under-5
-title: "Brincadeiras que fortalecem corpo e cérebro: ideias sem telas para menores de 5 anos"
+title: 'Brincadeiras que fortalecem corpo e cérebro: ideias sem telas para menores de 5 anos'
 description: Bebês e crianças pequenas fortalecem corpo e cérebro brincando no dia a dia. Orientações da OMS por idade e 12 ideias gratuitas para casas pequenas.
-date: "2024-02-19"
-updated: "2026-12-11"
+date: 2024-02-19
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/cover.webp
-imageAlt: "Ilustração de coisas para brincar longe das telas sobre um tapete: blocos de madeira empilhados, uma panela com uma colher de pau, uma bola, giz de cera com um desenho e uma pilha de almofadas"
+imageAlt: 'Ilustração de coisas para brincar longe das telas sobre um tapete: blocos de madeira empilhados, uma panela com uma colher de pau, uma bola, giz de cera com um desenho e uma pilha de almofadas'
 faq:
   - q: Desenhar no tablet é tão bom quanto desenhar com giz de cera?
     a: Não exatamente. Giz de cera, giz e tinta pedem que as mãozinhas segurem, apertem e controlem uma ferramenta, e dão à criança a sensação de materiais de verdade. O tablet pode ser divertido por um momento curto e compartilhado, mas dá menos dessa prática. Para menores de 5 anos, ofereça primeiro giz de cera grosso e papel. Fique junto de uma criança com menos de 3 anos, que pode arrancar pedacinhos com os dentes e se engasgar.
@@ -16,7 +16,7 @@ faq:
   - q: Meu filho só quer telas. Como faço para ele brincar?
     a: Comece brincando com ele, em vez de mandá-lo brincar. Sente no chão, comece algo simples, como uma torre de almofadas, e deixe que ele entre. Mantenha as telas fora de vista nas horas de brincar, para que não sejam uma opção constante. Momentos curtos e regulares de brincadeira todos os dias funcionam melhor do que uma sessão longa.
 seo:
-  title: "Brincadeiras sem telas para menores de 5 anos: corpo e cérebro"
+  title: 'Brincadeiras sem telas para menores de 5 anos: corpo e cérebro'
 sourceLocale: en
 translation:
   status: machine

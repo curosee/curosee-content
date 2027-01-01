@@ -1,13 +1,13 @@
 ---
 translationKey: phones-without-internet-for-kids
-title: "Celular sem internet para crianças: o que comprar antes de um smartphone"
-description: "Um primeiro celular para vocês se ligarem: que tipo escolher, cinco perguntas para fazer na loja e como configurar juntos antes de as aulas começarem."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Celular sem internet para crianças: o que comprar antes de um smartphone'
+description: 'Um primeiro celular para vocês se ligarem: que tipo escolher, cinco perguntas para fazer na loja e como configurar juntos antes de as aulas começarem.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Celular sem internet para crianças: o que comprar"
+  title: 'Celular sem internet para crianças: o que comprar'
 sourceLocale: en
 translation:
   status: machine

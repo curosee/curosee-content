@@ -1,9 +1,9 @@
 ---
 translationKey: youtube-kids-or-youtube
-title: "YouTube Kids ou YouTube : choisir et verrouiller"
-description: "Jusqu'à 8 ans environ, YouTube Kids avec les vidéos que vous approuvez. De 9 à 12 ans, un compte YouTube supervisé. Puis verrouillez. Vérifié en décembre 2026."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'YouTube Kids ou YouTube : choisir et verrouiller'
+description: Jusqu'à 8 ans environ, YouTube Kids avec les vidéos que vous approuvez. De 9 à 12 ans, un compte YouTube supervisé. Puis verrouillez. Vérifié en décembre 2026.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

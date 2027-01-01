@@ -1,9 +1,9 @@
 ---
 translationKey: teen-stays-in-room
-title: "Meu filho adolescente passa o dia todo no quarto: quando devo me preocupar?"
-description: "Uma porta fechada, sozinha, não é sinal de alerta. Observe mudanças no sono, na alimentação, na escola, nas amizades e no humor que durem duas semanas ou mais."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Meu filho adolescente passa o dia todo no quarto: quando devo me preocupar?'
+description: Uma porta fechada, sozinha, não é sinal de alerta. Observe mudanças no sono, na alimentação, na escola, nas amizades e no humor que durem duas semanas ou mais.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

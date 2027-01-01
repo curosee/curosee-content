@@ -1,9 +1,9 @@
 ---
 translationKey: signs-of-online-grooming
-title: "Grooming en internet: las señales que los padres no ven"
-description: "Las señales del grooming rara vez están en la pantalla: regalos, halagos, secretos, el paso a una app privada. Qué observar, cómo preguntar y qué hacer."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Grooming en internet: las señales que los padres no ven'
+description: 'Las señales del grooming rara vez están en la pantalla: regalos, halagos, secretos, el paso a una app privada. Qué observar, cómo preguntar y qué hacer.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

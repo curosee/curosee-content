@@ -2,8 +2,8 @@
 translationKey: phones-out-of-the-bedroom
 title: Como tirar o celular do quarto à noite, adolescentes incluídos
 description: À noite, o celular tem várias funções. Combinem a regra de dia, substituam cada função e levem todos os celulares da casa a um só lugar de carga na mesma noite.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

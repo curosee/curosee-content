@@ -1,13 +1,13 @@
 ---
 translationKey: roblox-ban-arab-countries
-title: "Roblox bloqué en Égypte et dans le monde arabe : que dire ?"
-description: "Roblox est bloqué en Égypte et dans plusieurs pays arabes pour protéger les enfants. Décision, date et source par pays, quoi dire et où retrouver ses amis."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Roblox bloqué en Égypte et dans le monde arabe : que dire ?'
+description: Roblox est bloqué en Égypte et dans plusieurs pays arabes pour protéger les enfants. Décision, date et source par pays, quoi dire et où retrouver ses amis.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Roblox bloqué en Égypte : pourquoi, que dire aux enfants ?"
+  title: 'Roblox bloqué en Égypte : pourquoi, que dire aux enfants ?'
 sourceLocale: ar
 translation:
   status: machine

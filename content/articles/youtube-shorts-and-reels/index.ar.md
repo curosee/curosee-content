@@ -1,9 +1,9 @@
 ---
 translationKey: youtube-shorts-and-reels
-title: "هل تضرّ YouTube Shorts وReels بالأطفال؟"
-description: "الفيديو الطويل ينتهي، أما خلاصة Shorts أو Reels فلا تنتهي. التمرير الكثيف الذي يصعب إيقافه مرتبط بضعف الانتباه. اجعلوا للفيديوهات القصيرة نهاية يراها طفلكم."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: هل تضرّ YouTube Shorts وReels بالأطفال؟
+description: الفيديو الطويل ينتهي، أما خلاصة Shorts أو Reels فلا تنتهي. التمرير الكثيف الذي يصعب إيقافه مرتبط بضعف الانتباه. اجعلوا للفيديوهات القصيرة نهاية يراها طفلكم.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

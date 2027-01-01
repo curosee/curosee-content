@@ -1,9 +1,9 @@
 ---
 translationKey: games-to-play-with-nothing
-title: "Juegos en casa sin nada, de los más movidos a los tranquilos"
-description: "Cuando no hay nada con qué jugar, elige un juego según la energía de la casa, de movido a tranquilo, juega la primera ronda y luego pásale el mando a tu hijo."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Juegos en casa sin nada, de los más movidos a los tranquilos
+description: Cuando no hay nada con qué jugar, elige un juego según la energía de la casa, de movido a tranquilo, juega la primera ronda y luego pásale el mando a tu hijo.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

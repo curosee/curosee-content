@@ -2,17 +2,17 @@
 translationKey: talk-about-screens-without-fighting
 title: Como conversar sobre telas sem brigar
 description: Comece com curiosidade, diga o limite uma vez e com gentileza, mantenha a calma se explodir e repare depois. Com palavras que servem em qualquer idade.
-date: "2023-08-11"
-updated: "2026-12-11"
+date: 2023-08-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/role-de-la-relation-parent-enfant-dans-laddiction-des-enfants-aux-ecrans/father-son-laughing-breakfast.webp
 imageAlt: Um pai e seu filho pequeno riem juntos à mesa do café da manhã, com um notebook aberto ao lado.
 faq:
   - q: Meu filho adolescente não quer falar comigo sobre telas. O que posso fazer?
-    a: "Converse lado a lado, e não de frente: no carro, numa caminhada ou enquanto cozinham. Pergunte sobre o que ele gosta, não sobre o que faz de errado. Conte antes algo sobre seus próprios hábitos com o celular. Seja breve e retome em outro dia. Alguns adolescentes se abrem quando a conversa não parece uma prova."
+    a: 'Converse lado a lado, e não de frente: no carro, numa caminhada ou enquanto cozinham. Pergunte sobre o que ele gosta, não sobre o que faz de errado. Conte antes algo sobre seus próprios hábitos com o celular. Seja breve e retome em outro dia. Alguns adolescentes se abrem quando a conversa não parece uma prova.'
   - q: Toda vez que o assunto é tela, acabamos gritando. Por onde começar?
-    a: "Escolha um momento calmo, não a hora em que você quer o aparelho de volta. Diga o que quer mudar: \"Não gosto de como a gente briga por causa disso. Podemos fazer um plano juntos?\" Combinem uma regra de cada vez e escrevam. Se você perder a paciência, repare depois. Pedir desculpas mostra ao seu filho como fazer o mesmo."
+    a: 'Escolha um momento calmo, não a hora em que você quer o aparelho de volta. Diga o que quer mudar: "Não gosto de como a gente briga por causa disso. Podemos fazer um plano juntos?" Combinem uma regra de cada vez e escrevam. Se você perder a paciência, repare depois. Pedir desculpas mostra ao seu filho como fazer o mesmo.'
   - q: Devo jogar os videogames do meu filho com ele?
     a: Se puder, sim, de vez em quando. Jogar junto mostra como é o jogo, por que ele gosta e com quem joga. Também dá a vocês um assunto que não é uma regra. Deixe seu filho ser o especialista e ensinar você. Você não precisa ser bom nisso.
 sourceLocale: en

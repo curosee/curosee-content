@@ -1,20 +1,20 @@
 ---
 translationKey: bored-kids-without-screens
-title: "«\_Je m'ennuie\_!\_» Écrans, ennui et créativité"
+title: « Je m'ennuie ! » Écrans, ennui et créativité
 description: L'ennui est une pause, pas un problème. Quelques minutes sans écran peuvent pousser l'enfant à inventer ses propres jeux. Quoi dire et comment s'organiser.
-date: "2023-12-06"
-updated: "2026-12-11"
+date: 2023-12-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/children-playing-with-toys.webp
 imageAlt: Deux petits garçons jouent avec des briques et des voitures miniatures sur le sol du salon, tandis qu'un homme assis derrière eux lance une balle en l'air.
 imageCredit: Mick Haupt / Unsplash
 faq:
-  - q: "Dessiner sur une tablette, est-ce créatif\_?"
-    a: "Oui, si votre enfant crée quelque chose. Dessiner, construire, composer de la musique ou réaliser un petit film sur tablette sont des activités créatives. La différence se situe entre faire et seulement regarder. Le dessin sur papier ajoute le toucher et un peu de désordre, que beaucoup d'enfants apprécient\_: mieux vaut proposer les deux. Limitez les publicités et les achats intégrés, qui coupent l'élan."
-  - q: "Les jeux vidéo, comme Minecraft, sont-ils créatifs\_?"
+  - q: Dessiner sur une tablette, est-ce créatif ?
+    a: "Oui, si votre enfant crée quelque chose. Dessiner, construire, composer de la musique ou réaliser un petit film sur tablette sont des activités créatives. La différence se situe entre faire et seulement regarder. Le dessin sur papier ajoute le toucher et un peu de désordre, que beaucoup d'enfants apprécient : mieux vaut proposer les deux. Limitez les publicités et les achats intégrés, qui coupent l'élan."
+  - q: Les jeux vidéo, comme Minecraft, sont-ils créatifs ?
     a: Ils peuvent l'être. Construire des mondes, résoudre des énigmes et inventer des histoires dans des jeux comme Minecraft font appel à l'imagination et à la planification. Certains jeux consistent surtout à collecter des récompenses en répétant les mêmes actions, ce qui est moins créatif. Demandez à votre enfant de vous montrer ce qu'il a construit, et proposez-lui de prolonger l'idée hors écran, par exemple en dessinant une carte ou en la construisant avec des cubes.
-  - q: "Combien de temps faut-il à un enfant qui s'ennuie pour trouver quoi faire\_?"
+  - q: Combien de temps faut-il à un enfant qui s'ennuie pour trouver quoi faire ?
     a: Il n'y a pas de durée fixe, cela dépend de l'âge et de l'humeur. Nous attendrions une dizaine de minutes, en restant calmes et sans dégainer un écran. Les plus jeunes peuvent avoir besoin d'une petite idée de départ ou d'une boîte de matériel. Cela peut devenir plus facile avec l'habitude.
 sourceLocale: en
 translation:

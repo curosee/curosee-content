@@ -8,19 +8,30 @@ steps:
   - آرام نفس را بیرون بدهید و پایین رفتنش را ببینید، انگار دارید تکانش می‌دهید تا بخوابد.
   - با هم ده نفس آرام بکشید و بعد به عروسک شب‌به‌خیر بگویید.
 offlineNudge: آخرین کار قبل از خواب یک نفس آرام است، نه یک صفحه‌نمایش روشن.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 5
 durationMax: 10
 setting: indoor
-season: [any]
-occasions: [bedtime]
+season:
+  - any
+occasions:
+  - bedtime
 energy: calm
-who: [pair]
+who:
+  - pair
 prep: none
 supervision: nearby
-skills: [calm, emotions]
-materials: [soft-toy]
+skills:
+  - calm
+  - emotions
+materials:
+  - soft-toy
 glyph: sleep
 sourceLocale: en
-translation: { status: machine, sourceHash: ed4d544143b612bc }
+translation:
+  status: machine
+  sourceHash: ed4d544143b612bc
 ---

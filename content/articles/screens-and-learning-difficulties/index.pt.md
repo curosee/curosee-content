@@ -1,9 +1,9 @@
 ---
 translationKey: screens-and-learning-difficulties
 title: As telas podem causar dificuldades de aprendizagem? Mitos e fatos
-description: "Não há boas evidências de que telas causem dislexia ou TDAH. Podem afetar o sono, a atenção e a fala, e algumas ferramentas ajudam quem aprende de outro jeito."
-date: "2023-08-03"
-updated: "2026-12-11"
+description: Não há boas evidências de que telas causem dislexia ou TDAH. Podem afetar o sono, a atenção e a fala, e algumas ferramentas ajudam quem aprende de outro jeito.
+date: 2023-08-03
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants/cover.webp

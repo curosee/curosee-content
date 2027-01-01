@@ -1,9 +1,9 @@
 ---
 translationKey: family-screen-rules
-title: "Regras de tela que pegam: o plano familiar de mídia"
+title: 'Regras de tela que pegam: o plano familiar de mídia'
 description: Escrevam juntos as regras de tela da família. Cinco decisões, uma reunião de 20 minutos, um plano para os deslizes e um acordo em branco para imprimir.
-date: "2024-01-24"
-updated: "2026-12-11"
+date: 2024-01-24
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 faq:

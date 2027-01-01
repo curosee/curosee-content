@@ -2,8 +2,8 @@
 translationKey: iphone-screen-time-for-kids
 title: "iPhone Screen Time for kids: when the limits don't work"
 description: "Your child's Screen Time limit never kicked in? Check the family's devices first: one iPad or old phone that isn't updated can slip through. The fixes."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

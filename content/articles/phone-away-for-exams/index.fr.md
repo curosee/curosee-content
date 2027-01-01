@@ -1,9 +1,9 @@
 ---
 translationKey: phone-away-for-exams
-title: "Ranger son portable pour les examens : Konkur, bac, partiels"
-description: "Inutile d'abandonner ton téléphone toute l'année. Décide sur papier quand tu le consultes, ce qui reste dessus et où il dort, puis protège ton sommeil."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Ranger son portable pour les examens : Konkur, bac, partiels'
+description: Inutile d'abandonner ton téléphone toute l'année. Décide sur papier quand tu le consultes, ce qui reste dessus et où il dort, puis protège ton sommeil.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

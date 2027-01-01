@@ -1,9 +1,9 @@
 ---
 translationKey: social-media-and-teen-friendships
-title: "Réseaux sociaux et amitiés des ados : bénéfices, risques et équilibre"
-description: "Les réseaux sociaux aident bien des ados à rester proches de leurs amis, mais apportent aussi comparaison et exclusion. Tout dépend de qui, quoi et quand."
-date: "2024-02-06"
-updated: "2026-12-11"
+title: 'Réseaux sociaux et amitiés des ados : bénéfices, risques et équilibre'
+description: Les réseaux sociaux aident bien des ados à rester proches de leurs amis, mais apportent aussi comparaison et exclusion. Tout dépend de qui, quoi et quand.
+date: 2024-02-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents/cover.webp
@@ -13,11 +13,11 @@ faq:
   - q: Les amis en ligne sont-ils de vrais amis ?
     a: "Ils peuvent l'être. Beaucoup d'ados ont des amis qu'ils connaissent surtout en ligne, grâce aux jeux, aux loisirs ou à des communautés, et ces amitiés peuvent être un soutien. Intéressez-vous à eux comme à n'importe quel ami. Mettez-vous d'accord sur quelques règles de sécurité : pas d'informations personnelles ni de photos pour des personnes jamais rencontrées, et une première rencontre seulement si vous le savez, dans un lieu public, en votre présence ou celle d'un autre adulte de confiance. Un ami qui demande des secrets, des photos intimes ou de l'argent est une raison de demander de l'aide."
   - q: Mon ado est timide. Les réseaux sociaux sont-ils bons ou mauvais pour lui ?
-    a: "Ils peuvent être une porte d'entrée en douceur. Certains ados timides trouvent plus facile d'engager la conversation par message, puis se sentent plus à l'aise en vrai. Observez si le contact en ligne mène à plus de lien ou s'il le remplace. Encouragez de petits pas hors ligne, comme inviter un ami à faire une activité qu'ils aiment tous les deux."
+    a: Ils peuvent être une porte d'entrée en douceur. Certains ados timides trouvent plus facile d'engager la conversation par message, puis se sentent plus à l'aise en vrai. Observez si le contact en ligne mène à plus de lien ou s'il le remplace. Encouragez de petits pas hors ligne, comme inviter un ami à faire une activité qu'ils aiment tous les deux.
   - q: Dois-je suivre mon ado sur les réseaux sociaux ?
-    a: "Cela dépend de son âge et de la confiance entre vous. Pour les plus jeunes ados, l'Association américaine de psychologie (2023) conseille une supervision adulte, équilibrée avec leur besoin d'intimité, et plus de liberté à mesure qu'ils grandissent. Demandez-lui plutôt que de le faire en secret, et convenez de ce que « suivre » veut dire, par exemple pas de commentaires publics ni de captures d'écran."
+    a: Cela dépend de son âge et de la confiance entre vous. Pour les plus jeunes ados, l'Association américaine de psychologie (2023) conseille une supervision adulte, équilibrée avec leur besoin d'intimité, et plus de liberté à mesure qu'ils grandissent. Demandez-lui plutôt que de le faire en secret, et convenez de ce que « suivre » veut dire, par exemple pas de commentaires publics ni de captures d'écran.
 seo:
-  title: "Réseaux sociaux et amitiés des ados : bénéfices et risques"
+  title: 'Réseaux sociaux et amitiés des ados : bénéfices et risques'
 sourceLocale: en
 translation:
   status: machine

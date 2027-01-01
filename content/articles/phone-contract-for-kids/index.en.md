@@ -1,9 +1,9 @@
 ---
 translationKey: phone-contract-for-kids
-title: "A phone contract for kids and teens: what to write, with a printable"
-description: "A phone contract that works fits on one page and goes both ways. What to write, what to leave out, and a free agreement to print and sign together."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'A phone contract for kids and teens: what to write, with a printable'
+description: A phone contract that works fits on one page and goes both ways. What to write, what to leave out, and a free agreement to print and sign together.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

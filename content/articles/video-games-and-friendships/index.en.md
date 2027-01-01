@@ -1,9 +1,9 @@
 ---
 translationKey: video-games-and-friendships
-title: "Are video games bad for friendships? Playing well together"
-description: "For many children, gaming is a social life: playing and talking with friends. How to keep it friendly and safe, and balance it with time together offline."
-date: "2024-02-12"
-updated: "2026-12-11"
+title: Are video games bad for friendships? Playing well together
+description: 'For many children, gaming is a social life: playing and talking with friends. How to keep it friendly and safe, and balance it with time together offline.'
+date: 2024-02-12
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-jeux-video-et-leur-impact-sur-lisolement-et-la-socialisation/cover.webp
@@ -11,11 +11,11 @@ imageAlt: A young person holds a tablet and plays a car racing game at a desk
 imageCredit: Onur Binay / Unsplash
 faq:
   - q: My son only plays online. Does he have real friends?
-    a: "He may well. Playing together online can be a real friendship, especially if he plays with the same people, talks with them and mentions them. Ask about them with interest. If he plays only with strangers, seems lonely or no longer sees anyone in person, help him build one offline link, such as inviting a classmate over or joining a club."
+    a: He may well. Playing together online can be a real friendship, especially if he plays with the same people, talks with them and mentions them. Ask about them with interest. If he plays only with strangers, seems lonely or no longer sees anyone in person, help him build one offline link, such as inviting a classmate over or joining a club.
   - q: What is a good age for cooperative games?
-    a: "Cooperative games, where players work together instead of against each other, suit many ages. Many simple co-op board games are made for young children, and the box shows the age. For video games, check the age rating, such as PEGI in Europe, and play the game yourself first. Couch co-op, in the same room, is an easy way to start."
+    a: Cooperative games, where players work together instead of against each other, suit many ages. Many simple co-op board games are made for young children, and the box shows the age. For video games, check the age rating, such as PEGI in Europe, and play the game yourself first. Couch co-op, in the same room, is an easy way to start.
   - q: What should my child do if strangers talk to them in voice chat?
-    a: "For younger children, set chat to friends only, or turn it off. For older children, agree on rules: never share personal details, never move to a private app with someone they do not know, and tell you if anything feels wrong. Practise muting, blocking and reporting together. Promise that telling you will not mean losing the game, so they keep talking to you."
+    a: 'For younger children, set chat to friends only, or turn it off. For older children, agree on rules: never share personal details, never move to a private app with someone they do not know, and tell you if anything feels wrong. Practise muting, blocking and reporting together. Promise that telling you will not mean losing the game, so they keep talking to you.'
 sourceLocale: en
 translation:
   status: source

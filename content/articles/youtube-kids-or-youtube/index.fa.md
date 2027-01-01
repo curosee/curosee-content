@@ -1,9 +1,9 @@
 ---
 translationKey: youtube-kids-or-youtube
-title: "YouTube Kids یا YouTube: کدام‌یک، و چطور قفلش کنیم"
-description: "تا حدود ۸ سالگی، YouTube Kids با ویدیوهایی که خودتان تأیید می‌کنید. از ۹ تا ۱۲ سالگی، حساب تحت نظارت YouTube. بعد انتخاب را قفل کنید. بررسی‌شده در دسامبر ۲۰۲۶."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'YouTube Kids یا YouTube: کدام‌یک، و چطور قفلش کنیم'
+description: تا حدود ۸ سالگی، YouTube Kids با ویدیوهایی که خودتان تأیید می‌کنید. از ۹ تا ۱۲ سالگی، حساب تحت نظارت YouTube. بعد انتخاب را قفل کنید. بررسی‌شده در دسامبر ۲۰۲۶.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

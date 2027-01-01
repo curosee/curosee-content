@@ -1,9 +1,9 @@
 ---
 translationKey: how-many-hours-of-video-games
-title: "How many hours of video games a day is OK?"
-description: "WHO sets no daily number of hours from age 5. A few countries and paediatricians do, for screens in general. Only China's 2021 rule was about games."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: How many hours of video games a day is OK?
+description: WHO sets no daily number of hours from age 5. A few countries and paediatricians do, for screens in general. Only China's 2021 rule was about games.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

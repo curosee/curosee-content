@@ -2,8 +2,8 @@
 translationKey: family-games-yalda-nowruz
 title: Family games for Yalda, Nowruz and big gatherings
 description: Eight family games for Yalda, Nowruz and any full living room. Nothing to buy, for ages 4 to 84, and better than a phone.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

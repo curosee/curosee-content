@@ -8,20 +8,34 @@ steps:
   - بچه‌های بزرگ‌تر می‌توانند جمله‌های یک شخصیت را بخوانند.
   - قبل از پایان یک فصل دست نگه دارید و حدس بزنید بعد چه می‌شود.
 offlineNudge: کتاب کاغذی موقع خواب به آرام شدن همه کمک می‌کند.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 15
 durationMax: 20
 setting: indoor
-season: [any]
-occasions: [bedtime]
+season:
+  - any
+occasions:
+  - bedtime
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: none
 supervision: nearby
-skills: [literacy, language, connection]
-materials: [books]
+skills:
+  - literacy
+  - language
+  - connection
+materials:
+  - books
 glyph: book
-pairsWith: [video]
+pairsWith:
+  - video
 sourceLocale: en
-translation: { status: machine, sourceHash: 8e075fcf4d924644 }
+translation:
+  status: machine
+  sourceHash: 8e075fcf4d924644
 ---

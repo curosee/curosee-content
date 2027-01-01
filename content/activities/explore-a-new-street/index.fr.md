@@ -9,21 +9,38 @@ steps:
   - Retrouvez le chemin du retour ensemble grâce aux noms de rues et aux repères.
 offlineNudge: Laissez l’appli de cartes fermée et suivez votre curiosité.
 safetyNote: Fixez les limites avant de partir, tenez la main près de la circulation et gardez les petits en poussette ou en porte-bébé.
-ageBands: ['0-2', '3-5', '6-8', '9-12', '13-17']
+ageBands:
+  - 0-2
+  - 3-5
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 30
 durationMax: 60
 setting: outdoor
-season: [any]
-occasions: [weekend]
+season:
+  - any
+occasions:
+  - weekend
 energy: moderate
-who: [family]
+who:
+  - family
 prep: none
 supervision: active
-skills: [observation, movement, conversation]
-materials: [water-bottle]
-hazards: [road]
+skills:
+  - observation
+  - movement
+  - conversation
+materials:
+  - water-bottle
+hazards:
+  - road
 glyph: walk
-pairsWith: [social, browsing]
+pairsWith:
+  - social
+  - browsing
 sourceLocale: en
-translation: { status: machine, sourceHash: 215553fd35dee595 }
+translation:
+  status: machine
+  sourceHash: 215553fd35dee595
 ---

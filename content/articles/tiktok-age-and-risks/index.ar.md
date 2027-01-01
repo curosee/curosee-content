@@ -1,9 +1,9 @@
 ---
 translationKey: tiktok-age-and-risks
-title: "TikTok: في أي عمر، وهل يضرّ المراهقين؟"
-description: "الحد الأدنى للعمر في TikTok هو 13 سنة. لا نقلق كثيرًا من الدقائق، بل مما تتعلّم الخلاصة أن تعرضه على طفلكم المراهق. شاهدوها معًا مرة في الأسبوع."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'TikTok: في أي عمر، وهل يضرّ المراهقين؟'
+description: الحد الأدنى للعمر في TikTok هو 13 سنة. لا نقلق كثيرًا من الدقائق، بل مما تتعلّم الخلاصة أن تعرضه على طفلكم المراهق. شاهدوها معًا مرة في الأسبوع.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

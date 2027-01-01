@@ -2,11 +2,11 @@
 translationKey: about
 title: Sobre o CuroSee
 description: O CuroSee ajuda as famílias a ter uma relação mais tranquila com as telas, com cursos, ferramentas, artigos e materiais para imprimir grátis em seis idiomas.
-updated: "2026-12-11"
+updated: 2026-12-11
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "b30097c2dcc3f582"
+  sourceHash: b30097c2dcc3f582
 draft: false
 ---
 

@@ -9,21 +9,38 @@ steps:
   - با کمک نام خیابان‌ها و نشانه‌ها با هم راه برگشت را پیدا کنید.
 offlineNudge: برنامهٔ نقشه را باز نکنید و بگذارید کنجکاوی راه را نشان بدهد.
 safetyNote: اول محدوده را مشخص کنید، نزدیک ماشین‌ها دست هم را بگیرید و کوچک‌ترها را در کالسکه یا آغوشی نگه دارید.
-ageBands: ['0-2', '3-5', '6-8', '9-12', '13-17']
+ageBands:
+  - 0-2
+  - 3-5
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 30
 durationMax: 60
 setting: outdoor
-season: [any]
-occasions: [weekend]
+season:
+  - any
+occasions:
+  - weekend
 energy: moderate
-who: [family]
+who:
+  - family
 prep: none
 supervision: active
-skills: [observation, movement, conversation]
-materials: [water-bottle]
-hazards: [road]
+skills:
+  - observation
+  - movement
+  - conversation
+materials:
+  - water-bottle
+hazards:
+  - road
 glyph: walk
-pairsWith: [social, browsing]
+pairsWith:
+  - social
+  - browsing
 sourceLocale: en
-translation: { status: machine, sourceHash: 215553fd35dee595 }
+translation:
+  status: machine
+  sourceHash: 215553fd35dee595
 ---

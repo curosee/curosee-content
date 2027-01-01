@@ -1,9 +1,9 @@
 ---
 translationKey: blue-light-glasses-for-children
-title: "¿Sirven las gafas de luz azul para los niños?"
-description: "Probablemente no. Los principales ensayos de filtros de luz azul se hicieron en adultos y hallaron poco. En qué se basa la oferta de la óptica y en qué gastar."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: ¿Sirven las gafas de luz azul para los niños?
+description: Probablemente no. Los principales ensayos de filtros de luz azul se hicieron en adultos y hallaron poco. En qué se basa la oferta de la óptica y en qué gastar.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

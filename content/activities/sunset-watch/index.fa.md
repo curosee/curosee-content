@@ -9,21 +9,37 @@ steps:
   - تا پیدا شدن اولین ستاره بمانید.
 offlineNudge: این بار بدون عکس. فقط با هم تماشا کنید.
 safetyNote: هرگز مستقیم به خورشید نگاه نکنید، حتی وقتی پایین است؛ به رنگ‌های اطرافش نگاه کنید.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 20
 durationMax: 40
 setting: outdoor
-season: [spring, summer]
-occasions: [weekend]
+season:
+  - spring
+  - summer
+occasions:
+  - weekend
 energy: calm
-who: [family]
+who:
+  - family
 prep: light
 supervision: active
-skills: [nature, calm, conversation]
-materials: [blankets, water-bottle]
-hazards: [sun]
+skills:
+  - nature
+  - calm
+  - conversation
+materials:
+  - blankets
+  - water-bottle
+hazards:
+  - sun
 glyph: sun
-pairsWith: [social]
+pairsWith:
+  - social
 sourceLocale: en
-translation: { status: machine, sourceHash: 3eaae374e310e006 }
+translation:
+  status: machine
+  sourceHash: 3eaae374e310e006
 ---

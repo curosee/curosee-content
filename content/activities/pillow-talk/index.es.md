@@ -8,20 +8,33 @@ steps:
   - Escucha sin intentar arreglarlo; di «Gracias por contármelo».
   - Terminen con algo que cada uno espera de mañana.
 offlineNudge: Los dispositivos se cargan fuera del dormitorio; esta es su última charla del día.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 10
 durationMax: 15
 setting: indoor
-season: [any]
-occasions: [bedtime]
+season:
+  - any
+occasions:
+  - bedtime
 energy: calm
-who: [pair]
+who:
+  - pair
 prep: none
 supervision: nearby
-skills: [conversation, emotions, connection]
+skills:
+  - conversation
+  - emotions
+  - connection
 materials: []
 glyph: sleep
-pairsWith: [social, video]
+pairsWith:
+  - social
+  - video
 sourceLocale: en
-translation: { status: machine, sourceHash: 6a837ebe6ed95fe4 }
+translation:
+  status: machine
+  sourceHash: 6a837ebe6ed95fe4
 ---

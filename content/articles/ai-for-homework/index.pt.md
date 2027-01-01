@@ -1,9 +1,9 @@
 ---
 translationKey: ai-for-homework
-title: "Crianças devem usar IA na lição de casa? Regras por idade"
-description: "A partir dos 13 anos, e dentro das regras da escola, a IA pode ajudar na lição de casa se der dicas, e não respostas. Aos 11 e 12, um adulto fica ao lado."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Crianças devem usar IA na lição de casa? Regras por idade
+description: A partir dos 13 anos, e dentro das regras da escola, a IA pode ajudar na lição de casa se der dicas, e não respostas. Aos 11 e 12, um adulto fica ao lado.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

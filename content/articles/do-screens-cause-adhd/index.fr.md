@@ -1,9 +1,9 @@
 ---
 translationKey: do-screens-cause-adhd
-title: "Les écrans causent-ils un TDAH ? Ce que montrent les études"
-description: "Il n'a pas été montré que les écrans causent un TDAH, souvent familial. Le lien va dans les deux sens. Si l'école en pâtit, demandez un bilan dès maintenant."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Les écrans causent-ils un TDAH ? Ce que montrent les études
+description: Il n'a pas été montré que les écrans causent un TDAH, souvent familial. Le lien va dans les deux sens. Si l'école en pâtit, demandez un bilan dès maintenant.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

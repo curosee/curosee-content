@@ -8,19 +8,33 @@ steps:
   - اثنوا الرأس العلوي إلى الأسفل وارسموا وجهًا، ثعلبًا أو قطة أو كلبًا.
   - في المرة القادمة جرّبوا حيوانًا أصعب من كتاب في المكتبة.
 offlineNudge: كل ما تحتاجونه ورقة واحدة وأيدٍ صبورة.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 15
 durationMax: 30
 setting: indoor
-season: [any]
-occasions: [rainy-day, waiting]
+season:
+  - any
+occasions:
+  - rainy-day
+  - waiting
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: none
 supervision: nearby
-skills: [fine-motor, numeracy, problem-solving]
-materials: [paper]
+skills:
+  - fine-motor
+  - numeracy
+  - problem-solving
+materials:
+  - paper
 glyph: paper-plane
 sourceLocale: en
-translation: { status: machine, sourceHash: 8aa2654200d8d008 }
+translation:
+  status: machine
+  sourceHash: 8aa2654200d8d008
 ---

@@ -9,20 +9,34 @@ steps:
   - در خانه، هر چه بیشتر صدا را که یادتان مانده نام ببرید.
 offlineNudge: هدفون را دربیاورید و به دنیا گوش بدهید.
 safetyNote: کنار هم بمانید و نزدیک خیابان دست نوپاها را بگیرید یا در کالسکه نگهشان دارید.
-ageBands: ['0-2', '3-5', '6-8']
+ageBands:
+  - 0-2
+  - 3-5
+  - 6-8
 durationMin: 15
 durationMax: 20
 setting: outdoor
-season: [any]
-occasions: [after-school, morning]
+season:
+  - any
+occasions:
+  - after-school
+  - morning
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: none
 supervision: active
-skills: [sensory, observation, language]
+skills:
+  - sensory
+  - observation
+  - language
 materials: []
-hazards: [road]
+hazards:
+  - road
 glyph: ear
 sourceLocale: en
-translation: { status: machine, sourceHash: c75e276a096b5d35 }
+translation:
+  status: machine
+  sourceHash: c75e276a096b5d35
 ---

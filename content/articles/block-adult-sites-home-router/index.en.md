@@ -1,9 +1,9 @@
 ---
 translationKey: block-adult-sites-home-router
-title: "How to block adult sites on your home router"
-description: "Switch on a family filter on your home router tonight for every device on your wifi. Then set the phones too, and tell your child they can always come to you."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: How to block adult sites on your home router
+description: Switch on a family filter on your home router tonight for every device on your wifi. Then set the phones too, and tell your child they can always come to you.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

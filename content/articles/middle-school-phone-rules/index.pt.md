@@ -1,9 +1,9 @@
 ---
 translationKey: middle-school-phone-rules
-title: "Telas no ensino fundamental: guia para mães, pais e cuidadores (10 a 14 anos)"
-description: "Com o primeiro celular, foque em regras para grupos de conversa, lição de casa sem notificações, celular fora do quarto à noite e uma atividade longe das telas."
-date: "2024-02-08"
-updated: "2026-12-11"
+title: 'Telas no ensino fundamental: guia para mães, pais e cuidadores (10 a 14 anos)'
+description: Com o primeiro celular, foque em regras para grupos de conversa, lição de casa sem notificações, celular fora do quarto à noite e uma atividade longe das telas.
+date: 2024-02-08
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/boy-and-girl-outdoors.webp

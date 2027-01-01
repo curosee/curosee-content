@@ -1,13 +1,13 @@
 ---
 translationKey: partner-always-on-phone
-title: "Meu parceiro vive no celular: como puxar o assunto"
-description: "Marido, esposa ou parceiro sempre no celular? Veja se é seguro tocar no assunto, peça uma vez um momento juntos sem celular e deixe a pessoa dizer não."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Meu parceiro vive no celular: como puxar o assunto'
+description: Marido, esposa ou parceiro sempre no celular? Veja se é seguro tocar no assunto, peça uma vez um momento juntos sem celular e deixe a pessoa dizer não.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Parceiro sempre no celular? Como puxar o assunto"
+  title: Parceiro sempre no celular? Como puxar o assunto
 sourceLocale: en
 translation:
   status: machine

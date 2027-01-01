@@ -1,9 +1,9 @@
 ---
 translationKey: violent-games-and-aggression
-title: "Do violent video games make kids aggressive?"
-description: "Studies disagree on whether violent games make children more aggressive. What we know, how age ratings work, what to say, and when to get help."
-date: "2023-12-13"
-updated: "2026-12-11"
+title: Do violent video games make kids aggressive?
+description: Studies disagree on whether violent games make children more aggressive. What we know, how age ratings work, what to say, and when to get help.
+date: 2023-12-13
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/ecran-et-agressivite-chez-les-jeunes-enfants/hands-holding-game-controller.webp
@@ -11,11 +11,11 @@ imageAlt: Two hands hold a game controller in front of a computer screen showing
 imageCredit: Glenn Carstens Peters / Unsplash
 faq:
   - q: Is Fortnite OK for a 9-year-old?
-    a: "The rating suggests waiting. In Europe, the main Fortnite Battle Royale mode is rated PEGI 12 for violence, and player-made content carries a \"parental guidance recommended\" label. It can also draw children into in-game purchases and chat with strangers. If you still say yes, play together first, turn off or limit voice chat, and set spending limits."
+    a: The rating suggests waiting. In Europe, the main Fortnite Battle Royale mode is rated PEGI 12 for violence, and player-made content carries a "parental guidance recommended" label. It can also draw children into in-game purchases and chat with strangers. If you still say yes, play together first, turn off or limit voice chat, and set spending limits.
   - q: Should I ban shooting games?
     a: You don't have to. A ban can push play to friends' houses, where you have no say. Use the age rating as your guide, play the game yourself, and watch how your child behaves afterwards. If they seem wound up, scared or rough, try a different game or shorter sessions, and talk about what they saw. Older children can help decide the rules.
   - q: Does cartoon violence count?
-    a: "Cartoon violence is milder, and ratings allow it for young ages because it is unrealistic. Still, young children copy what they see, including hitting and pushing in a cartoon. If your child starts copying, talk about it: \"In the cartoon nobody gets hurt, but in real life hitting hurts.\" Choose calmer shows for a while if it keeps happening."
+    a: 'Cartoon violence is milder, and ratings allow it for young ages because it is unrealistic. Still, young children copy what they see, including hitting and pushing in a cartoon. If your child starts copying, talk about it: "In the cartoon nobody gets hurt, but in real life hitting hurts." Choose calmer shows for a while if it keeps happening.'
 sourceLocale: en
 translation:
   status: source

@@ -1,9 +1,9 @@
 ---
 translationKey: phone-away-for-exams
-title: "Cómo dejar el móvil para los exámenes: Konkur, bac, finales"
-description: "No tienes que dejar el móvil todo el año. Decide en papel cuándo lo miras, qué se queda en él y dónde duerme, y después protege tus horas de sueño."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Cómo dejar el móvil para los exámenes: Konkur, bac, finales'
+description: No tienes que dejar el móvil todo el año. Decide en papel cuándo lo miras, qué se queda en él y dónde duerme, y después protege tus horas de sueño.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

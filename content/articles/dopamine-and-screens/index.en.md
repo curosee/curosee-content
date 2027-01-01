@@ -1,9 +1,9 @@
 ---
 translationKey: dopamine-and-screens
-title: "Do screens flood a child's brain with dopamine?"
-description: "Games do release dopamine, and so does a favourite meal. What the 'dopamine flood' and 'dopamine detox' claims get wrong, and what helps instead."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Do screens flood a child's brain with dopamine?
+description: Games do release dopamine, and so does a favourite meal. What the 'dopamine flood' and 'dopamine detox' claims get wrong, and what helps instead.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

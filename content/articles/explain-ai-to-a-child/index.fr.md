@@ -1,9 +1,9 @@
 ---
 translationKey: explain-ai-to-a-child
-title: "Comment expliquer l'IA à un enfant"
+title: Comment expliquer l'IA à un enfant
 description: "L'IA est une machine à deviner très rapide : elle a vu énormément d'exemples et devine ce qui vient en général ensuite. Cinq étapes et les mots, de 6 à 12 ans."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

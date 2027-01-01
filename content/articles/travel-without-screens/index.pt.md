@@ -1,9 +1,9 @@
 ---
 translationKey: travel-without-screens
-title: "Atividades para viajar com crianças pequenas, sem tela"
-description: "Monte a mala de viagem como uma linha do tempo: uma coisa macia e nova para cada trecho, entregue uma de cada vez. Se a tela aparecer, que seja a última."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Atividades para viajar com crianças pequenas, sem tela
+description: 'Monte a mala de viagem como uma linha do tempo: uma coisa macia e nova para cada trecho, entregue uma de cada vez. Se a tela aparecer, que seja a última.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

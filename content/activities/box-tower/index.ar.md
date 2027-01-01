@@ -8,19 +8,32 @@ steps:
   - دعوا طفلكم يوقعها وصفّقوا له.
   - جرّبوا البناء من الأكبر إلى الأصغر، أو ابنوا جدارًا.
 offlineNudge: البناء والهدم أمتع من النقر والتمرير.
-ageBands: ['0-2', '3-5']
+ageBands:
+  - 0-2
+  - 3-5
 durationMin: 10
 durationMax: 20
 setting: indoor
-season: [any]
-occasions: [rainy-day, morning]
+season:
+  - any
+occasions:
+  - rainy-day
+  - morning
 energy: moderate
-who: [pair]
+who:
+  - pair
 prep: none
 supervision: active
-skills: [fine-motor, problem-solving, gross-motor]
-materials: [cardboard-box, plastic-containers]
+skills:
+  - fine-motor
+  - problem-solving
+  - gross-motor
+materials:
+  - cardboard-box
+  - plastic-containers
 glyph: blocks
 sourceLocale: en
-translation: { status: machine, sourceHash: 5787568fc1af6807 }
+translation:
+  status: machine
+  sourceHash: 5787568fc1af6807
 ---

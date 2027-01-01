@@ -1,11 +1,11 @@
 ---
 translationKey: background-tv-and-toddlers
-title: "تلویزیونِ روشن در پس‌زمینه: چه اثری بر گفت‌وگو و بازی با فرزندتان دارد؟"
+title: 'تلویزیونِ روشن در پس‌زمینه: چه اثری بر گفت‌وگو و بازی با فرزندتان دارد؟'
 seo:
   title: تلویزیونِ پس‌زمینه چه اثری بر کودک خردسال دارد؟
 description: تلویزیونی که در پس‌زمینه روشن می‌ماند با کلمه‌های کمتر و بازی‌های کوتاه‌تر میان والدین و کودکان خردسال همراه است. یک ساعت خاموش کردنش راه ساده‌ای است.
-date: "2024-02-13"
-updated: "2026-12-11"
+date: 2024-02-13
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant/family-relaxing-on-bed.webp

@@ -1,9 +1,9 @@
 ---
 translationKey: choose-good-videos-for-kids
-title: "Como escolher bons vídeos e aplicativos para crianças de 2 a 6 anos"
-description: "O que as crianças assistem, e com quem, importa, não só o tempo. Teste de 60 segundos para escolher vídeos e aplicativos calmos e sem anúncios, de 2 a 6 anos."
-date: "2024-02-20"
-updated: "2026-12-11"
+title: Como escolher bons vídeos e aplicativos para crianças de 2 a 6 anos
+description: O que as crianças assistem, e com quem, importa, não só o tempo. Teste de 60 segundos para escolher vídeos e aplicativos calmos e sem anúncios, de 2 a 6 anos.
+date: 2024-02-20
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants/cover.webp
@@ -11,11 +11,11 @@ imageAlt: Um menino de óculos vermelhos levanta um dedo enquanto conversa com a
 imageCredit: Ahmed Hindawi / Unsplash
 faq:
   - q: O YouTube Kids é seguro para crianças pequenas?
-    a: "Os aplicativos feitos para crianças filtram bastante coisa, mas nenhum filtro é perfeito, e a reprodução automática e as sugestões ainda podem levar a vídeos que você não escolheria. Trate qualquer aplicativo de vídeo como mais seguro, não como seguro: configure-o para a idade do seu filho, desative a reprodução automática e a busca sempre que possível, escolha os episódios com antecedência e fique no mesmo cômodo enquanto seu filho assiste."
+    a: 'Os aplicativos feitos para crianças filtram bastante coisa, mas nenhum filtro é perfeito, e a reprodução automática e as sugestões ainda podem levar a vídeos que você não escolheria. Trate qualquer aplicativo de vídeo como mais seguro, não como seguro: configure-o para a idade do seu filho, desative a reprodução automática e a busca sempre que possível, escolha os episódios com antecedência e fique no mesmo cômodo enquanto seu filho assiste.'
   - q: Os aplicativos educativos são melhores do que os desenhos animados?
-    a: "Não automaticamente. “Educativo” em um rótulo costuma ser uma palavra de marketing. Um aplicativo que convida seu filho a criar, pensar e conversar, termina sozinho e não tem anúncios pode ser uma boa escolha. Um jogo de perguntas com recompensas sem fim talvez não seja. Uma grande revisão de estudos mostrou que o que as crianças pequenas assistem, e se um adulto participa, importam para os resultados, não só o tempo. Assistir a programas, em si, foi associado a habilidades de raciocínio um pouco mais fracas, então menos ainda é melhor."
+    a: Não automaticamente. “Educativo” em um rótulo costuma ser uma palavra de marketing. Um aplicativo que convida seu filho a criar, pensar e conversar, termina sozinho e não tem anúncios pode ser uma boa escolha. Um jogo de perguntas com recompensas sem fim talvez não seja. Uma grande revisão de estudos mostrou que o que as crianças pequenas assistem, e se um adulto participa, importam para os resultados, não só o tempo. Assistir a programas, em si, foi associado a habilidades de raciocínio um pouco mais fracas, então menos ainda é melhor.
   - q: Tudo bem deixar os desenhos ligados ao fundo?
-    a: "É melhor desligar. Uma grande revisão de estudos associou a TV ligada ao fundo a habilidades de raciocínio mais fracas em crianças pequenas, possivelmente porque ela tira a atenção da brincadeira e da conversa. Se ninguém está de fato assistindo, desligue. Se você gosta de algum som em casa, experimente música."
+    a: É melhor desligar. Uma grande revisão de estudos associou a TV ligada ao fundo a habilidades de raciocínio mais fracas em crianças pequenas, possivelmente porque ela tira a atenção da brincadeira e da conversa. Se ninguém está de fato assistindo, desligue. Se você gosta de algum som em casa, experimente música.
 sourceLocale: en
 translation:
   status: machine

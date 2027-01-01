@@ -1,9 +1,9 @@
 ---
 translationKey: ai-toys-for-children
-title: "Jouets IA : faut-il en offrir un à votre enfant ?"
-description: "Cette année, nous n'offririons pas de jouet doté d'IA à un enfant de moins de 10 ans. Cinq questions avant de payer, et que faire s'il est déjà emballé."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Jouets IA : faut-il en offrir un à votre enfant ?'
+description: Cette année, nous n'offririons pas de jouet doté d'IA à un enfant de moins de 10 ans. Cinq questions avant de payer, et que faire s'il est déjà emballé.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

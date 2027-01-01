@@ -1,9 +1,9 @@
 ---
 translationKey: do-social-media-bans-work
-title: "Proibir redes sociais funciona? O que a Austrália mostra até agora"
-description: "Até 11/12/2026, a proibição na Austrália para menores de 16 reduziu contas, mas a maioria segue nos aplicativos; nenhum estudo que vimos mediu o bem-estar."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Proibir redes sociais funciona? O que a Austrália mostra até agora
+description: Até 11/12/2026, a proibição na Austrália para menores de 16 reduziu contas, mas a maioria segue nos aplicativos; nenhum estudo que vimos mediu o bem-estar.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

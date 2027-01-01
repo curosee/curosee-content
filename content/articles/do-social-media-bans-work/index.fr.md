@@ -1,9 +1,9 @@
 ---
 translationKey: do-social-media-bans-work
-title: "Interdire les réseaux sociaux, ça marche ? Le cas australien"
-description: "Au 11 décembre 2026, la loi australienne a réduit les comptes des moins de 16 ans, mais la plupart restent sur les applis. Le bien-être ? Aucune étude trouvée."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Interdire les réseaux sociaux, ça marche ? Le cas australien
+description: Au 11 décembre 2026, la loi australienne a réduit les comptes des moins de 16 ans, mais la plupart restent sur les applis. Le bien-être ? Aucune étude trouvée.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

@@ -1,9 +1,9 @@
 ---
 translationKey: dopamine-and-screens
-title: "¿Las pantallas inundan de dopamina el cerebro de los niños?"
-description: 'Los videojuegos liberan dopamina, igual que una comida favorita. En qué fallan la idea de la "inundación" y el "detox de dopamina", y qué ayuda de verdad.'
-date: "2026-12-11"
-updated: "2026-12-11"
+title: ¿Las pantallas inundan de dopamina el cerebro de los niños?
+description: Los videojuegos liberan dopamina, igual que una comida favorita. En qué fallan la idea de la "inundación" y el "detox de dopamina", y qué ayuda de verdad.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

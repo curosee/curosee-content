@@ -1,9 +1,9 @@
 ---
 translationKey: do-school-phone-bans-help
 title: Proibir o celular na escola ajuda?
-description: "Proibir celulares reduz o uso na escola. Se isso melhora notas ou bem-estar depende do estudo: o que Noruega, Holanda, Inglaterra e EUA encontraram."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: 'Proibir celulares reduz o uso na escola. Se isso melhora notas ou bem-estar depende do estudo: o que Noruega, Holanda, Inglaterra e EUA encontraram.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

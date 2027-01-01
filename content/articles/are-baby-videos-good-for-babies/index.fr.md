@@ -1,9 +1,9 @@
 ---
 translationKey: are-baby-videos-good-for-babies
-title: "Ms Rachel, vidéos sensorielles : bon pour bébé ?"
-description: "Avant 2 ans, un bébé apprend bien mieux les mots avec des gens qu'avec un écran. Pourquoi éviter Ms Rachel et les vidéos sensorielles, et garder ses astuces."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Ms Rachel, vidéos sensorielles : bon pour bébé ?'
+description: Avant 2 ans, un bébé apprend bien mieux les mots avec des gens qu'avec un écran. Pourquoi éviter Ms Rachel et les vidéos sensorielles, et garder ses astuces.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

@@ -8,20 +8,33 @@ steps:
   - يجرّب المتعلم ويقدّم المعلم نصيحة واحدة.
   - أروا بقية العائلة ما تعلمتموه.
 offlineNudge: تعلّموها من شخص في الغرفة، لا من درس مصوّر.
-ageBands: ['9-12', '13-17']
+ageBands:
+  - 9-12
+  - 13-17
 durationMin: 20
 durationMax: 40
 setting: both
-season: [any]
-occasions: [weekend]
+season:
+  - any
+occasions:
+  - weekend
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: none
 supervision: nearby
-skills: [life-skills, connection, conversation]
+skills:
+  - life-skills
+  - connection
+  - conversation
 materials: []
 glyph: talk
-pairsWith: [video, browsing]
+pairsWith:
+  - video
+  - browsing
 sourceLocale: en
-translation: { status: machine, sourceHash: 375b2fc153b094be }
+translation:
+  status: machine
+  sourceHash: 375b2fc153b094be
 ---

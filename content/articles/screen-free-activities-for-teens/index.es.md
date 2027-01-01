@@ -1,9 +1,9 @@
 ---
 translationKey: screen-free-activities-for-teens
-title: "Actividades sin pantallas para adolescentes que les gustan"
-description: "Con un adolescente, creemos que importa más quién elige el plan y con quién va que la actividad. Pregunta, acepta una idea y ocúpate del transporte y el dinero."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Actividades sin pantallas para adolescentes que les gustan
+description: Con un adolescente, creemos que importa más quién elige el plan y con quién va que la actividad. Pregunta, acepta una idea y ocúpate del transporte y el dinero.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

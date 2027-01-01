@@ -2,8 +2,8 @@
 translationKey: screens-and-social-skills
 title: ¿Las pantallas dañan las habilidades sociales de los niños? Cómo reforzarlas
 description: Las pantallas se asocian con efectos sociales y emocionales pequeños, en ambos sentidos. Los niños aprenden habilidades sociales jugando y hablando con otros.
-date: "2023-08-03"
-updated: "2026-12-11"
+date: 2023-08-03
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/ecrans-et-capacites-sociales-et-emotionnelles-des-enfants/children-classroom-craft-table.webp
@@ -13,7 +13,7 @@ faq:
   - q: ¿Pueden las pantallas hacer que un niño sea autista?
     a: No hay pruebas sólidas de ello. Una revisión de 2023 de 46 estudios (Ophir y colaboradores, JAMA Network Open) concluyó que esa relación no está bien respaldada. El autismo tiene raíces sobre todo genéticas, como mostró en 2019 un estudio con dos millones de niños de cinco países (Bai y colaboradores, JAMA Psychiatry). A algunos niños autistas les atraen mucho las pantallas. Si tu hijo no responde a su nombre, casi no señala ni comparte la atención, o pierde palabras o habilidades, consulta pronto a un médico. No esperes a ver si con menos pantallas mejora.
   - q: Mi hijo es hijo único. ¿Importan más las pantallas?
-    a: "No necesariamente. Los hijos únicos desarrollan sus habilidades sociales como los demás: con sus padres, la familia, los amigos, la guardería o el colegio, las actividades y las quedadas. Lo importante es que las pantallas no desplacen esas ocasiones. Invitar a un amigo, apuntarse a una actividad o jugar contigo a un juego de mesa es buena práctica."
+    a: 'No necesariamente. Los hijos únicos desarrollan sus habilidades sociales como los demás: con sus padres, la familia, los amigos, la guardería o el colegio, las actividades y las quedadas. Lo importante es que las pantallas no desplacen esas ocasiones. Invitar a un amigo, apuntarse a una actividad o jugar contigo a un juego de mesa es buena práctica.'
   - q: ¿Las videollamadas con primos o abuelos cuentan como tiempo de pantalla?
     a: Usan una pantalla, pero son distintas de ver algo a solas. Una videollamada es una conversación real, con turnos, caras y emociones, sobre todo cuando un adulto ayuda a un niño pequeño a participar. Muchas familias las usan para seguir cerca de parientes que viven lejos. Disfrútalas y mantén también mucho juego cara a cara.
 seo:

@@ -1,9 +1,9 @@
 ---
 translationKey: family-screen-rules
-title: "How to set screen rules that stick: a family media plan"
+title: 'How to set screen rules that stick: a family media plan'
 description: Write your screen rules together. Five decisions, a 20-minute family meeting, a plan for slips and a blank family agreement to print.
-date: "2024-01-24"
-updated: "2026-12-11"
+date: 2024-01-24
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 faq:

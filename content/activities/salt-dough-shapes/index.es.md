@@ -7,22 +7,39 @@ steps:
   - Amasen, presionen y moldeen animales, huellas de manos o cuentas.
   - Dejen secar las figuras al aire dos o tres días, dándoles la vuelta una vez.
   - Píntenlas o coloréenlas cuando estén duras.
-offlineNudge: "Manos ocupadas, mente tranquila: el rato de la masa es un rato sin pantallas."
+offlineNudge: 'Manos ocupadas, mente tranquila: el rato de la masa es un rato sin pantallas.'
 safetyNote: La masa de sal no es comida y demasiada sal es dañina; mantenla lejos de los más pequeños y de las mascotas, y lávense las manos.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 30
 durationMax: 45
 setting: indoor
-season: [any]
-occasions: [rainy-day]
+season:
+  - any
+occasions:
+  - rainy-day
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: light
 supervision: active
-skills: [creativity, fine-motor, sensory]
-materials: [flour, salt, water, mixing-bowl]
-hazards: [food-allergy]
+skills:
+  - creativity
+  - fine-motor
+  - sensory
+materials:
+  - flour
+  - salt
+  - water
+  - mixing-bowl
+hazards:
+  - food-allergy
 glyph: blocks
 sourceLocale: en
-translation: { status: machine, sourceHash: e8924a66c17385cf }
+translation:
+  status: machine
+  sourceHash: e8924a66c17385cf
 ---

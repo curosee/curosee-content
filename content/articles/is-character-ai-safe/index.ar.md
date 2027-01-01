@@ -1,9 +1,9 @@
 ---
 translationKey: is-character-ai-safe
-title: "هل Character.AI آمن، وهل يستطيع ابني المراهق استخدامه؟"
-description: "منذ أواخر 2025، بدأت Character.AI إنهاء الدردشة الحرة مع الشخصيات لمن هم دون 18، بدءًا بالولايات المتحدة. وإن كان ابنكم لا يزال يدردش، فتحقّقوا من عمر الحساب."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: هل Character.AI آمن، وهل يستطيع ابني المراهق استخدامه؟
+description: منذ أواخر 2025، بدأت Character.AI إنهاء الدردشة الحرة مع الشخصيات لمن هم دون 18، بدءًا بالولايات المتحدة. وإن كان ابنكم لا يزال يدردش، فتحقّقوا من عمر الحساب.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

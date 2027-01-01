@@ -2,11 +2,11 @@
 translationKey: privacy
 title: Política de privacidade
 description: Quais dados pessoais o CuroSee coleta, por que os usamos, quem pode vê-los, por quanto tempo os guardamos e como baixar ou apagar tudo por conta própria.
-updated: "2026-12-15"
+updated: 2026-12-15
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "955bd11f25cbcf3d"
+  sourceHash: 955bd11f25cbcf3d
 draft: false
 ---
 

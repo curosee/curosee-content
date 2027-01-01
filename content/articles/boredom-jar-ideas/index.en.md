@@ -1,9 +1,9 @@
 ---
 translationKey: boredom-jar-ideas
-title: "Boredom jar ideas: cards your child can start alone"
-description: "A boredom jar works when every card is something your child can start alone, now, with what's at home. Print the cards, then sort out the ones that need you."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Boredom jar ideas: cards your child can start alone'
+description: A boredom jar works when every card is something your child can start alone, now, with what's at home. Print the cards, then sort out the ones that need you.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

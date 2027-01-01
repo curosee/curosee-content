@@ -1,14 +1,14 @@
 ---
 translationKey: cookie
-title: "Cookies et stockage"
-description: "CuroSee n'utilise aucun cookie publicitaire ni de suivi. Voici les quelques cookies et données dont le site a besoin, leur rôle et comment les effacer."
-updated: "2026-12-10"
+title: Cookies et stockage
+description: CuroSee n'utilise aucun cookie publicitaire ni de suivi. Voici les quelques cookies et données dont le site a besoin, leur rôle et comment les effacer.
+updated: 2026-12-10
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "87523cc9f03dc132"
+  sourceHash: 87523cc9f03dc132
 draft: true
-draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)"
+draftReason: legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)
 ---
 
 CuroSee n'utilise aucun cookie publicitaire et aucun cookie de suivi. Nous enregistrons seulement ce dont le site a besoin pour fonctionner, ou ce que vous lui demandez de retenir. C'est pourquoi vous ne voyez pas de bandeau de cookies.

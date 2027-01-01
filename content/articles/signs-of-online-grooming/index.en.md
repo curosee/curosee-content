@@ -1,9 +1,9 @@
 ---
 translationKey: signs-of-online-grooming
-title: "Online grooming: the signs parents miss"
-description: "The signs of online grooming are rarely on the screen: gifts, flattery, secrets, a move to a private app. What to notice, how to ask, what to do."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Online grooming: the signs parents miss'
+description: 'The signs of online grooming are rarely on the screen: gifts, flattery, secrets, a move to a private app. What to notice, how to ask, what to do.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

@@ -9,20 +9,35 @@ steps:
   - Deixem as crianças refazer o circuito para a segunda rodada.
 offlineNudge: Uma fase para dias de chuva, que vocês mesmos constroem.
 safetyNote: Faça em piso macio, longe de escadas, vidros e quinas.
-ageBands: ['3-5', '6-8']
+ageBands:
+  - 3-5
+  - 6-8
 durationMin: 20
 durationMax: 40
 setting: indoor
-season: [any]
-occasions: [rainy-day, after-school]
+season:
+  - any
+occasions:
+  - rainy-day
+  - after-school
 energy: active
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: light
 supervision: active
-skills: [gross-motor, problem-solving]
-materials: [cushions, blankets, tape]
+skills:
+  - gross-motor
+  - problem-solving
+materials:
+  - cushions
+  - blankets
+  - tape
 glyph: blocks
-pairsWith: [gaming]
+pairsWith:
+  - gaming
 sourceLocale: en
-translation: { status: machine, sourceHash: 80d84da400cf0375 }
+translation:
+  status: machine
+  sourceHash: 80d84da400cf0375
 ---

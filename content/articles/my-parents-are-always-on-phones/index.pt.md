@@ -1,9 +1,9 @@
 ---
 translationKey: my-parents-are-always-on-phones
-title: "Meus pais vivem no celular: o que posso fazer?"
-description: "A culpa não é sua, e é justo dizer como se sente. Escolha o momento em que mais sente falta dos seus pais e peça por ele, com calma, falando ou num bilhete."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Meus pais vivem no celular: o que posso fazer?'
+description: A culpa não é sua, e é justo dizer como se sente. Escolha o momento em que mais sente falta dos seus pais e peça por ele, com calma, falando ou num bilhete.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

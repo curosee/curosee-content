@@ -9,19 +9,30 @@ steps:
   - Deixe seu filho puxar o lenço de você, ou esconda um bichinho de pelúcia sob ele.
 offlineNudge: Seu rosto é a melhor coisa para o bebê olhar. Deixe o celular virado para baixo.
 safetyNote: Use um lenço fino que deixe respirar, nunca cubra o rosto de um bebê por mais de um instante e guarde o lenço depois.
-ageBands: ['0-2']
+ageBands:
+  - 0-2
 durationMin: 5
 durationMax: 10
 setting: indoor
-season: [any]
-occasions: [morning, waiting]
+season:
+  - any
+occasions:
+  - morning
+  - waiting
 energy: calm
-who: [pair]
+who:
+  - pair
 prep: none
 supervision: active
-skills: [connection, sensory, emotions]
-materials: [scarf]
+skills:
+  - connection
+  - sensory
+  - emotions
+materials:
+  - scarf
 glyph: baby
 sourceLocale: en
-translation: { status: machine, sourceHash: c8e510c25b0bd9fb }
+translation:
+  status: machine
+  sourceHash: c8e510c25b0bd9fb
 ---

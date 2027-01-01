@@ -2,8 +2,8 @@
 translationKey: right-age-first-phone
 title: Com que idade dar o primeiro celular e liberar as redes sociais?
 description: Não há idade única para o primeiro celular. Veja o que sugerem a AAP e os especialistas franceses, o que diz a lei e como saber se seu filho está pronto.
-date: "2024-01-26"
-updated: "2026-12-11"
+date: 2024-01-26
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/la-france-veut-reguler-le-temps-decran-des-enfants/cover.webp

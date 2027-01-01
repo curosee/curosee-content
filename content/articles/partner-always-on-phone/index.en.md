@@ -1,13 +1,13 @@
 ---
 translationKey: partner-always-on-phone
-title: "My partner is always on the phone: how to bring it up"
-description: "Husband, wife or partner always on the phone? Check that it's safe to bring up, then ask once for one moment together without phones, and let them say no."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'My partner is always on the phone: how to bring it up'
+description: Husband, wife or partner always on the phone? Check that it's safe to bring up, then ask once for one moment together without phones, and let them say no.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Partner always on the phone? How to bring it up"
+  title: Partner always on the phone? How to bring it up
 sourceLocale: en
 translation:
   status: source

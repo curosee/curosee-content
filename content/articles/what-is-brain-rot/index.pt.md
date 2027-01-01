@@ -1,9 +1,9 @@
 ---
 translationKey: what-is-brain-rot
-title: "O que é brain rot, e isso existe? Um guia para mães, pais e cuidadores"
-description: "Brain rot é uma palavra de brincadeira, não um diagnóstico, e não há nada a curar. O que a pesquisa sobre vídeos curtos e atenção mostra e o que não mostra."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: O que é brain rot, e isso existe? Um guia para mães, pais e cuidadores
+description: Brain rot é uma palavra de brincadeira, não um diagnóstico, e não há nada a curar. O que a pesquisa sobre vídeos curtos e atenção mostra e o que não mostra.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

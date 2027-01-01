@@ -1,16 +1,16 @@
 ---
 translationKey: screens-and-childrens-eyes
-title: "Les écrans abîment-ils les yeux de mon enfant\_?"
-description: "Écrans et yeux des enfants\_: ce que dit la recherche sur la myopie, la fatigue et la lumière bleue, et pourquoi le temps dehors passe en premier."
-date: "2023-12-26"
-updated: "2026-12-11"
+title: Les écrans abîment-ils les yeux de mon enfant ?
+description: 'Écrans et yeux des enfants : ce que dit la recherche sur la myopie, la fatigue et la lumière bleue, et pourquoi le temps dehors passe en premier.'
+date: 2023-12-26
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents/young-people-bedroom-breaks.webp
 imageAlt: Dans une chambre, des jeunes font différentes pauses. L'un est assis devant un ordinateur portable, un autre pédale sur un vélo d'appartement, un autre regarde par la fenêtre et un autre lit sur le lit.
 imageCredit: Ramiro Pianarosa / Unsplash
 seo:
-  title: "Écrans et yeux des enfants\_: ce que dit la recherche"
+  title: 'Écrans et yeux des enfants : ce que dit la recherche'
 sourceLocale: en
 translation:
   status: machine

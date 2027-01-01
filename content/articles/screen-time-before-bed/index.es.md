@@ -1,9 +1,9 @@
 ---
 translationKey: screen-time-before-bed
-title: "¿Las pantallas antes de dormir afectan el sueño de los niños?"
-description: "Las pantallas antes de dormir pueden retrasar el sueño: influyen el tiempo perdido, el contenido emocionante y los avisos. Qué ayuda por la noche."
-date: "2023-08-03"
-updated: "2026-12-11"
+title: ¿Las pantallas antes de dormir afectan el sueño de los niños?
+description: 'Las pantallas antes de dormir pueden retrasar el sueño: influyen el tiempo perdido, el contenido emocionante y los avisos. Qué ayuda por la noche.'
+date: 2023-08-03
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant/cover.webp
@@ -11,15 +11,15 @@ imageAlt: Una persona acostada en una cama blanca, con el edredón subido hasta 
 imageCredit: Alexandra Gorn / Unsplash
 faq:
   - q: ¿Basta el modo nocturno para proteger el sueño de mi hijo?
-    a: "El modo nocturno hace los colores de la pantalla más cálidos y la pantalla menos brillante, lo que puede ayudar un poco. Pero el papel de la luz está menos claro, y el tiempo perdido, el contenido emocionante y las notificaciones nocturnas influyen. En 2024, un panel de expertos no llegó a un acuerdo sobre si la luz de las pantallas, por sí sola, perjudica el sueño. Nosotros empezaríamos por apagar antes y sacar los dispositivos del dormitorio."
+    a: El modo nocturno hace los colores de la pantalla más cálidos y la pantalla menos brillante, lo que puede ayudar un poco. Pero el papel de la luz está menos claro, y el tiempo perdido, el contenido emocionante y las notificaciones nocturnas influyen. En 2024, un panel de expertos no llegó a un acuerdo sobre si la luz de las pantallas, por sí sola, perjudica el sueño. Nosotros empezaríamos por apagar antes y sacar los dispositivos del dormitorio.
   - q: ¿Cuánto tiempo antes de dormir hay que apagar las pantallas?
-    a: "La Academia Estadounidense de Pediatría (2026) sugiere que la hora antes de dormir sea sin pantallas, y CuroSee usa la misma regla para todas las edades. Si una hora te parece un salto grande, empieza con 20 o 30 minutos y adelanta la hora de apagado cada semana. Una rutina tranquila en ese tiempo, como un baño y un cuento, lo hace más fácil."
+    a: La Academia Estadounidense de Pediatría (2026) sugiere que la hora antes de dormir sea sin pantallas, y CuroSee usa la misma regla para todas las edades. Si una hora te parece un salto grande, empieza con 20 o 30 minutos y adelanta la hora de apagado cada semana. Una rutina tranquila en ese tiempo, como un baño y un cuento, lo hace más fácil.
   - q: ¿Los audiolibros están bien a la hora de dormir?
-    a: "Por lo general, sí. Un audiolibro, música suave o un cuento para dormir con la pantalla apagada evitan los principales problemas: no hay nada que mirar ni contenido que deslizar. Elige historias tranquilas, pon un temporizador y reprodúcelas desde un altavoz o un dispositivo fuera del cuarto, para que las notificaciones no despierten a tu hijo."
+    a: 'Por lo general, sí. Un audiolibro, música suave o un cuento para dormir con la pantalla apagada evitan los principales problemas: no hay nada que mirar ni contenido que deslizar. Elige historias tranquilas, pon un temporizador y reprodúcelas desde un altavoz o un dispositivo fuera del cuarto, para que las notificaciones no despierten a tu hijo.'
   - q: ¿Puede mi hijo dormirse con la tele encendida?
-    a: "Es mejor apagarla. Una tele encendida a la hora de dormir añade luz, ruido y contenido emocionante justo cuando el cerebro se está calmando, y puede convertirse en un hábito difícil de dejar. Prueba en su lugar una luz tenue, música suave o un audiolibro con temporizador."
+    a: Es mejor apagarla. Una tele encendida a la hora de dormir añade luz, ruido y contenido emocionante justo cuando el cerebro se está calmando, y puede convertirse en un hábito difícil de dejar. Prueba en su lugar una luz tenue, música suave o un audiolibro con temporizador.
 seo:
-  title: "Pantallas antes de dormir y sueño de los niños"
+  title: Pantallas antes de dormir y sueño de los niños
 sourceLocale: en
 translation:
   status: machine

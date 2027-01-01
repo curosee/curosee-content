@@ -9,20 +9,35 @@ steps:
   - Deja que los niños lo cambien para la segunda ronda.
 offlineNudge: Un nivel para días de lluvia que construyen ustedes mismos.
 safetyNote: Háganlo sobre suelo blando, lejos de escaleras, cristales y esquinas puntiagudas.
-ageBands: ['3-5', '6-8']
+ageBands:
+  - 3-5
+  - 6-8
 durationMin: 20
 durationMax: 40
 setting: indoor
-season: [any]
-occasions: [rainy-day, after-school]
+season:
+  - any
+occasions:
+  - rainy-day
+  - after-school
 energy: active
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: light
 supervision: active
-skills: [gross-motor, problem-solving]
-materials: [cushions, blankets, tape]
+skills:
+  - gross-motor
+  - problem-solving
+materials:
+  - cushions
+  - blankets
+  - tape
 glyph: blocks
-pairsWith: [gaming]
+pairsWith:
+  - gaming
 sourceLocale: en
-translation: { status: machine, sourceHash: 80d84da400cf0375 }
+translation:
+  status: machine
+  sourceHash: 80d84da400cf0375
 ---

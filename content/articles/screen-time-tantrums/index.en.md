@@ -2,8 +2,8 @@
 translationKey: screen-time-tantrums
 title: Why is my child so irritable after screens? How to switch off without a meltdown
 description: Stopping a screen means leaving something fun mid-flow, so many children protest. A clear end point, a steady routine and a calm landing can make it easier.
-date: "2023-12-06"
-updated: "2026-12-11"
+date: 2023-12-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant/boy-looking-at-laptop.webp
@@ -11,11 +11,11 @@ imageAlt: A boy with a serious face looks closely at a laptop screen at home.
 imageCredit: Thomas Park / Unsplash
 faq:
   - q: Should I give a warning before screen time ends?
-    a: "A vague \"two more minutes\" may not help. In a US study, 28 families with children aged 1 to 5 kept a diary for two weeks. Children were more upset when they got a two-minute warning. Stopping went better when the episode or game ended by itself, or when switching off was part of the daily routine. So we would tie the end to the content, for example \"When this episode ends, we turn it off.\""
+    a: A vague "two more minutes" may not help. In a US study, 28 families with children aged 1 to 5 kept a diary for two weeks. Children were more upset when they got a two-minute warning. Stopping went better when the episode or game ended by itself, or when switching off was part of the daily routine. So we would tie the end to the content, for example "When this episode ends, we turn it off."
   - q: Is it OK to use a tablet to calm a tantrum?
     a: Now and then, it is understandable, especially in a waiting room or on a long trip. As a regular habit, it may not help. In a US study of children aged 3 to 5, boys and very energetic children who were often given a device to calm down reacted more strongly to upsets a few months later. That is a link, not proof. Children also need practice calming down with a person.
   - q: Should we remove screens altogether?
-    a: "We would not start there. We would first try clear, predictable routines: set times, a known end point, autoplay off and a calm activity afterwards. If switch-off fights are daily and intense, simplify for a while, for example one planned screen session a day, and build back up."
+    a: 'We would not start there. We would first try clear, predictable routines: set times, a known end point, autoplay off and a calm activity afterwards. If switch-off fights are daily and intense, simplify for a while, for example one planned screen session a day, and build back up.'
 seo:
   title: Irritable after screens? How to switch off calmly
 sourceLocale: en

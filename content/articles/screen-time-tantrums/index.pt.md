@@ -2,8 +2,8 @@
 translationKey: screen-time-tantrums
 title: Por que meu filho fica tão irritado depois das telas? Como desligar sem crise
 description: Parar uma tela é sair de algo divertido no meio, por isso muitas crianças protestam. Um ponto final claro, uma rotina estável e um pouso calmo ajudam.
-date: "2023-12-06"
-updated: "2026-12-11"
+date: 2023-12-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant/boy-looking-at-laptop.webp
@@ -11,11 +11,11 @@ imageAlt: Um menino de rosto sério olha de perto para a tela de um notebook em 
 imageCredit: Thomas Park / Unsplash
 faq:
   - q: Devo avisar antes de o tempo de tela acabar?
-    a: "Um \"mais dois minutinhos\" vago pode não ajudar. Num estudo nos Estados Unidos, 28 famílias com crianças de 1 a 5 anos mantiveram um diário por duas semanas. As crianças ficaram mais chateadas quando receberam um aviso de dois minutos. Parar foi melhor quando o episódio ou o jogo terminava sozinho, ou quando desligar fazia parte da rotina diária. Por isso, nós ligaríamos o fim ao conteúdo, por exemplo: \"Quando este episódio acabar, a gente desliga.\""
+    a: 'Um "mais dois minutinhos" vago pode não ajudar. Num estudo nos Estados Unidos, 28 famílias com crianças de 1 a 5 anos mantiveram um diário por duas semanas. As crianças ficaram mais chateadas quando receberam um aviso de dois minutos. Parar foi melhor quando o episódio ou o jogo terminava sozinho, ou quando desligar fazia parte da rotina diária. Por isso, nós ligaríamos o fim ao conteúdo, por exemplo: "Quando este episódio acabar, a gente desliga."'
   - q: Tudo bem usar um tablet para acalmar uma birra?
     a: De vez em quando, é compreensível, sobretudo numa sala de espera ou numa viagem longa. Como hábito regular, pode não ajudar. Num estudo nos Estados Unidos com crianças de 3 a 5 anos, meninos e crianças muito agitadas que costumavam receber um aparelho para se acalmar reagiram com mais intensidade a contrariedades alguns meses depois. Isso é uma associação, não uma prova. As crianças também precisam praticar com uma pessoa como se acalmar.
   - q: Devemos tirar as telas de vez?
-    a: "Nós não começaríamos por aí. Primeiro tentaríamos rotinas claras e previsíveis: horários combinados, um ponto final conhecido, reprodução automática desligada e uma atividade calma depois. Se as brigas na hora de desligar forem diárias e intensas, simplifique por um tempo, por exemplo com uma sessão de tela planejada por dia, e vá retomando aos poucos."
+    a: 'Nós não começaríamos por aí. Primeiro tentaríamos rotinas claras e previsíveis: horários combinados, um ponto final conhecido, reprodução automática desligada e uma atividade calma depois. Se as brigas na hora de desligar forem diárias e intensas, simplifique por um tempo, por exemplo com uma sessão de tela planejada por dia, e vá retomando aos poucos.'
 seo:
   title: Irritado depois das telas? Como desligar com calma
 sourceLocale: en

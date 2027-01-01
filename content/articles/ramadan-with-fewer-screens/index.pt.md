@@ -2,12 +2,12 @@
 translationKey: ramadan-with-fewer-screens
 title: Ramadã com crianças e menos telas, com um quadro de adesivos de 30 dias
 description: Imprima um quadro de adesivos grátis de 30 dias para o Ramadã, com 30 pequenas tarefas para crianças de 4 a 14 anos, uma por dia, longe da tela, até o Eid.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 seo:
-  title: "Ramadã com crianças: um quadro de adesivos de 30 dias"
+  title: 'Ramadã com crianças: um quadro de adesivos de 30 dias'
 sourceLocale: en
 translation:
   status: machine

@@ -1,9 +1,9 @@
 ---
 translationKey: middle-school-phone-rules
-title: "الشاشات في المرحلة الإعدادية: دليل للأهل (من 10 إلى 14 سنة)"
+title: 'الشاشات في المرحلة الإعدادية: دليل للأهل (من 10 إلى 14 سنة)'
 description: حين يصبح لطفلكم هاتف، ركّزوا على قواعد لمجموعات الدردشة، وواجبات بلا إشعارات، والهاتف خارج غرفة النوم ليلًا، ونشاط واحد بعيد عن الشاشات.
-date: "2024-02-08"
-updated: "2026-12-11"
+date: 2024-02-08
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/boy-and-girl-outdoors.webp

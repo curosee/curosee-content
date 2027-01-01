@@ -1,13 +1,13 @@
 ---
 translationKey: bedtime-by-age
-title: "A que horas meu filho deve dormir? Sono por idade, com tabela"
-description: "Tabela de hora de dormir por idade: conte para trás a partir da hora em que seu filho acorda, mire no meio e chegue lá de 15 em 15 minutos. De 1 a 18 anos."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: A que horas meu filho deve dormir? Sono por idade, com tabela
+description: 'Tabela de hora de dormir por idade: conte para trás a partir da hora em que seu filho acorda, mire no meio e chegue lá de 15 em 15 minutos. De 1 a 18 anos.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Hora de dormir por idade: a que horas meu filho deve dormir?"
+  title: 'Hora de dormir por idade: a que horas meu filho deve dormir?'
 sourceLocale: en
 translation:
   status: machine

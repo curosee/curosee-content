@@ -2,8 +2,8 @@
 translationKey: youtube-shorts-and-reels
 title: Are YouTube Shorts and Reels bad for kids?
 description: A long video ends; a Shorts or Reels feed never does. Heavy, hard-to-stop swiping is linked with poorer attention. Give short videos an end your child can see.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

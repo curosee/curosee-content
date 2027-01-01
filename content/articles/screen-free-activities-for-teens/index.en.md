@@ -1,9 +1,9 @@
 ---
 translationKey: screen-free-activities-for-teens
-title: "Screen-free activities teenagers don't hate"
-description: "With a teenager, we think who picks the plan and who comes along matter more than the activity. Ask, say yes to one idea, and handle the lift and the money."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Screen-free activities teenagers don't hate
+description: With a teenager, we think who picks the plan and who comes along matter more than the activity. Ask, say yes to one idea, and handle the lift and the money.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

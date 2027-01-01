@@ -1,9 +1,9 @@
 ---
 translationKey: get-toddler-off-phone
-title: "Cómo alejar del móvil a un niño de 1 o 2 años, paso a paso"
-description: "Cómo alejar del móvil a tu hijo pequeño: localiza cuándo se lo da un adulto, cambia esos momentos uno a uno y guarda tu móvil donde no lo vea. Pasos y frases."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Cómo alejar del móvil a un niño de 1 o 2 años, paso a paso
+description: 'Cómo alejar del móvil a tu hijo pequeño: localiza cuándo se lo da un adulto, cambia esos momentos uno a uno y guarda tu móvil donde no lo vea. Pasos y frases.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

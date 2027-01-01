@@ -1,9 +1,9 @@
 ---
 translationKey: screen-rules-child-with-adhd
-title: "Regras de tela que funcionam para uma criança com TDAH"
-description: "Para uma criança com TDAH, é difícil sentir o tempo passar. Ponha o tempo de tela na parede: horários fixos, combinados juntos, com fim num ponto natural."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Regras de tela que funcionam para uma criança com TDAH
+description: 'Para uma criança com TDAH, é difícil sentir o tempo passar. Ponha o tempo de tela na parede: horários fixos, combinados juntos, com fim num ponto natural.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

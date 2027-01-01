@@ -1,9 +1,9 @@
 ---
 translationKey: blue-light-glasses-for-children
-title: "Do blue-light glasses help children?"
-description: "Probably not. The main trials of blue-light filters were done in adults and found little. What the optician's offer rests on, and what to pay for instead."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Do blue-light glasses help children?
+description: Probably not. The main trials of blue-light filters were done in adults and found little. What the optician's offer rests on, and what to pay for instead.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

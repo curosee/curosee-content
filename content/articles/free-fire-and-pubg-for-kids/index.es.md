@@ -1,9 +1,9 @@
 ---
 translationKey: free-fire-and-pubg-for-kids
-title: "Free Fire y PUBG Mobile: ¿son adecuados para niños?"
-description: "Las dos tiendas clasifican Free Fire y PUBG Mobile para adolescentes. Antes de los 13, aún no. Desde los 13, sí, con chat de voz, gastos y partidas acordados."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Free Fire y PUBG Mobile: ¿son adecuados para niños?'
+description: Las dos tiendas clasifican Free Fire y PUBG Mobile para adolescentes. Antes de los 13, aún no. Desde los 13, sí, con chat de voz, gastos y partidas acordados.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

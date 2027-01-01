@@ -2,8 +2,8 @@
 translationKey: teen-phone-time
 title: How much screen time is normal for a 14-year-old?
 description: Several hours a day is common at 14, so the total tells you little. Ask your teen if it's the amount they want, and watch sleep, school, friends and mood.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

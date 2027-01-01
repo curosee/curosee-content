@@ -1,9 +1,9 @@
 ---
 translationKey: calm-cartoons-for-toddlers
-title: "Dessins animés calmes pour tout-petits : le test en 1 minute"
-description: "Un dessin animé vraiment calme pour un tout-petit ? Comptez les coupes, écoutez s'il y a une seule voix, repérez l'impossible, puis observez votre enfant après."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Dessins animés calmes pour tout-petits : le test en 1 minute'
+description: Un dessin animé vraiment calme pour un tout-petit ? Comptez les coupes, écoutez s'il y a une seule voix, repérez l'impossible, puis observez votre enfant après.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

@@ -8,19 +8,31 @@ steps:
   - Curl up small like a sleeping mouse and take five slow breaths.
   - Let your child invent the last animal stretch.
 offlineNudge: Stretch for ten minutes instead of a last look at a screen.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 10
 durationMax: 15
 setting: indoor
-season: [any]
-occasions: [bedtime, morning]
+season:
+  - any
+occasions:
+  - bedtime
+  - morning
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: none
 supervision: nearby
-skills: [movement, calm]
-materials: [blankets]
+skills:
+  - movement
+  - calm
+materials:
+  - blankets
 glyph: stretch
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

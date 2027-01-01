@@ -1,9 +1,9 @@
 ---
 translationKey: phone-away-for-exams
-title: "How to put your phone away for exams: Konkur, bac, finals"
-description: "You don't have to give up your phone for the whole year. Decide on paper when you check it, what stays on it and where it sleeps, then protect your sleep."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'How to put your phone away for exams: Konkur, bac, finals'
+description: You don't have to give up your phone for the whole year. Decide on paper when you check it, what stays on it and where it sleeps, then protect your sleep.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

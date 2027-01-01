@@ -1,9 +1,9 @@
 ---
 translationKey: whatsapp-age-and-class-groups
-title: "WhatsApp: minimum age and class-group rules"
+title: 'WhatsApp: minimum age and class-group rules'
 description: WhatsApp's minimum age is 13; younger children only through a parent-managed account. At any age, a class group is a public room your child joins with you.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

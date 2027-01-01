@@ -1,9 +1,9 @@
 ---
 translationKey: my-parents-are-always-on-phones
-title: "Mis padres siempre están con el móvil: ¿qué puedo hacer?"
-description: "No es culpa tuya, y es justo decir cómo te sientes. Elige el momento en que más echas de menos a tus padres y pídelo con calma, en voz alta o en una nota."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Mis padres siempre están con el móvil: ¿qué puedo hacer?'
+description: No es culpa tuya, y es justo decir cómo te sientes. Elige el momento en que más echas de menos a tus padres y pídelo con calma, en voz alta o en una nota.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

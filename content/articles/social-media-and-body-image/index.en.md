@@ -1,22 +1,22 @@
 ---
 translationKey: social-media-and-body-image
-title: "Social media, body image and self-esteem: how to help your child"
-description: "Comparing yourself with edited pictures online can affect how children feel about their bodies. How it works, and simple ways to help girls and boys."
-date: "2023-08-02"
-updated: "2026-12-11"
+title: 'Social media, body image and self-esteem: how to help your child'
+description: Comparing yourself with edited pictures online can affect how children feel about their bodies. How it works, and simple ways to help girls and boys.
+date: 2023-08-02
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-lestime-de-soi-chez-les-enfants/cover.webp
 imageAlt: A smiling girl with long curly hair types on a laptop at a wooden table, with bookshelves behind her
 faq:
   - q: Does Instagram cause eating disorders?
-    a: "Research cannot say that one app causes eating disorders, which have many causes. But the American Psychological Association (2023) notes that using social media to compare appearance is linked with poorer body image and eating worries, and advises limiting appearance-focused content. If your child's eating or exercise worries you, talk to a doctor early."
+    a: Research cannot say that one app causes eating disorders, which have many causes. But the American Psychological Association (2023) notes that using social media to compare appearance is linked with poorer body image and eating worries, and advises limiting appearance-focused content. If your child's eating or exercise worries you, talk to a doctor early.
   - q: My child is obsessed with likes. What can I do?
-    a: "Likes can feel like a score. Talk about it with curiosity, not judgment: \"What makes a post get likes? How do you feel when one doesn't?\" Some apps let you hide like counts, so try it together for a week. Help your child spend time on things that do not depend on approval, like a sport, an instrument or a craft."
+    a: 'Likes can feel like a score. Talk about it with curiosity, not judgment: "What makes a post get likes? How do you feel when one doesn''t?" Some apps let you hide like counts, so try it together for a week. Help your child spend time on things that do not depend on approval, like a sport, an instrument or a craft.'
   - q: Should I compliment my child's looks?
-    a: "An occasional \"you look nice\" is fine, but leave looks out altogether if your child is unhappy with their body or their eating has changed. Make most of your praise about who your child is and what they do: kindness, effort, humour, skills. Try to avoid comments on body size or shape, including about your own body, because children listen to how adults talk about bodies."
+    a: 'An occasional "you look nice" is fine, but leave looks out altogether if your child is unhappy with their body or their eating has changed. Make most of your praise about who your child is and what they do: kindness, effort, humour, skills. Try to avoid comments on body size or shape, including about your own body, because children listen to how adults talk about bodies.'
 seo:
-  title: "Social media and body image: how to help your child"
+  title: 'Social media and body image: how to help your child'
 sourceLocale: en
 translation:
   status: source

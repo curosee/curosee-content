@@ -9,19 +9,30 @@ steps:
   - بگذارید کودکتان روسری را از روی صورت شما بکشد، یا یک عروسک را زیرش پنهان کنید.
 offlineNudge: صورت شما بهترین چیزی است که نوزادتان می‌تواند ببیند. گوشی را برعکس روی میز بگذارید.
 safetyNote: از روسری نازکی که هوا از آن رد شود استفاده کنید، صورت نوزاد را هرگز بیش از یک لحظه نپوشانید و بعد آن را کنار بگذارید.
-ageBands: ['0-2']
+ageBands:
+  - 0-2
 durationMin: 5
 durationMax: 10
 setting: indoor
-season: [any]
-occasions: [morning, waiting]
+season:
+  - any
+occasions:
+  - morning
+  - waiting
 energy: calm
-who: [pair]
+who:
+  - pair
 prep: none
 supervision: active
-skills: [connection, sensory, emotions]
-materials: [scarf]
+skills:
+  - connection
+  - sensory
+  - emotions
+materials:
+  - scarf
 glyph: baby
 sourceLocale: en
-translation: { status: machine, sourceHash: c8e510c25b0bd9fb }
+translation:
+  status: machine
+  sourceHash: c8e510c25b0bd9fb
 ---

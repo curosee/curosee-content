@@ -1,13 +1,13 @@
 ---
 translationKey: ramadan-with-fewer-screens
 title: Ramadán con niños y menos pantallas, con tabla de 30 días
-description: "Imprime gratis una tabla de pegatinas de 30 días para el Ramadán: 30 pequeñas tareas para niños de 4 a 14 años, una al día, lejos de la pantalla, hasta el Eid."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: 'Imprime gratis una tabla de pegatinas de 30 días para el Ramadán: 30 pequeñas tareas para niños de 4 a 14 años, una al día, lejos de la pantalla, hasta el Eid.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 seo:
-  title: "Ramadán con niños: una tabla de pegatinas de 30 días"
+  title: 'Ramadán con niños: una tabla de pegatinas de 30 días'
 sourceLocale: en
 translation:
   status: machine

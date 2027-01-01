@@ -3,9 +3,9 @@ translationKey: bedtime-routine-chart
 title: Quadro da rotina de dormir para imprimir, e como fazê-lo pegar
 seo:
   title: Quadro da rotina de dormir para imprimir
-description: "Imprima nosso quadro da rotina de dormir: seis passos ilustrados na mesma ordem toda noite. Seu filho marca cada um, e o quadro, não você, diz o que vem depois."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: 'Imprima nosso quadro da rotina de dormir: seis passos ilustrados na mesma ordem toda noite. Seu filho marca cada um, e o quadro, não você, diz o que vem depois.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

@@ -1,13 +1,13 @@
 ---
 translationKey: reward-charts-that-work
-title: "Reward charts: how to use one without a battle (free printable)"
+title: 'Reward charts: how to use one without a battle (free printable)'
 description: Print a free 7-day reward chart, choose one habit your child can manage, praise it out loud, and take the chart down before it turns into a deal.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 seo:
-  title: "Free printable reward charts: 7, 14 and 30 days"
+  title: 'Free printable reward charts: 7, 14 and 30 days'
 sourceLocale: en
 translation:
   status: source

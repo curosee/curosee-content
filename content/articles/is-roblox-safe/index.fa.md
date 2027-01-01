@@ -1,9 +1,9 @@
 ---
 translationKey: is-roblox-safe
-title: "آیا Roblox برای کودک ۸ ساله امن است؟ بستگی به حساب دارد"
-description: "Roblox میلیون‌ها بازی ساختهٔ بازیکنان است. از ۵ تا ۸ سالگی می‌تواند جواب بدهد: حساب Roblox Kids، حساب والد متصل و گفت‌وگو خاموش. چه تنظیم کنید، به تفکیک سن."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: آیا Roblox برای کودک ۸ ساله امن است؟ بستگی به حساب دارد
+description: 'Roblox میلیون‌ها بازی ساختهٔ بازیکنان است. از ۵ تا ۸ سالگی می‌تواند جواب بدهد: حساب Roblox Kids، حساب والد متصل و گفت‌وگو خاموش. چه تنظیم کنید، به تفکیک سن.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

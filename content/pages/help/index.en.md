@@ -2,12 +2,12 @@
 translationKey: help
 title: Get help now
 description: If you or someone close to you is in danger or struggling, find emergency numbers and free, confidential help lines by country, for adults and children.
-updated: "2026-12-10"
+updated: 2026-12-10
 sourceLocale: en
 translation:
   status: source
 draft: true
-draftReason: "safety page, needs human review: check the help lines (content/guidelines/crisis-resources.yml) and the wording in each locale, then set draft to false (docs/human-review.md)"
+draftReason: 'safety page, needs human review: check the help lines (content/guidelines/crisis-resources.yml) and the wording in each locale, then set draft to false (docs/human-review.md)'
 ---
 
 **If someone is in immediate danger, call your local emergency number now.**

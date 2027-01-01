@@ -1,9 +1,9 @@
 ---
 translationKey: how-many-hours-of-video-games
-title: "¿Cuántas horas de videojuegos al día son razonables?"
-description: "La OMS no fija horas diarias desde los 5 años. Algunos países y pediatras sí, para las pantallas en general. Solo la norma china de 2021 hablaba de juegos."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: ¿Cuántas horas de videojuegos al día son razonables?
+description: La OMS no fija horas diarias desde los 5 años. Algunos países y pediatras sí, para las pantallas en general. Solo la norma china de 2021 hablaba de juegos.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

@@ -2,8 +2,8 @@
 translationKey: age-checks-and-face-scans
 title: "Scan du visage ou pièce d'identité : sûr pour mon enfant ?"
 description: "Un scan du visage dans l'appli officielle est souvent plus léger pour un enfant qu'une pièce d'identité. Le vrai risque : les faux liens et le contournement."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

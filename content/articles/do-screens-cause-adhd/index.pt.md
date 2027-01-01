@@ -1,9 +1,9 @@
 ---
 translationKey: do-screens-cause-adhd
-title: "O tempo de tela causa TDAH? O que os estudos mostram"
-description: "Não ficou demonstrado que as telas causem TDAH, que costuma ser de família. A ligação vai nos dois sentidos. Se a escola sofre, peça uma avaliação já."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: O tempo de tela causa TDAH? O que os estudos mostram
+description: Não ficou demonstrado que as telas causem TDAH, que costuma ser de família. A ligação vai nos dois sentidos. Se a escola sofre, peça uma avaliação já.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

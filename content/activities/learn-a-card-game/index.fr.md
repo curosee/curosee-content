@@ -8,20 +8,37 @@ steps:
   - Jouez trois manches en changeant de donneur à chaque fois.
   - La prochaine fois, le gagnant choisit ou invente une nouvelle règle.
 offlineNudge: Un jeu de cartes tient dans n’importe quel sac et n’a jamais besoin d’être rechargé.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 20
 durationMax: 45
 setting: indoor
-season: [any]
-occasions: [dinner, rainy-day, waiting]
+season:
+  - any
+occasions:
+  - dinner
+  - rainy-day
+  - waiting
 energy: calm
-who: [pair, family, group]
+who:
+  - pair
+  - family
+  - group
 prep: none
 supervision: nearby
-skills: [numeracy, memory, connection]
-materials: [playing-cards]
+skills:
+  - numeracy
+  - memory
+  - connection
+materials:
+  - playing-cards
 glyph: board-game
-pairsWith: [gaming]
+pairsWith:
+  - gaming
 sourceLocale: en
-translation: { status: machine, sourceHash: 9c9164612bccf0ee }
+translation:
+  status: machine
+  sourceHash: 9c9164612bccf0ee
 ---

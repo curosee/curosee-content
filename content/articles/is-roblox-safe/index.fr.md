@@ -1,9 +1,9 @@
 ---
 translationKey: is-roblox-safe
-title: "Roblox est-il sans danger à 8 ans ? Tout dépend du compte"
+title: Roblox est-il sans danger à 8 ans ? Tout dépend du compte
 description: "Roblox, ce sont des millions de jeux créés par des joueurs. De 5 à 8 ans, c'est possible : compte Roblox Kids, compte parent lié, chat coupé. Réglages par âge."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

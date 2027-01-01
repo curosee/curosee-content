@@ -1,13 +1,13 @@
 ---
 translationKey: partner-always-on-phone
-title: "Mi pareja está siempre con el móvil: cómo sacar el tema"
-description: "¿Tu esposo, tu esposa o tu pareja siempre con el móvil? Comprueba que es seguro hablarlo, pide una vez un rato juntos sin móviles y deja que te diga que no."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Mi pareja está siempre con el móvil: cómo sacar el tema'
+description: ¿Tu esposo, tu esposa o tu pareja siempre con el móvil? Comprueba que es seguro hablarlo, pide una vez un rato juntos sin móviles y deja que te diga que no.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "¿Tu pareja siempre con el móvil? Cómo sacar el tema"
+  title: ¿Tu pareja siempre con el móvil? Cómo sacar el tema
 sourceLocale: en
 translation:
   status: machine

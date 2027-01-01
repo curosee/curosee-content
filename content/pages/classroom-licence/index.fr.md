@@ -1,8 +1,8 @@
 ---
 translationKey: classroom-licence
-title: "Licence CuroSee pour la classe"
-description: "Pour les enseignants et les personnels des écoles : ce que vous pouvez faire des documents CuroSee pour la classe et la ligne de crédit à garder."
-updated: "2026-12-15"
+title: Licence CuroSee pour la classe
+description: 'Pour les enseignants et les personnels des écoles : ce que vous pouvez faire des documents CuroSee pour la classe et la ligne de crédit à garder.'
+updated: 2026-12-15
 sourceLocale: fr
 translation:
   status: source
