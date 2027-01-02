@@ -75,7 +75,7 @@ The owner decided on 2026-12-11 that **agents approve everything, health and saf
 - The writer, the source checker and the safety checker of an article are different agents. Sensitive articles get a second, independent safety check.
 - A "no" on safety or sources is final. After two rounds the article stays unpublished.
 - Every new article leaves a record in `docs/editorial/reviews/`, tied to the exact text that was checked, or `content:check` fails.
-- The lead agent merges, once every check has passed.
+- The lead agent merges, once every check has passed. Since 2027-01-02 `main` requires one approval (a human editor cannot merge their own change alone); agents work under the owner's account, an organization admin, and merge with `gh pr merge --squash --admin`, never before `content:check` is green.
 
 **Still the owner's:** the legal pages (`privacy`, `terms`, `cookie`, `legal-notice`; their `[PLACEHOLDERS]` stay), and publishing the About and help pages.
 
