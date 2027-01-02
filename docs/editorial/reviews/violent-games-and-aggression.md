@@ -21,3 +21,5 @@ Editor es, follow-ups (2026-12-12), editor-es-B: APA wording (translated) no lon
 | Quality and safety | pass    | 7c58cd54d4e4f3f1 | safety-3 | 2026-12-11 |
 | Second safety      | pass    | 7c58cd54d4e4f3f1 | safety-4 | 2026-12-11 |
 | Advisor            | pass    | 7c58cd54d4e4f3f1 | advisor  | 2026-12-11 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | c51c6494b416ccd5 | Claude Opus 5.5   | 2026-12-15 |

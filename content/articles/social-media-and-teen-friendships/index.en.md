@@ -1,9 +1,9 @@
 ---
 translationKey: social-media-and-teen-friendships
-title: "Social media and teen friendships: benefits, risks and balance"
-description: "Social media helps many teens stay close to friends and find support, but it can also bring comparison and exclusion. It depends on who, what and when."
-date: "2024-02-06"
-updated: "2026-12-11"
+title: 'Social media and teen friendships: benefits, risks and balance'
+description: Social media helps many teens stay close to friends and find support, but it can also bring comparison and exclusion. It depends on who, what and when.
+date: 2024-02-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/limpact-des-reseaux-sociaux-sur-la-sociabilite-des-adolescents/cover.webp
@@ -11,13 +11,13 @@ imageAlt: A teenager holds a smartphone showing a screen of app icons, with a la
 imageCredit: Arpad Czapp / Unsplash
 faq:
   - q: Are online friends real friends?
-    a: "They can be. Many teens have friends they know mostly online, through games, hobbies or communities, and these friendships can be supportive. Ask about them as you would about any friend. Agree on basic safety: no personal details or photos for people they have not met, and a first meeting only with your knowledge, in a public place, with you or another adult you trust there. A friend who asks for secrets, intimate photos or money is a reason to get help."
+    a: 'They can be. Many teens have friends they know mostly online, through games, hobbies or communities, and these friendships can be supportive. Ask about them as you would about any friend. Agree on basic safety: no personal details or photos for people they have not met, and a first meeting only with your knowledge, in a public place, with you or another adult you trust there. A friend who asks for secrets, intimate photos or money is a reason to get help.'
   - q: My teen is shy. Is social media good or bad for them?
-    a: "It can be a gentle way in. Some shy teens find it easier to start a conversation by message and then feel more confident in person. Watch whether online contact leads to more connection or replaces it. Encourage small offline steps, like inviting one friend to do something they both enjoy."
+    a: It can be a gentle way in. Some shy teens find it easier to start a conversation by message and then feel more confident in person. Watch whether online contact leads to more connection or replaces it. Encourage small offline steps, like inviting one friend to do something they both enjoy.
   - q: Should I follow my teen on social media?
-    a: "It depends on their age and on trust. For younger teens, the American Psychological Association (2023) advises adult monitoring, balanced with their need for privacy, with more freedom as they grow. Ask your teen rather than doing it secretly, and agree on what following means, such as no public comments and no screenshots."
+    a: It depends on their age and on trust. For younger teens, the American Psychological Association (2023) advises adult monitoring, balanced with their need for privacy, with more freedom as they grow. Ask your teen rather than doing it secretly, and agree on what following means, such as no public comments and no screenshots.
 seo:
-  title: "Social media and teen friendships: benefits and risks"
+  title: 'Social media and teen friendships: benefits and risks'
 sourceLocale: en
 translation:
   status: source

@@ -1,9 +1,9 @@
 ---
 translationKey: parental-controls-and-trust
-title: "Control parental, supervisión y confianza: más libertad de los 10 a los 17 años"
+title: 'Control parental, supervisión y confianza: más libertad de los 10 a los 17 años'
 description: El control parental ayuda, pero no sustituye a la conversación. Cuéntale a tu hijo qué puedes ver y dale más libertad a medida que demuestre estar listo.
-date: "2024-02-21"
-updated: "2026-12-11"
+date: 2024-02-21
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite/parents-daughter-laptop-table.webp
@@ -11,7 +11,7 @@ imageAlt: Dos padres y su hija, sentados a una mesa, miran juntos un portátil y
 imageCredit: Sofatutor / Unsplash
 faq:
   - q: ¿Debería leer los mensajes de mi hijo adolescente?
-    a: "Como rutina, lo evitaríamos: los adolescentes necesitan algo de intimidad, y descubrir que un padre lee sus mensajes puede dañar la confianza. Es más justo acordar qué vas a revisar y por qué, y pedirle que acuda a ti si pasa algo preocupante. Si tienes un motivo serio para temer por su seguridad, la seguridad va primero; cuéntaselo después y busca ayuda profesional."
+    a: 'Como rutina, lo evitaríamos: los adolescentes necesitan algo de intimidad, y descubrir que un padre lee sus mensajes puede dañar la confianza. Es más justo acordar qué vas a revisar y por qué, y pedirle que acuda a ti si pasa algo preocupante. Si tienes un motivo serio para temer por su seguridad, la seguridad va primero; cuéntaselo después y busca ayuda profesional.'
   - q: ¿Es buena idea compartir la ubicación?
     a: Puede serlo, si es abierto y acordado. Puede ayudar en cosas prácticas, como volver a casa con seguridad o quedar. Hablen de cuándo vas a mirar, por ejemplo solo si llega tarde, y de si va en ambos sentidos. Revísenlo a medida que crece. El rastreo secreto puede volverse en contra cuando se descubre.
   - q: ¿Y si mi hijo se salta el control parental?

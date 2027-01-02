@@ -1,20 +1,20 @@
 ---
 translationKey: middle-school-phone-rules
-title: "Les écrans au collège\_: guide pour les parents (10-14 ans)"
-description: "Le téléphone est arrivé\_? Misez sur des règles pour les groupes, des devoirs sans alertes, pas de téléphone dans la chambre la nuit et une activité hors écran."
-date: "2024-02-08"
-updated: "2026-12-11"
+title: 'Les écrans au collège : guide pour les parents (10-14 ans)'
+description: Le téléphone est arrivé ? Misez sur des règles pour les groupes, des devoirs sans alertes, pas de téléphone dans la chambre la nuit et une activité hors écran.
+date: 2024-02-08
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-pratiques-numeriques-des-collegiens-les-usages-et-impacts-des-ecrans-sur-leur-sociabilite/boy-and-girl-outdoors.webp
 imageAlt: Un garçon et une fille un peu plus âgée sont assis dehors sous les arbres et regardent au loin.
 imageCredit: Izzy Park / Unsplash
 faq:
-  - q: "Mon enfant reçoit 200 messages par soir. Est-ce un problème\_?"
+  - q: Mon enfant reçoit 200 messages par soir. Est-ce un problème ?
     a: Pas en soi. Les groupes de discussion très actifs sont courants à cet âge. Cela devient un problème si les messages l'empêchent de dormir, le distraient de ses devoirs ou le rendent anxieux. Montrez-lui comment mettre un groupe en sourdine ou activer un mode concentration, fixez une heure où le téléphone va à son point de recharge, et rappelez-lui qu'il n'est jamais obligé de répondre tout de suite.
-  - q: "Mon enfant a été exclu d'un groupe de discussion. Que faire\_?"
-    a: "Écoutez d'abord et prenez sa peine au sérieux\_: être mis à l'écart en ligne peut faire aussi mal que dans la cour. Évitez de contacter directement les autres enfants. Aidez votre enfant à penser aux personnes avec qui il aime passer du temps, et organisez une rencontre en vrai. Si l'exclusion est volontaire et répétée, ou s'accompagne de messages méchants, traitez-la comme du harcèlement et parlez-en à l'établissement."
-  - q: "Mon enfant doit-il avoir son téléphone au collège\_?"
+  - q: Mon enfant a été exclu d'un groupe de discussion. Que faire ?
+    a: "Écoutez d'abord et prenez sa peine au sérieux : être mis à l'écart en ligne peut faire aussi mal que dans la cour. Évitez de contacter directement les autres enfants. Aidez votre enfant à penser aux personnes avec qui il aime passer du temps, et organisez une rencontre en vrai. Si l'exclusion est volontaire et répétée, ou s'accompagne de messages méchants, traitez-la comme du harcèlement et parlez-en à l'établissement."
+  - q: Mon enfant doit-il avoir son téléphone au collège ?
     a: Les règles varient selon les pays et les établissements, et beaucoup d'écoles demandent désormais que les téléphones restent éteints ou rangés pendant la journée. Soutenez la règle de l'établissement, pour que votre enfant ne soit pas pris entre deux séries d'attentes. Si vous devez le joindre, convenez de passer par le secrétariat ou d'attendre la fin de la journée.
 sourceLocale: en
 translation:

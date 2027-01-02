@@ -1,11 +1,11 @@
 ---
 translationKey: how-long-screen-detox-takes
-title: "Combien de temps dure une détox d'écrans chez l'enfant ?"
+title: Combien de temps dure une détox d'écrans chez l'enfant ?
 seo:
   title: "Détox d'écrans : combien de temps pour un enfant ?"
-description: "Aucune étude trouvée n'a chronométré les protestations d'un enfant. Ce que montrent les rares études, comment prévoir deux semaines, et les signaux d'alerte."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: Aucune étude trouvée n'a chronométré les protestations d'un enfant. Ce que montrent les rares études, comment prévoir deux semaines, et les signaux d'alerte.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

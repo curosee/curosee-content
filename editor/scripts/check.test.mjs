@@ -205,7 +205,7 @@ test('dates stay strings when parsing frontmatter', () => {
 const CSP =
   "default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data: https://avatars.githubusercontent.com; connect-src 'self' blob: data: https://api.github.com https://auth.example.com; form-action 'self'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'";
 
-test('CSP rules: no CDN, no eval, connect-src limited to GitHub and the auth Worker', () => {
+test('CSP rules: no CDN, no eval, connect-src limited to GitHub (and an auth origin when one is given)', () => {
   assert.deepEqual(checkCsp(CSP, 'https://auth.example.com'), []);
   const bad = CSP.replace("script-src 'self'", "script-src 'self' https://unpkg.com 'unsafe-eval'").replace('https://api.github.com', 'https://evil.example');
   const errors = checkCsp(bad, 'https://auth.example.com').join('\n');
@@ -224,7 +224,7 @@ test('config policy catches risky settings', () => {
     public_folder: '/media',
     output: { omit_empty_optional_fields: true },
     editor: { preview: false },
-    i18n: { structure: 'multiple_files', locales: ['en', 'fr', 'es', 'ar', 'fa'], default_locale: 'en' },
+    i18n: { structure: 'multiple_files', locales: ['en', 'fr', 'es', 'ar', 'fa', 'pt'], default_locale: 'en' },
     field_defaults: { richtext: { captioned_images: false, linked_images: false } },
     collections: [
       {
@@ -239,6 +239,8 @@ test('config policy catches risky settings', () => {
   };
   const errors = checkConfigPolicy(config, CSP).join('\n');
   assert.match(errors, /publish_mode must be editorial_workflow/);
+  assert.match(errors, /backend\.base_url must be https:\/\/editor\.curosee\.com/);
+  assert.match(errors, /backend\.auth_endpoint must be oauth\/authorize/);
   assert.match(errors, /a: draft: no default on optional fields/);
   assert.match(errors, /a: x: set i18n/);
 });

@@ -6,6 +6,7 @@ screen-exposure:
     es: Exposición a las pantallas
     ar: التعرض للشاشات
     fa: مواجهه با صفحه‌نمایش
+    pt: Exposição às telas
   legacyWpIds:
     - 25
     - 53
@@ -17,6 +18,7 @@ parental-education:
     es: Educación parental
     ar: التربية الوالدية
     fa: فرزندپروری
+    pt: Educação dos filhos
   legacyWpIds:
     - 27
     - 59
@@ -27,6 +29,7 @@ research-findings:
     es: Hallazgos científicos
     ar: نتائج الأبحاث
     fa: یافته‌های پژوهشی
+    pt: Pesquisas científicas
   legacyWpIds:
     - 29
     - 64
@@ -37,6 +40,7 @@ screen-time-alternatives:
     es: Alternativas a las pantallas
     ar: بدائل الشاشات
     fa: جایگزین‌های صفحه‌نمایش
+    pt: Alternativas às telas
   legacyWpIds:
     - 26
 workshops:
@@ -46,5 +50,6 @@ workshops:
     es: Talleres
     ar: ورش العمل
     fa: کارگاه‌ها
+    pt: Oficinas
   legacyWpIds:
     - 28

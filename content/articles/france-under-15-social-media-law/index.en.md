@@ -1,9 +1,9 @@
 ---
 translationKey: france-under-15-social-media-law
-title: "Social media under 15 in France: what the law says now"
-description: "As of 11 December 2026, no French law bans social media under 15: the 2026 ban was struck down. What changed is phones in lycées, and what it means at home."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Social media under 15 in France: what the law says now'
+description: 'As of 11 December 2026, no French law bans social media under 15: the 2026 ban was struck down. What changed is phones in lycées, and what it means at home.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

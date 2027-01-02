@@ -2,8 +2,8 @@
 translationKey: bored-kids-without-screens
 title: «حوصله‌ام سر رفته!» صفحه‌نمایش، بی‌حوصلگی و خلاقیت
 description: بی‌حوصلگی یک مکث است، نه یک مشکل. چند دقیقه بدون صفحه‌نمایش می‌تواند کودکان را به ساختن بازی‌های خودشان بکشاند. اینجا می‌خوانید چه بگویید و چه آماده کنید.
-date: "2023-12-06"
-updated: "2026-12-11"
+date: 2023-12-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/les-ecrans-et-la-creativite-des-enfants-comment-en-faire-un-bon-usage/children-playing-with-toys.webp

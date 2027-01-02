@@ -1,9 +1,9 @@
 ---
 translationKey: ai-for-homework
 title: "L'IA pour les devoirs : quelles règles selon l'âge ?"
-description: "Dès 13 ans environ, et selon les règles de l'école, l'IA peut aider aux devoirs si elle donne des indices, pas les réponses. À 11 et 12 ans, avec un adulte."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: Dès 13 ans environ, et selon les règles de l'école, l'IA peut aider aux devoirs si elle donne des indices, pas les réponses. À 11 et 12 ans, avec un adulte.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

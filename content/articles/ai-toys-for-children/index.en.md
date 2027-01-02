@@ -1,9 +1,9 @@
 ---
 translationKey: ai-toys-for-children
-title: "AI toys: should you buy one for your child?"
+title: 'AI toys: should you buy one for your child?'
 description: We wouldn't buy an AI toy for a child under ten this year. Five questions to ask before you pay, and what to do if one is already wrapped.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

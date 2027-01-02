@@ -2,8 +2,8 @@
 translationKey: age-checks-and-face-scans
 title: Is it safe for my child to do a face scan or ID age check?
 description: A face scan inside the official app is usually lighter for a child than an ID upload. The bigger risks are fake "verify your age" links and getting round it.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

@@ -1,9 +1,9 @@
 ---
 translationKey: do-screens-cause-autism
-title: "Les écrans causent-ils l'autisme ? L'« autisme virtuel »"
-description: "L'« autisme virtuel » n'est pas un diagnostic, et les études n'ont pas montré que les écrans causent l'autisme. Ces signes demandent un bilan cette semaine."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Les écrans causent-ils l'autisme ? L'« autisme virtuel »
+description: L'« autisme virtuel » n'est pas un diagnostic, et les études n'ont pas montré que les écrans causent l'autisme. Ces signes demandent un bilan cette semaine.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

@@ -1,9 +1,9 @@
 ---
 translationKey: screen-time-before-bed
-title: "Les écrans avant le coucher nuisent-ils au sommeil des enfants ?"
-description: "Les écrans avant le coucher peuvent retarder le sommeil\_: temps perdu, contenus excitants et notifications y contribuent. Ce qui aide le soir."
-date: "2023-08-03"
-updated: "2026-12-11"
+title: Les écrans avant le coucher nuisent-ils au sommeil des enfants ?
+description: 'Les écrans avant le coucher peuvent retarder le sommeil : temps perdu, contenus excitants et notifications y contribuent. Ce qui aide le soir.'
+date: 2023-08-03
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-les-troubles-du-sommeil-chez-lenfant/cover.webp
@@ -11,15 +11,15 @@ imageAlt: Une personne allongée dans un lit blanc, la couette remontée jusqu'a
 imageCredit: Alexandra Gorn / Unsplash
 faq:
   - q: Le mode nuit suffit-il à protéger le sommeil de mon enfant ?
-    a: "Le mode nuit rend les couleurs de l'écran plus chaudes et l'écran moins lumineux, ce qui peut aider un peu. Mais le rôle de la lumière est moins clair, et le temps perdu, les contenus excitants et les notifications la nuit jouent tous un rôle. En 2024, un panel d'experts ne s'est pas accordé sur le fait que la lumière des écrans nuise à elle seule au sommeil. Nous commencerions par arrêter plus tôt et sortir les appareils de la chambre."
+    a: Le mode nuit rend les couleurs de l'écran plus chaudes et l'écran moins lumineux, ce qui peut aider un peu. Mais le rôle de la lumière est moins clair, et le temps perdu, les contenus excitants et les notifications la nuit jouent tous un rôle. En 2024, un panel d'experts ne s'est pas accordé sur le fait que la lumière des écrans nuise à elle seule au sommeil. Nous commencerions par arrêter plus tôt et sortir les appareils de la chambre.
   - q: Combien de temps avant le coucher faut-il arrêter les écrans ?
-    a: "L'Académie américaine de pédiatrie (2026) conseille une heure sans écran avant le coucher, et CuroSee applique la même règle à tous les âges. Si une heure vous paraît un grand saut, commencez par 20 ou 30 minutes et avancez l'heure d'arrêt semaine après semaine. Un rituel calme pendant ce temps, comme un bain et une histoire, facilite les choses."
+    a: L'Académie américaine de pédiatrie (2026) conseille une heure sans écran avant le coucher, et CuroSee applique la même règle à tous les âges. Si une heure vous paraît un grand saut, commencez par 20 ou 30 minutes et avancez l'heure d'arrêt semaine après semaine. Un rituel calme pendant ce temps, comme un bain et une histoire, facilite les choses.
   - q: Les livres audio sont-ils une bonne idée au coucher ?
     a: "En général, oui. Un livre audio, une musique douce ou une histoire pour s'endormir, écran éteint, évitent les principaux problèmes : il n'y a rien à regarder et pas de fil à faire défiler. Choisissez des histoires calmes, réglez une minuterie et diffusez-les depuis une enceinte ou un appareil placé hors de la chambre, pour que les notifications ne réveillent pas votre enfant."
   - q: Mon enfant peut-il s'endormir devant la télévision ?
-    a: "Mieux vaut l'éteindre. Une télévision allumée au moment de dormir ajoute de la lumière, du bruit et des contenus excitants juste quand le cerveau se calme, et l'habitude peut devenir difficile à perdre. Essayez plutôt une veilleuse tamisée, une musique douce ou un livre audio avec minuterie."
+    a: Mieux vaut l'éteindre. Une télévision allumée au moment de dormir ajoute de la lumière, du bruit et des contenus excitants juste quand le cerveau se calme, et l'habitude peut devenir difficile à perdre. Essayez plutôt une veilleuse tamisée, une musique douce ou un livre audio avec minuterie.
 seo:
-  title: "Écrans avant le coucher et sommeil des enfants"
+  title: Écrans avant le coucher et sommeil des enfants
 sourceLocale: en
 translation:
   status: machine

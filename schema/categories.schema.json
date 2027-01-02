@@ -32,6 +32,10 @@
           "fa": {
             "type": "string",
             "minLength": 1
+          },
+          "pt": {
+            "type": "string",
+            "minLength": 1
           }
         },
         "required": [
@@ -39,7 +43,8 @@
           "fr",
           "es",
           "ar",
-          "fa"
+          "fa",
+          "pt"
         ],
         "additionalProperties": false
       },

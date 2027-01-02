@@ -8,20 +8,34 @@ steps:
   - Choose two characters and one problem they need to solve.
   - Perform the show for the family, then swap roles.
 offlineNudge: Swap a cartoon for a live show made by your own family.
-ageBands: ['3-5', '6-8']
+ageBands:
+  - 3-5
+  - 6-8
 durationMin: 30
 durationMax: 45
 setting: indoor
-season: [any]
-occasions: [rainy-day]
+season:
+  - any
+occasions:
+  - rainy-day
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: light
 supervision: nearby
-skills: [imagination, language, fine-motor]
-materials: [socks, markers, cardboard-box]
+skills:
+  - imagination
+  - language
+  - fine-motor
+materials:
+  - socks
+  - markers
+  - cardboard-box
 glyph: theater
-pairsWith: [video]
+pairsWith:
+  - video
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

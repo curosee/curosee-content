@@ -148,4 +148,6 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. Link text "planifica
 | Language fr        | pass    | 964e3ae32e1c8747 | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
 | Language fa        | pass    | da7354c1356f3b12 | language-fa-fB  | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | b0521525e0219517 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | c17fbb305c49d96a | advisor         | 2026-12-11 |

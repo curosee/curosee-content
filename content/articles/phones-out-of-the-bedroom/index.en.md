@@ -2,8 +2,8 @@
 translationKey: phones-out-of-the-bedroom
 title: Getting phones out of the bedroom at night, teens included
 description: A phone does several jobs at night. Agree the change in daylight, replace each job, then move every phone in the house to one charging spot the same night.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

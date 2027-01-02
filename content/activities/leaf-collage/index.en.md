@@ -8,19 +8,34 @@ steps:
   - Glue them down to make an animal, a face or a pattern.
   - Hang the collage up and name it.
 offlineNudge: Collect colours outside instead of scrolling through them.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 30
 durationMax: 45
 setting: both
-season: [autumn]
-occasions: [weekend, after-school]
+season:
+  - autumn
+occasions:
+  - weekend
+  - after-school
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: light
 supervision: nearby
-skills: [creativity, nature, fine-motor]
-materials: [leaves, paper, glue-stick]
+skills:
+  - creativity
+  - nature
+  - fine-motor
+materials:
+  - leaves
+  - paper
+  - glue-stick
 glyph: leaf
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

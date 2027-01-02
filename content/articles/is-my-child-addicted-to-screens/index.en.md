@@ -4,8 +4,8 @@ title: Is my child addicted to screens? Signs of a problem and what helps
 seo:
   title: Is my child addicted to screens? Signs and what helps
 description: A lot of screen time is not, on its own, an addiction. Look at what is being lost, like sleep, school, friends and mood, and whether your child can stop.
-date: "2023-12-07"
-updated: "2026-12-11"
+date: 2023-12-07
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants/teen-girl-looking-at-phone.webp

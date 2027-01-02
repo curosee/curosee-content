@@ -1,9 +1,9 @@
 ---
 translationKey: do-screens-cause-adhd
-title: "Does screen time cause ADHD? What the studies show"
-description: "Screens have not been shown to cause ADHD, which often runs in families. The link runs both ways. If school is suffering, ask about an assessment now."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Does screen time cause ADHD? What the studies show
+description: Screens have not been shown to cause ADHD, which often runs in families. The link runs both ways. If school is suffering, ask about an assessment now.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

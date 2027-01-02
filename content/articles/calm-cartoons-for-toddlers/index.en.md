@@ -1,9 +1,9 @@
 ---
 translationKey: calm-cartoons-for-toddlers
-title: "Low-stimulation shows for toddlers: a one-minute check"
-description: "Looking for low-stimulation shows for a toddler? Count the cuts, listen for one voice, spot impossible events, then watch your child for ten minutes after."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Low-stimulation shows for toddlers: a one-minute check'
+description: Looking for low-stimulation shows for a toddler? Count the cuts, listen for one voice, spot impossible events, then watch your child for ten minutes after.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

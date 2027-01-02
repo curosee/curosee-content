@@ -1,19 +1,19 @@
 ---
 translationKey: offline-play-ideas-under-5
-title: "Jouer pour grandir\_: idées sans écran pour les moins de 5 ans"
+title: 'Jouer pour grandir : idées sans écran pour les moins de 5 ans'
 description: Les tout-petits construisent leur corps et leur cerveau en jouant au quotidien. Les repères de l'OMS sur l'activité par âge et 12 idées de jeux gratuites.
-date: "2024-02-19"
-updated: "2026-12-11"
+date: 2024-02-19
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 image: /media/articles/ecrans-et-developpement-sensori-moteur-chez-le-jeune-enfant/cover.webp
-imageAlt: "Illustration de jeux sans écran sur un tapis : cubes en bois empilés, casserole et cuillère en bois, ballon, crayons et dessin, pile de coussins"
+imageAlt: 'Illustration de jeux sans écran sur un tapis : cubes en bois empilés, casserole et cuillère en bois, ballon, crayons et dessin, pile de coussins'
 faq:
-  - q: "Dessiner sur une tablette, est-ce aussi bien qu'avec des crayons\_?"
+  - q: Dessiner sur une tablette, est-ce aussi bien qu'avec des crayons ?
     a: "Pas tout à fait. Les crayons, la craie et la peinture demandent aux petites mains de saisir, d'appuyer et de contrôler un outil, et font découvrir de vraies matières. Une tablette peut être amusante pour un court moment partagé, mais elle fait moins travailler la main. Avant 5 ans, proposez d'abord de gros crayons et du papier. Restez à côté d'un enfant de moins de 3 ans : il peut en mordre de petits morceaux et s'étouffer."
-  - q: "Le temps sur le ventre est-il encore utile quand bébé sait se retourner\_?"
+  - q: Le temps sur le ventre est-il encore utile quand bébé sait se retourner ?
     a: Oui, le temps au sol reste important. L'OMS (2019) recommande que les bébés soient actifs plusieurs fois par jour, surtout par des jeux au sol. Pour les bébés qui ne se déplacent pas encore, cela comprend au moins 30 minutes sur le ventre, réparties dans la journée, quand ils sont éveillés. Dès qu'ils rampent, enlevez les petits objets du sol, puis laissez-les explorer en restant tout près.
-  - q: "Mon enfant ne veut que les écrans. Comment lui donner envie de jouer\_?"
+  - q: Mon enfant ne veut que les écrans. Comment lui donner envie de jouer ?
     a: Commencez par jouer avec lui plutôt que de l'envoyer jouer. Asseyez-vous par terre, lancez quelque chose de simple comme une tour de coussins, et laissez-le vous rejoindre. Rangez les écrans hors de vue pendant les moments de jeu pour qu'ils ne soient pas une option permanente. De courts moments de jeu réguliers chaque jour marchent mieux qu'une longue séance.
 seo:
   title: Idées de jeux sans écran pour les moins de 5 ans

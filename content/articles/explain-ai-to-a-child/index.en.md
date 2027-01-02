@@ -1,9 +1,9 @@
 ---
 translationKey: explain-ai-to-a-child
 title: How to explain AI to a child
-description: "AI is a very fast guesser: it has seen huge numbers of examples and guesses what usually comes next. These five steps give you the words for ages 6 to 12."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: 'AI is a very fast guesser: it has seen huge numbers of examples and guesses what usually comes next. These five steps give you the words for ages 6 to 12.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

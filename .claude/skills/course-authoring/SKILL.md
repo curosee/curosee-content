@@ -33,7 +33,7 @@ They stay in this repo, and the site reads them from here.
 
 - **`content/guidelines/screen-time.yml`**: what WHO (2019/2020), the AAP (2026) and the French commission (2024) say about screens by age. A lesson gives no hours of its own (standard → Evidence). When it shows a body's advice, with its name and year, it says what this file says. If a source card in the course repo disagrees with this file, one of them is wrong: settle it from the source and correct that one.
 - **`content/guidelines/crisis-resources.yml`**: the only place where help-line and emergency numbers live. A lesson, like an article, carries none.
-- **The help wording.** `docs/editorial/help-wording.md` here and `docs/help-wording.md` in the course repo hold the same fixed sentences in five languages. Articles put them under `## When to get help`; course lessons under `## Get help`. Change the sentences in both repos together.
+- **The help wording.** `docs/editorial/help-wording.md` here and `docs/help-wording.md` in the course repo hold the same fixed sentences in six languages. Articles put them under `## When to get help`; course lessons under `## Get help`. Change the sentences in both repos together.
 
 ## Before you open a pull request
 

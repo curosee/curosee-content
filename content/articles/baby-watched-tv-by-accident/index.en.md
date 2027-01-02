@@ -1,9 +1,9 @@
 ---
 translationKey: baby-watched-tv-by-accident
-title: "My baby watched TV by accident: should I worry?"
-description: "Your baby watched TV for an afternoon? The studies that find links asked about a usual day, in hours. Switch it off, skip the guilt, look at your usual week."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'My baby watched TV by accident: should I worry?'
+description: Your baby watched TV for an afternoon? The studies that find links asked about a usual day, in hours. Switch it off, skip the guilt, look at your usual week.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

@@ -1,9 +1,9 @@
 ---
 translationKey: age-checks-and-face-scans
-title: "¿Es seguro que mi hijo verifique su edad con la cara?"
-description: "Un escaneo facial dentro de la app oficial suele exponer menos a un niño que subir un documento. Los mayores riesgos: enlaces falsos de verificación y burlarla."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: ¿Es seguro que mi hijo verifique su edad con la cara?
+description: 'Un escaneo facial dentro de la app oficial suele exponer menos a un niño que subir un documento. Los mayores riesgos: enlaces falsos de verificación y burlarla.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

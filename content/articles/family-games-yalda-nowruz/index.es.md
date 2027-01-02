@@ -2,8 +2,8 @@
 translationKey: family-games-yalda-nowruz
 title: Juegos en familia para Yalda, Nowruz y grandes reuniones
 description: Ocho juegos en familia para Yalda, Nowruz y cualquier salón lleno de gente. Sin comprar nada, de 4 a 84 años, y mejores que un móvil.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

@@ -1,9 +1,9 @@
 ---
 translationKey: tiktok-age-and-risks
-title: "TikTok: ¿qué edad mínima tiene y es malo para los adolescentes?"
+title: 'TikTok: ¿qué edad mínima tiene y es malo para los adolescentes?'
 description: La edad mínima de TikTok es 13 años. Nos preocuparían menos los minutos que lo que el feed aprende a mostrar a tu hijo. Míralo con él una vez por semana.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

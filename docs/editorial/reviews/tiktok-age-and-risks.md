@@ -154,4 +154,6 @@ Editor fa, round 2 (2026-12-12), editor-fa-r2: checked the strangers sentence: Â
 | Language fr        | pass    | 10983d55a6266184 | language-fr-fB    | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-7   | 2026-12-11 |
 | Language fa        | pass    | f526f19b6d9cd4c6 | language-fa-fB    | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | ed2f3acddfb98696 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | 0d50878fa9c18331 | advisor           | 2026-12-11 |

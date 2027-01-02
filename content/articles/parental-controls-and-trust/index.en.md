@@ -1,9 +1,9 @@
 ---
 translationKey: parental-controls-and-trust
-title: "Parental controls, monitoring and trust: growing freedom for ages 10 to 17"
+title: 'Parental controls, monitoring and trust: growing freedom for ages 10 to 17'
 description: Parental controls help, but they do not replace talking. Tell your child what you can see, and hand over freedom step by step as they show they are ready.
-date: "2024-02-21"
-updated: "2026-12-11"
+date: 2024-02-21
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/accompagnement-des-jeunes-face-aux-ecrans-autonomie-et-securite/parents-daughter-laptop-table.webp
@@ -11,7 +11,7 @@ imageAlt: Two parents and their daughter sit at a table and look at a laptop tog
 imageCredit: Sofatutor / Unsplash
 faq:
   - q: Should I read my teen's messages?
-    a: "As a routine, we would avoid it: teens need some privacy, and finding out that a parent has been reading their messages can damage trust. It is fairer to agree what you will check and why, and to ask your teen to come to you if something worrying happens. If you have a serious reason to fear for their safety, safety comes first; tell them afterwards and get professional help."
+    a: 'As a routine, we would avoid it: teens need some privacy, and finding out that a parent has been reading their messages can damage trust. It is fairer to agree what you will check and why, and to ask your teen to come to you if something worrying happens. If you have a serious reason to fear for their safety, safety comes first; tell them afterwards and get professional help.'
   - q: Is location sharing a good idea?
     a: It can be, if it is open and agreed. It can help with practical things such as getting home safely or meeting up. Talk about when you will look, for example only if they are late, and whether it goes both ways. Review it as your teen gets older. Secret tracking can backfire when it is discovered.
   - q: What if my child finds a way around the controls?

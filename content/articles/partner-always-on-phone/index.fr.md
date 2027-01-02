@@ -1,13 +1,13 @@
 ---
 translationKey: partner-always-on-phone
-title: "Conjoint toujours sur son téléphone : comment en parler"
-description: "Conjoint toujours sur son téléphone ? Vérifiez d'abord que vous pouvez en parler sans danger, puis proposez un moment à deux sans téléphone, et acceptez un non."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Conjoint toujours sur son téléphone : comment en parler'
+description: Conjoint toujours sur son téléphone ? Vérifiez d'abord que vous pouvez en parler sans danger, puis proposez un moment à deux sans téléphone, et acceptez un non.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Conjoint toujours sur son téléphone ? Comment en parler"
+  title: Conjoint toujours sur son téléphone ? Comment en parler
 sourceLocale: en
 translation:
   status: machine

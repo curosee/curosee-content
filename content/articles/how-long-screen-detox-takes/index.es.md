@@ -1,11 +1,11 @@
 ---
 translationKey: how-long-screen-detox-takes
-title: "¿Cuánto dura un detox de pantallas? Qué esperar cada semana"
+title: ¿Cuánto dura un detox de pantallas? Qué esperar cada semana
 seo:
-  title: "¿Cuánto dura un detox de pantallas para un niño?"
-description: "Ningún estudio que conozcamos mide cuánto dura la protesta de un niño. Lo que muestran los pocos que hay, cómo planear dos semanas y cuándo no es la pantalla."
-date: "2026-12-11"
-updated: "2026-12-11"
+  title: ¿Cuánto dura un detox de pantallas para un niño?
+description: Ningún estudio que conozcamos mide cuánto dura la protesta de un niño. Lo que muestran los pocos que hay, cómo planear dos semanas y cuándo no es la pantalla.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

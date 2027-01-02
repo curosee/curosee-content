@@ -1,13 +1,13 @@
 ---
 translationKey: phones-without-internet-for-kids
-title: "Móvil sin internet para niños, antes del primer smartphone"
-description: "Un primer móvil para estar en contacto: qué tipo elegir, cinco preguntas que hacer en la tienda y cómo configurarlo juntos antes de que empiecen las clases."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Móvil sin internet para niños, antes del primer smartphone
+description: 'Un primer móvil para estar en contacto: qué tipo elegir, cinco preguntas que hacer en la tienda y cómo configurarlo juntos antes de que empiecen las clases.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Móviles sin internet para niños: qué comprar"
+  title: 'Móviles sin internet para niños: qué comprar'
 sourceLocale: en
 translation:
   status: machine

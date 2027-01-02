@@ -9,20 +9,37 @@ steps:
   - Try to catch bubbles on a wet hand or count them before they pop.
 offlineNudge: Bubbles only last a few seconds, so everyone has to look up from their screens.
 safetyNote: Keep the mixture away from eyes and mouths; rinse with clean water if it gets in. Not for drinking.
-ageBands: ['3-5', '6-8']
+ageBands:
+  - 3-5
+  - 6-8
 durationMin: 20
 durationMax: 30
 setting: outdoor
-season: [spring, summer]
-occasions: [weekend]
+season:
+  - spring
+  - summer
+occasions:
+  - weekend
 energy: active
-who: [pair, family, group]
+who:
+  - pair
+  - family
+  - group
 prep: light
 supervision: active
-skills: [science, gross-motor, observation]
-materials: [washing-up-liquid, water, bowl, string]
-hazards: [water]
+skills:
+  - science
+  - gross-motor
+  - observation
+materials:
+  - washing-up-liquid
+  - water
+  - bowl
+  - string
+hazards:
+  - water
 glyph: bubbles
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

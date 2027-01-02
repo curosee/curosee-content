@@ -14,10 +14,12 @@ backend:
   name: github
   repo: curosee/curosee-content
   branch: main
-  # sveltia-cms-auth Worker with the GitHub App (docs/cms-editor.md §3.1-3.3). The same origin is in the CSP connect-src.
-  base_url: https://cms-auth.curosee.com
-  # `token`: fallback sign-in with a fine-grained token (this repository only, short expiry), e.g. before the Worker
-  # exists. Set [oauth] to turn it off.
+  # Sign-in helper editor-auth (private repo curosee/editor-auth) with the GitHub App, served on this origin at /oauth
+  # behind Cloudflare Access (docs/cms-editor.md §3.1-3.3). Same origin, so the CSP needs no extra connect-src.
+  base_url: https://editor.curosee.com
+  auth_endpoint: oauth/authorize
+  # `token`: fallback sign-in with a fine-grained token (this repository only, short expiry), e.g. before the helper
+  # runs. Set [oauth] to turn it off.
   auth_methods: [oauth, token]
   commit_messages:
     create: 'content({{collection}}): add {{slug}}'
@@ -71,7 +73,7 @@ slug:
 
 i18n:
   structure: multiple_files
-  locales: [en, fr, es, ar, fa]
+  locales: [en, fr, es, ar, fa, pt]
   default_locale: en
   # New entries start in English only. The other languages are added by the translation step or from the language menu.
   initial_locales: [en]
@@ -251,6 +253,7 @@ collections:
           - { value: es, label: Español }
           - { value: ar, label: العربية }
           - { value: fa, label: فارسی }
+          - { value: pt, label: Português (Brasil) }
         default: en
         hint: The language the text was first written in.
       - &translation
@@ -268,7 +271,7 @@ collections:
               - { value: machine, label: Automatic translation (not checked) }
               - { value: reviewed, label: Translation checked by a person }
             default: source
-            default_localized: { fr: machine, es: machine, ar: machine, fa: machine }
+            default_localized: { fr: machine, es: machine, ar: machine, fa: machine, pt: machine }
             hint: The original language is always "Original text". Only a fluent person sets "checked".
           - { name: reviewedBy, label: Checked by, widget: string, i18n: true, required: false }
           - name: sourceHash
@@ -409,7 +412,7 @@ collections:
     label_singular: Pocket-aid set
     icon: style
     description: >-
-      Printable card sets. Every set is printed as a whole in each language, so all five languages must exist and fit
+      Printable card sets. Every set is printed as a whole in each language, so every language must exist and fit
       the limits (120 characters on each side of a card). Plain text only: no Markdown, links or line breaks.
     folder: content/pocket-aids
     path: '{{slug}}/index'

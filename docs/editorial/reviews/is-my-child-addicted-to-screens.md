@@ -20,3 +20,5 @@ Editor fa, follow-ups (2026-12-12), editor-fa-A: course link text in Persian (ک
 | Quality and safety | pass | 5676a27c7f5ce82a | safety-8 | 2026-12-11 |
 | Second safety | pass | 5676a27c7f5ce82a | safety-9 | 2026-12-11 |
 | Advisor | pass | 5676a27c7f5ce82a | advisor | 2026-12-11 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | d59a79dfd793735d | Claude Opus 5.5   | 2026-12-15 |

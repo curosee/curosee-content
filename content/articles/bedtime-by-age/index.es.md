@@ -1,13 +1,13 @@
 ---
 translationKey: bedtime-by-age
-title: "¿A qué hora debe acostarse mi hijo? Horas de sueño y tabla"
-description: "Una tabla de la hora de dormir por edad: cuenta hacia atrás desde que tu hijo se levanta, apunta al medio y llega de quince en quince minutos. De 1 a 18 años."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: ¿A qué hora debe acostarse mi hijo? Horas de sueño y tabla
+description: 'Una tabla de la hora de dormir por edad: cuenta hacia atrás desde que tu hijo se levanta, apunta al medio y llega de quince en quince minutos. De 1 a 18 años.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Hora de dormir por edad: ¿a qué hora debe dormir mi hijo?"
+  title: 'Hora de dormir por edad: ¿a qué hora debe dormir mi hijo?'
 sourceLocale: en
 translation:
   status: machine

@@ -1,9 +1,9 @@
 ---
 translationKey: family-games-yalda-nowruz
 title: Jeux en famille pour Yalda, Norouz et les grandes tablées
-description: "Huit jeux en famille pour Yalda, Norouz et tout salon plein de monde. Rien à acheter, de 4 à 84 ans, et bien mieux qu'un téléphone pour passer la soirée."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: Huit jeux en famille pour Yalda, Norouz et tout salon plein de monde. Rien à acheter, de 4 à 84 ans, et bien mieux qu'un téléphone pour passer la soirée.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

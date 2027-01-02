@@ -1,9 +1,9 @@
 ---
 translationKey: teen-wont-get-off-phone
 title: "My teenager won't get off the phone: what works"
-description: "A request for less phone is easy to refuse. Ask your teenager for one hour that matters, find out what the phone is doing for them, and offer a fair trade."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: A request for less phone is easy to refuse. Ask your teenager for one hour that matters, find out what the phone is doing for them, and offer a fair trade.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

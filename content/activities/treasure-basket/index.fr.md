@@ -9,19 +9,34 @@ steps:
   - Nommez ce qu’il tient et imitez ses sons.
 offlineNudge: Dix minutes ensemble par terre valent mieux que dix minutes de dessins animés.
 safetyNote: Restez juste à côté de votre enfant ; retirez tout ce qui casse, qui peut s’avaler ou qui a un cordon.
-ageBands: ['0-2']
+ageBands:
+  - 0-2
 durationMin: 10
 durationMax: 20
 setting: indoor
-season: [any]
-occasions: [morning, after-school]
+season:
+  - any
+occasions:
+  - morning
+  - after-school
 energy: calm
-who: [pair]
+who:
+  - pair
 prep: light
 supervision: active
-skills: [sensory, fine-motor, observation]
-materials: [basket, wooden-spoons, large-lids, scarf, plastic-containers]
+skills:
+  - sensory
+  - fine-motor
+  - observation
+materials:
+  - basket
+  - wooden-spoons
+  - large-lids
+  - scarf
+  - plastic-containers
 glyph: baby
 sourceLocale: en
-translation: { status: machine, sourceHash: cef9093d64400dec }
+translation:
+  status: machine
+  sourceHash: cef9093d64400dec
 ---

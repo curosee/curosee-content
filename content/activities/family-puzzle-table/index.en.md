@@ -8,20 +8,34 @@ steps:
   - Leave it on a side table so anyone can add pieces whenever they pass.
   - Celebrate the last piece and pick the next puzzle.
 offlineNudge: When you feel like reaching for your phone, add three pieces instead.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 20
 durationMax: 60
 setting: indoor
-season: [any]
-occasions: [rainy-day, weekend]
+season:
+  - any
+occasions:
+  - rainy-day
+  - weekend
 energy: calm
-who: [family]
+who:
+  - family
 prep: none
 supervision: nearby
-skills: [problem-solving, observation, cooperation]
-materials: [jigsaw-puzzle]
+skills:
+  - problem-solving
+  - observation
+  - cooperation
+materials:
+  - jigsaw-puzzle
 glyph: puzzle
-pairsWith: [gaming, social]
+pairsWith:
+  - gaming
+  - social
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

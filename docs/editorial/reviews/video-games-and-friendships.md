@@ -21,3 +21,5 @@ Editor es, follow-ups (2026-12-12), editor-es-B: Granic quote (translated) no lo
 | Quality and safety | pass    | 13bef2b0da6dd736 | safety-3 | 2026-12-11 |
 | Second safety      | pass    | 13bef2b0da6dd736 | safety-4 | 2026-12-11 |
 | Advisor            | pass    | 13bef2b0da6dd736 | advisor  | 2026-12-11 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | 926ec0c01e672ff7 | Claude Opus 5.5   | 2026-12-15 |

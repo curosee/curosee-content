@@ -1,9 +1,9 @@
 ---
 translationKey: is-character-ai-safe
-title: "Character.AI est-il sûr ? Mon ado y a-t-il encore accès ?"
-description: "Depuis fin 2025, Character.AI supprime la discussion libre avec ses personnages pour les moins de 18 ans, d'abord aux États-Unis. Vérifiez l'âge du compte."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Character.AI est-il sûr ? Mon ado y a-t-il encore accès ?
+description: Depuis fin 2025, Character.AI supprime la discussion libre avec ses personnages pour les moins de 18 ans, d'abord aux États-Unis. Vérifiez l'âge du compte.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

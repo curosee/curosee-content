@@ -1,14 +1,14 @@
 ---
 translationKey: terms
-title: "Conditions d'utilisation"
+title: Conditions d'utilisation
 description: "Les règles simples pour utiliser CuroSee : compte et âge minimum, fonctions d'IA, fiches à imprimer, ce que nous pouvons promettre, et vos droits."
-updated: "2026-12-10"
+updated: 2026-12-15
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "00d546f06519de80"
+  sourceHash: c8d97553f228d42b
 draft: true
-draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)"
+draftReason: legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)
 ---
 
 Voici les règles d'utilisation de CuroSee. Nous les avons voulues courtes et claires. En créant un compte ou en utilisant le site, vous les acceptez.
@@ -61,6 +61,8 @@ Certaines fonctions utilisent l'intelligence artificielle d'OpenAI et de Google.
 Les textes, illustrations, cours et fiches nous appartiennent, ou appartiennent à ceux qui nous autorisent à les utiliser.
 
 Vous pouvez les lire, les imprimer et les partager gratuitement, en famille ou en classe, à condition de laisser le nom CuroSee. Vous ne pouvez ni les vendre ni les présenter comme les vôtres.
+
+Pour les documents marqués « Licence CuroSee pour la classe », les enseignants et les personnels des écoles ont aussi les droits de la [licence CuroSee pour la classe](/pages/classroom-licence).
 
 Ce que vous écrivez dans les outils reste à vous. Vous nous autorisez à l'enregistrer et à le traiter uniquement pour fournir le service.
 

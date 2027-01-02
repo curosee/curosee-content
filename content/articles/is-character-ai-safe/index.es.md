@@ -1,9 +1,9 @@
 ---
 translationKey: is-character-ai-safe
-title: "¿Es seguro Character.AI y puede mi hijo adolescente usarlo?"
-description: "Desde fines de 2025, Character.AI va cerrando el chat libre con personajes a menores de 18, primero en EE. UU. Si tu hijo aún chatea, mira su edad en la cuenta."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: ¿Es seguro Character.AI y puede mi hijo adolescente usarlo?
+description: Desde fines de 2025, Character.AI va cerrando el chat libre con personajes a menores de 18, primero en EE. UU. Si tu hijo aún chatea, mira su edad en la cuenta.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

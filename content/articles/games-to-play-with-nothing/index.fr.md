@@ -1,9 +1,9 @@
 ---
 translationKey: games-to-play-with-nothing
 title: Jeux sans matériel à la maison, du plus agité au plus calme
-description: "Rien pour jouer ? Choisissez un jeu selon l'énergie dans la pièce, du plus agité au plus calme, jouez la première manche, puis passez la main à votre enfant."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: Rien pour jouer ? Choisissez un jeu selon l'énergie dans la pièce, du plus agité au plus calme, jouez la première manche, puis passez la main à votre enfant.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

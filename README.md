@@ -32,7 +32,7 @@ schema/                              # JSON Schemas generated from scripts/lib/s
 scripts/                             # migration and validation tooling
 ```
 
-Locales: `en`, `fr`, `es`, `ar`, `fa` (RTL: `ar`, `fa`). A missing locale file means "not translated yet"; it must be
+Locales: `en`, `fr`, `es`, `ar`, `fa`, `pt` (RTL: `ar`, `fa`; `pt` is Brazilian Portuguese, style sheet `docs/editorial/pt-style.md`). A missing locale file means "not translated yet"; it must be
 listed in `content/missing-locales.yml` until the translation exists, or `content:check` fails.
 
 ### Frontmatter
@@ -92,7 +92,7 @@ legacy: { wpId: 10, wpUrl: … } # migration provenance
 60 screen-free family activities (visuals.md §4.3, PRN-09) drive the printable card decks, the "offline next step" on
 tool results, lessons and articles, and the activity generator.
 
-- **Files:** `content/activities/<id>/index.<locale>.md`, frontmatter only. All 5 locales are required (no
+- **Files:** `content/activities/<id>/index.<locale>.md`, frontmatter only. Every locale is required (no
   `missing-locales.yml` entries). Schema: `scripts/lib/activities-schema.mjs` (strict zod) →
   `schema/activity.frontmatter.schema.json`.
 - **Translated fields:** `title` (≤ 60), `summary` (30-180), `steps` (3-6, ≤ 220 each), `offlineNudge` (≤ 140; the only
@@ -162,6 +162,8 @@ written; kits are not listed in `missing-locales.yml`. Claims, the safeguarding 
 
 - Format, field by field, with an example: [docs/classroom/format.md](docs/classroom/format.md).
 - Rules for writers and checkers, roles, review records: [docs/classroom/standard.md](docs/classroom/standard.md).
+- What a person must still check, by language (every kit was written and checked by AI agents only):
+  [docs/classroom/person-checks.md](docs/classroom/person-checks.md).
 - `content:check` enforces the parts by kind, word budgets, claims, matching translations and a review record in
   `docs/classroom/reviews/<key>.md`, with passing Sources and Safety rows for the current French text, for every kit
   that is not a draft. It refuses invisible characters, and in what children and families read: hour and minute
@@ -216,4 +218,6 @@ you delete one, send its old paths to the closest article that stays, in one hop
 ## License
 
 Content © CuroSee, all rights reserved unless stated otherwise. Printable materials may be printed and shared
-free of charge for personal, family and classroom use. Tooling in `scripts/` is MIT licensed.
+free of charge for personal, family and classroom use. For items marked "CuroSee classroom licence", teachers and
+school staff also have the rights in the [CuroSee classroom licence](https://curosee.com/pages/classroom-licence)
+(source: `content/pages/classroom-licence/`, French text is the reference). Tooling in `scripts/` is MIT licensed.

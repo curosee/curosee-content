@@ -1,16 +1,16 @@
 ---
 translationKey: screens-and-childrens-eyes
-title: "هل تضرّ الشاشات بعيني طفلي؟"
-description: "ماذا تقول الأبحاث عن الشاشات وعيون الأطفال: قِصَر النظر وتعب العينين والضوء الأزرق، ولماذا يأتي الوقت في الهواء الطلق أولًا في كل يوم."
-date: "2023-12-26"
-updated: "2026-12-11"
+title: هل تضرّ الشاشات بعيني طفلي؟
+description: 'ماذا تقول الأبحاث عن الشاشات وعيون الأطفال: قِصَر النظر وتعب العينين والضوء الأزرق، ولماذا يأتي الوقت في الهواء الطلق أولًا في كل يوم.'
+date: 2023-12-26
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/pourquoi-faire-des-pauses-decran-chez-les-enfants-en-age-scolaire-et-les-adolescents/young-people-bedroom-breaks.webp
 imageAlt: في غرفة نوم، يأخذ شبان أنواعًا مختلفة من الاستراحات. أحدهم يجلس أمام حاسوب محمول، وآخر يركب درّاجة تمارين، وآخر ينظر من النافذة، وآخر يقرأ على السرير.
 imageCredit: Ramiro Pianarosa / Unsplash
 seo:
-  title: "الشاشات وعيون الأطفال: ماذا تقول الأبحاث"
+  title: 'الشاشات وعيون الأطفال: ماذا تقول الأبحاث'
 sourceLocale: en
 translation:
   status: machine

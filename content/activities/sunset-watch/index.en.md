@@ -9,21 +9,36 @@ steps:
   - Stay until the first star appears.
 offlineNudge: No photos this time. Just watch it together.
 safetyNote: Never look straight at the sun, even when it is low; look at the colours around it.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 20
 durationMax: 40
 setting: outdoor
-season: [spring, summer]
-occasions: [weekend]
+season:
+  - spring
+  - summer
+occasions:
+  - weekend
 energy: calm
-who: [family]
+who:
+  - family
 prep: light
 supervision: active
-skills: [nature, calm, conversation]
-materials: [blankets, water-bottle]
-hazards: [sun]
+skills:
+  - nature
+  - calm
+  - conversation
+materials:
+  - blankets
+  - water-bottle
+hazards:
+  - sun
 glyph: sun
-pairsWith: [social]
+pairsWith:
+  - social
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

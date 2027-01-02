@@ -9,19 +9,30 @@ steps:
   - رنگ‌ها را نام ببرید یا هر دری را که داخل می‌رود بشمارید.
 offlineNudge: ساده و تکراری همان چیزی است که نوپاها دوست دارند، بدون صفحه‌نمایش.
 safetyNote: درهایی پهن‌تر از لولهٔ دستمال توالت به کار ببرید، دور از کودک برش بزنید و کنارش بمانید.
-ageBands: ['0-2']
+ageBands:
+  - 0-2
 durationMin: 10
 durationMax: 15
 setting: indoor
-season: [any]
-occasions: [rainy-day, morning]
+season:
+  - any
+occasions:
+  - rainy-day
+  - morning
 energy: calm
-who: [pair]
+who:
+  - pair
 prep: light
 supervision: active
-skills: [fine-motor, problem-solving]
-materials: [cardboard-box, large-lids]
+skills:
+  - fine-motor
+  - problem-solving
+materials:
+  - cardboard-box
+  - large-lids
 glyph: blocks
 sourceLocale: en
-translation: { status: machine, sourceHash: fdddfcb6f4e698fc }
+translation:
+  status: machine
+  sourceHash: fdddfcb6f4e698fc
 ---

@@ -1,9 +1,9 @@
 ---
 translationKey: boredom-jar-ideas
-title: "Tarro del aburrimiento: tarjetas que tu hijo empieza solo"
-description: "Un tarro del aburrimiento funciona si cada tarjeta es algo que tu hijo puede empezar solo, ya, con lo que hay en casa. Imprímelas y aparta las que te necesitan."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Tarro del aburrimiento: tarjetas que tu hijo empieza solo'
+description: Un tarro del aburrimiento funciona si cada tarjeta es algo que tu hijo puede empezar solo, ya, con lo que hay en casa. Imprímelas y aparta las que te necesitan.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

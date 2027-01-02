@@ -1,9 +1,9 @@
 ---
 translationKey: screens-babies-and-toddlers
-title: "Screens, babies and toddlers: what matters for ages 0 to 3"
-description: "WHO advises no screen time before age 2. For babies and toddlers, everyday back-and-forth talk with you matters most, and video calls with family are fine."
-date: "2024-02-06"
-updated: "2026-12-11"
+title: 'Screens, babies and toddlers: what matters for ages 0 to 3'
+description: WHO advises no screen time before age 2. For babies and toddlers, everyday back-and-forth talk with you matters most, and video calls with family are fine.
+date: 2024-02-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau/cover.webp
@@ -11,11 +11,11 @@ imageAlt: Young children sitting on a classroom carpet, raising their hands to a
 imageCredit: Cdc / Unsplash
 faq:
   - q: Did I harm my baby by letting them watch TV?
-    a: "Some TV does not mean you have harmed your baby. No study can tell what it means for one child. Most find small links, and larger ones with many hours a day: in a Japanese study (Takahashi, 2023), one-year-olds with 4 or more hours of screens a day were several times more likely to have a delay in communication at age 2. That is a link, not proof of the cause. Start small, such as switching the TV off when nobody is watching. If your baby watched a lot, or you are worried, ask your health visitor or doctor for a check."
+    a: 'Some TV does not mean you have harmed your baby. No study can tell what it means for one child. Most find small links, and larger ones with many hours a day: in a Japanese study (Takahashi, 2023), one-year-olds with 4 or more hours of screens a day were several times more likely to have a delay in communication at age 2. That is a link, not proof of the cause. Start small, such as switching the TV off when nobody is watching. If your baby watched a lot, or you are worried, ask your health visitor or doctor for a check.'
   - q: Are baby videos educational?
-    a: "Babies learn far more from real people than from videos. The American Academy of Pediatrics (2026) says infants under 18 months learn best from real-world interactions, and WHO (2019) advises no screen time before age 2. From age 2, if your child watches, a calm programme that you watch and talk about together is the best option."
+    a: Babies learn far more from real people than from videos. The American Academy of Pediatrics (2026) says infants under 18 months learn best from real-world interactions, and WHO (2019) advises no screen time before age 2. From age 2, if your child watches, a calm programme that you watch and talk about together is the best option.
   - q: Are video calls OK for babies and toddlers?
-    a: "Yes. A video call with a grandparent or a parent who is away is a real conversation, which is very different from watching videos. The French expert commission (2024) does not condemn occasional short video calls with family. Keep your baby on your lap and help them wave, sing and show their toys."
+    a: Yes. A video call with a grandparent or a parent who is away is a real conversation, which is very different from watching videos. The French expert commission (2024) does not condemn occasional short video calls with family. Keep your baby on your lap and help them wave, sing and show their toys.
 sourceLocale: en
 translation:
   status: source

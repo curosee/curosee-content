@@ -1,9 +1,9 @@
 ---
 translationKey: is-roblox-safe
-title: "¿Es seguro Roblox para un niño de 8 años? Según la cuenta"
-description: "Roblox son millones de juegos creados por jugadores. De 5 a 8 años puede funcionar: cuenta Roblox Kids, tu cuenta vinculada, chat desactivado. Qué ajustar."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: ¿Es seguro Roblox para un niño de 8 años? Según la cuenta
+description: 'Roblox son millones de juegos creados por jugadores. De 5 a 8 años puede funcionar: cuenta Roblox Kids, tu cuenta vinculada, chat desactivado. Qué ajustar.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

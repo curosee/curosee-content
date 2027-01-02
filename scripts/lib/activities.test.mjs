@@ -15,10 +15,10 @@ import {
 import { CATALOG_MINIMUMS, activitiesDataSchema, activitySchema } from './activities-schema.mjs';
 
 const MATERIALS = {
-  paper: { labels: { en: 'paper', fr: 'papier', es: 'papel', ar: 'ورق', fa: 'کاغذ' }, under3: false },
-  scarf: { labels: { en: 'scarf', fr: 'foulard', es: 'pañuelo', ar: 'وشاح', fa: 'روسری' }, under3: true },
-  scissors: { labels: { en: 'scissors', fr: 'ciseaux', es: 'tijeras', ar: 'مقص', fa: 'قیچی' }, under3: false, sharp: true },
-  fruit: { labels: { en: 'fruit', fr: 'fruits', es: 'fruta', ar: 'فاكهة', fa: 'میوه' }, under3: false, food: true },
+  paper: { labels: { en: 'paper', fr: 'papier', es: 'papel', ar: 'ورق', fa: 'کاغذ', pt: 'papel' }, under3: false },
+  scarf: { labels: { en: 'scarf', fr: 'foulard', es: 'pañuelo', ar: 'وشاح', fa: 'روسری', pt: 'lenço' }, under3: true },
+  scissors: { labels: { en: 'scissors', fr: 'ciseaux', es: 'tijeras', ar: 'مقص', fa: 'قیچی', pt: 'tesoura' }, under3: false, sharp: true },
+  fruit: { labels: { en: 'fruit', fr: 'fruits', es: 'fruta', ar: 'فاكهة', fa: 'میوه', pt: 'frutas' }, under3: false, food: true },
 };
 
 const TEXT = {
@@ -27,6 +27,7 @@ const TEXT = {
   es: { title: 'Juego de papel', summary: 'Un juego tranquilo con papel para toda la familia junta.', steps: ['Dobla.', 'Pasa.', 'Rían juntos.'], offlineNudge: 'Los teléfonos a la cesta.' },
   ar: { title: 'لعبة الورق', summary: 'لعبة هادئة بالورق تلعبها العائلة كلها معًا في البيت.', steps: ['اطووا.', 'مرّروا.', 'اضحكوا معًا.'], offlineNudge: 'الهواتف في السلة.' },
   fa: { title: 'بازی کاغذی', summary: 'یک بازی آرام با کاغذ که همهٔ خانواده با هم بازی می‌کنند.', steps: ['تا کنید.', 'رد کنید.', 'با هم بخندید.'], offlineNudge: 'گوشی‌ها در سبد.' },
+  pt: { title: 'Jogo de papel', summary: 'Um jogo calmo com papel para toda a família jogar junto.', steps: ['Dobre.', 'Passe adiante.', 'Riam juntos.'], offlineNudge: 'Os celulares na cesta.' },
 };
 
 const SHARED = {
@@ -70,7 +71,7 @@ const run = (entries, materials = MATERIALS) =>
 const errors = (issues) => issues.filter((i) => i.level === 'error').map((i) => i.message);
 const warnings = (issues) => issues.filter((i) => i.level === 'warning').map((i) => i.message);
 
-test('a valid activity in five locales passes the schema and the rules', () => {
+test('a valid activity in every locale passes the schema and the rules', () => {
   const entry = activity('paper-game');
   for (const e of entry[1].values()) assert.equal(e.valid, true, `${e.locale}: ${JSON.stringify(activitySchema.safeParse(e.data).error?.issues)}`);
   assert.deepEqual(errors(run([entry])), []);
@@ -136,7 +137,7 @@ test('safety: materials unsafe under 3, sharp and food materials, hazards need a
   const ok = run([
     activity('f', {
       shared: { hazards: ['water'], supervision: 'active' },
-      text: { en: { safetyNote: 'Stay within reach.' }, fr: { safetyNote: 'Restez à portée.' }, es: { safetyNote: 'Quédate cerca.' }, ar: { safetyNote: 'ابقوا قريبين.' }, fa: { safetyNote: 'نزدیک بمانید.' } },
+      text: { en: { safetyNote: 'Stay within reach.' }, fr: { safetyNote: 'Restez à portée.' }, es: { safetyNote: 'Quédate cerca.' }, ar: { safetyNote: 'ابقوا قريبين.' }, fa: { safetyNote: 'نزدیک بمانید.' }, pt: { safetyNote: 'Fique por perto.' } },
     }),
   ]);
   assert.deepEqual(errors(ok), []);

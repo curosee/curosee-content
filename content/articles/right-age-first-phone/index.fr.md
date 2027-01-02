@@ -1,22 +1,22 @@
 ---
 translationKey: right-age-first-phone
-title: "À quel âge un premier téléphone et les réseaux sociaux\_?"
+title: À quel âge un premier téléphone et les réseaux sociaux ?
 description: Il n'existe pas d'âge idéal pour un premier téléphone. Ce que proposent les experts français et l'AAP, ce que dit la loi, et comment savoir s'il est prêt.
-date: "2024-01-26"
-updated: "2026-12-11"
+date: 2024-01-26
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/la-france-veut-reguler-le-temps-decran-des-enfants/cover.webp
 imageAlt: Des collégiens travaillent sur des ordinateurs en classe pendant qu'un enseignant parle
 imageCredit: Catgirlmutant / Unsplash
 faq:
-  - q: "Un téléphone à 10 ans, est-ce trop tôt\_?"
+  - q: Un téléphone à 10 ans, est-ce trop tôt ?
     a: Tout dépend de la raison du besoin et de la maturité de votre enfant. La commission d'experts française (2024) recommande de ne pas donner de téléphone avant 11 ans, et l'AAP (2026) estime qu'aucun âge n'est prouvé sûr. Si votre enfant de 10 ans doit pouvoir vous joindre, un téléphone simple ou une montre qui permet seulement d'appeler et d'envoyer des SMS suffit pour cela, sans ouvrir tout Internet.
-  - q: "Est-ce que 13 ans est l'âge légal pour les réseaux sociaux\_?"
-    a: "Pas partout. Beaucoup d'applis fixent 13 ans comme âge minimum dans leurs conditions d'utilisation. Dans l'Union européenne, l'âge auquel un enfant peut consentir seul à l'utilisation de ses données est de 16 ans par défaut, et chaque pays peut le fixer entre 13 et 16 ans. L'Australie oblige les grandes plateformes à empêcher les moins de 16 ans d'avoir un compte, et le Royaume-Uni prévoit de faire de même à partir de mai 2027. Les règles changent souvent\_: vérifiez celles de votre pays."
-  - q: "Une montre connectée, est-ce une bonne première étape\_?"
+  - q: Est-ce que 13 ans est l'âge légal pour les réseaux sociaux ?
+    a: "Pas partout. Beaucoup d'applis fixent 13 ans comme âge minimum dans leurs conditions d'utilisation. Dans l'Union européenne, l'âge auquel un enfant peut consentir seul à l'utilisation de ses données est de 16 ans par défaut, et chaque pays peut le fixer entre 13 et 16 ans. L'Australie oblige les grandes plateformes à empêcher les moins de 16 ans d'avoir un compte, et le Royaume-Uni prévoit de faire de même à partir de mai 2027. Les règles changent souvent : vérifiez celles de votre pays."
+  - q: Une montre connectée, est-ce une bonne première étape ?
     a: Cela peut l'être. Une montre ou un téléphone simple qui permet seulement d'appeler, d'envoyer des SMS et de partager sa position aide l'enfant à apprendre la responsabilité avec moins de risques. Vérifiez ce que l'appareil sait vraiment faire avant l'achat, car certaines montres ont un appareil photo, des messageries ou une boutique d'applis. Décidez ensemble qui peut contacter votre enfant et quand la montre est éteinte.
-  - q: "Et WhatsApp ou les autres messageries\_?"
+  - q: Et WhatsApp ou les autres messageries ?
     a: Les messageries semblent inoffensives, mais les groupes posent en partie les mêmes questions que les réseaux sociaux, comme les messages tard le soir, la pression pour répondre et les remarques blessantes. Vérifiez l'âge minimum fixé par l'appli dans ses conditions pour votre pays. Convenez avec qui votre enfant peut discuter, mettez les groupes en sourdine la nuit et parlez de ce qu'il peut faire si un message le blesse.
 sourceLocale: en
 translation:

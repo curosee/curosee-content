@@ -8,19 +8,37 @@ steps:
   - افرشوا الأرض بالوسائد وأحضروا مصباحًا يدويًا.
   - اتفقوا على قاعدة للحصن أو كلمة سر أو اسم له، واستمتعوا.
 offlineNudge: الأجهزة تبقى خارج الحصن. لا يدخله إلا البطانيات والناس.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 30
 durationMax: 60
 setting: indoor
-season: [any]
-occasions: [rainy-day, weekend]
+season:
+  - any
+occasions:
+  - rainy-day
+  - weekend
 energy: moderate
-who: [family, group]
+who:
+  - family
+  - group
 prep: light
 supervision: nearby
-skills: [creativity, cooperation, problem-solving]
-materials: [blankets, cushions, chairs, clothes-pegs, torch]
+skills:
+  - creativity
+  - cooperation
+  - problem-solving
+materials:
+  - blankets
+  - cushions
+  - chairs
+  - clothes-pegs
+  - torch
 glyph: tent
 sourceLocale: en
-translation: { status: machine, sourceHash: 05ceaa79ab44ab92 }
+translation:
+  status: machine
+  sourceHash: 05ceaa79ab44ab92
 ---

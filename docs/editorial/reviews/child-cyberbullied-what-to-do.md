@@ -50,3 +50,5 @@ Language fa, round 2 (2026-12-12), language-fa-r2: pass. Source follow-up carrie
 | Quality and safety | pass    | c2862ac7027b09b4 | safety-f  | 2026-12-11 |
 | Second safety      | pass    | c2862ac7027b09b4 | safety2-f | 2026-12-11 |
 | Advisor            | pass    | c2862ac7027b09b4 | advisor   | 2026-12-11 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | f2b0d58b1863c4e0 | Claude Opus 5.5   | 2026-12-15 |

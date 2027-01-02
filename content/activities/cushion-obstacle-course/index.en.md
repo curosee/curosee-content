@@ -9,20 +9,34 @@ steps:
   - Let the children redesign it for round two.
 offlineNudge: A rainy-day level that you build yourselves.
 safetyNote: Keep it on soft floors, away from stairs, glass and sharp corners.
-ageBands: ['3-5', '6-8']
+ageBands:
+  - 3-5
+  - 6-8
 durationMin: 20
 durationMax: 40
 setting: indoor
-season: [any]
-occasions: [rainy-day, after-school]
+season:
+  - any
+occasions:
+  - rainy-day
+  - after-school
 energy: active
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: light
 supervision: active
-skills: [gross-motor, problem-solving]
-materials: [cushions, blankets, tape]
+skills:
+  - gross-motor
+  - problem-solving
+materials:
+  - cushions
+  - blankets
+  - tape
 glyph: blocks
-pairsWith: [gaming]
+pairsWith:
+  - gaming
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

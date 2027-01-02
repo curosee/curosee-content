@@ -1,9 +1,9 @@
 ---
 translationKey: dopamine-and-screens
-title: "Les écrans inondent-ils de dopamine le cerveau des enfants ?"
-description: "Les jeux libèrent de la dopamine, un bon repas aussi. Ce que les idées d'« inondation » et de « détox de dopamine » ont de faux, et ce qui aide vraiment."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Les écrans inondent-ils de dopamine le cerveau des enfants ?
+description: Les jeux libèrent de la dopamine, un bon repas aussi. Ce que les idées d'« inondation » et de « détox de dopamine » ont de faux, et ce qui aide vraiment.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

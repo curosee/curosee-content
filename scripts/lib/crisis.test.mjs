@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { crisisSchema, loadCrisis, renderNumbersSection, withNumbersSection } from './crisis.mjs';
 
-const loc = (en) => ({ en, fr: `${en} (fr)`, es: `${en} (es)`, ar: `${en} (ar)`, fa: `${en} (fa)` });
+const loc = (en) => ({ en, fr: `${en} (fr)`, es: `${en} (es)`, ar: `${en} (ar)`, fa: `${en} (fa)`, pt: `${en} (pt)` });
 
 /** A minimal valid data set: one country with one verified and one unverified line. */
 function sample() {
@@ -13,8 +13,8 @@ function sample() {
     reviewEvery: '6 months',
     status: 'draft',
     international: { dir: { name: 'Dir', url: 'https://dir.example', description: 'd', verified: { date: '2026-12-10', url: 'https://dir.example', method: 'read' } } },
-    localeDefaults: Object.fromEntries(['en', 'fr', 'es', 'ar', 'fa'].map((l) => [l, { emergencyRule: 'call', directory: 'dir' }])),
-    localeCountries: { en: ['XX'], fr: ['XX'], es: ['XX'], ar: ['XX'], fa: ['XX'] },
+    localeDefaults: Object.fromEntries(['en', 'fr', 'es', 'ar', 'fa', 'pt'].map((l) => [l, { emergencyRule: 'call', directory: 'dir' }])),
+    localeCountries: { en: ['XX'], fr: ['XX'], es: ['XX'], ar: ['XX'], fa: ['XX'], pt: ['XX'] },
     labels: {
       numbersHeading: loc('Lines'),
       numbersIntro: loc('Checked on {date}.'),

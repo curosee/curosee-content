@@ -158,4 +158,6 @@ Language fa, follow-ups round 2 (2026-12-12), language-fa-fA: pass. The Roblox "
 | Language fr        | pass    | a7a2b519f3732ad4 | language-fr-6   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-6 | 2026-12-11 |
 | Language fa        | pass    | 188c2f1a0efbdeeb | language-fa-fA  | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | 4fc669a12b79872e | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | 250f3b4828627e5e | advisor         | 2026-12-11 |

@@ -168,4 +168,6 @@ Language es, round 2 (2026-12-12), language-es-r2: pass. Only sourceHash changed
 | Language ar        | pass    | 8506464c829ecfc4 | language-ar-r2  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
 | Language fa        | pass    | f7112f8e47103573 | language-fa-r2  | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | 1daa51c4e7ae5b80 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | c8e7b601a0417860 | advisor         | 2026-12-11 |

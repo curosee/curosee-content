@@ -1,9 +1,9 @@
 ---
 translationKey: child-cyberbullied-what-to-do
-title: "Ciberacoso y riesgos en internet: cómo proteger a tu hijo"
-description: "¿Acosan o amenazan a tu hijo en internet? Mantén la calma, guarda pruebas sin copiar nunca una imagen sexual y pide ayuda. Qué hacer en las primeras 24 horas."
-date: "2023-12-18"
-updated: "2026-12-11"
+title: 'Ciberacoso y riesgos en internet: cómo proteger a tu hijo'
+description: ¿Acosan o amenazan a tu hijo en internet? Mantén la calma, guarda pruebas sin copiar nunca una imagen sexual y pide ayuda. Qué hacer en las primeras 24 horas.
+date: 2023-12-18
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/reseau-social-et-ecran-les-risques-lies-aux-ecrans-pour-les-enfants/phone-charging-on-laptop.webp
@@ -11,11 +11,11 @@ imageAlt: Un teléfono lleno de aplicaciones se carga sobre el teclado de un por
 imageCredit: Szabo Viktor / Unsplash
 faq:
   - q: ¿Debo contactar con los padres del otro niño?
-    a: "A veces ayuda, pero también puede empeorar las cosas. Si los niños van al mismo centro, suele ser más seguro acudir primero al colegio con las pruebas guardadas (nunca una imagen sexual). Si conoces bien a la otra familia y estás tranquilo, un mensaje breve y objetivo puede funcionar. Describe lo que pasó, sin culpar, y pide ayuda para que pare. No los contactes si hay una imagen sexual de por medio, o si alguno de los niños puede sufrir maltrato en casa: pregunta antes a un servicio de protección de menores."
+    a: 'A veces ayuda, pero también puede empeorar las cosas. Si los niños van al mismo centro, suele ser más seguro acudir primero al colegio con las pruebas guardadas (nunca una imagen sexual). Si conoces bien a la otra familia y estás tranquilo, un mensaje breve y objetivo puede funcionar. Describe lo que pasó, sin culpar, y pide ayuda para que pare. No los contactes si hay una imagen sexual de por medio, o si alguno de los niños puede sufrir maltrato en casa: pregunta antes a un servicio de protección de menores.'
   - q: ¿Debe mi hijo borrar su cuenta?
-    a: "No de inmediato. Borrar una cuenta también puede borrar las pruebas que quizá necesites. Primero guarda las pruebas, pero nunca copies una imagen sexual: en ese caso, anota los nombres de usuario, las fechas y las amenazas. Después bloquea y denuncia a las personas implicadas y refuerza la configuración de privacidad. Más adelante, tu hijo puede decidir tomarse un descanso de la app o cerrar la cuenta. Deja que participe en la decisión para que no lo viva como un castigo."
+    a: 'No de inmediato. Borrar una cuenta también puede borrar las pruebas que quizá necesites. Primero guarda las pruebas, pero nunca copies una imagen sexual: en ese caso, anota los nombres de usuario, las fechas y las amenazas. Después bloquea y denuncia a las personas implicadas y refuerza la configuración de privacidad. Más adelante, tu hijo puede decidir tomarse un descanso de la app o cerrar la cuenta. Deja que participe en la decisión para que no lo viva como un castigo.'
   - q: ¿Cuándo debo denunciar a la policía?
-    a: "Denuncia a la policía si hay amenazas de violencia, si alguien comparte o pide imágenes sexuales de un menor, si alguien exige dinero o más imágenes, o si un adulto intenta encontrarse con tu hijo. No borres nada, no copies ninguna imagen sexual, no pagues y no respondas. Si acudir a la policía puede poner en peligro a tu hijo, empieza por un servicio de protección de menores, un médico o una línea de ayuda. Para otros tipos de acoso, empieza por las herramientas de denuncia de la app y por el colegio."
+    a: Denuncia a la policía si hay amenazas de violencia, si alguien comparte o pide imágenes sexuales de un menor, si alguien exige dinero o más imágenes, o si un adulto intenta encontrarse con tu hijo. No borres nada, no copies ninguna imagen sexual, no pagues y no respondas. Si acudir a la policía puede poner en peligro a tu hijo, empieza por un servicio de protección de menores, un médico o una línea de ayuda. Para otros tipos de acoso, empieza por las herramientas de denuncia de la app y por el colegio.
 sourceLocale: en
 translation:
   status: machine

@@ -1,9 +1,9 @@
 ---
 translationKey: get-toddler-off-phone
-title: "Éloigner un enfant de 1 ou 2 ans du téléphone, pas à pas"
-description: "Comment éloigner votre tout-petit du téléphone : repérez quand les adultes le lui donnent, remplacez un moment à la fois et cachez votre propre téléphone."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Éloigner un enfant de 1 ou 2 ans du téléphone, pas à pas
+description: 'Comment éloigner votre tout-petit du téléphone : repérez quand les adultes le lui donnent, remplacez un moment à la fois et cachez votre propre téléphone.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

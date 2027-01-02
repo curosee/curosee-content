@@ -1,9 +1,9 @@
 ---
 translationKey: how-many-hours-of-video-games
-title: "Combien d'heures de jeux vidéo par jour, c'est raisonnable ?"
-description: "L'OMS ne fixe aucun nombre d'heures par jour dès 5 ans. Quelques pays et pédiatres le font, pour tous les écrans. Seule la Chine, en 2021, visait les jeux."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Combien d'heures de jeux vidéo par jour, c'est raisonnable ?
+description: L'OMS ne fixe aucun nombre d'heures par jour dès 5 ans. Quelques pays et pédiatres le font, pour tous les écrans. Seule la Chine, en 2021, visait les jeux.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

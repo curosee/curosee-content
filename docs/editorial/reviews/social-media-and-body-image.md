@@ -21,3 +21,5 @@ Editor es, follow-ups (2026-12-12), editor-es-B: footnotes 2, 4, 5, 6: "Summary"
 | Quality and safety | pass    | 1192f9718616d196 | safety-3 | 2026-12-11 |
 | Second safety      | pass    | 1192f9718616d196 | safety-4 | 2026-12-11 |
 | Advisor            | pass    | 1192f9718616d196 | advisor  | 2026-12-11 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | eb071c1b88f3f008 | Claude Opus 5.5   | 2026-12-15 |

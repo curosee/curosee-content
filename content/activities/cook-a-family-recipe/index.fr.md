@@ -9,21 +9,41 @@ steps:
   - Mangez ensemble et racontez l’histoire du plat à table.
 offlineNudge: Imprimez la recette ou écrivez-la à la main pour que personne ne cuisine téléphone en main.
 safetyNote: Un adulte s’occupe de la chaleur et des couteaux ; renseignez-vous sur les allergies avant de cuisiner pour des invités.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 45
 durationMax: 90
 setting: indoor
-season: [any]
-occasions: [dinner, weekend]
+season:
+  - any
+occasions:
+  - dinner
+  - weekend
 energy: moderate
-who: [family]
+who:
+  - family
 prep: some
 supervision: active
-skills: [cooking, life-skills, connection]
-materials: [ingredients, mixing-bowl, kitchen-knife, cooking-pot]
-hazards: [heat, sharp, food-allergy]
+skills:
+  - cooking
+  - life-skills
+  - connection
+materials:
+  - ingredients
+  - mixing-bowl
+  - kitchen-knife
+  - cooking-pot
+hazards:
+  - heat
+  - sharp
+  - food-allergy
 glyph: cooking
-pairsWith: [video]
+pairsWith:
+  - video
 sourceLocale: en
-translation: { status: machine, sourceHash: 43970f9ace3f1bd6 }
+translation:
+  status: machine
+  sourceHash: 43970f9ace3f1bd6
 ---

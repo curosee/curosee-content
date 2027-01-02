@@ -149,6 +149,22 @@
                     "pattern": "^(?!.*(?:https?:|www\\.))"
                   }
                 ]
+              },
+              "pt": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
               }
             },
             "required": [
@@ -225,6 +241,22 @@
                 ]
               },
               "fa": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              },
+              "pt": {
                 "type": "string",
                 "minLength": 1,
                 "maxLength": 400,
@@ -414,6 +446,27 @@
               }
             ]
           }
+        },
+        "pt": {
+          "minItems": 1,
+          "maxItems": 4,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 400,
+            "allOf": [
+              {
+                "pattern": "^\\S(?:.*\\S)?$"
+              },
+              {
+                "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+              },
+              {
+                "pattern": "^(?!.*(?:https?:|www\\.))"
+              }
+            ]
+          }
         }
       },
       "required": [
@@ -498,6 +551,24 @@
           }
         },
         "fa": {
+          "minItems": 1,
+          "maxItems": 100,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60,
+            "allOf": [
+              {
+                "pattern": "^\\S(?:.*\\S)?$"
+              },
+              {
+                "pattern": "^[^<>*_`[\\]{}\\\\|#]*\\*?$"
+              }
+            ]
+          }
+        },
+        "pt": {
           "minItems": 1,
           "maxItems": 100,
           "type": "array",
@@ -734,6 +805,58 @@
           }
         },
         "fa": {
+          "maxItems": 12,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              },
+              "url": {
+                "type": "string",
+                "maxLength": 2048,
+                "pattern": "^https:\\/\\/(?![^/?#]*@)[^\\s\\\\]+$"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 160,
+                "allOf": [
+                  {
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  {
+                    "pattern": "^[^<>*_`[\\]{}\\\\|#]*$"
+                  },
+                  {
+                    "pattern": "^(?!.*(?:https?:|www\\.))"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "name",
+              "url",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "pt": {
           "maxItems": 12,
           "type": "array",
           "items": {

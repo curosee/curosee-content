@@ -1,13 +1,13 @@
 ---
 translationKey: phones-without-internet-for-kids
-title: "Phones without internet for kids: what to buy before a smartphone"
-description: "A first phone for ringing each other: what kind to choose, five questions to ask in the shop, and how to set it up together before school starts."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Phones without internet for kids: what to buy before a smartphone'
+description: 'A first phone for ringing each other: what kind to choose, five questions to ask in the shop, and how to set it up together before school starts.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Phones without internet for kids: what to buy"
+  title: 'Phones without internet for kids: what to buy'
 sourceLocale: en
 translation:
   status: source

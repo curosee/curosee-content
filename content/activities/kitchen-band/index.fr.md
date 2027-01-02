@@ -8,20 +8,37 @@ steps:
   - Chacun son tour mène un rythme que les autres imitent.
   - Terminez par une chanson que tout le monde connaît et une fin toute douce.
 offlineNudge: Les téléphones dans le tiroir, les cuillères en main. L’orchestre commence !
-ageBands: ['0-2', '3-5', '6-8']
+ageBands:
+  - 0-2
+  - 3-5
+  - 6-8
 durationMin: 10
 durationMax: 20
 setting: indoor
-season: [any]
-occasions: [rainy-day, after-school]
+season:
+  - any
+occasions:
+  - rainy-day
+  - after-school
 energy: active
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: none
 supervision: active
-skills: [music, gross-motor, sensory]
-materials: [pots-and-pans, wooden-spoons, plastic-containers]
+skills:
+  - music
+  - gross-motor
+  - sensory
+materials:
+  - pots-and-pans
+  - wooden-spoons
+  - plastic-containers
 glyph: music
-pairsWith: [video]
+pairsWith:
+  - video
 sourceLocale: en
-translation: { status: machine, sourceHash: 9ffa98ff6583b7fb }
+translation:
+  status: machine
+  sourceHash: 9ffa98ff6583b7fb
 ---

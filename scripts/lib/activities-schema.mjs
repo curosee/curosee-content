@@ -3,7 +3,7 @@
 // Store: content/activities/<id>/index.<locale>.md, frontmatter only (no body). Shared fields (ageBands, setting,
 // materials, ...) are copied unchanged into every locale file; content:check fails when they differ from the
 // source locale. Translated fields: title, summary, steps, offlineNudge, safetyNote.
-// Material keys and their labels in 5 locales live in content/taxonomies/materials.yml, with safety flags.
+// Material keys and their labels in every locale (LOCALES) live in content/taxonomies/materials.yml, with safety flags.
 //
 // The app imports the generated data/activities.json (npm run activities:build), not the Markdown files.
 // JSON Schemas: schema/activity.frontmatter.schema.json, schema/materials.schema.json, schema/activities.data.schema.json.

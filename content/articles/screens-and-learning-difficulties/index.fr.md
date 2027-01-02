@@ -1,23 +1,23 @@
 ---
 translationKey: screens-and-learning-difficulties
-title: "Les écrans causent-ils des troubles d'apprentissage\_? Idées reçues"
+title: Les écrans causent-ils des troubles d'apprentissage ? Idées reçues
 description: Rien ne prouve que les écrans causent la dyslexie ou le TDAH. Ils peuvent jouer sur le sommeil, l'attention et le langage, et certains outils aident.
-date: "2023-08-03"
-updated: "2026-12-11"
+date: 2023-08-03
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants/cover.webp
 imageAlt: Un enfant avec un casque audio prend des notes à côté d'un ordinateur portable
 imageCredit: Compare Fibre / Unsplash
 faq:
-  - q: "Les écrans causent-ils le TDAH\_?"
+  - q: Les écrans causent-ils le TDAH ?
     a: Aucune donnée solide ne le montre. Le TDAH est lié à des différences génétiques et se retrouve souvent dans une même famille. Une étude menée auprès d'environ 2 600 adolescents a montré qu'environ 10 sur 100 des plus gros utilisateurs de médias numériques signalaient des symptômes de TDAH au cours des deux années suivantes, contre environ 5 sur 100 de ceux qui n'en faisaient pas un usage intensif. Elle ne pouvait pas prouver que les écrans en étaient la cause. Les écrans peuvent rendre l'attention plus difficile pour certains enfants, surtout quand ils empiètent sur le sommeil.
-  - q: "Les écrans peuvent-ils causer l'autisme\_?"
-    a: "Aucune donnée solide ne le montre. Le NHS, le service de santé britannique, explique que l'autisme est présent dès la naissance et que sa cause exacte n'est pas connue, même s'il peut se retrouver dans une même famille. Certains enfants autistes sont très attirés par les écrans. Si votre enfant perd des mots ou des acquis, ne réagit pas à son prénom ou montre rarement du doigt, consultez vite un médecin. N'attendez pas de voir si moins d'écrans suffit."
-  - q: "Les applis éducatives sont-elles utiles pour les enfants qui ont des troubles d'apprentissage\_?"
-    a: "Certains outils peuvent beaucoup aider, surtout la synthèse vocale, les livres audio, la dictée vocale et les réglages qui rendent un texte plus lisible. Ils fonctionnent mieux comme aides choisies avec l'enseignant, pas comme remplacement de l'enseignement. Méfiez-vous des applis qui promettent de guérir la dyslexie ou le TDAH ou de les faire disparaître par l'entraînement\_: aucune appli n'en est capable."
+  - q: Les écrans peuvent-ils causer l'autisme ?
+    a: Aucune donnée solide ne le montre. Le NHS, le service de santé britannique, explique que l'autisme est présent dès la naissance et que sa cause exacte n'est pas connue, même s'il peut se retrouver dans une même famille. Certains enfants autistes sont très attirés par les écrans. Si votre enfant perd des mots ou des acquis, ne réagit pas à son prénom ou montre rarement du doigt, consultez vite un médecin. N'attendez pas de voir si moins d'écrans suffit.
+  - q: Les applis éducatives sont-elles utiles pour les enfants qui ont des troubles d'apprentissage ?
+    a: "Certains outils peuvent beaucoup aider, surtout la synthèse vocale, les livres audio, la dictée vocale et les réglages qui rendent un texte plus lisible. Ils fonctionnent mieux comme aides choisies avec l'enseignant, pas comme remplacement de l'enseignement. Méfiez-vous des applis qui promettent de guérir la dyslexie ou le TDAH ou de les faire disparaître par l'entraînement : aucune appli n'en est capable."
 seo:
-  title: "Écrans et troubles d'apprentissage\_: idées reçues et faits"
+  title: "Écrans et troubles d'apprentissage : idées reçues et faits"
 sourceLocale: en
 translation:
   status: machine

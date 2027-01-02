@@ -1,9 +1,9 @@
 ---
 translationKey: is-snapchat-safe
-title: "آیا Snapchat برای ۱۳ ساله‌ها امن است؟ نقشه، دوستان و My AI"
-description: "Snapchat در ۱۳ سالگی می‌تواند مناسب باشد، اگر با تاریخ تولد واقعی شروع شود. روز اول سه چیز را با هم تنظیم کنید: نقشه، چه کسی می‌تواند اضافه‌اش کند و My AI."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: آیا Snapchat برای ۱۳ ساله‌ها امن است؟ نقشه، دوستان و My AI
+description: 'Snapchat در ۱۳ سالگی می‌تواند مناسب باشد، اگر با تاریخ تولد واقعی شروع شود. روز اول سه چیز را با هم تنظیم کنید: نقشه، چه کسی می‌تواند اضافه‌اش کند و My AI.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

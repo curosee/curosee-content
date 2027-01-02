@@ -1,9 +1,9 @@
 ---
 translationKey: is-chatgpt-safe-for-kids
-title: "هل ChatGPT أو Gemini آمن للأطفال؟ الأعمار والإعدادات"
-description: "دون 13 عامًا، لا يستخدم الطفل ChatGPT وحده، ولا يعمل Gemini إلا إن فعّله أحد الوالدين. ومن 13، قد يكون مقبولًا مع ربط الحسابات وتشغيل الفلاتر."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: هل ChatGPT أو Gemini آمن للأطفال؟ الأعمار والإعدادات
+description: دون 13 عامًا، لا يستخدم الطفل ChatGPT وحده، ولا يعمل Gemini إلا إن فعّله أحد الوالدين. ومن 13، قد يكون مقبولًا مع ربط الحسابات وتشغيل الفلاتر.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

@@ -1,0 +1,101 @@
+# Renews the "Language <locale>" row of a review record when a person changes that translation in
+# the editor (owner's decision, 2027-01-02; scripts/lib/review-renew.mjs). Source-language rows are
+# never renewed: an English edit still fails content:check until its checks are done again.
+#
+# Only for cms/* branches of this repository (editor saves), crediting the person who pushed, for the
+# files that push changed. The script runs from main; the pull
+# request's files are read as data and never executed. GITHUB_TOKEN only, no stored token. A push
+# with GITHUB_TOKEN starts no workflow, so this job dispatches content:check on the branch, which
+# tests it merged with main and reports under the same check name on the new head.
+name: Review record renewal
+
+on:
+  pull_request:
+    branches: [main]
+    # Not reopened: whoever reopens did not write the text.
+    types: [opened, synchronize]
+    paths: ['content/articles/**']
+
+permissions: {}
+
+concurrency:
+  group: review-renew-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  renew:
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      startsWith(github.event.pull_request.head.ref, 'cms/') &&
+      github.event.sender.type == 'User'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - name: Tooling from main
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+          path: tooling
+          persist-credentials: false
+
+      - name: The pull request's branch (data only)
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          # The commit this push made, not the moving branch: a later push by someone else must not
+          # be credited to this sender (pushing back then fails, and that push gets its own run).
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: pr
+          fetch-depth: 0
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: tooling/package-lock.json
+
+      - run: npm ci --no-audit --no-fund
+        working-directory: tooling
+
+      - name: Renew Language rows
+        id: renew
+        working-directory: pr
+        env:
+          # Who pushed (the person saving in the editor), not who opened the pull request.
+          BY: ${{ github.event.sender.login }}
+          PR: ${{ github.event.pull_request.number }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          BEFORE: ${{ github.event.before }}
+          ACTION: ${{ github.event.action }}
+        run: |
+          # Only the files this push changed: earlier edits by someone else keep their own credit.
+          if [ "$ACTION" = synchronize ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            base="$BEFORE"
+          else
+            git fetch --no-tags origin main
+            base="$(git merge-base FETCH_HEAD HEAD)"
+          fi
+          mapfile -t files < <(git diff --name-only "$base" HEAD -- content/articles)
+          CONTENT_ROOT="$PWD" node ../tooling/scripts/review-renew.mjs --by "$BY" --pr "$PR" --base "$base" "${files[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ -z "$(git status --porcelain -- docs/editorial/reviews)" ]; then
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git add -- docs/editorial/reviews
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -q -m "review: renew Language rows after an editor save (#$PR)"
+          if ! git push origin "HEAD:refs/heads/$HEAD_REF"; then
+            echo "::notice::The branch moved since this push; the newer push gets its own run."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Check the new head
+        if: steps.renew.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+        run: gh workflow run content-check.yml --repo "$GITHUB_REPOSITORY" --ref "$HEAD_REF"

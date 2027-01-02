@@ -1,13 +1,13 @@
 ---
 translationKey: bedtime-by-age
-title: "What time should my child go to bed? Sleep needs by age, with a chart"
-description: "A bedtime chart by age: count back from the time your child gets up, aim for the middle, and get there fifteen minutes at a time. For ages 1 to 18."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: What time should my child go to bed? Sleep needs by age, with a chart
+description: 'A bedtime chart by age: count back from the time your child gets up, aim for the middle, and get there fifteen minutes at a time. For ages 1 to 18.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Bedtime chart by age: what time should my child sleep?"
+  title: 'Bedtime chart by age: what time should my child sleep?'
 sourceLocale: en
 translation:
   status: source

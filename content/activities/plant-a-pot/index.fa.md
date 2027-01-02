@@ -9,19 +9,37 @@ steps:
   - به هر بچه یک کار بدهید، آب دادن، سر زدن یا اندازه گرفتن.
 offlineNudge: گیاه اولین چیزی باشد که صبح سراغش می‌روید، قبل از هر صفحه‌نمایشی.
 safetyNote: بعد از دست زدن به خاک دست‌ها را بشویید و بذرها را از بچه‌های کوچک دور نگه دارید.
-ageBands: ['3-5', '6-8', '9-12', '13-17']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 30
 durationMax: 45
 setting: outdoor
-season: [spring, summer]
-occasions: [weekend]
+season:
+  - spring
+  - summer
+occasions:
+  - weekend
 energy: moderate
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: some
 supervision: nearby
-skills: [nature, life-skills, science]
-materials: [plant-pot, soil, seeds, water]
+skills:
+  - nature
+  - life-skills
+  - science
+materials:
+  - plant-pot
+  - soil
+  - seeds
+  - water
 glyph: plant
 sourceLocale: en
-translation: { status: machine, sourceHash: 53621fe775ec26a9 }
+translation:
+  status: machine
+  sourceHash: 53621fe775ec26a9
 ---

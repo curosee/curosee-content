@@ -160,4 +160,6 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. CNIL now reported sp
 | Language fr        | pass    | e86605caf898b16a | language-fr-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-8 | 2026-12-11 |
 | Language fa        | pass    | 992822f5c9a2eee5 | language-fa-fB  | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | f910f802f59694a6 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | 5cac05f06a862b4e | advisor         | 2026-12-11 |

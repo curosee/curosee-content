@@ -8,20 +8,33 @@ steps:
   - قصه‌ها را تا هر جا دوست دارید خنده‌دار یا مرموز کنید.
   - آخر سفر به بهترین قصه رأی بدهید.
 offlineNudge: سفرهای طولانی وقت قصه است. هدفون‌ها بیرون، خیال روشن.
-ageBands: ['3-5', '6-8', '9-12', '13-17']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 10
 durationMax: 30
 setting: both
-season: [any]
-occasions: [car]
+season:
+  - any
+occasions:
+  - car
 energy: calm
-who: [family]
+who:
+  - family
 prep: none
 supervision: nearby
-skills: [imagination, observation, language]
+skills:
+  - imagination
+  - observation
+  - language
 materials: []
 glyph: car
-pairsWith: [video]
+pairsWith:
+  - video
 sourceLocale: en
-translation: { status: machine, sourceHash: 092a38e6e310e958 }
+translation:
+  status: machine
+  sourceHash: 092a38e6e310e958
 ---

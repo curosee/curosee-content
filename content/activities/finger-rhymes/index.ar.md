@@ -8,20 +8,33 @@ steps:
   - ساعدوا طفلكم على تقليد الحركات، أو حرّكوا يديه بلطف.
   - أعيدوا الأناشيد المفضلة، فالصغار يحبون الأنشودة نفسها مرات كثيرة.
 offlineNudge: غرف الانتظار ومقاعد السيارة مثالية للأناشيد، بلا هاتف.
-ageBands: ['0-2', '3-5']
+ageBands:
+  - 0-2
+  - 3-5
 durationMin: 5
 durationMax: 10
 setting: both
-season: [any]
-occasions: [car, waiting, bedtime]
+season:
+  - any
+occasions:
+  - car
+  - waiting
+  - bedtime
 energy: calm
-who: [pair]
+who:
+  - pair
 prep: none
 supervision: active
-skills: [language, music, fine-motor]
+skills:
+  - language
+  - music
+  - fine-motor
 materials: []
 glyph: music
-pairsWith: [video]
+pairsWith:
+  - video
 sourceLocale: en
-translation: { status: machine, sourceHash: db9e7a318e2af97e }
+translation:
+  status: machine
+  sourceHash: db9e7a318e2af97e
 ---

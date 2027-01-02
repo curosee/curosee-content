@@ -1,9 +1,9 @@
 ---
 translationKey: baby-watched-tv-by-accident
-title: "Mi bebé vio la tele sin querer: ¿debo preocuparme?"
-description: "¿Tu bebé ha visto la tele una tarde? Los estudios que hallan relación preguntaban por un día normal, en horas. Apágala, sin culpa, y mira tu semana habitual."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Mi bebé vio la tele sin querer: ¿debo preocuparme?'
+description: ¿Tu bebé ha visto la tele una tarde? Los estudios que hallan relación preguntaban por un día normal, en horas. Apágala, sin culpa, y mira tu semana habitual.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

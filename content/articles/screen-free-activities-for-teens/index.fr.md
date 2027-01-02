@@ -1,9 +1,9 @@
 ---
 translationKey: screen-free-activities-for-teens
-title: "Activités sans écran que les ados ne détestent pas"
-description: "Avec un ado, selon nous, qui choisit le projet et qui vient comptent plus que l'activité. Demandez, dites oui à une idée, et gérez le trajet et l'argent."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Activités sans écran que les ados ne détestent pas
+description: Avec un ado, selon nous, qui choisit le projet et qui vient comptent plus que l'activité. Demandez, dites oui à une idée, et gérez le trajet et l'argent.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

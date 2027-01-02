@@ -8,20 +8,35 @@ steps:
   - Quand le chant s’arrête, tout le monde se fige.
   - Changez de chanteur ; les tout-petits peuvent simplement s’arrêter et repartir avec vous.
 offlineNudge: La musique, c’est vous. Pas besoin d’enceinte ni d’écran.
-ageBands: ['0-2', '3-5', '6-8']
+ageBands:
+  - 0-2
+  - 3-5
+  - 6-8
 durationMin: 10
 durationMax: 15
 setting: indoor
-season: [any]
-occasions: [rainy-day, morning]
+season:
+  - any
+occasions:
+  - rainy-day
+  - morning
 energy: active
-who: [pair, family, group]
+who:
+  - pair
+  - family
+  - group
 prep: none
 supervision: active
-skills: [movement, music, gross-motor]
+skills:
+  - movement
+  - music
+  - gross-motor
 materials: []
 glyph: dance
-pairsWith: [video]
+pairsWith:
+  - video
 sourceLocale: en
-translation: { status: machine, sourceHash: 6d64366c6989e485 }
+translation:
+  status: machine
+  sourceHash: 6d64366c6989e485
 ---

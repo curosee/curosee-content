@@ -1,9 +1,9 @@
 ---
 translationKey: is-roblox-safe
-title: "Is Roblox safe for an 8-year-old? It depends on the account"
-description: "Roblox is millions of games made by players. From 5 to 8 it can work: a Roblox Kids account, your parent account linked, chat off. What to set, by age."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Is Roblox safe for an 8-year-old? It depends on the account
+description: 'Roblox is millions of games made by players. From 5 to 8 it can work: a Roblox Kids account, your parent account linked, chat off. What to set, by age.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

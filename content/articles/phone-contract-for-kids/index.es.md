@@ -1,9 +1,9 @@
 ---
 translationKey: phone-contract-for-kids
-title: "Contrato del móvil para niños y adolescentes, con imprimible"
-description: "Un contrato del móvil que funciona cabe en una página y compromete a ambos lados. Qué escribir, qué dejar fuera y un acuerdo gratis para imprimir y firmar."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Contrato del móvil para niños y adolescentes, con imprimible
+description: Un contrato del móvil que funciona cabe en una página y compromete a ambos lados. Qué escribir, qué dejar fuera y un acuerdo gratis para imprimir y firmar.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

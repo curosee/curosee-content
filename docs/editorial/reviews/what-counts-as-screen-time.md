@@ -147,4 +147,6 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. "juegos de computado
 | Language fr        | pass    | 7e33618565bd5ae1 | language-fr-1   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-1 | 2026-12-11 |
 | Language fa        | pass    | 4131891d42fa131e | language-fa-fB  | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | f349a18869e15899 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | 3bf5e1717704abcb | advisor         | 2026-12-11 |

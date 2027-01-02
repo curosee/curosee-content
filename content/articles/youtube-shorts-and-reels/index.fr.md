@@ -1,9 +1,9 @@
 ---
 translationKey: youtube-shorts-and-reels
-title: "YouTube Shorts et Reels : est-ce mauvais pour les enfants ?"
-description: "Une longue vidéo finit ; un fil de Shorts ou de Reels, jamais. Défiler beaucoup, sans pouvoir s'arrêter, est lié à une moins bonne attention. Fixez-lui une fin."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'YouTube Shorts et Reels : est-ce mauvais pour les enfants ?'
+description: Une longue vidéo finit ; un fil de Shorts ou de Reels, jamais. Défiler beaucoup, sans pouvoir s'arrêter, est lié à une moins bonne attention. Fixez-lui une fin.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

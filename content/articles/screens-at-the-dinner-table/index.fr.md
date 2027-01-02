@@ -1,20 +1,20 @@
 ---
 translationKey: screens-at-the-dinner-table
-title: "Écrans à table\_: comment retrouver les repas en famille"
+title: 'Écrans à table : comment retrouver les repas en famille'
 description: Les repas en famille sans écran laissent aux enfants le temps de parler et de savourer. Commencez par un repas par semaine et un petit jeu de table.
-date: "2024-02-29"
-updated: "2026-12-11"
+date: 2024-02-29
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication/cover.webp
 imageAlt: Une mère, un père et leur fille trinquent ensemble autour d'un repas partagé
 imageCredit: Pablo Merchan Montes / Unsplash
 faq:
-  - q: "Mon enfant ne mange que devant les dessins animés. Que faire\_?"
+  - q: Mon enfant ne mange que devant les dessins animés. Que faire ?
     a: Si votre enfant mange très peu d'aliments différents ou perd du poids, parlez-en d'abord à votre médecin. Sinon, changez une petite chose à la fois. Gardez d'abord le programme mais asseyez-vous ensemble, puis passez à un épisode plus court, ensuite à de la musique ou à une histoire audio, et enfin à la conversation. Servez de petites portions d'aliments connus, évitez de forcer à finir et laissez votre enfant aider à mettre la table. Si les repas deviennent plus difficiles, revenez une étape en arrière.
-  - q: "La télé allumée en fond pendant les repas, est-ce un problème\_?"
+  - q: La télé allumée en fond pendant les repas, est-ce un problème ?
     a: Mieux vaut l'éteindre. La télé en fond détourne l'attention du repas et des autres, même quand personne ne la regarde vraiment. Une revue de 13 études associe le fait de manger devant la télé à moins de fruits et légumes et à plus de boissons sucrées, même lors des repas en famille. Une musique douce est un bon compromis si le silence vous semble étrange.
-  - q: "Comment partager des repas en famille quand les parents travaillent en horaires décalés\_?"
+  - q: Comment partager des repas en famille quand les parents travaillent en horaires décalés ?
     a: Tous les repas comptent. Le petit-déjeuner, un déjeuner le week-end ou un goûter avec ceux qui sont à la maison valent autant que le dîner. Les recherches sur les repas en famille trouvent des liens semblables qu'un seul parent ou toute la famille soit présente. Choisissez le repas qui convient à votre semaine et protégez-le, même deux fois par semaine.
 sourceLocale: en
 translation:

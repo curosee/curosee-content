@@ -9,20 +9,35 @@ steps:
   - Eat it, starting with the nose.
 offlineNudge: Snack time at the table, not in front of a screen.
 safetyNote: For under-fives, cut grapes, cherry tomatoes and similar round foods into quarters lengthways; check for allergies.
-ageBands: ['3-5', '6-8']
+ageBands:
+  - 3-5
+  - 6-8
 durationMin: 15
 durationMax: 20
 setting: indoor
-season: [any]
-occasions: [dinner, after-school]
+season:
+  - any
+occasions:
+  - dinner
+  - after-school
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: light
 supervision: active
-skills: [cooking, creativity, fine-motor]
-materials: [fruit, vegetables, plates]
-hazards: [food-allergy]
+skills:
+  - cooking
+  - creativity
+  - fine-motor
+materials:
+  - fruit
+  - vegetables
+  - plates
+hazards:
+  - food-allergy
 glyph: bowl
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

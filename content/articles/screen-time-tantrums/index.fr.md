@@ -1,23 +1,23 @@
 ---
 translationKey: screen-time-tantrums
-title: "Pourquoi mon enfant est-il si irritable après les écrans\_? Éteindre sans crise"
-description: "Arrêter un écran, c'est quitter un plaisir en plein élan\_: beaucoup d'enfants protestent. Une fin claire, une routine et un atterrissage calme peuvent aider."
-date: "2023-12-06"
-updated: "2026-12-11"
+title: Pourquoi mon enfant est-il si irritable après les écrans ? Éteindre sans crise
+description: "Arrêter un écran, c'est quitter un plaisir en plein élan : beaucoup d'enfants protestent. Une fin claire, une routine et un atterrissage calme peuvent aider."
+date: 2023-12-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/irritabilite-et-ecran-quel-est-limpact-des-ecrans-sur-un-jeune-enfant/boy-looking-at-laptop.webp
 imageAlt: Un garçon au visage sérieux regarde attentivement l'écran d'un ordinateur portable, à la maison.
 imageCredit: Thomas Park / Unsplash
 faq:
-  - q: "Faut-il prévenir avant la fin du temps d'écran\_?"
-    a: "Un vague «\_encore deux minutes\_» n'aide peut-être pas. Dans une étude américaine, 28 familles d'enfants de 1 à 5 ans ont tenu un journal pendant deux semaines. Les enfants étaient plus contrariés quand on les prévenait deux minutes avant. L'arrêt se passait mieux quand l'épisode ou le jeu se terminait de lui-même, ou quand il faisait partie de la routine. Nous lierions donc la fin au contenu, par exemple «\_Quand cet épisode est fini, on éteint\_»."
-  - q: "Peut-on utiliser une tablette pour calmer une colère\_?"
+  - q: Faut-il prévenir avant la fin du temps d'écran ?
+    a: Un vague « encore deux minutes » n'aide peut-être pas. Dans une étude américaine, 28 familles d'enfants de 1 à 5 ans ont tenu un journal pendant deux semaines. Les enfants étaient plus contrariés quand on les prévenait deux minutes avant. L'arrêt se passait mieux quand l'épisode ou le jeu se terminait de lui-même, ou quand il faisait partie de la routine. Nous lierions donc la fin au contenu, par exemple « Quand cet épisode est fini, on éteint ».
+  - q: Peut-on utiliser une tablette pour calmer une colère ?
     a: De temps en temps, c'est compréhensible, surtout dans une salle d'attente ou pendant un long trajet. Comme habitude, cela peut ne pas aider. Dans une étude américaine chez des enfants de 3 à 5 ans, les garçons et les enfants très énergiques à qui l'on donnait souvent un appareil pour se calmer réagissaient plus fort aux contrariétés quelques mois plus tard. C'est un lien, pas une preuve. Les enfants ont aussi besoin de s'entraîner à se calmer avec une personne.
-  - q: "Faut-il supprimer complètement les écrans\_?"
-    a: "Nous ne commencerions pas par là. Nous essaierions d'abord des routines claires et prévisibles\_: des horaires fixes, une fin connue, la lecture automatique désactivée et une activité calme après. Si les conflits à l'extinction sont quotidiens et intenses, simplifiez un temps, par exemple un seul moment d'écran prévu par jour, puis réélargissez."
+  - q: Faut-il supprimer complètement les écrans ?
+    a: "Nous ne commencerions pas par là. Nous essaierions d'abord des routines claires et prévisibles : des horaires fixes, une fin connue, la lecture automatique désactivée et une activité calme après. Si les conflits à l'extinction sont quotidiens et intenses, simplifiez un temps, par exemple un seul moment d'écran prévu par jour, puis réélargissez."
 seo:
-  title: "Irritable après les écrans\_? Éteindre sans crise"
+  title: Irritable après les écrans ? Éteindre sans crise
 sourceLocale: en
 translation:
   status: machine

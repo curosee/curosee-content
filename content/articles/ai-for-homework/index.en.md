@@ -1,9 +1,9 @@
 ---
 translationKey: ai-for-homework
-title: "Should kids use AI for homework? Rules by age"
-description: "From about 13, and within the school's rules, AI can help with homework if it gives hints, not answers. At 11 and 12, an adult sits beside them."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Should kids use AI for homework? Rules by age
+description: From about 13, and within the school's rules, AI can help with homework if it gives hints, not answers. At 11 and 12, an adult sits beside them.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

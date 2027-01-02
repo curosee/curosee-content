@@ -2,8 +2,8 @@
 translationKey: kids-bypassing-screen-limits
 title: "Contourner les limites d'écran : comment font les enfants"
 description: "Votre enfant a contourné la limite de temps d'écran ? Fermez la faille ce soir en deux minutes, puis demandez-lui ce qu'il cherchait : la règle peut y gagner."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

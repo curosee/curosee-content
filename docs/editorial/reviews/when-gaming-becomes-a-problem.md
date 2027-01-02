@@ -21,3 +21,5 @@ Editor es, follow-ups (2026-12-12), editor-es-B: course link text matches course
 | Quality and safety | pass    | 93dca4215f8b2f97 | safety-3 | 2026-12-11 |
 | Second safety      | pass    | 93dca4215f8b2f97 | safety-4 | 2026-12-11 |
 | Advisor            | pass    | 93dca4215f8b2f97 | advisor  | 2026-12-11 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | af17ace54150acd0 | Claude Opus 5.5   | 2026-12-15 |

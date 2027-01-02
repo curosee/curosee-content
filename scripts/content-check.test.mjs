@@ -10,9 +10,9 @@ import { parseFrontmatter } from './lib/frontmatter.mjs';
 import { textFingerprint } from './lib/hash.mjs';
 
 const SCRIPT = path.join(path.dirname(fileURLToPath(import.meta.url)), 'content-check.mjs');
-const LOCALES = ['en', 'fr', 'es', 'ar', 'fa'];
+const LOCALES = ['en', 'fr', 'es', 'ar', 'fa', 'pt'];
 
-const CATEGORIES = `screen-exposure:\n  labels: { en: Screens, fr: Écrans, es: Pantallas, ar: الشاشات, fa: صفحه‌نمایش }\n`;
+const CATEGORIES = `screen-exposure:\n  labels: { en: Screens, fr: Écrans, es: Pantallas, ar: الشاشات, fa: صفحه‌نمایش, pt: Telas }\n`;
 
 function article(locale, extra = {}, body = 'Body text with a source.[^1]\n\n[^1]: Doe (2020). https://doi.org/10.1/x') {
   const fm = {

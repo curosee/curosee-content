@@ -1,9 +1,9 @@
 ---
 translationKey: games-to-play-with-nothing
-title: "Games to play at home with nothing at all, wild to sleepy"
-description: "When there is nothing to play with, pick a game by the energy in the room, from wild to sleepy, play the first round yourself, then hand it to your child."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Games to play at home with nothing at all, wild to sleepy
+description: When there is nothing to play with, pick a game by the energy in the room, from wild to sleepy, play the first round yourself, then hand it to your child.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

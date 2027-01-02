@@ -158,4 +158,6 @@ Language es, follow-ups (2026-12-12), language-es-fB: pass. The family-doctor re
 | Language es        | pass    | 5b74350284d34701 | language-es-fB  | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-3 | 2026-12-11 |
 | Language fa        | pass    | 22ba81082010e03a | language-fa-fB  | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | 2bb7974a0355623d | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | c3edc63ec21f6955 | advisor         | 2026-12-11 |

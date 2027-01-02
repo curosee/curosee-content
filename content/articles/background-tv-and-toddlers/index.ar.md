@@ -1,9 +1,9 @@
 ---
 translationKey: background-tv-and-toddlers
-title: "التلفاز في الخلفية: ماذا يفعل بالحديث واللعب مع طفلكم؟"
+title: 'التلفاز في الخلفية: ماذا يفعل بالحديث واللعب مع طفلكم؟'
 description: يرتبط التلفاز المفتوح في الخلفية بكلمات أقلّ ولعب أقصر بين الوالدين والأطفال الصغار. وإطفاؤه ساعة واحدة يوميًا بداية سهلة ومجانية.
-date: "2024-02-13"
-updated: "2026-12-11"
+date: 2024-02-13
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant/family-relaxing-on-bed.webp

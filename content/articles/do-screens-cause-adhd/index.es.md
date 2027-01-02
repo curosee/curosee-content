@@ -1,9 +1,9 @@
 ---
 translationKey: do-screens-cause-adhd
-title: "¿Las pantallas causan TDAH? Lo que dicen los estudios"
-description: "No está demostrado que las pantallas causen TDAH, que suele darse en familias. La relación va en ambos sentidos. Si el colegio se resiente, pide una evaluación."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: ¿Las pantallas causan TDAH? Lo que dicen los estudios
+description: No está demostrado que las pantallas causen TDAH, que suele darse en familias. La relación va en ambos sentidos. Si el colegio se resiente, pide una evaluación.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

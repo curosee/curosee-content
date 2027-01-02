@@ -1,9 +1,9 @@
 ---
 translationKey: should-kids-earn-screen-time
-title: "Faut-il payer les tâches ménagères en temps d'écran ?"
-description: "Nous ne paierions pas les tâches en minutes d'écran. Gardez tâches et écrans sur deux listes, remerciez votre enfant à voix haute et gardez le créneau prévu."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Faut-il payer les tâches ménagères en temps d'écran ?
+description: Nous ne paierions pas les tâches en minutes d'écran. Gardez tâches et écrans sur deux listes, remerciez votre enfant à voix haute et gardez le créneau prévu.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

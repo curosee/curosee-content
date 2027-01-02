@@ -1,11 +1,11 @@
 ---
 translationKey: background-tv-and-toddlers
-title: "La tele de fondo: cómo afecta a la conversación y al juego con tu hijo"
+title: 'La tele de fondo: cómo afecta a la conversación y al juego con tu hijo'
 seo:
-  title: "La tele de fondo: cómo afecta a tu hijo pequeño"
+  title: 'La tele de fondo: cómo afecta a tu hijo pequeño'
 description: Una tele encendida de fondo se relaciona con menos palabras y juegos más cortos entre padres e hijos pequeños. Apagarla una hora es un cambio sencillo.
-date: "2024-02-13"
-updated: "2026-12-11"
+date: 2024-02-13
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/utilisation-des-ecrans-lecoute-passive-et-la-relation-parent-enfant/family-relaxing-on-bed.webp

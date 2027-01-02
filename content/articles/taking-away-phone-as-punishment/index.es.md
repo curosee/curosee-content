@@ -1,9 +1,9 @@
 ---
 translationKey: taking-away-phone-as-punishment
-title: "¿Deberías quitarle el móvil a tu hijo como castigo?"
-description: "A veces: por lo que pasó en el móvil y por un tiempo corto, avisado antes. Nunca por contarte que algo salió mal en internet. Qué encaja mejor."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: ¿Deberías quitarle el móvil a tu hijo como castigo?
+description: 'A veces: por lo que pasó en el móvil y por un tiempo corto, avisado antes. Nunca por contarte que algo salió mal en internet. Qué encaja mejor.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

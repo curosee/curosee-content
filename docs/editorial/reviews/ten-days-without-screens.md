@@ -167,4 +167,6 @@ Language fa, round 2 recheck (2026-12-12), language-fa-r2: pass. The sentence no
 | Language ar        | pass    | f900ea97e624f617 | language-ar-r2   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
 | Language fa        | pass    | 244e021d7338458c | language-fa-r2   | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | 85550769712d07d1 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | c076f2b10aa40ab9 | safety-f2        | 2026-12-12 |

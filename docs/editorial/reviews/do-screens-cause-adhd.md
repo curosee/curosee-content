@@ -143,4 +143,6 @@ Language es, follow-ups (2026-12-12), language-es-fA: pass.
 | Language fr        | pass    | 73d2b9a399dd64bb | language-fr-3   | 2026-12-11 |
 | Translator fa      | written |                  | translator-fa-2 | 2026-12-11 |
 | Language fa        | pass    | 640933d369d3f450 | language-fa-fA  | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | 9d17c8fb2f79c87f | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | 479612830be41215 | advisor         | 2026-12-11 |

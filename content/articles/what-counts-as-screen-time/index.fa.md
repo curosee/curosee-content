@@ -1,9 +1,9 @@
 ---
 translationKey: what-counts-as-screen-time
-title: "زمان صفحه‌نمایش چیست؟ تلویزیون، تکالیف، کتاب‌خوان و تماس"
+title: زمان صفحه‌نمایش چیست؟ تلویزیون، تکالیف، کتاب‌خوان و تماس
 description: تلویزیون زمان صفحه‌نمایش حساب می‌شود، فیلم و ویدیو و بیشتر بازی‌ها هم. تکالیف و تماس با مادربزرگ نه. دوازده کار روزمره، در یک جدول.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

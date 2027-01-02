@@ -1,9 +1,9 @@
 ---
 translationKey: do-school-phone-bans-help
 title: Do school phone bans help?
-description: "School phone bans cut phone use in the day. Whether they lift grades or wellbeing depends on the study: what Norway, the Netherlands, England and the US found."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: 'School phone bans cut phone use in the day. Whether they lift grades or wellbeing depends on the study: what Norway, the Netherlands, England and the US found.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

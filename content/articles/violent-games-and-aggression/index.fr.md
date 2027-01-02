@@ -1,23 +1,23 @@
 ---
 translationKey: violent-games-and-aggression
-title: "Les jeux vidéo violents rendent-ils les enfants agressifs ?"
+title: Les jeux vidéo violents rendent-ils les enfants agressifs ?
 seo:
-  title: "Les jeux violents rendent-ils les enfants agressifs\_?"
-description: "Les études divergent sur les jeux violents et l'agressivité des enfants. Ce que l'on sait, les âges conseillés, les mots à dire et quand demander de l'aide."
-date: "2023-12-13"
-updated: "2026-12-11"
+  title: Les jeux violents rendent-ils les enfants agressifs ?
+description: Les études divergent sur les jeux violents et l'agressivité des enfants. Ce que l'on sait, les âges conseillés, les mots à dire et quand demander de l'aide.
+date: 2023-12-13
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/ecran-et-agressivite-chez-les-jeunes-enfants/hands-holding-game-controller.webp
 imageAlt: Deux mains tiennent une manette de jeu devant un écran d'ordinateur qui affiche un jeu.
 imageCredit: Glenn Carstens Peters / Unsplash
 faq:
-  - q: "Fortnite convient-il à un enfant de 9 ans\_?"
-    a: "La classification invite à attendre. En Europe, le mode principal Fortnite Battle Royale est classé PEGI 12 pour violence, et le contenu créé par les joueurs porte la mention « contrôle parental recommandé ». Le jeu peut aussi entraîner les enfants vers des achats intégrés et des discussions avec des inconnus. Si vous dites quand même oui, jouez d'abord ensemble, coupez ou limitez le chat vocal, et fixez des limites de dépenses."
-  - q: "Faut-il interdire les jeux de tir\_?"
+  - q: Fortnite convient-il à un enfant de 9 ans ?
+    a: La classification invite à attendre. En Europe, le mode principal Fortnite Battle Royale est classé PEGI 12 pour violence, et le contenu créé par les joueurs porte la mention « contrôle parental recommandé ». Le jeu peut aussi entraîner les enfants vers des achats intégrés et des discussions avec des inconnus. Si vous dites quand même oui, jouez d'abord ensemble, coupez ou limitez le chat vocal, et fixez des limites de dépenses.
+  - q: Faut-il interdire les jeux de tir ?
     a: Ce n'est pas obligatoire. Une interdiction peut déplacer le jeu chez des amis, où vous n'avez pas votre mot à dire. Servez-vous de la classification par âge, jouez vous-même au jeu, et observez le comportement de votre enfant ensuite. S'il semble surexcité, effrayé ou brutal, essayez un autre jeu ou des parties plus courtes, et parlez de ce qu'il a vu. Les plus grands peuvent participer au choix des règles.
-  - q: "La violence des dessins animés compte-t-elle\_?"
-    a: "Elle est plus légère, et les classifications l'autorisent pour les plus jeunes parce qu'elle est irréaliste. Mais les jeunes enfants imitent ce qu'ils voient, y compris les coups et les bousculades d'un dessin animé. Si votre enfant se met à imiter, parlez-en\_: «\_Dans le dessin animé, personne n'a mal, mais dans la vraie vie, taper fait mal.\_» Si cela continue, choisissez des programmes plus calmes pendant un temps."
+  - q: La violence des dessins animés compte-t-elle ?
+    a: "Elle est plus légère, et les classifications l'autorisent pour les plus jeunes parce qu'elle est irréaliste. Mais les jeunes enfants imitent ce qu'ils voient, y compris les coups et les bousculades d'un dessin animé. Si votre enfant se met à imiter, parlez-en : « Dans le dessin animé, personne n'a mal, mais dans la vraie vie, taper fait mal. » Si cela continue, choisissez des programmes plus calmes pendant un temps."
 sourceLocale: en
 translation:
   status: machine

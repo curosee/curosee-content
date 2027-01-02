@@ -1,9 +1,9 @@
 ---
 translationKey: youtube-kids-or-youtube
-title: "YouTube Kids أم YouTube: أيهما تختارون، وكيف تقفلونه؟"
-description: "حتى سنّ 8 تقريبًا، YouTube Kids مع فيديوهات توافقون عليها. ومن 9 إلى 12، حساب YouTube تحت الإشراف. ثم اقفلوا اختياركم. خطوات راجعناها في ديسمبر 2026."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'YouTube Kids أم YouTube: أيهما تختارون، وكيف تقفلونه؟'
+description: حتى سنّ 8 تقريبًا، YouTube Kids مع فيديوهات توافقون عليها. ومن 9 إلى 12، حساب YouTube تحت الإشراف. ثم اقفلوا اختياركم. خطوات راجعناها في ديسمبر 2026.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

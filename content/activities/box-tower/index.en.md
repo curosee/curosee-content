@@ -8,19 +8,31 @@ steps:
   - Let your child knock it down and cheer.
   - Try building from biggest to smallest, or make a wall.
 offlineNudge: Building and knocking down beats tapping and swiping.
-ageBands: ['0-2', '3-5']
+ageBands:
+  - 0-2
+  - 3-5
 durationMin: 10
 durationMax: 20
 setting: indoor
-season: [any]
-occasions: [rainy-day, morning]
+season:
+  - any
+occasions:
+  - rainy-day
+  - morning
 energy: moderate
-who: [pair]
+who:
+  - pair
 prep: none
 supervision: active
-skills: [fine-motor, problem-solving, gross-motor]
-materials: [cardboard-box, plastic-containers]
+skills:
+  - fine-motor
+  - problem-solving
+  - gross-motor
+materials:
+  - cardboard-box
+  - plastic-containers
 glyph: blocks
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

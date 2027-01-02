@@ -1,9 +1,9 @@
 ---
 translationKey: parents-phone-habits
-title: "Vos propres habitudes : le téléphone des parents influence-t-il les enfants ?"
-description: "Inutile d'être parfait. Ce que dit la recherche sur le téléphone pendant les moments en famille, et comment protéger les moments qui comptent."
-date: "2024-02-23"
-updated: "2026-12-11"
+title: 'Vos propres habitudes : le téléphone des parents influence-t-il les enfants ?'
+description: Inutile d'être parfait. Ce que dit la recherche sur le téléphone pendant les moments en famille, et comment protéger les moments qui comptent.
+date: 2024-02-23
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/parents-des-modeles-dans-lusage-des-ecrans-pour-les-jeunes-enfants/cover.webp
@@ -11,13 +11,13 @@ imageAlt: Un bébé allongé sur un tapis moelleux tend les bras, pendant qu'un 
 imageCredit: Alex Bodini / Unsplash
 faq:
   - q: Est-ce grave d'envoyer des messages en donnant le biberon ou le sein ?
-    a: "Un message de temps en temps, inutile de culpabiliser. Les tétées et les biberons sont des moments où les bébés regardent votre visage et vous répondent par des sons : essayez de les garder le plus souvent sans téléphone, surtout quand votre bébé est éveillé et attentif. Pour les longues tétées de nuit, un livre audio ou un podcast laisse vos yeux libres pour votre bébé."
+    a: 'Un message de temps en temps, inutile de culpabiliser. Les tétées et les biberons sont des moments où les bébés regardent votre visage et vous répondent par des sons : essayez de les garder le plus souvent sans téléphone, surtout quand votre bébé est éveillé et attentif. Pour les longues tétées de nuit, un livre audio ou un podcast laisse vos yeux libres pour votre bébé.'
   - q: Et si j'ai des urgences professionnelles à la maison ?
     a: "Certains métiers demandent d'être joignable, et c'est normal. Rendez-le prévisible : choisissez une sonnerie spéciale pour les contacts urgents et coupez le reste. Quand vous devez répondre, dites à votre enfant ce qui se passe et quand vous revenez : « C'est le travail, j'ai besoin de deux minutes, ensuite on finit le puzzle. » Puis revenez comme promis."
   - q: Mes enfants peuvent-ils me reprendre sur mon usage du téléphone ?
-    a: "Oui, si c'est une règle familiale bienveillante et non un piège. Convenez d'un signal, comme un mot ou une petite tape sur la table, que chacun peut utiliser quand quelqu'un prend son téléphone pendant un moment sans écran. Les enfants aiment souvent rappeler la règle aux adultes, et cela peut la rendre plus juste."
+    a: Oui, si c'est une règle familiale bienveillante et non un piège. Convenez d'un signal, comme un mot ou une petite tape sur la table, que chacun peut utiliser quand quelqu'un prend son téléphone pendant un moment sans écran. Les enfants aiment souvent rappeler la règle aux adultes, et cela peut la rendre plus juste.
 seo:
-  title: "Le téléphone des parents et les enfants"
+  title: Le téléphone des parents et les enfants
 sourceLocale: en
 translation:
   status: machine

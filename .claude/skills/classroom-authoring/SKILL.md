@@ -40,10 +40,14 @@ language checker. Never check a kit you wrote or translated.
    names in brackets: "6 à 8 ans (CP-CE1)".
 7. Family sheet: one message, one activity the child leads, an optional slip that asks for no hours, devices or rules.
    `choices` only in a challenge. `related` only with a printable slug listed in `ASSET_PAGES`.
-8. Programme lines: quoted wording and the address of the page it was read on, "supports", never "aligned with".
+8. Programme lines: quoted wording and the address of the page it was read on, "supports" or "builds", never "aligned with".
    Leave out any you could not open.
 9. Never: fear, ranking, prizes, a pupil's hours or devices said aloud, the child made responsible for the family, an
    hour limit, a help-line number, the words in `avoid`.
+   Also the rules learned from the first eight kits, in `standard.md`: the sun and signals (Always 11, Never 11),
+   study names and `why` scope (Claims), what to say about hours (No hour limit of our own), goals with an object and
+   fair rules (Text that children read), the anonymous count and private reasons (Privacy), `watchFor` (Help lines and
+   the safeguarding box), "builds" and lines about time online (Programme lines).
 10. Start `docs/classroom/reviews/<key>.md` from the template in `standard.md`; fill Brief and your Writer row.
 11. `npm run content:check && npm test`.
 
@@ -58,6 +62,8 @@ language checker. Never check a kit you wrote or translated.
 - Write your verdict in the record with the hash from `npm run classroom:hash -- <key>`. `content:check` needs a `pass`
   Sources row and a `pass` Safety row with the current French hash before a kit can leave draft. Problems go under Problems,
   one entry per point: the sentence, why, what to write instead.
+- Who decides between fixes, re-checks after an edit, and where questions for teachers go: `standard.md` → How a kit is
+  made and Review record.
 
 ## Checklist: translator and language checker
 
@@ -69,6 +75,7 @@ language checker. Never check a kit you wrote or translated.
 - Set `translation: { status: machine, sourceHash: "" }`, then `npm run classroom:hash -- <key> <locale>`.
 - Typography: as in `.claude/skills/content-translation/SKILL.md` (quotes, French non-breaking spaces, Persian ی ک and
   ۰-۹, no direction marks).
+- Into English: the word rules in `standard.md` → How a kit is made ("Into English").
 - Never set `reviewed`: only a fluent person does.
 - The language checker is a different agent, on a different model from the translator, and writes the "Language xx"
   row.

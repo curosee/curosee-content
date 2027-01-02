@@ -9,20 +9,37 @@ steps:
   - وقتی سفت شدند رنگشان کنید.
 offlineNudge: دست‌ها مشغول، ذهن آرام؛ وقت خمیربازی وقت بدون صفحه‌نمایش است.
 safetyNote: خمیر نمک خوراکی نیست و نمک زیاد آسیب‌زاست؛ آن را از نوپاها و حیوانات خانگی دور نگه دارید و دست‌ها را بشویید.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 30
 durationMax: 45
 setting: indoor
-season: [any]
-occasions: [rainy-day]
+season:
+  - any
+occasions:
+  - rainy-day
 energy: calm
-who: [pair, family]
+who:
+  - pair
+  - family
 prep: light
 supervision: active
-skills: [creativity, fine-motor, sensory]
-materials: [flour, salt, water, mixing-bowl]
-hazards: [food-allergy]
+skills:
+  - creativity
+  - fine-motor
+  - sensory
+materials:
+  - flour
+  - salt
+  - water
+  - mixing-bowl
+hazards:
+  - food-allergy
 glyph: blocks
 sourceLocale: en
-translation: { status: machine, sourceHash: e8924a66c17385cf }
+translation:
+  status: machine
+  sourceHash: e8924a66c17385cf
 ---

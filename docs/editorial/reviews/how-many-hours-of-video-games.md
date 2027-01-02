@@ -151,4 +151,6 @@ Language es, round 2 (2026-12-12), language-es-r2: pass. Footnote 4 «Gobierno d
 | Language fa        | pass    | c775ff2aea16ac1a | language-fa-fA  | 2026-12-12 |
 | Translator es      | written |                  | translator-es-7 | 2026-12-11 |
 | Language es        | pass    | 8dddc97a054a51aa | language-es-r2  | 2026-12-12 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | e97c9ab4d1ba8953 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | 5930d0b1142ef793 | advisor         | 2026-12-11 |

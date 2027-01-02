@@ -1,13 +1,13 @@
 ---
 translationKey: phones-without-internet-for-kids
-title: "Téléphone sans internet pour enfant : que choisir avant un smartphone"
+title: 'Téléphone sans internet pour enfant : que choisir avant un smartphone'
 description: "Un premier téléphone pour s'appeler : quel modèle choisir, cinq questions à poser en boutique, et comment le configurer ensemble avant la rentrée."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:
-  title: "Téléphone sans internet pour enfant : que choisir ?"
+  title: 'Téléphone sans internet pour enfant : que choisir ?'
 sourceLocale: en
 translation:
   status: machine

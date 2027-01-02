@@ -124,4 +124,6 @@ Language es, round 2 (2026-12-12), language-es-r2: pass. Step 1 quote «Una pega
 | Language es        | pass    | 2b9277f5724ea560 | language-es-r2   | 2026-12-12 |
 | Translator fa      | written |                  | translator-fa-10 | 2026-12-12 |
 | Language fa        | pass    | 198bda3ad4750a32 | language-fa-12   | 2026-12-11 |
+| Translator pt      | written |                  | Claude Sonnet 5.5 | 2026-12-15 |
+| Language pt        | pass    | 71bf74b1cfa374e8 | Claude Opus 5.5   | 2026-12-15 |
 | Advisor            | pass    | 647cbae0b436fb7e | advisor          | 2026-12-11 |

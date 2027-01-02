@@ -1,20 +1,20 @@
 ---
 translationKey: family-screen-rules
-title: "Des règles d'écran qui tiennent\_: le plan média familial"
+title: "Des règles d'écran qui tiennent : le plan média familial"
 description: Écrivez vos règles d'écran en famille. Cinq décisions, une réunion de 20 minutes, un plan en cas d'écart et un accord familial vierge à imprimer.
-date: "2024-01-24"
-updated: "2026-12-11"
+date: 2024-01-24
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 faq:
-  - q: "Et si les parents ne sont pas d'accord sur les règles d'écran\_?"
+  - q: Et si les parents ne sont pas d'accord sur les règles d'écran ?
     a: Discutez-en d'abord sans les enfants et mettez-vous d'accord sur les deux ou trois règles qui comptent le plus pour vous deux, par exemple pas de téléphone à table ou des appareils qui se rechargent hors des chambres. Laissez le reste plus souple. Les enfants s'adaptent bien à de petites différences de style, mais ils vivent mal que les adultes se contredisent devant eux.
-  - q: "Combien de règles d'écran faut-il dans une famille\_?"
+  - q: Combien de règles d'écran faut-il dans une famille ?
     a: Moins que vous ne le pensez. Trois à cinq règles claires se retiennent et se respectent mieux qu'une longue liste. Commencez par les lieux sans écran, les moments où l'on éteint et ce qui se passe en cas d'écart. Vous pourrez en ajouter plus tard, quand les premières seront devenues des habitudes.
-  - q: "Faut-il utiliser le temps d'écran comme récompense\_?"
+  - q: Faut-il utiliser le temps d'écran comme récompense ?
     a: Cela peut marcher de temps en temps, mais faire des écrans la récompense ou la punition principale peut les rendre encore plus précieux et entraîner des négociations quotidiennes. Nous préférons des moments d'écran prévisibles, inscrits dans le plan, et d'autres récompenses, comme une sortie au parc, un jeu ensemble ou le choix du dîner.
-  - q: "Comment gérer les règles d'écran entre deux maisons\_?"
-    a: "Visez quelques bases communes, comme la recharge hors des chambres la nuit et pas de téléphone à table, et acceptez que d'autres détails diffèrent. Expliquez calmement à votre enfant que chaque maison a ses règles. Évitez de lui demander de transmettre des messages ou de raconter ce qui se passe chez l'autre parent, mais écoutez-le si quelque chose là-bas l'inquiète. Parlez directement à l'autre parent quand c'est sans danger."
+  - q: Comment gérer les règles d'écran entre deux maisons ?
+    a: Visez quelques bases communes, comme la recharge hors des chambres la nuit et pas de téléphone à table, et acceptez que d'autres détails diffèrent. Expliquez calmement à votre enfant que chaque maison a ses règles. Évitez de lui demander de transmettre des messages ou de raconter ce qui se passe chez l'autre parent, mais écoutez-le si quelque chose là-bas l'inquiète. Parlez directement à l'autre parent quand c'est sans danger.
 sourceLocale: en
 translation:
   status: machine

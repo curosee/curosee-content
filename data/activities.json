@@ -6,7 +6,8 @@
     "fr",
     "es",
     "ar",
-    "fa"
+    "fa",
+    "pt"
   ],
   "ageBands": [
     "0-2",
@@ -22,7 +23,8 @@
         "fr": "un ballon souple",
         "es": "una pelota blanda",
         "ar": "كرة لينة",
-        "fa": "یک توپ نرم"
+        "fa": "یک توپ نرم",
+        "pt": "uma bola macia"
       },
       "under3": true
     },
@@ -32,7 +34,8 @@
         "fr": "un panier",
         "es": "una cesta",
         "ar": "سلة",
-        "fa": "یک سبد"
+        "fa": "یک سبد",
+        "pt": "um cesto"
       },
       "under3": true
     },
@@ -42,7 +45,8 @@
         "fr": "des vélos",
         "es": "bicicletas",
         "ar": "دراجات هوائية",
-        "fa": "دوچرخه"
+        "fa": "دوچرخه",
+        "pt": "bicicletas"
       },
       "under3": false
     },
@@ -52,7 +56,8 @@
         "fr": "des couvertures",
         "es": "mantas",
         "ar": "بطانيات",
-        "fa": "پتو"
+        "fa": "پتو",
+        "pt": "cobertores"
       },
       "under3": true
     },
@@ -62,7 +67,8 @@
         "fr": "un jeu de société",
         "es": "un juego de mesa",
         "ar": "لعبة لوحية",
-        "fa": "یک بازی رومیزی"
+        "fa": "یک بازی رومیزی",
+        "pt": "um jogo de tabuleiro"
       },
       "under3": false
     },
@@ -72,7 +78,8 @@
         "fr": "des livres",
         "es": "libros",
         "ar": "كتب",
-        "fa": "کتاب"
+        "fa": "کتاب",
+        "pt": "livros"
       },
       "under3": true
     },
@@ -82,7 +89,8 @@
         "fr": "un bol",
         "es": "un cuenco",
         "ar": "وعاء",
-        "fa": "یک کاسه"
+        "fa": "یک کاسه",
+        "pt": "uma tigela"
       },
       "under3": false
     },
@@ -92,7 +100,8 @@
         "fr": "un seau",
         "es": "un cubo o balde",
         "ar": "دلو",
-        "fa": "یک سطل"
+        "fa": "یک سطل",
+        "pt": "um balde"
       },
       "under3": true
     },
@@ -102,7 +111,8 @@
         "fr": "un carton",
         "es": "una caja de cartón",
         "ar": "صندوق كرتون",
-        "fa": "یک جعبهٔ مقوایی"
+        "fa": "یک جعبهٔ مقوایی",
+        "pt": "uma caixa de papelão"
       },
       "under3": true
     },
@@ -112,7 +122,8 @@
         "fr": "des chaises",
         "es": "sillas",
         "ar": "كراسٍ",
-        "fa": "صندلی"
+        "fa": "صندلی",
+        "pt": "cadeiras"
       },
       "under3": false
     },
@@ -122,7 +133,8 @@
         "fr": "un sac en tissu",
         "es": "una bolsa de tela",
         "ar": "كيس من القماش",
-        "fa": "یک کیسهٔ پارچه‌ای"
+        "fa": "یک کیسهٔ پارچه‌ای",
+        "pt": "uma sacola de pano"
       },
       "under3": false
     },
@@ -132,7 +144,8 @@
         "fr": "des pinces à linge",
         "es": "pinzas de la ropa",
         "ar": "مشابك غسيل",
-        "fa": "گیرهٔ لباس"
+        "fa": "گیرهٔ لباس",
+        "pt": "prendedores de roupa"
       },
       "under3": false
     },
@@ -142,7 +155,8 @@
         "fr": "une casserole",
         "es": "una olla",
         "ar": "قدر طبخ",
-        "fa": "یک قابلمه"
+        "fa": "یک قابلمه",
+        "pt": "uma panela"
       },
       "under3": false
     },
@@ -152,7 +166,8 @@
         "fr": "des coussins",
         "es": "cojines",
         "ar": "وسائد",
-        "fa": "کوسن"
+        "fa": "کوسن",
+        "pt": "almofadas"
       },
       "under3": true
     },
@@ -162,7 +177,8 @@
         "fr": "quelques haricots secs",
         "es": "unos frijoles secos",
         "ar": "بضع حبات فاصولياء جافة",
-        "fa": "چند دانه لوبیای خشک"
+        "fa": "چند دانه لوبیای خشک",
+        "pt": "alguns grãos de feijão secos"
       },
       "under3": false
     },
@@ -172,7 +188,8 @@
         "fr": "des enveloppes et des timbres",
         "es": "sobres y sellos",
         "ar": "مغلفات وطوابع",
-        "fa": "پاکت و تمبر"
+        "fa": "پاکت و تمبر",
+        "pt": "envelopes e selos"
       },
       "under3": false
     },
@@ -182,7 +199,8 @@
         "fr": "de la farine",
         "es": "harina",
         "ar": "دقيق",
-        "fa": "آرد"
+        "fa": "آرد",
+        "pt": "farinha"
       },
       "under3": false
     },
@@ -192,7 +210,8 @@
         "fr": "des fruits",
         "es": "fruta",
         "ar": "فاكهة",
-        "fa": "میوه"
+        "fa": "میوه",
+        "pt": "frutas"
       },
       "under3": false
     },
@@ -202,7 +221,8 @@
         "fr": "un bocal en verre propre",
         "es": "un tarro de cristal limpio",
         "ar": "برطمان زجاجي نظيف",
-        "fa": "یک شیشهٔ تمیز"
+        "fa": "یک شیشهٔ تمیز",
+        "pt": "um pote de vidro limpo"
       },
       "under3": false
     },
@@ -212,7 +232,8 @@
         "fr": "un bâton de colle",
         "es": "una barra de pegamento",
         "ar": "قلم لاصق",
-        "fa": "چسب ماتیکی"
+        "fa": "چسب ماتیکی",
+        "pt": "uma cola em bastão"
       },
       "under3": false
     },
@@ -222,7 +243,8 @@
         "fr": "des casques",
         "es": "cascos",
         "ar": "خوذات",
-        "fa": "کلاه ایمنی"
+        "fa": "کلاه ایمنی",
+        "pt": "capacetes"
       },
       "under3": false
     },
@@ -232,7 +254,8 @@
         "fr": "les ingrédients de la recette",
         "es": "los ingredientes de la receta",
         "ar": "مكونات الوصفة",
-        "fa": "مواد لازم دستور پخت"
+        "fa": "مواد لازم دستور پخت",
+        "pt": "os ingredientes da receita"
       },
       "under3": false
     },
@@ -242,7 +265,8 @@
         "fr": "un puzzle",
         "es": "un rompecabezas",
         "ar": "أحجية تركيب الصور",
-        "fa": "یک پازل"
+        "fa": "یک پازل",
+        "pt": "um quebra-cabeça"
       },
       "under3": false
     },
@@ -252,7 +276,8 @@
         "fr": "un couteau de cuisine (pour l'adulte)",
         "es": "un cuchillo de cocina (para el adulto)",
         "ar": "سكين مطبخ (للكبار)",
-        "fa": "چاقوی آشپزخانه (برای بزرگ‌ترها)"
+        "fa": "چاقوی آشپزخانه (برای بزرگ‌ترها)",
+        "pt": "uma faca de cozinha (para adultos)"
       },
       "under3": false
     },
@@ -262,7 +287,8 @@
         "fr": "de l'essuie-tout",
         "es": "papel de cocina",
         "ar": "مناديل مطبخ ورقية",
-        "fa": "دستمال کاغذی آشپزخانه"
+        "fa": "دستمال کاغذی آشپزخانه",
+        "pt": "papel-toalha"
       },
       "under3": false
     },
@@ -272,7 +298,8 @@
         "fr": "de grands couvercles en plastique",
         "es": "tapas grandes de plástico",
         "ar": "أغطية بلاستيكية كبيرة",
-        "fa": "درهای پلاستیکی بزرگ"
+        "fa": "درهای پلاستیکی بزرگ",
+        "pt": "tampas grandes de plástico"
       },
       "under3": true
     },
@@ -282,7 +309,8 @@
         "fr": "de grandes cuillères en plastique",
         "es": "cucharas grandes de plástico",
         "ar": "ملاعق بلاستيكية كبيرة",
-        "fa": "قاشق‌های پلاستیکی بزرگ"
+        "fa": "قاشق‌های پلاستیکی بزرگ",
+        "pt": "colheres grandes ou conchas de plástico"
       },
       "under3": true
     },
@@ -292,7 +320,8 @@
         "fr": "de gros légumes entiers",
         "es": "verduras grandes enteras",
         "ar": "خضار كبيرة كاملة",
-        "fa": "سبزیجات درشت و کامل"
+        "fa": "سبزیجات درشت و کامل",
+        "pt": "legumes grandes inteiros"
       },
       "under3": true
     },
@@ -302,7 +331,8 @@
         "fr": "des feuilles mortes",
         "es": "hojas caídas",
         "ar": "أوراق شجر متساقطة",
-        "fa": "برگ‌های ریخته"
+        "fa": "برگ‌های ریخته",
+        "pt": "folhas caídas"
       },
       "under3": false
     },
@@ -312,7 +342,8 @@
         "fr": "des lentilles",
         "es": "lentejas",
         "ar": "عدس",
-        "fa": "عدس"
+        "fa": "عدس",
+        "pt": "lentilhas"
       },
       "under3": false
     },
@@ -322,7 +353,8 @@
         "fr": "des feutres",
         "es": "marcadores",
         "ar": "أقلام تلوين",
-        "fa": "ماژیک"
+        "fa": "ماژیک",
+        "pt": "canetinhas"
       },
       "under3": false
     },
@@ -332,7 +364,8 @@
         "fr": "un saladier",
         "es": "un bol grande",
         "ar": "وعاء خلط",
-        "fa": "یک کاسهٔ بزرگ"
+        "fa": "یک کاسهٔ بزرگ",
+        "pt": "uma tigela grande"
       },
       "under3": false
     },
@@ -342,7 +375,8 @@
         "fr": "un carnet",
         "es": "una libreta",
         "ar": "دفتر",
-        "fa": "یک دفترچه"
+        "fa": "یک دفترچه",
+        "pt": "um caderno"
       },
       "under3": false
     },
@@ -352,7 +386,8 @@
         "fr": "du papier",
         "es": "papel",
         "ar": "ورق",
-        "fa": "کاغذ"
+        "fa": "کاغذ",
+        "pt": "papel"
       },
       "under3": false
     },
@@ -362,7 +397,8 @@
         "fr": "des crayons",
         "es": "lápices",
         "ar": "أقلام رصاص",
-        "fa": "مداد"
+        "fa": "مداد",
+        "pt": "lápis"
       },
       "under3": false
     },
@@ -372,7 +408,8 @@
         "fr": "un pique-nique",
         "es": "comida para el pícnic",
         "ar": "طعام النزهة",
-        "fa": "خوراکی پیک‌نیک"
+        "fa": "خوراکی پیک‌نیک",
+        "pt": "comida de piquenique"
       },
       "under3": true
     },
@@ -382,7 +419,8 @@
         "fr": "des livres cartonnés",
         "es": "libros de cartón duro",
         "ar": "كتب مصورة مقواة",
-        "fa": "کتاب‌های تصویری مقوایی"
+        "fa": "کتاب‌های تصویری مقوایی",
+        "pt": "livros cartonados resistentes"
       },
       "under3": true
     },
@@ -392,7 +430,8 @@
         "fr": "un pot de fleurs",
         "es": "una maceta",
         "ar": "أصيص زرع",
-        "fa": "یک گلدان"
+        "fa": "یک گلدان",
+        "pt": "um vaso de planta"
       },
       "under3": false
     },
@@ -402,7 +441,8 @@
         "fr": "des boîtes en plastique",
         "es": "recipientes de plástico",
         "ar": "علب بلاستيكية",
-        "fa": "ظرف‌های پلاستیکی"
+        "fa": "ظرف‌های پلاستیکی",
+        "pt": "potes e caixas de plástico"
       },
       "under3": true
     },
@@ -412,7 +452,8 @@
         "fr": "des gobelets en plastique",
         "es": "vasos de plástico",
         "ar": "أكواب بلاستيكية",
-        "fa": "لیوان‌های پلاستیکی"
+        "fa": "لیوان‌های پلاستیکی",
+        "pt": "copos de plástico"
       },
       "under3": true
     },
@@ -422,7 +463,8 @@
         "fr": "des assiettes",
         "es": "platos",
         "ar": "أطباق",
-        "fa": "بشقاب"
+        "fa": "بشقاب",
+        "pt": "pratos"
       },
       "under3": false
     },
@@ -432,7 +474,8 @@
         "fr": "un jeu de cartes",
         "es": "una baraja de cartas",
         "ar": "مجموعة أوراق لعب",
-        "fa": "یک دست ورق بازی"
+        "fa": "یک دست ورق بازی",
+        "pt": "um baralho"
       },
       "under3": false
     },
@@ -442,7 +485,8 @@
         "fr": "des casseroles",
         "es": "ollas y cazos",
         "ar": "قدور وأوانٍ",
-        "fa": "قابلمه و ماهیتابه"
+        "fa": "قابلمه و ماهیتابه",
+        "pt": "panelas e frigideiras"
       },
       "under3": true
     },
@@ -452,7 +496,8 @@
         "fr": "des imperméables et des bottes",
         "es": "impermeables y botas",
         "ar": "معاطف مطر وأحذية طويلة",
-        "fa": "بارانی و چکمه"
+        "fa": "بارانی و چکمه",
+        "pt": "capas de chuva e botas"
       },
       "under3": true
     },
@@ -462,7 +507,8 @@
         "fr": "du sel",
         "es": "sal",
         "ar": "ملح",
-        "fa": "نمک"
+        "fa": "نمک",
+        "pt": "sal"
       },
       "under3": false
     },
@@ -472,7 +518,8 @@
         "fr": "un foulard léger",
         "es": "un pañuelo fino",
         "ar": "وشاح خفيف",
-        "fa": "یک روسری یا شال نازک"
+        "fa": "یک روسری یا شال نازک",
+        "pt": "um lenço leve"
       },
       "under3": true
     },
@@ -482,7 +529,8 @@
         "fr": "des ciseaux à bouts ronds",
         "es": "tijeras de punta redonda",
         "ar": "مقص آمن للأطفال",
-        "fa": "قیچی بچه‌گانه"
+        "fa": "قیچی بچه‌گانه",
+        "pt": "tesoura sem ponta para crianças"
       },
       "under3": false
     },
@@ -492,7 +540,8 @@
         "fr": "des graines",
         "es": "semillas",
         "ar": "بذور",
-        "fa": "بذر"
+        "fa": "بذر",
+        "pt": "sementes"
       },
       "under3": false
     },
@@ -502,7 +551,8 @@
         "fr": "des chaussettes",
         "es": "calcetines",
         "ar": "جوارب",
-        "fa": "جوراب"
+        "fa": "جوراب",
+        "pt": "meias"
       },
       "under3": true
     },
@@ -512,7 +562,8 @@
         "fr": "une peluche",
         "es": "un peluche",
         "ar": "دمية محشوة",
-        "fa": "یک عروسک پارچه‌ای"
+        "fa": "یک عروسک پارچه‌ای",
+        "pt": "um bicho de pelúcia"
       },
       "under3": true
     },
@@ -522,7 +573,8 @@
         "fr": "du terreau",
         "es": "tierra para macetas",
         "ar": "تربة زراعية",
-        "fa": "خاک گلدان"
+        "fa": "خاک گلدان",
+        "pt": "terra para vasos"
       },
       "under3": false
     },
@@ -532,7 +584,8 @@
         "fr": "de la ficelle",
         "es": "cordel",
         "ar": "خيط",
-        "fa": "نخ"
+        "fa": "نخ",
+        "pt": "barbante"
       },
       "under3": false
     },
@@ -542,7 +595,8 @@
         "fr": "du ruban adhésif de masquage",
         "es": "cinta adhesiva de papel",
         "ar": "شريط لاصق ورقي",
-        "fa": "چسب کاغذی"
+        "fa": "چسب کاغذی",
+        "pt": "fita crepe"
       },
       "under3": false
     },
@@ -552,7 +606,8 @@
         "fr": "une lampe de poche",
         "es": "una linterna",
         "ar": "مصباح يدوي",
-        "fa": "یک چراغ‌قوه"
+        "fa": "یک چراغ‌قوه",
+        "pt": "uma lanterna"
       },
       "under3": false
     },
@@ -562,7 +617,8 @@
         "fr": "des serviettes",
         "es": "toallas",
         "ar": "مناشف",
-        "fa": "حوله"
+        "fa": "حوله",
+        "pt": "toalhas"
       },
       "under3": true
     },
@@ -572,7 +628,8 @@
         "fr": "des légumes",
         "es": "verduras",
         "ar": "خضار",
-        "fa": "سبزیجات"
+        "fa": "سبزیجات",
+        "pt": "legumes"
       },
       "under3": false
     },
@@ -582,7 +639,8 @@
         "fr": "des vêtements chauds",
         "es": "ropa de abrigo",
         "ar": "ملابس دافئة",
-        "fa": "لباس گرم"
+        "fa": "لباس گرم",
+        "pt": "roupas quentes"
       },
       "under3": true
     },
@@ -592,7 +650,8 @@
         "fr": "une bassine",
         "es": "una palangana",
         "ar": "طست",
-        "fa": "یک تشت"
+        "fa": "یک تشت",
+        "pt": "uma bacia"
       },
       "under3": true
     },
@@ -602,7 +661,8 @@
         "fr": "du liquide vaisselle",
         "es": "jabón líquido para platos",
         "ar": "سائل غسيل الأطباق",
-        "fa": "مایع ظرف‌شویی"
+        "fa": "مایع ظرف‌شویی",
+        "pt": "detergente de louça"
       },
       "under3": false
     },
@@ -612,7 +672,8 @@
         "fr": "de l'eau",
         "es": "agua",
         "ar": "ماء",
-        "fa": "آب"
+        "fa": "آب",
+        "pt": "água"
       },
       "under3": true
     },
@@ -622,7 +683,8 @@
         "fr": "une gourde",
         "es": "una botella de agua",
         "ar": "زجاجة ماء",
-        "fa": "یک بطری آب"
+        "fa": "یک بطری آب",
+        "pt": "uma garrafa de água"
       },
       "under3": true
     },
@@ -632,7 +694,8 @@
         "fr": "des cuillères en bois",
         "es": "cucharas de madera",
         "ar": "ملاعق خشبية",
-        "fa": "قاشق‌های چوبی"
+        "fa": "قاشق‌های چوبی",
+        "pt": "colheres de pau"
       },
       "under3": true
     }
@@ -734,6 +797,18 @@
           ],
           "offlineNudge": "همهٔ ماشین در برابر الفبا. صفحه‌نمایش‌ها تا حرف «ی» خاموش می‌مانند.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Alfabeto na estrada",
+          "summary": "Encontrem todas as letras do alfabeto, em ordem, em placas e caminhões pelo caminho.",
+          "steps": [
+            "Procurem um A em uma placa, na fachada de uma loja ou em uma placa de carro.",
+            "Quando alguém achar, o carro todo passa para o B.",
+            "Joguem em equipe, ou em duas equipes, uma de cada lado do carro.",
+            "As letras difíceis podem estar em qualquer parte da palavra."
+          ],
+          "offlineNudge": "O carro todo contra o alfabeto. As telas ficam desligadas até chegar ao Z.",
+          "translation": "machine"
         }
       }
     },
@@ -832,6 +907,18 @@
             "بگذارید کودکتان آخرین کشش حیوانی را ابداع کند."
           ],
           "offlineNudge": "به جای نگاه آخر به صفحه‌نمایش، ده دقیقه کشش بدهید.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Alongamento dos bichos",
+          "summary": "Alongue-se como um gato, uma cobra e um ratinho dormindo para acalmar o corpo antes de dormir.",
+          "steps": [
+            "Ajoelhe em um cobertor e arqueie as costas como um gato; depois deixe-as retas como uma mesa.",
+            "Deite de barriga para baixo e erga o peito como uma cobra; faça um chiado suave.",
+            "Encolha-se como um ratinho dormindo e respire devagar cinco vezes.",
+            "Deixe seu filho inventar o alongamento do último bicho."
+          ],
+          "offlineNudge": "Alonguem-se por dez minutos em vez de uma última olhada na tela.",
           "translation": "machine"
         }
       }
@@ -941,6 +1028,19 @@
           "offlineNudge": "یک فیلم تندشدهٔ واقعی؛ هر صبح به جای صفحه‌نمایش به شیشه سر بزنید.",
           "safetyNote": "لوبیای خشک ممکن است باعث خفگی شود و بعضی‌ها خام سمی‌اند؛ از بچه‌های کوچک‌تر دور نگهشان دارید و نخوریدشان.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Feijão em um pote",
+          "summary": "Veja um feijão seco soltar raízes e um broto sobre papel úmido dentro de um pote de vidro transparente.",
+          "steps": [
+            "Forre um pote de vidro transparente com papel-toalha úmido.",
+            "Encaixe dois ou três feijões secos entre o papel e o vidro.",
+            "Mantenha o papel úmido e deixe o pote em uma janela com luz.",
+            "Desenhem o que veem a cada dois dias, durante duas semanas."
+          ],
+          "offlineNudge": "Um vídeo acelerado de verdade: olhem o pote toda manhã, em vez de uma tela.",
+          "safetyNote": "Feijão seco pode causar engasgo e alguns tipos são tóxicos crus; deixe longe de irmãos menores e não comam os feijões.",
+          "translation": "machine"
         }
       }
     },
@@ -1045,6 +1145,18 @@
           ],
           "offlineNudge": "دستگاه‌ها بیرون قلعه می‌مانند. فقط پتو و آدم‌ها اجازهٔ ورود دارند.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Cabana de cobertores",
+          "summary": "Montem uma cabana com cadeiras e cobertores e depois leiam, conversem ou lanchem lá dentro.",
+          "steps": [
+            "Junte duas ou três cadeiras e estenda cobertores sobre os encostos.",
+            "Prenda as pontas com pregadores de roupa ou livros pesados.",
+            "Forre o chão com almofadas e leve uma lanterna.",
+            "Combinem uma regra da cabana, uma senha ou um nome, e aproveitem."
+          ],
+          "offlineNudge": "Os aparelhos ficam fora da cabana. Só entram cobertores e gente.",
+          "translation": "machine"
         }
       }
     },
@@ -1148,6 +1260,18 @@
           ],
           "offlineNudge": "یک قرار هفتگی بگذارید؛ گوشی‌ها در سبد و صفحهٔ بازی روی میز.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Noite de jogo de tabuleiro",
+          "summary": "Escolham uma noite por semana para um jogo de tabuleiro que todos possam jogar juntos.",
+          "steps": [
+            "Escolha um jogo que o menor da casa consiga jogar, ou joguem em equipes.",
+            "Arrumem a mesa, com petiscos ao alcance.",
+            "Combinem as regras da casa antes de começar, inclusive como perder bem.",
+            "Quem ganhar escolhe o jogo da semana seguinte."
+          ],
+          "offlineNudge": "Faça disso um encontro semanal: os celulares vão para um cesto e o tabuleiro vem para a mesa.",
+          "translation": "machine"
         }
       }
     },
@@ -1247,6 +1371,18 @@
           ],
           "offlineNudge": "ساختن و خراب کردن بهتر از لمس کردن و کشیدن روی صفحه است.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Torre de caixas",
+          "summary": "Empilhem caixas e potes vazios o mais alto que puderem e depois derrubem tudo.",
+          "steps": [
+            "Separe caixas de papelão e potes de plástico vazios, de tamanhos diferentes.",
+            "Empilhem tudo e contem cada andar.",
+            "Deixe seu filho derrubar a torre e comemorar.",
+            "Tentem montar do maior para o menor, ou fazer uma muralha."
+          ],
+          "offlineNudge": "Construir e derrubar é melhor do que tocar e deslizar o dedo.",
+          "translation": "machine"
         }
       }
     },
@@ -1343,6 +1479,18 @@
             "با هم ده نفس آرام بکشید و بعد به عروسک شب‌به‌خیر بگویید."
           ],
           "offlineNudge": "آخرین کار قبل از خواب یک نفس آرام است، نه یک صفحه‌نمایش روشن.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Bichinho que respira",
+          "summary": "Um bichinho de pelúcia sobe e desce na barriga da criança enquanto ela respira devagar antes de dormir.",
+          "steps": [
+            "A criança deita de barriga para cima, com um bichinho de pelúcia sobre a barriga.",
+            "Inspirem devagar pelo nariz e vejam o bichinho subir.",
+            "Soltem o ar devagar e vejam o bichinho descer, como se o ninasse.",
+            "Façam dez respirações lentas juntos e deem boa-noite ao bichinho."
+          ],
+          "offlineNudge": "A última coisa antes de dormir é uma respiração lenta, não uma tela brilhante.",
           "translation": "machine"
         }
       }
@@ -1450,6 +1598,19 @@
           ],
           "offlineNudge": "به بالا نگاه کنید، نه پایین. آسمان هر دقیقه تصویر تازه‌ای دارد.",
           "safetyNote": "هرگز مستقیم به خورشید نگاه نکنید؛ پشت به خورشید یا در سایه دراز بکشید.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Olhar as nuvens",
+          "summary": "Deitem na grama, vejam as nuvens passarem e procurem formas nelas.",
+          "steps": [
+            "Deitem em uma manta ou toalha em um parque ou quintal.",
+            "Procurem formas nas nuvens: bichos, rostos ou letras.",
+            "Apontem as formas e vejam como elas mudam.",
+            "Inventem uma história curta sobre uma das nuvens."
+          ],
+          "offlineNudge": "Olhe para cima, não para baixo. O céu muda de desenho a cada minuto.",
+          "safetyNote": "Nunca olhe direto para o sol; deite com o sol atrás de você ou na sombra.",
           "translation": "machine"
         }
       }
@@ -1564,6 +1725,19 @@
           "offlineNudge": "دستور پخت را چاپ کنید یا با دست بنویسید تا کسی با گوشی در دست آشپزی نکند.",
           "safetyNote": "کار با حرارت و چاقو با یک بزرگسال است؛ پیش از پختن برای مهمان دربارهٔ حساسیت غذایی بپرسید.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Cozinhar uma receita da família",
+          "summary": "Façam um prato que um avô, uma avó ou outro parente prepara e ouçam a história por trás dele.",
+          "steps": [
+            "Peça a um parente um prato da família e pergunte por que esse prato é especial para ele.",
+            "Escrevam a receita em papel e dividam as tarefas por idade.",
+            "Cozinhem juntos; os adultos cuidam do fogão, do forno e das facas afiadas.",
+            "Comam juntos e contem a história do prato à mesa."
+          ],
+          "offlineNudge": "Imprima a receita ou escreva à mão, para ninguém cozinhar com o celular na outra mão.",
+          "safetyNote": "Um adulto cuida do fogo e das facas; pergunte sobre alergias alimentares antes de cozinhar para convidados.",
+          "translation": "machine"
         }
       }
     },
@@ -1670,6 +1844,19 @@
           ],
           "offlineNudge": "یک مرحلهٔ مخصوص روزهای بارانی که خودتان می‌سازید.",
           "safetyNote": "روی کف نرم بازی کنید، دور از پله، شیشه و گوشه‌های تیز.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Circuito de almofadas",
+          "summary": "Montem um circuito com almofadas para pular, cobertores para passar por baixo e linhas de fita no chão para andar se equilibrando.",
+          "steps": [
+            "Liberem um espaço e espalhem almofadas como pedras de um rio.",
+            "Façam um túnel de cobertor entre duas cadeiras pesadas e uma linha de fita no chão.",
+            "Passem pelo circuito devagar primeiro e depois cronometrem cada volta.",
+            "Deixem as crianças refazer o circuito para a segunda rodada."
+          ],
+          "offlineNudge": "Uma fase para dias de chuva, que vocês mesmos constroem.",
+          "safetyNote": "Faça em piso macio, longe de escadas, vidros e quinas.",
           "translation": "machine"
         }
       }
@@ -1780,6 +1967,19 @@
           "offlineNudge": "دست‌های خاکی نشانهٔ یک بعدازظهر خوب بدون صفحه‌نمایش است.",
           "safetyNote": "مراقب نوپاها باشید که شن یا خاک نخورند؛ بعد دستشان را بشویید و از آفتاب محافظتشان کنید.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Cavar e construir",
+          "summary": "Caveem em areia ou terra com copos, colheres e um baldinho e construam castelos, estradas ou túneis.",
+          "steps": [
+            "Procurem uma caixa de areia, uma praia ou um canteiro onde seja permitido cavar.",
+            "Encham um balde ou copos, virem e façam torres.",
+            "Caveem estradas e túneis e enfeitem com gravetos e folhas.",
+            "Lavem bem as mãos no fim."
+          ],
+          "offlineNudge": "Mãos sujas são sinal de uma boa tarde sem telas.",
+          "safetyNote": "Vigie bem os pequenos para não comerem areia ou terra; lave as mãos depois e proteja-os do sol.",
+          "translation": "machine"
         }
       }
     },
@@ -1882,6 +2082,18 @@
             "کاسه را برای وعدهٔ بعدی روی میز نگه دارید."
           ],
           "offlineNudge": "سر شام گوشی‌ها در اتاق دیگری می‌خوابند. کاسه گفت‌وگو را زنده نگه می‌دارد.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Pote de perguntas no jantar",
+          "summary": "Tire uma pergunta de um pote no jantar e deixe todos responderem, os adultos também.",
+          "steps": [
+            "Cada pessoa escreve três perguntas em papeizinhos, como “O que fez você rir hoje?”.",
+            "Dobrem os papéis e ponham em um pote no meio da mesa.",
+            "Um de cada vez tira um papel; todos respondem, e quem quiser pode passar.",
+            "Deixem o pote na mesa para a próxima refeição."
+          ],
+          "offlineNudge": "Os celulares dormem em outro cômodo durante o jantar. O pote mantém a conversa viva.",
           "translation": "machine"
         }
       }
@@ -1993,6 +2205,19 @@
           "offlineNudge": "برنامهٔ نقشه را باز نکنید و بگذارید کنجکاوی راه را نشان بدهد.",
           "safetyNote": "اول محدوده را مشخص کنید، نزدیک ماشین‌ها دست هم را بگیرید و کوچک‌ترها را در کالسکه یا آغوشی نگه دارید.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Explorar uma rua nova",
+          "summary": "Caminhem por um lugar próximo onde nunca estiveram e reparem no que é novo.",
+          "steps": [
+            "Escolham uma rua, trilha ou praça perto de casa que ninguém da família conheça.",
+            "Deixe uma criança escolher esquerda ou direita em cada esquina, dentro de uma área segura.",
+            "Cada pessoa aponta uma coisa que nunca tinha notado.",
+            "Voltem para casa juntos usando nomes de ruas e pontos de referência."
+          ],
+          "offlineNudge": "Deixe o aplicativo de mapas fechado e a curiosidade guiar o caminho.",
+          "safetyNote": "Combinem os limites antes, deem as mãos perto do trânsito e mantenha os pequenos no carrinho ou no sling.",
+          "translation": "machine"
         }
       }
     },
@@ -2102,6 +2327,19 @@
           ],
           "offlineNudge": "بهترین منظره‌های آخر هفته را از روی زین می‌بینید، نه از روی مبل.",
           "safetyNote": "همه کلاه ایمنی می‌گذارند؛ مسیرهای دور از ماشین را انتخاب کنید و به اندازهٔ سرعت آهسته‌ترین نفر برانید.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Passeio de bicicleta em família",
+          "summary": "Pedalem juntos em um trajeto sem trânsito e parem em um lugar divertido no meio do caminho.",
+          "steps": [
+            "Confira pneus, freios e capacetes no dia anterior.",
+            "Escolha um trajeto curto sem trânsito, como uma ciclovia de parque, com uma parada no meio.",
+            "Pedalem em fila: um adulto na frente e outro atrás, se possível.",
+            "Na parada, dividam um lanche e deixe uma criança escolher o caminho de volta."
+          ],
+          "offlineNudge": "As melhores vistas do fim de semana são do selim, não do sofá.",
+          "safetyNote": "Todos usam capacete; escolha trajetos longe do trânsito e pedale no ritmo de quem for mais devagar.",
           "translation": "machine"
         }
       }
@@ -2215,6 +2453,19 @@
           "offlineNudge": "قانون پیک‌نیک؛ گوشی‌ها در کیف می‌مانند تا همه واقعاً حاضر باشند.",
           "safetyNote": "غذای نوپاها را تکه‌های کوچک و نرم کنید، موقع خوردن نشسته نگهشان دارید و حساسیت غذایی را بررسی کنید.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Piquenique em família",
+          "summary": "Levem uma refeição simples e comam sobre uma toalha no parque, ou no chão da sala se chover.",
+          "steps": [
+            "Planejem a comida juntos; cada criança escolhe uma coisa para levar.",
+            "Estendam uma toalha em um parque, em um quintal ou no chão da sala.",
+            "Comam devagar e brinquem de uma coisa só, como “Estou vendo” ou uma história em cadeia.",
+            "Deixem o lugar mais limpo do que encontraram."
+          ],
+          "offlineNudge": "Regra do piquenique: os celulares ficam na bolsa para todos estarem presentes de verdade.",
+          "safetyNote": "Corte a comida dos pequenos em pedaços pequenos e macios, mantenha-os sentados para comer e verifique alergias.",
+          "translation": "machine"
         }
       }
     },
@@ -2316,6 +2567,18 @@
             "آخرین قطعه را جشن بگیرید و پازل بعدی را انتخاب کنید."
           ],
           "offlineNudge": "هر وقت دلتان خواست گوشی را بردارید، به جایش سه قطعه بگذارید.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Mesa do quebra-cabeça",
+          "summary": "Deixe um quebra-cabeça aberto sobre uma mesa a semana toda para qualquer um encaixar algumas peças.",
+          "steps": [
+            "Escolham um quebra-cabeça que sirva à família, de 100 a 1.000 peças.",
+            "Comecem juntos pelas bordas.",
+            "Deixem em uma mesa lateral para qualquer um encaixar peças quando passar.",
+            "Comemorem a última peça e escolham o próximo."
+          ],
+          "offlineNudge": "Quando der vontade de pegar o celular, encaixe três peças.",
           "translation": "machine"
         }
       }
@@ -2420,6 +2683,18 @@
           ],
           "offlineNudge": "جست‌وجو ممنوع. جواب‌ها در ذهن خودتان است.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Noite de perguntas e respostas",
+          "summary": "Cada pessoa escreve cinco perguntas sobre um assunto de que gosta e comanda uma rodada.",
+          "steps": [
+            "Cada um escolhe um tema, como futebol, bichos, música ou história da família.",
+            "Escrevam cinco perguntas e as respostas em papel.",
+            "Revezem-se como apresentador e marquem os pontos em uma folha.",
+            "Quem vencer escolhe a sobremesa ou a próxima atividade da família."
+          ],
+          "offlineNudge": "Nada de pesquisar. As respostas estão na cabeça de vocês.",
+          "translation": "machine"
         }
       }
     },
@@ -2518,6 +2793,18 @@
             "شعرهای محبوب را تکرار کنید؛ کوچولوها عاشق تکرار یک شعرند."
           ],
           "offlineNudge": "اتاق انتظار و صندلی ماشین برای شعرخوانی عالی است، بدون گوشی.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Cantigas com gestos",
+          "summary": "Cantem cantigas curtas com gestos das mãos, da infância de vocês ou da sua língua.",
+          "steps": [
+            "Escolha uma cantiga com gestos, como a da Dona Aranha subindo pela parede ou a dos dedinhos contando.",
+            "Cantem devagar e façam os gestos com as mãos.",
+            "Ajude seu filho a imitar, ou mexa as mãozinhas dele com delicadeza.",
+            "Repitam as favoritas; os pequenos adoram a mesma cantiga muitas vezes."
+          ],
+          "offlineNudge": "Salas de espera e cadeirinhas de carro são ótimas para cantigas, sem celular.",
           "translation": "machine"
         }
       }
@@ -2619,6 +2906,18 @@
             "به نوبت خواننده شوید؛ نوپاها می‌توانند فقط همراه شما بایستند و دوباره راه بیفتند."
           ],
           "offlineNudge": "موسیقی خود شمایید. بلندگو و صفحه‌نمایش لازم نیست.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Cantar e dançar estátua",
+          "summary": "Cantem e dancem juntos e, quando a música parar, congelem como estátuas.",
+          "steps": [
+            "Um adulto canta ou bate palmas em uma música que todos conhecem.",
+            "Todos dançam, rebolam ou batem os pés enquanto a música toca.",
+            "Quando o canto para, todos congelam.",
+            "Revezem quem canta; os pequenos podem só parar e começar com você."
+          ],
+          "offlineNudge": "A música é você. Não precisa de caixa de som nem de tela.",
           "translation": "machine"
         }
       }
@@ -2728,6 +3027,19 @@
           "offlineNudge": "میان‌وعده سر میز، نه جلوی صفحه‌نمایش.",
           "safetyNote": "برای کودکان زیر پنج سال، انگور، گوجه‌گیلاسی و خوراکی‌های گرد مشابه را از طول چهار قسمت کنید؛ حساسیت غذایی را بررسی کنید.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Carinhas de frutas e legumes",
+          "summary": "Montem carinhas engraçadas em um prato com frutas e legumes fatiados e depois comam.",
+          "steps": [
+            "Um adulto lava e corta frutas e legumes em tiras, rodelas e pedacinhos.",
+            "Cada pessoa pega um prato e monta um rosto, um bicho ou um monstro.",
+            "Deem à criação um nome e uma voz.",
+            "Comam, começando pelo nariz."
+          ],
+          "offlineNudge": "Hora do lanche à mesa, não em frente a uma tela.",
+          "safetyNote": "Para menores de cinco anos, corte uvas, tomates-cereja e alimentos redondos parecidos em quatro, no sentido do comprimento; verifique alergias.",
+          "translation": "machine"
         }
       }
     },
@@ -2828,6 +3140,18 @@
             "آخر ماه با هم آن‌ها را بلند بخوانید."
           ],
           "offlineNudge": "لحظه‌های خوب را روی کاغذ نگه دارید، نه در فید شبکه‌های اجتماعی.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Pote das coisas boas",
+          "summary": "Cada pessoa põe em um pote uma coisa boa do seu dia e, no fim do mês, vocês leem todas juntos.",
+          "steps": [
+            "Ponha na mesa um pote vazio, papeizinhos e um lápis.",
+            "No jantar, cada um escreve uma coisa boa de hoje.",
+            "Dobrem os papéis e joguem no pote.",
+            "No fim do mês, leiam em voz alta, todos juntos."
+          ],
+          "offlineNudge": "Guardem os bons momentos no papel, não em um feed.",
           "translation": "machine"
         }
       }
@@ -2932,6 +3256,19 @@
           ],
           "offlineNudge": "قایم‌شدن در خانهٔ خودتان از هر مرحلهٔ بازی هیجان‌انگیزتر است.",
           "safetyNote": "قایم شدن در کمدهای قفل‌دار، لوازم خانگی، ماشین یا نزدیک آب ممنوع است.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Esconde-esconde",
+          "summary": "A brincadeira clássica, com regras da família sobre onde pode e onde não pode se esconder.",
+          "steps": [
+            "Combinem os cômodos ou a área onde é permitido se esconder.",
+            "Quem procura conta até 30 com os olhos tapados.",
+            "Todos se escondem; quem procura vai achando um a um.",
+            "O primeiro a ser achado conta na próxima."
+          ],
+          "offlineNudge": "Os esconderijos da sua casa são mais emocionantes do que qualquer fase de jogo.",
+          "safetyNote": "Não se esconda em armários que trancam, eletrodomésticos, carros nem perto de água.",
           "translation": "machine"
         }
       }
@@ -3043,6 +3380,19 @@
           "offlineNudge": "هر حباب فقط چند ثانیه عمر دارد، پس همه باید سرشان را از صفحه‌نمایش بالا بیاورند.",
           "safetyNote": "مخلوط را از چشم و دهان دور نگه دارید و اگر وارد شد با آب تمیز بشویید. نوشیدنی نیست.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Bolhas de sabão caseiras",
+          "summary": "Misturem o seu próprio líquido de bolhas e corram atrás de bolhas gigantes no quintal ou no parque.",
+          "steps": [
+            "Misture em uma tigela uma parte de detergente com cerca de seis partes de água.",
+            "Faça um laço de barbante e mergulhe na mistura.",
+            "Levante devagar e ande para trás para fazer uma bolha grande.",
+            "Tentem pegar bolhas em uma mão molhada ou contem quantas antes de estourarem."
+          ],
+          "offlineNudge": "As bolhas duram poucos segundos, então todo mundo precisa levantar os olhos das telas.",
+          "safetyNote": "Mantenha a mistura longe dos olhos e da boca; enxágue com água limpa se entrar. Não é para beber.",
+          "translation": "machine"
         }
       }
     },
@@ -3142,6 +3492,18 @@
             "هر کس درست حدس بزند، چیز بعدی را انتخاب می‌کند."
           ],
           "offlineNudge": "پنجره بهترین نمایش جاده است. تبلت در کیف بماند.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Estou vendo na estrada",
+          "summary": "O jogo clássico de adivinhação para viagens de carro, salas de espera e filas longas.",
+          "steps": [
+            "Uma pessoa escolhe algo que todos podem ver e diz “Estou vendo uma coisa azul”.",
+            "Os outros se revezam para adivinhar.",
+            "Os pequenos podem usar cores; os maiores, a primeira letra.",
+            "Quem acertar escolhe a próxima coisa."
+          ],
+          "offlineNudge": "A janela é o melhor programa da estrada. Deixe o tablet na mochila.",
           "translation": "machine"
         }
       }
@@ -3247,6 +3609,18 @@
           ],
           "offlineNudge": "گوشی‌ها در کشو، قاشق‌ها در دست. گروه شروع می‌کند!",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Banda da cozinha",
+          "summary": "Transformem panelas e colheres em tambores e toquem uma música animada e barulhenta em família.",
+          "steps": [
+            "Ponham panelas, frigideiras e potes de plástico de boca para baixo no chão.",
+            "Deem a cada um uma colher de pau e experimentem batidas leves e depois fortes.",
+            "Revezem-se puxando um ritmo, enquanto os outros imitam.",
+            "Terminem com uma música que todos conhecem e um final bem baixinho."
+          ],
+          "offlineNudge": "Celulares na gaveta, colheres na mão. A banda começa agora.",
+          "translation": "machine"
         }
       }
     },
@@ -3343,6 +3717,18 @@
             "بگذارید کودکتان صفحه‌ها را ورق بزند، حتی برعکس، و اگر خواست دوباره بخوانید."
           ],
           "offlineNudge": "صدای شما و یک کتاب برای زبان‌آموزی نوزاد از هر صفحه‌نمایشی بهتر است.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Leitura no colo",
+          "summary": "Ponha seu bebê ou criança pequena no colo e leiam juntos um livro de figuras, apontando e dizendo os nomes.",
+          "steps": [
+            "Escolha um livro cartonado e resistente, com figuras grandes.",
+            "Segure seu filho no colo para os dois verem as páginas.",
+            "Aponte as figuras, diga os nomes e faça os sons, como “A vaca faz muu”.",
+            "Deixe seu filho virar as páginas, até de trás para a frente, e leia de novo se ele pedir."
+          ],
+          "offlineNudge": "Sua voz e um livro valem mais do que qualquer tela para a linguagem do bebê.",
           "translation": "machine"
         }
       }
@@ -3445,6 +3831,18 @@
             "کلاژ را آویزان کنید و برایش اسم بگذارید."
           ],
           "offlineNudge": "به جای ورق زدن رنگ‌ها روی صفحه، بیرون رنگ جمع کنید.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Colagem de folhas",
+          "summary": "Juntem folhas caídas em um passeio e transformem em bichos, rostos ou desenhos no papel.",
+          "steps": [
+            "Juntem folhas caídas de formas e cores diferentes durante um passeio.",
+            "Em casa, ponham as folhas no papel e testem figuras antes de colar.",
+            "Colem para formar um bicho, um rosto ou um padrão.",
+            "Pendurem a colagem e deem um nome a ela."
+          ],
+          "offlineNudge": "Colecionem cores lá fora em vez de rolar a tela atrás delas.",
           "translation": "machine"
         }
       }
@@ -3550,6 +3948,18 @@
           ],
           "offlineNudge": "یک دست ورق در هر کیفی جا می‌شود و هیچ‌وقت شارژ لازم ندارد.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Aprender um jogo de cartas",
+          "summary": "Ensine à família um jogo de cartas que você jogava na infância, ou deixe uma criança ensinar um a você.",
+          "steps": [
+            "Escolham um jogo simples, como mico, jogo da memória ou pescaria.",
+            "Expliquem as regras em três frases e façam uma rodada de treino.",
+            "Joguem três rodadas, com uma pessoa diferente dando as cartas a cada vez.",
+            "Na próxima vez, quem ganhou escolhe o jogo ou inventa uma regra nova."
+          ],
+          "offlineNudge": "Um baralho cabe em qualquer bolsa e nunca precisa de carregador.",
+          "translation": "machine"
         }
       }
     },
@@ -3653,6 +4063,18 @@
             "نامه را پست کنید و منتظر جواب بمانید."
           ],
           "offlineNudge": "پیامی که چند روز طول می‌کشد تا برسد، از یک پیامک سریع ارزش بیشتری دارد.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Escrever uma carta de verdade",
+          "summary": "Escrevam e enviem uma carta ou cartão de papel para um avô, uma prima ou um amigo.",
+          "steps": [
+            "Escolham alguém que adoraria receber uma carta.",
+            "Escrevam três coisas: uma novidade, uma pergunta e um desenho.",
+            "Preencham o envelope juntos e colem o selo.",
+            "Postem nos Correios e esperem a resposta."
+          ],
+          "offlineNudge": "Uma mensagem que leva dias para chegar vale mais do que um texto rápido.",
           "translation": "machine"
         }
       }
@@ -3762,6 +4184,19 @@
           "offlineNudge": "وقتی دست‌های کوچک کاری دارند، وقت آشپزی وقت باهم‌بودن می‌شود.",
           "safetyNote": "فقط چند سانتی‌متر آب، در فاصلهٔ یک دست بمانید، مراقب باشید تکهٔ خام گاز نزند و چاقو و قابلمهٔ داغ را دور نگه دارید.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Pequeno chef lava legumes",
+          "summary": "Seu filho pequeno lava legumes em uma bacia de água enquanto você prepara o jantar.",
+          "steps": [
+            "Ponha uma bacia com um pouco de água sobre uma toalha, na altura da criança.",
+            "Dê a seu filho legumes grandes e inteiros, como batatas ou um pepino, para esfregar.",
+            "Diga o nome e a cor de cada um enquanto ele lava.",
+            "Agradeça a ajuda e use os legumes dele na refeição."
+          ],
+          "offlineNudge": "A hora de cozinhar é hora de ficar juntos quando as mãozinhas têm uma tarefa.",
+          "safetyNote": "Use poucos centímetros de água, fique ao alcance do braço, evite que mordam pedaços crus e deixe facas e panelas quentes longe.",
+          "translation": "machine"
         }
       }
     },
@@ -3861,6 +4296,18 @@
             "دست و پا بزنید و در دورهمی بعدی خانواده اجرایش کنید."
           ],
           "offlineNudge": "خانواده‌تان موسیقی خودش را دارد. به جای پخش آنلاین، آن را بخوانید.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Inventar uma música da família",
+          "summary": "Escrevam uma letra nova para uma melodia que todos conhecem, toda sobre a sua família.",
+          "steps": [
+            "Escolham uma melodia simples, como uma cantiga infantil bem conhecida.",
+            "Cada pessoa escreve um verso novo sobre a família, um bicho de estimação ou uma viagem.",
+            "Juntem os versos e cantem do começo ao fim.",
+            "Acrescentem palmas ou batidas de pé e apresentem no próximo encontro da família."
+          ],
+          "offlineNudge": "Sua família tem a própria trilha sonora. Cantem em vez de colocar uma da internet.",
           "translation": "machine"
         }
       }
@@ -3973,6 +4420,19 @@
           "offlineNudge": "گوشی را در خانه بگذارید و بگذارید فهرست نقشهٔ شما باشد.",
           "safetyNote": "نزدیک خیابان کنار هم بمانید و بعد از دست زدن به یافته‌ها دست‌هایتان را بشویید.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Caça ao tesouro na natureza",
+          "summary": "Procurem lá fora uma lista de coisas, de uma pedra redonda a algo de cheiro bom.",
+          "steps": [
+            "Escreva ou desenhe uma lista de 8 coisas para achar, como uma pena, um graveto em Y ou uma folha vermelha.",
+            "Vão a um parque, a um quintal ou à sua rua.",
+            "Marquem cada item quando o encontrarem; deixem plantas e bichos vivos onde estão.",
+            "De volta em casa, contem qual foi o achado favorito."
+          ],
+          "offlineNudge": "Deixe o celular em casa e use a lista como mapa.",
+          "safetyNote": "Fiquem juntos perto de ruas e lavem as mãos depois de pegar o que acharem.",
+          "translation": "machine"
         }
       }
     },
@@ -4071,6 +4531,18 @@
             "آخر سفر به بهترین قصه رأی بدهید."
           ],
           "offlineNudge": "سفرهای طولانی وقت قصه است. هدفون‌ها بیرون، خیال روشن.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Histórias da janela",
+          "summary": "Escolha uma pessoa ou um carro que passa na estrada e inventem para onde vai e por quê.",
+          "steps": [
+            "Alguém aponta um carro, um caminhão ou um prédio por onde passam.",
+            "Cada pessoa acrescenta um detalhe: quem está dentro, aonde vai e por quê.",
+            "Deixem as histórias tão engraçadas ou misteriosas quanto quiserem.",
+            "No fim da viagem, votem na melhor história."
+          ],
+          "offlineNudge": "Viagens longas são hora de história. Fones guardados, imaginação ligada.",
           "translation": "machine"
         }
       }
@@ -4171,6 +4643,18 @@
             "دفعهٔ بعد یک حیوان سخت‌تر را از یک کتاب کتابخانه امتحان کنید."
           ],
           "offlineNudge": "فقط یک برگ کاغذ و دست‌های صبور لازم است.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Bichos de dobradura",
+          "summary": "Dobre um quadrado de papel e faça um bicho simples, como o rosto de uma raposa ou um sapo que pula.",
+          "steps": [
+            "Dobre e rasgue uma folha de papel para formar um quadrado.",
+            "Dobre ao meio para fazer um triângulo e dobre duas pontas para cima, como orelhas.",
+            "Dobre a ponta de cima para baixo e desenhe um rosto: uma raposa, um gato ou um cachorro.",
+            "Da próxima vez, tentem um bicho mais difícil de um livro da biblioteca."
+          ],
+          "offlineNudge": "Basta uma folha de papel e mãos pacientes.",
           "translation": "machine"
         }
       }
@@ -4274,6 +4758,18 @@
             "هر بار فقط یک تا را تغییر دهید و ببینید چه اتفاقی می‌افتد."
           ],
           "offlineNudge": "یک مرحلهٔ بازی رایانه‌ای را با یک آزمایش پرواز عوض کنید؛ تا کنید، پرتاب کنید، بهتر کنید.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Concurso de aviões de papel",
+          "summary": "Dobrem aviões de papel, testem em um corredor ou quintal e deem prêmios de distância e de estilo.",
+          "steps": [
+            "Cada um dobra um avião; experimentem modelos diferentes.",
+            "Marquem uma linha de partida com fita e lancem um de cada vez.",
+            "Deem prêmios para o voo mais longo, o maior tempo no ar e a melhor pirueta.",
+            "Mudem uma dobra por vez e vejam o que acontece."
+          ],
+          "offlineNudge": "Troque uma fase de jogo por um teste de voo: dobrar, lançar, melhorar.",
           "translation": "machine"
         }
       }
@@ -4382,6 +4878,19 @@
           "offlineNudge": "هر دانهٔ برف یکتاست، درست مثل یک بعدازظهر بدون صفحه‌نمایش.",
           "safetyNote": "از قیچی بچه‌گانه استفاده کنید و در بریدن به بچه‌های کوچک‌تر کمک کنید.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Flocos de neve de papel",
+          "summary": "Dobrem e recortem papel em flocos de neve e pendurem na janela, com ou sem neve lá fora.",
+          "steps": [
+            "Dobre um quadrado de papel ao meio três vezes, até formar um triângulo fino.",
+            "Recorte formas pequenas nas bordas, sem cortar de lado a lado.",
+            "Desdobre devagar para revelar o desenho.",
+            "Prendam os flocos na janela com fita e contem os modelos diferentes."
+          ],
+          "offlineNudge": "Cada floco é diferente, como uma tarde sem telas.",
+          "safetyNote": "Use tesouras sem ponta e ajude os menores a recortar.",
+          "translation": "machine"
         }
       }
     },
@@ -4484,6 +4993,19 @@
           "offlineNudge": "صورت شما بهترین چیزی است که نوزادتان می‌تواند ببیند. گوشی را برعکس روی میز بگذارید.",
           "safetyNote": "از روسری نازکی که هوا از آن رد شود استفاده کنید، صورت نوزاد را هرگز بیش از یک لحظه نپوشانید و بعد آن را کنار بگذارید.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Cadê-achou com um lenço",
+          "summary": "Esconda o rosto, ou um brinquedo, sob um lenço leve e curta a surpresa quando ele voltar.",
+          "steps": [
+            "Sente-se de frente para seu bebê ou criança pequena.",
+            "Cubra o rosto com um lenço leve e pergunte “Cadê?”.",
+            "Puxe o lenço com um grande sorriso e diga “Achou!”.",
+            "Deixe seu filho puxar o lenço de você, ou esconda um bichinho de pelúcia sob ele."
+          ],
+          "offlineNudge": "Seu rosto é a melhor coisa para o bebê olhar. Deixe o celular virado para baixo.",
+          "safetyNote": "Use um lenço fino que deixe respirar, nunca cubra o rosto de um bebê por mais de um instante e guarde o lenço depois.",
+          "translation": "machine"
         }
       }
     },
@@ -4582,6 +5104,18 @@
             "با چیزی که هر کدام برای فردا منتظرش هستید تمام کنید."
           ],
           "offlineNudge": "دستگاه‌ها بیرون اتاق خواب شارژ می‌شوند؛ این آخرین گپ امروز شماست.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Três coisas antes de apagar a luz",
+          "summary": "Antes de dormir, contem uma coisa boa, uma coisa difícil e uma coisa que esperam com alegria.",
+          "steps": [
+            "Sentem na beira da cama com a luz baixa.",
+            "Cada pessoa conta uma coisa boa e uma coisa difícil do dia.",
+            "Escute sem tentar resolver; diga “Que bom que você me contou”.",
+            "Terminem com uma coisa que cada um espera com alegria amanhã."
+          ],
+          "offlineNudge": "Os aparelhos carregam fora do quarto; esta é a última conversa do dia.",
           "translation": "machine"
         }
       }
@@ -4692,6 +5226,19 @@
           "offlineNudge": "گیاه اولین چیزی باشد که صبح سراغش می‌روید، قبل از هر صفحه‌نمایشی.",
           "safetyNote": "بعد از دست زدن به خاک دست‌ها را بشویید و بذرها را از بچه‌های کوچک دور نگه دارید.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Plantar um vasinho",
+          "summary": "Semeiem ervas ou flores em um vaso na varanda, na janela ou no jardim e cuidem juntos.",
+          "steps": [
+            "Encha um vaso com terra, deixando um dedo de folga no topo.",
+            "Semeie sementes como manjericão, hortelã ou girassol, seguindo as instruções do pacote.",
+            "Regue com delicadeza e ponha o vaso em um lugar ensolarado.",
+            "Dê uma tarefa a cada criança: regar, conferir ou medir."
+          ],
+          "offlineNudge": "Faça da planta a primeira coisa que você olha de manhã, antes de qualquer tela.",
+          "safetyNote": "Lave as mãos depois de mexer na terra e deixe as sementes longe das crianças pequenas.",
+          "translation": "machine"
         }
       }
     },
@@ -4793,6 +5340,19 @@
           ],
           "offlineNudge": "ساده و تکراری همان چیزی است که نوپاها دوست دارند، بدون صفحه‌نمایش.",
           "safetyNote": "درهایی پهن‌تر از لولهٔ دستمال توالت به کار ببرید، دور از کودک برش بزنید و کنارش بمانید.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Caixa de correio",
+          "summary": "Faça uma fenda na tampa de uma caixa e deixe seu filho pequeno passar tampas grandes por ela, várias vezes.",
+          "steps": [
+            "Um adulto faz uma fenda na tampa de uma caixa de papelão.",
+            "Dê a seu filho tampas grandes de plástico para empurrar pela fenda.",
+            "Abram a caixa juntos, despejem as tampas e recomecem.",
+            "Digam as cores ou contem cada tampa que entra."
+          ],
+          "offlineNudge": "Simples e repetido é o que os pequenos adoram, sem precisar de tela.",
+          "safetyNote": "Use tampas maiores que a abertura de um tubo de papel higiênico, faça o corte longe da criança e fique ao lado dela.",
           "translation": "machine"
         }
       }
@@ -4905,6 +5465,19 @@
           "offlineNudge": "باران دلیل ماندن پای صفحه‌نمایش نیست؛ دلیل آب‌بازی است.",
           "safetyNote": "فقط چاله‌های کم‌عمق و دور از ماشین‌ها؛ دست کوچک‌ترها را بگیرید و در فاصلهٔ یک دست از آن‌ها بمانید.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Passeio nas poças",
+          "summary": "Calcem galochas, vistam capas de chuva e saiam na chuva para pular nas poças.",
+          "steps": [
+            "Vistam-se para o tempo, com galochas e capa de chuva.",
+            "Procurem poças rasas em um caminho ou no parque.",
+            "Pulem, batam os pés e comparem os respingos: quem faz a maior onda?",
+            "Voltem para casa para roupas secas e uma bebida quente."
+          ],
+          "offlineNudge": "A chuva não é motivo para ficar nas telas. É motivo para espirrar água.",
+          "safetyNote": "Só poças rasas e longe do trânsito; segure as mãos dos pequenos e fique ao alcance do braço.",
+          "translation": "machine"
         }
       }
     },
@@ -5005,6 +5578,18 @@
             "قبل از پایان یک فصل دست نگه دارید و حدس بزنید بعد چه می‌شود."
           ],
           "offlineNudge": "کتاب کاغذی موقع خواب به آرام شدن همه کمک می‌کند.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Leitura em voz alta com vozes",
+          "summary": "Leia uma história em voz alta e dê a cada personagem uma voz diferente.",
+          "steps": [
+            "Deixe seu filho escolher o livro.",
+            "Dê a cada personagem uma voz: grossa, fina, lenta ou rápida.",
+            "As crianças maiores podem ler as falas de um personagem.",
+            "Pare antes do fim do capítulo e adivinhem o que acontece depois."
+          ],
+          "offlineNudge": "Um livro de papel na hora de dormir ajuda todos a desacelerar.",
           "translation": "machine"
         }
       }
@@ -5115,6 +5700,19 @@
           "offlineNudge": "دست‌ها مشغول، ذهن آرام؛ وقت خمیربازی وقت بدون صفحه‌نمایش است.",
           "safetyNote": "خمیر نمک خوراکی نیست و نمک زیاد آسیب‌زاست؛ آن را از نوپاها و حیوانات خانگی دور نگه دارید و دست‌ها را بشویید.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Formas de massa de sal",
+          "summary": "Misturem farinha, sal e água em uma massa, modelem e deixem secar para guardar de lembrança.",
+          "steps": [
+            "Misture duas xícaras de farinha, uma de sal e cerca de uma de água até virar uma massa macia.",
+            "Abra, aperte e modele bichos, marcas de mãos ou contas.",
+            "Deixe as peças secarem ao ar por dois ou três dias, virando uma vez.",
+            "Pintem ou colorem quando estiverem duras."
+          ],
+          "offlineNudge": "Mãos ocupadas, mente quieta: o tempo da massinha é tempo sem telas.",
+          "safetyNote": "Massa de sal não é comida e sal demais faz mal; deixe longe de crianças pequenas e bichos de estimação e lave as mãos.",
+          "translation": "machine"
         }
       }
     },
@@ -5216,6 +5814,18 @@
             "با حیوان‌های سایه‌ای یک قصهٔ کوتاه بگویید و بعد برای خواب خاموش کنید."
           ],
           "offlineNudge": "چراغ‌قوه تنها نوری است که قبل از خواب لازم دارید.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Sombras com as mãos",
+          "summary": "Use uma lanterna e as mãos para fazer bichos dançarem na parede do quarto.",
+          "steps": [
+            "Apague a luz principal e aponte uma lanterna para uma parede lisa.",
+            "Faça um pássaro, um cachorro ou um coelho com as mãos entre a lanterna e a parede.",
+            "Aproxime e afaste as mãos para a sombra crescer e diminuir.",
+            "Contem uma história curta com os bichos de sombra e depois apaguem a lanterna para dormir."
+          ],
+          "offlineNudge": "Uma lanterna é a única luz de que você precisa antes de dormir.",
           "translation": "machine"
         }
       }
@@ -5320,6 +5930,18 @@
           ],
           "offlineNudge": "به جای عکس گرفتن، بکشیدش. بهتر یادتان می‌ماند.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Caminhada de desenho",
+          "summary": "Caminhem com um caderno e parem três vezes para desenhar o que veem, sem tirar fotos.",
+          "steps": [
+            "Cada um leva um caderno e um lápis e vai a algum lugar interessante.",
+            "Parem três vezes e passem cinco minutos desenhando uma coisa: uma porta, uma árvore ou uma bicicleta.",
+            "Ninguém julga os desenhos; a graça está nos rabiscos rápidos.",
+            "Em casa, comparem como cada um viu os mesmos lugares."
+          ],
+          "offlineNudge": "Desenhe em vez de fotografar. Você vai lembrar melhor.",
+          "translation": "machine"
         }
       }
     },
@@ -5417,6 +6039,18 @@
             "آخر کار یک مار یا برج جورابی بسازید."
           ],
           "offlineNudge": "کارهای روزمره هم بازی‌اند. صفحه‌نمایش را خاموش بگذارید و با هم مرتب کنید.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Pares de meias",
+          "summary": "Transforme a roupa lavada em jogo: achem os pares de meias e contem juntos.",
+          "steps": [
+            "Despeje um cesto de meias limpas no chão.",
+            "Mostre uma meia e peça a seu filho que ache o par.",
+            "Separem por cor ou tamanho e contem os pares.",
+            "No fim, façam uma cobra ou uma torre de meias."
+          ],
+          "offlineNudge": "Tarefas do dia a dia também são jogos. Deixe a tela desligada e separem juntos.",
           "translation": "machine"
         }
       }
@@ -5519,6 +6153,18 @@
             "نمایش را برای خانواده اجرا کنید و بعد نقش‌ها را عوض کنید."
           ],
           "offlineNudge": "به جای کارتون، یک نمایش زنده ساختهٔ خانوادهٔ خودتان ببینید.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Teatro de fantoches de meia",
+          "summary": "Façam fantoches com meias velhas e apresentem um show curto atrás de um palco de caixa.",
+          "steps": [
+            "Desenhe olhos e uma boca em uma meia velha com canetinhas.",
+            "Deite uma caixa de papelão de lado como palco, ou ajoelhem-se atrás do sofá.",
+            "Escolham dois personagens e um problema que precisam resolver.",
+            "Apresentem o show para a família e depois troquem de papel."
+          ],
+          "offlineNudge": "Troque um desenho animado por um show ao vivo feito pela sua família.",
           "translation": "machine"
         }
       }
@@ -5624,6 +6270,19 @@
           ],
           "offlineNudge": "هدفون را دربیاورید و به دنیا گوش بدهید.",
           "safetyNote": "کنار هم بمانید و نزدیک خیابان دست نوپاها را بگیرید یا در کالسکه نگهشان دارید.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Caminhada de escuta",
+          "summary": "Façam uma caminhada devagar em que o objetivo é ouvir o maior número possível de sons diferentes.",
+          "steps": [
+            "Andem devagar e parem a cada poucos minutos para ficar quietos e escutar.",
+            "Digam os nomes dos sons: pássaros, vento, passos, um cachorro, um sino.",
+            "Imitem os sons juntos e adivinhem de onde vêm.",
+            "Em casa, lembrem de quantos sons conseguirem."
+          ],
+          "offlineNudge": "Tire os fones de ouvido e escute o mundo.",
+          "safetyNote": "Fiquem juntos, mantenha os pequenos pela mão ou no carrinho perto de ruas.",
           "translation": "machine"
         }
       }
@@ -5733,6 +6392,19 @@
           "offlineNudge": "چشم‌ها کمی زمان در تاریکی و دور از صفحه‌نمایش روشن لازم دارند تا ستاره‌های کم‌نور را ببینند.",
           "safetyNote": "همراه یک بزرگسال بروید، در جایی بمانید که خوب می‌شناسید و لباس گرم ببرید.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Olhar as estrelas",
+          "summary": "Agasalhem-se, olhem o céu da noite juntos e deem nomes próprios aos desenhos das estrelas.",
+          "steps": [
+            "Escolham uma noite limpa e um lugar escuro no quintal, na varanda ou em um parque.",
+            "Deitem em uma manta e esperem alguns minutos para os olhos se acostumarem com o escuro.",
+            "Procurem a Lua, as estrelas mais brilhantes e qualquer coisa que se mova.",
+            "Inventem nomes para as formas que virem e desenhem no dia seguinte."
+          ],
+          "offlineNudge": "Os olhos precisam de um tempo no escuro, longe de telas brilhantes, para ver as estrelas fracas.",
+          "safetyNote": "Vá com um adulto, fique em um lugar que conheça bem e leve agasalhos.",
+          "translation": "machine"
         }
       }
     },
@@ -5832,6 +6504,18 @@
             "کوچک‌ترین نفر تصمیم می‌گیرد کی بگوید «تمام»."
           ],
           "offlineNudge": "قصهٔ شب به صفحه‌نمایش نیاز ندارد، فقط به صدای شما.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "História em cadeia",
+          "summary": "Criem juntos uma história boba, uma frase cada um, até alguém dizer “Fim”.",
+          "steps": [
+            "Comece com “Era uma vez...” e diga uma frase.",
+            "A pessoa seguinte acrescenta uma frase, e depois a próxima.",
+            "Acrescentem uma reviravolta quando a história travar, como uma porta que fala.",
+            "O mais novo decide quando dizer “Fim”."
+          ],
+          "offlineNudge": "Não precisa de tela para uma história de dormir, só das suas vozes.",
           "translation": "machine"
         }
       }
@@ -5942,6 +6626,19 @@
           "offlineNudge": "این بار بدون عکس. فقط با هم تماشا کنید.",
           "safetyNote": "هرگز مستقیم به خورشید نگاه نکنید، حتی وقتی پایین است؛ به رنگ‌های اطرافش نگاه کنید.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Ver o pôr do sol",
+          "summary": "Encontrem um lugar com vista e vejam o pôr do sol inteiro juntos, das primeiras cores até escurecer.",
+          "steps": [
+            "Descubram a hora do pôr do sol e escolham um lugar com vista para o oeste.",
+            "Cheguem 20 minutos antes, com uma manta e uma bebida.",
+            "Digam o nome de cada cor que veem enquanto o céu muda.",
+            "Fiquem até aparecer a primeira estrela."
+          ],
+          "offlineNudge": "Sem fotos desta vez. Só olhem juntos.",
+          "safetyNote": "Nunca olhe direto para o sol, nem quando ele está baixo; olhe para as cores ao redor.",
+          "translation": "machine"
         }
       }
     },
@@ -6040,6 +6737,18 @@
             "چیزی را که یاد گرفتید به بقیهٔ خانواده نشان بدهید."
           ],
           "offlineNudge": "از آدمی که در اتاق است یاد بگیرید، نه از آموزش ویدیویی.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Me ensine uma coisa",
+          "summary": "Troquem habilidades por uma tarde: seu filho ensina algo a você e depois você ensina a ele.",
+          "steps": [
+            "Cada pessoa escolhe algo para ensinar, como um nó, um truque de cartas, um passo de dança ou como pregar um botão.",
+            "Ensine em três passos pequenos, mostrando com as mãos.",
+            "Quem aprende tenta e quem ensina dá uma dica.",
+            "Mostrem ao resto da família o que aprenderam."
+          ],
+          "offlineNudge": "Aprenda com uma pessoa na sala, não com um tutorial.",
           "translation": "machine"
         }
       }
@@ -6154,6 +6863,19 @@
           "offlineNudge": "منو را از کتاب‌های آشپزی خانواده یا از حافظه پیدا کنید، نه از ویدیوها.",
           "safetyNote": "اول نکات ایمنی چاقو و اجاق را مرور کنید و نزدیک بمانید؛ حساسیت غذایی را بررسی کنید.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Noite do adolescente chef",
+          "summary": "Seu adolescente planeja, faz as compras e cozinha um jantar da família, com orçamento e um ajudante.",
+          "steps": [
+            "Combinem um orçamento e uma data e deixe seu adolescente escolher o cardápio.",
+            "Ele escreve a lista de compras no papel e vai ao mercado com você.",
+            "Ele comanda o preparo e você é o ajudante.",
+            "Cada um faz um elogio e dá uma ideia para a próxima vez."
+          ],
+          "offlineNudge": "Planeje o cardápio com cadernos de receitas da família ou de memória, não com vídeos.",
+          "safetyNote": "Revise antes a segurança com facas e fogão e fique por perto; verifique alergias alimentares.",
+          "translation": "machine"
         }
       }
     },
@@ -6254,6 +6976,18 @@
             "هر نفر یک قانون اضافه ابداع کند."
           ],
           "offlineNudge": "یک توپ و هوای تازه از هر بازی روی صفحه‌نمایش بهتر است.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Três jogos com bola",
+          "summary": "Uma bola, três jogos: pegar e contar, acertar o alvo e não deixar cair.",
+          "steps": [
+            "Pegar e contar: em roda, contem quantas vezes pegam a bola sem deixá-la cair.",
+            "Acertar o alvo: joguem em uma árvore ou em um círculo de giz, de mais longe a cada rodada.",
+            "Não deixar cair: mantenham a bola longe do chão com as mãos, os joelhos ou a cabeça.",
+            "Cada pessoa inventa uma regra extra."
+          ],
+          "offlineNudge": "Uma bola e ar fresco valem mais do que qualquer jogo em uma tela.",
           "translation": "machine"
         }
       }
@@ -6361,6 +7095,19 @@
           "offlineNudge": "ده دقیقه با هم روی زمین بهتر از ده دقیقه کارتون است.",
           "safetyNote": "درست کنار کودکتان بمانید و هر چیزی را که می‌شکند، آن‌قدر کوچک است که بلعیده شود یا بند دارد کنار بگذارید.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Cesto de tesouros",
+          "summary": "Encha um cesto baixo com objetos seguros da casa para um bebê ou criança pequena explorar.",
+          "steps": [
+            "Escolha de cinco a oito objetos do dia a dia, de texturas diferentes, como uma colher de pau, uma tampa grande e um lenço.",
+            "Confira se cada um é maior que a abertura de um tubo de papel higiênico e não tem peças soltas.",
+            "Sente-se ao lado de seu filho e deixe-o pegar, balançar, bater e levar à boca.",
+            "Diga o nome do que ele segura e imite os sons dele."
+          ],
+          "offlineNudge": "Dez minutos no chão juntos valem mais do que dez minutos de desenho animado.",
+          "safetyNote": "Fique bem ao lado de seu filho; retire tudo o que quebra, é pequeno o bastante para engolir ou tem cordão.",
+          "translation": "machine"
         }
       }
     },
@@ -6464,6 +7211,18 @@
           ],
           "offlineNudge": "بهترین بازی صف و ماشین فقط به ذهن شما نیاز دارد.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Vinte perguntas",
+          "summary": "Uma pessoa pensa em algo; os outros têm 20 perguntas de sim ou não para adivinhar.",
+          "steps": [
+            "Alguém pensa em um bicho, um objeto ou uma pessoa.",
+            "Os outros fazem perguntas que só podem ser respondidas com sim ou não.",
+            "Contem em voz alta as perguntas que faltam, de 20 para baixo.",
+            "Quem adivinhar pensa na próxima."
+          ],
+          "offlineNudge": "O melhor jogo para filas e carros não precisa de nada além da cabeça.",
+          "translation": "machine"
         }
       }
     },
@@ -6561,6 +7320,18 @@
             "بگذارید او مسیر برگشت و زمان قدم‌زدن بعدی را انتخاب کند."
           ],
           "offlineNudge": "هر دو گوشی بی‌صدا در جیب می‌مانند. این قدم‌زدن مال شما دو نفر است.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Caminhar e conversar",
+          "summary": "Caminhar lado a lado facilita a conversa com crianças maiores e adolescentes.",
+          "steps": [
+            "Convide seu filho para uma caminhada curta, talvez para comprar algo pequeno.",
+            "Caminhem lado a lado e deixem os silêncios acontecerem.",
+            "Faça perguntas abertas, como “Qual foi a melhor parte da sua semana?”.",
+            "Deixe-o escolher o caminho de volta e o horário da próxima caminhada."
+          ],
+          "offlineNudge": "Os dois celulares ficam no bolso, no silencioso. A caminhada é para vocês dois.",
           "translation": "machine"
         }
       }
@@ -6673,6 +7444,19 @@
           "offlineNudge": "برنامهٔ شب‌های سرد؛ یک قابلمه، کلی کمک‌دست و هیچ صفحه‌نمایشی در آشپزخانه.",
           "safetyNote": "کار با اجاق، قابلمهٔ داغ و کشیدن غذا با بزرگ‌ترهاست؛ بچه‌ها فقط زیر نظر خرد می‌کنند.",
           "translation": "machine"
+        },
+        "pt": {
+          "title": "Cozinhar uma sopa quentinha",
+          "summary": "Façam juntos uma sopa simples de legumes e lentilha em uma noite fria.",
+          "steps": [
+            "Lavem e descasquem os legumes; os maiores picam, com um adulto por perto.",
+            "Um adulto refoga na panela um pouco de cebola e temperos no óleo.",
+            "Juntem os legumes, a lentilha lavada e a água, e deixem cozinhar em fogo baixo até tudo ficar macio.",
+            "Sirvam com pão e deixem todos darem um nome à sopa."
+          ],
+          "offlineNudge": "Plano para noite fria: uma panela, muitos ajudantes, nenhuma tela na cozinha.",
+          "safetyNote": "Os adultos cuidam do fogão, da panela quente e de servir; as crianças só picam com supervisão.",
+          "translation": "machine"
         }
       }
     },
@@ -6779,6 +7563,19 @@
           ],
           "offlineNudge": "آب‌بازی بهتر از ورق زدن صفحه است. آب را آماده کنید و کنارش بنشینید.",
           "safetyNote": "فقط چند سانتی‌متر آب، تمام مدت در فاصلهٔ یک دست بمانید و تشت را بلافاصله بعد از بازی خالی کنید.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Estação de despejar água",
+          "summary": "Despejem, encham e derramem água entre copos e tigelas, lá fora ou sobre uma toalha na cozinha.",
+          "steps": [
+            "Ponha uma bacia com um pouco de água sobre uma toalha ou do lado de fora.",
+            "Acrescente copos, uma jarra e colheres de tamanhos diferentes.",
+            "Mostre como despejar devagar de um copo para outro e deixe seu filho tentar.",
+            "Pergunte “Em qual copo cabe mais?” e testem juntos."
+          ],
+          "offlineNudge": "Espirrar água é melhor do que rolar a tela. Prepare a água e sente-se ao lado dele.",
+          "safetyNote": "Use só alguns centímetros de água, fique ao alcance do braço o tempo todo e esvazie a bacia logo depois.",
           "translation": "machine"
         }
       }
@@ -6888,6 +7685,19 @@
           ],
           "offlineNudge": "شب‌های تاریک برای یک قدم‌زدن کوتاه است، نه برای ورق زدن طولانی‌تر صفحه.",
           "safetyNote": "لباس روشن یا شب‌رنگ بپوشید، در مسیرهای روشن بمانید و نزدیک خیابان دست هم را بگیرید.",
+          "translation": "machine"
+        },
+        "pt": {
+          "title": "Caminhada das luzes ao anoitecer",
+          "summary": "Quando escurece cedo, façam uma caminhada curta com lanterna e procurem luzes, sombras e a Lua.",
+          "steps": [
+            "Agasalhem-se e levem uma lanterna para cada grupinho.",
+            "Façam um trajeto curto e conhecido logo depois de escurecer.",
+            "Contem as janelas acesas, achem a Lua e brinquem com as sombras sob os postes.",
+            "Terminem com uma bebida quente e contem a melhor coisa que viram."
+          ],
+          "offlineNudge": "Noites escuras pedem uma caminhada curta, não uma rolagem mais longa.",
+          "safetyNote": "Usem algo claro ou refletivo, fiquem em caminhos iluminados e deem as mãos perto de ruas.",
           "translation": "machine"
         }
       }

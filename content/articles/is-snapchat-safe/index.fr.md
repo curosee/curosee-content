@@ -1,9 +1,9 @@
 ---
 translationKey: is-snapchat-safe
-title: "Snapchat à 13 ans, est-ce sûr ? Carte, amis et My AI"
-description: "À 13 ans, Snapchat peut convenir avec sa vraie date de naissance. Puis réglez ensemble, dès le premier jour, la carte, qui peut l'ajouter et My AI."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Snapchat à 13 ans, est-ce sûr ? Carte, amis et My AI
+description: À 13 ans, Snapchat peut convenir avec sa vraie date de naissance. Puis réglez ensemble, dès le premier jour, la carte, qui peut l'ajouter et My AI.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

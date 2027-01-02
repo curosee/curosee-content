@@ -1,9 +1,9 @@
 ---
 translationKey: screens-at-the-dinner-table
-title: "صفحه‌نمایش سر سفره: چطور غذای خانوادگی را برگردانیم"
+title: 'صفحه‌نمایش سر سفره: چطور غذای خانوادگی را برگردانیم'
 description: غذای خانوادگی بدون صفحه‌نمایش به بچه‌ها فرصت حرف زدن و لذت بردن از غذا می‌دهد. با یک وعده در هفته و یک بازی ساده سر سفره شروع کنید.
-date: "2024-02-29"
-updated: "2026-12-11"
+date: 2024-02-29
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/quand-les-ecrans-sinvitent-a-table-effets-sur-le-lien-familial-et-la-communication/cover.webp

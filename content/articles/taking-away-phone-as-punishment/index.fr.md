@@ -1,9 +1,9 @@
 ---
 translationKey: taking-away-phone-as-punishment
-title: "Confisquer le téléphone de son enfant pour le punir ?"
+title: Confisquer le téléphone de son enfant pour le punir ?
 description: "Parfois : pour ce qui s'est passé sur le téléphone, peu de temps, annoncé à l'avance. Jamais parce qu'il vous a parlé d'un souci en ligne. Ce qui marche mieux."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

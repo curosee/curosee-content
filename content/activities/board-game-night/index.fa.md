@@ -8,20 +8,36 @@ steps:
   - قبل از شروع روی قانون‌های خانه توافق کنید، از جمله این‌که چطور خوب ببازیم.
   - برنده بازی هفتهٔ بعد را انتخاب می‌کند.
 offlineNudge: یک قرار هفتگی بگذارید؛ گوشی‌ها در سبد و صفحهٔ بازی روی میز.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 30
 durationMax: 60
 setting: indoor
-season: [any]
-occasions: [weekend, dinner]
+season:
+  - any
+occasions:
+  - weekend
+  - dinner
 energy: calm
-who: [family, group]
+who:
+  - family
+  - group
 prep: none
 supervision: nearby
-skills: [problem-solving, numeracy, connection]
-materials: [board-game]
+skills:
+  - problem-solving
+  - numeracy
+  - connection
+materials:
+  - board-game
 glyph: board-game
-pairsWith: [gaming, video]
+pairsWith:
+  - gaming
+  - video
 sourceLocale: en
-translation: { status: machine, sourceHash: f416fed5027a06b0 }
+translation:
+  status: machine
+  sourceHash: f416fed5027a06b0
 ---

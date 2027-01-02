@@ -1,9 +1,9 @@
 ---
 translationKey: phone-contract-for-kids
-title: "Contrat de téléphone pour enfant ou ado : quoi écrire"
-description: "Un contrat de téléphone qui marche tient sur une page et engage les deux côtés. Quoi écrire, quoi laisser de côté, et un accord gratuit à imprimer et signer."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Contrat de téléphone pour enfant ou ado : quoi écrire'
+description: Un contrat de téléphone qui marche tient sur une page et engage les deux côtés. Quoi écrire, quoi laisser de côté, et un accord gratuit à imprimer et signer.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

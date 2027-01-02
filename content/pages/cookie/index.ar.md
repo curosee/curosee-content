@@ -1,14 +1,14 @@
 ---
 translationKey: cookie
-title: "ملفات تعريف الارتباط والتخزين"
-description: "لا تستخدم CuroSee ملفات تعريف ارتباط إعلانية أو للتتبع. اطّلعوا على الملفات وعناصر التخزين القليلة التي يحتاجها الموقع، ووظيفة كل منها، وطريقة حذفها."
-updated: "2026-12-10"
+title: ملفات تعريف الارتباط والتخزين
+description: لا تستخدم CuroSee ملفات تعريف ارتباط إعلانية أو للتتبع. اطّلعوا على الملفات وعناصر التخزين القليلة التي يحتاجها الموقع، ووظيفة كل منها، وطريقة حذفها.
+updated: 2026-12-10
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "87523cc9f03dc132"
+  sourceHash: 87523cc9f03dc132
 draft: true
-draftReason: "legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)"
+draftReason: legal draft, not yet reviewed by the owner or a lawyer; the [PLACEHOLDER] values must be filled in every locale, then set draft to false (docs/human-review.md)
 ---
 
 لا تستخدم CuroSee ملفات تعريف ارتباط (كوكيز) للإعلانات ولا للتتبع. لا نحفظ إلا ما يحتاجه الموقع ليعمل، أو ما تطلبون منه أن يتذكره. لهذا لا تظهر لكم نافذة الموافقة على ملفات تعريف الارتباط.

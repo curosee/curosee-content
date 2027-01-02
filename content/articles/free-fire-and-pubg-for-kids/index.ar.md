@@ -1,9 +1,9 @@
 ---
 translationKey: free-fire-and-pubg-for-kids
-title: "هل لعبتا Free Fire وببجي (PUBG MOBILE) مناسبتان للأطفال؟"
-description: "يصنّف المتجران Free Fire وPUBG MOBILE للمراهقين. قبل 13 سنة: ليس بعد. ومن 13 سنة: نعم، إن اتُّفق أولًا على الدردشة الصوتية والإنفاق وعدد المباريات."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: هل لعبتا Free Fire وببجي (PUBG MOBILE) مناسبتان للأطفال؟
+description: 'يصنّف المتجران Free Fire وPUBG MOBILE للمراهقين. قبل 13 سنة: ليس بعد. ومن 13 سنة: نعم، إن اتُّفق أولًا على الدردشة الصوتية والإنفاق وعدد المباريات.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

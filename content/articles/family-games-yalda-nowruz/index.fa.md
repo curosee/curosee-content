@@ -2,8 +2,8 @@
 translationKey: family-games-yalda-nowruz
 title: بازی خانوادگی بدون وسیله برای یلدا، نوروز و دورهمی‌ها
 description: هشت بازی خانوادگی برای شب یلدا، عید نوروز و هر خانهٔ پر از مهمان. از ۴ تا ۸۴ ساله بازی می‌کنند، چیزی لازم نیست بخرید و از گوشی بهتر است.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

@@ -2,8 +2,8 @@
 translationKey: screens-and-learning-difficulties
 title: هل تسبّب الشاشات صعوبات التعلّم؟ خرافات وحقائق
 description: لا دليل موثوقًا على أن الشاشات تسبّب عسر القراءة أو اضطراب فرط الحركة وتشتت الانتباه. لكنها قد تؤثّر في النوم والانتباه واللغة، وبعض الأدوات تساعد الأطفال.
-date: "2023-08-03"
-updated: "2026-12-11"
+date: 2023-08-03
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants/cover.webp

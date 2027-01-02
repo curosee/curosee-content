@@ -1,9 +1,9 @@
 ---
 translationKey: is-snapchat-safe
-title: "¿Es Snapchat seguro a los 13 años? Mapa, amigos y My AI"
-description: "A los 13, Snapchat puede ir bien si empieza con la fecha de nacimiento real. Luego, configuren juntos el primer día el mapa, quién puede añadirlo y My AI."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: ¿Es Snapchat seguro a los 13 años? Mapa, amigos y My AI
+description: A los 13, Snapchat puede ir bien si empieza con la fecha de nacimiento real. Luego, configuren juntos el primer día el mapa, quién puede añadirlo y My AI.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

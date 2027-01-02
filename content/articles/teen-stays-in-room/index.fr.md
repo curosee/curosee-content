@@ -1,9 +1,9 @@
 ---
 translationKey: teen-stays-in-room
 title: "Mon ado passe son temps dans sa chambre : quand s'inquiéter"
-description: "Une porte fermée n'est pas en soi un signe d'alerte. Surveillez les changements de sommeil, d'appétit, d'école, d'amis et d'humeur durant deux semaines ou plus."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: Une porte fermée n'est pas en soi un signe d'alerte. Surveillez les changements de sommeil, d'appétit, d'école, d'amis et d'humeur durant deux semaines ou plus.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

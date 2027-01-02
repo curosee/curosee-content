@@ -1,11 +1,11 @@
 ---
 translationKey: uk-under-16-social-media-ban
 title: "The UK's planned under-16 social media ban: when it would start and what parents can do"
-description: "Not law on 11 December 2026. If Parliament approves, big feed apps must keep under-16s out of accounts from 26 May 2027. The duty is on the apps, not families."
+description: Not law on 11 December 2026. If Parliament approves, big feed apps must keep under-16s out of accounts from 26 May 2027. The duty is on the apps, not families.
 seo:
-  title: "UK under-16 social media ban: when would it start?"
-date: "2026-12-11"
-updated: "2026-12-11"
+  title: 'UK under-16 social media ban: when would it start?'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

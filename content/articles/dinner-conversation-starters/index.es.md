@@ -1,9 +1,9 @@
 ---
 translationKey: dinner-conversation-starters
-title: "Temas de conversación para la cena, con un bol de preguntas"
-description: "Preguntas para la cena que sacan algo más que un «bien»: 24 por edades y nuestra tarjeta del bol. Responden todos, padres incluidos, y cualquiera puede pasar."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Temas de conversación para la cena, con un bol de preguntas
+description: 'Preguntas para la cena que sacan algo más que un «bien»: 24 por edades y nuestra tarjeta del bol. Responden todos, padres incluidos, y cualquiera puede pasar.'
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-time-alternatives
 sourceLocale: en

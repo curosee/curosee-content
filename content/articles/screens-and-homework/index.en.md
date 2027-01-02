@@ -1,9 +1,9 @@
 ---
 translationKey: screens-and-homework
-title: "Screens at school and homework: what helps learning"
-description: "Technology can support learning when it has a clear purpose, but a phone nearby can distract. What research says about phone bans, homework and screens."
-date: "2023-12-21"
-updated: "2026-12-11"
+title: 'Screens at school and homework: what helps learning'
+description: Technology can support learning when it has a clear purpose, but a phone nearby can distract. What research says about phone bans, homework and screens.
+date: 2023-12-21
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-a-lecole-ya-t-il-un-inconvenient-a-leur-utilisation/cover.webp
@@ -11,11 +11,11 @@ imageAlt: A closed laptop covered in stickers, an open notebook with handwritten
 imageCredit: Matt Ragland / Unsplash
 faq:
   - q: Is it OK to listen to music while studying?
-    a: "It depends on the child and the task. Some children settle better with calm, familiar music without lyrics; others focus better in silence, especially when reading or memorising. Often the bigger problem is the device playing the music: on a phone, notifications and the urge to change songs interrupt. A speaker or a downloaded playlist with notifications off may work better."
+    a: 'It depends on the child and the task. Some children settle better with calm, familiar music without lyrics; others focus better in silence, especially when reading or memorising. Often the bigger problem is the device playing the music: on a phone, notifications and the urge to change songs interrupt. A speaker or a downloaded playlist with notifications off may work better.'
   - q: Is reading on paper better than reading on a screen?
-    a: "For schoolwork, paper often has a small edge. A review of 54 studies found that people understood texts slightly better on paper than on screens, especially information texts and when reading under time pressure. For stories read at their own pace, the difference disappeared. If your child must read on screen, close other apps and let them take their time."
+    a: For schoolwork, paper often has a small edge. A review of 54 studies found that people understood texts slightly better on paper than on screens, especially information texts and when reading under time pressure. For stories read at their own pace, the difference disappeared. If your child must read on screen, close other apps and let them take their time.
   - q: What rules should we have for a school tablet at home?
-    a: "Treat it as a school tool. It lives with other schoolwork, is used for school tasks, and joins the family charging spot at night. Ask the school which settings and filters are already on, and leave them in place. If the tablet is also used for games or videos, agree when, as you would for any other device."
+    a: Treat it as a school tool. It lives with other schoolwork, is used for school tasks, and joins the family charging spot at night. Ask the school which settings and filters are already on, and leave them in place. If the tablet is also used for games or videos, agree when, as you would for any other device.
 sourceLocale: en
 translation:
   status: source

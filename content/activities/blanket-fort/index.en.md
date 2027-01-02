@@ -8,19 +8,36 @@ steps:
   - Line the floor with cushions and bring in a torch.
   - Agree on a fort rule, a password or a fort name, and enjoy it.
 offlineNudge: Devices stay outside the fort. Only blankets and people allowed in.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 30
 durationMax: 60
 setting: indoor
-season: [any]
-occasions: [rainy-day, weekend]
+season:
+  - any
+occasions:
+  - rainy-day
+  - weekend
 energy: moderate
-who: [family, group]
+who:
+  - family
+  - group
 prep: light
 supervision: nearby
-skills: [creativity, cooperation, problem-solving]
-materials: [blankets, cushions, chairs, clothes-pegs, torch]
+skills:
+  - creativity
+  - cooperation
+  - problem-solving
+materials:
+  - blankets
+  - cushions
+  - chairs
+  - clothes-pegs
+  - torch
 glyph: tent
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

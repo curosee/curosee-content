@@ -7,23 +7,41 @@ steps:
   - Allez dans un parc, un jardin ou dans votre rue.
   - Cochez chaque objet trouvé ; laissez les plantes et les animaux vivants à leur place.
   - De retour à la maison, montrez votre trouvaille préférée.
-offlineNudge: "Laissez le téléphone à la maison : la liste sera votre carte."
+offlineNudge: 'Laissez le téléphone à la maison : la liste sera votre carte.'
 safetyNote: Restez ensemble près des routes et lavez-vous les mains après avoir touché vos trouvailles.
-ageBands: ['3-5', '6-8', '9-12']
+ageBands:
+  - 3-5
+  - 6-8
+  - 9-12
 durationMin: 30
 durationMax: 60
 setting: outdoor
-season: [any]
-occasions: [weekend, after-school]
+season:
+  - any
+occasions:
+  - weekend
+  - after-school
 energy: active
-who: [family, group]
+who:
+  - family
+  - group
 prep: light
 supervision: active
-skills: [nature, observation, literacy]
-materials: [paper, pencils, cloth-bag]
-hazards: [road]
+skills:
+  - nature
+  - observation
+  - literacy
+materials:
+  - paper
+  - pencils
+  - cloth-bag
+hazards:
+  - road
 glyph: walk
-pairsWith: [gaming]
+pairsWith:
+  - gaming
 sourceLocale: en
-translation: { status: machine, sourceHash: 033c93c258ee37a6 }
+translation:
+  status: machine
+  sourceHash: 033c93c258ee37a6
 ---

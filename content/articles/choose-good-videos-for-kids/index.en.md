@@ -1,9 +1,9 @@
 ---
 translationKey: choose-good-videos-for-kids
-title: "How to choose good videos and apps for ages 2 to 6"
-description: "What children watch, and with whom, matters too, not only how long. A 60-second check to pick calm, kind, ad-free videos and apps for ages 2 to 6."
-date: "2024-02-20"
-updated: "2026-12-11"
+title: How to choose good videos and apps for ages 2 to 6
+description: What children watch, and with whom, matters too, not only how long. A 60-second check to pick calm, kind, ad-free videos and apps for ages 2 to 6.
+date: 2024-02-20
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/comment-gerer-lusage-des-ecrans-et-le-contenu-chez-les-jeunes-enfants/cover.webp
@@ -13,9 +13,9 @@ faq:
   - q: Is YouTube Kids safe for young children?
     a: "Apps made for children filter a lot, but no filter is perfect, and autoplay and suggestions can still lead to videos you would not choose. Treat any video app as safer, not safe: set it to your child's age, switch off autoplay and search where you can, choose episodes in advance, and stay in the same room while your child watches."
   - q: Are educational apps better than cartoons?
-    a: "Not automatically. \"Educational\" on a label is often a marketing word. An app that invites your child to create, think and talk, ends by itself and has no ads can be a good choice. A quiz with endless rewards may not be. A large review found that what young children watch, and whether an adult joins in, matter for outcomes, not only how long. Watching programmes was itself linked with slightly weaker thinking skills, so less is still better."
+    a: Not automatically. "Educational" on a label is often a marketing word. An app that invites your child to create, think and talk, ends by itself and has no ads can be a good choice. A quiz with endless rewards may not be. A large review found that what young children watch, and whether an adult joins in, matter for outcomes, not only how long. Watching programmes was itself linked with slightly weaker thinking skills, so less is still better.
   - q: Is it OK to leave cartoons on in the background?
-    a: "It is better to switch them off. A large review linked background TV with weaker thinking skills in young children, possibly because it pulls attention away from play and talk. If nobody is actually watching, turn it off. If you like some sound in the house, try music instead."
+    a: It is better to switch them off. A large review linked background TV with weaker thinking skills in young children, possibly because it pulls attention away from play and talk. If nobody is actually watching, turn it off. If you like some sound in the house, try music instead.
 sourceLocale: en
 translation:
   status: source

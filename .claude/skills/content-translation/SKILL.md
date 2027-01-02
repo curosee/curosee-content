@@ -1,6 +1,6 @@
 ---
 name: content-translation
-description: How to translate and localize CuroSee content into en, fr, es, ar and fa (RTL for ar and fa) - culturally adapted, not literal. Covers the source/translation file model, the sourceHash staleness workflow, translation status values, the glossary, what may stay in English, RTL and script rules (Persian ی/ک, ZWNJ, digits), help wording, and the checks before publishing. Use when creating, updating or reviewing any non-source locale file, or when a source file changed and its translations are stale.
+description: How to translate and localize CuroSee content into en, fr, es, ar, fa and pt (RTL for ar and fa; pt is Brazilian Portuguese) - culturally adapted, not literal. Covers the source/translation file model, the sourceHash staleness workflow, translation status values, the glossary, what may stay in English, RTL and script rules (Persian ی/ک, ZWNJ, digits), help wording, and the checks before publishing. Use when creating, updating or reviewing any non-source locale file, or when a source file changed and its translations are stale.
 ---
 
 # Content translation
@@ -59,6 +59,7 @@ Everything a reader sees otherwise is translated: headings, alt text, FAQ, descr
 | `es` | "Tú" to the reader, neutral Spanish understandable in Spain and Latin America (avoid "vosotros" forms and regional slang where a neutral form exists). |
 | `ar` | Modern Standard Arabic, warm and simple, plural "you" (أنتم) for parents. Western digits (0-9) unless the owner decides `ar-u-nu-arab`. |
 | `fa` | Friendly-formal Persian ("شما"). Persian digits (۰-۹) in prose. Persian letters ی and ک, never Arabic ي and ك. Correct ZWNJ (نیم‌فاصله): می‌شود، کتاب‌ها، خانه‌ای. |
+| `pt` | Brazilian Portuguese, "você" to the reader ("vocês" to parents together), readable in Portugal, Angola and Mozambique: no slang. Approved terms, numbers and dates: `docs/editorial/pt-style.md`. Typographic quotes (“ ”), decimal comma. |
 
 ## RTL (ar, fa)
 

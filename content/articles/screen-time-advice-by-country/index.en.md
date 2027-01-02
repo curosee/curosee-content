@@ -1,11 +1,11 @@
 ---
 translationKey: screen-time-advice-by-country
-title: "Screen time limits by country, and what each one counts"
+title: Screen time limits by country, and what each one counts
 seo:
-  title: "Screen time recommendations by country and age (2026)"
+  title: Screen time recommendations by country and age (2026)
 description: Screen time advice by country, side by side. Spain counts homework, Canada and Australia only screens for fun; WHO, the US and France give no number from 5.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: research-findings
 sourceLocale: en

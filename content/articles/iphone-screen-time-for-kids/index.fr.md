@@ -2,8 +2,8 @@
 translationKey: iphone-screen-time-for-kids
 title: "Temps d'écran sur l'iPhone d'un enfant : quand les limites ne marchent pas"
 description: "Limite Temps d'écran jamais déclenchée ? Vérifiez d'abord les appareils de la famille : un iPad ou un vieux téléphone pas à jour peut y échapper. Les solutions."
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 seo:

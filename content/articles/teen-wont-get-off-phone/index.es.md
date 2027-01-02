@@ -1,9 +1,9 @@
 ---
 translationKey: teen-wont-get-off-phone
-title: "Mi hijo adolescente no suelta el móvil: qué funciona"
-description: "Es fácil negarse a usar menos el móvil. Pide a tu adolescente una hora que importe, averigua qué le aporta el móvil y ofrécele un trato justo."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Mi hijo adolescente no suelta el móvil: qué funciona'
+description: Es fácil negarse a usar menos el móvil. Pide a tu adolescente una hora que importe, averigua qué le aporta el móvil y ofrécele un trato justo.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

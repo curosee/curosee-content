@@ -2,8 +2,8 @@
 translationKey: screen-time-by-age
 title: ¿Cuánto tiempo de pantalla es adecuado? Guía por edades
 description: La OMS aconseja nada de pantallas antes de los 2 años y hasta 1 hora al día de 2 a 4. Desde los 5, no fija una cifra. Esto es lo que importa.
-date: "2025-09-10"
-updated: "2026-12-11"
+date: 2025-09-10
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 image: /media/articles/screen-time-for-kids-how-to-keep-it-healthy-and-fun/girl-cheering-at-laptop.webp
@@ -11,9 +11,9 @@ imageAlt: Una niña sonriente levanta los brazos frente a un portátil, con esta
 imageCredit: Annie Spratt / Unsplash
 faq:
   - q: ¿Dos horas de pantalla al día son demasiado?
-    a: "Depende de la edad. Entre los 2 y los 4 años, la OMS (2019) aconseja como máximo 1 hora al día de pantalla sentados, así que 2 horas superan esa cifra. Desde los 5 años, la OMS, la Academia Estadounidense de Pediatría y los expertos franceses no fijan una cantidad diaria, pero algunos países sí: Canadá (2016) y Australia (2019) aconsejan como máximo 2 horas al día de pantallas de ocio, y Suecia (2024), como máximo de 1 a 2 horas entre los 6 y los 12 años y de 2 a 3 horas entre los 13 y los 18. Desde los 5, más que contar, fíjate en si tu hijo duerme bien, se mueve cada día, juega sin pantallas y disfruta del tiempo en familia."
+    a: 'Depende de la edad. Entre los 2 y los 4 años, la OMS (2019) aconseja como máximo 1 hora al día de pantalla sentados, así que 2 horas superan esa cifra. Desde los 5 años, la OMS, la Academia Estadounidense de Pediatría y los expertos franceses no fijan una cantidad diaria, pero algunos países sí: Canadá (2016) y Australia (2019) aconsejan como máximo 2 horas al día de pantallas de ocio, y Suecia (2024), como máximo de 1 a 2 horas entre los 6 y los 12 años y de 2 a 3 horas entre los 13 y los 18. Desde los 5, más que contar, fíjate en si tu hijo duerme bien, se mueve cada día, juega sin pantallas y disfruta del tiempo en familia.'
   - q: ¿Las videollamadas con la familia cuentan como tiempo de pantalla?
-    a: "Una videollamada en directo no es como ver vídeos: tu hijo habla y reacciona ante una persona real. La comisión de expertos francesa (2024) no se opone a videollamadas cortas y ocasionales, por ejemplo con los abuelos, incluso para los más pequeños. Que sean breves y quédate cerca para ayudar a tu hijo a participar."
+    a: 'Una videollamada en directo no es como ver vídeos: tu hijo habla y reacciona ante una persona real. La comisión de expertos francesa (2024) no se opone a videollamadas cortas y ocasionales, por ejemplo con los abuelos, incluso para los más pequeños. Que sean breves y quédate cerca para ayudar a tu hijo a participar.'
   - q: ¿Cuentan los deberes en pantalla?
     a: La OMS (2020) pide limitar las pantallas de ocio, es decir, las que se usan para divertirse. Las tareas escolares son otra necesidad. Aun así, los días largos frente a una pantalla cansan la vista y el cuerpo, así que añade pausas para moverse y, si puedes, deja la hora antes de dormir sin pantallas.
   - q: ¿Y si ya estamos muy por encima de las recomendaciones?

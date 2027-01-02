@@ -1,22 +1,22 @@
 ---
 translationKey: is-my-child-addicted-to-screens
-title: "Mon enfant est-il accro aux écrans\_? Les signes d'un problème et ce qui aide"
+title: Mon enfant est-il accro aux écrans ? Les signes d'un problème et ce qui aide
 seo:
-  title: "Mon enfant est-il accro aux écrans\_? Signes et solutions"
+  title: Mon enfant est-il accro aux écrans ? Signes et solutions
 description: Un usage intensif n'est pas forcément une addiction. Regardez ce qui se perd (sommeil, école, amis, humeur) et si votre enfant arrive à s'arrêter.
-date: "2023-12-07"
-updated: "2026-12-11"
+date: 2023-12-07
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-dangers-de-laddiction-aux-ecrans-chez-les-enfants/teen-girl-looking-at-phone.webp
 imageAlt: Une adolescente assise, les bras autour des genoux, regarde son téléphone.
 imageCredit: Alexander Grey / Unsplash
 faq:
-  - q: "À partir de combien d'heures d'écran parle-t-on d'addiction\_?"
+  - q: À partir de combien d'heures d'écran parle-t-on d'addiction ?
     a: Aucun nombre d'heures ne définit une addiction. Les médecins regardent l'effet sur la vie de l'enfant, pas l'horloge. L'OMS décrit le trouble du jeu vidéo comme une perte de contrôle sur le jeu, qui passe avant les autres intérêts et continue malgré les dégâts, avec de sérieux problèmes au quotidien, en général depuis au moins 12 mois. Jouer pendant des heures ne suffit pas, à lui seul, à correspondre à cette description.
-  - q: "Faut-il confisquer l'appareil\_?"
+  - q: Faut-il confisquer l'appareil ?
     a: Nous ne le confisquerions pas brutalement en guise de punition. Cela peut entraîner des conflits et des cachotteries. Nous fixerions ensemble des limites claires, comme pas d'appareil la nuit et des repas sans écran, et nous ajouterions des activités hors écran que votre enfant aime. Si un inconnu contacte votre enfant, ou si quelqu'un le menace, agissez aujourd'hui. Ne punissez pas votre enfant, n'effacez rien, ne payez pas, ne répondez pas à cette personne et n'allez pas l'affronter, même si vous la connaissez. Ne faites jamais de capture d'écran ni de copie d'une image sexuelle et ne la transférez pas. Restez avec votre enfant, dites-lui que ce n'est pas sa faute et demandez-lui s'il pense à mourir. Suivez ensuite les étapes de la partie « Quand demander de l'aide » de cet article.
-  - q: "Existe-t-il un test d'addiction aux écrans\_?"
+  - q: Existe-t-il un test d'addiction aux écrans ?
     a: Il n'existe pas de test fiable à faire à la maison. Les professionnels utilisent des questionnaires comme première étape, mais leurs résultats varient beaucoup selon l'outil utilisé. Un médecin ou un psychologue regarde l'ensemble de la situation dans la durée. Les six questions de cet article peuvent vous aider à décider s'il faut consulter, mais elles ne posent pas de diagnostic.
 sourceLocale: en
 translation:

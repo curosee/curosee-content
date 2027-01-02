@@ -1,9 +1,9 @@
 ---
 translationKey: youtube-shorts-and-reels
 title: ¿Son malos los YouTube Shorts y los Reels para los niños?
-description: "Un vídeo largo termina; un feed de Shorts o Reels, nunca. Deslizar sin poder parar se asocia con peor atención. Dale a cada rato un final que tu hijo vea."
-date: "2026-12-11"
-updated: "2026-12-11"
+description: Un vídeo largo termina; un feed de Shorts o Reels, nunca. Deslizar sin poder parar se asocia con peor atención. Dale a cada rato un final que tu hijo vea.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

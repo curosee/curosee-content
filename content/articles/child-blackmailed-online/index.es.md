@@ -1,9 +1,9 @@
 ---
 translationKey: child-blackmailed-online
-title: "Están chantajeando a mi hijo en internet: qué hacer ya"
+title: 'Están chantajeando a mi hijo en internet: qué hacer ya'
 description: Alguien amenaza con difundir una imagen de tu hijo si no paga o envía más. Quédate con él, deja de pagar, guarda el chat y nunca copies la imagen.
-date: "2026-12-11"
-updated: "2026-12-11"
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

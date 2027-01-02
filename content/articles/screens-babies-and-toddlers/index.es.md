@@ -1,9 +1,9 @@
 ---
 translationKey: screens-babies-and-toddlers
-title: "Pantallas, bebés y niños pequeños: lo que importa de 0 a 3 años"
-description: "La OMS desaconseja las pantallas antes de los 2 años. Para bebés y niños pequeños, lo que más cuenta es hablar contigo cada día; las videollamadas están bien."
-date: "2024-02-06"
-updated: "2026-12-11"
+title: 'Pantallas, bebés y niños pequeños: lo que importa de 0 a 3 años'
+description: La OMS desaconseja las pantallas antes de los 2 años. Para bebés y niños pequeños, lo que más cuenta es hablar contigo cada día; las videollamadas están bien.
+date: 2024-02-06
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-le-developpement-des-jeunes-enfants-quel-impact-sur-leur-cerveau/cover.webp
@@ -11,13 +11,13 @@ imageAlt: Niños pequeños sentados en la alfombra de un aula levantan la mano p
 imageCredit: Cdc / Unsplash
 faq:
   - q: ¿Le hice daño a mi bebé por dejarle ver la tele?
-    a: "Haber visto algo de tele no significa que le hayas hecho daño. Ningún estudio puede decir qué supone para un niño en concreto. La mayoría encuentra asociaciones pequeñas, y más fuertes con muchas horas al día: en un estudio japonés (Takahashi, 2023), los niños de 1 año con 4 horas o más de pantalla al día tenían una probabilidad varias veces mayor de retraso en la comunicación a los 2 años. Es una asociación, no la prueba de una causa. Empieza poco a poco, por ejemplo apagando la tele cuando nadie la ve. Si tu bebé vio muchas horas, o si estás preocupado, pide una revisión a tu pediatra."
+    a: 'Haber visto algo de tele no significa que le hayas hecho daño. Ningún estudio puede decir qué supone para un niño en concreto. La mayoría encuentra asociaciones pequeñas, y más fuertes con muchas horas al día: en un estudio japonés (Takahashi, 2023), los niños de 1 año con 4 horas o más de pantalla al día tenían una probabilidad varias veces mayor de retraso en la comunicación a los 2 años. Es una asociación, no la prueba de una causa. Empieza poco a poco, por ejemplo apagando la tele cuando nadie la ve. Si tu bebé vio muchas horas, o si estás preocupado, pide una revisión a tu pediatra.'
   - q: ¿Los videos para bebés son educativos?
-    a: "Los bebés aprenden mucho más de las personas que de los videos. La Academia Estadounidense de Pediatría (2026) dice que los menores de 18 meses aprenden mejor con interacciones reales, y la OMS (2019) desaconseja las pantallas antes de los 2 años. A partir de los 2, si tu hijo ve algo, la mejor opción es un programa tranquilo que vean y comenten juntos."
+    a: Los bebés aprenden mucho más de las personas que de los videos. La Academia Estadounidense de Pediatría (2026) dice que los menores de 18 meses aprenden mejor con interacciones reales, y la OMS (2019) desaconseja las pantallas antes de los 2 años. A partir de los 2, si tu hijo ve algo, la mejor opción es un programa tranquilo que vean y comenten juntos.
   - q: ¿Están bien las videollamadas con bebés y niños pequeños?
-    a: "Sí. Una videollamada con un abuelo o con un padre que está lejos es una conversación real, muy distinta de ver videos. La comisión de expertos francesa (2024) no condena las videollamadas breves y ocasionales con la familia. Ten a tu bebé en el regazo y ayúdale a saludar, cantar y enseñar sus juguetes."
+    a: Sí. Una videollamada con un abuelo o con un padre que está lejos es una conversación real, muy distinta de ver videos. La comisión de expertos francesa (2024) no condena las videollamadas breves y ocasionales con la familia. Ten a tu bebé en el regazo y ayúdale a saludar, cantar y enseñar sus juguetes.
 seo:
-  title: "Pantallas y niños pequeños: lo que importa de 0 a 3 años"
+  title: 'Pantallas y niños pequeños: lo que importa de 0 a 3 años'
 sourceLocale: en
 translation:
   status: machine

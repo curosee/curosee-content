@@ -2,8 +2,8 @@
 translationKey: screens-and-learning-difficulties
 title: آیا صفحه‌نمایش باعث ناتوانی یادگیری می‌شود؟ باورهای غلط و واقعیت‌ها
 description: شواهد خوبی نیست که صفحه‌نمایش باعث نارساخوانی یا ADHD شود. اما می‌تواند بر خواب، توجه و گفت‌وگو اثر بگذارد و برخی ابزارها به بچه‌ها کمک می‌کنند.
-date: "2023-08-03"
-updated: "2026-12-11"
+date: 2023-08-03
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 image: /media/articles/les-ecrans-et-les-troubles-dapprentissage-chez-les-enfants/cover.webp

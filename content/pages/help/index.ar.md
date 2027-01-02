@@ -1,14 +1,14 @@
 ---
 translationKey: help
-title: "اطلبوا المساعدة الآن"
-description: "إذا كنتم أنتم أو أحد المقربين منكم في خطر أو تمرّون بوقت صعب، فهنا أرقام الطوارئ وخطوط المساعدة المجانية والسرية حسب البلد، للكبار والأطفال."
-updated: "2026-12-10"
+title: اطلبوا المساعدة الآن
+description: إذا كنتم أنتم أو أحد المقربين منكم في خطر أو تمرّون بوقت صعب، فهنا أرقام الطوارئ وخطوط المساعدة المجانية والسرية حسب البلد، للكبار والأطفال.
+updated: 2026-12-10
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: "8760aa49ef470f78"
+  sourceHash: 8760aa49ef470f78
 draft: true
-draftReason: "safety page, needs human review: check the help lines (content/guidelines/crisis-resources.yml) and the wording in each locale, then set draft to false (docs/human-review.md)"
+draftReason: 'safety page, needs human review: check the help lines (content/guidelines/crisis-resources.yml) and the wording in each locale, then set draft to false (docs/human-review.md)'
 ---
 
 **إذا كان أحدٌ في خطر مباشر، اتصلوا فورًا برقم الطوارئ المحلي.**

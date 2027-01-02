@@ -8,20 +8,32 @@ steps:
   - Listen without fixing; say "Thank you for telling me".
   - End with one thing you each look forward to tomorrow.
 offlineNudge: Devices charge outside the bedroom; this is your last chat of the day.
-ageBands: ['6-8', '9-12', '13-17']
+ageBands:
+  - 6-8
+  - 9-12
+  - 13-17
 durationMin: 10
 durationMax: 15
 setting: indoor
-season: [any]
-occasions: [bedtime]
+season:
+  - any
+occasions:
+  - bedtime
 energy: calm
-who: [pair]
+who:
+  - pair
 prep: none
 supervision: nearby
-skills: [conversation, emotions, connection]
+skills:
+  - conversation
+  - emotions
+  - connection
 materials: []
 glyph: sleep
-pairsWith: [social, video]
+pairsWith:
+  - social
+  - video
 sourceLocale: en
-translation: { status: source }
+translation:
+  status: source
 ---

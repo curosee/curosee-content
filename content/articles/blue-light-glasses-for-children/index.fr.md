@@ -1,9 +1,9 @@
 ---
 translationKey: blue-light-glasses-for-children
-title: "Lunettes lumière bleue pour enfant : est-ce utile ?"
-description: "Sans doute pas. Les principaux essais, menés chez l'adulte, ont trouvé peu d'effet. Sur quoi repose l'offre de l'opticien, et quoi payer à la place."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'Lunettes lumière bleue pour enfant : est-ce utile ?'
+description: Sans doute pas. Les principaux essais, menés chez l'adulte, ont trouvé peu d'effet. Sur quoi repose l'offre de l'opticien, et quoi payer à la place.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: screen-exposure
 sourceLocale: en

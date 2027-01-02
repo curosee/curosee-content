@@ -1,9 +1,9 @@
 ---
 translationKey: weekly-screen-schedule
-title: "Un planning d'écrans pour la semaine, avec modèle gratuit"
-description: "Planifiez les écrans une fois par semaine au lieu d'en discuter cinquante fois par jour. Coloriez d'abord le sans-écran, imprimez, tenez quatre semaines."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: Un planning d'écrans pour la semaine, avec modèle gratuit
+description: Planifiez les écrans une fois par semaine au lieu d'en discuter cinquante fois par jour. Coloriez d'abord le sans-écran, imprimez, tenez quatre semaines.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en

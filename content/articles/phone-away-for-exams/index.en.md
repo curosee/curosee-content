@@ -1,9 +1,9 @@
 ---
 translationKey: phone-away-for-exams
-title: "How to put your phone away for exams: Konkur, bac, finals"
-description: "You don't have to give up your phone for the whole year. Decide on paper when you check it, what stays on it and where it sleeps, then protect your sleep."
-date: "2026-12-11"
-updated: "2026-12-11"
+title: 'How to put your phone away for exams: Konkur, bac, finals'
+description: You don't have to give up your phone for the whole year. Decide on paper when you check it, what stays on it and where it sleeps, then protect your sleep.
+date: 2026-12-11
+updated: 2026-12-11
 author: curosee-team
 category: parental-education
 sourceLocale: en
@@ -29,8 +29,6 @@ It's 10.40 pm, seven months before the Konkur, the bac or your finals. The maths
 3. **Put social apps away until the exam.** Log out, or move them off the home screen, so opening one takes a few extra taps. Unlike a deleted account, it's easy to undo in July. A basic phone without internet works too, if it's your choice.
 4. **Tell one person.** To a friend: "I'm offline until 9 every evening until June. Call if it's urgent." To your parents: "Here's my plan. Can you ask me on Sundays how it's going?" If friends' messages are the hard part: [fear of missing out](/articles/help-teens-with-fomo).
 5. **Protect your sleep for weeks, not one night.** Among 88 American college students wearing sleep trackers, better sleep over the month and the week before a test was linked with better grades. Sleep on the night before was not.[^1] In Norway, among 7,798 students aged 16 to 19, short sleep went with lower grades.[^2] Both are links, not proof that sleep raised the grades. To keep the phone out of your room at night: [here is how](/articles/phones-out-of-the-bedroom).
-
-Our course [Rewire Your Day](/courses/rewire-your-day) is about days that don't revolve around a screen; its first module is free.
 
 ## Does a phone on the desk drain your brain?
 
