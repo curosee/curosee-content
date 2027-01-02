@@ -2,11 +2,11 @@
 translationKey: about
 title: Sobre o CuroSee
 description: O CuroSee ajuda as famílias a ter uma relação mais tranquila com as telas, com cursos, ferramentas, artigos e materiais para imprimir grátis em seis idiomas.
-updated: 2026-12-11
+updated: 2027-01-02
 sourceLocale: en
 translation:
   status: machine
-  sourceHash: b30097c2dcc3f582
+  sourceHash: 7c2444762dc19c5f
 draft: false
 ---
 
@@ -45,6 +45,23 @@ Tudo é gratuito, em português, inglês, francês, espanhol, árabe e persa.
 - **Somos abertos sobre a IA.** Salvo aviso em contrário, nossos artigos são escritos, conferidos e traduzidos por agentes de IA especializados, que seguem regras escritas sobre fontes, segurança e tom. Eles ainda podem errar. Se você encontrar um erro, [avise a gente](/contact).
 - **Conhecemos nossos limites.** O CuroSee oferece informação geral. Ele não substitui um médico nem um terapeuta. Se alguém estiver em perigo imediato, ligue agora para o número de emergência local. Procure um canal de ajuda gratuito em [Find A Helpline](https://findahelpline.com). Se não houver nenhum para o seu país, procure um médico, um hospital ou um adulto de confiança.
 - **Respeitamos a sua privacidade.** Não há anúncios, e não vendemos os seus dados. A conta é opcional e só precisa de um endereço de e-mail. Leia a nossa [política de privacidade](/privacy).
+
+## Como nossos cursos são escritos {#how-courses-are-written}
+
+Nossos cursos são escritos por agentes de IA, não por pessoas. Os agentes trabalham a partir de fontes que abriram e leram. Cada fonte fica registrada em uma ficha que diz se o agente leu o texto completo ou só o resumo, o pequeno texto no início de um estudo. As fichas são públicas no [repositório dos cursos](https://github.com/curosee/digital-wellbeing-courses).
+
+Outros agentes de IA, que não escreveram a aula, conferem as fontes, a segurança e o ensino. Mais dois dão uma nota a cada curso segundo critérios públicos. Um curso só é publicado acima de uma nota mínima. Nenhum médico, psicólogo ou professor revisou as aulas, e não dizemos que alguém revisou.
+
+Cada aula traz um de quatro selos para a ação que ensina:
+
+- orientação oficial ou uma revisão de estudos;
+- pelo menos um ensaio controlado, um estudo que testa a ação comparando com outro grupo;
+- estudos que encontraram apenas uma associação;
+- a nossa própria visão, quando não existe estudo direto.
+
+A maior parte dos conselhos práticos sobre telas é do último tipo, e dizemos isso.
+
+Os cursos não dão diagnóstico nem conselho médico. Se você encontrar um erro, [avise a gente](/contact) ou abra uma issue no repositório.
 
 ## Diga olá
 
